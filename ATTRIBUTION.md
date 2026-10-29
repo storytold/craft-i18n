@@ -190,6 +190,16 @@ The other 39 were translated with Claude Code for Lucas Batista (@batistalucasv)
 English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 115 are listed in
 `drafts/pt-br/craft-anything.tsv`.
 
+## WordCraft: Ask Agent
+
+@CouchRiv contributed the rows for WordCraft's Ask Agent (handing a selection and an instruction to
+your own agent, storytold/wordcraft#1413): all 13 strings in `hr` and `pl` (`pl` overrides the shared
+`Any`, `Dowolne`, with `Dowolny`, which agrees with "agent") and 12 in `fr` and `vi` (they
+keep the shared `Any`); the ribbon label `Ask\nAgent` in all 21 of `bg`, `cs`, `de`, `es`, `et`,
+`fr`, `hr`, `hu`, `it`, `ja`, `pl`, `pt-br`, `ru`, `sr`, `sr-latn`, `sv`, `tr`, `uk`, `vi`,
+`zh-hans` and `zh-hant`; and the `--control` hint in `bg`, `cs`, `hu`, `it`, `ru`, `sv` and `tr`.
+AI-assisted with Claude Code (Opus 5.5) and written from the English meaning. No native-speaker
+review is recorded.
 ## WordCraft: Swedish rows kept up to date
 
 Patrik Lermon (@kler) adds and updates WordCraft's `sv` rows as WordCraft gains strings, AI-assisted
