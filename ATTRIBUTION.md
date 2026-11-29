@@ -385,9 +385,9 @@ catalogs, with the same AI-assisted origin and no native-speaker review.
 
 ## PdfCraft rotation directions (2026-11-22)
 
-Two Spanish menu labels, “Rotar derecha” and “Rotar izquierda”, supplied and reviewed
-by @kinower for “Rotate right” and “Rotate left”. Catalog editing was assisted by Codex;
-the Spanish wording is the contributor's requested text, not a machine translation.
+The Spanish labels “Girar a la derecha” and “Girar a la izquierda” translate “Rotate right”
+and “Rotate left”. The wording follows the existing catalog terminology, as suggested
+in review and accepted by @kinower. Catalog editing was assisted by Codex.
 Native-speaker review status: not recorded; no independent native-speaker review is claimed.
 
 ## PhotoCraft workspace recovery
