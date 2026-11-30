@@ -392,3 +392,11 @@ catalogs, with the same AI-assisted origin and no native-speaker review.
 ## PhotoCraft workspace recovery
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.
+
+## CADCraft: Keyboard Shortcuts dialog
+
+Six Brazilian Portuguese entries for the dialog and its menu item, from
+storytold/cadcraft#3621, were prepared for @jepharaujo with OpenAI Codex
+(AI-assisted) from the meaning of the English. No other product's localisation
+was consulted, and no native-speaker review is recorded. The dialog title reuses
+the existing shared translation of “Keyboard Shortcuts”.
