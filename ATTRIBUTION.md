@@ -417,3 +417,9 @@ recorded. No other product's localisation was consulted. The existing `Adjust La
 other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec709c676e4a7b76e350ea1dcc`](https://github.com/storytold/designcraft/tree/39651f6603ee2aec709c676e4a7b76e350ea1dcc/crates/ui-egui/src/i18n),
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
+
+## PdfCraft: German print and keyboard-shortcut labels (pdfcraft#8948)
+
+The eight German rows use the wording suggested by the reporter in
+[PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance.
+No other product's localisation was consulted; no native-speaker review is recorded.
