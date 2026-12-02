@@ -321,6 +321,11 @@ licence texts from [spdx/license-list-data](https://github.com/spdx/license-list
 
 @tlomts-dev contributed seven Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` (`Run`, `Corporate Author`, `Language data`, `Language Packs`, `Install Language Pack`, `Remove Language Pack`, `Custom Document Properties`) for labels that showed in English in the Arabic interface, AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology the file already uses (`Author`, `Properties`, `Remove`, `Language`, and `Run` as in the PdfCraft catalog). No other product's localisation was consulted. @salehnemari-max, the catalog's Arabic author and a native speaker, read the seven rows and approved them as they are; they match the terms already in the catalog.
 
+## WordCraft: Arabic rows for 23 command and ribbon labels
+
+@tlomts-dev contributed 23 Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` for labels that showed in English in the Arabic interface (the Paragraph Tools group and its commands, Fit One Page, Missing Fonts, Emphasis Mark, the View › Window commands, Delete Previous Sentence, Screen Paper Color, Item Color, Paste as Nested Table, Select Canvas Member, Strict Export Report and `100%`), AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology the file already uses (`Indent`, `Sentence`, `Line Break`, `Blank`, `Drawing Tools`, `AutoFit`, `Arrange
+All`). No other product's localisation was consulted. No native-speaker review has been recorded yet.
+
 ## PhotoCraft: freeze top-up at `2772ac1e77ee612479c636557e28b4128849bfbc`
 
 PhotoCraft #11490 (@Raghav2012Code) adds 13 crop-options-bar strings to all 34
