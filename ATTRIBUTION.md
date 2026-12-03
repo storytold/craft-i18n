@@ -425,3 +425,10 @@ recorded. No other product's localisation was consulted. The existing `Adjust La
 other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec709c676e4a7b76e350ea1dcc`](https://github.com/storytold/designcraft/tree/39651f6603ee2aec709c676e4a7b76e350ea1dcc/crates/ui-egui/src/i18n),
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
+
+## Hebrew: shared rows and newer WordCraft rows
+
+Yonatan Langer (@yonatan-langer83) added Hebrew (`he`) rows, AI-assisted with Claude and written from the plain meaning of the English, in the terminology the Hebrew catalogs already use. No other product's localisation was consulted. Not yet reviewed line by line by a native speaker.
+
+- `locales/he/common.tsv`: seven shared rows that are not already in bomberman30's common-catalog proposal (#170). `AutoSave` keeps the existing WordCraft translation and `{n} byte|{n} bytes` keeps the existing PdfCraft translation; the identical app rows were removed. The unit labels `{n} B`, `{n} KB`, `{n} MB`, `{n} GB` and `{n} TB` are new. 830 other shared rows are left to #170, which already has a Hebrew row for that key.
+- `locales/he/wordcraft.tsv`: 50 rows for WordCraft strings that had none (default formatting and the Normal template, tracked-change shortcuts, the pane menu, the update check, Viewing mode and custom properties). A later AI-assisted pass made two of those sentences gender-neutral (`Checking for updates…`, and the warning that saved defaults cannot be recovered). Still not reviewed line by line by a native speaker.
