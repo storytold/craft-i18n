@@ -34,6 +34,11 @@ each locale has as many as its language's plural rules need.
 **Pseudo locale**: a fake locale that marks every translated string, used to find text that
 bypasses translation. Never shipped as a choice to users.
 
+**Easter-egg locale**: a playful variant of English (Pirate Speak, Ye Olde Englishe) that users
+find rather than pick from the usual list; written for fun, never reviewed or corrected like a
+real language. Unlike the Pseudo locale, it ships in release builds.
+_Avoid_: joke language, fun locale
+
 **Pin**: the craft-i18n version a Crafting App's release embeds. The app moves it forward on purpose,
 never automatically. "Pin" alone always means this one.
 

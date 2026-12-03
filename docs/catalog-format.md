@@ -13,7 +13,8 @@ context <TAB> English source text <TAB> translation
 ```
 
 - **Source text** is the English exactly as the app writes it (`tl!("Save")`). It is the key:
-  English is never translated, so there are no English catalogs.
+  English is never translated, so there are no English catalogs, except the Easter-egg locales
+  `en-pirate` and `en-yeolde` ([ADR 0009](adr/0009-easter-egg-locales.md)), which Weblate never offers.
 - **Context** is usually empty. A plain word (`menu`, `preview`, `cameraRaw`) is a label that tells
   apart two meanings of the same English; the app falls back to the plain row. Contexts starting
   with `@` mean something to the apps, and only these exist:

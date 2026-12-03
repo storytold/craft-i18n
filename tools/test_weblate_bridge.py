@@ -74,6 +74,13 @@ class Bridge(unittest.TestCase):
         self.assertIn('msgstr[2] ""\n', self.po_file("common", "ru"))
         self.assertTrue((self.po / "common" / "common.pot").exists())
 
+    def test_easter_egg_locales_are_never_offered(self):
+        self.write("en-pirate", "common", ("@id", "language.name", "Pirate Speak"),
+                   ("", "Open", "Crack open"), ("", "Plunder", "Plunder"))
+        self.export()
+        self.assertFalse((self.po / "common" / "en-pirate.po").exists())
+        self.assertNotIn("Plunder", (self.po / "common" / "common.pot").read_text(encoding="utf-8"))
+
     def test_a_locale_without_plural_rules_gets_no_plural_rows(self):
         table = self.root / "tools" / "plural_forms.tsv"
         table.write_text(TABLE + "tlh\t0\t0\n", encoding="utf-8")

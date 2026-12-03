@@ -65,7 +65,7 @@ def catalogs(root):
     """{(locale, component): {key: translation}} for every offered catalog in `locales/`, columns
     as written (escaped)."""
     out = {}
-    for d in sorted(p for p in (root / "locales").iterdir() if p.is_dir()):
+    for d in (root / "locales" / locale for locale in locales(root)):
         for component in COMPONENTS:
             path = d / f"{component}.tsv"
             if path.exists():
@@ -87,7 +87,10 @@ def drafts(root):
 
 
 def locales(root):
-    return sorted(p.name for p in (root / "locales").iterdir() if p.is_dir())
+    """Every locale offered to Weblate: not the Easter-egg locales (`en-*`, ADR 0009), since English
+    is never a translation target."""
+    return sorted(p.name for p in (root / "locales").iterdir()
+                  if p.is_dir() and not p.name.startswith("en-"))
 
 
 def offered_keys(cats, component):
