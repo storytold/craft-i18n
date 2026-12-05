@@ -425,3 +425,11 @@ recorded. No other product's localisation was consulted. The existing `Adjust La
 other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec709c676e4a7b76e350ea1dcc`](https://github.com/storytold/designcraft/tree/39651f6603ee2aec709c676e4a7b76e350ea1dcc/crates/ui-egui/src/i18n),
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
+
+## DesignCraft: built-in mojikumi set names (designcraft#3618)
+
+Adds four rows to `locales/ja/designcraft.tsv`: the names of DesignCraft's built-in mojikumi sets
+(`Half-Width Line-End Punctuation`, `Full-Width Line-End Punctuation`,
+`Simplified Chinese Punctuation` and `Traditional Chinese Punctuation`). They were drafted by
+@con3code with AI assistance from the plain meaning of the English, and reviewed by them as a
+native speaker.
