@@ -425,3 +425,10 @@ recorded. No other product's localisation was consulted. The existing `Adjust La
 other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec709c676e4a7b76e350ea1dcc`](https://github.com/storytold/designcraft/tree/39651f6603ee2aec709c676e4a7b76e350ea1dcc/crates/ui-egui/src/i18n),
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
+
+## CADCraft & StencilCraft: `pt-br` parity additions
+
+- `locales/pt-br/cadcraft.tsv` (1 row: `Import GIS Data...` from `cadcraft#3285`).
+- `locales/pt-br/stencilcraft.tsv` (5 rows: `Despeckle`, `Edit Points`, `Gap`, `Grid Options…`, `Perpendicular`).
+
+Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`photocraft.tsv`, `vectorcraft.tsv`, `cadcraft.tsv`), reviewed by the contributor (a native speaker). No third-party product's localisation was consulted.
