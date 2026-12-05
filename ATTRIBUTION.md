@@ -281,6 +281,14 @@ under MIT OR Apache-2.0. The existing wording is AI-assisted and based on the En
 keys. No native-speaker review is recorded. FilmCraft's `zh-cn` rows are in
 `zh-hans/filmcraft.tsv`; five identical translations resolve through the shared catalogs.
 
+## PhotoCraft: Content-Aware Fill Sampling Brush tooltips (storytold/photocraft#10404)
+
+Two rows in `photocraft.tsv` of 25 locales: "Add  (hold {key} to subtract)" and "Subtract  (hold
+{key} to add)", the Sampling Brush's Add and Subtract tooltips, which name the key that reverses the
+mode while painting. `sr-latn` already had both. Contributor: Stefan Sels (@qvest-ssels) with Claude
+Code, AI-assisted: written from the plain meaning of the English, reusing each catalog's own words
+for add, subtract and hold. **No native speaker has reviewed these rows.**
+
 ## Language data
 
 Every file under `language-data/` ([ADR 0004](docs/adr/0004-third-party-language-data.md),
