@@ -425,3 +425,9 @@ recorded. No other product's localisation was consulted. The existing `Adjust La
 other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec709c676e4a7b76e350ea1dcc`](https://github.com/storytold/designcraft/tree/39651f6603ee2aec709c676e4a7b76e350ea1dcc/crates/ui-egui/src/i18n),
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
+
+## PdfCraft (he): OCR verification and re-read controls
+
+- Contributor: @nocturney; six original Hebrew UI translations drafted with ChatGPT (OpenAI) assistance from the active English `tl!` strings in official `storytold/pdfcraft` `crates/ui-egui/src/workflows/ocr_verify.rs` (source 9b3e6d6f38de906c758d93e8ece45cbf105fd515).
+- Covers region/page re-reading progress, cancellation and unchanged-words notice, cross-document review refusal, and the inspector Word label.
+- These strings were absent from official Hebrew PdfCraft/common catalogs and 38 checked current related open PR patches. No proprietary translation tables were copied. Independent native-speaker and installed RTL UI review remain pending.
