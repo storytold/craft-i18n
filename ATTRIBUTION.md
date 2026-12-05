@@ -406,6 +406,13 @@ Also adds five info-icon tooltip and note strings of the same window (the mesh p
 format and UV tile hints, and the note that choosing or reimporting a mesh recomputes all channels) to the same nine
 catalogs, with the same AI-assisted origin and no native-speaker review.
 
+## PdfCraft rotation directions (2026-11-22)
+
+The Spanish labels “Girar a la derecha” and “Girar a la izquierda” translate “Rotate right”
+and “Rotate left”. The wording follows the existing catalog terminology, as suggested
+in review and accepted by @kinower. Catalog editing was assisted by Codex.
+Native-speaker review status: not recorded; no independent native-speaker review is claimed.
+
 ## PhotoCraft workspace recovery
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.
