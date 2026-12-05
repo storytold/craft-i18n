@@ -425,3 +425,8 @@ recorded. No other product's localisation was consulted. The existing `Adjust La
 other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec709c676e4a7b76e350ea1dcc`](https://github.com/storytold/designcraft/tree/39651f6603ee2aec709c676e4a7b76e350ea1dcc/crates/ui-egui/src/i18n),
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
+
+## CADCraft: Dutch (`nl`) and European Portuguese (`pt-pt`) catalogs (cadcraft#3171)
+
+- `locales/nl/cadcraft.tsv`: Dutch (`nl`) CADCraft interface catalog, drafted with AI assistance from the plain meaning of the English strings and reviewed by a native Dutch speaker (`@Torentje`); no other product's localisation was consulted.
+- `locales/pt-pt/common.tsv` and `locales/pt-pt/cadcraft.tsv`: European Portuguese (`pt-pt`) catalogs, adapted from `locales/pt-br/` (building on the `pt-br` contributors listed above) and the English strings with AI assistance (`@Torentje`); no native Portuguese speaker review has been recorded yet.
