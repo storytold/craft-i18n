@@ -406,6 +406,14 @@ Also adds five info-icon tooltip and note strings of the same window (the mesh p
 format and UV tile hints, and the note that choosing or reimporting a mesh recomputes all channels) to the same nine
 catalogs, with the same AI-assisted origin and no native-speaker review.
 
+## Italian: TextureCraft strings no catalog had yet
+
+The 1,288 TextureCraft strings the app looks up (its `translation_coverage_report` at
+texturecraft `b65ef83`) that `it` lacked, added to `locales/it/texturecraft.tsv`: bake and
+mesh map settings, filters and generators, resources and the Assets panel, export, color
+management, shortcuts and the filter search tags. @ktfnz4ynbs-arco with Claude Code, AI-assisted,
+clean-room, not recorded as native-reviewed.
+
 ## PhotoCraft workspace recovery
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.
