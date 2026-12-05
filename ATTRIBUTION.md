@@ -425,3 +425,7 @@ recorded. No other product's localisation was consulted. The existing `Adjust La
 other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec709c676e4a7b76e350ea1dcc`](https://github.com/storytold/designcraft/tree/39651f6603ee2aec709c676e4a7b76e350ea1dcc/crates/ui-egui/src/i18n),
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
+
+## PhotoCraft: startup splash screen labels
+
+@sbjwin added the startup splash screen rows (`v{version}  ·  Open Source Native Image Editor`, `Initializing graphics & engine…`, `Loading workspace & font assets…`, `Click anywhere to skip`, and `Ready` in `hi`) to `locales/<code>/photocraft.tsv` across all 35 PhotoCraft catalogs. Clean-room translations written from the plain meaning of the English text and existing catalog terminology, AI-assisted; Korean (`ko`) reviewed by @sbjwin, a native speaker, and the remaining locales not yet reviewed by a native speaker.
