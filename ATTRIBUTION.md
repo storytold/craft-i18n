@@ -447,3 +447,18 @@ format has no `@msgplural` context.
 - `locales/pt-br/stencilcraft.tsv` (5 rows: `Despeckle`, `Edit Points`, `Gap`, `Grid Options…`, `Perpendicular`).
 
 Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`photocraft.tsv`, `vectorcraft.tsv`, `cadcraft.tsv`), reviewed by the contributor (a native speaker). No third-party product's localisation was consulted.
+
+## LightCraft Simplified Chinese library, import and NEF messages
+
+Migrates 101 new Simplified Chinese rows contributed by HarleyInfinite in
+[LightCraft #3597](https://github.com/storytold/lightcraft/pull/3597) at
+commit `3c075a89ab213c9f1b3e63b590ba9ea909c714e6` (MIT OR Apache-2.0).
+Those translations were prepared with OpenAI Codex assistance from the English
+source. No native-speaker review of the entire migrated set is recorded here.
+
+Two existing translations are carried over unchanged, with their original credits.
+
+- `, rating {} of 5` was translated by Nathaniel Ledford in
+  [LightCraft `d6a7b199`](https://github.com/storytold/lightcraft/commit/d6a7b1992d5a2e62872031920cdf5503912e6b30).
+- `none  ({album}, {date}, {hour})` was translated by bd78 in
+  [LightCraft `7eae4e98`](https://github.com/storytold/lightcraft/commit/7eae4e981ae6bc4227822d6849021875e6c11a07).
