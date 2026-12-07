@@ -447,3 +447,7 @@ format has no `@msgplural` context.
 - `locales/pt-br/stencilcraft.tsv` (5 rows: `Despeckle`, `Edit Points`, `Gap`, `Grid Options…`, `Perpendicular`).
 
 Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`photocraft.tsv`, `vectorcraft.tsv`, `cadcraft.tsv`), reviewed by the contributor (a native speaker). No third-party product's localisation was consulted.
+
+## Hebrew WordCraft active interface additions
+
+45 additional WordCraft rows identified by comparing the English keys in craft-i18n#668 with the existing Hebrew catalogs and open contributions, verified against `wordcraft@300672c538703d08436e67bc871eee78f5612e86`. Written by @nocturney with ChatGPT (OpenAI) AI assistance from the plain meaning of the English and the existing Craft Hebrew terminology; no third-party product localisation was consulted. Native-speaker review is pending. The rows are listed in `drafts/he/wordcraft.tsv`. Existing catalog rows and contributor credits are unchanged.
