@@ -447,3 +447,7 @@ format has no `@msgplural` context.
 - `locales/pt-br/stencilcraft.tsv` (5 rows: `Despeckle`, `Edit Points`, `Gap`, `Grid Options…`, `Perpendicular`).
 
 Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`photocraft.tsv`, `vectorcraft.tsv`, `cadcraft.tsv`), reviewed by the contributor (a native speaker). No third-party product's localisation was consulted.
+
+## LightCraft Crop Mask
+
+- cs, de, es, fi, fr, id, it, ja, ka, pl, pt-br, ru, sv, uk, vi, zh-hans, zh-hant: carried from storytold/lightcraft#2287 (branch snapshot e4e68088). Submitted by @tylerphotos with OpenAI Codex. Early crop translations for fi, id, sv and vi also carried from @Bruno-Alumn. AI-assisted, with native-speaker review pending.
