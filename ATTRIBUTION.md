@@ -426,6 +426,13 @@ other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec7
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
 
+ pt-br/deckcraft-part3
+## DeckCraft: `pt-br` interface catalog (part 3/4)
+
+- `locales/pt-br/deckcraft.tsv` (203 rows: `Long Dash` … `Scale X`, part 3/4 of the 814-string upstream DeckCraft gap).
+
+Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`common.tsv`, `wordcraft.tsv`, `gridcraft.tsv`, `pdfcraft.tsv`, `photocraft.tsv`, `vectorcraft.tsv`), reviewed by the contributor (a native speaker). No other product's localisation was consulted.
+
 ## VectorCraft Chinese catalogs brought up to date
 
 `locales/zh-hans/vectorcraft.tsv` and `locales/zh-hant/vectorcraft.tsv` were synced with
@@ -447,3 +454,4 @@ format has no `@msgplural` context.
 - `locales/pt-br/stencilcraft.tsv` (5 rows: `Despeckle`, `Edit Points`, `Gap`, `Grid Options…`, `Perpendicular`).
 
 Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`photocraft.tsv`, `vectorcraft.tsv`, `cadcraft.tsv`), reviewed by the contributor (a native speaker). No third-party product's localisation was consulted.
+ main
