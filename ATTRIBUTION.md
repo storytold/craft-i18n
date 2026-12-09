@@ -533,3 +533,12 @@ draft list cannot name an override of a shared string. One more row from that fi
 `ריווח אותיות` (letter spacing), overrides the shared row `מעקב` for VectorCraft only, as the `he` PhotoCraft
 catalog does. The app's 56 `@msgplural` rows are not carried over, since the catalog format has no
 `@msgplural` context, and neither is one `@msg` row whose unclosed `{` can never match.
+
+## PhotoCraft Info panel labels (2026-11-17)
+
+The `Proof Color`, `HSL Color` and `Info Panel Options` rows in az, bs, he,
+ka, ro, ta, th and ur were prepared for @chrisringrose with OpenAI Codex,
+AI-assisted from the plain meaning of the English and this repository's
+existing catalog terminology. No other product's localisation was consulted.
+These 24 translations have not been reviewed by native speakers and are listed
+in the corresponding PhotoCraft Draft lists.
