@@ -459,3 +459,7 @@ and every row except `@id pathfinder.add` is listed in `drafts/fa/vectorcraft.ts
 because draft lists cannot contain `@id` rows. The RTF start message has no row, since its unclosed `{` can never match an
 `@msg` template, and the app's `@msgplural` rows are not carried over, since the catalog format has no
 `@msgplural` context.
+
+## AniCraft: Swedish rows kept up to date
+
+Patrik Lermon (@kler) adds and updates AniCraft's `sv` rows as AniCraft gains strings, written from the English meaning with craft-sv-translate. Terms follow the existing Swedish rows. AI-drafted with Claude Code from the English source. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
