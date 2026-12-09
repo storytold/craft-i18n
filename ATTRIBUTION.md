@@ -459,3 +459,7 @@ and every row except `@id pathfinder.add` is listed in `drafts/fa/vectorcraft.ts
 because draft lists cannot contain `@id` rows. The RTF start message has no row, since its unclosed `{` can never match an
 `@msg` template, and the app's `@msgplural` rows are not carried over, since the catalog format has no
 `@msgplural` context.
+
+## PhotoCraft: Italian rows for strings still without one in December 2026
+
+Fabio D'Alessandro (@fabiodalez-dev) wrote 479 new Italian (`it`) rows in `locales/it/photocraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the strings that PhotoCraft's `i18n-report` listed as missing for `it` on 6 December 2026 and that no open pull request here already proposes. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Tavola da disegno, Oggetto avanzato, Campione, Set di dati, Area di lavoro, In base al contenuto); no other product's localisation was consulted or copied.
