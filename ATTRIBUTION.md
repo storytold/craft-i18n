@@ -543,3 +543,7 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## Hebrew PhotoCraft built-in brush presets (2026-12-10)
+
+37 original Hebrew rows (34 preset names and three group names) from `photocraft@892970771c8b07b26d0aac62b40eadcff07bed2e`, following photocraft#21158. Existing catalog entries and credits are unchanged. Written by @nocturney with ChatGPT (OpenAI) AI assistance from the English source and existing Craft Hebrew terminology; no other product localization was consulted. Independent native-speaker review and installed Hebrew RTL UI verification are pending; the new rows are listed in `drafts/he/photocraft.tsv`.
