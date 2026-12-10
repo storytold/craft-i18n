@@ -543,3 +543,10 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## DesignCraft: Hungarian release captions (2026-12-10)
+
+Seventeen rows from @macrobi's [DesignCraft #2268](https://github.com/storytold/designcraft/pull/2268)
+(`f3a908da699b149f9a7914328f29699f48c6738f`) are moved here verbatim with OpenAI Codex assistance.
+This includes a DesignCraft-only override for Open Recent. Six matching rows are reused from
+`locales/hu/common.tsv`; the common catalog is unchanged.
