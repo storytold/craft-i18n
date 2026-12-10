@@ -543,3 +543,7 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## WordCraft: file, table and agent interface (2026-12-10)
+
+ChatGPT independently drafted these 9 Hebrew rows from the English source in WordCraft at `af3f30239d56195a8c79d56dfd026d53e088e2d4`, using existing Hebrew catalog terminology; @nocturney is the submitting contributor. No separate human translator is recorded for these additions. No other product localization was consulted or copied. No native-speaker review is claimed. 9 rows are listed as drafts; the remaining 0 are shared keys in another locale and cannot be listed as app drafts.
