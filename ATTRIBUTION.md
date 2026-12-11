@@ -338,6 +338,15 @@ in 22 catalogs, preserving the existing translations and their credits above.
 Synced from `photocraft@7c64653` to `photocraft@2772ac1` with
 `tools/sync_app.py`; no translations were newly authored in this top-up.
 
+## PhotoCraft: Hebrew preferences (2026-12-07)
+
+Adds 74 original Hebrew translations for active PhotoCraft Preferences UI:
+
+- 54 ordinary English-keyed rows, listed in `drafts/he/photocraft.tsv`.
+- 20 `@id` rows: 10 active setting labels and help, the RAW Defaults page title, and 9 built-in preferences framework words. The framework words stay in PhotoCraft’s own catalog so the shared Hebrew vocabulary for other Craft apps is unchanged.
+
+The two active preference alerts already proposed in craft-i18n#473 are intentionally excluded to avoid duplicate rows. English source: `photocraft@fe6b6aef4c7e44bafc8152e521e64edabc16f757` and `craft-libs@a7ad9b7039edd9fdde0fe497af2b24a513a431ac`. PR #675 was used only to identify candidate setting IDs. Translations were written from the plain meaning of the English source; no other product’s localisation or UI was consulted. AI-assisted with ChatGPT (OpenAI) by @nocturney; independent native-speaker review and installed Hebrew RTL UI verification are pending.
+
 ## PhotoCraft: DDS import options
 
 @Blenux's eight DDS import rows from `photocraft@ff3028b288adddef600c653c5400e844ecc59a9e`
