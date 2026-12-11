@@ -16,9 +16,11 @@
 	  Present  	  Vorführen  
 	 (not checked)	 (nicht geprüft)
 	 — Edited	 — Bearbeitet
+	(missing)	(fehlt)
 	(no spelling suggestions)	(keine Rechtschreibvorschläge)
 	+ Add	+ Hinzufügen
 	+ New Comment	+ Neuer Kommentar
+	+ New Slide	+ Neue Folie
 	+ Row	+ Zeile
 	+ Series	+ Datenreihe
 	1 picture	1 Bild
@@ -142,6 +144,7 @@
 	Brightness {pct}	Helligkeit {pct}
 	Brightness {pct}%	Helligkeit {pct} %
 	Bring\nForward	Nach vorne\nbringen
+	Browse	Durchsuchen
 	Browse for Themes needs the desktop app for now	Nach Designs suchen erfordert vorerst die Desktop-App
 	Browse for Themes…	Nach Designs suchen…
 	Browsed at a kiosk (full screen)	An einem Kiosk durchgesehen (Vollbild)
@@ -201,6 +204,7 @@
 	Click icon to add table	Auf das Symbol klicken, um eine Tabelle hinzuzufügen
 	Click the preview to zoom.	Klicken Sie auf die Vorschau, um zu zoomen.
 	Click the slide to take the colour under the pointer	Klicken Sie auf die Folie, um die Farbe unter dem Zeiger aufzunehmen
+	Click the slide to zoom in. Esc cancels.	Klicken Sie auf die Folie, um sie zu vergrößern. Esc bricht ab.
 	Click to add first slide	Klicken, um die erste Folie hinzuzufügen
 	Click to add notes	Klicken, um Notizen hinzuzufügen
 	Click to add subtitle	Klicken, um Untertitel hinzuzufügen
@@ -411,6 +415,7 @@ dash style	Dash	Strich
 	Funnel	Trichter
 	Glow	Leuchten
 	Go to	Gehe zu
+	Go to slide	Gehe zu Folie
 	Go to slide {n}	Gehe zu Folie {n}
 	Gradient Range - Accent 1	Verlaufsbereich – Akzent 1
 	Gradient Range - Accent 2	Verlaufsbereich – Akzent 2
@@ -429,6 +434,7 @@ dash style	Dash	Strich
 	Grid\nOptions	Raster-\noptionen
 	Gridlines	Gitternetzlinien
 	Group Objects	Objekte gruppieren
+	Has animation or transition	Hat eine Animation oder einen Übergang
 	HD (330 ppi): good quality for high-definition displays	HD (330 ppi): gute Qualität für hochauflösende Bildschirme
 	Half	Halb
 	Handout Master	Handzettelmaster
@@ -552,10 +558,12 @@ dash style	Dash	Strich
 	Mark all text in the presentation as:	Den gesamten Text der Präsentation kennzeichnen als:
 	Mark as decorative	Als dekorativ markieren
 	Mark selected text as:	Markierten Text kennzeichnen als:
+	Masters	Master
 	Match case	Groß-/Kleinschreibung beachten
 	Match {n} of {total} on slide {slide} (notes).	Treffer {n} von {total} auf Folie {slide} (Notizen).
 	Match {n} of {total} on slide {slide}.	Treffer {n} von {total} auf Folie {slide}.
 	Maximize content (else ensure fit)	Inhalt maximieren (sonst Passform sicherstellen)
+	Measurement units	Maßeinheiten
 	Measurement units:	Maßeinheiten:
 	Media	Medien
 	Media position	Medienposition
@@ -599,6 +607,7 @@ dash style	Dash	Strich
 	New\nSlide	Neue\nFolie
 	New\nWindow	Neues\nFenster
 	Next Slide	Nächste Folie
+	No glow	Kein Leuchten
 	No Reflection	Keine Spiegelung
 	No Soft Edges	Keine weichen Kanten
 	No accessibility issues found. People with disabilities should not have difficulty reading this document.	Keine Probleme mit der Barrierefreiheit gefunden. Menschen mit Behinderungen sollten dieses Dokument ohne Schwierigkeiten lesen können.
@@ -615,6 +624,7 @@ dash style	Dash	Strich
 	No pictures yet	Noch keine Bilder
 	No presentation is open.	Keine Präsentation geöffnet.
 	No recent presentations match “{query}”.	Keine zuletzt verwendete Präsentation passt zu „{query}“.
+	No soft edges	Keine weichen Kanten
 	No synonyms for "{word}".	Keine Synonyme für „{word}“.
 	No themes or templates match “{query}”.	Keine Designs oder Vorlagen passen zu „{query}“.
 	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Es ist kein Wörterbuch für {lang} installiert, daher werden nur häufige Tippfehler gefunden. Legen Sie ein Hunspell-Dateipaar (.aff/.dic) in {folder} ab.
@@ -740,6 +750,7 @@ dash style	Dash	Strich
 	Powder	Puder
 	PowerPoint Presentation (*.pptx)	PowerPoint-Präsentation (*.pptx)
 	PowerPoint Presentation (.pptx)	PowerPoint-Präsentation (.pptx)
+	Presentation Views	Präsentationsansichten
 	Presentations	Präsentationen
 	Presentations and slide shows, rebuilt from scratch in pure Rust.	Präsentationen und Bildschirmpräsentationen, von Grund auf neu in reinem Rust gebaut.
 	Presentations you open show up here. Use Open to browse for one.	Präsentationen, die Sie öffnen, erscheinen hier. Mit „Öffnen“ suchen Sie eine aus.
@@ -787,6 +798,7 @@ dash style	Dash	Strich
 	Remove from Recent	Aus „Zuletzt geöffnet“ entfernen
 	Remove Section	Abschnitt entfernen
 	Remove Section & Slides	Abschnitt und Folien entfernen
+	Remove Section && Slides	Abschnitt und Folien entfernen
 	Remove Shape	Form entfernen
 	Remove stop	Stopp entfernen
 	Remove the picture style	Bildformatvorlage entfernen
@@ -843,6 +855,7 @@ dash style	Dash	Strich
 	Rotate all text 270°	Gesamten Text um 270° drehen
 	Rotate all text 90°	Gesamten Text um 90° drehen
 	Rotate with shape	Mit Form drehen
+	Rotation {rot}°, brightness {brightness}, contrast {contrast}	Drehung {rot}°, Helligkeit {brightness}, Kontrast {contrast}
 	Round Dot	Runder Punkt
 	Rounded	Abgerundet
 	Run program:	Programm ausführen:
@@ -874,6 +887,7 @@ dash style	Dash	Strich
 	Segment Type	Segmenttyp
 	Select a Diagram graphic to edit its text.	Wählen Sie ein Schaubild aus, um seinen Text zu bearbeiten.
 	Select a chart first.	Wählen Sie zuerst ein Diagramm aus.
+	Select a picture to rotate it or change brightness and contrast	Wählen Sie ein Bild aus, um es zu drehen oder Helligkeit und Kontrast zu ändern
 	Select a shape to format it.	Wählen Sie eine Form aus, um sie zu formatieren.
 	Select a SmartArt graphic to edit its text.	Wählen Sie eine SmartArt-Grafik aus, um ihren Text zu bearbeiten.
 	Select a word on the slide, or type one above.	Wählen Sie ein Wort auf der Folie aus oder geben Sie oben eines ein.
@@ -912,10 +926,13 @@ dash style	Dash	Strich
 	Size (% of text):	Größe (% des Texts):
 	Size and Position	Größe und Position
 	Size and Position…	Größe und Position…
+	Slide	Folie
+	Slide inserted after {slide}	Folie nach {slide} eingefügt
 	Slide Master	Folienmaster
 	Slide number	Foliennummer
 	Slide Number	Foliennummer
 	Slide Show	Bildschirmpräsentation
+	Slide show	Bildschirmpräsentation
 	Slide Size	Foliengröße
 	Slide Sorter	Foliensortierung
 	Slide Zoom	Folienzoom
@@ -923,11 +940,17 @@ dash style	Dash	Strich
 	Slide text	Folientext
 	Slide timings recorded.	Folienzeiten aufgezeichnet.
 	Slide title	Folientitel
+	Slide {number}	Folie {number}
 	Slide {n}	Folie {n}
+	Slide {n} of {N}	Folie {n} von {N}
 	Slide {n} of {total}	Folie {n} von {total}
 	Slide {n}: {issue}	Folie {n}: {issue}
 	Slide {n}: {issue} — {name}	Folie {n}: {issue} – {name}
 	Slide {n}: “{word}”	Folie {n}: „{word}“
+	Slide {slide}   Total {total}	Folie {slide}   Gesamt {total}
+	Slide {slide} changed	Folie {slide} geändert
+	Slide {slide} deleted	Folie {slide} gelöscht
+	Slide {slide} of {count}	Folie {slide} von {count}
 	Slide\nMaster	Folien-\nmaster
 	Slide\nNumber	Folien-\nnummer
 	Slide\nSize	Folien-\ngröße
@@ -1003,6 +1026,7 @@ dash style	Dash	Strich
 	Text Box	Textfeld
 	Text Box Margins	Textfeldränder
 	Text box:	Textfeld:
+	Text boxes have no picture options	Textfelder haben keine Bildoptionen
 	Text Direction	Textrichtung
 	Text Effects	Texteffekte
 	Text Fill	Textfüllung
@@ -1037,6 +1061,7 @@ dash style	Dash	Strich
 	This Document	Dieses Dokument
 	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Diese Präsentation hat keine benutzerdefinierten Präsentationen (Bildschirmpräsentation ▸ Benutzerdefinierte Bildschirmpräsentation).
 	This slide has no animations	Diese Folie hat keine Animationen
+	This slide has no title placeholder.	Diese Folie hat keinen Titelplatzhalter.
 	Three a page leaves lines for notes	Drei pro Seite lässt Linien für Notizen frei
 	Three pt	Drei Punkte
 	Tick at least one slide to insert	Wählen Sie mindestens eine Folie zum Einfügen aus
@@ -1095,6 +1120,7 @@ dash style	Dash	Strich
 	WordArt style {n}	WordArt-Format {n}
 	Wrap text in shape	Text in Form umbrechen
 	Wrap Text in Shape	Text in Form umbrechen
+	Your name (comments)	Ihr Name (Kommentare)
 	Your name (comments):	Ihr Name (Kommentare):
 	Zoom level	Zoomstufe
 	Zoom to	Zoomen auf
@@ -1102,11 +1128,17 @@ dash style	Dash	Strich
 	{char}  Bullet	{char}  Aufzählungszeichen
 	{color} hex	{color} (Hex)
 	{kind} (click to change)	{kind} (zum Ändern klicken)
+	{label} color	Farbe {label}
 	{label} value	Wert für {label}
+	{language} (not checked)	{language} (nicht geprüft)
 	{name}  (dictionary)	{name}  (Wörterbuch)
 	{name} options	Optionen für {name}
+	{name} Slide Master	Folienmaster {name}
 	{n} pt glow	{n} pt Leuchten
 	{path} — this file can't be found	{path} – diese Datei wurde nicht gefunden
+	{radius} pt glow	{radius} pt Leuchten
+	{radius} pt soft edges	{radius} pt weiche Kanten
+	{title} — Edited	{title} — Bearbeitet
 	“{font}” isn't used explicitly.	„{font}“ wird nicht ausdrücklich verwendet.
 	“{name}” is not available yet.	„{name}“ ist noch nicht verfügbar.
 @plural	First {n} slide|First {n} slides	Die erste {n} Folie|Die ersten {n} Folien
