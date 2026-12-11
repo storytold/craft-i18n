@@ -349,6 +349,10 @@ from the English meaning; no native-speaker review is recorded. No translations
 were newly authored during migration. PhotoCraft's former `sr` catalog maps to
 `sr-latn`, following the existing migration rules.
 
+## PhotoCraft and WordCraft: Italian rows for strings without a translation
+
+Fabio D'Alessandro (@fabiodalez-dev) wrote 155 new Italian (`it`) rows in `locales/it/photocraft.tsv` and 71 in `locales/it/wordcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover every interface literal that had no Italian row at PhotoCraft `74330157c` and WordCraft `07f9773`, apart from the PhotoCraft rows already proposed in storytold/craft-i18n#264. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Oggetto avanzato, Tracciati, Scherma, Carattere, Riquadro di testo); no other product's localisation was consulted or copied.
+
 ## TextureCraft initial migration
 
 The `texturecraft.tsv` catalogs for ar, de, es, fr, it, ja, ko, pt-br and zh-hans were migrated from [TextureCraft `21856d778347e13857f65c8f1107170797bd070f`](https://github.com/storytold/texturecraft/tree/21856d778347e13857f65c8f1107170797bd070f/crates/ui-egui/src/i18n), MIT OR Apache-2.0. Original wording and contributor credits remain in the upstream history. Migration tooling was AI-assisted; no new translations were authored and no additional native-speaker review was performed. Every original row was checked against the resolved app and shared catalogs. Tracked in storytold/texturecraft#419.
