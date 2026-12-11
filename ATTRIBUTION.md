@@ -410,6 +410,13 @@ catalogs, with the same AI-assisted origin and no native-speaker review.
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.
 
+## Italian Craft Anything wording and additional strings
+
+- Locale: `it`, app: `craft-anything`; contributor: @arloo with OpenAI Codex, AI-assisted, native-speaker review pending.
+- Source: English app strings at `storytold/craft-anything@eef222591de04eb8d2224e6a6eb33429bdac00dc`; wording prepared in `storytold/craft-anything#2601` and redirected here following maintainer review.
+- Partial catalog: 368 app-specific rows covering the 219 revised UI values, all 148 prepared additional strings and the corrected capture-inventory noun phrase. 0 equivalent rows are supplied by the existing Italian common catalog and are not duplicated.
+- Keys, placeholders, escapes and trailing ellipses are preserved; technical terms stay in English. Written from the meaning of the English, without consulting another product's localisation.
+- These rows do not wire Craft Anything to craft-i18n or update its release pin. They become visible only after the app adopts/syncs this catalog through the upstream workflow.
 ## DesignCraft: Adjust Layout (designcraft#2811)
 
 Adds `locales/<code>/designcraft.tsv` for DesignCraft's 15 non-English interface locales
