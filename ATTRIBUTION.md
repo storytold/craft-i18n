@@ -552,3 +552,7 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## PhotoCraft: Hebrew Character panel menu (2026-12-12)
+
+Eight original clean-room Hebrew translations by @nocturney with ChatGPT assistance, from the English command labels in the official PhotoCraft source at `b6fb933bda10fc95f1cb6a070247ee5380bcfd17` ([photocraft#20369](https://github.com/storytold/photocraft/pull/20369)), `crates/ui-egui/src/tools/type_tool/character_menu_ui.rs`. Existing translations are unchanged. Independent native-speaker review and live RTL validation are pending; new rows eligible for the Draft list are listed there.
