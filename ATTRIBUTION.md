@@ -543,3 +543,7 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## PDFCraft: Swedish rows kept up to date
+
+Patrik Lermon (@kler) adds and updates PDFCraft's `sv` rows as PDFCraft gains strings, written from the English meaning with craft-sv-translate. Terms follow the existing Swedish rows. AI-drafted with Claude Code from the English source. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
