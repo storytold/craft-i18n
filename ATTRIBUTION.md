@@ -534,6 +534,15 @@ draft list cannot name an override of a shared string. One more row from that fi
 catalog does. The app's 56 `@msgplural` rows are not carried over, since the catalog format has no
 `@msgplural` context, and neither is one `@msg` row whose unclosed `{` can never match.
 
+## VectorCraft: Hebrew technical message terminology review (2026-12-10)
+
+32 existing `@msg` translations introduced by @dotCooCoo in
+[craft-i18n#720](https://github.com/storytold/craft-i18n/pull/720) were refined by
+@nocturney with ChatGPT assistance, from the official English source
+(`vectorcraft@9b3fc0948ddee49e1bc4bc2394e3fb838d48f133`) and established Hebrew catalog terms.
+Original clean-room credit, source/context keys, placeholders and draft entries are retained.
+No new coverage is claimed. Independent native-speaker and live RTL review are pending.
+
 ## VectorCraft: remaining Hebrew rows (2026-12-10)
 
 2,388 rows of `locales/he/vectorcraft.tsv` (666 interface rows and 1,722 `@msg` rows) are strings the
@@ -543,3 +552,24 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## VectorCraft: Hebrew terminology and UI wording review (2026-12-10)
+
+23 existing interface translations introduced by @dotCooCoo in
+[craft-i18n#720](https://github.com/storytold/craft-i18n/pull/720) were refined by
+@nocturney with ChatGPT assistance from the official English source and existing Hebrew
+catalog terminology (VectorCraft source `8a87aaac39870eb7779b4199013e817dc8d8e9ed`).
+The original clean-room contribution and credit are retained. This is a wording correction,
+not new coverage; all source/context keys and existing draft entries are unchanged.
+Independent native-speaker and live RTL review are pending.
+
+## VectorCraft: Hebrew workspace and command wording follow-up (2026-12-11)
+
+11 more interface labels and nine existing `@msg` translations introduced by @dotCooCoo
+in [craft-i18n#720](https://github.com/storytold/craft-i18n/pull/720) were refined by
+@nocturney with ChatGPT assistance from the English source (`vectorcraft@aa0db8d1508863b689b34109219fbcb9cca8a385`)
+and established Hebrew catalog terminology. One of the nine messages was already edited above;
+this follow-up therefore adds 19 distinct wording corrections, for 74 in total in #723.
+Physical packaging panels were distinguished from UI panels. All original credit, source keys,
+placeholders and draft entries are retained. No new coverage or native-speaker review is claimed;
+independent native-speaker and live RTL validation are pending.
