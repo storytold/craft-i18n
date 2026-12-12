@@ -552,3 +552,7 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## FilmCraft: Hebrew transition controls
+
+Six Hebrew FilmCraft transition-control rows in `locales/he/filmcraft.tsv` were drafted by nocturney with ChatGPT assistance directly from the official English source and context in `storytold/filmcraft@f348f0f09769d7fba1c21ae7e20db03ce4260c08`, following the prior coordinated proposal in filmcraft #5062 (comment 7629793854). No third-party translation was copied. Independent native-speaker and rendered RTL review remain pending; the keys are listed in `drafts/he/filmcraft.tsv`.
