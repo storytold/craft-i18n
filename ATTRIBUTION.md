@@ -552,3 +552,7 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## FilmCraft: Hebrew transcript export (2026-12-12)
+
+Ten original clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT), from official English source at filmcraft@7fb9700f4e04fdb334c4006a14fac9f21000737a; previously proposed in filmcraft#5062 (comment 7632872651). No third-party product localization consulted. Independent native-speaker and rendered RTL review pending; rows listed as drafts.
