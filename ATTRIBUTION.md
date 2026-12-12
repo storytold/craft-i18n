@@ -543,6 +543,15 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+## Hindi shared catalog additions
+
+Nine rows were added to `locales/hi/common.tsv` from the plain meaning of their English source text.
+Copilot App assisted with drafting these clean-room rows. They have not been reviewed by a native
+speaker and are listed in `drafts/hi/common.tsv`.
+
+Seventeen more rows were added from the plain meaning of their English source text, with drafting
+assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
+speaker, and are listed in `drafts/hi/common.tsv`.
 
 ## DesignCraft: Hungarian release captions (2026-12-10)
 
