@@ -552,3 +552,11 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## VectorCraft: Bengali core workflow (2026-12-11)
+
+68 new rows covering Type, Character, Paragraph, artboards, and export in
+`locales/bn/vectorcraft.tsv`, AI-assisted with OpenAI Codex. The translations
+were written clean-room from the English meaning, using shared Bengali
+terminology. English keys were checked against `vectorcraft@142d6534f27c6f374953b011e91e4c1d4c1f5a44`.
+No native speaker reviewed these rows. Eligible rows are listed as Drafts.
