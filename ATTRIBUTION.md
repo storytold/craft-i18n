@@ -567,3 +567,13 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## Hebrew DeckCraft — 517-source parity batch (2026-12-12)
+
+- Scope: 517 active DeckCraft source keys identified through craft-i18n PR #742 and checked against the current DeckCraft source tree.
+- Source revision: DeckCraft main at 720c81d.
+- Placement: 514 DeckCraft-specific rows in `locales/he/deckcraft.tsv` and `drafts/he/deckcraft.tsv`; three shared rows (`Checkerboard`, `To`, `User`) in `locales/he/common.tsv`. `Checkerboard` and `To` are listed in `drafts/he/common.tsv`; `User` retains its prior native-speaker-reviewed status.
+- Provenance: `To` and `User` were moved unchanged from the existing PhotoCraft and CADCraft Hebrew catalogs, respectively; their existing contributor credits remain in the Hebrew attribution record. The identical app overrides were removed so both apps resolve through the shared catalog without changing their displayed wording.
+- Method: 514 Hebrew translations drafted independently from the English source strings and relevant DeckCraft code context; `Checkerboard` drafted independently from its English meaning. No Polish translation wording was copied.
+- Status: the 514 DeckCraft-specific rows, `Checkerboard`, and the moved PhotoCraft `To` are AI-assisted drafts by ChatGPT (OpenAI); native-speaker review and in-app RTL review remain pending for these entries. The CADCraft `User` translation retains its prior native-speaker review.
+- Scope boundary: translation catalog and draft tracking only; no runtime locale offer, UI code, version pin, or release setting changed.
