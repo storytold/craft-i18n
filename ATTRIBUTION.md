@@ -552,3 +552,11 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## DesignCraft: Hungarian release captions (2026-12-10)
+
+Seventeen rows from @macrobi's [DesignCraft #2268](https://github.com/storytold/designcraft/pull/2268)
+(`f3a908da699b149f9a7914328f29699f48c6738f`) are moved here verbatim with OpenAI Codex assistance.
+This includes a DesignCraft-only override for Open Recent. Six matching rows are reused from
+`locales/hu/common.tsv`; the common catalog is unchanged.
+@macrobi, a native Hungarian speaker, reviewed the wording of all 17 migrated translations.
