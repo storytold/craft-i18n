@@ -552,3 +552,13 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## FilmCraft: Hebrew project transcript search (2026-12-12)
+
+Sixteen rows were added to `locales/he/filmcraft.tsv` from the plain meaning of the
+English lookup keys in [FilmCraft project transcript search](https://github.com/storytold/filmcraft/blob/301848aedade37d73e4670983d2c5a3c2a450417/crates/ui-egui/src/panels/text/search.rs)
+(merged feature [filmcraft#5580](https://github.com/storytold/filmcraft/pull/5580)). ChatGPT
+assisted with drafting these clean-room translations; no other product localization was
+consulted. Native-speaker review is pending, and all sixteen keys are listed in
+`drafts/he/filmcraft.tsv`. The shared `Searching…` key is intentionally excluded
+because it is proposed in [craft-i18n#657](https://github.com/storytold/craft-i18n/pull/657).
