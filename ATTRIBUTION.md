@@ -50,7 +50,7 @@ catalog came from (`<app>@<sha>`). Translations are contributed under the reposi
 | `sq` | PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `pdfcraft@ecdd1e6`, `pdfcraft#5880`, `pdfcraft#5699` |
 | `sr` | WordCraft: no individual credit recorded upstream | `wordcraft@67a0e72` |
 | `sr-latn` | WordCraft: no individual credit recorded upstream; PhotoCraft: PhotoCraft contributors (some rows from PR #582 by neko233-com); GridCraft (gridcraft#795, Quick Analysis): @vangel76 with Claude Code, AI-assisted, not reviewed by a native speaker | `wordcraft@67a0e72`, `photocraft@2772ac1`, `gridcraft#795` |
-| `sv` | WordCraft: Erik Holmbom (@holmbom) with Claude Code; PhotoCraft: PhotoCraft contributors, combined from the catalogs contributed by @kler and @davvarn and reviewed with Claude (Anthropic) as an AI contributor; original translations of PhotoCraft's English labels; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed; CADCraft: Erik Holmbom (@holmbom) with Claude Code (AI-assisted), terminology and the running app reviewed by a native speaker; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; LightCraft (lightcraft#3975, "Golden Ratio"): @P2Hdontusegithub with Claude Code, AI-assisted, written from the plain meaning of the English; not reviewed by a native speaker | `wordcraft@67a0e72`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `cadcraft@c4d9e6a`, `pdfcraft#5699`, `lightcraft#3975` |
+| `sv` | WordCraft: Erik Holmbom (@holmbom) with Claude Code; PhotoCraft: PhotoCraft contributors, combined from the catalogs contributed by @kler and @davvarn and reviewed with Claude (Anthropic) as an AI contributor; original translations of PhotoCraft's English labels; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed; CADCraft: Erik Holmbom (@holmbom) with Claude Code (AI-assisted), terminology and the running app reviewed by a native speaker; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; LightCraft (lightcraft#3975, "Golden Ratio"): @P2Hdontusegithub with Claude Code, AI-assisted, written from the plain meaning of the English; not reviewed by a native speaker; VectorCraft (8,569 rows added or reworded from vectorcraft#8834 at `vectorcraft@767ce5860cd45a7f6866233bf1601f32a9f07f60`, see "VectorCraft: Swedish rows from vectorcraft#8834" below): Patrik Lermon (@kler), a native speaker, AI-assisted, spot-checked and not reviewed row by row, and the VectorCraft contributors | `wordcraft@67a0e72`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `cadcraft@c4d9e6a`, `pdfcraft#5699`, `lightcraft#3975`, `vectorcraft#8834` (`vectorcraft@767ce5860cd45a7f6866233bf1601f32a9f07f60`) |
 | `ta` | PdfCraft (pdfcraft#5735): @newsbaba24x7, clean-room per the PR; AI assistance not stated, not recorded as native-reviewed; PhotoCraft: @newsbaba24x7 and PhotoCraft contributors, original translations of PhotoCraft's English labels written from their plain meaning; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `photocraft@2772ac1`, `pdfcraft#5735`, `pdfcraft#5699` |
 | `te` | PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `pdfcraft@ecdd1e6`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699` |
 | `th` | PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PhotoCraft: PhotoCraft contributors, with opencode (DeepSeek) as an AI contributor; a machine-assisted first draft from PhotoCraft's English labels, reviewed for UI terminology, native-speaker review not stated; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `pdfcraft@ecdd1e6`, `photocraft@2772ac1`, `pdfcraft#5880`, `pdfcraft#5699` |
@@ -543,6 +543,35 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## VectorCraft: Swedish rows from vectorcraft#8834 (2026-12-12)
+
+This changes 8,593 rows of `locales/sv/vectorcraft.tsv`. 8,569 come from `crates/ui-egui/src/i18n/sv.tsv` in
+Patrik Lermon (@kler)'s [vectorcraft#8834](https://github.com/storytold/vectorcraft/pull/8834)
+(`vectorcraft@767ce5860cd45a7f6866233bf1601f32a9f07f60`), converted with the row rules of
+`tools/sync_app.py`, and the last 24 listed here are corrections of older rows:
+
+- 8,421 rows whose context and source text the catalog and `locales/sv/common.tsv` did not have. @kler
+  wrote 2,517 of them in vectorcraft#8834 and 1,543 in his earlier VectorCraft pull requests. The other
+  4,361 were already on VectorCraft's `main`; the VectorCraft contributors wrote them, and their credits
+  are in that file's history.
+- 148 rows take VectorCraft's newer wording: 130 replace the wording the catalog had from the migration at
+  `vectorcraft@73f40e3`, and 18 override a shared row for VectorCraft only. Most are the terms @kler settled
+  on in VectorCraft after that migration, such as `typsnitt` for font, `gradient`, `arbetslayout` for
+  workspace, `resurs` for asset, `färgruta` for swatch and `plugin`. The catalog's `Font` row is removed,
+  since with that term it equals the shared row.
+- 24 rows the catalog already had are corrected by @dotCooCoo, who also corrected 64 of the 8,421 new rows:
+  labels and messages that named a menu, parameter, font style or feature differently from its own row, and
+  wrong or misspelled words such as `Gnistsvår` for `Gnistspår`.
+
+@kler states in vectorcraft#8834 that his rows are AI-assisted drafts from the English source, and that he
+is a native Swedish speaker who spot-checked them without checking every string. For the other rows, AI
+assistance and native-speaker review are not recorded. 8,495 of these 8,593 rows are listed in
+`drafts/sv/vectorcraft.tsv`; the other 98 are strings that other locales hold in their `common.tsv`, and a
+draft list cannot name an override of a shared string. The app's 56 `@msgplural` rows are not carried over,
+since the catalog format has no `@msgplural` context, and neither are two `@msg` rows whose unclosed `{` can
+never match.
+
 ## Hindi shared catalog additions
 
 Nine rows were added to `locales/hi/common.tsv` from the plain meaning of their English source text.
