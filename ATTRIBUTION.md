@@ -552,3 +552,7 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## PhotoCraft: Swedish rows kept up to date
+
+Patrik Lermon (@kler) adds and updates PhotoCraft's `sv` rows as PhotoCraft gains strings, written from the English meaning with craft-sv-translate. Terms follow the existing Swedish rows. AI-drafted with Claude Code from the English source. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
