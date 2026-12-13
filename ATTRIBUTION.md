@@ -594,3 +594,7 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## FilmCraft: fit oversized media (2026-12-13)
+
+ChatGPT independently drafted this Hebrew row from the English source in FilmCraft at `5254e46e13bbaa9ed9853734c0ee7011a66ef38d` (#6064); @nocturney is the submitting contributor. No other product localization was consulted or copied, and no separate human translator or native-speaker or rendered RTL review is recorded. The row is listed in `drafts/he/filmcraft.tsv`.
