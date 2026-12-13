@@ -594,3 +594,7 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## FilmCraft: Hebrew Dolby Vision base-layer names (2026-12-12)
+
+Seven clean-room Hebrew translations authored by ChatGPT for contributor nocturney, from the English names in [craft-media at f1ae750](https://github.com/storytold/craft-libs/blob/f1ae750aa7124907fc6a84412735114f83b2a135/crates/media/src/dolby_vision.rs), used by [FilmCraft #5750](https://github.com/storytold/filmcraft/pull/5750). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; all seven keys are listed in the FilmCraft draft list.
