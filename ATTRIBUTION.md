@@ -594,3 +594,7 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## PdfCraft: Hebrew image optimization label (2026-12-12)
+
+One clean-room Hebrew translation authored by ChatGPT for contributor nocturney, from the English label in [PdfCraft #9739](https://github.com/storytold/pdfcraft/pull/9739) at [optimize_ui.rs:425](https://github.com/storytold/pdfcraft/blob/58129601742e03edacaaff37b8d1579b25750a46/crates/ui-egui/src/workflows/optimize_ui.rs#L425). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; the key is listed in the PdfCraft draft list.
