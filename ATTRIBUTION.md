@@ -601,3 +601,7 @@ speaker and are listed in `drafts/hi/common.tsv`.
 Seventeen more rows were added from the plain meaning of their English source text, with drafting
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
+
+## PdfCraft: Hebrew monochrome printing controls (2026-12-13)
+
+Two clean-room Hebrew translations authored by ChatGPT for contributor nocturney from the official English source of [PdfCraft #8183](https://github.com/storytold/pdfcraft/pull/8183), merged at [59475f8](https://github.com/storytold/pdfcraft/commit/59475f8574a37070cf2987c3bca7922b1f8528c7), in the advanced print settings. No other product localisation was consulted. Both keys are listed as drafts; independent native-speaker review and rendered RTL verification remain pending.
