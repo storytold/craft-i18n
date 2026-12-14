@@ -90,9 +90,12 @@ commit that has their translations.
   <new>` moves every locale's translation to the new text in one go; a changed meaning needs new
   translations instead.
 
-The cutover itself: a final sync against the app's `main`, that craft-i18n PR merges, the app's
-wiring PR merges (deleting `i18n/*.tsv` and pinning a craft-i18n SHA that holds the sync), then the
-sync runs again against the merge's first parent for rows that landed in between.
+At cutover, sync against the app's `main` and merge the resulting craft-i18n PR. Merge the
+app's wiring PR, which deletes `i18n/*.tsv` and pins the craft-i18n revision containing the
+sync. Sync again against the merge's first parent to pick up any intervening rows.
+Register the app in `COMPONENTS` in [the Weblate bridge](../tools/weblate_bridge.py) using
+the catalog filename stem as the key and the app name from its catalog header as the value.
+The bridge exports only registered components.
 
 ## Language data
 
