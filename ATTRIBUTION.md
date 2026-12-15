@@ -624,3 +624,7 @@ Twelve app-specific entries are listed in `drafts/te/vectorcraft.tsv` for
 Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
+
+## PhotoCraft: Italian rows for strings still without one in December 2026
+
+Fabio D'Alessandro (@fabiodalez-dev) wrote 479 new Italian (`it`) rows in `locales/it/photocraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the strings that PhotoCraft's `i18n-report` listed as missing for `it` on 6 December 2026 and that no open pull request here already proposes. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Tavola da disegno, Oggetto avanzato, Campione, Set di dati, Area di lavoro, In base al contenuto); no other product's localisation was consulted or copied.
