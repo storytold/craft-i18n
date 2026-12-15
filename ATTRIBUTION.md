@@ -624,3 +624,10 @@ Twelve app-specific entries are listed in `drafts/te/vectorcraft.tsv` for
 Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
+
+## WordCraft: French Paragraph dialog labels
+
+@marlon353 contributed twelve French rows for the shared Paragraph dialog
+(storytold/craft-i18n#730), drafted with AI assistance from the English labels
+in `craft-libs@823197fc` and the existing French terminology. Native-speaker
+review is not recorded.
