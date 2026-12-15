@@ -624,3 +624,7 @@ Twelve app-specific entries are listed in `drafts/te/vectorcraft.tsv` for
 Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
+
+## LightCraft: Italian rows for strings still without one in mid-December 2026
+
+Fabio D'Alessandro (@fabiodalez-dev) wrote 259 new Italian (`it`) rows in `locales/it/lightcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the messages and formats that LightCraft's translation gaps report listed as missing for `it` on 14 December 2026 and that no open pull request here already proposes. Every row was written from the plain meaning of the English, in the terms LightCraft's Italian catalog already uses (Tracciato, Eliminate di recente, Striscia, Riduzione disturbo, Preset); no other product's localisation was consulted or copied.
