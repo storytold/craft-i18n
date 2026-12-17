@@ -653,3 +653,12 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## PdfCraft: zh-hans interface rows
+
+@CommonerOfWestWall added 2,675 rows to `locales/zh-hans/pdfcraft.tsv` for interface strings PdfCraft
+shows in English: toolbar, panel, dialog, status and error messages. AI-assisted (MiniMax Code),
+written from the plain meaning of the English source and the wording already used in this
+repository's catalogs; not reviewed by a native speaker. The rows were collected while
+completing the Simplified Chinese interface of the Luke PDF Editor downstream build; that build's
+own strings are not included.
