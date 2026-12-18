@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian FilmCraft catalog
+
+OpenAI Codex drafted 3,742 clean-room Persian rows in `locales/fa/filmcraft.tsv`, from the plain meaning of English keys exported from `storytold/filmcraft@2b73242aa68e6e0dfee1e53066547fbc05d78a3a` and existing Persian terminology in this repository. The export combines the app's embedded TSV catalog keys, literal production Rust translation lookups, and the FilmCraft catalog keys already held here for dynamic registry labels. All 4,359 exported context/source keys resolve through 3,742 app rows and 617 shared fallback rows. The app overrides Fill, Screen and Stroke for their compositing meanings. The 3,739 eligible rows are listed in `drafts/fa/filmcraft.tsv`; the three shared-key overrides cannot be listed as app Drafts and likewise await native-speaker review. No other product's localisation, string table or translated UI was consulted or copied. Product names, codecs, format identifiers and literal automation parameters retain their spelling where appropriate. Native-speaker review and live Persian/RTL UI verification remain pending. The catalog data does not itself add Persian to FilmCraft's language registry.
