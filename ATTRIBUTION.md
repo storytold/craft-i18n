@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian VectorCraft catalog coverage additions
+
+OpenAI Codex added 1,347 rows to `locales/fa/vectorcraft.tsv`, using the plain meaning of the English keys already present in the corresponding catalogs across locales in this repository and following existing Persian terminology. This clean-room comparison excludes keys covered by the Persian shared catalog and is not a fresh extraction from the latest app source. No native speaker has reviewed these additions or corrections. The 1,345 eligible additions are listed in `drafts/fa/vectorcraft.tsv` for review. The two remaining additions are `@id` labels (`object.pathfinder.outline` and `pathfinder.outline`); Weblate does not offer them for review and they likewise await native-speaker review.
