@@ -428,6 +428,14 @@ other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec7
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
 
+## DesignCraft: Hungarian release captions (2026-12-10)
+
+Seventeen rows from @macrobi's [DesignCraft #2268](https://github.com/storytold/designcraft/pull/2268)
+(`f3a908da699b149f9a7914328f29699f48c6738f`) are moved here verbatim with OpenAI Codex assistance.
+This includes a DesignCraft-only override for Open Recent. Six matching rows are reused from
+`locales/hu/common.tsv`; the common catalog is unchanged.
+@macrobi, a native Hungarian speaker, reviewed the wording of all 17 migrated translations.
+
 ## VectorCraft Chinese catalogs brought up to date
 
 `locales/zh-hans/vectorcraft.tsv` and `locales/zh-hant/vectorcraft.tsv` were synced with
