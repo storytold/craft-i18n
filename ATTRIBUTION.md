@@ -667,3 +667,13 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## VectorCraft: French EPS layer warning from vectorcraft#12599 (2026-12-18)
+
+One `@msg` row of `locales/fr/vectorcraft.tsv`, the warning shown when an EPS file's layers were not read
+and its page is imported on a layer above its empty layers, comes from `crates/ui-egui/src/i18n/fr.tsv` in
+@yoriswind's [vectorcraft#12599](https://github.com/storytold/vectorcraft/pull/12599)
+(`vectorcraft@11d85b5a7a11fa73ce3999e75b4de35b01a328b0`). The source pull request does not state AI
+assistance, and no native-speaker review of the row is recorded, so `drafts/fr/vectorcraft.tsv` lists it
+as a Draft. The row uses a plain space before the
+colon, as the two neighboring rows of the same warning do here.
