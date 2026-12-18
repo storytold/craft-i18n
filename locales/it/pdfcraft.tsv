@@ -17,6 +17,7 @@
 	 ({n} at {dpi} dpi, the largest size they can be drawn at)	 ({n} a {dpi} dpi, la dimensione massima a cui si possono disegnare)
 	 ({s} not exported: {first})	 ({s} non esportate: {first})
 	 ({s} warnings: {first})	 ({s} avvisi: {first})
+	 on page {label}	 a pagina {label}
 	 on page {p}	 a pagina {p}
 	 · password-protected	 · protetto da password
 	+ Dictionary	+ Dizionario
@@ -29,12 +30,15 @@
 	1 file needs attention	1 file richiede attenzione
 	1 instance	1 occorrenza
 	1 issue	1 problema
+	1 line	1 riga
 	1 mark	1 segno
 	1 page	1 pagina
+	1 page scanned	1 pagina acquisita
 	1 page selected	1 pagina selezionata
 	1 page selected.	1 pagina selezionata.
 	1 page was scanned.	È stata acquisita 1 pagina.
 	180 degrees	180 gradi
+	3D model	Modello 3D
 	4 x 6 in label (101.6 x 152.4 mm)	Etichetta 4×6 - 101,6 × 152,4 mm
 	9 digit, A letter, O letter or digit, X any character	9 cifra, A lettera, O lettera o cifra, X qualsiasi carattere
 	; 1 page already had text	; 1 pagina conteneva già testo
@@ -51,11 +55,19 @@
 	[Custom]	[Personalizzato]
 	`{command}` {when}	`{command}` {when}
 	A 3×3 median filter against scan speckle	Un filtro mediano 3×3 contro le macchie della scansione
+	A bitmap image is drawn at {} ppi	Un'immagine bitmap è disegnata a {} ppi
 	a bookmark cannot be moved inside itself	un segnalibro non può essere spostato dentro se stesso
 	A button	Un pulsante
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Un'applicazione PDF clean-room e open source scritta in Rust. MIT OR Apache-2.0.
+	A colour image is drawn at {} ppi	Un'immagine a colori è disegnata a {} ppi
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Non è stato possibile calcolare un colore di questa pagina, che viene mostrato con un colore sostitutivo.
+	A colour operator's operands don't match its colour space	Gli operandi di un operatore di colore non corrispondono al suo spazio colore
+	A colour space is nested too deeply for the spaces under it to be checked	Uno spazio colore è annidato troppo in profondità per controllare gli spazi al suo interno
+	A colour space is nested too deeply to convert	Uno spazio colore è annidato troppo in profondità per poterlo convertire
+	A colour space's ICC profile can't be used to convert its colour	Il profilo ICC di uno spazio colore non si può usare per convertirne il colore
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	una colonna è troppo stretta: rendi l'area più larga, dai più spazio alla colonna oppure usa meno colonne o meno spaziatura tra le colonne
+	A content stream can't be read, so its colour can't be converted	Un flusso di contenuto non si può leggere, quindi il suo colore non si può convertire
+	A content stream is drawn with different resources in different places, so its colour can't be converted	Un flusso di contenuto è disegnato con risorse diverse in punti diversi, quindi il suo colore non si può convertire
 	A cover on the scanner is open.	Un coperchio dello scanner è aperto.
 	A diagonal CONFIDENTIAL watermark on every page.	Una filigrana diagonale RISERVATO su ogni pagina.
 	a document must keep at least one page	un documento deve conservare almeno una pagina
@@ -65,20 +77,45 @@
 	A folder is asked for when a multiple-file run starts	La cartella viene chiesta all'avvio di un'elaborazione di più file
 	A font isn't embedded	Un carattere non è incorporato
 	A form field has additional actions	Un campo modulo ha azioni aggiuntive
+	A form XObject is a transparency group	Un XObject modulo è un gruppo di trasparenza
+	A form XObject refers to a page of another file (reference XObject)	Un XObject modulo rimanda a una pagina di un altro file (XObject di riferimento)
+	A form XObject with marked content (MCIDs) is drawn {n} times	Un XObject modulo con contenuto contrassegnato (MCID) è disegnato {n} volte
+	A graphics state sets an opacity below 1	Uno stato grafico imposta un'opacità inferiore a 1
+	A graphics state uses a soft mask	Uno stato grafico usa una maschera morbida
+	A graphics state uses the {} blend mode	Uno stato grafico usa il metodo di fusione {}
+	A gray image is drawn at {} ppi	Un'immagine in scala di grigi è disegnata a {} ppi
+	a header cell with no Scope, in a table that doesn't use Headers	una cella di intestazione senza Scope, in una tabella che non usa Headers
+	A JPEG picture in CMYK can't be converted yet	Un'immagine JPEG in CMYK non si può ancora convertire
+	A line has width 0, the thinnest the printer can draw	Una linea ha spessore 0, il più sottile che la stampante può disegnare
+	A line is {} pt wide	Una linea è spessa {} pt
 	A link	Un collegamento
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Un modello locale non è un modello cloud d'avanguardia: può sbagliare, e una risposta lunga richiede il suo tempo sulla CPU. Verifica tutto ciò che è critico e valuta la dimensione del modello rispetto a questa macchina prima di scaricarlo.
 	A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's.	Un logo o un nome a sinistra delle schede, dove lo mostrerebbe una barra del titolo: quello di PdfCraft o quello della tua azienda.
+	A mesh shading's colours change too sharply between its corners to convert to CMYK exactly	I colori di una sfumatura a maglia cambiano troppo bruscamente tra i vertici per convertirli esattamente in CMYK
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	Un numero di pagine ferma l’alimentatore dopo tanti fogli. Annulla interrompe il trasferimento prima; le pagine già ricevute restano nel documento.
 	A password-protected file is only checked to reopen when saved; its bytes are not searched again for the removed text.	Per un file protetto da password, al salvataggio si verifica solo che si riapra; i suoi byte non vengono riesaminati alla ricerca del testo rimosso.
+	A pattern over RGB or device-independent colour can't be converted to CMYK yet	Un motivo su colore RGB o indipendente dal dispositivo non si può ancora convertire in CMYK
 	A picture covers page {pages} (a scan?), so the background won't show there.	Un'immagine copre la pagina {pages} (una scansione?), quindi lì lo sfondo non sarà visibile.
+	A picture with a colour-key mask can't be converted to CMYK yet	Un'immagine con maschera a chiave di colore non si può ancora convertire in CMYK
+	A picture with a decode array or a colour-key mask can't be converted to CMYK yet	Un'immagine con matrice di decodifica o maschera a chiave di colore non si può ancora convertire in CMYK
+	A picture with other than 8 bits per component can't be converted to CMYK yet	Un'immagine con un numero di bit per componente diverso da 8 non si può ancora convertire in CMYK
+	A picture's data can't be read, so it can't be converted to CMYK	I dati di un'immagine non si possono leggere, quindi non si può convertire in CMYK
 	A placed signature is a comment until it is locked: anyone with a PDF editor can move or remove it. Locking makes your Fill & Sign text, marks and signatures part of the page.	Una firma inserita è un commento finché non viene bloccata: chiunque abbia un editor PDF può spostarla o rimuoverla. Il blocco rende testo, segni e firme di Compila e firma parte della pagina.
 	A PNG or SVG file. It is read from this place each time PdfCraft starts.	Un file PNG o SVG. Viene letto da questa posizione a ogni avvio di PdfCraft.
+	A PrinterMark annotation overlaps the TrimBox or ArtBox	Un'annotazione PrinterMark si sovrappone al TrimBox o all'ArtBox
 	A script	Uno script
+	a second {} in its table	un secondo {} nella sua tabella
 	A selected field has no widget on any page, so the fields can't be edited together.	Un campo selezionato non ha widget in nessuna pagina, quindi i campi non possono essere modificati insieme.
 	A setting isn't valid	Un'impostazione non è valida
+	A shading in RGB or device-independent colour can't be converted to CMYK yet	Una sfumatura in colore RGB o indipendente dal dispositivo non si può ancora convertire in CMYK
+	A shading uses {} colour	Una sfumatura usa il colore {}
+	A shading's colour function can't be read or evaluated	La funzione colore di una sfumatura non si può leggere né calcolare
+	A shading's colour function can't be resampled into CMYK exactly	La funzione colore di una sfumatura non si può ricampionare esattamente in CMYK
+	A shading's data can't be read, so it can't be converted to CMYK	I dati di una sfumatura non si possono leggere, quindi non si può convertire in CMYK
 	A signature that is part of a page's content, like a scanned page, is not a field or an annotation, so it can't be removed on its own, and PdfCraft doesn't erase parts of a page to hide it. To take it out, redact that area (Redact), or delete the picture with Edit PDF when the signature is an image of its own.	Una firma che fa parte del contenuto di una pagina, come in una pagina scansionata, non è un campo né un'annotazione, quindi non può essere rimossa da sola, e PdfCraft non cancella parti di una pagina per nasconderla. Per toglierla, oscura quell'area (Oscura) oppure, se la firma è un'immagine a sé, elimina l'immagine con Modifica un PDF.
 	A stream refers to an external file	Un flusso fa riferimento a un file esterno
+	A stream uses JBIG2 compression	Un flusso usa la compressione JBIG2
 	A stream uses LZW compression	Un flusso usa la compressione LZW
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Il riepilogo descrive lo scopo e la struttura della tabella. Aggiungi un attributo Summary a ogni tabella.
 	a table has 1 to {max} columns	una tabella ha da 1 a {max} colonne
@@ -88,6 +125,9 @@
 	A {} annotation has additional actions	Un'annotazione {} ha azioni aggiuntive
 	A {} annotation has no appearance stream	Un'annotazione {} non ha un flusso di aspetto
 	A {} annotation isn't set to print, or is hidden	Un'annotazione {} non è impostata per la stampa oppure è nascosta
+	A {} annotation lies inside the trim	Un'annotazione {} si trova dentro il rifilo
+	A {} annotation lies within the BleedBox	Un'annotazione {} si trova dentro il BleedBox
+	A {} colour space's parameters can't be read	I parametri di uno spazio colore {} non si possono leggere
 	About PdfCraft	Informazioni su PdfCraft
 	About {app}	Informazioni su {app}
 	about {h} h {m} min left	mancano circa {h} h {m} min
@@ -99,6 +139,7 @@
 	Accepted by {printer}	Accettato da {printer}
 	Accessibility Checker	Controllo accessibilità
 	Accessibility Checker Options	Opzioni controllo accessibilità
+	Accessibility Checker rules	Regole del controllo accessibilità
 	Accessibility panel	Pannello accessibilità
 	Accessibility permission flag	Flag di autorizzazione all'accessibilità
 	Accessibility permission flag is set	Il flag di autorizzazione all'accessibilità è impostato
@@ -205,6 +246,8 @@
 	Add to dictionary	Aggiungi al dizionario
 	Add to Trusted Certificates	Aggiungi ai certificati attendibili
 	Add to trusted certificates	Aggiungi ai certificati attendibili
+	Add Tools to Hotbar	Aggiungi strumenti alla barra rapida
+	Add tools to hotbar	Aggiungi strumenti alla barra rapida
 	Add underline	Aggiungi sottolineatura
 	Add watermark	Aggiungi filigrana
 	Add watermark…	Aggiungi filigrana…
@@ -275,11 +318,19 @@
 	an Aruba account needs its domain (the "dominio" Aruba gives with the account): enter it	un account Aruba richiede il suo dominio (quello che Aruba fornisce con l'account): inseriscilo
 	An embedded file has no AFRelationship	Un file incorporato non ha AFRelationship
 	An image asks to be interpolated	Un'immagine richiede l'interpolazione
+	An image has a soft mask	Un'immagine ha una maschera morbida
 	An image has alternates or OPI information	Un'immagine ha alternative o informazioni OPI
+	An image or form has OPI information	Un'immagine o un modulo contiene informazioni OPI
+	An image uses {} colour	Un'immagine usa il colore {}
+	An indexed colour space's table is too short to convert	La tabella di uno spazio colore indicizzato è troppo corta per convertirla
+	An inline image uses {} colour	Un'immagine in linea usa il colore {}
+	An object has additional actions (/AA)	Un oggetto ha azioni aggiuntive (/AA)
 	An open-source PDF workbench — local, private, and scriptable.	Un banco di lavoro PDF open source: locale, riservato e programmabile.
+	An optional content configuration has an AS entry	Una configurazione di contenuto facoltativo ha una voce AS
 	and {n} more	e altri {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Le animazioni lampeggianti possono provocare crisi epilettiche. Controlla che script e contenuti multimediali non producano sfarfallio.
 	Annotation	Annotazione
+	Annotations inside the trim	Annotazioni dentro il rifilo
 	Annotations, form fill-in, and digital signatures	Annotazioni, compilazione moduli e firme digitali
 	Another file dialog is still open. Finish with it first.	Un'altra finestra di selezione file è ancora aperta. Completala prima.
 	Any except extracting pages	Tutte tranne l'estrazione di pagine
@@ -297,6 +348,7 @@
 	Applies to 1 page	Si applica a 1 pagina
 	Applies to {n} pages	Si applica a {n} pagine
 	Apply PDF standards	Applica standard PDF
+	Apply preflight fixups	Applica le correzioni della verifica preliminare
 	Apply redactions	Applica oscuramenti
 	Apply redactions…	Applica oscuramenti…
 	Apply scale	Applica scala
@@ -307,6 +359,7 @@
 calendar date	April	aprile
 	Arbitrary Mask	Maschera arbitraria
 	Archive documents	Archivia documenti
+	Area…	Area…
 	Arrange image	Disponi immagine
 	As declared in the PDF	Come dichiarato nel PDF
 	Ask	Chiedi
@@ -318,6 +371,7 @@ calendar date	April	aprile
 	Ask before a document opens in Full Screen mode	Chiedi prima di aprire un documento in modalità schermo intero
 	Ask in any language	Chiedi in qualsiasi lingua
 	Ask to make PdfCraft the default PDF app	Chiedi se impostare PdfCraft come applicazione predefinita per i PDF
+	Ask to scan more pages	Chiedi se acquisire altre pagine
 	Ask whether to recognize the current page or all pages when editing a scan.	Durante la modifica di una scansione, chiedi se riconoscere la pagina corrente o tutte le pagine.
 	Asking the printer…	Interrogazione della stampante…
 	Asking {server}…	Richiesta a {server}…
@@ -385,10 +439,14 @@ certificate	Basic constraints	Vincoli di base
 	Binarize	Binarizza
 	Binding	Rilegatura
 	Binding:	Rilegatura:
+	Bitmap images	Immagini bitmap
+	Black & White Document	Documento in bianco e nero
 	Black on white	Nero su bianco
 	Blank page	Pagina vuota
+	Bleed	Abbondanza
 	Bleed marks	Segni di abbondanza
 	Blend with page content	Fondi con il contenuto della pagina
+	bold	grassetto
 	Booklet	Opuscolo
 	Booklet subset:	Lati opuscolo:
 	Bookmark options	Opzioni segnalibri
@@ -517,6 +575,7 @@ certificate	Basic constraints	Vincoli di base
 	Checked when applied: 1 region found clear of the removed text. Text that exists only as pixels of an image is not searched.	Verificato durante l'applicazione: 1 zona trovata priva del testo rimosso. Il testo che esiste solo come pixel di un'immagine non viene cercato.
 	Checked when applied: {n} regions found clear of the removed text. Text that exists only as pixels of an image is not searched.	Verificato durante l'applicazione: {n} zone trovate prive del testo rimosso. Il testo che esiste solo come pixel di un'immagine non viene cercato.
 	Checked {objects} objects against the Arlington PDF Model for PDF {version}.	Controllati {objects} oggetti rispetto all'Arlington PDF Model per PDF {version}.
+	Checking for a newer version…	Cerco una versione più recente…
 	Checking form detection…	Verifica del rilevamento moduli…
 	Checking Hungarian OCR installation…	Verifica dell’installazione dell’OCR ungherese…
 	Checking Options ({on} of 32 in all categories)	Opzioni di controllo ({on} di 32 in tutte le categorie)
@@ -524,14 +583,19 @@ certificate	Basic constraints	Vincoli di base
 	Checking the scanner…	Controllo dello scanner…
 	Checking the structure… {n} objects so far	Controllo della struttura… finora {n} oggetti
 	Checkmark	Segno di spunta
+	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Controlla un file per la stampa in CMYK: font, colore, risoluzione delle immagini, linee sottilissime, trasparenza, riquadri di pagina, cifratura, JavaScript, annotazioni, Trapped e versione PDF
+	Checks not run	Controlli non eseguiti
+	Checks passed	Controlli superati
 	Choose a digital ID file	Scegli un file di ID digitale
 	Choose a digital ID.	Scegli un ID digitale.
+	Choose a file…	Scegli un file…
 	Choose a folder for the exported files	Scegli una cartella per i file esportati
 	Choose a folder for the extracted pages	Scegli una cartella per le pagine estratte
 	Choose a folder for the results	Scegli una cartella per i risultati
 	Choose a folder for the searchable files	Scegli una cartella per i file ricercabili
 	Choose a folder for the split files	Scegli una cartella per i file divisi
 	Choose a folder on this computer to pin	Scegli una cartella di questo computer da fissare
+	Choose a folder…	Scegli una cartella…
 	Choose a layout:	Scegli un layout:
 	Choose a logo	Scegli un logo
 	Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved.	Scegli un'immagine PNG o JPEG (fino a 4 MiB). La trasparenza viene mantenuta.
@@ -555,6 +619,7 @@ certificate	Basic constraints	Vincoli di base
 	Choose the module's library file.	Scegli il file di libreria del modulo.
 	Choose the signature to remove:	Scegli la firma da rimuovere:
 	Choose where to save the signed file. The service signs it once you have.	Scegli dove salvare il file firmato. Il servizio lo firma appena l'hai scelto.
+	Clause	Clausola
 	Clean Up	Pulizia
 	Clean-up	Pulizia
 	Clear all	Cancella tutto
@@ -579,6 +644,7 @@ certificate	Basic constraints	Vincoli di base
 	Close all	Chiudi tutto
 	Close comment pop-up	Chiudi il pop-up del commento
 	Close file	Chiudi file
+	Close menu	Chiudi il menu
 	Close Other Tabs	Chiudi le altre schede
 	Close other tabs	Chiudi le altre schede
 	Close panel	Chiudi pannello
@@ -593,6 +659,7 @@ certificate	Basic constraints	Vincoli di base
 	Cloud	Nuvola
 	CloudSigner (mSzafir) is found by itself when it is installed: start it and log in before signing.	CloudSigner (mSzafir) viene trovato da solo se è installato: avvialo ed esegui l'accesso prima di firmare.
 	CMYK	CMYK
+	CMYK colour needs a CMYK printing condition	Il colore CMYK richiede una condizione di stampa CMYK
 	Code sent	Codice inviato
 	Collapse all	Comprimi tutto
 	Collapse all bookmarks	Comprimi tutti i segnalibri
@@ -602,9 +669,13 @@ certificate	Basic constraints	Vincoli di base
 	Collapse {folder}	Comprimi {folder}
 	Color contrast	Contrasto colore
 	Color document	Documento a colori
+	Color Document	Documento a colori
 	Color Images	Immagini a colori
+	Color Photo	Foto a colori
 	Color Spaces	Spazi colore
 	Colour bars	Barre colore
+	Colour images	Immagini a colori
+	Colour the profile doesn't allow	Colore non consentito dal profilo
 	Colours are remapped while rendering; the document itself never changes.	I colori vengono riassociati durante il rendering; il documento in sé non cambia mai.
 	Column select	Selezione colonna
 	Column spacing	Spaziatura tra le colonne
@@ -622,6 +693,7 @@ certificate	Basic constraints	Vincoli di base
 	Coming in milestone {m}. Items marked Ready work today.	In arrivo nel traguardo {m}. Le voci contrassegnate come Pronto funzionano già oggi.
 	Coming soon	Prossimamente
 	Comment and form data	Dati di commenti e moduli
+	Comment and review	Commenta e rivedi
 	Comment list	Elenco commenti
 	Commenting	Commenti
 	Commenting, filling in form fields, and signing existing signature fields	Commenti, compilazione dei campi modulo e firma dei campi firma esistenti
@@ -632,8 +704,10 @@ certificate	Basic constraints	Vincoli di base
 	Comments and markups	Commenti e annotazioni
 	Comments only	Solo commenti
 	Comments panel	Pannello commenti
+	Comments to send	Commenti da inviare
 	Comments, links and fields must be in the tag tree to be announced. Tag the annotations.	Commenti, collegamenti e campi devono trovarsi nell'albero dei tag per essere annunciati. Aggiungi i tag alle annotazioni.
 	Comments: {n}	Commenti: {n}
+	Commercial print (CMYK)	Stampa tipografica (CMYK)
 	Commit selected value immediately	Conferma subito il valore selezionato
 	Common Properties	Proprietà comuni
 	Common scales	Scale comuni
@@ -662,7 +736,11 @@ certificate	Basic constraints	Vincoli di base
 	Console	Console
 	Content copying	Copia del contenuto
 	Content copying for accessibility	Copia del contenuto per l'accessibilità
+	Content not read to the end on pages: {pages}	Contenuto non letto fino in fondo nelle pagine: {pages}
 	Content Streams	Flussi di contenuto
+	Content uses DeviceRGB colour: PDF/X-1a allows only CMYK, gray and spot colour	Il contenuto usa il colore DeviceRGB: PDF/X-1a ammette solo CMYK, grigio e colori spot
+	Content uses {} colour	Il contenuto usa il colore {}
+	Content uses {} colour, which doesn't match the output intent's colour space	Il contenuto usa il colore {}, che non corrisponde allo spazio colore dell'output intent
 	Continue scanning	Continua l’acquisizione
 	Continue scanning fronts	Continua con i fronte
 	Continue scanning reverse sides	Continua con i retro
@@ -674,11 +752,14 @@ certificate	Basic constraints	Vincoli di base
 	Convert to	Converti in
 	Convert to PDF and email…	Converti in PDF e invia per e-mail…
 	Convert to PDF with PdfCraft	Converti in PDF con PdfCraft
+	Converted from an EPUB book.	Convertito da un libro EPUB.
 	Converted from an EPUB book. Details lists how it was laid out and what was left out.	Convertito da un libro EPUB. I dettagli indicano come è stato impaginato e cosa è stato omesso.
 	Converted to {level} ({n} changes)	Convertito in {level} ({n} modifiche)
 	Converted {c} colours and {i} pictures on {p} pages	Convertiti {c} colori e {i} immagini in {p} pagine
 	Converted {name}. Approximated: {notes}	{name} convertito. Approssimato: {notes}
+	Converting colour to CMYK needs the printing condition's ICC profile: choose a profile file	Per convertire il colore in CMYK serve il profilo ICC della condizione di stampa: scegli un file di profilo
 	Converting {name}…	Conversione di {name}…
+	Copied to clipboard	Copiato negli appunti
 	Copied {what}	Copiato: {what}
 	Copies, two-sided printing and colour are chosen in the browser's print dialog.	Copie, stampa fronte/retro e colore si scelgono nella finestra di stampa del browser.
 	Copies, two-sided printing, colour and the printer are chosen in the system print dialog, which opens when you print.	Copie, stampa fronte/retro, colore e stampante si scelgono nella finestra di stampa del sistema, che si apre quando stampi.
@@ -695,6 +776,7 @@ certificate	Basic constraints	Vincoli di base
 	Copy selected text	Copia testo selezionato
 	Copy text	Copia testo
 	Copy the pages with a match as a list such as 1-3, 7	Copia le pagine con una corrispondenza come elenco, ad esempio 1-3, 7
+	Copy to clipboard	Copia negli appunti
 	Copyright info URL	URL informazioni sul copyright
 	Copyright notice	Nota sul copyright
 	Copyright status	Stato del copyright
@@ -710,6 +792,7 @@ certificate	Basic constraints	Vincoli di base
 	Couldn't add {name}: {e}	Impossibile aggiungere {name}: {e}
 	Couldn't attach the file	Impossibile allegare il file
 	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't check for updates: {e}	Non sono riuscito a cercare gli aggiornamenti: {e}
 	Couldn't combine files: {e}	Impossibile combinare i file: {e}
 	Couldn't copy the image: {e}	Impossibile copiare l'immagine: {e}
 	Couldn't create a PDF: {e}	Impossibile creare un PDF: {e}
@@ -743,6 +826,7 @@ certificate	Basic constraints	Vincoli di base
 	Couldn't send the form: {error}	Impossibile inviare il modulo: {error}
 	Couldn't show the file picker. Please try again.	Impossibile mostrare la finestra di selezione file. Riprova.
 	Couldn't split: {e}	Impossibile dividere: {e}
+	Couldn't start scanning	Non riesco ad avviare la scansione
 	Couldn't summarize comments: {e}	Impossibile riepilogare i commenti: {e}
 	Couldn't take the snapshot: {e}	Impossibile acquisire l'istantanea: {e}
 	Couldn't unlock {name}: {e}	Impossibile sbloccare {name}: {e}
@@ -763,6 +847,7 @@ certificate	Basic constraints	Vincoli di base
 	Create accessibility report	Crea rapporto di accessibilità
 	Create Custom Stamp	Crea timbro personalizzato
 	Create custom stamp…	Crea timbro personalizzato…
+	Create folder	Crea cartella
 	Create from	Crea da
 	Create Link	Crea collegamento
 	Create link	Crea collegamento
@@ -777,6 +862,8 @@ certificate	Basic constraints	Vincoli di base
 	Create PDF from images	Crea PDF da immagini
 	Create PDF from images…	Crea PDF da immagini…
 	Create PDF from multiple files…	Crea PDF da più file…
+	Create PDF from Scanner	Crea PDF da scanner
+	Create PDF from scanner…	Crea PDF da scanner…
 	Create separate PDFs…	Crea PDF separati…
 	Create {what}	Crea {what}
 	Created 1 link	Creato 1 collegamento
@@ -794,6 +881,7 @@ certificate	Basic constraints	Vincoli di base
 	CRL Signing	Firma CRL
 	Crop (% trimmed from each side)	Ritaglia (% rimossa da ogni lato)
 	Crop Image	Ritaglia immagine
+	Crop image	Ritaglia immagine
 	Crop page	Ritaglia pagina
 	Crop pages	Ritaglia pagine
 	Crop scanner borders to the paper edge	Ritaglia i bordi della scansione fino al foglio
@@ -807,6 +895,7 @@ key	Ctrl	Ctrl
 	Custom font	Carattere personalizzato
 	Custom page…	Pagina personalizzata…
 	Custom role	Ruolo personalizzato
+	Custom scale	Scala personalizzata
 	Custom scale:	Scala personalizzata:
 	Custom selection	Selezione personalizzata
 	Custom size	Formato personalizzato
@@ -832,6 +921,7 @@ key	Ctrl	Ctrl
 	Data Encipherment	Cifratura dei dati
 	Date field	Campo data
 	Date: 	Data: 
+	Date: {date}	Data: {date}
 	Deactivate Read Out Loud	Disattiva lettura a voce alta
 	December	dicembre
 calendar date	December	dicembre
@@ -858,7 +948,10 @@ key	Delete	Canc
 	Delete document JavaScript	Elimina JavaScript del documento
 	Delete field	Elimina campo
 	Delete file	Elimina file
+	Delete graphic	Elimina grafica
 	Delete image	Elimina immagine
+	Delete line	Elimina riga
+	Delete lines	Elimina righe
 	Delete link	Elimina collegamento
 	Delete object	Elimina oggetto
 	Delete objects	Elimina oggetti
@@ -891,6 +984,7 @@ key	Delete	Canc
 	Detected {n} form fields	Rilevati {n} campi modulo
 	Device colour is used, but there is no PDF/A output intent	Viene usato un colore dipendente dal dispositivo, ma manca un output intent PDF/A
 	Device library (PKCS #11)	Libreria del dispositivo (PKCS #11)
+	Device-independent colour is used, so the output intent needs an embedded profile	Viene usato un colore indipendente dal dispositivo, quindi l'output intent richiede un profilo incorporato
 	DeviceCMYK is used, but the PDF/A output intent isn't a CMYK profile	Viene usato DeviceCMYK, ma l'output intent PDF/A non è un profilo CMYK
 	DeviceCMYK is used: it needs a CMYK output intent (not added automatically)	Viene usato DeviceCMYK: richiede un output intent CMYK (non aggiunto automaticamente)
 	DeviceRGB is used, but the PDF/A output intent isn't an RGB profile	Viene usato DeviceRGB, ma l'output intent PDF/A non è un profilo RGB
@@ -924,6 +1018,7 @@ key	Delete	Canc
 	Dismiss	Ignora
 	Display	Schermo
 	Display theme	Tema di visualizzazione
+	DisplayDocTitle isn't true: the window shows the file name	DisplayDocTitle non è vero: la finestra mostra il nome del file
 	Distinguished name	Nome distinto
 	Distribute evenly	Distribuisci uniformemente
 	Distribute fields	Distribuisci campi
@@ -932,10 +1027,14 @@ key	Delete	Canc
 	Distribute vertically	Distribuisci verticalmente
 	DN: 	DN: 
 	Do not ask again	Non chiedere più
+	Dock navigation rail on Left	Barra di navigazione a sinistra
+	Dock navigation rail on Right	Barra di navigazione a destra
 	Document actions	Azioni documento
 	Document and markups	Documento e annotazioni
 	Document and stamps	Documento e timbri
 	Document assembly	Assemblaggio documento
+	Document feeder	Alimentatore di fogli
+	Document feeder (both sides)	Alimentatore di fogli (fronte e retro)
 	Document has appropriate color contrast	Il documento ha un contrasto colore adeguato
 	Document is not image-only PDF	Il documento non è un PDF di sole immagini
 	Document is tagged PDF	Il documento è un PDF con tag
@@ -945,6 +1044,7 @@ key	Delete	Canc
 	Document Overhead	Overhead del documento
 	Document Properties	Proprietà documento
 	Document properties ({key})	Proprietà documento ({key})
+	Document properties (⌘D)	Proprietà del documento (⌘D)
 	Document properties…	Proprietà documento…
 	Document sanitized. Save to finish: saving rewrites the whole file.	Documento ripulito. Salva per completare: il salvataggio riscrive l'intero file.
 	Document scrollbar width	Larghezza della barra di scorrimento del documento
@@ -979,8 +1079,10 @@ key	Delete	Canc
 	Drag a field to move it, or select it and press {up} or {down}.	Trascina un campo per spostarlo, oppure selezionalo e premi {up} o {down}.
 	Drag a point to reshape the line. Delete removes it.	Trascina un punto per modificare la forma della linea. Canc la elimina.
 	Drag a rectangle around the area to copy	Trascina un rettangolo intorno all'area da copiare
+	Drag a rectangle around the area to print	Trascina un rettangolo attorno alla zona da stampare
 	Drag a rectangle on a page to crop it; double-click a page for Set Page Boxes	Trascina un rettangolo su una pagina per ritagliarla; fai doppio clic su una pagina per Imposta riquadri pagina
 	Drag a rectangle to create a link; double-click a link to edit it	Trascina un rettangolo per creare un collegamento; fai doppio clic su un collegamento per modificarlo
+	Drag hotbar	Sposta la barra rapida
 	Drag on the preview to choose a region. An empty selection scans the whole area.	Trascina sull’anteprima per scegliere un’area. Una selezione vuota acquisisce tutto.
 	Drag the corners onto the document's edges, then choose Enhance page.	Trascina gli angoli sui bordi del documento, poi scegli Migliora la pagina.
 	Drag the selection to move it. Esc clears the selection.	Trascina la selezione per spostarla. Esc annulla la selezione.
@@ -1021,6 +1123,7 @@ key	Delete	Canc
 	Dynamic XFA form laid out from its template: {pages}, {fields}.	Modulo XFA dinamico impaginato dal suo modello: {pages}, {fields}.
 	Dynamic zoom	Zoom dinamico
 	E-Sign	Firma elettronica
+	e.g. 192.168.1.20	ad esempio 192.168.1.20
 	e.g. bigger headings, numbered pages	es. titoli più grandi, pagine numerate
 	e.g. en-US	es. it-IT
 	e.g. My stamps	es. I miei timbri
@@ -1055,6 +1158,7 @@ comment menu	Edit	Modifica
 	Email Address	Indirizzo email
 	Email Addresses	Indirizzi email
 	Email draft saved to {path}	Bozza e-mail salvata in {path}
+	Embedded file "{}": its file specification lacks F or UF	File incorporato «{}»: nella sua specifica di file mancano F o UF
 	Embedded Files	File incorporati
 	Embedded files must be PDF/A files themselves (use PDF/A-3 for others)	I file incorporati devono essere a loro volta file PDF/A (usa PDF/A-3 per gli altri)
 	Enable Acrobat JavaScript	Abilita JavaScript di Acrobat
@@ -1089,6 +1193,7 @@ key	End	Fine
 	Enter the password that opens it	Inserisci la password di apertura
 	Enter the permissions password to allow combining	Inserisci la password delle autorizzazioni per consentire la combinazione
 	Entire page	Pagina intera
+	Entire PDF document to send: {bytes} bytes	Intero documento PDF da inviare: {bytes} byte
 	EPUB book (.epub)	Libro EPUB (.epub)
 	Erase drawings	Cancella disegni
 	Errors	Errori
@@ -1100,6 +1205,7 @@ key	Esc	Esc
 	Even Pages Only	Solo pagine pari
 	Every field calculates after the fields it reads.	Ogni campo viene calcolato dopo i campi che legge.
 	Every field outside a loop calculates after the fields it reads.	Ogni campo fuori da un ciclo viene calcolato dopo i campi che legge.
+	Every line set in the style chosen for a level becomes a bookmark of that level, under a new first bookmark.	Ogni riga scritta con lo stile scelto per un livello diventa un segnalibro di quel livello, sotto un nuovo segnalibro iniziale.
 	Every PDF in the folder	Tutti i PDF nella cartella
 	Every PDF in the folder and the folders inside it	Tutti i PDF nella cartella e nelle sue sottocartelle
 	Every PDF, image and text file in the folder	Tutti i PDF, le immagini e i file di testo nella cartella
@@ -1163,6 +1269,7 @@ key	Esc	Esc
 	Exported {name}	{name} esportato
 	Exported {n} images	Esportate {n} immagini
 	Exporting… {d} of {t}	Esportazione… {d} di {t}
+	Extend the docked toolbar along the entire side. Choose a side above to enable.	Allunga la barra degli strumenti agganciata lungo tutto il lato. Per attivarla, scegli prima un lato qui sopra.
 	Extended Graphics States	Stati grafici estesi
 	Extract pages	Estrai pagine
 	Extract pages as separate files	Estrai le pagine come file separati
@@ -1180,6 +1287,8 @@ scroll speed	Fast	Veloce
 calendar date	February	febbraio
 	Feeder	Alimentatore
 	Field "{}" on page {p} has no description (tooltip)	Il campo "{}" a pagina {p} non ha una descrizione comando
+	Field "{}" on page {p} has no description (TU), and its tag no alternate text	Il campo «{}» a pagina {p} non ha una descrizione (TU) e il suo tag non ha testo alternativo
+	Field "{}" on page {p}: its description has no language (Lang)	Campo «{}» a pagina {p}: la sua descrizione non ha una lingua (Lang)
 	Field descriptions	Descrizioni dei campi
 	Field is used for file selection	Campo usato per la selezione di file
 	Field list	Elenco campi
@@ -1197,6 +1306,7 @@ calendar date	February	febbraio
 	Figures alternate text	Testo alternativo delle figure
 	Figures require alternate text	Le figure richiedono un testo alternativo
 	File (.p12, .pfx)	File (.p12, .pfx)
+	File attachment annotation on page {p}: its file specification lacks F or UF	Annotazione con file allegato a pagina {p}: nella sua specifica di file mancano F o UF
 	File attachments	File allegati
 	File name	Nome file
 	File size	Dimensione file
@@ -1276,6 +1386,9 @@ calendar date	February	febbraio
 	Fixed what could be fixed; 1 problem remains	Problemi risolvibili corretti; rimane 1 problema
 	Fixed what could be fixed; {n} problems remain	Problemi risolvibili corretti; rimangono {n} problemi
 	Fixed {n} hairlines on {p} pages	Corrette {n} linee sottili in {p} pagine
+	Fixup: {fixup}	Correzione: {fixup}
+	Flags	Indicatori
+	Flatbed	Piano di scansione
 	Flatpak manages this installation. Check for updates in your system software manager or with flatpak update.	Flatpak gestisce questa installazione. Cerca aggiornamenti nel gestore software di sistema o con flatpak update.
 	Flatten	Appiattisci
 	Flatten comments	Appiattisci commenti
@@ -1288,19 +1401,56 @@ calendar date	February	febbraio
 	Flip on long edge	Rilegatura sul lato lungo
 	Flip on short edge	Rilegatura sul lato corto
 	Flip vertical	Capovolgi verticalmente
+	Float	Libera
+	Float (drag anywhere)	Libera (trascina dove vuoi)
 	Float panel	Rendi pannello flottante
 	Folder	Folder
 	Folders	Cartelle
 	Font (unnamed) on page {p} doesn't map its characters to Unicode	Il carattere (senza nome) a pagina {p} non associa i propri glifi a Unicode
+	Font (unnamed) on page {p} isn't embedded	Un font senza nome a pagina {p} non è incorporato
 	Font colour:	Colore carattere:
 	Font file	File di carattere
 	Font size	Dimensione carattere
 	Font size 0 uses automatic sizing.	La dimensione del carattere 0 usa il ridimensionamento automatico.
 	Font Size:	Dimensione carattere:
 	Font size:	Dimensione carattere:
+	Font type	Tipo di font
 	Font {} on page {p} doesn't map its characters to Unicode	Il carattere {} a pagina {p} non associa i propri glifi a Unicode
+	Font {} on page {p} draws a glyph its font program lacks (code {code})	Il font {} a pagina {p} disegna un glifo che il suo programma di font non contiene (codice {code})
+	Font {} on page {p} draws the .notdef glyph (code {code})	Il font {} a pagina {p} disegna il glifo .notdef (codice {code})
+	Font {} on page {p} has Differences, but its program has no Unicode (3,1) cmap	Il font {} a pagina {p} ha Differences, ma il suo programma non ha una cmap Unicode (3,1)
+	Font {} on page {p} has no CIDToGIDMap	Il font {} a pagina {p} non ha CIDToGIDMap
+	Font {} on page {p} has no CMap (Encoding)	Il font {} a pagina {p} non ha una CMap (Encoding)
+	Font {} on page {p} has no ToUnicode map, and no exception lets it go without one	Il font {} a pagina {p} non ha una mappa ToUnicode e nessuna eccezione gli permette di farne a meno
+	Font {} on page {p} is a non-symbolic TrueType font with no Encoding	Il font {} a pagina {p} è un font TrueType non simbolico senza Encoding
+	Font {} on page {p} is a symbolic TrueType font with an Encoding entry	Il font {} a pagina {p} è un font TrueType simbolico con una voce Encoding
+	Font {} on page {p} isn't embedded	Il font {} a pagina {p} non è incorporato
+	Font {} on page {p}: code {code} in a formula can't be mapped to Unicode	Font {} a pagina {p}: il codice {code} in una formula non si può associare a Unicode
+	Font {} on page {p}: code {code} is {w} wide in the font dictionary but {fw} in the font program	Font {} a pagina {p}: il codice {code} è largo {w} nel dizionario del font ma {fw} nel programma del font
+	Font {} on page {p}: its CharSet leaves out glyph {glyph}, which the font program has	Font {} a pagina {p}: il suo CharSet esclude il glifo {glyph}, che il programma del font contiene
+	Font {} on page {p}: its CharSet lists glyph {glyph}, which the font program lacks	Font {} a pagina {p}: il suo CharSet elenca il glifo {glyph}, che il programma del font non contiene
+	Font {} on page {p}: its CIDFont's Supplement is higher than its CMap's	Font {} a pagina {p}: il Supplement del suo CIDFont è più alto di quello della sua CMap
+	Font {} on page {p}: its CIDSet leaves out CID {cid}, which the font program has	Font {} a pagina {p}: il suo CIDSet esclude il CID {cid}, che il programma del font contiene
+	Font {} on page {p}: its CIDSet lists CID {cid}, which the font program lacks	Font {} a pagina {p}: il suo CIDSet elenca il CID {cid}, che il programma del font non contiene
+	Font {} on page {p}: its CIDToGIDMap is neither a stream nor Identity	Font {} a pagina {p}: il suo CIDToGIDMap non è né un flusso né Identity
+	Font {} on page {p}: its CMap and CIDFont name different orderings (CIDSystemInfo Ordering)	Font {} a pagina {p}: la sua CMap e il suo CIDFont indicano ordinamenti diversi (CIDSystemInfo Ordering)
+	Font {} on page {p}: its CMap and CIDFont name different registries (CIDSystemInfo Registry)	Font {} a pagina {p}: la sua CMap e il suo CIDFont indicano registri diversi (CIDSystemInfo Registry)
+	Font {} on page {p}: its CMap uses an embedded CMap, not a predefined one	Font {} a pagina {p}: la sua CMap usa una CMap incorporata, non una predefinita
+	Font {} on page {p}: its CMap uses CMap {cmap}, which isn't predefined	Font {} a pagina {p}: la sua CMap usa la CMap {cmap}, che non è predefinita
+	Font {} on page {p}: its CMap {cmap} is neither predefined nor embedded	Font {} a pagina {p}: la sua CMap {cmap} non è né predefinita né incorporata
+	Font {} on page {p}: its CMap's WMode differs from the one in the CMap stream	Font {} a pagina {p}: il WMode della sua CMap è diverso da quello nel flusso della CMap
+	Font {} on page {p}: its Differences name glyph {glyph}, which isn't in the Adobe Glyph List	Font {} a pagina {p}: le sue Differences nominano il glifo {glyph}, che non è nella Adobe Glyph List
+	Font {} on page {p}: its Encoding dictionary has no BaseEncoding	Font {} a pagina {p}: il suo dizionario Encoding non ha BaseEncoding
+	Font {} on page {p}: its encoding {enc} is neither MacRomanEncoding nor WinAnsiEncoding	Font {} a pagina {p}: la sua codifica {enc} non è né MacRomanEncoding né WinAnsiEncoding
+	Font {} on page {p}: its ToUnicode map maps code {code} to U+0000	Font {} a pagina {p}: la sua mappa ToUnicode associa il codice {code} a U+0000
+	Font {} on page {p}: its ToUnicode map maps code {code} to {u}	Font {} a pagina {p}: la sua mappa ToUnicode associa il codice {code} a {u}
+	Font {} on page {p}: its TrueType program has no cmap	Font {} a pagina {p}: il suo programma TrueType non ha una cmap
+	Font {} on page {p}: its TrueType program has no Unicode (3,1) or Mac Roman (1,0) cmap	Font {} a pagina {p}: il suo programma TrueType non ha una cmap Unicode (3,1) né Mac Roman (1,0)
+	Font {} on page {p}: its TrueType program has several cmaps but no Symbol (3,0) one	Font {} a pagina {p}: il suo programma TrueType ha diverse cmap ma nessuna Symbol (3,0)
+	Font {} on page {p}: no Unicode or Mac Roman cmap of its program finds glyph {glyph} (code {code})	Font {} a pagina {p}: nessuna cmap Unicode o Mac Roman del suo programma trova il glifo {glyph} (codice {code})
 	Font: Helvetica	Carattere: Helvetica
 	Fonts must map their characters to Unicode so text can be read and copied. Fix the fonts or recreate the PDF.	I caratteri devono associare i propri glifi a Unicode perché il testo possa essere letto e copiato. Correggi i caratteri o ricrea il PDF.
+	Fonts not embedded	Font non incorporati
 	for images above	per immagini oltre
 	For page sizes and margins.	Per formati pagina e margini.
 	Force OCR (override skip options)	Forza OCR (ignora le opzioni di esclusione)
@@ -1318,6 +1468,8 @@ calendar date	February	febbraio
 	Form sent to {url} (HTTP {status}).	Modulo inviato a {url} (HTTP {status}).
 	Form submission is not available in the browser.	L’invio dei moduli non è disponibile nel browser.
 	Form values to send: {count}	Valori del modulo da inviare: {count}
+	Format line	Formatta riga
+	Format lines	Formatta righe
 	Format Studio	Studio di formattazione
 	Format Studio…	Studio di formattazione…
 	Format text	Formatta testo
@@ -1328,6 +1480,7 @@ calendar date	February	febbraio
 	Found {n} untagged content problems.	Trovati {n} problemi di contenuto senza tag.
 calendar weekday	Fr	Ve
 	Fraktur and Kurrent use an optional 13 MB add-on. After download, recognition works offline.	Fraktur e Kurrent utilizzano un componente aggiuntivo facoltativo di 13 MB. Dopo il download, il riconoscimento funziona offline.
+	Freehand-Highlight	Evidenziatore a mano libera
 	From a PDF page or an image	Da una pagina PDF o da un'immagine
 	From colour	Da colore
 	From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize.	Dal Finder: seleziona i file, poi clic destro > Azioni rapide > “Combine files in PdfCraft”. Non c'è? Attivala una volta in Azioni rapide > Personalizza.
@@ -1342,7 +1495,9 @@ calendar weekday	Fr	Ve
 	Full area	Area intera
 	Full screen mode	Modalità schermo intero
 	Full screen mode ({key}); Esc leaves it	Modalità schermo intero ({key}); Esc
+	Full-side strip	Striscia su tutto il lato
 	Future placements use this size. Existing signatures are unchanged.	Per i posizionamenti futuri verrà usata questa dimensione. Le firme esistenti non cambiano.
+	General & Interface	Generale e interfaccia
 	Generate styled PDF	Genera il PDF formattato
 	Geospatial location	Posizione geospaziale
 	Get help, share feedback and follow development on Discord.	Chiedi aiuto, condividi commenti e segui lo sviluppo su Discord.
@@ -1353,12 +1508,15 @@ calendar weekday	Fr	Ve
 	Go to the page	Vai alla pagina
 	Go to this result	Vai a questo risultato
 	Grab bag	Alla rinfusa
+	Gray images	Immagini in scala di grigi
+	Grayscale Document	Documento in scala di grigi
 	Grayscale Images	Immagini in scala di grigi
 	Green on black	Verde su nero
 	Greyscale	Scala di grigi
 	Grid view	Vista griglia
 	Group select	Selezione di gruppo
 	H / Space (hold)	H / Spazio (tieni premuto)
+	Hairlines	Linee sottilissime
 	Hand (H)	Mano (H)
 	Hand tool	Strumento mano
 	Handwriting requires upright horizontal lines in one text column. Columns, tables and marginal notes are not supported.	La scrittura a mano richiede righe orizzontali orientate correttamente in una sola colonna. Non sono supportate più colonne, tabelle e note a margine.
@@ -1371,6 +1529,7 @@ calendar weekday	Fr	Ve
 	Hebrew (ISO 8859-8)	Ebraico (ISO 8859-8)
 	Hebrew (Windows-1255)	Ebraico (Windows-1255)
 	Held by the printer	Trattenuto dalla stampante
+	Help…	Aiuto…
 	Heritage	Heritage
 	Hidden layers	Livelli nascosti
 	Hidden tools stay available from the menus, the mode tabs and keyboard shortcuts.	Gli strumenti nascosti restano disponibili dai menu, dalle schede delle modalità e dalle scorciatoie da tastiera.
@@ -1393,6 +1552,7 @@ calendar weekday	Fr	Ve
 	HIGH (>= 90%)	ALTA (>= 90%)
 	Higher image quality trades off against smaller file size. A copy is saved only if it is smaller.	Una qualità delle immagini superiore comporta file più grandi. Una copia viene salvata solo se è più piccola.
 	Higher quality, usually larger files. JPEG photos above 450 ppi are reduced to 300 ppi, quality 85. Lossless graphics and masked images keep their pixels.	Qualità superiore, file solitamente più grandi. Le foto JPEG oltre 450 ppi vengono ridotte a 300 ppi, qualità 85. La grafica senza perdita e le immagini con maschera mantengono i propri pixel.
+	Highest version	Versione massima
 	Highlight	Evidenzia
 	Highlight content	Evidenzia contenuto
 	Highlight coverage above	Evidenzia la copertura oltre
@@ -1407,6 +1567,9 @@ calendar weekday	Fr	Ve
 key	Home	Home
 	Home / End	Home / Fine
 	Horizontal reversed	Orizzontale invertito
+	Hotbar settings	Impostazioni della barra rapida
+	Hotbar settings / add tools	Impostazioni della barra rapida e aggiunta strumenti
+	Hotbar tools	Strumenti della barra rapida
 	How Edit text reads old fonts that don't say which letters they draw. Auto-detect recognises Hebrew fonts laid out for ISO 8859-8 or Windows-1255.	Come Modifica testo legge i vecchi font che non indicano quali lettere disegnano. Il rilevamento automatico riconosce i font ebraici organizzati secondo ISO 8859-8 o Windows-1255.
 	HTML web page	Pagina web HTML
 	Hungarian OCR requires the desktop app with Tesseract 5 and the hun language model. Restart PdfCraft after installation.	L’OCR ungherese richiede l’app desktop con Tesseract 5 e il modello linguistico hun. Riavvia PdfCraft dopo l’installazione.
@@ -1419,6 +1582,7 @@ key	Home	Home
 	Image (PNG)	Immagine (PNG)
 	Image field	Campo immagine
 	Image pasted	Immagine incollata
+	Image resolution	Risoluzione delle immagini
 	Image-only PDF	PDF di sole immagini
 	Images and text	Immagini e testo
 	Images and text (converted to PDF)	Immagini e testo (convertiti in PDF)
@@ -1491,6 +1655,7 @@ certificate	Intended usage	Uso previsto
 	Invert	Inversione
 	Invert colors	Inverti colori
 	Invert everything	Inverti tutto
+	Invert middle-button drag	Inverti il trascinamento con il tasto centrale
 	Invert tones	Inverti i toni
 	Inverted page background	Sfondo della pagina invertita
 	Inverted text	Testo invertito
@@ -1509,15 +1674,20 @@ certificate	Issuer	Autorità emittente
 	It is certified: filling in forms and signing are allowed; other changes invalidate the certification.	È certificato: la compilazione dei moduli e la firma sono consentite; altre modifiche invalidano la certificazione.
 	It is certified: filling in forms, signing and commenting are allowed; other changes invalidate the certification.	È certificato: la compilazione dei moduli, la firma e i commenti sono consentiti; altre modifiche invalidano la certificazione.
 	it was still in the document afterwards, so the change was undone	era ancora nel documento dopo la rimozione, quindi la modifica è stata annullata
+	italic	corsivo
 	Item List	Elenco voci
 	Item:	Voce:
 	Items marked Ready work today.	Le voci contrassegnate come Pronto funzionano già oggi.
 	its alternate text is inside another element's and will never be read	il suo testo alternativo si trova dentro quello di un altro elemento e non verrà mai letto
+	its alternate text, actual text or expansion has no language (Lang)	il suo testo alternativo, testo effettivo o espansione non ha una lingua (Lang)
+	its ID is another Note's too	il suo ID è anche quello di un'altra Note
+	its language (Lang) isn't a language tag	la sua lingua (Lang) non è un codice di lingua
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Il suo script legge anche campi i cui nomi costruisce durante l'esecuzione, quindi queste letture non possono essere verificate.
 	Its security settings don't allow copying pages	Le sue impostazioni di sicurezza non consentono di copiare le pagine
 	January	gennaio
 calendar date	January	gennaio
 	JavaScript	JavaScript
+	JavaScript and actions	JavaScript e azioni
 	JavaScript Console	Console JavaScript
 	JavaScript console…	Console JavaScript…
 	JavaScript is turned off (Preferences ▸ JavaScript).	JavaScript è disattivato (Preferenze > JavaScript).
@@ -1526,6 +1696,7 @@ calendar date	January	gennaio
 	JavaScript, e.g. getField("total").value	JavaScript, es. getField("total").value
 	JBIG2 (lossless)	JBIG2 (senza perdita)
 	Join the ArtCraft community	Unisciti alla community di ArtCraft
+	JPEG 2000 pictures need PDF 1.5, newer than {} allows	Le immagini JPEG 2000 richiedono PDF 1.5, più recente di quanto consente {}
 	July	luglio
 calendar date	July	luglio
 	June	giugno
@@ -1567,11 +1738,15 @@ certificate	Key usage	Utilizzo chiave
 	Later in tab order	Dopo nell'ordine di tabulazione
 	Latin (accented)	Latino (con accenti)
 	Layer options	Opzioni livelli
+	Layers (optional content) need PDF 1.5, newer than {} allows	I livelli (contenuto facoltativo) richiedono PDF 1.5, più recente di quanto consente {}
 	Layers panel	Pannello livelli
 	Layers Panel and Page	Pannello livelli e pagina
+	Layout & Sizing	Disposizione e dimensioni
 	Layout and Magnification	Layout e ingrandimento
 	Lbl and LBody	Lbl e LBody
 	Lbl and LBody must be children of LI	Lbl e LBody devono essere figli di LI
+	Least bleed	Abbondanza minima
+	Least resolution	Risoluzione minima
 	Leave out files that can't be read?	Escludere i file che non si possono leggere?
 	Left Edge	Bordo sinistro
 	Left Footer Text	Testo piè di pagina a sinistra
@@ -1581,6 +1756,7 @@ certificate	Key usage	Utilizzo chiave
 	Legacy text encoding	Codifica del testo legacy
 	Less	Less
 	less than a minute left	manca meno di un minuto
+	Level {n}	Livello {n}
 	LI must be a child of L	LI deve essere figlio di L
 	Light blue	Azzurro
 	Light ink	Inchiostro chiaro
@@ -1596,8 +1772,10 @@ certificate	Key usage	Utilizzo chiave
 	Line Thickness:	Spessore linea:
 	Line weight	Spessore linea
 	Line weights	Spessori linea
+	Line width	Spessore della linea
 	Lines drawn inside Type 3 glyphs and tiling patterns; off by default.	Linee tracciate dentro glifi Type 3 e motivi a mosaico; disattivato per impostazione predefinita.
 	Link Action	Azione collegamento
+	Link annotation on page {p} has no description (Contents)	L'annotazione di collegamento a pagina {p} non ha una descrizione (Contents)
 	Link Appearance	Aspetto collegamento
 	Link Properties	Proprietà collegamento
 	Link Type:	Tipo di collegamento:
@@ -1621,6 +1799,7 @@ certificate	Key usage	Utilizzo chiave
 	Load sheets in the feeder, then choose Try again.	Carica i fogli nell’alimentatore, poi scegli “Riprova”.
 	Load to edit	Load to edit
 	Loading {name}…	Loading {name}…
+	Loading…	Caricamento…
 	Local and private	Locale e privato
 	Local cross-PDF links require the desktop app	I collegamenti locali tra PDF richiedono l'app desktop
 	Location: 	Luogo: 
@@ -1651,6 +1830,7 @@ certificate	Key usage	Utilizzo chiave
 	Make Properties Default	Imposta le proprietà come predefinite
 	Make properties default	Imposta proprietà come predefinite
 	Make scans searchable, then make them smaller.	Rende ricercabili le scansioni, poi ne riduce le dimensioni.
+	Make searchable (recognize text)	Rendi ricercabile (riconosci il testo)
 	Manage embedded index	Gestisci indice incorporato
 	Manage levels	Gestione livelli
 	Manage plugins…	Gestisci plug-in…
@@ -1673,6 +1853,7 @@ calendar date	March	marzo
 	Mark this page as reviewed (Ctrl+T)	Segna questa pagina come rivista (Ctrl+T)
 	Mark with checkmark	Contrassegna con segno di spunta
 	Marked	Contrassegnato
+	MarkInfo Suspects is true: the tags are marked as unreliable	MarkInfo Suspects è vero: i tag sono segnati come poco affidabili
 	Marks	Segni
 	Marks do not remove content. Select Redact all, then save.	I contrassegni non rimuovono il contenuto. Seleziona «Oscura tutto», quindi salva.
 	Markup	Annotazioni testo
@@ -1687,6 +1868,7 @@ calendar date	March	marzo
 	maximum	il massimo
 	May	maggio
 calendar date	May	maggio
+	Measure 3D model	Misura il modello 3D
 	Measure area	Misura area
 	Measure distance	Misura distanza
 	Measure objects	Misura oggetti
@@ -1723,8 +1905,10 @@ calendar weekday	Mo	Lu
 	Monochrome Images	Immagini monocromatiche
 	More options	Altre opzioni
 	More options:	Altre opzioni:
+	more than one H heading in it	contiene più di un titolo H
 	More ways to add files	Altri modi per aggiungere file
 	Most recently used first	Prima le usate più di recente
+	Most spot colours	Numero massimo di colori spot
 	Mouse Down	Pulsante del mouse premuto
 	Mouse Enter	Ingresso del mouse
 	Mouse Exit	Uscita del mouse
@@ -1739,6 +1923,7 @@ calendar weekday	Mo	Lu
 	Move image	Sposta immagine
 	Move into previous tag	Sposta nel tag precedente
 	Move later	Sposta dopo
+	Move line point	Sposta un punto della linea
 	Move object	Sposta oggetto
 	Move objects	Sposta oggetti
 	Move only what must move, so every field calculates after the fields it reads.	Sposta solo ciò che deve spostarsi, così ogni campo viene calcolato dopo i campi che legge.
@@ -1772,6 +1957,7 @@ calendar weekday	Mo	Lu
 	Native tabs (as in Finder on macOS and File Explorer on Windows)	Schede native (come nel Finder di macOS e in Esplora file di Windows)
 	Navigation links	Collegamenti di navigazione
 	Navigation links are not repetitive	I collegamenti di navigazione non sono ripetitivi
+	Navigation rail side	Lato della barra di navigazione
 	Navigation tab	Scheda di navigazione
 	Needs a module such as OpenSC or p11-kit installed. The token's own PIN pad is used when it has one.	Richiede un modulo installato come OpenSC o p11-kit. Se il token dispone di un proprio tastierino PIN, viene usato quello.
 	needs an AI provider (off by default)	richiede un fornitore IA (disattivato per impostazione predefinita)
@@ -1781,13 +1967,17 @@ calendar weekday	Mo	Lu
 	Negative number style:	Stile numeri negativi:
 	Nested alternate text	Testo alternativo nidificato
 	Network	Rete
+	Network address	Indirizzo di rete
 	Network printer (WS-Print)	Stampante di rete (WS-Print)
 	New Action	Nuova azione
 	New Action…	Nuova azione…
 	New blank PDF	Nuovo PDF vuoto
 	New bookmark	Nuovo segnalibro
 	New bookmark ({key})	Nuovo segnalibro ({key})
+	New bookmark (⌘B)	Nuovo segnalibro (⌘B)
 	New bookmarks from structure	Nuovi segnalibri dalla struttura
+	New bookmarks from text styles	Nuovi segnalibri dagli stili del testo
+	New bookmarks from text styles…	Nuovi segnalibri dagli stili del testo…
 	New fields of this type will look like this one	I nuovi campi di questo tipo avranno questo aspetto
 	New file only	Solo il nuovo file
 	New file:	File nuovo:
@@ -1798,6 +1988,7 @@ calendar weekday	Mo	Lu
 	New {tool} comments will look like this one	I nuovi commenti {tool} avranno questo aspetto
 	Next	Avanti
 	Next ({key})	Successivo ({key})
+	Next (⌘G)	Successivo (⌘G)
 	Next / previous match	Risultato successivo/precedente
 	Next figure	Figura successiva
 	Next month	Mese successivo
@@ -1837,9 +2028,11 @@ calendar weekday	Mo	Lu
 	No form fields were detected	Nessun campo modulo rilevato
 	No hairlines found on those pages	Nessuna linea sottile trovata in queste pagine
 	no header cells (TH)	nessuna cella di intestazione (TH)
+	no ID	nessun ID
 	No image on clipboard to paste	Nessuna immagine negli appunti da incollare
 	No inaccessible scripts	Nessuno script inaccessibile
 	No issues found	Nessun problema rilevato
+	no language (Lang) on it, above it or on the document	nessuna lingua (Lang) su di esso, sopra di esso o nel documento
 	No links to remove	Nessun collegamento da rimuovere
 	No local model runtime found.	Nessun ambiente di modelli locale trovato.
 	No matches	Nessuna corrispondenza
@@ -1864,12 +2057,15 @@ calendar weekday	Mo	Lu
 	No plugins installed. A plugin is a single .wasm file; install one above.	Nessun plug-in installato. Un plug-in è un singolo file .wasm; installane uno sopra.
 	No preview	Nessuna anteprima
 	No printers were found. Check that the printer is installed and the print spooler is running, then open Print again.	Nessuna stampante trovata. Verifica che la stampante sia installata e che lo spooler di stampa sia in esecuzione, quindi riapri Stampa.
+	No problems found	Nessun problema trovato
 	No problems found: the document conforms to {level}.	Nessun problema rilevato: il documento è conforme a {level}.
 	No raw file yet	Ancora nessun file grezzo
 	No recipients yet.	Ancora nessun destinatario.
 	No reference yet	Ancora nessun riferimento
 	No release notes were provided.	Non sono state fornite note di rilascio.
+	No scanner found	Nessuno scanner trovato
 	No scanner is connected.	Nessuno scanner è collegato.
+	No scanners were found. Check that the scanner is on and connected, or enter its network address.	Non ho trovato nessuno scanner. Controlla che lo scanner sia acceso e collegato, oppure scrivi il suo indirizzo di rete.
 	No security	Nessuna protezione
 	No sheets	Nessun foglio
 	No signature was found in the frame. Move the frame over the signature or raise the ink sensitivity.	Nessuna firma trovata nella cornice. Sposta la cornice sulla firma o aumenta la sensibilità all’inchiostro.
@@ -1900,12 +2096,18 @@ calendar weekday	Mo	Lu
 scroll speed	Normal	Normale
 	Normal page	Pagina normale
 	Not allowed	Non consentito
+	not allowed directly in a TOC	non ammesso direttamente in un TOC
+	not allowed directly inside {in}	non ammesso direttamente dentro {in}
 	Not checked	Non verificato
 	Not confirmed by the printer	Non confermato dalla stampante
 	not editable text	testo non modificabile
 	Not evaluated: {list}	Non valutato: {list}
+	not in a Ruby	non è dentro un Ruby
+	not in a Table	non è dentro una Table
 	not in a Table, THead, TBody or TFoot	non in un Table, THead, TBody o TFoot
+	not in a TOC	non è dentro un TOC
 	not in a TR	non in un TR
+	not in a Warichu	non è dentro un Warichu
 	not in an L (list)	non in un L (elenco)
 	not in an LI (list item)	non in un LI (voce di elenco)
 	Not in order	Fuori ordine
@@ -1914,6 +2116,8 @@ scroll speed	Normal	Normale
 	Not rated	Nessuna valutazione
 	Not replaced: {why}	Non sostituito: {why}
 	Not searched: {n}	Not searched: {n}
+	not the first child of its list	non è il primo figlio del suo elenco
+	not the first or last child of its table	non è né il primo né l'ultimo figlio della sua tabella
 	Note	Nota
 	Nothing	Niente
 	nothing in the file matches this document	nulla nel file corrisponde a questo documento
@@ -1970,6 +2174,7 @@ animation effects	On	Attivati
 	Only continue if you trust this document. An address can carry information from the document, such as what you typed into its form.	Continua solo se ti fidi di questo documento. Un indirizzo può trasmettere informazioni del documento, come ciò che hai digitato nel modulo.
 	Only IP addresses on this network are accepted (private, link-local or loopback), not host names.	Sono accettati solo indirizzi IP di questa rete (privati, link-local o loopback), non nomi host.
 	Only send if you trust this document and destination. GET puts form values in the URL.	Invia solo se ritieni attendibili il documento e la destinazione. GET inserisce i valori del modulo nell’URL.
+	Only send if you trust this document and destination. The entire PDF leaves this computer.	Invialo solo se ti fidi del documento e del destinatario. L'intero PDF esce da questo computer.
 	Only send if you trust this document and destination. The form values leave this computer.	Invia i dati solo se ti fidi del documento e della destinazione. I valori del modulo lasceranno questo computer.
 	Only the document's owner can change its security (open it with the permissions password)	Solo il proprietario del documento può modificarne la protezione (aprilo con la password delle autorizzazioni)
 	Only the first {n} of each kind are listed.	Sono elencati solo i primi {n} di ogni tipo.
@@ -1978,6 +2183,7 @@ animation effects	On	Attivati
 	Open a document first	Apri prima un documento
 	Open a new message without it, and PdfCraft will show {name} in its folder so you can attach it yourself.	Apri un nuovo messaggio senza il file e PdfCraft mostrerà {name} nella sua cartella, così potrai allegarlo tu.
 	Open a PDF ({key})	Apri un PDF ({key})
+	Open a PDF (⌘O)	Apri un PDF (⌘O)
 	Open a PDF to measure it.	Apri un PDF per misurarlo.
 	Open a web link	Apri un collegamento web
 	Open a web page	Apri una pagina web
@@ -1987,6 +2193,7 @@ animation effects	On	Attivati
 	Open default app settings	Apri le impostazioni delle app predefinite
 	Open email app	Apri l'app di posta
 	Open file	Apri file
+	Open folder	Apri cartella
 	Open from cloud	Apri dal cloud
 	Open from cloud…	Apri dal cloud…
 	Open in a new tab	Apri in una nuova scheda
@@ -2014,6 +2221,7 @@ animation effects	On	Attivati
 	Opening the browser's print dialog…	Apertura della finestra di stampa del browser…
 	Opening {name}…	Apertura di {name}…
 	Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply.	Apre le preferenze del driver della stampante. Vengono salvate per ogni stampa da questo computer; copie, fronte-retro, scala di grigi e carta scelti qui restano validi.
+	OpenType font programs need PDF 1.6, newer than {} allows	I programmi di font OpenType richiedono PDF 1.6, più recente di quanto consente {}
 	Optical resolution {x} × {y} dpi.	Risoluzione ottica {x} × {y} dpi.
 	Optimization cancelled	Ottimizzazione annullata
 	Optimization is already running	L'ottimizzazione è già in esecuzione
@@ -2029,11 +2237,13 @@ animation effects	On	Attivati
 	Optimizing… removing user data	Ottimizzazione… rimozione dati utente
 	Optimizing… writing the copy	Ottimizzazione… scrittura della copia
 	Optional	Facoltativo
+	Optional content configuration {n} has no Name	La configurazione di contenuto facoltativo {n} non ha Name
 	Optional: needs an AI provider you configure	Facoltativo: richiede un fornitore IA configurato da te
 	Options for this reply	Opzioni per questa risposta
 	Order · top calculates first	Ordine · in alto si calcola per primo
 	Organization Name	Nome organizzazione
 	Organizational Unit	Unità organizzativa
+	Organize	Organizza
 	Organize pages	Organizza pagine
 	Organize pages plan	Piano di organizzazione delle pagine
 	Original (lossless)	Originale (senza perdita)
@@ -2055,6 +2265,7 @@ animation effects	On	Attivati
 	Output folder	Cartella di destinazione
 	Output intent profile:	Profilo dell'output intent:
 	Output intent: {list}	Output intent: {list}
+	Output intents with profiles don't all share one profile	Gli output intent con profilo non usano tutti lo stesso profilo
 	Output preview	Anteprima output
 	Owner password (no restrictions apply)	Password proprietario (nessuna restrizione applicata)
 	Package: {name}	Pacchetto: {name}
@@ -2076,6 +2287,8 @@ animation effects	On	Attivati
 	Page options	Opzioni pagina
 	Page order:	Ordine pagine:
 	Page properties	Proprietà pagina
+	Page Properties	Proprietà della pagina
+	Page properties…	Proprietà della pagina…
 	Page Range	Intervallo di pagine
 	Page Range Options	Opzioni intervallo di pagine
 	Page size	Dimensione pagina
@@ -2087,17 +2300,27 @@ animation effects	On	Attivati
 	Page verified	Pagina verificata
 	Page will not cause screen flicker	La pagina non causa sfarfallio dello schermo
 	Page {label}	Pagina {label}
+	Page {n}	Pagina {n}
 	page {n} is out of range (1–{count})	la pagina {n} è fuori intervallo (1–{count})
+	Page {n} of {total}	Pagina {n} di {total}
 	Page {old} → Page {new}	Pagina {old} → pagina {new}
 	Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper.	La pagina {pages} è cambiata dopo l'aggiunta dello sfondo, quindi il suo riempimento bianco resta disattivato. Su carta bianca appare uguale.
 	Page {pages} paints its own white backdrop, which would hide the background. Replace it	La pagina {pages} ha un proprio riempimento bianco, che nasconderebbe lo sfondo. Sostituiscilo
 	Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied.	La pagina {page} contiene più contenuto di quanto PdfCraft possa leggere: una parte non viene disegnata e solo una parte del suo testo può essere cercata o copiata.
 	Page {p}	Pagina {p}
 	Page {p} doesn't tab in structure order	La pagina {p} non segue l'ordine della struttura con il tasto Tab
+	Page {p} has a trap network annotation (TrapNet)	La pagina {p} ha un'annotazione di rete di trapping (TrapNet)
+	Page {p} has annotations and tabs in {} order, not structure order (S)	La pagina {p} ha annotazioni e la tabulazione in ordine {}, non nell'ordine della struttura (S)
+	Page {p} has annotations but no tab order (Tabs)	La pagina {p} ha annotazioni ma nessun ordine di tabulazione (Tabs)
 	Page {p} of {n}	Pagina {p} di {n}
+	Page {p}: {n} artifact inside tagged content	Pagina {p}: {n} artefatto dentro contenuto con tag
+	Page {p}: {n} artifacts inside tagged content	Pagina {p}: {n} artefatti dentro contenuto con tag
+	Page {p}: {n} tagged content item inside an artifact	Pagina {p}: {n} elemento con tag dentro un artefatto
+	Page {p}: {n} tagged content items inside an artifact	Pagina {p}: {n} elementi con tag dentro un artefatto
 	Page {p}: {n} untagged content item	Pagina {p}: {n} elemento di contenuto senza tag
 	Page {p}: {n} untagged content items	Pagina {p}: {n} elementi di contenuto senza tag
 	Page {} has additional actions	La pagina {} ha azioni aggiuntive
+	Page {}'s TrimBox, BleedBox and CropBox don't overlap	TrimBox, BleedBox e CropBox della pagina {} non si sovrappongono
 	pages	pagine
 	pages added or removed	pagine aggiunte o rimosse
 	Pages counted	Pagine conteggiate
@@ -2114,6 +2337,7 @@ animation effects	On	Attivati
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	Pagine il cui testo non è stato possibile leggere: {n}. Le corrispondenze su di esse non sono elencate.
 	Pages with links, comments or fields should tab in structure order. The fix sets each page's tab order to Use Document Structure.	Le pagine con collegamenti, commenti o campi dovrebbero seguire l'ordine della struttura. La correzione imposta l'ordine di tabulazione di ogni pagina su “per struttura del documento”.
 	Pages with renderable text are left alone and reported as skipped	Le pagine con testo visualizzabile vengono lasciate invariate e segnalate come saltate
+	Pages without a TrimBox	Pagine senza TrimBox
 	Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper.	Le pagine {pages} sono cambiate dopo l'aggiunta dello sfondo, quindi i loro riempimenti bianchi restano disattivati. Su carta bianca appaiono uguali.
 	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	Le pagine {pages} hanno un proprio riempimento bianco, che nasconderebbe lo sfondo. Sostituiscilo
 	Pages:	Pagine:
@@ -2121,7 +2345,9 @@ animation effects	On	Attivati
 	Pan & zoom	Panoramica e zoom
 	Panel layout could not be restored: {error}	Impossibile ripristinare la disposizione dei pannelli: {error}
 	Panel move was not applied: {error}	Lo spostamento del pannello non è stato applicato: {error}
+	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Spostando la vista o scorrendo con il tasto centrale (la rotellina), la pagina si muove nel verso opposto.
 	Paper & Ink	Carta e inchiostro
+	Paper size	Formato carta
 	Paper:	Carta:
 	Paragraph spacing	Spaziatura paragrafi
 	Part of	Parte di
@@ -2158,7 +2384,9 @@ animation effects	On	Attivati
 	PDF, images and text	PDF, immagini e testo
 	PDF, images, text and Office documents	PDF, immagini, testo e documenti Office
 	PDF/A and standards advice	Consigli su PDF/A e standard
+	PDF/A embeds the output intent's ICC profile: choose a profile file	PDF/A incorpora il profilo ICC dell'output intent: scegli un file di profilo
 	PDF/A…	PDF/A…
+	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 incorpora il profilo ICC della condizione di stampa: scegli un file di profilo
 	PDF/X…	PDF/X…
 	PdfCraft can't check this signature yet: {}.	PdfCraft non può ancora verificare questa firma: {}.
 	PdfCraft didn't shut down normally. These documents had changes that were autosaved:	PdfCraft non è stato chiuso correttamente. Questi documenti avevano modifiche salvate automaticamente:
@@ -2169,6 +2397,7 @@ animation effects	On	Attivati
 	PdfCraft opens the provider's page, where you sign in with your CPF, PIN and one-time code.	PdfCraft apre la pagina del fornitore, dove accedi con CPF, PIN e codice monouso.
 	PdfCraft web page	Pagina web di PdfCraft
 	PdfCraft works offline. No telemetry, no account, and no cloud processing unless you add a provider.	PdfCraft funziona offline. Nessuna telemetria, nessun account e nessuna elaborazione nel cloud, a meno che tu non aggiunga un fornitore.
+	PdfCraft {c} is up to date.	PdfCraft {c} è aggiornato.
 	PdfCraft {v} is available.	PdfCraft {v} è disponibile.
 	PdfCraft's own	Quello di PdfCraft
 	People may need more time to respond. Check that nothing has a time limit.	Alcune persone possono avere bisogno di più tempo per rispondere. Verifica che nulla abbia un limite di tempo.
@@ -2204,12 +2433,14 @@ animation effects	On	Attivati
 	PKCS #11 modules	Moduli PKCS #11
 	PKCS #11 token  ·  	Token PKCS #11  ·  
 	Place saved {what}	Posiziona l'elemento salvato: {what}
+	Placed size	Dimensione inserita
 	Plain text in reading order; pages are separated by form feeds.	Testo semplice nell'ordine di lettura; le pagine sono separate da caratteri di avanzamento pagina.
 	Planned	Pianificato
 	Planned for milestone	Pianificato per il traguardo
 	Planned for milestone {m} — open to see what it will include	Pianificato per il traguardo {m}: apri per vedere cosa includerà
 	Planned · {m}	Pianificato · {m}
 	Plugins	Plug-in
+	Plugins are sandboxed WebAssembly packages. They survive PdfCraft updates as long as their API version is supported.	I plugin sono pacchetti WebAssembly isolati. Restano installati dopo gli aggiornamenti di PdfCraft finché la loro versione delle API è supportata.
 	Point at the page to read its ink coverage.	Punta la pagina per leggere la copertura degli inchiostri.
 	Points from the page's bottom-left corner.	Punti dall'angolo inferiore sinistro della pagina.
 	Portable mode is off: {folder} can't be written ({error}). Settings are kept in your user folder instead.	La modalità portatile è disattivata: impossibile scrivere in {folder} ({error}). Le impostazioni vengono invece conservate nella tua cartella utente.
@@ -2219,6 +2450,7 @@ animation effects	On	Attivati
 	PostScript / EPS	PostScript / EPS
 	PostScript XObjects aren't allowed	Gli XObject PostScript non sono consentiti
 	Preflight	Verifica preliminare
+	Preflight report	Rapporto della verifica preliminare
 	Prepare a form	Prepara un modulo
 	Prepare email draft	Prepara bozza e-mail
 	Prepare for accessibility	Prepara per l'accessibilità
@@ -2240,6 +2472,7 @@ animation effects	On	Attivati
 	Preview uses the bed. Switch the source to Bed, or scan without a preview.	L’anteprima usa il vetro. Imposta la sorgente su Vetro, oppure acquisisci senza anteprima.
 	Preview: page {p} of {n}	Anteprima: pagina {p} di {n}
 	Previous ({key})	Precedente ({key})
+	Previous (⇧⌘G)	Precedente (⇧⌘G)
 	Previous / next page	Pagina precedente/successiva
 	Previous figure	Figura precedente
 	Previous month	Mese precedente
@@ -2250,6 +2483,7 @@ animation effects	On	Attivati
 	Primary language	Lingua principale
 	Primary only	Solo principale
 	Print ({key})	Stampa ({key})
+	Print (⌘P)	Stampa (⌘P)
 	Print area…	Stampa area…
 	Print as image	Stampa come immagine
 	Print in grayscale	Stampa in scala di grigi
@@ -2268,12 +2502,15 @@ animation effects	On	Attivati
 	Printer paper and scaling may differ. Check driver settings.	Carta e scala della stampante possono differire. Controlla le impostazioni del driver.
 	Printer properties	Proprietà della stampante
 	Printer status: {state}	Stato della stampante: {state}
+	Printer's mark annotation on page {p} is in the structure tree	L'annotazione dei segni di stampa a pagina {p} si trova nell'albero della struttura
 	Printing allowed	Stampa consentita
 	Printing condition:	Condizione di stampa:
+	Prints only the area you dragged on the page, fitted to the sheet without stretching.	Stampa solo la zona che hai selezionato sulla pagina, adattata al foglio senza deformarla.
 	Privacy	Privacy
 	Private data of other applications	Dati privati di altre applicazioni
 	Producer	Produttore PDF
 	product (x)	il prodotto (x)
+	Profile: {profile}	Profilo: {profile}
 	Properties…	Proprietà…
 	Protect & Standardize	Proteggi e standardizza
 	Protect a PDF	Proteggi un PDF
@@ -2402,6 +2639,7 @@ certificate	Public key	Chiave pubblica
 	Remove checkmark	Rimuovi segno di spunta
 	Remove Crop	Rimuovi ritaglio
 	Remove crop	Rimuovi ritaglio
+	Remove from hotbar	Togli dalla barra rapida
 	Remove from Recent	Rimuovi dai recenti
 	Remove header & footer	Rimuovi intestazione e piè di pagina
 	Remove hidden information	Rimuovi informazioni nascoste
@@ -2409,6 +2647,7 @@ certificate	Public key	Chiave pubblica
 	Remove hidden information, metadata, scripts and embedded content, and rewrite the files.	Rimuove informazioni nascoste, metadati, script e contenuti incorporati, e riscrive i file.
 	Remove hidden information…	Rimuovi informazioni nascoste…
 	Remove invalid links and bookmarks	Rimuovi collegamenti e segnalibri non validi
+	Remove JavaScript and actions	Rimuovi JavaScript e azioni
 	Remove page	Rimuovi pagina
 	Remove printer marks	Rimuovi segni di stampa
 	Remove redaction marks	Rimuovi segni di oscuramento
@@ -2421,6 +2660,7 @@ certificate	Public key	Chiave pubblica
 	Remove tag, keep its contents	Rimuovi tag mantenendone il contenuto
 	Remove the digital signatures: their fields, how they look on the page and their validation data	Rimuovi le firme digitali: i loro campi, il loro aspetto nella pagina e i loro dati di convalida
 	Remove the signature {name}	Rimuovi la firma {name}
+	Remove this leaf tag from reading order and mark its direct content as an artifact	Togli questo tag finale dall'ordine di lettura e segna il suo contenuto diretto come artefatto
 	Remove unreferenced named destinations	Rimuovi destinazioni con nome non referenziate
 	Remove unused objects and merge identical ones	Rimuovi oggetti inutilizzati e unisci quelli identici
 	Remove watermark	Rimuovi filigrana
@@ -2430,6 +2670,7 @@ certificate	Public key	Chiave pubblica
 	Remove {name} from Recent	Rimuovi {name} dai recenti
 	Remove {n} files	Rimuovi {n} file
 	Remove {n} pages	Rimuovi {n} pagine
+	Remove {standard} identification	Rimuovi l'identificazione {standard}
 	removed	rimossa
 	Removed 1 hidden item. Save to remove them from the file.	Rimosso 1 elemento nascosto. Salva per eliminarlo dal file.
 	Removed 1 link	1 collegamento rimosso
@@ -2487,6 +2728,7 @@ certificate	Public key	Chiave pubblica
 	Reset columns	Reimposta colonne
 	Reset page size	Ripristina dimensione pagine
 	Reset panel layout	Ripristina disposizione pannelli
+	Reset side panels	Ripristina i pannelli laterali
 	Reset to Initial Visibility	Ripristina visibilità iniziale
 	Reset to printer defaults	Ripristina le impostazioni predefinite della stampante
 	Reshape comment	Modifica la forma del commento
@@ -2532,6 +2774,7 @@ certificate	Public key	Chiave pubblica
 	Right-to-left page order in two-page view	Ordine delle pagine da destra a sinistra in visualizzazione doppia
 	Right-to-left text	Testo da destra a sinistra
 	Role map	Mappa dei ruoli
+	Role map entry {} leads round in a circle	La voce {} della mappa dei ruoli rimanda in cerchio a sé stessa
 	Room on each side	Spazio su ogni lato
 	Rotate Clockwise	Ruota in senso orario
 	Rotate clockwise	Ruota in senso orario
@@ -2559,7 +2802,9 @@ certificate	Public key	Chiave pubblica
 	Rotate:	Ruota:
 	ROVER vote	Voto ROVER
 	Row spacing	Spaziatura tra le righe
+	rows both directly in it and in THead, TBody or TFoot	righe sia direttamente al suo interno sia in THead, TBody o TFoot
 	rows have between {min} and {max} columns	le righe hanno da {min} a {max} colonne
+	Rule	Regola
 	Rule Name	Nome regola
 	Run	Esegui
 	Run a JavaScript	Esegui un JavaScript
@@ -2567,6 +2812,7 @@ certificate	Public key	Chiave pubblica
 	Run JavaScript	Esegui JavaScript
 	Run OCR	Esegui OCR
 	Running action… file {d} of {t}	Esecuzione azione… file {d} di {t}
+	Runs the Accessibility Checker's rules	Esegue le regole del controllo accessibilità
 	Runtime	Ambiente
 calendar weekday	Sa	Sa
 	Safety margin (pt)	Margine di sicurezza (pt)
@@ -2606,6 +2852,7 @@ calendar weekday	Sa	Sa
 	Save changes to “{name}” before closing?	Salvare le modifiche a “{name}” prima di chiudere?
 	Save changes?	Salvare le modifiche?
 	Save email draft…	Salva bozza e-mail…
+	Save file	Salva file
 	Save image	Salva immagine
 	Save Image As…	Salva immagine con nome…
 	Save initials first	Salva prima le iniziali
@@ -2647,6 +2894,7 @@ calendar weekday	Sa	Sa
 	Scan and text recognition	Scansione e riconoscimento del testo
 	Scan correction	Correzione scansione
 	Scan interrupted	Acquisizione interrotta
+	Scan next page	Acquisisci la pagina successiva
 	Scan processing cancelled	Elaborazione scansioni annullata
 	Scan reverse side now (1 front)	Acquisisci il retro ora (1 fronte)
 	Scan reverse sides	Acquisisci i retro
@@ -2660,6 +2908,7 @@ calendar weekday	Sa	Sa
 	Scanned text detected	Rilevato testo scansionato
 	Scanner	Scanner
 	Scanner settings	Impostazioni scanner
+	Scanner's full area	Intera area dello scanner
 	Scanning front {n} of {t}…	Fronte {n} di {t}…
 	Scanning front {n}…	Fronte {n}…
 	Scanning needs Windows (WIA) in this version.	La scansione richiede Windows (WIA) in questa versione.
@@ -2667,6 +2916,7 @@ calendar weekday	Sa	Sa
 	Scanning page {n}…	Acquisizione pagina {n}…
 	Scanning reverse side {n} of {t}…	Retro {n} di {t}…
 	Scanning reverse side {n}…	Retro {n}…
+	Scanning was stopped	Scansione interrotta
 	Scanning…	Acquisizione…
 	Screen / email	Schermo / email
 	Screen flicker	Sfarfallio dello schermo
@@ -2687,19 +2937,24 @@ calendar weekday	Sa	Sa
 	Scroll the page	Scorri la pagina
 	Search a folder	Search a folder
 	Search a folder…	Search a folder…
+	Search all tools…	Cerca tra tutti gli strumenti…
 	Search comments	Cerca nei commenti
 	Search complete.	Ricerca completata.
 	Search panel	Pannello di ricerca
+	Search results	Risultati della ricerca
+	Search settings…	Cerca nelle impostazioni…
 	Search tools and commands	Cerca strumenti e comandi
 	Search tools and commands…	Cerca strumenti e comandi…
 	Search tools…	Cerca strumenti…
 	Searchable Image	Immagine ricercabile
 	Searchable Image (Exact)	Immagine ricercabile (esatta)
 	Searching a folder needs the desktop app	Searching a folder needs the desktop app
+	Searching…	Ricerca in corso…
 	Searching… {s} of {p} pages	Ricerca in corso… {s} di {p} pagine
 	Searching… {s}/{p}	Ricerca in corso… {s}/{p}
 	Search…	Cerca…
 	Secured	Secured
+	Security handler	Gestore della sicurezza
 	Security method	Metodo di protezione
 	Security properties	Proprietà di sicurezza
 	Security properties…	Proprietà di sicurezza…
@@ -2715,6 +2970,7 @@ calendar weekday	Sa	Sa
 	Select a word	Seleziona una parola
 	Select a word on the page to inspect it	Seleziona una parola sulla pagina per esaminarla
 	Select Action:	Seleziona azione:
+	Select all	Seleziona tutto
 	Select all pages (Organize)	Seleziona tutte le pagine (Organizza)
 	Select at least one other page.	Seleziona almeno un’altra pagina.
 	Select at most 1000 objects at a time.	Seleziona al massimo 1000 oggetti alla volta.
@@ -2732,6 +2988,7 @@ calendar weekday	Sa	Sa
 	Select tool	Strumento di selezione
 	Select tools to display on your Home page for quick access.	Seleziona gli strumenti da visualizzare nella pagina Home per un acceso rapido.
 	Select Trigger:	Seleziona attivazione:
+	Selected area	Area selezionata
 	Selected area (page {page}, {size})	Area selezionata (pagina {page}, {size})
 	Selected image files: {count}	File immagine selezionati: {count}
 	Selecting a result applies this query to the destination’s Find.	Selezionando un risultato, questa query viene applicata a Trova nel documento di destinazione.
@@ -2770,6 +3027,7 @@ certificate	Serial number	Numero di serie
 	Set Fields to Same Size	Imposta campi alla stessa dimensione
 	Set layer visibility	Imposta visibilità livello
 	Set measurement scale	Imposta scala di misura
+	Set missing TrimBoxes from the CropBox	Crea i TrimBox mancanti dal CropBox
 	Set Page Boxes	Imposta riquadri pagina
 	Set page boxes	Imposta riquadri pagina
 	Set page boxes…	Imposta riquadri pagina…
@@ -2787,6 +3045,8 @@ certificate	Serial number	Numero di serie
 	Set the image of {name}	Imposta l'immagine di {name}
 	Set to current page ({n})	Imposta sulla pagina corrente ({n})
 	Set to zero	Azzera
+	Set Trapped to False	Imposta Trapped su False
+	Set Trapped to True	Imposta Trapped su True
 	Settings this source offers. Leave a control alone to keep the driver’s value.	Impostazioni offerte da questa sorgente. Lascia un controllo per tenere il valore del driver.
 	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Più file hanno lo stesso nome, quindi i risultati si sovrascriverebbero a vicenda; non è stato scritto nulla: {list}
 	SHA-1 digest	Impronta SHA-1
@@ -2828,6 +3088,8 @@ key	Shift	Maiusc
 	Show line weights	Mostra spessori delle linee
 	Show on other pages too	Mostra anche su altre pagine
 	Show on the page which fields each field reads	Mostra sulla pagina quali campi legge ogni campo
+	Show or hide the side panel	Mostra o nascondi il pannello laterale
+	Show or hide the Tools panel	Mostra o nascondi il pannello Strumenti
 	Show or hide toolbars and panels	Mostra o nascondi barre degli strumenti e pannelli
 	Show Page Edge Shadows	Mostra le ombre ai bordi delle pagine
 	Show password	Mostra password
@@ -2900,6 +3162,7 @@ key	Shift	Maiusc
 	Simulate overprinting	Simula sovrastampa
 	Simulation: device formulas	Simulazione: formule del dispositivo
 	Simulation: {profile}	Simulazione: {profile}
+	Single checks	Controlli singoli
 	Single file	File singolo
 	Single Page	Pagina singola
 	Single page	Pagina singola
@@ -2955,6 +3218,8 @@ key	Space	Spazio
 	Split down	Dividi in basso
 	Split into files…	Dividi in file…
 	Split right	Dividi a destra
+	Spot colour {}	Colore spot {}
+	Spot colours	Colori spot
 	Spreadsheet (.xlsx)	Foglio di calcolo (.xlsx)
 	Squiggly	Ondulata
 	Squiggly underline	Sottolineatura ondulata
@@ -2967,12 +3232,14 @@ document scrollbar width	Standard	Standard
 	Standard (96 ppi)	Standard (96 ppi)
 	Standard (Inter)	Standard (Inter)
 	Standard Business	Commerciali standard
+	Standard structure type {} is remapped to {to}	Il tipo di struttura standard {} è rimappato su {to}
 	Standards	Standard
 	Start	Inizia da
 action wizard	Start	Avvia
 	Start Checking	Avvia controllo
 	Start page number	Numero di pagina iniziale
 	Steps	Passaggi
+	Stick to a side:	Aggancia a un lato:
 	Sticky note	Nota adesiva
 	still checking whether the tesseract program can run; try again in a moment	verifica in corso se il programma tesseract può essere eseguito; riprova tra un momento
 	Still printing; the job continues on the printer	Stampa ancora in corso; il lavoro continua sulla stampante
@@ -2996,9 +3263,14 @@ action wizard	Start	Avvia
 	Structure Info	Informazioni sulla struttura
 calendar weekday	Su	Do
 certificate	Subject	Titolare
+	Structure type {} doesn't map to a standard type	Il tipo di struttura {} non corrisponde a un tipo standard
 	Submit a form	Invia un modulo
 	Submit a form with GET	Invia un modulo (GET)
+	Submit FDF data	Invia dati FDF
+	Submit PDF document	Invia documento PDF
+	Submit XFDF data	Invia dati XFDF
 	Subscript	Subscript
+	Success	Fatto
 	Suggest edits	Suggerisci modifiche
 	Suggestions	Suggerimenti
 	sum (+)	la somma (+)
@@ -3006,6 +3278,7 @@ certificate	Subject	Titolare
 	Summarize comments	Riepiloga commenti
 	Summarize Options	Opzioni di riepilogo
 	Summarize with AI	Riepiloga con IA
+	Summary: {errors} errors, {warnings} warnings, {info} information	Riepilogo: {errors} errori, {warnings} avvisi, {info} informazioni
 	Superscript	Superscript
 	Swap width and height	Scambia larghezza e altezza
 	Switch light / dark theme	Alterna tema chiaro/scuro
@@ -3018,6 +3291,7 @@ certificate	Subject	Titolare
 	System font	Carattere di sistema
 	System print dialog…	Finestra di stampa del sistema…
 	Tab order	Ordine di tabulazione
+	Tab Order	Ordine di tabulazione
 	Tab order by columns	Ordine di tabulazione per colonne
 	Tab order by rows	Ordine di tabulazione per righe
 	Tab order is consistent with structure order	L'ordine di tabulazione è coerente con l'ordine della struttura
@@ -3061,6 +3335,7 @@ certificate	Subject	Titolare
 	Text Field Table	Tabella di campi di testo
 	Text field table	Tabella di campi di testo
 	Text in images isn't found; recognise text (OCR) first.	Il testo nelle immagini non viene trovato; esegui prima il riconoscimento del testo (OCR).
+	Text in the font {} uses the Private Use Area without ActualText	Il testo nel font {} usa l'area a uso privato senza ActualText
 	Text is compared word by word; the differences are shown on the new file.	Il testo viene confrontato parola per parola; le differenze sono mostrate sul file nuovo.
 	Text language is specified	La lingua del testo è specificata
 	Text must contrast enough with its background for people with low vision. Check the colours by eye or with a contrast tool.	Il testo deve contrastare a sufficienza con lo sfondo per le persone ipovedenti. Controlla i colori a occhio o con uno strumento di contrasto.
@@ -3069,6 +3344,7 @@ certificate	Subject	Titolare
 	Text recognition cancelled. {summary}	Riconoscimento del testo annullato. {summary}
 	Text recognition is already running	Il riconoscimento del testo è già in esecuzione
 	Text recognition isn't installed: its model files are missing. Reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them.	Il riconoscimento del testo non è installato: mancano i file dei modelli. Reinstalla PdfCraft o imposta PDFCRAFT_MODELS sulla cartella che li contiene.
+	Text recognition isn't installed: its models are missing (run `cargo xtask models`, or set PDFCRAFT_MODELS).	Il riconoscimento del testo non è installato: mancano i suoi modelli (esegui `cargo xtask models` oppure imposta PDFCRAFT_MODELS).
 	Text rendering	Resa del testo
 	Text style	Stile del testo
 	Text to find	Testo da trovare
@@ -3083,17 +3359,22 @@ calendar weekday	Th	Gi
 	That didn't work: an internal error stopped it ({m}).	Operazione non riuscita: un errore interno l'ha interrotta ({m}).
 	That didn't work: an internal error stopped it ({m}). Your documents are unchanged.	Operazione non riuscita: un errore interno l'ha interrotta ({m}). I tuoi documenti non sono stati modificati.
 	That is the source file; choose another destination	Questo è il file di origine; scegli un'altra destinazione
+	That isn't a scanner address	Questo non è un indirizzo di scanner
 	That length can't be right for this line: check the unit.	Questa lunghezza non può essere corretta per questa linea: controlla l'unità.
 	The answer proposes formatting changes.	La risposta propone modifiche alla formattazione.
 	The answer stopped unexpectedly.	La risposta si è interrotta inaspettatamente.
 	The API key would be sent unencrypted to this address. Use https:// unless the server is on a network you trust.	La chiave API verrebbe inviata non cifrata a questo indirizzo. Usa https:// a meno che il server non sia in una rete di cui ti fidi.
 	the area, the spacing and the column widths must be numbers, the spacing 0 or more and each width more than 0	l'area, la spaziatura e le larghezze delle colonne devono essere numeri, la spaziatura 0 o più e ogni larghezza maggiore di 0
 	The bed scans one page at a time. Scan one front, flip it, then scan its reverse side.	Il vetro acquisisce una pagina alla volta. Acquisisci un fronte, capovolgi, poi il retro.
+	The bleed is {} mm on its narrowest side	L'abbondanza è di {} mm sul lato più stretto
+	The bookmarks have no language: the document sets none (Lang)	I segnalibri non hanno una lingua: il documento non ne imposta nessuna (Lang)
 	The built-in engine (pure Rust)	Il motore integrato (puro Rust)
 @plural	The calculation order has {n} entry that calculates nothing. Fix order removes it.|The calculation order has {n} entries that calculate nothing. Fix order removes them.	L'ordine di calcolo ha {n} voce che non calcola nulla. «Correggi ordine» la rimuove.|L'ordine di calcolo ha {n} voci che non calcolano nulla. «Correggi ordine» le rimuove.
+	The catalog has no metadata stream (XMP)	Il catalogo non ha un flusso di metadati (XMP)
 	the certificate authorities	le autorità di certificazione
 	the certificate expired on {date}	il certificato è scaduto il {date}
 	The certificate of {} does not allow this many CA certificates below it (path length), so it is not used to vouch for {}.	Il certificato di {} non consente così tanti certificati CA sotto di sé (lunghezza del percorso), quindi non viene usato per garantire {}.
+	The certificate of {} has critical extensions PdfCraft does not recognize, so it is not used to vouch for {}.	Il certificato di {} ha estensioni critiche che PdfCraft non riconosce, quindi non viene usato per garantire {}.
 	The certificate of {} is not a CA certificate that may issue certificates, so it is not used to vouch for {}.	Il certificato di {} non è un certificato CA autorizzato a emettere certificati, quindi non viene usato per garantire {}.
 	The certificate of {} was not valid at the time of signing, so it is not used to vouch for {}.	Il certificato di {} non era valido al momento della firma, quindi non viene usato per garantire {}.
 	The check stopped unexpectedly.	Il controllo si è interrotto inaspettatamente.
@@ -3107,14 +3388,17 @@ calendar weekday	Th	Gi
 	The comment being edited no longer exists, so its text was not saved.	Il commento in modifica non esiste più, quindi il suo testo non è stato salvato.
 	The copied comments are larger than this page; they were placed as they are	I commenti copiati sono più grandi di questa pagina; sono stati collocati così come sono
 	The copy to attach couldn't be written: {e}	Impossibile scrivere la copia da allegare: {e}
+	The default optional content configuration (D) has no Name	La configurazione predefinita del contenuto facoltativo (D) non ha Name
 	The desktop portal's file chooser isn't running ({packages}). Check it with systemctl --user status {first}, or log out and back in.	Il selettore di file del portale desktop non è in esecuzione ({packages}). Controllalo con systemctl --user status {first}, oppure esci e accedi di nuovo.
 	The device's digital ID isn't available any more; start signing again to list it.	L'ID digitale del dispositivo non è più disponibile; ricomincia la firma per elencarlo.
 	The Dock shows it the next time PdfCraft opens.	Il Dock la mostrerà alla prossima apertura di PdfCraft.
+	The document can't be converted: {}	Il documento non si può convertire: {}
 	The document changed while it was being signed, so the signature wasn't saved.	Il documento è cambiato mentre veniva firmato, quindi la firma non è stata salvata.
 	The document changed while its margins were measured; nothing was cropped	Il documento è cambiato mentre se ne misuravano i margini; non è stato ritagliato nulla
 	The document changed while you were choosing a file, so nothing was changed.	Il documento è cambiato mentre sceglievi un file, quindi non è stato modificato nulla.
 	The document changed while you were editing field properties.	Il documento è cambiato mentre modificavi le proprietà dei campi.
 	The document couldn't be prepared	Non è stato possibile preparare il documento
+	The document doesn't say whether it is trapped (Trapped)	Il documento non indica se è stato sottoposto a trapping (Trapped)
 	The document has additional actions (/AA)	Il documento ha azioni aggiuntive (/AA)
 	The document has been altered or corrupted since the signature was applied.	Il documento è stato alterato o danneggiato dopo l'applicazione della firma.
 	The document has been altered or corrupted since the timestamp was applied.	Il documento è stato alterato o danneggiato dopo l'applicazione della marca temporale.
@@ -3126,22 +3410,31 @@ calendar weekday	Th	Gi
 	The document has more objects than one check covers; the rest was not checked.	Il documento ha più oggetti di quanti ne copra un controllo; il resto non è stato controllato.
 	the document has no form fields	il documento non ha campi modulo
 	the document has no page tree	il documento non ha un albero delle pagine
+	The document has no structure tree: it isn't tagged	Il documento non ha un albero della struttura: non ha tag
 	the document has no tags	il documento non ha tag
 	The document has no tags (structure tree)	Il documento non ha tag (albero della struttura)
 	The document has no title	Il documento non ha un titolo
 	The document has no XMP metadata	Il documento non ha metadati XMP
+	The document information and the metadata name different PDF/X versions	Le informazioni del documento e i metadati indicano versioni PDF/X diverse
+	The document information doesn't identify the file as {}	Le informazioni del documento non identificano il file come {}
 	The document is encrypted	Il documento è cifrato
+	The document is encrypted: open it with its permissions password to remove the security	Il documento è cifrato: aprilo con la password dei permessi per togliere la protezione
 	The document is no longer open.	Il documento non è più aperto.
 	the document is protected by a password	il documento è protetto da password
+	The document isn't marked as tagged (MarkInfo /Marked true)	Il documento non è segnato come documento con tag (MarkInfo /Marked true)
 	The document isn't marked as tagged (MarkInfo Marked)	Il documento non è contrassegnato come dotato di tag (MarkInfo Marked)
 	The document isn't tagged, so none of its content is	Il documento non ha tag, quindi nessuno dei suoi contenuti ne ha
 	The document now conforms to {level}; save it to keep the changes	Il documento ora è conforme a {level}; salvalo per mantenere le modifiche
 	The document opens without a password; this password is needed to change the restrictions. It's applied when you save.	Il documento si apre senza password; questa password serve per modificare le restrizioni. Viene applicata al salvataggio.
+	The document sets no language (Lang), and neither do its tags	Il documento non imposta una lingua (Lang) e nemmeno i suoi tag
+	The document uses both H and numbered headings (H1–H6)	Il documento usa sia H sia i titoli numerati (H1–H6)
+	The document uses CMYK colour: choose the ICC profile of a CMYK printing condition for its output intent	Il documento usa il colore CMYK: scegli il profilo ICC di una condizione di stampa CMYK per il suo output intent
 	The document was changed in another window. Check your text, then apply it again.	Il documento è stato modificato in un'altra finestra. Controlla il testo, poi applicalo di nuovo.
 	The document was closed before it could be saved.	Il documento è stato chiuso prima che potesse essere salvato.
 	The document wasn't signed: {e}	Il documento non è stato firmato: {e}
 	The document will no longer be certified.	Il documento non sarà più certificato.
 	The document's embedded revocation information shows that the signer's certificate has not been revoked.	Le informazioni di revoca incorporate nel documento indicano che il certificato del firmatario non è stato revocato.
+	The document's language (Lang) {} isn't a language tag	La lingua del documento (Lang) {} non è un codice di lingua
 	The document's security settings don't allow copying text and images	Le impostazioni di sicurezza del documento non consentono di copiare testo e immagini
 	The document's security settings don't allow filling in form fields	Le impostazioni di sicurezza del documento non consentono di compilare i campi modulo
 	The document's security settings don't allow printing	Le impostazioni di sicurezza del documento non consentono la stampa
@@ -3161,17 +3454,29 @@ calendar weekday	Th	Gi
 	The field properties dialog is no longer open.	La finestra delle proprietà dei campi non è più aperta.
 	The field {name} no longer exists.	Il campo {name} non esiste più.
 	The fields this signature locked ({names}) can be changed again.	I campi bloccati da questa firma ({names}) potranno di nuovo essere modificati.
+	The file has a reference XObject (Ref)	Il file ha un XObject di riferimento (Ref)
+	The file is encrypted but its encryption dictionary has no permissions (P)	Il file è cifrato ma il suo dizionario di cifratura non ha permessi (P)
+	The file is PDF {v}, not PDF 2.0	Il file è PDF {v}, non PDF 2.0
+	The file is PDF {}	Il file è PDF {}
+	The file is PDF {}, newer than the profile allows	Il file è PDF {}, più recente di quanto consente il profilo
+	The file trailer has no document ID	Il trailer del file non ha un ID del documento
 	the first heading is an H{n}; headings should not skip levels	il primo titolo è un H{n}; i titoli non dovrebbero saltare livelli
 	the first row number can be at most {max}	il numero della prima riga può essere al massimo {max}
 	the font can't draw it	il carattere non può disegnarlo
 	The font must include Latin letters and numbers for interface controls.	Il carattere deve includere lettere latine e numeri per i controlli dell’interfaccia.
+	The font {} has characters with no Unicode value	Il font {} ha caratteri senza valore Unicode
 	The font {} isn't embedded	Il carattere {} non è incorporato
+	The font {} maps characters to U+0000, U+FEFF or U+FFFE	Il font {} associa caratteri a U+0000, U+FEFF o U+FFFE
 	The fonts PdfCraft writes with can't draw “{c}” ({code}), so it shows as ? in every PDF viewer. The text is saved.	I font con cui PdfCraft scrive non possono disegnare «{c}» ({code}), quindi appare come ? in ogni visualizzatore PDF. Il testo è salvato.
 	The form asks to be submitted to {u}; PdfCraft doesn't send form data. Save the document to keep your entries.	Il modulo chiede di essere inviato a {u}; PdfCraft non invia dati dei moduli. Salva il documento per conservare i dati inseriti.
 	The form asks viewers to make appearances (NeedAppearances)	Il modulo chiede ai visualizzatori di generare gli aspetti (NeedAppearances)
 	The form's purpose and its fields (names, types, tab order)	Lo scopo del modulo e i suoi campi (nomi, tipi, ordine di tabulazione)
 	The fronts already scanned are kept for the reverse-side pass.	I fronte già acquisiti sono conservati per il passaggio dei retro.
 	The historical model detects its supported scripts automatically; Japanese is not included.	Il modello storico rileva automaticamente le scritture supportate; il giapponese non è incluso.
+	The ICC profile {} isn't a CMYK profile, which PDF/X-1a needs	Il profilo ICC {} non è un profilo CMYK, come richiede PDF/X-1a
+	The ICC profile {} isn't a gray, RGB or CMYK profile	Il profilo ICC {} non è un profilo in grigio, RGB o CMYK
+	The ICC profile {} isn't an output (printer) profile	Il profilo ICC {} non è un profilo di output (stampante)
+	The ICC profile {} isn't an output or display profile	Il profilo ICC {} non è un profilo di output né di schermo
 	The image couldn't be used as an icon: {e}	Impossibile usare l'immagine come icona: {e}
 	The image has been copied ({w} × {h} pixels)	L'immagine è stata copiata ({w} × {h} pixel)
 	The image has been copied as a {ext} file	L'immagine è stata copiata come file {ext}
@@ -3184,9 +3489,16 @@ calendar weekday	Th	Gi
 	The key is on {device}, which asks for approval itself (a PIN pad, or an app on your phone).	La chiave si trova su {device}, che chiede l'approvazione da sé (un tastierino PIN o un'app sul telefono).
 	The Keychain's digital IDs couldn't be listed: {e}	Impossibile elencare gli ID digitali del Portachiavi: {e}
 	The labels are in English: the signature's font can't draw them in this language.	Le etichette sono in inglese: il carattere della firma non può disegnarle in questa lingua.
+	The language {} isn't a valid language tag	La lingua {} non è un codice di lingua valido
 	The linked PDF opened, but its named destination was not applied.	Il PDF collegato è stato aperto, ma la sua destinazione con nome non è stata applicata.
 	The linked PDF opened, but its page destination was out of range.	Il PDF collegato è stato aperto, ma la pagina di destinazione è fuori intervallo.
+	The metadata doesn't identify the file as PDF/UA (pdfuaid:part)	I metadati non identificano il file come PDF/UA (pdfuaid:part)
 	The metadata doesn't identify the file as {}	I metadati non identificano il file come {}
+	The metadata has no language: the document sets none (Lang) and the metadata no xml:lang	I metadati non hanno una lingua: il documento non ne imposta nessuna (Lang) e i metadati non hanno xml:lang
+	The metadata has no PDF/UA revision year (pdfuaid:rev)	I metadati non hanno l'anno di revisione PDF/UA (pdfuaid:rev)
+	The metadata has no title (dc:title)	I metadati non hanno un titolo (dc:title)
+	The metadata has no {}	Nei metadati manca {}
+	The metadata identifies the file as PDF/UA-{n}, not PDF/UA-{want}	I metadati identificano il file come PDF/UA-{n}, non PDF/UA-{want}
 	The module's tokens hold no digital ID PdfCraft can sign with.	I token del modulo non contengono alcun ID digitale con cui PdfCraft possa firmare.
 	the name is not a plain file name	il nome non è un semplice nome file
 	The new file has no signature left and no earlier revision holding it.	Il nuovo file non contiene più alcuna firma né una revisione precedente che la conservi.
@@ -3198,21 +3510,38 @@ calendar weekday	Th	Gi
 	The other signatures ({names}) will report that the document changed after they signed. Check them again: nothing says they stay valid.	Le altre firme ({names}) segnaleranno che il documento è cambiato dopo la firma. Ricontrollale: nulla garantisce che restino valide.
 	The output folder already holds files of these names; nothing was written: {list}	La cartella di destinazione contiene già file con questi nomi; non è stato scritto nulla: {list}
 	The output folder can't be one of the folders being read, or contain one.	La cartella di destinazione non può essere una delle cartelle lette né contenerne una.
+	The output intent's profile describes {} colour, but PDF/X-1a needs a CMYK printing condition	Il profilo dell'output intent descrive il colore {}, ma PDF/X-1a richiede una condizione di stampa CMYK
+	The output intent's profile describes {} colour; it must be gray, RGB or CMYK	Il profilo dell'output intent descrive il colore {}; deve essere grigio, RGB o CMYK
+	The output intent's profile has /N {}, which doesn't match its colour space	Il profilo dell'output intent ha /N {}, che non corrisponde al suo spazio colore
+	The output intent's profile has no device-to-PCS transform (AToB1 or grayTRC)	Il profilo dell'output intent non ha una trasformazione da dispositivo a PCS (AToB1 o grayTRC)
+	The output intent's profile isn't a valid ICC profile	Il profilo dell'output intent non è un profilo ICC valido
+	The output intent's profile isn't an output (printer) profile	Il profilo dell'output intent non è un profilo di output (stampante)
+	The output profile can't convert colour to CMYK ({})	Il profilo di output non riesce a convertire il colore in CMYK ({})
 	The page could not be separated: {error}	Impossibile separare la pagina: {error}
+	The page has both a TrimBox and an ArtBox	La pagina ha sia un TrimBox sia un ArtBox
 	The page has changed; select the image again	La pagina è cambiata; seleziona di nuovo l'immagine
+	The page has neither a TrimBox nor an ArtBox	La pagina non ha né un TrimBox né un ArtBox
+	The page has no BleedBox	La pagina non ha un BleedBox
+	The page has no valid MediaBox	La pagina non ha un MediaBox valido
+	The page is a transparency group	La pagina è un gruppo di trasparenza
 	The page was read again; its words were replaced (undo in the panel)	La pagina è stata riletta; le sue parole sono state sostituite (annullabile nel pannello)
 	The page's words were applied as one undoable step ({n} words)	Le parole della pagina sono state applicate come un solo passaggio annullabile ({n} parole)
 	The page's words were cleared (undo in the panel)	Le parole della pagina sono state cancellate (annullabile nel pannello)
 	The pages already scanned were kept in the document.	Le pagine già acquisite sono state mantenute nel documento.
+	The pages use {} spot colours	Le pagine usano {} colori spot
 	The pages were extracted but not deleted, because the document changed while you were choosing a folder.	Le pagine sono state estratte ma non eliminate, perché il documento è cambiato mentre sceglievi una cartella.
 	the paragraph can't be rewritten	il paragrafo non può essere riscritto
 	the password is incorrect	la password non è corretta
 	The password is incorrect.	La password non è corretta.
 	The password is only used to read the file; it isn't saved.	La password viene usata solo per leggere il file; non viene salvata.
+	The password must have at least 6 characters.	La password deve avere almeno 6 caratteri.
 	The password must have at least 8 characters.	La password deve contenere almeno 8 caratteri.
 	The passwords and the restrictions are removed when you save.	Le password e le restrizioni vengono rimosse al salvataggio.
 	The passwords do not match.	Le password non corrispondono.
 	The PDF text fonts can't draw “{c}” ({code}). Choose supported text.	I caratteri del testo PDF non possono visualizzare «{c}» ({code}). Scegliere un testo supportato.
+	The PDF/X output intent has neither an embedded profile nor a characterization in the ICC registry	L'output intent PDF/X non ha né un profilo incorporato né una caratterizzazione nel registro ICC
+	The PDF/X output intent has no embedded profile (DestOutputProfile)	L'output intent PDF/X non ha un profilo incorporato (DestOutputProfile)
+	The PDF/X output intent has no OutputConditionIdentifier	L'output intent PDF/X non ha OutputConditionIdentifier
 	The PIN goes only to the card; PdfCraft doesn't keep it.	Il PIN va solo alla scheda; PdfCraft non lo conserva.
 	The PIN is incorrect.	Il PIN non è corretto.
 	The PKCS #11 tokens' digital IDs couldn't be listed: {e}	Impossibile elencare gli ID digitali dei token PKCS #11: {e}
@@ -3239,9 +3568,12 @@ calendar weekday	Th	Gi
 	The release is not a published stable update. Try again later.	Questa versione non è un aggiornamento stabile pubblicato. Riprova più tardi.
 	The replacement file doesn't have that many pages.	Il file sostitutivo non ha così tante pagine.
 	the request stopped without an answer	la richiesta si è interrotta senza risposta
+	The resolution of an image can't be measured	La risoluzione di un'immagine non si può misurare
 	The rest are left out of this list.	The rest are left out of this list.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Le restrizioni valgono per i destinatari senza “Tutte le autorizzazioni”. Viene applicato al salvataggio.
 	The reverse sides already scanned are kept.	I retro già acquisiti sono conservati.
+	The reverse sides were cancelled: their document was closed.	I retri sono stati annullati: il loro documento è stato chiuso.
+	The role map maps {} in a circle	La mappa dei ruoli rimanda {} in cerchio a sé stesso
 	the rows are too short: make the area taller, or use fewer rows or less row spacing	le righe sono troppo basse: rendi l'area più alta oppure usa meno righe o meno spaziatura tra le righe
 	The RSA signature value does not have the length of the key's modulus (leading zero bytes dropped or added); it was read anyway.	Il valore della firma RSA non ha la lunghezza del modulo della chiave (byte zero iniziali rimossi o aggiunti); è stato letto comunque.
 	The RSA signature's DigestInfo has no NULL parameter (older signers write it so); it was read anyway.	Il DigestInfo della firma RSA non ha il parametro NULL (alcuni firmatari meno recenti lo scrivono così); è stato letto comunque.
@@ -3252,6 +3584,7 @@ calendar weekday	Th	Gi
 	The scan produced no pages.	L’acquisizione non ha prodotto pagine.
 	The scan was cancelled at the scanner.	L’acquisizione è stata annullata sullo scanner.
 	The scan was interrupted.	L’acquisizione è stata interrotta.
+	The scan was stopped: its document was closed.	La scansione è stata interrotta: il suo documento è stato chiuso.
 	The scanner has a paper jam.	Lo scanner ha un inceppamento della carta.
 	The scanner is busy, or the feeder has no paper.	Lo scanner è occupato oppure nel caricatore non c’è carta.
 	The scanner is busy.	Lo scanner è occupato.
@@ -3289,6 +3622,9 @@ calendar weekday	Th	Gi
 	The signature {names} locks this field.	La firma {names} blocca questo campo.
 	The signature's byte range does not exclude exactly its contents.	L'intervallo di byte della firma non esclude esattamente il suo contenuto.
 	The signature's byte range does not match the file.	L'intervallo di byte della firma non corrisponde al file.
+	The signature's signed attributes have no content type, which CMS requires; it was read anyway.	Gli attributi firmati non hanno un tipo di contenuto, che CMS richiede; la firma è stata letta comunque.
+	The signature's signed attributes have no message digest, so the signature does not cover the document.	Gli attributi firmati della firma non hanno l'impronta del messaggio, quindi la firma non copre il documento.
+	The signature's signed attributes name a content type other than data, so it is not a signature of the document.	Gli attributi firmati della firma indicano un tipo di contenuto diverso da dati, quindi non è una firma del documento.
 	The signature's timestamp token could not be verified ({}).	Impossibile verificare il token della marca temporale della firma ({}).
 	The signature's timestamp token does not cover the signature value.	Il token della marca temporale della firma non copre il valore della firma.
 	The signed content is a constructed (segmented) OCTET STRING, as BER allows; it was read anyway.	Il contenuto firmato è una OCTET STRING costruita (segmentata), come consentito da BER; è stato letto comunque.
@@ -3312,14 +3648,18 @@ calendar weekday	Th	Gi
 	the signing service rejected the user name or password	il servizio di firma ha rifiutato il nome utente o la password
 	The smart card's digital IDs couldn't be listed: {e}	Impossibile elencare gli ID digitali della smart card: {e}
 	The split files aren't protected: the original's security settings don't carry over.	I file divisi non sono protetti: le impostazioni di sicurezza dell’originale non vengono mantenute.
+	The spot colour {} has an alternate that can't be converted to CMYK yet	Il colore spot {} ha uno spazio alternativo che non si può ancora convertire in CMYK
 	The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now.	I caratteri standard non possono disegnare “{c}” ({code}). Per ora si possono aggiungere come testo solo caratteri dell'Europa occidentale.
 	The standard it must meet and where the file goes	Lo standard da rispettare e la destinazione del file
+	The standard structure type {} is mapped to a type that isn't standard	Il tipo di struttura standard {} è associato a un tipo non standard
+	The structure type {} isn't standard and isn't mapped to a standard type	Il tipo di struttura {} non è standard e non è associato a un tipo standard
 	the tesseract engine is not available in the web build	il motore tesseract non è disponibile nella versione web
 	the tesseract program was not found (install it, or add it to the PATH)	il programma tesseract non è stato trovato (installalo o aggiungilo al PATH)
 	The tesseract program, run as an external process	Il programma tesseract, eseguito come processo esterno
 	The text is the same	Il testo è identico
 	the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)	i modelli di riconoscimento del testo non sono installati (reinstalla PdfCraft o imposta PDFCRAFT_MODELS sulla cartella che li contiene)
 	The text reflows to the reader's screen and font size, in chapters, with the bookmarks as the contents.	Il testo si adatta allo schermo e alla dimensione del carattere del lettore, in capitoli, con i segnalibri come sommario.
+	The timestamp authority's certificate is not issued for time stamping.	Il certificato dell'autorità di marcatura temporale non è rilasciato per la marcatura temporale.
 	The timestamp authority's certificate was not valid at the time of timestamping.	Il certificato dell'autorità di marcatura temporale non era valido al momento della marcatura.
 	The timestamp contents are not hexadecimal.	Il contenuto della marca temporale non è esadecimale.
 	The timestamp has no valid byte range.	La marca temporale non ha un intervallo di byte valido.
@@ -3328,22 +3668,35 @@ calendar weekday	Th	Gi
 	The timestamp token is valid, but the timestamp authority is not in your list of trusted certificates.	Il token della marca temporale è valido, ma l'autorità di marcatura temporale non è nel tuo elenco di certificati attendibili.
 	The timestamp's byte range does not exclude exactly its contents.	L'intervallo di byte della marca temporale non esclude esattamente il suo contenuto.
 	The timestamp's byte range does not match the file.	L'intervallo di byte della marca temporale non corrisponde al file.
+	The tint transform of the spot colour {} can't be read or evaluated	La trasformazione di tinta del colore spot {} non si può leggere né calcolare
+	The tint transform of the spot colour {} can't be resampled into CMYK exactly	La trasformazione di tinta del colore spot {} non si può ricampionare esattamente in CMYK
 	The title in the metadata and the document information differ	I titoli nei metadati e nelle informazioni del documento non coincidono
 	the title must not be empty	il titolo non può essere vuoto
 	The token has its own PIN pad or biometric reader; it will ask for the PIN itself.	Il token dispone di un proprio tastierino PIN o lettore biometrico; chiederà il PIN autonomamente.
+	The Trapped key and the metadata's pdf:Trapped disagree	La chiave Trapped e il pdf:Trapped dei metadati non coincidono
 	The trim box is kept where it is, so the printed page cuts the same.	Il riquadro di rifilo resta dov'è, così la pagina stampata si taglia allo stesso modo.
 	The value is shown as typed.	Il valore viene mostrato così come digitato.
+	The value {value} of {key} in {type} is deprecated since PDF {since}	Il valore {value} di {key} in {type} è deprecato da PDF {since}
+	The value {value} of {key} in {type} is from PDF {since}, later than the file's PDF {version}	Il valore {value} di {key} in {type} è di PDF {since}, successivo al PDF {version} del file
+	The viewer preferences have no DisplayDocTitle entry	Le preferenze del visualizzatore non hanno la voce DisplayDocTitle
 	the website did not confirm that it stored the file	il sito web non ha confermato di aver salvato il file
 	The window should show a meaningful title rather than the file name. Set a title and Initial View > Show: Document Title.	La finestra dovrebbe mostrare un titolo significativo anziché il nome del file. Imposta un titolo e Vista iniziale > Mostra: Titolo documento.
 	The window shows the file name, not the title (Initial View > Show)	La finestra mostra il nome del file, non il titolo (Vista iniziale > Mostra)
 	The Windows store's digital IDs couldn't be listed: {e}	Impossibile elencare gli ID digitali dell'archivio di Windows: {e}
+	The XFA form requires dynamic rendering (dynamicRender)	Il modulo XFA richiede la visualizzazione dinamica (dynamicRender)
+	The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour	Lo spazio colore {} non è consentito: PDF/X-1a ammette solo CMYK, grigio e colori spot
+	The {} extends beyond the BleedBox	{} esce dal BleedBox
+	The {} extends beyond the CropBox	{} esce dal CropBox
+	The {} extends beyond the MediaBox	{} esce dal MediaBox
 	their appearances as well as the page	i loro aspetti oltre alla pagina
 	There are no other pages in that range.	Non ci sono altre pagine in questo intervallo.
 	there are no pages to print	non ci sono pagine da stampare
 	There are no redaction marks (mark text, areas or pages first)	Non ci sono segni di oscuramento (contrassegna prima testo, aree o pagine)
 	There are no redaction marks to apply	Non ci sono segni di oscuramento da applicare
 	there are no redaction marks to apply	non ci sono segni di oscuramento da applicare
+	There is more than one PDF/X output intent	C'è più di un output intent PDF/X
 	There is no folder to save the digital ID in.	Non c'è una cartella in cui salvare l'ID digitale.
+	There is no PDF/X output intent (GTS_PDFX)	Non c'è un output intent PDF/X (GTS_PDFX)
 	There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it.	In questa pagina non c'è testo selezionabile. Se è una scansione o un'immagine di testo, riconosci il testo per poterlo selezionare.
 	These files can't be read, so they won't be in the combined PDF:	Questi file non si possono leggere, quindi non saranno nel PDF combinato:
 	These measurements differ by more than 2%: check them.	Queste misure differiscono di oltre il 2%: controllale.
@@ -3352,11 +3705,13 @@ calendar weekday	Th	Gi
 	Thick	Spesso
 	Thin	Sottile
 	Thinking… {s}s	Sta pensando… {s} s
+	Thinnest line	Linea più sottile
 	This area has too many overlapping paths; intersection snapping is limited.	Quest'area ha troppi tracciati sovrapposti; l'aggancio alle intersezioni è limitato.
 	This cannot be undone: applying redactions clears the undo history.	Non si può annullare: applicare i segni di oscuramento cancella la cronologia degli annullamenti.
 	This certificate is in your list of trusted certificates.	Questo certificato è nel tuo elenco di certificati attendibili.
 	This certificate is not trusted. Signatures made with it show an unknown identity.	Questo certificato non è attendibile. Le firme apposte con esso mostrano un'identità sconosciuta.
 	This certificate is trusted through a certificate above it in the chain.	Questo certificato è attendibile tramite un certificato superiore nella catena.
+	This check needs the Accessibility Checker, which isn't available here	Questo controllo richiede il controllo accessibilità, che qui non è disponibile
 	This comment's appearance can't be changed yet.	L'aspetto di questo commento non può ancora essere modificato.
 	This compatibility level supports only plain ASCII passwords.	Questo livello di compatibilità supporta solo password in ASCII semplice.
 	This dialog shows the details of a certificate and its chain.	Questa finestra mostra i dettagli di un certificato e della sua catena.
@@ -3378,6 +3733,7 @@ calendar weekday	Th	Gi
 	This document has no signature that can be removed.	Questo documento non ha firme che si possano rimuovere.
 	This document has no signatures.	Questo documento non ha firme.
 	This document has no tagged figures.	Questo documento non ha figure con tag.
+	This document has no text to make bookmarks from.	Questo documento non ha testo da cui creare segnalibri.
 	This document has no XMP metadata.	Questo documento non ha metadati XMP.
 	This document has no {kind} to change	Questo documento non ha {kind} da modificare
 	This document has not been modified since this signature was applied.	Il documento non è stato modificato dopo l'applicazione di questa firma.
@@ -3439,6 +3795,7 @@ calendar weekday	Th	Gi
 	This printer only prints one-sided.	Questa stampante stampa solo su un lato.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Il driver di questa stampante non accetta le impostazioni fronte-retro da altri programmi, quindi vale la sua impostazione. Modificala in Proprietà…
 	this signature can't be removed on its own	questa firma non può essere rimossa da sola
+	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Questa firma usa una chiave RSA più corta di 2048 bit, che oggi non è più considerata abbastanza sicura per le firme. Risulta ancora valida, ma è meglio non farci affidamento.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Questa firma usa RIPEMD-160, un algoritmo di hash a 160 bit obsoleto e non più consigliato per le firme. Risulta ancora valida, ma non andrebbe considerata affidabile.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	Questa firma usa SHA-1, un algoritmo di hash debole per cui sono state dimostrate collisioni. Risulta ancora valida perché molti documenti firmati anni fa lo usano, ma non andrebbe considerata affidabile.
 	this signing service can't be used: it needs OAuth sign-in in a browser, which PdfCraft doesn't support yet	questo servizio di firma non può essere usato: richiede l'accesso OAuth in un browser, che PdfCraft non supporta ancora
@@ -3471,6 +3828,7 @@ calendar weekday	Th	Gi
 	Too many windows are open	Troppe finestre aperte
 	Too many windows for this document	Troppe finestre per questo documento
 	Took too long to read	Took too long to read
+	Toolbar size	Dimensione della barra degli strumenti
 	Tools panel side	Lato del pannello Strumenti
 	Tools shown in All tools	Strumenti mostrati in Tutti gli strumenti
 	Tooltip	Descrizione comando
@@ -3484,6 +3842,8 @@ calendar weekday	Th	Gi
 	Transfer format: {format}.	Formato di trasferimento: {format}.
 	Transform image	Trasforma immagine
 	Translate with AI	Traduci con IA
+	Trapped is {}, but it must be /True or /False	Trapped è {}, ma deve essere /True o /False
+	Trapped key	Chiave Trapped
 	Trim marks	Segni di rifilo
 	Trim the picture with its handles; Enter or Done applies	Ritaglia l'immagine con le maniglie; Invio o Fatto applica
 	Trust	Attendibilità
@@ -3540,6 +3900,7 @@ signature pad	Type	Digita
 	Unsaved changes to this document are saved in the new file too.	Anche le modifiche non salvate di questo documento vengono salvate nel nuovo file.
 	Unsigned signature field	Campo firma non firmato
 	Unsigned signature field: {name}	Campo firma non firmato: {name}
+	Unspecified	Non specificato
 	Unsupported measurements	Misure non supportate
 	Untagged content	Contenuto senza tag
 	Update background	Aggiorna sfondo
@@ -3560,9 +3921,11 @@ signature pad	Type	Digita
 	Use a signature creation device (PKCS #11 module: smart card, token, CloudSigner for mSzafir)	Usa un dispositivo per la creazione della firma (modulo PKCS #11: smart card, token, CloudSigner per mSzafir)
 	Use a smart card or token	Usa una smart card o un token
 	Use basic detection	Usa rilevamento di base
+	Use Column Order	Usa l'ordine per colonne
 	Use Current Properties as New Defaults	Usa le proprietà correnti come nuove predefinite
 	Use custom DPI	Usa DPI personalizzati
 	Use default font	Usa il carattere predefinito
+	Use Document Structure	Usa la struttura del documento
 	Use each image's embedded DPI; use 72 DPI when it is absent.	Usa i DPI incorporati in ogni immagine; usa 72 DPI quando mancano.
 	Use Flate to encode streams that are not encoded	Usa Flate per codificare i flussi non codificati
 	Use guided actions	Usa azioni guidate
@@ -3572,6 +3935,7 @@ signature pad	Type	Digita
 	Use now	Usa ora
 	Use overlay text	Usa testo sovrapposto
 	Use print production	Usa produzione di stampa
+	Use Row Order	Usa l'ordine per righe
 	Use system setting	Usa impostazioni di sistema
 	Use system title bar	Usa la barra del titolo di sistema
 	Use the chosen engine's reading alone	Usa solo la lettura del motore scelto
@@ -3608,6 +3972,7 @@ certificate	Validity starts	Inizio validità
 	Verified	Verificata
 	verified	verificata
 	VERIFIED %	VERIFICATE %
+	Verifies the file against the standard, without changing it	Verifica il file rispetto allo standard, senza modificarlo
 	Verify	Verifica
 	Verify PDF/UA	Verifica PDF/UA
 	Verify PDF/X	Verifica PDF/X
@@ -3615,6 +3980,7 @@ certificate	Validity starts	Inizio validità
 certificate	Version	Versione
 	Version {v}	Versione {v}
 	Vertex	Vertice
+	Vertical layout	Disposizione verticale
 	Vertical resolution	Risoluzione verticale
 	Vertical reversed	Verticale invertito
 	Vertical text cannot be moved with this selection.	Il testo verticale non può essere spostato con questa selezione.
@@ -3685,6 +4051,7 @@ document scrollbar width	Wide	Larga
 	You can keep up to {n} signatures. Remove one to add another.	Puoi conservare fino a {n} firme. Rimuovine una per aggiungerne un'altra.
 	You can pin up to {n} folders. Unpin one first.	Puoi fissare fino a {n} cartelle. Rimuovine prima una.
 	You choose where the new version is saved. Continue?	Scegli tu dove salvare la nuova versione. Continuare?
+	You have version {c}. All releases are listed at {page}.	Hai la versione {c}. Tutte le versioni sono elencate su {page}.
 	You have version {c}. Download the new version from its release page.	Hai la versione {c}. Scarica la nuova versione dalla sua pagina di rilascio.
 	Your default email app can't take a file from PdfCraft.	L'app di posta predefinita non può ricevere un file da PdfCraft.
 	Your email app couldn't log on to your mailbox.	L'app di posta non è riuscita ad accedere alla tua casella.
@@ -3699,10 +4066,12 @@ document scrollbar width	Wide	Larga
 	Zoom (Z)	Zoom (Z)
 	Zoom in	Aumenta ingrandimento
 	Zoom in ({key})	Aumenta ingrandimento ({key})
+	Zoom in (⌘+)	Ingrandisci (⌘+)
 	Zoom in / out (also pinch or {key}-scroll)	Aumenta/riduci ingrandimento (anche con pizzico o {key} + rotellina)
 	Zoom in / out (also pinch or ⌘-scroll)	Ingrandisci / riduci (anche con il pizzico o ⌘+scorrimento)
 	Zoom out	Riduci ingrandimento
 	Zoom out ({key})	Riduci ingrandimento ({key})
+	Zoom out (⌘−)	Riduci (⌘−)
 	Zoom to page level	Adatta alla pagina
 	Zoom — type a percentage and press Enter	Zoom: digita una percentuale e premi Invio
 	{0}: {1}	{0}: {1}
@@ -3727,7 +4096,21 @@ document scrollbar width	Wide	Larga
 	{file} is too large for a stamp (at most {n} MB)	{file} è troppo grande per un timbro (massimo {n} MB)
 	{file}: there is no such file.	{file}: questo file non esiste.
 	{folder} is already pinned to Home	{folder} è già fissata sulla Home
+	{font}, {size} pt	{font}, {size} pt
+	{key} in {type} breaks the rule {rule}	{key} in {type} viola la regola {rule}
+	{key} in {type} is a {found}, which is from PDF {since}, later than the file's PDF {version}	{key} in {type} è un {found}, che è di PDF {since}, successivo al PDF {version} del file
+	{key} in {type} is deprecated since PDF {since}	{key} in {type} è deprecato da PDF {since}
+	{key} in {type} is from PDF {since}, later than the file's PDF {version}	{key} in {type} è di PDF {since}, successivo al PDF {version} del file
+	{key} in {type} is {found}, but must be {expected}	{key} in {type} è {found}, ma deve essere {expected}
+	{key} in {type} is {value}, which breaks the rule {rule}	{key} in {type} è {value}, che viola la regola {rule}
+	{key} in {type} is {value}, which is not one of {allowed}	{key} in {type} è {value}, che non è tra {allowed}
+	{key} in {type} matches none of the types it may have ({candidates})	{key} in {type} non corrisponde a nessuno dei tipi ammessi ({candidates})
+	{key} in {type} must be a direct object, not a reference	{key} in {type} deve essere un oggetto diretto, non un riferimento
+	{key} in {type} must be an indirect reference	{key} in {type} deve essere un riferimento indiretto
+	{key} in {type} must be {expected} when {rule}	{key} in {type} deve essere {expected} quando {rule}
+	{key} in {type} refers to object {object}, which doesn't exist	{key} in {type} rimanda all'oggetto {object}, che non esiste
 	{key} is already used by “{other}”.	{key} è già usato da «{other}».
+	{key} is not an entry of {type} in the model	{key} non è una voce di {type} nel modello
 	{key} was taken from “{other}”, which now has no shortcut.	{key} è stato tolto a «{other}», che ora non ha scorciatoie.
 	{kind} field	Campo {kind}
 	{kind} Properties	Proprietà {kind}
@@ -3773,6 +4156,7 @@ document scrollbar width	Wide	Larga
 	{n} instances	{n} occorrenze
 	{n} issues	{n} problemi
 @plural	{n} item discarded|{n} items discarded	{n} elemento eliminato|{n} elementi eliminati
+	{n} lines	{n} righe
 	{n} marks	{n} segni
 	{n} match(es) marked for redaction.	Corrispondenze contrassegnate per l'oscuramento: {n}.
 	{n} measurements use an unsupported format and are left out.	Misure in un formato non supportato, escluse: {n}.
@@ -3784,12 +4168,16 @@ document scrollbar width	Wide	Larga
 	{n} pages and no bookmarks	{n} pagine e nessun segnalibro
 	{n} pages could not be searched; results are incomplete.	Impossibile cercare in {n} pagine; i risultati sono incompleti.
 	{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied.	{n} pagine contengono più contenuto di quanto PdfCraft possa leggere, la pagina {page} per prima: parti di esse non vengono disegnate e solo una parte del loro testo può essere cercata o copiata.
+	{n} pages scanned	{n} pagine acquisite
 	{n} pages selected	{n} pagine selezionate
 	{n} pages selected.	{n} pagine selezionate.
 	{n} pages were scanned.	Sono state acquisite {n} pagine.
 @plural	{n} page|{n} pages	{n} pagina|{n} pagine
 @plural	{n} pixel|{n} pixels	{n} pixel|{n} pixel
 @plural	{n} reply|{n} replies	{n} risposta|{n} risposte
+@plural	{n} comment|{n} comments	{n} commento|{n} commenti
+@plural	{n} file|{n} files	{n} file|{n} file
+@plural	{n} result|{n} results	{n} risultato|{n} risultati
 	{n} selected	Selezionati: {n}
 	{n} tags	{n} tag
 	{n} word(s) or phrase(s)	Parole o frasi: {n}
@@ -3800,6 +4188,9 @@ document scrollbar width	Wide	Larga
 	{rule} - {status}	{rule} - {status}
 	{signers} signers; details of the first are shown	{signers} firmatari; sono mostrati i dettagli del primo
 	{s} action	Azione {s}
+	{type} has {count} elements, but they come in sets of {n}	{type} ha {count} elementi, ma vanno a gruppi di {n}
+	{type} has {count} elements, more than the {max} it allows	{type} ha {count} elementi, più dei {max} consentiti
+	{type} lacks the required entry {key}	In {type} manca la voce obbligatoria {key}
 	{ty} element on page {p}: {what}	Elemento {ty} a pagina {p}: {what}
 	{ty} element: {what}	Elemento {ty}: {what}
 	{verb} as "{name}"	{verb} come “{name}”
@@ -3816,8 +4207,15 @@ document scrollbar width	Wide	Larga
 	{why} ({n})	{why} ({n})
 	{words} on {pages}	{words} in {pages}
 	{w} × {h} in, {pxw} × {pxh} pixels, {size}	{w} × {h} in, {pxw} × {pxh} pixel, {size}
+	{} annotation on page {p} has no description (Contents), and its tag no alternate text	L'annotazione {} a pagina {p} non ha una descrizione (Contents) e il suo tag non ha testo alternativo
+	{} annotation on page {p} is in a {ty} tag, not {want}	L'annotazione {} a pagina {p} si trova in un tag {ty}, non {want}
 	{} annotation on page {p} isn't tagged	L'annotazione {} a pagina {p} non ha tag
+	{} annotation on page {p}: its description has no language (Lang)	Annotazione {} a pagina {p}: la sua descrizione non ha una lingua (Lang)
 	{} annotations aren't allowed	Le annotazioni {} non sono consentite
+	{} colour can't be converted to CMYK yet	Il colore {} non si può ancora convertire in CMYK
+	{} colour doesn't match the output intent's colour space	Il colore {} non corrisponde allo spazio colore dell'output intent
+	{} compliance	Conformità {}
+	{} needs the printing condition's ICC profile embedded for RGB or device-independent colour: choose a profile file	{} richiede il profilo ICC della condizione di stampa incorporato per il colore RGB o indipendente dal dispositivo: scegli un file di profilo
 	ΔLOC	ΔLOC
 	— (protection is applied when you save)	— (la protezione viene applicata al salvataggio)
 	“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one.	“{name}” è cambiato sul disco dopo l’apertura o l’ultimo salvataggio. Salvando ora, quella versione più recente viene sostituita da questa.
@@ -3831,3 +4229,7 @@ document scrollbar width	Wide	Larga
 	This document's script is asking	Lo script di questo documento chiede
 	Document: {name}	Documento: {name}
 	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Questa richiesta proviene dal documento, non da PdfCraft. Inserisci una password solo se ti fidi di questo documento.
+	… and {} more on this page	… e altri {} in questa pagina
+theme	Appearance	Aspetto
+review-suggestion	Replace text	Sostituisci il testo
+review-suggestion	Replacement text	Testo sostitutivo
