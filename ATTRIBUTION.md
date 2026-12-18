@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian DesignCraft catalog
+
+OpenAI Codex drafted 2,862 clean-room Persian rows in `locales/fa/designcraft.tsv`, using the plain meaning of the English keys exported from `storytold/designcraft@ef2f45da59c7aa351a439111449a892928490ba0` and reusing this repository's Persian terminology. The inventory combines English keys from the app's Rust translation tables with literal production translation lookups, preserving the exported contexts for typography, tables, grids, articles and dictionaries. All 3,361 exported keys resolve through 2,862 app rows and 499 shared fallback rows. Four domain-specific shared-key overrides give Fill, Screen, Stroke and the Type menu their publishing meanings. The 2,858 eligible rows are listed in `drafts/fa/designcraft.tsv`; the four shared-key overrides are ineligible for app Draft lists and likewise await native-speaker review. No other product's localisation, string table or translated UI was consulted or copied. Product names, format identifiers and keyboard symbols retain their original spelling where appropriate. Native-speaker review and live Persian/RTL UI verification remain pending; this change supplies catalog data and does not enable Persian in the app's runtime.
