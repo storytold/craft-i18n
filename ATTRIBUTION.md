@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian Craft Launcher catalog
+
+OpenAI Codex drafted 894 clean-room Persian rows in `locales/fa/craft-launcher.tsv`, using the plain meaning of the English keys from `storytold/craft-launcher@c19dc3544bb22a83f61780b7860907f0fb6a2b81` and existing Persian terminology in this repository. The key export combines all embedded launcher TSV catalog keys with literal translation lookups in Rust source under `crates/` and `apps/`. Its 1,006 context/source keys include eight source keys absent from the existing launcher catalogs; all resolve through the Persian app or shared catalog. The 852 eligible app rows are listed in `drafts/fa/craft-launcher.tsv`; 42 `@id` labels cannot be listed for Weblate review. No native speaker has reviewed these additions. Product names and technical identifiers retain their original spelling where appropriate. The pre-cutover launcher catalog is generated from these rows and their shared fallbacks, with Persian plural forms for integer counts 0 and 1 together and all other counts separately.
