@@ -594,6 +594,16 @@ recorded. 9 of the new rows are listed in `drafts/he/vectorcraft.tsv`; the other
 strings that other locales hold in their `common.tsv`, which a draft list cannot name. The app's `@msgplural`
 rows and its RTF `@msg` row are not carried over, as for vectorcraft#8695 above.
 
+## VectorCraft: Hebrew word choices from craft-i18n#696 (2026-12-18)
+
+Eight rows of `locales/he/vectorcraft.tsv` are corrected by Yonatan Langer (@yonatan-langer83), a native
+Hebrew speaker, with Claude Code (AI-assisted), checked against the other `he` catalogs. Five follow the picks
+posted on craft-i18n#696: `Downloaded {what}` (plain and `@msg`) `הורדת {what} הושלמה`; `Chevron` `שברון`, as
+in `Chevron Arrow`; `Diamond (open)` `מעוין (פתוח)`, the shape, as in `Diamonds`; and `Zoom with Mouse Wheel`
+`שינוי גודל התצוגה בגלגלת העכבר`, in the wording of `Zoom In`. Three more: `Minus Front` and `Minus Back`
+become `חיסור אובייקט קדמי` and `חיסור אובייקט אחורי` (the Pathfinder operations, which `חסר` misread), and
+`Type` gets a VectorCraft override `טקסט` of the shared `סוג`, as the PhotoCraft catalog has.
+
 ## Hindi shared catalog additions
 
 Nine rows were added to `locales/hi/common.tsv` from the plain meaning of their English source text.
