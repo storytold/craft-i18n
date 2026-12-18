@@ -667,3 +667,9 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Slovak additions for four apps
+
+@lachyboy used OpenAI Codex to translate 521 Craft Launcher, 209 VectorCraft, 165 CADCraft and
+51 FilmCraft strings from English and correct the FilmCraft Script panel name. The contributor
+is a native Slovak speaker. These changes have not had manual native-speaker review.
