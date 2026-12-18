@@ -1,0 +1,2098 @@
+# Swedish (sv) interface catalog for SoundCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	 "{name}" is used by {users}	 ”{name}” används av {users}
+	 (alternate playlist)	 (alternativ spellista)
+	 (resampled to the device rate)	 (omsamplad till enhetens frekvens)
+	 It is used by {users}	 Den används av {users}
+	 The file stays on disk.	 Filen ligger kvar på disken.
+	 The files stay on disk.	 Filerna ligger kvar på disken.
+	 They are used by {users}	 De används av {users}
+	 {n} of the files are used by {users}	 {n} av filerna används av {users}
+	(redo) {r}	(gör om) {r}
+	+	+
+	+ Marker	+ Markör
+	+ Selection	+ Markering
+	+Bin	+Bin
+	+LOC	+LOC
+	/	/
+	0 dB	0 dB
+	0 frames	0 bildrutor
+	0 samples	0 samplingar
+	0.5 seconds	0,5 sekunder
+	1	1
+	1 bar	1 takt
+	1 foot	1 fot
+	1 frame	1 bildruta
+	1 ms	1 ms
+	1 sample	1 sampling
+	1 second	1 sekund
+	1 subframe	1 delbildruta
+	1 track	1 spår
+	1 {what}	1 {what}
+	1 — Shortest	1 — Kortast
+	1/16 note	1/16-not
+	1/2 frame	1/2 bildruta
+	1/2 note	1/2-not
+	1/32 note	1/32-not
+	1/4 frame	1/4 bildruta
+	1/4 note	1/4-not
+	1/64 note	1/64-not
+	1/8 note	1/8-not
+	10 ms	10 ms
+	10 samples	10 samplingar
+	100 dB in 1.00 s	100 dB på 1,00 s
+	100 ms	100 ms
+	100 samples	100 samplingar
+	1000 samples	1000 samplingar
+	10000 samples	10000 samplingar
+	16-bit	16 bitar
+	1st Order Ambisonics	Ambisonics av 1:a ordningen
+	2	2
+	2 samples	2 samplingar
+	2.00 seconds	2,00 sekunder
+	24-bit	24 bitar
+	25 minutes	25 minuter
+	29.97 Drop	29,97 Drop
+	2nd Order Ambisonics	Ambisonics av 2:a ordningen
+	3	3
+	3 Seconds	3 sekunder
+	30 frames	30 bildrutor
+	32-bit float	32-bitars flyttal
+	3rd Order Ambisonics	Ambisonics av 3:e ordningen
+	4	4
+	4th Order Ambisonics	Ambisonics av 4:e ordningen
+	5	5
+	5 frames	5 bildrutor
+	5 minutes	5 minuter
+	5.0	5.0
+	5.0.2	5.0.2
+	5.0.4	5.0.4
+	5.1	5.1
+	5.1.2	5.1.2
+	5.1.4	5.1.4
+	59.94 Drop	59,94 Drop
+	5th Order Ambisonics	Ambisonics av 5:e ordningen
+	6.0	6.0
+	6.1	6.1
+	6th Order Ambisonics	Ambisonics av 6:e ordningen
+	7.0	7.0
+	7.0 SDDS	7.0 SDDS
+	7.0.2	7.0.2
+	7.0.4	7.0.4
+	7.0.6	7.0.6
+	7.1	7.1
+	7.1 SDDS	7.1 SDDS
+	7.1.2	7.1.2
+	7.1.4	7.1.4
+	7.1.6	7.1.6
+	7th Order Ambisonics	Ambisonics av 7:e ordningen
+	9.0.4	9.0.4
+	9.0.6	9.0.6
+	9.1.4	9.1.4
+	9.1.6	9.1.6
+	<ALL>	<ALLA>
+	<factory default>	<fabriksstandard>
+	@{}: {} PRs, {} commits, +{} / −{} lines (Δ {}), +{} / −{} binary assets, {} – {}	@{}: {} PR:er, {} commits, +{} / −{} rader (Δ {}), +{} / −{} binära resurser, {} – {}
+@msg	`at` required	`at` krävs
+@msg	`bars`/`beats` must describe a positive length	`bars`/`beats` måste beskriva en positiv längd
+@msg	`buffer_size` must be a number in 16..=8192 or null	`buffer_size` måste vara ett tal i 16..=8192 eller null
+@msg	`bus` required	`bus` krävs
+@msg	`by` is required	`by` krävs
+@msg	`clip` id required	id för `clip` krävs
+@msg	`clip` required	`clip` krävs
+@msg	`clips` must be an array of ids	`clips` måste vara en lista med id:n
+@msg	`color` components must be integers 0..=255	komponenterna i `color` måste vara heltal i 0..=255
+@msg	`color` must be [r,g,b] or a palette index	`color` måste vara [r,g,b] eller ett palettindex
+@msg	`color` must be [r,g,b] or null	`color` måste vara [r,g,b] eller null
+@msg	`db` (number) required	`db` (tal) krävs
+@msg	`db` or `delta_db` required	`db` eller `delta_db` krävs
+@msg	`db` required	`db` krävs
+@msg	`device` must be a string or null	`device` måste vara en sträng eller null
+@msg	`dir` required	`dir` krävs
+@msg	`end_bpm` required	`end_bpm` krävs
+@msg	`feet_frames` required (F+FF)	`feet_frames` krävs (F+FF)
+@msg	`folder` is not a folder track	`folder` är inte ett mappspår
+@msg	`folder` required	`folder` krävs
+@msg	`format` required	`format` krävs
+@msg	`from` slot	`from`-plats
+@msg	`index` required	`index` krävs
+@msg	`name` and `suffix` together must be at most {n} characters	`name` och `suffix` tillsammans får vara högst {n} tecken
+@msg	`name` must not be empty	`name` får inte vara tomt
+@msg	`name` required	`name` krävs
+@msg	`new_name` required	`new_name` krävs
+@msg	`new_tracks: false` needs `track` or a selected audio track	`new_tracks: false` kräver `track` eller ett markerat ljudspår
+@msg	`number`, `zeros` and `suffix` need a `name`	`number`, `zeros` och `suffix` kräver ett `name`
+@msg	`pan` (number) required	`pan` (tal) krävs
+@msg	`param` required	`param` krävs
+@msg	`params` must be an object	`params` måste vara ett objekt
+@msg	`params` must be an object of numbers	`params` måste vara ett objekt med tal
+@msg	`path` or `paths` required	`path` eller `paths` krävs
+@msg	`path` required	`path` krävs
+@msg	`playlist` index required	index för `playlist` krävs
+@msg	`plugin` required	`plugin` krävs
+@msg	`process` required	`process` krävs
+@msg	`rows` must be an array	`rows` måste vara en lista
+@msg	`rows` must contain 1–128 rows	`rows` måste innehålla 1–128 rader
+@msg	`slot` must be 0..{n} or a..j	`slot` måste vara 0..{n} eller a..j
+@msg	`slot` must be 0..{n} or a..{m}	`slot` måste vara 0..{n} eller a..{m}
+@msg	`slot` must be a number or a letter	`slot` måste vara ett tal eller en bokstav
+@msg	`slot` required	`slot` krävs
+@msg	`source` id required	id för `source` krävs
+@msg	`state` is not valid base64 (or is too large)	`state` är inte giltig base64 (eller är för stort)
+@msg	`state` must be a base64 string or null	`state` måste vara en base64-sträng eller null
+@msg	`timecode` required (HH:MM:SS:FF)	`timecode` krävs (HH:MM:SS:FF)
+@msg	`to` required	`to` krävs
+@msg	`to` slot	`to`-plats
+@msg	`track` is not a MIDI or instrument track	`track` är inte ett MIDI- eller instrumentspår
+@msg	`track` required	`track` krävs
+@msg	`tracks` must be an array of track ids or names	`tracks` måste vara en lista med spår-id:n eller namn
+@msg	`value` must be a number	`value` måste vara ett tal
+@msg	`value` required	`value` krävs
+@msg	`vca` must be a VCA Master track	`vca` måste vara ett VCA-masterspår
+@msg	`view` required	`view` krävs
+@msg	`{c}` is not available: {why}	`{c}` är inte tillgängligt: {why}
+@msg	`{k}` must be a number	`{k}` måste vara ett tal
+@msg	`{k}` must be a whole number from 0 to {max}	`{k}` måste vara ett heltal från 0 till {max}
+@msg	`{k}` must be an array of ids	`{k}` måste vara en lista med id:n
+@msg	`{k}` must be text	`{k}` måste vara text
+@msg	`{k}` required	`{k}` krävs
+@msg	`{name}` has more than a day of clips to scan	`{name}` har mer än ett dygns klipp att skanna
+@msg	`{name}` has no parameter `{param}`	`{name}` har ingen parameter `{param}`
+@msg	`{name}` has no parameter(s): {list}	`{name}` saknar parameter(ar): {list}
+@msg	`{name}` is a hosted plugin; AudioSuite runs built-in plugins only (engine.plugins)	`{name}` är en extern plugin; AudioSuite kör endast inbyggda plugins (engine.plugins)
+@msg	`{name}` is not a built-in instrument	`{name}` är inte ett inbyggt instrument
+@msg	`{name}` is not a Video track	`{name}` är inte ett videospår
+@msg	`{name}` is used by {n} clip{plural} on the timeline; pass `with_clips: true` to remove them too	`{name}` används av {n} klipp på tidslinjen (`clip{plural}`); ange `with_clips: true` för att ta bort dem också
+@msg	`{path}` has no track named `{n}`	`{path}` har inget spår med namnet `{n}`
+@msg	`{plugin}` has no parameter `{k}`	`{plugin}` har ingen parameter `{k}`
+@msg	`{plugin}` is not an instrument	`{plugin}` är inte ett instrument
+	A bounce is already running	En nedmixning pågår redan
+	A browser with WebGPU or WebGL2 is required.	En webbläsare med WebGPU eller WebGL2 krävs.
+@msg	a bus named `{name}` exists	en buss med namnet `{name}` finns redan
+	a clip on the timeline, which is removed too.	ett klipp på tidslinjen, som också tas bort.
+@msg	a group named `{name}` already exists	en grupp med namnet `{name}` finns redan
+@msg	a group needs at least one track	en grupp behöver minst ett spår
+@msg	a single creation is limited to 128 tracks	högst 128 spår kan skapas åt gången
+@msg	a track named `{name}` already exists	ett spår med namnet `{name}` finns redan
+	Ableton Link	Ableton Link
+	About SoundCraft	Om SoundCraft
+	Activate HEAT	Aktivera HEAT
+	Active audio end time is unknown (invalid session sample rate)	Sluttiden för aktivt ljud är okänd (ogiltig samplingsfrekvens för sessionen)
+	Active audio ends at {seconds:.2} seconds	Aktivt ljud slutar vid {seconds:.2} sekunder
+	Active plugin instances: {plugins}	Aktiva plugin-instanser: {plugins}
+	Add a row below	Lägg till en rad nedanför
+	Add Automation Breakpoint	Lägg till automatiseringspunkt
+	Add Key Change...	Lägg till tonartsbyte...
+	Add MIDI Note	Lägg till MIDI-not
+	Add New Playlists	Lägg till nya spellistor
+	Add Note	Lägg till not
+	Additional Empty Bars in the Score Editor	Ytterligare tomma takter i partiturredigeraren
+	Adds ±1 LSB triangular dither when writing 16- or 24-bit files. Leave it off when the master chain already dithers.	Lägger till ±1 LSB triangulär dither vid skrivning av 16- eller 24-bitarsfiler. Lämna avstängt om masterkedjan redan applicerar dither.
+	Adjusting Pinned Area Resizes Tracks	Justering av fäst område ändrar storlek på spår
+	Advanced Meter Type Settings	Avancerade inställningar för mätartyp
+	Advanced Video Logging	Avancerad videologgning
+	AFL (After Fader Listen)	AFL (lyssning efter regel)
+	After Every Pass	Efter varje passering
+	After Playback	Efter uppspelning
+	After Write Pass, Switch To	Efter skrivpassering, byt till
+	AI Agents	AI-agenter
+	All audio clips checked	Alla ljudklipp kontrollerade
+	All audio clips have loaded media within source bounds.	Alla ljudklipp har inlästa medier inom källans gränser.
+	All Automation	All automatisering
+	All devices	Alla enheter
+	All Files	Alla filer
+@msg	all insert slots are in use	alla insertplatser används
+	All Marker Rulers	Alla markörlinjaler
+	All MIDI	All MIDI
+	All MIDI Notes Off	Alla MIDI-noter av
+@msg	all send slots are in use	alla sändningsplatser används
+	All — Summed	Alla — summerade
+	Allow External Track-Arm Commands in Local Mode	Tillåt externa spåraktiveringskommandon i lokalt läge
+	Allow External Transport Commands in Local Mode	Tillåt externa transportkommandon i lokalt läge
+	Allow Latch Prime in Stop	Tillåt förberedelse av Latch vid stopp
+	Allow Sends to Persist During Low-Latency Monitoring	Behåll sändningar under lyssning med låg latens
+	Always Fill Channel Strips when Banking	Fyll alltid kanaler vid bankbyte
+	Always On	Alltid på
+	Always Show Assignable Knob Highlight	Visa alltid markering på tilldelningsbart vred
+	Always Use 32-bit	Använd alltid 32 bitar
+	Amp Attack	Förstärkarattack
+	Amp Decay	Förstärkaravklingning
+	Amp Release	Förstärkarutklingning
+	Amp Sustain	Förstärkarhållnivå
+	An open-source digital audio workstation from the ArtCraft team.	En digital ljudarbetsstation (DAW) med öppen källkod från ArtCraft-teamet.
+@msg	an output named `{name}` exists	en utgång med namnet `{name}` finns redan
+@msg	analyse at most 20 minutes at a time	analysera högst 20 minuter åt gången
+	Analyses the edit selection on the selected tracks.	Analyserar redigeringsmarkeringen på de markerade spåren.
+	Analyze	Analysera
+	Anonymous Usage Data	Anonym användningsdata
+	Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).	Tillämpas över redigeringsmarkeringen (konstant: vid insättningspunkten; skala: faktor = slut / start; sträck: faktor = start / slut).
+	Applies to the selected MIDI clips (or those under the selection).	Tillämpas på de markerade MIDI-klippen (eller de under markeringen).
+	Apply to selected tracks (Shift: selected clips)	Använd på markerade spår (Shift: markerade klipp)
+	ARA	ARA
+	ARA Note Overlay	ARA-notöverlägg
+	ARA Plugins	ARA-plugins
+	Arrange Panel	Ordna panel
+	Assign Send	Tilldela sändning
+	Assign to VCA	Tilldela till VCA
+	Asymmetry	Asymmetri
+	At Bottom	Längst ned
+	At Insertion or Selection	Vid insättningspunkt eller markering
+	At Selection	Vid markering
+	At Timecode Lock	Vid tidskodslåsning
+	At Transients	Vid transienter
+	Attack	Attack
+	audio	ljud
+	Audio as MIDI	Ljud som MIDI
+	Audio Device	Ljudenhet
+	Audio During Fast Forward and Rewind	Ljud vid snabbspolning framåt och bakåt
+	Audio Engine Errors Stop All Linked Systems	Ljudmotorfel stoppar alla länkade system
+	Audio files	Ljudfiler
+@msg	audio files go on audio tracks	ljudfiler hör hemma på ljudspår
+@msg	audio has no channels for clip `{name}`	ljudet saknar kanaler för klippet `{name}`
+	Audio input: {what} {then}	Ljudingång: {what} {then}
+	audio on	ljud på
+	Audio output: {cause} {then}	Ljudutgång: {cause} {then}
+@msg	audio path escapes the group folder: {path}	ljudsökvägen lämnar gruppmappen: {path}
+	Audio system	Ljudsystem
+	Audio Track	Ljudspår
+	Audio Track Record Lock	Inspelningslås för ljudspår
+@msg	audio unavailable for clip `{name}`	ljud är inte tillgängligt för klippet `{name}`
+	Audio Units	Audio Units
+	Audio...	Ljud...
+	Audio: {}	Ljud: {}
+	AudioSuite	AudioSuite
+	AudioSuite Process	AudioSuite-bearbetning
+	AudioSuite · {title}	AudioSuite · {title}
+	Auto Accept Adjust Bounds	Godkänn gränsjustering automatiskt
+	Auto Backup	Automatisk säkerhetskopiering
+	Auto Insert Default Plugins from Control Surfaces	Infoga standardplugins automatiskt från kontrollytor
+	Auto Pan	Autopanorering
+	Auto Rename...	Byt namn automatiskt...
+	Auto Rename…	Byt namn automatiskt…
+	auto {}	auto {}
+	Auto-Adjust Pinned Area for Tracks	Justera fäst område för spår automatiskt
+	Auto-Name Memory Locations when Playing	Namnge minnesplatser automatiskt under uppspelning
+	Auto-Name Separated Clips	Namnge separerade klipp automatiskt
+	Auto-Spot Clips	Autoplacera klipp
+	Auto-Switch Input Language	Byt inmatningsspråk automatiskt
+	Auto-Update Active Configuration	Uppdatera aktiv konfiguration automatiskt
+	Auto-update configuration	Uppdatera konfiguration automatiskt
+	Automatic Analysis on Tick-Based Tracks	Automatisk analys på tickbaserade spår
+	Automatically Copy Files on Import	Kopiera filer automatiskt vid import
+	Automatically Create Click Track in New Sessions	Skapa klickspår automatiskt i nya sessioner
+	Automatically Create Fades	Skapa toningar automatiskt
+	Automatically Download New Shared Tracks	Ladda ner nya delade spår automatiskt
+	Automation	Automatisering
+@msg	automation filesystem access is not granted: read authority is absent: {path}	automatiseringen har inte fått åtkomst till filsystemet: läsbehörighet saknas: {path}
+	automation filesystem access is not granted: read authority is absent: {shown_path}	automatiseringen har inte fått åtkomst till filsystemet: läsbehörighet saknas: {shown_path}
+@msg	automation filesystem access is not granted: write authority is absent: {path}	automatiseringen har inte fått åtkomst till filsystemet: skrivbehörighet saknas: {path}
+	automation filesystem access is not granted: write authority is absent: {shown_path}	automatiseringen har inte fått åtkomst till filsystemet: skrivbehörighet saknas: {shown_path}
+	Automation Follows Edit	Automatisering följer redigering
+	Automation Glide Time	Glidtid för automatisering
+	Automation Match Time	Matchningstid för automatisering
+	Automation Mode	Automatiseringsläge
+	Automation mode	Automatiseringsläge
+	Automation mode for {}	Automatiseringsläge för {}
+@msg	automation path rejected: a link that leads nowhere: {path}	automatiseringssökvägen avvisades: en länk som inte leder någonstans: {path}
+	automation path rejected: a link that leads nowhere: {}	automatiseringssökvägen avvisades: en länk som inte leder någonstans: {}
+@msg	automation path rejected: cannot resolve {path}: {why}	automatiseringssökvägen avvisades: kan inte lösa {path}: {why}
+	automation path rejected: cannot resolve {}: {e}	automatiseringssökvägen avvisades: kan inte lösa {}: {e}
+@msg	automation path rejected: outside the read root {root}: {path}	automatiseringssökvägen avvisades: utanför läsroten {root}: {path}
+	automation path rejected: outside the read root {root}: {shown_path}	automatiseringssökvägen avvisades: utanför läsroten {root}: {shown_path}
+@msg	automation path rejected: outside the read roots {root}: {path}	automatiseringssökvägen avvisades: utanför läsrötterna {root}: {path}
+	automation path rejected: outside the read roots {}: {shown_path}	automatiseringssökvägen avvisades: utanför läsrötterna {}: {shown_path}
+@msg	automation path rejected: outside the write root {root}: {path}	automatiseringssökvägen avvisades: utanför skrivroten {root}: {path}
+	automation path rejected: outside the write root {root}: {shown_path}	automatiseringssökvägen avvisades: utanför skrivroten {root}: {shown_path}
+@msg	automation path rejected: outside the write roots {root}: {path}	automatiseringssökvägen avvisades: utanför skrivrötterna {root}: {path}
+	automation path rejected: outside the write roots {}: {shown_path}	automatiseringssökvägen avvisades: utanför skrivrötterna {}: {shown_path}
+@msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	automatiseringssökvägen avvisades: navigering uppåt under en mapp som inte finns: {path}
+	automation path rejected: parent traversal below a folder that doesn't exist: {}	automatiseringssökvägen avvisades: navigering uppåt under en mapp som inte finns: {}
+	automation path rejected: path is empty	automatiseringssökvägen avvisades: sökvägen är tom
+@msg	automation path rejected: reserved device names are not allowed: {path}	automatiseringssökvägen avvisades: reserverade enhetsnamn är inte tillåtna: {path}
+	automation path rejected: reserved device names are not allowed: {}	automatiseringssökvägen avvisades: reserverade enhetsnamn är inte tillåtna: {}
+	Autosave failed: {e}	Automatisk sparning misslyckades: {e}
+	aux	aux
+	Aux Input	Aux-ingång
+	Back/Forward Amount	Steglängd bakåt/framåt
+	Back/Forward Time Scale	Tidsskala bakåt/framåt
+	Backup Every	Säkerhetskopiera var
+@msg	bad feet	ogiltigt fotvärde
+@msg	bad frames	ogiltiga bildrutor
+@msg	bad parameters for `{c}`: {why}	ogiltiga parametrar för `{c}`: {why}
+	bar(s)	takt(er)
+	Bars per system	Takter per system
+	Bars|Beats	Takter|Slag
+	Basics	Grunder
+	Beat Analysis	Slaganalys
+	Beat Detective	Slagdetektor
+	BED	BÄDD
+	BF-76	BF-76
+	Big Counter	Stor räknare
+	Bit Depth	Bitdjup
+	Bit depth	Bitdjup
+@msg	bit_depth must be 16, 24 or 32f	bit_depth måste vara 16, 24 eller 32f
+	blocks	block
+	Bounce	Exportera mix
+	Bounce cancelled	Nedmixning avbruten
+	Bounce Mix	Exportera mix
+	Bounce Mix...	Exportera mix...
+	Bounce Mix…	Exportera mix…
+	Bounce Stems...	Exportera stems...
+	Bounce...	Exportera mix...
+	Bounced {} (peak {:.1} dBFS, {:.1} LUFS)	Nedmixade {} (topp {:.1} dBFS, {:.1} LUFS)
+	Bounces the edit selection, or the whole session when nothing is selected.	Exporterar redigeringsmarkeringen, eller hela sessionen när inget är markerat.
+	Bouncing {name}	Mixar ned {name}
+	Bouncing {} ({:.0}%)	Mixar ned {} ({:.0} %)
+	bpm	BPM
+	Browse… isn't available on this page yet: type the folder's path.	Bläddra… är inte tillgängligt på den här sidan ännu: ange mappens sökväg.
+	Buffer size	Buffertstorlek
+	Built-in	Inbyggda
+@msg	bundle: {why}	paket: {why}
+	Bus	Buss
+	Bus name: {name}	Bussnamn: {name}
+	Busses	Bussar
+	Bypass	Förbikoppla
+	Bypass Insert	Förbikoppla insert
+	Bypass Inserts	Förbikoppla inserts
+	BYPASSED	FÖRBIKOPPLAD
+	C major	C-dur
+	C3	C3
+	C4	C4
+	Calibration Mode	Kalibreringsläge
+	Calibration Reference Level	Referensnivå för kalibrering
+	Can't Redo	Kan inte göra om
+	Can't Undo	Kan inte ångra
+	Cancel Zoom Toggle	Avbryt zoomväxling
+@msg	cannot create `{id}`	kan inte skapa `{id}`
+	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	Kan inte spela in: ingen MIDI-ingångsenhet är ansluten (Konfiguration > Uppspelningsmotor listar dem)
+	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	Kan inte spela in: ljudmotorn har ännu inte avslutat föregående inspelningspassering (är ljudenheten igång?)
+	Cannot record: {err}	Kan inte spela in: {err}
+@msg	cannot write `{name}` files (supported: {list})	kan inte skriva `{name}`-filer (stöds: {list})
+	Capture...	Fånga...
+	Category & Manufacturer	Kategori och tillverkare
+	Ceiling	Tak
+	Center Playhead	Centrera uppspelningshuvud
+	Change Documentation and Settings Location	Ändra plats för dokumentation och inställningar
+	Change Duration...	Ändra varaktighet...
+	Change Edit to Match Timeline	Ändra redigering för att matcha tidslinjen
+	change meter	ändra taktart
+	Change Meter...	Ändra taktart...
+	Change Project Media Cache Location	Ändra plats för projektets mediacache
+	Change Sound Libraries Location	Ändra plats för ljudbibliotek
+	Change Timeline to Match Edit	Ändra tidslinjen för att matcha redigeringen
+	Change Track Width	Ändra spårbredd
+	change velocity	ändra anslagsstyrka
+	Change Velocity...	Ändra anslagsstyrka...
+	Channel format	Kanalformat
+	Channel Name	Kanalnamn
+	Channel Strip	Kanalremsa
+	Check for Updates…	Sök efter uppdateringar…
+	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	Kontrollera ljudenheten och använd sedan Återanslut ljudenhet under Konfiguration › Uppspelningsmotor.
+	Check the disk, then record again.	Kontrollera disken och spela in igen.
+	Checks loaded media only, not files on disk, signal levels, plugins or routing.	Kontrollerar endast inlästa medier, inte filer på disk, signalnivåer, plugins eller dirigering.
+	Chord Symbols	Ackordsymboler
+	Chords	Ackord
+	Chorus	Chorus
+	CLAP	CLAP
+	Clear All Clip Indicators	Rensa alla klippningsindikatorer
+	Clear All Mutes	Rensa alla tystningar
+	Clear All Solos	Rensa alla solon
+	Clear Automation	Rensa automatisering
+	Clear Clips	Rensa klipp
+	Clear Recent	Rensa senaste
+	Clear Room Tone	Rensa rumsljud
+	Clear Sampler Sample	Rensa samplersampling
+	Clear Special	Rensa special
+	Clear Trim Automation	Rensa trimautomatisering
+	Clear…	Rensa…
+	Click	Klick
+	Click a take (or the selection) to promote it to the main playlist	Klicka på en tagning (eller markeringen) för att flytta upp den till huvudspellistan
+	Click keys to step-enter notes into the selected MIDI clip at the insertion point.	Klicka på tangenter för att stegmata in noter i det markerade MIDI-klippet vid insättningspunkten.
+	Click to add a MIDI clip to {name} at the insertion point.	Klicka för att lägga till ett MIDI-klipp på {name} vid insättningspunkten.
+	Click/Countoff...	Klick/inräkning...
+	Click: open instrument · right-click: change	Klicka: öppna instrument · högerklicka: ändra
+	Clip	Klipp
+	clip	klipp
+	Clip Auto Fade In/Out Length	Längd på automatisk in-/uttoning för klipp
+	Clip Color	Klippfärg
+	Clip Effects	Klippeffekter
+	Clip effects gain (dB)	Förstärkning för klippeffekter (dB)
+	Clip Effects Status	Status för klippeffekter
+	Clip end pad ms	Slutmarginal för klipp (ms)
+@msg	clip fades cannot also specify tracks or an edit range	klipptoningar kan inte samtidigt ange spår eller ett redigeringsintervall
+	Clip Gain	Klippförstärkning
+	Clip Gain Info	Information om klippförstärkning
+	Clip Gain Line	Linje för klippförstärkning
+	Clip Gain Nudge Value	Stegvärde för klippförstärkning
+@msg	clip group file has too many clips	klippgruppsfilen innehåller för många klipp
+	Clip Groups...	Klippgrupper...
+@msg	clip has no length	klippet saknar längd
+	Clip Indication	Klippningsindikering
+	Clip List	Klipplista
+	Clip List Selection Follows Edit Selection	Markering i klipplista följer redigeringsmarkering
+	Clip Looping	Klipploopning
+@msg	clip must be an id	clip måste vara ett id
+@msg	clip not found	klippet hittades inte
+	Clip start pad ms	Startmarginal för klipp (ms)
+	clip_gain	klippförstärkning
+	CLIPS	KLIPP
+	Clips	Klipp
+	Clips/Markers	Klipp/markörer
+@msg	Clips/Markers is available only for Grid	Klipp/markörer är endast tillgängligt för Rutnät
+	Close All Workspaces	Stäng alla arbetsytor
+	Close folder	Stäng mapp
+	Close Plugin Editor	Stäng plugin-redigerare
+	Close Session	Stäng session
+	Close Window	Stäng fönster
+	Close “{name}” without saving?	Stänga ”{name}” utan att spara?
+	Closed Hat Decay	Stängd hi-hat, avklingning
+	Cloud Storage Services	Molnlagringstjänster
+	Coalesce Clip Gain to Volume Automation	Slå samman klippförstärkning till volymautomatisering
+	Coalesce Pan Guide Automation	Slå samman hjälppanoreringsautomatisering
+	Coalesce Trim Automation	Slå samman trimautomatisering
+	Coalesce VCA Controller Automation	Slå samman VCA-kontrollautomatisering
+	Coalesce Volume Automation to Clip Gain	Slå samman volymautomatisering till klippförstärkning
+	Coalesce when Removing Members from a VCA Group	Slå samman när medlemmar tas bort från en VCA-grupp
+	Collaboration	Samarbete
+	Collapsed folder. Clips play at these times. {times}	Ihopfälld mapp. Klippen spelas upp vid dessa tider. {times}
+	Collapsed folder. No clips in view.	Ihopfälld mapp. Inga klipp i vyn.
+	Collapsed folder. No clips on the active playlists.	Ihopfälld mapp. Inga klipp i de aktiva spellistorna.
+	Color Break High	Färggräns hög
+	Color Break Low	Färggräns låg
+	Color Palette	Färgpalett
+	Columns beside the track headers: inserts, sends, I/O…	Kolumner intill spårhuvudena: inserts, sändningar, I/O…
+	Commands Keyboard Focus (single-key editing)	Tangentbordsfokus för kommandon (entangentsredigering)
+	COMMENTS	KOMMENTARER
+	comments	kommentarer
+	Comments for {}	Kommentarer för {}
+	Commit	Verkställ
+	Commit...	Verkställ...
+	Comp	Komp
+	Comp Attack	Komp. attack
+	Comp Makeup	Komp. makeup
+	Comp Ratio	Komp. kvot
+	Comp Release	Komp. utklingning
+	Comp Thresh	Komp. tröskel
+	Compensate Hardware Inputs	Kompensera hårdvaruingångar
+	Compensate Side Chains	Kompensera sidechain
+	Composer	Kompositör
+	Composite Playlist	Sammansatt spellista
+	Compressor/Limiter	Kompressor/limiter
+	Compressor/Limiter Only	Endast kompressor/limiter
+	Configuration {n}	Konfiguration {n}
+	Configurations	Konfigurationer
+	Conform to Tempo	Anpassa till tempo
+	Console-Style Input Monitoring Indicators	Indikatorer för ingångslyssning i mixerbordsstil
+	Consolidate	Konsolidera
+	constant	konstant
+	Constant...	Konstant...
+	Continuous	Kontinuerlig
+	Controlled Device Type	Typ av styrd enhet
+	Controllers	Kontrollenheter
+	Convert Aux to Routing Folder	Konvertera aux till dirigeringsmapp
+	Convert Clip Gain to Volume Automation	Konvertera klippförstärkning till volymautomatisering
+	Convert Copied Files to Session Format	Konvertera kopierade filer till sessionsformatet
+	Convert Imported WAV Files to Broadcast Wave	Konvertera importerade WAV-filer till Broadcast Wave
+	Convert Volume Automation to Clip Gain	Konvertera volymautomatisering till klippförstärkning
+	Copy Selection to...	Kopiera markering till...
+	Copy Special	Kopiera special
+	Copy to Send...	Kopiera till sändning...
+	Copy/Move Indicators	Kopierings-/flyttindikatorer
+	Could not open {path}: {e}	Kunde inte öppna {path}: {e}
+	Could not save the preset	Kunde inte spara förinställningen
+	Couldn't recover “{name}”: {e}	Kunde inte återställa ”{name}”: {e}
+	Count Off	Inräkning
+	Counters	Räknare
+	Create Click Track	Skapa klickspår
+	Create Group	Skapa grupp
+	Create New Playlists when Loop Recording	Skapa nya spellistor vid loopinspelning
+	Create up to 128 tracks at a time.	Skapa upp till 128 spår åt gången.
+	Create...	Skapa...
+	Current Feet+Frames Position...	Aktuell position i fot+bildrutor...
+	Current Session 5.x to 7.x/9.x	Aktuell session 5.x till 7.x/9.x
+	Current Session 7.x/9.x to 5.x	Aktuell session 7.x/9.x till 5.x
+	Current Session Fold Down	Nedmixning för aktuell session
+	Current Session Includes LFE in Fold Down	Aktuell session inkluderar LFE i nedmixning
+	Current Session Surround to Stereo	Surround till stereo för aktuell session
+	Current Timecode Position...	Aktuell tidskodsposition...
+@msg	curvature must be a finite number from -1 to 1	krökningen måste vara ett ändligt tal från -1 till 1
+@msg	curvature requires a clip and side	krökning kräver ett klipp och en sida
+	custom	anpassad
+	Custom Fast Forward/Rewind Speed	Anpassad snabbspolningshastighet
+	Custom Shuttle Lock Speed	Anpassad låsningshastighet för shuttle
+	cut	klipp ut
+	Cut Special	Klipp ut special
+	Cut Time...	Klipp ut tid...
+	Cutoff	Brytfrekvens
+	Cymbal Decay	Cymbal, avklingning
+	D-Verb	D-Verb
+	Dashboard...	Översikt...
+	Data Collection and Personalization	Datainsamling och anpassning
+	day	dygn
+	DC Offset Removal	Borttagning av DC-förskjutning
+	DC Rmv	DC-bortt.
+	De-Esser	De-esser
+	Decay	Avklingning
+	Decrease Track Height	Minska spårhöjd
+	DeEss	DeEss
+	Default ({default})	Standard ({default})
+	Default Automatic Naming to English	Använd engelska som standard för automatisk namngivning
+	default buffer	standardbuffert
+	Default Clip Color Coding	Standardfärgkodning för klipp
+	Default Crossfade	Standardövertoning
+	Default Dynamics	Standarddynamik
+	Default Dynamics Insert Slot	Standardinsertplats för dynamik
+	Default EQ	Standard-EQ
+	Default EQ Insert Slot	Standardinsertplats för EQ
+	Default Fade In	Standardtoning in
+	Default Fade Out	Standardtoning ut
+	Default Handle Length	Standardlängd för marginal
+	Default Input Gain	Standardförstärkning för ingång
+	Default Plugin	Standardplugin
+	Default Settings	Standardinställningar
+	Default Sliced-Loop Fade	Standardtoning för skivad loop
+	Default Track Color Coding	Standardfärgkodning för spår
+	Degree of Thinning	Utglesningsgrad
+	Delay	Fördröjning
+	Delay (ticks)	Fördröjning (ticks)
+	Delay after Play Command	Fördröjning efter uppspelningskommando
+	Delay before Locking to Longitudinal Timecode	Fördröjning före låsning till longitudinell tidskod
+	Delay before Locking to Serial Timecode	Fördröjning före låsning till seriell tidskod
+	Delay Compensation	Fördröjningskompensation
+	Delay compensation	Fördröjningskompensation
+	Delay Compensation for External Devices	Fördröjningskompensation för externa enheter
+	Delete marker	Ta bort markör
+	Delete Memory Location	Ta bort minnesplats
+	Delete note	Ta bort not
+	Delete Notes	Ta bort noter
+	Delete Unused Playlists	Ta bort oanvända spellistor
+	Delete Unused...	Ta bort oanvända...
+@msg	designate a target playlist first (Track › Designate as Target Playlist)	ange en målspellista först (Spår › Ange som målspellista)
+	Designate as Target Playlist	Ange som målspellista
+	Desktop Drag-and-Drop Conforms to Session Tempo	Dra och släpp från skrivbordet anpassas till sessionens tempo
+	DESTINATION	DESTINATION
+	Destructive Punch File Length	Fillängd för destruktiv punch
+	Destructive Record	Destruktiv inspelning
+	DestructivePunch	DestructivePunch
+	Detailed Tool Tips	Detaljerade verktygstips
+	Device default	Enhetens standard
+	Device default ({} samples)	Enhetens standard ({} samplingar)
+	Digital VU	Digital VU
+	Direct Gain	Direktförstärkning
+	Direct Solo	Direktsolo
+	Direct to Rear Surrounds	Direkt till bakre surroundkanaler
+	Disable	Inaktivera
+	Disable DSP Mode when Disabling Record and Input	Inaktivera DSP-läge när inspelning och ingång inaktiveras
+	Disable Input Monitoring when Disarming a Stopped Track	Inaktivera ingångslyssning när inspelning avaktiveras på ett stoppat spår
+	Disabled While Looping	Inaktiverad under loopning
+	Disk Allocation...	Diskallokering...
+	Disk Usage	Diskanvändning
+	Display Events as Modified by Real-Time Properties	Visa händelser enligt realtidsegenskaper
+	Display on All Channels	Visa på alla kanaler
+	Display Waveforms in Low Resolution While Loading	Visa vågformer i låg upplösning under inläsning
+	Dither	Dither
+	Dither (TPDF)	Dither (TPDF)
+	Divergence (0 = point source)	Divergens (0 = punktkälla)
+	Do Not Convert Sample Rate on Import	Konvertera inte samplingsfrekvens vid import
+	Docked MIDI Editor	Dockad MIDI-redigerare
+	Double Edit	Dubbla redigering
+	Double-Click Selects Automation Breakpoints	Dubbelklick markerar automatiseringspunkter
+	Double-click to import audio/MIDI at the insertion point or open a session.	Dubbelklicka för att importera ljud/MIDI vid insättningspunkten eller öppna en session.
+	Double-Clicking a MIDI Clip Opens	Dubbelklick på ett MIDI-klipp öppnar
+	Double-Clicking an Audio Clip Opens	Dubbelklick på ett ljudklipp öppnar
+	Download failed: {}	Nedladdning misslyckades: {}
+	Downmix to Surrounds	Mixa ned till surroundkanaler
+	Drag to change the tempo (Shift: fine steps), or click to type it	Dra för att ändra tempo (Shift: fina steg), eller klicka för att skriva in det
+	Drive	Drive
+	Drop an audio file here	Släpp en ljudfil här
+	Drop an audio file on this window	Släpp en ljudfil i det här fönstret
+	Dropped Video Frame Indicator	Indikator för tappade bildrutor
+	Drum Synth	Trumsynt
+	Drums	Trummor
+	DSP Management	DSP-hantering
+	Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.	Dubbellicensierad under MIT eller Apache-2.0. Byggd med Rust och egui.
+	Duplicate and Extend Edit	Duplicera och utöka redigering
+	Duplicate Dolby Atmos Plugin Automation to Pan Automation	Duplicera automatisering för Dolby Atmos-plugin till panoreringsautomatisering
+	Duplicate of Main Playlist	Dubblett av huvudspellista
+	Duplicate Pan Automation to Dolby Atmos Plugin Automation	Duplicera panoreringsautomatisering till automatisering för Dolby Atmos-plugin
+	Duplicate Playlist	Duplicera spellista
+	Duplicate...	Duplicera...
+	Duration %	Varaktighet %
+	Dyn3 Compressor/Limiter	Dyn3 Compressor/Limiter
+	Dyn3 De-Esser	Dyn3 De-Esser
+	Dyn3 Expander/Gate	Dyn3 Expander/Gate
+	Dynamic Transport	Dynamisk transport
+	Dynamic Transport Follows Selection During Playback	Dynamisk transport följer markering under uppspelning
+@msg	each note needs `start` or `start_ticks`	varje not behöver `start` eller `start_ticks`
+@msg	each row must be an object without nested rows	varje rad måste vara ett objekt utan nästlade rader
+	Edit group	Redigeringsgrupp
+	Edit Insertion Follows Scrub and Shuttle	Redigeringsmarkör följer scrub och shuttle
+	Edit Lock/Unlock	Lås/lås upp redigering
+	Edit Memory Location	Redigera minnesplats
+	Edit Mode	Redigeringsläge
+	Edit Note	Redigera not
+	Edit Parameters…	Redigera parametrar…
+	Edit Selection Follows Clip List Selection	Redigeringsmarkering följer markering i klipplista
+	Edit Tool	Redigeringsverktyg
+	Edit Window Default Length	Standardlängd för redigeringsfönster
+	Edit Window Follows Banking	Redigeringsfönster följer bankbyte
+	Edit Window Follows Selection	Redigeringsfönster följer markering
+	Edit Window Scrolling	Rullning i redigeringsfönster
+	Edit Window Views	Vyer för redigeringsfönster
+	Edit/Tool Mode Keyboard Lock	Tangentbordslås för redigerings-/verktygsläge
+	Elastic Audio	Elastiskt ljud
+	Elastic Properties	Elastiska egenskaper
+	Elevation (height speakers)	Höjd (höjdhögtalare)
+	Eleven Lite	Eleven Lite
+@msg	empty send slot	tom sändningsplats
+@msg	empty slot	tom plats
+	Enable Analog Console Processing in New Sessions	Aktivera analog mixerbordsbearbetning i nya sessioner
+	Enable Automation in Record	Aktivera automatisering vid inspelning
+	Enable DSP Mode for Record-Armed or Input-Monitored Tracks	Aktivera DSP-läge för inspelningsaktiverade eller ingångslyssnade spår
+	Enable Elastic Audio on New Tracks	Aktivera elastiskt ljud på nya spår
+	Enable GPU Processing	Aktivera GPU-bearbetning
+	Enable Session File Auto Backup	Aktivera automatisk säkerhetskopiering av sessionsfil
+	Enable Track Notes Dialog	Aktivera dialogrutan för spåranteckningar
+	Enabled parameters	Aktiverade parametrar
+	End	Slut
+	end bpm 	slut-BPM 
+	End tempo (BPM)	Sluttempo (BPM)
+	End to Fill Selection	Slut för att fylla markering
+	End to Insertion	Slut till insättningspunkt
+	English	Engelska
+	EQ	EQ
+	EQ 1-Band	1-bands EQ
+	EQ 7-Band	7-bands EQ
+	EQ and Dynamics Cycling Starts at Insert	Växling mellan EQ och dynamik börjar vid insert
+	EQ Curve	EQ-kurva
+	EQ1	EQ1
+	EQ3 1-Band	EQ3 1-band
+	EQ3 7-Band	EQ3 7-band
+	EQ7	EQ7
+	Equal Power	Konstant effekt
+	Event	Händelse
+	Expanded	Expanderad
+	Expanded folder. Clips are shown on their tracks.	Expanderad mapp. Klipp visas på sina spår.
+	Expanded Sends	Expanderade sändningar
+	Expander/Gate	Expander/gate
+	Expander/Gate Only	Endast expander/gate
+	Exponential	Exponentiell
+	Export Clip Groups...	Exportera klippgrupper...
+	Export Clips as Files...	Exportera klipp som filer...
+	Export — MIDI	Exportera — MIDI
+	Export — MusicXML	Exportera — MusicXML
+	Export — Selected Tracks as New Session	Exportera — Markerade spår som ny session
+	Exported {} clip(s) to {}	Exporterade {} klipp till {}
+	Extend	Utöka
+	Extend Edit Down	Utöka redigering nedåt
+	Extend Edit Down to Members	Utöka redigering nedåt till medlemmar
+	Extend Edit Selection To Marker Lane Above	Utöka redigeringsmarkering till markörrad ovanför
+	Extend Edit Selection To Marker Lane Below	Utöka redigeringsmarkering till markörrad nedanför
+	Extend Edit Up	Utöka redigering uppåt
+	Extend Edit Up to Members	Utöka redigering uppåt till medlemmar
+	External Timecode Offset...	Extern tidskodsförskjutning...
+	Extract Chords from Selection	Extrahera ackord från markering
+	Extract MIDI to New Track	Extrahera MIDI till nytt spår
+	extreme	extrem
+@msg	factor must be a positive number	faktorn måste vara ett positivt tal
+	Factory Default	Fabriksstandard
+	Fade to End	Tona till slutet
+	Fade to Start	Tona till början
+	Fades	Toningar
+	Fades Dialog Preview Post-Roll	Post-roll för förhandslyssning i toningsdialog
+	Fades Dialog Preview Pre-Roll	Pre-roll för förhandslyssning i toningsdialog
+	Fast Forward	Snabbspola framåt
+	Feedback	Återkoppling
+@msg	feet must be 0.. and frames 0..15	fot måste vara 0.. och bildrutor 0..15
+	Feet+Frames	Fot+bildrutor
+	file	fil
+	File path	Filsökväg
+	File — Print Score	Arkiv — Skriv ut partitur
+	File — Save As Template	Arkiv — Spara som mall
+	Fill Gaps with Room Tone	Fyll luckor med rumsljud
+	Fill Window With Session	Fyll fönstret med sessionen
+	Fill window with session (Alt+A)	Fyll fönstret med sessionen (Alt+A)
+	Fills the selection on the selected tracks with a new clip.	Fyller markeringen på de markerade spåren med ett nytt klipp.
+	Filter Attack	Filterattack
+	Filter Decay	Filteravklingning
+	Filter Env	Filterenvelopp
+	Filter Release	Filterutklingning
+	Filter Sustain	Filterhållnivå
+	Find Talent	Hitta medverkande
+	Fine	Fin
+	Fine Tune	Finstämning
+	Finish or cancel the bounce first	Slutför eller avbryt nedmixningen först
+	First clip: {}	Första klipp: {}
+	First Invite Shares All Tracks	Första inbjudan delar alla spår
+	Fit To	Anpassa till
+	Fit to Window	Anpassa till fönstret
+	fit to window	anpassa till fönstret
+	Flanger	Flanger
+	flatten performance	platta till framförande
+	Flatten Performance...	Platta till framförande...
+	folder	mapp
+	Folder Lines	Mapplinjer
+	Folder path	Mappsökväg
+	Follow Main Time Scale	Följ huvudsaklig tidsskala
+	Follow Session Settings	Följ sessionsinställningar
+	Format Time	Formatera tid
+	Freeze	Frys
+	Freq	Frekv.
+	FreqShft	FreqShft
+	Frequency Shifter	Frekvensskiftare
+	From {start} to {end}.	Från {start} till {end}.
+	front	fram
+	Function Tool Tips	Verktygstips för funktioner
+	G major	G-dur
+	Gain	Förstärkning
+	Gain Reduction Meter Type	Mätartyp för förstärkningsreduktion
+	Gate	Gate
+	Gate Range	Gate-omfång
+	Gate Release	Gate-utklingning
+	Gate Thresh	Gate-tröskel
+	General Color	Allmän färg
+	Get Info...	Visa information...
+@msg	give `factor` (0.05..20) or a new `length`	ange `factor` (0.05..20) eller en ny `length`
+@msg	give `start` and `end`	ange `start` och `end`
+@msg	give `start` and `length` or `end`	ange `start` och `length` eller `end`
+	Glide	Glidning
+	Glide Pan Only	Glid endast panorering
+	Glide to All Enabled	Glid till alla aktiverade
+	Glide to Current	Glid till aktuell
+	Global MIDI Playback Offset	Global MIDI-uppspelningsförskjutning
+	Go to End	Gå till slutet
+	Go to End (End)	Gå till slutet (End)
+	Go to Next Marker	Gå till nästa markör
+	Go to Previous Marker	Gå till föregående markör
+	Grab bag	Blandat
+	Grabber	Gripverktyg
+	GRID	RUTNÄT
+	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	Rutnätsläge ({fkey}; igen för Relativt); Shift+klick: Fäst mot rutnät i övriga lägen
+@msg	Grid mode always snaps	rutnätsläget fäster alltid
+	Grid Value	Rutnätsvärde
+	Group	Grupp
+	Group for {}	Grupp för {}
+	Group...	Gruppera...
+	GROUPS	GRUPPER
+	Half-Speed Playback	Uppspelning i halv hastighet
+	Halve Edit	Halvera redigering
+	Handle Length	Marginallängd
+	Hardware...	Hårdvara...
+	Harmonic	Harmonisk
+	Heal Separation	Läk separering
+	HEAT	HEAT
+	HF Damping	HF-dämpning
+	HF Freq	HF-frekvens
+	HF Gain	HF-förstärkning
+	HF Q	HF-Q
+	Hide All Floating Windows	Dölj alla flytande fönster
+	Hide automation	Dölj automatisering
+	Hide Track	Dölj spår
+	High Freq	Diskantfrekvens
+	High Gain	Diskantförstärkning
+	Highest	Högsta
+	Highest Key	Högsta tangent
+	Highest Velocity	Högsta anslagsstyrka
+	HMF Freq	HMF-frekvens
+	HMF Gain	HMF-förstärkning
+	HMF Q	HMF-Q
+	Hold	Håll
+	Horizontal Zoom	Vågrät zoom
+	hour	tim
+	HP Freq	HP-frekvens
+	HP Q	HP-Q
+	HPF	HPF
+	HPF Freq	HPF-frekvens
+	HPF Slope	HPF-branthet
+	Hz	Hz
+	I/O	I/O
+	I/O Setup	I/O-konfiguration
+	I/O...	I/O...
+	Identify beat bars	Takter för slagidentifiering
+	Identify Beat...	Identifiera slag...
+	Identify Beat: selection is	Identifiera slag: markeringen är
+	Identify Sync Point	Identifiera synkpunkt
+	Ignore Track Arming	Ignorera spåraktivering
+	Import Audio	Importera ljud
+	Import MIDI	Importera MIDI
+	Import Sliced Loops as Clip Groups	Importera skivade loopar som klippgrupper
+	Import — Clip Groups	Importera — Klippgrupper
+	Import — Session Data	Importera — Sessionsdata
+	Import — Video	Importera — Video
+	Imported {name}	Importerade {name}
+	Importing {name}{more}	Importerar {name}{more}
+	in	i
+	In 1-{}	In 1–{}
+	In {}	In {}
+	Include Control Changes in Undo Queue	Inkludera styrändringar i ångrahistoriken
+	Include Sends in Trim Mode	Inkludera sändningar i Trim-läge
+	Includes alternate takes and muted clips. Refresh after editing.	Inkluderar alternativa tagningar och tystade klipp. Uppdatera efter redigering.
+	Increase Track Height	Öka spårhöjd
+@msg	index out of range	index utanför intervallet
+	Infinite	Oändlig
+	Input	Ingång
+	Input device	Ingångsenhet
+	Input for {}	Ingång för {}
+	Input Monitoring	Ingångslyssning
+	Input monitoring	Ingångslyssning
+	Input monitoring for {}	Ingångslyssning för {}
+	Input Quantize...	Ingångskvantisering...
+	Input Trim	Ingångstrim
+	Input trim (dB)	Ingångstrim (dB)
+	insert	infoga
+	Insert Plugin	Infoga plugin
+	Insert Silence	Infoga tystnad
+	Insert Time...	Infoga tid...
+	Insert {} for {}	Insert {} för {}
+	Insertion Follows Playback	Insättningspunkt följer uppspelning
+	INSERTS A-E	INSERTS A–E
+	Inserts A-E	Inserts A–E
+	INSERTS F-J	INSERTS F–J
+	Inserts F-J	Inserts F–J
+	Inspect Clip	Inspektera klipp
+	Inspect Session	Inspektera session
+	Inspect Track	Inspektera spår
+	inst	inst
+	INSTRUMENT	INSTRUMENT
+	Instrument	Instrument
+	Instrument for {}	Instrument för {}
+	Instrument Track	Instrumentspår
+	Instruments	Instrument
+	Integration Time	Integreringstid
+	Interface scale	Gränssnittsskala
+	internal error (see the log)	internt fel (se loggen)
+@msg	internal error in `{c}`: {why}	internt fel i `{c}`: {why}
+	invert	invertera
+	is unavailable	är inte tillgänglig
+	Join us on Discord	Gå med i vår Discord
+	Joining a Project Downloads All Shared Tracks	Att gå med i ett projekt laddar ner alla delade spår
+@msg	journal entry cap	gränsen för journalposter nådd
+	jumbo	jumbo
+	K-12	K-12
+	K-14	K-14
+	K-20	K-20
+	Keep Most Recent Session Backups	Behåll senaste sessionssäkerhetskopior
+	Keep Unused Folders on Session Close	Behåll oanvända mappar när sessionen stängs
+	Key	Tonart
+	Key Signature	Tonartsförtecken
+	Key Signature Staff	Notrad med förtecken
+	Key Tracking	Tangentspårning
+	key:Down	Ned
+	key:Left	Vänster
+	key:Right	Höger
+	key:Space	Mellanslag
+	key:Up	Upp
+	Keyboard Focus	Tangentbordsfokus
+	Keyboard Shortcuts...	Kortkommandon...
+	Kick Decay	Bastrumma, avklingning
+	Kick Tune	Bastrumma, stämning
+	Knee	Knä
+	large	stor
+	Latch	Latch
+	latch	latch
+	Latch Audio Tracks	Latch på ljudspår
+	Latch Fast Forward and Rewind	Lås snabbspolning framåt och bakåt
+	Latch Switch Controls in Touch Mode	Lås brytarkontroller i Touch-läge
+	Latch Until Next Event	Latch till nästa händelse
+	Layered Editing	Lagerredigering
+	LCR	LCR
+	LCRS	LCRS
+	Learn	Lär in
+@msg	leave Shuffle mode before locking it	lämna Shuffle-läget innan du låser det
+	Legato	Legato
+@msg	length must be a positive sample count	längden måste vara ett positivt antal samplingar
+	Length ratio	Längdkvot
+	less than a minute ago	för mindre än en minut sedan
+	Levels of Undo	Ångranivåer
+	LF Freq	LF-frekvens
+	LF Gain	LF-förstärkning
+	LF Q	LF-Q
+	Limit	Begränsa
+	linear	linjär
+	Linear Extended	Linjär utökad
+	Linear...	Linjär...
+	Link Object and Audio Recording	Länka objekt- och ljudinspelning
+	Link Record and Play Faders	Länka inspelnings- och uppspelningsreglar
+	Link Timeline and Edit Selection	Länka tidslinje- och redigeringsmarkering
+	Link to Tempo	Länka till tempo
+	Link Track and Edit Selection	Länka spår- och redigeringsmarkering
+	Linked Systems	Länkade system
+	List CLAP Plugins	Lista CLAP-plugins
+	List Commands	Lista kommandon
+	List MIDI Notes	Lista MIDI-noter
+	List Plugins	Lista plugins
+	List VST3 Plugins	Lista VST3-plugins
+	Listen	Lyssna
+	Live Peak	Toppvärde i realtid
+	Live RMS	RMS i realtid
+	LMF Freq	LMF-frekvens
+	LMF Gain	LMF-förstärkning
+	LMF Q	LMF-Q
+	Lo-Fi	Lo-Fi
+	Load and edit sounds in the plugin's own editor.	Läs in och redigera ljud i pluginens egen redigerare.
+	Load Sampler Sample	Läs in samplersampling
+	Load Sample…	Läs in sampling…
+	Load Track Preset	Läs in spårförinställning
+	Loading SoundCraft…	Läser in SoundCraft…
+	Local Waveform Cache Versions	Lokala cacheversioner av vågformer
+	Locate	Sök upp
+	Lock File Extension	Filändelse för låsfil
+	LoFi	LoFi
+	Logarithmic	Logaritmisk
+	Logging	Loggning
+	Lookahead	Förhandsläsning
+	Loop End	Loopslut
+	Loop Length	Looplängd
+	Loop Playback	Loopuppspelning
+	Loop Playback (Cmd+Shift+L)	Loopuppspelning (Cmd+Shift+L)
+	Loop Rec	Loopinsp.
+	Loop Record	Loopinspelning
+	Loop Start	Loopstart
+	Loop Until End of Session or Next Clip	Loopa till sessionens slut eller nästa klipp
+	Loop-recorded {} take(s)	Loopinspelade {} tagning(ar)
+	Loop...	Loop...
+	Low Cut	Basavskärning
+	Low Freq	Basfrekvens
+	Low Gain	Basförstärkning
+	Low Latency Monitoring	Lyssning med låg latens
+	Lower Dock	Nedre docka
+	Lower Gain	Nedre förstärkning
+	Lower Solo	Nedre solo
+	Lowest Key	Lägsta tangent
+	Lowest Velocity	Lägsta anslagsstyrka
+	LP Freq	LP-frekvens
+	LP Q	LP-Q
+	LPF	LPF
+	LPF Freq	LPF-frekvens
+	LPF Slope	LPF-branthet
+	Machine Chases Memory Location	Maskin följer minnesplats
+	Machine Control	Maskinstyrning
+	Machine Cues Intelligently	Maskin positionerar intelligent
+	Machine Follows Edit Insertion and Scrub	Maskin följer redigeringsmarkör och scrub
+	Machine Track Arming	Inspelningsaktivering på maskinspår
+	Machine Track Arming Profiles...	Profiler för inspelningsaktivering på maskinspår...
+	Main Counter	Huvudräknare
+	Main output	Huvudutgång
+	Main Output Format	Format för huvudutgång
+	Main output: {}	Huvudutgång: {}
+@msg	make a timeline selection first	gör en tidslinjemarkering först
+	make an edit selection first	gör en redigeringsmarkering först
+	Make Inactive	Gör inaktiv
+	Makeup	Makeup
+	Manual	Manuell
+	Manual Trigger	Manuell utlösare
+	Manually	Manuellt
+	marker	markör
+	Marker Colors	Markörfärger
+	Marker Controls	Markörkontroller
+	Marker Displays	Markörvisningar
+	Marker Target Follows First Selected Track	Markörmål följer första markerade spåret
+	Markers	Markörer
+	Markers 2	Markörer 2
+	Markers 3	Markörer 3
+	Markers 4	Markörer 4
+	Markers 5	Markörer 5
+	Markers Follow Edit	Markörer följer redigering
+	master	master
+	Master Fader	Masterregel
+	Master Meters	Mastermätare
+	Max	Max
+	Maxim	Maxim
+	Maximizer	Maximizer
+	media offline	media offline
+	media offline: {e}	media offline: {e}
+	media offline: {why}	media offline: {why}
+	medium	medel
+	Melodyne	Melodyne
+	MEMORY LOCATIONS	MINNESPLATSER
+	Memory Locations	Minnesplatser
+	Merge Markers	Sammanfoga markörer
+	Merge MIDI	Sammanfoga MIDI
+	Messages	Meddelanden
+	Metadata Inspector	Metadatainspektör
+	Meter	Taktart
+	Meter denominator	Taktartsnämnare
+	Meter numerator	Taktartstäljare
+	Meter Type	Mätartyp
+	Metering	Mätning
+	Meters and Faders	Mätare och reglar
+	MF Freq	MF-frekvens
+	MF Gain	MF-förstärkning
+	MF Q	MF-Q
+	Mic Preamps	Mikrofonförförstärkare
+	micro	mikro
+	Mid Freq	Mellanfrekvens
+	Mid Gain	Mellanförstärkning
+	Mid Q	Mellan-Q
+	Middle C	Ettstrukna C
+	MIDI	MIDI
+	midi	midi
+	MIDI / Score Editor Display	Visning av MIDI-/partiturredigerare
+	MIDI Beat Clock	MIDI Beat Clock
+	MIDI Beat Clock...	MIDI Beat Clock...
+	MIDI Controls	MIDI-kontroller
+	MIDI EDITOR	MIDI-REDIGERARE
+	MIDI Editor	MIDI-redigerare
+	MIDI Editors	MIDI-redigerare
+	MIDI Editors to Back	MIDI-redigerare längst bak
+	MIDI Editors to Front	MIDI-redigerare längst fram
+	MIDI Event List	MIDI-händelselista
+@msg	MIDI file exceeds a limit of {events} events, {tracks} tracks, or {bytes} bytes of SysEx payload	MIDI-filen överskrider gränsen på {events} händelser, {tracks} spår eller {bytes} byte SysEx-data
+@msg	MIDI file: more than {n} meter changes	MIDI-fil: fler än {n} taktartsändringar
+@msg	MIDI file: more than {n} tempo changes	MIDI-fil: fler än {n} tempoändringar
+@msg	MIDI file: more than {n} tracks	MIDI-fil: fler än {n} spår
+	MIDI in: all	MIDI in: alla
+	MIDI input	MIDI-ingång
+	MIDI Input Devices...	MIDI-ingångsenheter...
+	MIDI Input Display	Visning av MIDI-ingång
+	MIDI Input Filter...	MIDI-ingångsfilter...
+	MIDI Input Monitoring Follows Selected Track	MIDI-ingångslyssning följer markerat spår
+	MIDI input was dropped during the take: it is incomplete, and notes held at that point end there	MIDI-indata tappades under tagningen: den är ofullständig och noter som hölls nedtryckta då avslutas där
+	MIDI Keyboard	MIDI-klaviatur
+	MIDI Live Mode	MIDI-liveläge
+	MIDI Merge	MIDI-sammanfogning
+	MIDI Merge Release Mode	Släppläge för MIDI-sammanfogning
+	MIDI Note 60	MIDI-not 60
+	MIDI Note Color Shows Velocity	Färg på MIDI-not visar anslagsstyrka
+	MIDI Notes and Controllers	MIDI-noter och styrsignaler
+	MIDI Operations	MIDI-åtgärder
+	MIDI Operations Window	Fönster för MIDI-åtgärder
+	MIDI Real-Time Properties	MIDI-realtidsegenskaper
+	MIDI Studio...	MIDI-studio...
+	MIDI Thru	MIDI Thru
+	MIDI Timecode	MIDI-tidskod
+	MIDI Track	MIDI-spår
+	MIDI Track Offsets	Förskjutningar för MIDI-spår
+@msg	MIDI track {n}: longer than 24 hours	MIDI-spår {n}: längre än 24 timmar
+	MIDI...	MIDI...
+	Min strip duration ms	Minsta segmentlängd (ms)
+	Min:Secs	Min:sek
+	mini	mini
+	Minimal	Minimal
+	Minimum Sync Delay	Minsta synkfördröjning
+	minute	min
+	Mirrored MIDI Editing	Speglad MIDI-redigering
+	Miscellaneous	Övrigt
+@msg	missing media: {list}	saknade medier: {list}
+	Mix	Mix
+	Mix group	Mixgrupp
+	Mix in Separate Window	Mix i separat fönster
+	Mix Window Follows Banking	Mixfönster följer bankbyte
+	Mix Window Follows Selection	Mixfönster följer markering
+	Mix Window View	Vy för mixfönster
+	Mix Window Views	Vyer för mixfönster
+	Mixing	Mixning
+	Mod Delay	Modulerat delay
+	Mod Delay III	Mod Delay III
+	Mod Depth	Moduleringsdjup
+	Mod Rate	Moduleringshastighet
+	Mod Source	Moduleringskälla
+	ModDly	ModDly
+@msg	mode must be shuffle|slip|spot|grid|relative_grid	läget måste vara shuffle|slip|spot|grid|relative_grid
+@msg	mode must be strip, extract or separate	läget måste vara strip, extract eller separate
+	modified	ändrad
+	Modify Group	Ändra grupp
+	Modify Group…	Ändra grupp…
+	Modulation	Modulering
+	Momentary	Momentan
+	Mouse Wheel Scrolling Snaps to Track	Rullning med mushjul fäster mot spår
+	Move Clips	Flytta klipp
+	Move Edit Left	Flytta redigering åt vänster
+	Move Edit Right	Flytta redigering åt höger
+	Move Edit Selection To Marker Lane Above	Flytta redigeringsmarkering till markörrad ovanför
+	Move Edit Selection To Marker Lane Below	Flytta redigeringsmarkering till markörrad nedanför
+	Move Insert	Flytta insert
+	Move Notes	Flytta noter
+	Move Selection to...	Flytta markering till...
+	move song start	flytta låtstart
+	Move Song Start...	Flytta låtstart...
+	Move to Folder	Flytta till mapp
+	Move to New Folder...	Flytta till ny mapp...
+	Move Track	Flytta spår
+	movie missing from session	film saknas i sessionen
+	movie offline	film offline
+	Movies	Filmer
+	MusicXML	MusicXML
+	MusicXML...	MusicXML...
+	Mute	Tysta
+	mute	tysta
+	Mute for {}	Tysta för {}
+	Mute Record-Armed Tracks While Stopped	Tysta inspelningsaktiverade spår vid stopp
+	Mute send	Tysta sändning
+	Mute Sends	Tysta sändningar
+	Name Dialog	Namndialog
+	Narrow Mix	Smal mix
+	new	ny
+	New Bus	Ny buss
+	new bus...	ny buss...
+	New Configuration	Ny konfiguration
+	New Configuration...	Ny konfiguration...
+	New Configuration…	Ny konfiguration…
+	New Group…	Ny grupp…
+	New Memory Location	Ny minnesplats
+	New MIDI Clip	Nytt MIDI-klipp
+	new mono bus	ny monobuss
+	New Playlist	Ny spellista
+	New Session	Ny session
+	New Session 5.x to 7.x/9.x	Ny session 5.x till 7.x/9.x
+	New Session 7.x/9.x to 5.x	Ny session 7.x/9.x till 5.x
+	New Session Fold Down	Nedmixning för ny session
+	New Session Includes LFE in Fold Down	Ny session inkluderar LFE i nedmixning
+	New Session Surround to Stereo	Surround till stereo för ny session
+	new stereo bus	ny stereobuss
+	New Tracks	Nya spår
+	New Tracks Are Shared	Nya spår delas
+	New Tracks Default to Tick Timebase	Nya spår använder ticktidsbas som standard
+	New Tracks…	Nya spår…
+	New Tracks… ({})	Nya spår… ({})
+	New...	Ny...
+	no audio engine	ingen ljudmotor
+@msg	no audio file with id {id}	ingen ljudfil med id {id}
+	no audio input device	ingen ljudingångsenhet
+	No audio input: {e}	Ingen ljudingång: {e}
+	no audio track is record-enabled	inget ljudspår är aktiverat för inspelning
+	No Audio Units found	Inga Audio Units hittades
+	no automation has been copied	ingen automatisering har kopierats
+	No background tasks are running.	Inga bakgrundsaktiviteter pågår.
+@msg	no bus `{name}`	ingen buss `{name}`
+@msg	no bus named "{name}"	ingen buss med namnet "{name}"
+	No Change	Ingen ändring
+	No CLAP plugins found	Inga CLAP-plugins hittades
+	no clip effects have been copied	inga klippeffekter har kopierats
+	no clip gain has been copied	ingen klippförstärkning har kopierats
+@msg	no clip with id {id}	inget klipp med id {id}
+@msg	no clips	inga klipp
+@msg	no clips selected	inga klipp markerade
+@msg	no clips to export	inga klipp att exportera
+	No contributor data was built into this copy.	Den här kopian innehåller inga uppgifter om bidragsgivare.
+	no device (silent clock)	ingen enhet (tyst klocka)
+	No engine	Ingen ljudmotor
+	No Files	Inga filer
+	no group	ingen grupp
+	no input	ingen ingång
+	no insert	ingen insert
+	no instrument	inget instrument
+	no markers on the clipboard	inga markörer i urklipp
+@msg	no markers on the clipboard (copy a range that contains markers)	inga markörer i urklipp (kopiera ett intervall som innehåller markörer)
+	No matches	Inga träffar
+	No MIDI input device found	Ingen MIDI-ingångsenhet hittades
+@msg	no MIDI or instrument tracks to notate	inga MIDI- eller instrumentspår att notsätta
+	No model credits were built into this copy.	Den här kopian innehåller inga uppgifter om medverkande AI-modeller.
+	No object tracks. Use the Object view in the Mix window to route tracks as objects.	Inga objektspår. Använd vyn Objekt i mixfönstret för att dirigera spår som objekt.
+	no output	ingen utgång
+@msg	no output `{name}`	ingen utgång `{name}`
+	No parameters.	Inga parametrar.
+@msg	no path yet: pass `path` (Save As)	ingen sökväg ännu: ange `path` (Spara som)
+	no previous selection to restore	ingen tidigare markering att återställa
+	No Recent Sessions	Inga senaste sessioner
+	No sample	Ingen sampling
+	No Scrolling	Ingen rullning
+	no selected clip has a sync point	inget markerat klipp har en synkpunkt
+@msg	no such audio file	ljudfilen finns inte
+@msg	no such clip	klippet finns inte
+@msg	no such clip, or it is edit-locked	klippet finns inte eller är låst för redigering
+@msg	no such playlist	spellistan finns inte
+@msg	no such track	spåret finns inte
+	No Time	Ingen tid
+@msg	no track	inget spår
+	No track is record-enabled: click the R button on the track to record.	Inget spår är aktiverat för inspelning: klicka på R-knappen på spåret för att spela in.
+	No Video track — File › Import › Video…	Inget videospår — Arkiv › Importera › Video…
+	No VST3 plugins found	Inga VST3-plugins hittades
+	nogrp	ejgrp
+	Noise Burst Peak Protection	Toppskydd mot brusskurar
+	Noise Shaping	Brusformning
+	Non-destructive, applied at playback to the selected MIDI tracks.	Icke-destruktiv, tillämpas vid uppspelning på de markerade MIDI-spåren.
+	Non-Linear Device	Icke-linjär enhet
+	Non-Linear Transport Error Suppression	Undertryckning av icke-linjära transportfel
+	none	ingen
+@msg	none of the requested tracks hold MIDI	inget av de begärda spåren innehåller MIDI
+	Normalize	Normalisera
+	Normalize to -0.1 dBFS	Normalisera till -0,1 dBFS
+@msg	not a clip group file: {why}	inte en klippgruppsfil: {why}
+@msg	not a MIDI clip	inte ett MIDI-klipp
+@msg	not a MIDI or instrument track	inte ett MIDI- eller instrumentspår
+@msg	not a regular file	inte en vanlig fil
+@msg	not a SoundCraft clip group file	inte en klippgruppsfil för SoundCraft
+@msg	not a take SoundCraft recorded	inte en tagning inspelad med SoundCraft
+	Not available yet.	Inte tillgängligt ännu.
+@msg	not in a folder SoundCraft records into	inte i en mapp som SoundCraft spelar in i
+	not opened: the path is not valid	inte öppnad: sökvägen är ogiltig
+	Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.	Notvisning av MIDI-klippet; redigera noter i MIDI-redigeraren eller händelselistan.
+	Note	Not
+	Note Display	Notvisning
+	Note velocity	Notens anslagsstyrka
+	notes	noter
+	nothing is selected	inget är markerat
+@msg	nothing to clear: pass `clips` or `sources`, or select them in the Clip List	inget att rensa: ange `clips` eller `sources`, eller markera dem i klipplistan
+@msg	nothing to import	inget att importera
+@msg	nothing to move into that folder	inget att flytta till den mappen
+	Nothing to record on yet: add a track with Track › New…, then click its R button.	Inget att spela in på ännu: lägg till ett spår med Spår › Ny… och klicka sedan på dess R-knapp.
+	nothing to redo	inget att göra om
+	nothing to undo	inget att ångra
+	Nothing was recorded: the record-enabled tracks received no input	Inget spelades in: de inspelningsaktiverade spåren tog inte emot någon insignal
+	Nudge	Stegförflyttning
+	Nudge Clip Gain Down	Minska klippförstärkning stegvis
+	Nudge Clip Gain Up	Öka klippförstärkning stegvis
+	Nudge Value	Stegvärde
+	Number Keys 1–5 Control	Siffertangenterna 1–5 styr
+	Number of Loops	Antal loopar
+	Number of Places	Antal platser
+	Numeric Keypad	Numeriskt tangentbord
+	OBJECT	OBJEKT
+	Object / Bed	Objekt / bädd
+	off	av
+	Offline Processing	Offline-bearbetning
+	On Exiting Trim Mode	Vid avslutning av Trim-läge
+	On Grid	På rutnät
+	Online Recording Starts	Onlineinspelning startar
+	Only During Playback	Endast under uppspelning
+@msg	only instrument tracks have a sampler	endast instrumentspår har en sampler
+@msg	only instrument tracks have an instrument	endast instrumentspår har ett instrument
+	Open folder	Öppna mapp
+	Open Hat Decay	Öppen hi-hat, avklingning
+	Open Plugin Editor	Öppna plugin-redigerare
+	Open Session	Öppna session
+	Open Session...	Öppna session...
+	Open Unresourced DSP Plugins as Native	Öppna DSP-plugins utan resurser i nativt läge
+	Open/Close Folder	Öppna/stäng mapp
+	opened on first record or monitor	öppnas vid första inspelning eller lyssning
+	Opened {name}	Öppnade {name}
+	Opened {name} ({missing} missing media)	Öppnade {name} ({missing} saknade medier)
+	Operation	Åtgärd
+	Organize Plugin Menus By	Ordna plugin-menyer efter
+	Organize Track I/O Menus By	Ordna spårens I/O-menyer efter
+	Original Time Stamp	Ursprunglig tidsstämpel
+	Original Track Height While Pinned	Ursprunglig spårhöjd när fäst
+	Osc 2 Detune	Osc 2-ostämning
+	Osc 2 Pitch	Osc 2-tonhöjd
+	Osc Mix	Osc-mix
+	Other Displays	Andra visningar
+	Out 1-2	Ut 1–2
+	Outlines	Konturlinjer
+	Output device	Utgångsenhet
+	Output for {}	Utgång för {}
+	Output Meters	Utgångsmätare
+	Output window	Utgångsfönster
+	Outputs	Utgångar
+	Overlap Shadows	Överlappningsskuggor
+	Overlapped Crossfades	Överlappande övertoningar
+	Overwrite Indicator	Överskrivningsindikator
+	Pan	Panorering
+	pan	panorering
+	Pan Automation	Panoreringsautomatisering
+	Panel layout could not be restored: {error}	Panellayouten kunde inte återställas: {error}
+	Panel move was not applied: {error}	Panelflyttningen genomfördes inte: {error}
+	Panel windows could not be arranged: {error}	Panelfönstren kunde inte ordnas: {error}
+	parabolic	parabolisk
+	Parabolic...	Parabolisk...
+	Parallel Task Optimization	Optimering av parallella uppgifter
+@msg	parameter(s) need a numeric value: {list}	parameter(ar) kräver ett numeriskt värde: {list}
+	Parent folder	Överordnad mapp
+	Parity Report	Paritetsrapport
+@msg	pass `start` and/or `end`	ange `start` och/eller `end`
+	Paste Clip Effects	Klistra in klippeffekter
+	Paste Clip Gain	Klistra in klippförstärkning
+	Peak	Topp
+	Peak / Clip	Topp / klippning
+	Peak dB	Topp (dB)
+	Peak Hold	Topphållning
+	Pencil Resolution for Controller Data	Pennupplösning för styrdata
+	Peripherals...	Kringutrustning...
+	Personalize the Experience	Anpassa upplevelsen
+	PFL (Pre Fader Listen)	PFL (lyssning före regel)
+	Phase Invert	Invertera fas
+	Phaser	Phaser
+	Pin Track	Fäst spår
+	Pinned Tracks	Fästa spår
+	Pitch	Tonhöjd
+	Pitch II	Pitch II
+	Pitch Shift	Tonhöjdsändring
+	Pitch Shift Legacy	Tonhöjdsändring (äldre)
+	Pitch Shifter	Tonhöjdsändrare
+	Place Audio File	Placera ljudfil
+	Place on New Track	Placera på nytt spår
+	Place on Selected Track	Placera på markerat spår
+	Plate	Plåt
+	Plate Reverb	Plåtreverb
+	Play (Space)	Spela upp (Mellanslag)
+	Play Edit	Spela upp redigering
+	Play Start Follows Timeline Selection	Uppspelningsstart följer tidslinjemarkering
+	Play Start Latency	Latens vid uppspelningsstart
+	Play Timeline	Spela upp tidslinje
+	Play/Stop	Spela upp/stoppa
+	Playback Engine	Uppspelningsmotor
+	Playback Engine...	Uppspelningsmotor...
+	Playback stopped: {cause} {then}	Uppspelningen stoppades: {cause} {then}
+	Playlists	Spellistor
+	Plugin Automation	Plugin-automatisering
+	Plugin Controls Default to Auto-Enabled	Plugin-kontroller aktiveras automatiskt som standard
+	Polyphonic	Polyfonisk
+	Portuguese (Brazil)	Portugisiska (Brasilien)
+	Post-roll	Post-roll
+	Post-Roll Amount	Post-roll-längd
+	Power	Ström
+	PPM BBC	PPM BBC
+	PPM Digital	PPM digital
+	PPM DIN	PPM DIN
+	PPM EBU	PPM EBU
+	PPM Nordic	PPM nordisk
+	Pre-Delay	Pre-delay
+	Pre-fader	Före regel
+	Pre-Fader Metering	Mätning före regel
+	Pre-roll	Pre-roll
+	Pre-Roll Amount	Pre-roll-längd
+	Pre/Post	Före/efter
+	Pre/Post-Roll	Pre-/post-roll
+	PREAMP	PREAMP
+	Preferences...	Inställningar...
+	Prepare DPE Tracks	Förbered DPE-spår
+	Preserve Fades when Editing	Bevara toningar vid redigering
+	Preset name	Namn på förinställning
+	Presets v	Förinställningar v
+	Prevent Others from Overwriting an Open Session	Hindra andra från att skriva över en öppen session
+	Prevent Tearing	Förhindra bildrivning
+	Print Score...	Skriv ut partitur...
+	Priority Compressor/Limiter	Prioritet kompressor/limiter
+	Priority Expander/Gate	Prioritet expander/gate
+	Pro Tools Projects	Pro Tools-projekt
+	Pro Tools Search	Sökning i Pro Tools
+	Processes selected clips offline	Bearbetar markerade klipp offline
+	Processes the selected clips and replaces them with rendered audio.	Bearbetar de markerade klippen och ersätter dem med renderat ljud.
+	Processing	Bearbetning
+	Processing State	Bearbetningsstatus
+	Processor	Processor
+	Project...	Projekt...
+	Promote to Main Playlist	Flytta upp till huvudspellista
+	Punch In Frame Offset	Bildruteförskjutning för punch-in
+	Punch Out Frame Offset	Bildruteförskjutning för punch-out
+	Punch Recording	Punch-inspelning
+	Punch Recording Crossfade Length	Övertoningslängd vid punch-inspelning
+	Q	Q
+	Quad	Quad
+	Quantize	Kvantisera
+	quantize	kvantisera
+	Quantize strength	Kvantiseringsstyrka
+	Quantize to Grid	Kvantisera mot rutnät
+	Quantize to the grid	Kvantisera mot rutnätet
+	Quantize...	Kvantisera...
+	QuickPunch	QuickPunch
+	Quit	Avsluta
+	Randomize Marker Color Upon Creation	Slumpa markörfärg vid skapande
+	Range	Omfång
+	Rate	Hastighet
+	Rate (BPM)	Hastighet (BPM)
+	Rating	Betyg
+	Read	Läs
+	read	läs
+@msg	read {a}; write {b}	läsning {a}; skrivning {b}
+	Readout	Avläsning
+	Real-Time Properties	Realtidsegenskaper
+	Recall	Hämta
+	Recall Memory Location	Hämta minnesplats
+	Recall Memory Location at Original Track	Hämta minnesplats på ursprungligt spår
+	Receive Play Selections	Ta emot uppspelningsmarkeringar
+	Receive Solos	Ta emot solon
+	recently	nyligen
+	Reconnect audio device	Återanslut ljudenhet
+	Reconnect it, then use Reconnect audio device in Setup › Playback Engine.	Återanslut den och använd sedan Återanslut ljudenhet under Konfiguration › Uppspelningsmotor.
+	Record	Spela in
+	Record (F12 or Cmd+Space)	Spela in (F12 eller Cmd+Mellanslag)
+	Record Enable	Aktivera inspelning
+	Record enable	Inspelningsaktivering
+	Record Enable Buttons	Knappar för inspelningsaktivering
+	Record enable for {}	Inspelningsaktivering för {}
+@msg	record-enable (or pass) the audio tracks to prepare	aktivera inspelning på (eller ange) ljudspåren som ska förberedas
+	Recorded {} clip(s)	Spelade in {} klipp
+	Recording at 24-bit uses {per_min:.1} MB per mono track-minute	Inspelning i 24 bitar använder {per_min:.1} MB per monospårminut
+	Recording stopped: {cause} The take is kept up to there. {then}	Inspelningen stoppades: {cause} Tagningen har sparats fram dit. {then}
+	Recording stopped: {what} The take is kept up to there. {then}	Inspelningen stoppades: {what} Tagningen har sparats fram dit. {then}
+	Recover Unsaved Work	Återställ osparat arbete
+	Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.	Återställde ”{name}”, men {n} ljudfil(er) saknas. Spara för att behålla ändringarna.
+	Recovered “{name}”. Save it to keep the changes.	Återställde ”{name}”. Spara för att behålla ändringarna.
+	Recti-Fi	Recti-Fi
+	Rectified	Likriktad
+	Rectifier	Likriktare
+	Rectify	Likrikta
+	Redo {l}	Gör om {l}
+	Reduce motion	Minska rörelse
+	Reduce Visual Effects	Minska visuella effekter
+	Reduce visual effects	Minska visuella effekter
+	Refresh devices	Uppdatera enheter
+	Refresh Report	Uppdatera rapport
+	regions	regioner
+	Regroup	Gruppera om
+	REL GRID	REL RUTNÄT
+	Release	Utklingning
+	Remote Mode	Fjärrläge
+	Remove configuration	Ta bort konfiguration
+	Remove deletes the loop iterations and keeps the source clip. Flatten keeps each loop iteration as its own clip.	Ta bort raderar loopiterationerna och behåller källklippet. Platta till behåller varje loopiteration som ett eget klipp.
+	Remove Duplicate Notes	Ta bort dubblettnoter
+	Remove Edit from Bottom	Ta bort redigering nedifrån
+	Remove Edit from Top	Ta bort redigering uppifrån
+	Remove from Folder	Ta bort från mapp
+	Remove Insert	Ta bort insert
+	Remove Pitch Shift	Ta bort tonhöjdsändring
+	Remove Range Selection after Opening a MIDI or Score Editor	Ta bort intervallmarkering efter att en MIDI- eller partiturredigerare öppnats
+	Remove Range Selection after Zooming In	Ta bort intervallmarkering efter inzoomning
+	Remove Send	Ta bort sändning
+	Remove send	Ta bort sändning
+	Remove Sync Point	Ta bort synkpunkt
+	Remove Tempo Change	Ta bort tempoändring
+	Remove this row	Ta bort den här raden
+	Remove Warp	Ta bort tidstänjning
+	Remove {what} from the session?	Ta bort {what} från sessionen?
+	Rename bus…	Byt namn på buss…
+	Rename Clip	Byt namn på klipp
+	Rename Marker	Byt namn på markör
+	Rename Selected Clips	Byt namn på markerade klipp
+	Rename Track	Byt namn på spår
+	Rename...	Byt namn...
+	Render	Rendera
+	Render Clip Gain	Rendera klippförstärkning
+	Rendered File Bit Depth	Bitdjup för renderad fil
+	Renderer	Renderare
+	Renders and AudioSuite processes run to completion before returning.	Renderingar och AudioSuite-bearbetningar slutförs innan de återvänder.
+	Renumber Bars...	Numrera om takter...
+	Reopen the audio devices with these settings	Öppna ljudenheterna igen med dessa inställningar
+	Repeat to Fill Selection	Upprepa för att fylla markering
+	Repeat...	Upprepa...
+	Report a problem	Rapportera ett problem
+	Reserve Voices for Preview in Context	Reservera röster för förhandslyssning i sammanhang
+	Reset Advanced Meter Settings	Återställ avancerade mätarinställningar
+	Reset Edit Settings	Återställ redigeringsinställningar
+	Reset Logging	Återställ loggning
+	Reset Panel Layout	Återställ panellayout
+	Reset “Don’t Show This Again” Settings	Återställ inställningarna för ”Visa inte detta igen”
+	Resonance	Resonans
+	Restore Last Selection	Återställ senaste markering
+	restore performance	återställ framförande
+	Restore Performance...	Återställ framförande...
+	Retrospective Record	Retrospektiv inspelning
+	Return to Zero	Återgå till noll
+	Return to Zero (Home)	Återgå till noll (Home)
+	Reverb	Reverb
+	Revert Session to Saved...	Återgå till sparad session...
+	Revert to Saved	Återgå till sparad
+	Revert “{name}” to its last saved version?	Återställa ”{name}” till den senast sparade versionen?
+	Rewind	Spola tillbaka
+	Ring Modulator	Ringmodulator
+	RingMod	RingMod
+	RMS	RMS
+	Room	Rum
+	Room Reverb	Rumsreverb
+	Room Tone	Rumsljud
+	Root Note	Grundton
+	Route as an immersive object or to the bed	Dirigera som ett omslutande objekt eller till bädden
+	Routing Coefficients	Dirigeringskoefficienter
+	Routing Folder Track	Dirigeringsmappspår
+	Ruler Lane Color	Färg på linjalrad
+	Ruler Lines	Linjallinjer
+	S-Curve	S-kurva
+	s-curve	s-kurva
+	S-Curve...	S-kurva...
+	Sample Peak	Samplingstopp
+	Sample Rate	Samplingsfrekvens
+	Sample rate	Samplingsfrekvens
+	Sample Rate Conversion Quality	Kvalitet på samplingsfrekvenskonvertering
+	Sample Start	Samplingsstart
+	Sampler	Sampler
+	Samples	Samplingar
+	samples	samplingar
+	SansAmp PSA-1	SansAmp PSA-1
+	Satur	Satur
+	Saturator	Saturator
+	Save As Template...	Spara som mall...
+	Save changes to “{name}” before closing?	Spara ändringar i ”{name}” innan du stänger?
+	Save Logs	Spara loggar
+	Save Session	Spara session
+	Save Session As	Spara session som
+	Save Session As...	Spara session som...
+	Save Session Copy In...	Spara sessionskopia i...
+	Save Track Preset...	Spara spårförinställning...
+	saved	sparad
+	Saved preset {clean}	Sparade förinställning {clean}
+	SC HPF	SC HPF
+	SC HPF Freq	SC HPF-frekvens
+	scale	skala
+	Scale...	Skala...
+	Scan CLAP	Skanna CLAP
+	Scan VST3	Skanna VST3
+	Scene And Take	Scen och tagning
+	Sci-Fi	Sci-Fi
+	Score composer	Kompositör för partitur
+	Score Editor	Partiturredigerare
+	Score Setup	Partiturinställningar
+	Score Setup...	Partiturinställningar...
+	Score title	Partiturtitel
+@msg	score too large: over {n} bytes	partituret är för stort: över {n} byte
+	score too large: over {} bytes	partituret är för stort: över {} byte
+	Scroll Into View	Rulla in i vyn
+	Scroll Timeline	Rulla tidslinje
+	Scroll to Track Banks Controllers	Rulla till spår växlar bank på kontrollenheter
+	Scroll to Track...	Rulla till spår...
+	Scrubber	Scrubber
+	Search buses…	Sök bussar…
+	Search commands…	Sök kommandon…
+	Search inputs…	Sök ingångar…
+	Search instruments…	Sök instrument…
+	Search outputs…	Sök utgångar…
+	Search plugins…	Sök plugins…
+@msg	select a clip	markera ett klipp
+	select a clip in the Clip List	markera ett klipp i klipplistan
+@msg	select a clip in the Clip List, or pass `clips`	markera ett klipp i klipplistan eller ange `clips`
+	Select a MIDI clip (or a MIDI track) to edit its notes.	Markera ett MIDI-klipp (eller ett MIDI-spår) för att redigera dess noter.
+	Select a MIDI clip or MIDI track.	Markera ett MIDI-klipp eller MIDI-spår.
+	Select a MIDI clip.	Markera ett MIDI-klipp.
+@msg	select a MIDI or instrument track	markera ett MIDI- eller instrumentspår
+@msg	select a range on the timeline	markera ett intervall på tidslinjen
+@msg	select a range to analyse	markera ett intervall att analysera
+@msg	select a VCA master	markera en VCA-master
+@msg	select an audio clip	markera ett ljudklipp
+	Select an audio clip.	Markera ett ljudklipp.
+@msg	select an audio track to generate on	markera ett ljudspår att generera på
+	Select an instrument track	Markera ett instrumentspår
+@msg	select audio clips first	markera ljudklipp först
+@msg	select audio on an audio track	markera ljud på ett ljudspår
+	select clips or files in the Clip List	markera klipp eller filer i klipplistan
+@msg	select MIDI clips	markera MIDI-klipp
+@msg	select one or more aux input tracks	markera ett eller flera aux-ingångsspår
+	Select Playlist	Välj spellista
+@msg	select some audio first	markera ljud först
+	Select Tracks in Group	Markera spår i grupp
+@msg	select two or more clips	markera två eller fler klipp
+	Select/Split Notes...	Markera/dela noter...
+	Selected Tracks as New AAF/OMF...	Markerade spår som ny AAF/OMF...
+	Selected Tracks as New Media Composer Compatible Session...	Markerade spår som ny session kompatibel med Media Composer...
+	Selected Tracks as New Session...	Markerade spår som ny session...
+	selection	markering
+@msg	selection is empty	markeringen är tom
+	Selector	Markeringsverktyg
+	Semitones	Halvtoner
+	Send A	Sändning A
+	Send B	Sändning B
+	Send C	Sändning C
+	Send D	Sändning D
+	Send E	Sändning E
+	Send F	Sändning F
+	Send Fully Overlapped Clips to a Playlist While Editing	Skicka helt överlappade klipp till en spellista vid redigering
+	Send Fully Overlapped Clips to a Playlist While Recording	Skicka helt överlappade klipp till en spellista vid inspelning
+	Send G	Sändning G
+	Send H	Sändning H
+	Send I	Sändning I
+	Send J	Sändning J
+	Send Level	Sändningsnivå
+	Send level	Sändningsnivå
+	send level	sändningsnivå
+	Send level fader	Regel för sändningsnivå
+	send mute	tysta sändning
+	send pan	sändningspanorering
+	Send Pans Default to Follow Main Pan	Sändningspanorering följer huvudpanorering som standard
+	Send To...	Skicka till...
+	Send {which}	Sändning {which}
+	Send {which} level for {track}	Sändningsnivå {which} för {track}
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · right-click for options	Sändning {which} till {name}: {db} dB\nKlicka för sändningsregel · dra lodrätt för att justera · {fine_drag} eller Shift+dra för finjustering · Alt+klick för 0 dB · högerklicka för alternativ
+	Send {which} · Choose destination	Sändning {which} · Välj destination
+	Send {} for {}	Sändning {} för {}
+	Send {} · {}	Sändning {} · {}
+	SENDS A-E	SÄNDNINGAR A–E
+	Sends A-E	Sändningar A–E
+	Sends Default to	Sändningar har som standard
+	SENDS F-J	SÄNDNINGAR F–J
+	Sends F-J	Sändningar F–J
+	Separate	Separera
+	Separate Clip Operates on All Related Takes	Separera klipp påverkar alla relaterade tagningar
+	Separate clips at detected beats	Separera klipp vid identifierade slag
+	Separate Grid Settings when Zoomed In	Separata rutnätsinställningar vid inzoomning
+	Session	Session
+	Session Audio Health	Ljudhälsa för session
+	Session comments	Sessionskommentarer
+	Session Data...	Sessionsdata...
+	Session file: {p}	Sessionsfil: {p}
+	Session Info	Sessionsinformation
+	Session Info as Text...	Sessionsinformation som text...
+	Session media: {} files, {:.1} MB in memory (32-bit float)	Sessionsmedier: {} filer, {:.1} MB i minnet (32-bitars flyttal)
+	Session rate	Sessionsfrekvens
+	Session Setup	Sessionsinställningar
+	Session...	Session...
+	Set Clip Effects	Ange klippeffekter
+	Set Edit Selection	Ange redigeringsmarkering
+	Set Instrument	Ange instrument
+	Set Instrument Parameter	Ange instrumentparameter
+	Set Pan	Ange panorering
+	Set Plugin Parameter	Ange plugin-parameter
+	Set Plugin Parameters	Ange plugin-parametrar
+	Set Record Tracks to Input Only	Ställ in inspelningsspår på endast ingång
+	Set Room Tone	Ange rumsljud
+	Set Send Surround Pan	Ange surroundpanorering för sändning
+	Set Servo Lock at Play	Aktivera servolås vid uppspelning
+	Set Surround Pan	Ange surroundpanorering
+	Set Tempo	Ange tempo
+	Set the session tempo from the beats	Ange sessionens tempo utifrån slagen
+	Set UI State	Ange gränssnittstillstånd
+	Set Video Start	Ange videostart
+	Set Volume	Ange volym
+	Set Zoom	Ange zoom
+	Setup	Konfiguration
+@msg	shape must be linear|equal power|s-curve|exponential|logarithmic	formen måste vara linear|equal power|s-curve|exponential|logarithmic
+	Shift (seconds)	Förskjutning (sekunder)
+	Shift...	Förskjut...
+	Show / Hide...	Visa / dölj...
+	Show Dashboard After Closing a Session	Visa översikten efter att en session stängts
+	Show Dashboard Window at Startup	Visa översiktsfönstret vid start
+	Show Edit and Mix at once, e.g. one per monitor	Visa redigering och mix samtidigt, t.ex. en per skärm
+	Show Grid Lines	Visa rutnätslinjer
+	Show grid lines	Visa rutnätslinjer
+	Show in the Mix window	Visa i mixfönstret
+	Show Insert Assignment Gain Reduction Meter	Visa mätare för förstärkningsreduktion vid inserttilldelning
+	Show Marker Lane Colors in Timeline Rulers	Visa färger för markörrader i tidslinjelinjaler
+	Show Marker Lane Colors in Tracks	Visa färger för markörrader i spår
+	Show Send Assignment Level Meter	Visa nivåmätare vid sändningstilldelning
+	Show Sound Libraries in Workspace Locations	Visa ljudbibliotek bland arbetsytans platser
+	Show Target Playlist	Visa målspellista
+	Show Target Playlists after Sending a Clip Selection	Visa målspellistor efter att en klippmarkering skickats
+	Show Track Gain Reduction Meter	Visa spårets mätare för förstärkningsreduktion
+	Show track names	Visa spårnamn
+	Show volume automation	Visa volymautomatisering
+	SHUFFLE	SHUFFLE
+@msg	Shuffle is locked	Shuffle-läget är låst
+	Shuffle is locked ({cmd}-click to unlock)	Shuffle-läget är låst ({cmd}+klick för att låsa upp)
+	Shuffle Lock	Lås Shuffle-läge
+	Shuffle mode ({fkey}); {cmd}-click locks it out	Shuffle-läge ({fkey}); {cmd}+klick spärrar det
+	Shuttle	Shuttle
+	Sibelius	Sibelius
+	Sibelius...	Sibelius...
+@msg	side must be in or out	sidan måste vara in eller out
+	SigGen	SigGen
+	Sign In	Logga in
+	Signal Generator	Signalgenerator
+	silent clock	tyst klocka
+	Simplified Chinese	Förenklad kinesiska
+	SIP (Solo In Place)	SIP (solo på plats)
+	Sketch to Front	Flytta Sketch längst fram
+	Sketch...	Sketch...
+	Slewing	Slewing
+	SLIP	SLIP
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	Slip-läge ({fkey}); Shift+klick aktiverar Fäst mot rutnät
+@msg	slot out of range	plats utanför intervallet
+	Slow Down	Sänk hastighet
+	small	liten
+	Smart Tool	Smartverktyg
+	Smart Tool (F6+F7 / F7+F8)	Smartverktyg (F6+F7 / F7+F8)
+	Smart Tool Fade Adjustment	Toningsjustering med smartverktyg
+	Smooth and Thin Data after Pass	Jämna ut och glesa ut data efter passering
+	Snap to	Fäst mot
+	Snare Decay	Virvel, avklingning
+	Snare Snappy	Virvel, snärt
+	Snare Tune	Virvel, stämning
+	Solo	Solo
+	Solo for {}	Solo för {}
+	Solo Independent of Linked State	Solo oberoende av länkat tillstånd
+	Solo Mode	Sololäge
+	Solo Safe	Soloskydd
+	Some	Vissa
+	Soundbase	Soundbase
+	SoundCraft	SoundCraft
+	SoundCraft failed to start: {}	Det gick inte att starta SoundCraft: {}
+	SoundCraft hit an internal error (see the log). Restart SoundCraft to be safe.	SoundCraft stötte på ett internt fel (se loggen). Starta om SoundCraft för säkerhets skull.
+	SoundCraft hit an internal error (see the log). Your changes were autosaved: save them, then restart SoundCraft.	SoundCraft stötte på ett internt fel (se loggen). Dina ändringar sparades automatiskt: spara dem och starta sedan om SoundCraft.
+	SoundCraft Preferences	Inställningar för SoundCraft
+	SoundCraft Session	SoundCraft-session
+	SoundFlow	SoundFlow
+@msg	source channel unavailable	källkanalen är inte tillgänglig
+@msg	source_bpm must be 5..1000	source_bpm måste vara 5..1000
+	Space Clips…	Fördela klipp…
+	Speed Ramp	Hastighetsramp
+	Speed Up	Öka hastighet
+	Splice	Skarv
+	Split into Mono	Dela upp i mono
+@msg	split would copy too much audio	uppdelningen skulle kopiera för mycket ljud
+	SPOT	SPOT
+	Spot	Spot
+	Spot mode ({fkey}); Shift-click adds Snap to Grid	Spot-läge ({fkey}); Shift+klick aktiverar Fäst mot rutnät
+	Spot to where it was recorded	Placera vid inspelningsposition
+	Spread	Spridning
+	Standard VCA Logic for Group Attributes	Standard-VCA-logik för gruppattribut
+	Start	Start
+	Start (ticks)	Start (ticks)
+	start bpm 	start-BPM 
+	Start Collaboration...	Starta samarbete...
+	Start from the demo session	Börja från demosessionen
+	Start tempo (BPM)	Starttempo (BPM)
+	Start to Fill Selection	Start för att fylla markering
+	Start to Insertion	Start till insättningspunkt
+	Starting Number	Startnummer
+	Steep Breakpoint Smoothing Time	Utjämningstid för branta brytpunkter
+	Step Input...	Steginmatning...
+	Stereo	Stereo
+	Stop (Space)	Stoppa (Mellanslag)
+	Stop at Shuttle Speed Zero	Stoppa vid shuttlehastighet noll
+	stop recording before changing the audio device	stoppa inspelningen innan du byter ljudenhet
+	Stop recording before recovering other work.	Stoppa inspelningen innan du återställer annat arbete.
+	Stop recording first	Stoppa inspelningen först
+@msg	stop recording first	stoppa inspelningen först
+	stopped asking for audio	slutade begära ljud
+	Store Plugin State	Lagra plugin-tillstånd
+	Strength %	Styrka %
+	stretch	sträck
+@msg	stretch ratio {ratio} is outside 0.1..10	sträckningskvoten {ratio} ligger utanför 0.1..10
+	Stretch...	Sträck...
+	Strip	Kanal
+	Strip Silence	Ta bort tystnad
+	Strip Silence Rectangles	Rektanglar för tystnadsborttagning
+	Sub	Sub
+	Sub Counter	Underräknare
+	SubHarm	SubHarm
+	Subharmonic	Subharmonisk
+	SubSynth	SubSynth
+	Subtractive Synth	Subtraktiv synt
+	Suffix	Suffix
+	Suppress Automation Write-To Warnings	Dölj varningar om automatiseringsskrivning
+	Suppress Name Dialog when Creating New Playlists	Dölj namndialog vid skapande av nya spellistor
+	Surround pan: drag the puck · double-click: front centre · Alt-drag: divergence	Surroundpanorering: dra pucken · dubbelklick: fram i mitten · Alt+dra: divergens
+	Sustain	Hållnivå
+	Swing %	Swing %
+	Sync Point	Synkpunkt
+	Synchronization	Synkronisering
+	System Usage	Systemanvändning
+	Tab Respects Breakpoints in Automation Lanes	Tabb respekterar brytpunkter i automatiseringsrader
+	Tab to Transient	Tabb till transient
+	Tagged Loop Files Only	Endast taggade loopfiler
+	Target Playlist	Målspellista
+	Task Manager	Aktivitetshanterare
+	TCE Edit to Timeline Selection	TCE-redigering till tidslinjemarkering
+	Tempo	Tempo
+	Tempo (BPM)	Tempo (BPM)
+	Tempo Change	Tempoändring
+	Tempo Change (BPM)	Tempoändring (BPM)
+	Tempo Editor	Temporedigerare
+	Tempo Operations	Tempoåtgärder
+	Tempo Operations Window	Fönster för tempoåtgärder
+	Tempo Sync	Temposynk
+	Text for naming the clips that editing makes from the selected clips:	Text för att namnge klipp som skapas vid redigering av markerade klipp:
+@msg	that playlist is already active	den spellistan är redan aktiv
+	The audio engine did not answer when the pass ended: the last MIDI notes played may be missing from the take	Ljudmotorn svarade inte när passeringen avslutades: de senast spelade MIDI-noterna kan saknas i tagningen
+	the audio engine hit an internal error (see the log)	ljudmotorn stötte på ett internt fel (se loggen)
+	The audio settings were changed outside this window; your unapplied changes were replaced.	Ljudinställningarna ändrades utanför det här fönstret; dina ej tillämpade ändringar ersattes.
+	the clip "{name}"	klippet ”{name}”
+@msg	the clip has no clip effects	klippet har inga klippeffekter
+@msg	the clip is locked	klippet är låst
+@msg	the clip is too long to stretch: one render holds at most {secs} s of {channels}-channel audio	klippet är för långt för att sträckas: en rendering rymmer högst {secs} s ljud med {channels} kanaler
+@msg	the clip's audio is not loaded	klippets ljud är inte inläst
+	the clipboard is empty	urklipp är tomt
+@msg	the clips can't land there: past the last track, or on a track that can't hold them	klippen kan inte placeras där: efter det sista spåret eller på ett spår som inte kan ta emot dem
+	The device allows {}–{} samples; it runs at its default buffer, {} samples.	Enheten tillåter {}–{} samplingar; den körs med sin standardbuffert, {} samplingar.
+	The device allows {}–{} samples; it runs at its default buffer.	Enheten tillåter {}–{} samplingar; den körs med sin standardbuffert.
+	The device did not take {} samples; it runs at its default buffer, {} samples.	Enheten godtog inte {} samplingar; den körs med sin standardbuffert, {} samplingar.
+	The device did not take {} samples; it runs at its default buffer.	Enheten godtog inte {} samplingar; den körs med sin standardbuffert.
+	The device runs at {} samples, not {}.	Enheten körs med {} samplingar, inte {}.
+	The device runs only at {} samples.	Enheten körs endast med {} samplingar.
+	The disk is too slow: this take has lost {lost} ms of input so far.	Disken är för långsam: den här tagningen har hittills förlorat {lost} ms insignal.
+	the file "{name}"	filen ”{name}”
+	The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	Mixen körs i block om 512 samplingar; buffertstorleken styr enhetens egen latens.
+@msg	the range contains more than 10,000 grid boundaries	intervallet innehåller fler än 10 000 rutnätsgränser
+@msg	the sampler has no parameter `{k}`	samplern har ingen parameter `{k}`
+@msg	the sampler is not available	samplern är inte tillgänglig
+@msg	the scan was stopped	skanningen stoppades
+@msg	the selection is empty	markeringen är tom
+@msg	the selection is not a looped clip	markeringen är inte ett loopat klipp
+@msg	the selection is too short	markeringen är för kort
+@msg	the selection must cover a clip start, end or the boundary between two clips	markeringen måste täcka början eller slutet av ett klipp, eller gränsen mellan två klipp
+	the session has no tracks	sessionen har inga spår
+@msg	the session has no Video track	sessionen har inget videospår
+	the session has not been saved	sessionen har inte sparats
+@msg	the target length must be between 1 sample and {secs} s	mållängden måste vara mellan 1 sampling och {secs} s
+@msg	the target playlist is the main playlist	målspellistan är huvudspellistan
+@msg	the track has no instrument	spåret har inget instrument
+@msg	the track has no playlist	spåret har ingen spellista
+@msg	the track's instrument is not the sampler	spårets instrument är inte samplern
+@msg	the Video track has no clips	videospåret har inga klipp
+@msg	there is no audio to prepare	det finns inget ljud att förbereda
+	These settings are saved as you change them; Cancel doesn't undo them.	Dessa inställningar sparas direkt när du ändrar dem; Avbryt ångrar dem inte.
+	Thin	Glesa ut
+	Thin All	Glesa ut allt
+	This plugin has no editor of its own, or it is not loaded	Den här pluginen har ingen egen redigerare eller är inte inläst
+	This preference is not available yet.	Den här inställningen är inte tillgänglig ännu.
+	Threshold dB	Tröskel (dB)
+	Ticks	Ticks
+	Tile Horizontal	Sida vid sida vågrätt
+	Tile Vertical	Sida vid sida lodrätt
+	Time (seconds)	Tid (sekunder)
+	Time Compression / Expansion	Tidskompression / tidsexpansion
+	Time Compression Expansion	Tidskompression och tidsexpansion
+	Time Lock/Unlock	Lås/lås upp tid
+	Time Mode	Tidsläge
+	Time Operations	Tidsåtgärder
+	Time Operations Window	Fönster för tidsåtgärder
+	Time Scale	Tidsskala
+	Time Shift	Tidsförskjutning
+	Time Stretch	Tidssträckning
+	Timebase	Tidsbas
+	Timebase: samples	Tidsbas: samplingar
+	Timebase: ticks	Tidsbas: ticks
+	Timecode	Tidskod
+	Timecode 2	Tidskod 2
+	Timecode burn-in	Inbränd tidskod
+	Timecode Rate	Tidskodsfrekvens
+	Timecode rate	Tidskodsfrekvens
+	Timeline Insertion and Play Start Follow Playback	Insättningspunkt och uppspelningsstart på tidslinjen följer uppspelning
+	times	gånger
+	To Current Automation Type	Till aktuell automatiseringstyp
+	To File Boundaries	Till filgränser
+	To File End	Till filslut
+	To File Start	Till filstart
+	To Fill Selection	För att fylla markering
+	To Selection	Till markering
+	Toggle Group Active	Växla grupp aktiv
+	Toggle Mix/Edit	Växla mix/redigering
+	Toggle Recent Playlist	Växla till senaste spellista
+	Tom Decay	Puka, avklingning
+	Tom Tune	Puka, stämning
+	Tone	Ton
+@msg	too many tempo events: use a coarser resolution	för många tempohändelser: använd en grövre upplösning
+@msg	too much audio to generate in one command	för mycket ljud att generera i ett enda kommando
+	Touch	Touch
+	touch	touch
+	Touch Timeout	Tidsgräns för Touch
+	Touch/Latch	Touch/Latch
+	touch/latch	touch/latch
+	Track	Spår
+	Track and Master Meter Types	Mätartyper för spår och master
+	Track and Master Meter Types Linked	Länkade mätartyper för spår och master
+	Track Collaboration	Spårsamarbete
+	Track Color	Spårfärg
+	Track Comments	Spårkommentarer
+	Track Height	Spårhöjd
+	Track Input	Spåringång
+	Track kind	Spårtyp
+	Track Lane	Spårrad
+	Track Lane Color	Färg på spårrad
+	Track List	Spårlista
+	Track Meters	Spårmätare
+	Track Number	Spårnummer
+	Track options	Spåralternativ
+	Track Output	Spårutgång
+	Track Position Numbers Stay with Hidden Tracks	Spårpositionsnummer stannar kvar vid dolda spår
+	Track Presets	Spårförinställningar
+	Track Timebase	Spårtidsbas
+	Track tint in the Edit window	Spårtoning i redigeringsfönstret
+	Track Transcription Lane	Transkriptionsrad för spår
+	Track Type	Spårtyp
+	Track View	Spårvy
+	Track view for {}	Spårvy för {}
+	Track — Save Track Preset	Spår — Spara spårförinställning
+	TrackPunch	TrackPunch
+	TRACKS	SPÅR
+	Tracks	Spår
+	Tracks and Groups	Spår och grupper
+	Tracks: {}	Spår: {}
+	Transcript	Transkription
+	Transcription Settings...	Transkriptionsinställningar...
+	Transmit Play Selections	Skicka uppspelningsmarkeringar
+	Transmit Solos	Skicka solon
+	Transport	Transport
+	Transport Online	Transport online
+	Transport Record Lock	Inspelningslås för transport
+	Transport Status	Transportstatus
+	Transpose	Transponera
+	transpose	transponera
+	Transpose...	Transponera...
+	Trim	Trimma
+	trim	trim
+	Trim and Downmix	Trimma och mixa ned
+	Trim Clip	Trimma klipp
+	Trim Playlist	Trimma spellista
+	Trim to All Enabled	Trimma till alla aktiverade
+	Trim to Current	Trimma till aktuell
+	Triplet	Triol
+	TShift	TShift
+	Type to search preferences	Skriv för att söka bland inställningar
+	UI Customization	Anpassning av gränssnitt
+	UI frame time: {:.1} ms	Bildrutetid för gränssnitt: {:.1} ms
+	UI Theme	Gränssnittstema
+	UNDO HISTORY	ÅNGRAHISTORIK
+	Undo History	Ångrahistorik
+	Undo steps: {}	Ångrasteg: {}
+	Undo {l}	Ångra {l}
+	Unfreeze	Tina upp
+	Ungroup All	Dela upp alla grupper
+	Universe	Översiktsvy
+@msg	unknown `group`	okänd `group`
+@msg	unknown action `{name}`	okänd åtgärd `{name}`
+@msg	unknown automation param `{name}`	okänd automatiseringsparameter `{name}`
+@msg	unknown bus `{name}`	okänd buss `{name}`
+@msg	unknown command `{c}`	okänt kommando `{c}`
+@msg	unknown focus `{name}`	okänt fokus `{name}`
+@msg	unknown fold_down `{name}` (use "stereo")	okänd fold_down `{name}` (använd "stereo")
+@msg	unknown format	okänt format
+@msg	unknown format `{name}`	okänt format `{name}`
+@msg	unknown grid value or format	okänt rutnätsvärde eller format
+@msg	unknown height	okänd höjd
+@msg	unknown kind `{name}`	okänd typ `{name}`
+	Unknown label	Okänd etikett
+@msg	unknown memory location (give `number`, `id` or `name`)	okänd minnesplats (ange `number`, `id` eller `name`)
+@msg	unknown mode	okänt läge
+@msg	unknown mode `{name}`	okänt läge `{name}`
+@msg	unknown nudge value or format	okänt stegvärde eller format
+@msg	unknown plugin	okänd plugin
+@msg	unknown plugin `{name}`	okänd plugin `{name}`
+@msg	unknown process `{name}`	okänd bearbetning `{name}`
+@msg	unknown ruler	okänd linjal
+@msg	unknown tool	okänt verktyg
+@msg	unknown track	okänt spår
+	Unknown vendor	Okänd tillverkare
+@msg	unknown view `{name}`	okänd vy `{name}`
+	Unloop	Ta bort loop
+	Unloop...	Ta bort loop...
+	Unsaved Changes	Osparade ändringar
+	unsaved changes	osparade ändringar
+	unsaved changes and an unfinished recording	osparade ändringar och en oavslutad inspelning
+@msg	unsupported: {why}	stöds inte: {why}
+	Update Active Configuration	Uppdatera aktiv konfiguration
+	Update check is not supported in the web browser.	Sökning efter uppdateringar stöds inte i webbläsaren.
+	Updated by ArtCraft Launcher.	Uppdateras av ArtCraft Launcher.
+	Upper Gain	Övre förstärkning
+	Upper Solo	Övre solo
+	Use	Använd
+	Use Absolute Pan Linking	Använd absolut panoreringslänkning
+@msg	use F+FF, e.g. 12+08	använd F+FF, t.ex. 12+08
+	Use F11 for Wait for Note	Använd F11 för Vänta på not
+	Use MIDI to Tap Tempo	Använd MIDI för att knacka tempo
+	Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	Använd Återanslut ljudenhet under Konfiguration › Uppspelningsmotor, eller starta om SoundCraft.
+	Use Reconnect audio device in Setup › Playback Engine.	Använd Återanslut ljudenhet under Konfiguration › Uppspelningsmotor.
+	Use Separate Play and Stop Keys	Använd separata tangenter för uppspelning och stopp
+	User Media and Settings Location	Plats för användarmedier och inställningar
+	User presets need the desktop app.	Användarförinställningar kräver skrivbordsappen.
+	User Time Stamp	Användartidsstämpel
+	Uses the edit selection.	Använder redigeringsmarkeringen.
+	Value in {suffix}	Värde i {suffix}
+	Vari-Fi	Vari-Fi
+	vca	vca
+	VCA Master	VCA-master
+	Vel +10	Anslag +10
+	Vel −10	Anslag −10
+	Velocity	Anslagsstyrka
+	Velocity +	Anslagsstyrka +
+	Velocity Sens	Anslagskänslighet
+	VENUE Channel Names as Track Names	VENUE-kanalnamn som spårnamn
+	Version {}	Version {}
+	Vertical MIDI Zoom	Lodrät MIDI-zoom
+	video	video
+	Video Sync Offset...	Synkförskjutning för video...
+	Video Track	Videospår
+	Video Track Offline	Videospår offline
+	Video Track Online	Videospår online
+	Video Universe	Videoöversikt
+	Video...	Video...
+	View Flags	Visningsflaggor
+	Views	Vyer
+	Voice for {}	Röst för {}
+	Voice: dyn plays the track, off makes it inactive	Röst: dyn spelar upp spåret, off gör det inaktivt
+	volume	volym
+	VST3	VST3
+	VU	VU
+	Warnings & Dialogs	Varningar och dialogrutor
+	Waveform	Vågform
+	waveform	vågform
+	Waveform Zoom	Vågformszoom
+	Waveform zoom in (Cmd+Alt+])	Zooma in vågform (Cmd+Alt+])
+	Waveforms	Vågformer
+	Wet Solo	Vått solo
+	Whole File	Hela filen
+	Whole note	Helnot
+	Window configuration could not be restored: {error}	Fönsterkonfigurationen kunde inte återställas: {error}
+	Window Configuration List	Lista över fönsterkonfigurationer
+	Window Configurations	Fönsterkonfigurationer
+	Without a name, the clips keep their names.	Utan namn behåller klippen sina namn.
+	Workspaces to Front	Arbetsytor längst fram
+	Write	Skriv
+	write	skriv
+	Write Automation	Skriv automatisering
+	Write automation for the selected tracks:	Skriv automatisering för de markerade spåren:
+	Write MIDI Real-Time Properties	Skriv MIDI-realtidsegenskaper
+	Write to All Enabled	Skriv till alla aktiverade
+	Write to Current	Skriv till aktuell
+	Write to Notes	Skriv till noter
+	Write Trim Automation	Skriv trimautomatisering
+	X-OR (Cancels Previous Solo)	X-OR (avbryter föregående solo)
+	Zeros	Nollor
+	Zoom By	Zooma med
+	Zoom in (Cmd+])	Zooma in (Cmd+])
+	Zoom out (Cmd+[)	Zooma ut (Cmd+[)
+	Zoom Preset	Zoomförinställning
+	Zoom preset (click to recall, Cmd-click to store)	Zoomförinställning (klicka för att hämta, Cmd+klick för att spara)
+	Zoom Presets	Zoomförinställningar
+	Zoom to Selection	Zooma till markering
+	Zoom Toggle	Växla zoom
+	Zoom Toggle (E)	Växla zoom (E)
+	Zoom Toggle Follows Edit Selection	Zoomväxling följer redigeringsmarkering
+	Zoomer	Zoomverktyg
+	{bars} bars	{bars} takter
+	{b}-bit	{b} bitar
+	{clips} and {files}	{clips} och {files}
+	{name} (not connected)	{name} (inte ansluten)
+@msg	{name} (video): {why}	{name} (video): {why}
+	{name} clip preview	{name} klippförhandslyssning
+	{name} loaded into the sampler	{name} inläst i samplern
+	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{name} på {track} gav ogiltigt ljud och förbikopplas därför tills uppspelningen stoppas eller startar igen.
+	{name} send level	Sändningsnivå för {name}
+	{name} · Send {letter}	{name} · Sändning {letter}
+@msg	{name}: file is too large to import	{name}: filen är för stor för att importeras
+@msg	{name}: no audio	{name}: inget ljud
+@msg	{name}: too long for a sample (ten minutes of 192 kHz stereo at most)	{name}: för lång för en sampling (högst tio minuter 192 kHz stereo)
+	{n} ch	{n} kan.
+	{n} clips on the timeline, which are removed too.	{n} klipp på tidslinjen, som också tas bort.
+	{n} tracks	{n} spår
+	{n} {unit} ago	för {n} {unit} sedan
+	{n} {unit}s ago	för {n} {unit} sedan
+	{n} {what}s	{n} × {what}
+	{path}\nnot found	{path}\nhittades inte
+@msg	{path} already exists: pass `replace: true` to replace it	{path} finns redan: ange `replace: true` för att ersätta den
+@msg	{path} is not valid Unicode	{path} är inte giltig Unicode
+@msg	{path}: not a regular file	{path}: inte en vanlig fil
+@msg	{path}: not a SoundCraft track preset	{path}: inte en spårförinställning för SoundCraft
+@msg	{path}: too large to import	{path}: för stor för att importeras
+	{question} Your changes will be lost.	{question} Dina ändringar går förlorade.
+	{seconds:.2} s	{seconds:.2} s
+	{sr} Hz{note}	{sr} Hz{note}
+	{undo}   {ms:.1} ms/frame	{undo}   {ms:.1} ms/bildruta
+	{v} {unit}	{v} {unit}
+	{}  (missing)	{}  (saknas)
+	{} / {} / {}{}	{} / {} / {}{}
+	{} @ {} Hz	{} vid {} Hz
+	{} audio clips checked · {} issues	{} ljudklipp kontrollerade · {} problem
+	{} ch	{} kan.
+	{} contributors · {} commits	{} bidragsgivare · {} commits
+	{} folder	{} mapp
+	{} folder: {}	{} mapp: {}
+	{} for {}	{} för {}
+	{} object track(s)	{} objektspår
+	{} pan {}	{} panorering {}
+	{} samples	{} samplingar
+	{} volume	{} volym
+	{} · {} Hz · {} ch	{} · {} Hz · {} kan.
+	{} · {} Hz · {} ch · {}	{} · {} Hz · {} kan. · {}
+	{} · {} Hz · {} · {} · {}	{} · {} Hz · {} · {} · {}
+	{} — {} from channel {}	{} — {} från kanal {}
+	{}: missing	{}: saknas
+	·	·
+	ΔLOC	ΔLOC
+	“{name}” has {what} from an earlier run, autosaved {age}.	”{name}” har {what} från en tidigare körning, sparat automatiskt {age}.
+@msg	“{name}” would need {reps} loops to fill that; a clip loops at most {max} times	”{name}” skulle kräva {reps} loopar för att fylla det; ett klipp kan loopas högst {max} gånger
+	“{}” already exists. Do you want to replace it?	”{}” finns redan. Vill du ersätta den?
+	−	−
+	−LOC	−LOC
+	−∞	−∞
+	♩ = {bpm:.2}   {n}/{d}	♩ = {bpm:.2}   {n}/{d}
+	⬆	⬆
+	🔍 Find clips	🔍 Sök klipp
