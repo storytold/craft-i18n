@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian DeckCraft catalog
+
+OpenAI Codex prepared 1,655 Persian rows in `locales/fa/deckcraft.tsv`, using English keys exported from `storytold/deckcraft@120de28109029e7f436ec9ee7cb60c8ba225a051` and existing Persian Craft catalog terminology. The MIT-licensed M2M100 model (`facebook/m2m100_418M`) supplied initial drafts locally; OpenAI Codex corrected technical terminology and reviewed structural exceptions. The export combines production Rust translation lookups, command labels, label methods and existing Craft catalog keys for dynamic labels. All 1,855 exported context/source keys resolve through 1,655 app rows and 200 shared fallback rows. The 1,648 eligible rows are listed in `drafts/fa/deckcraft.tsv`; the 7 stable-ID/shared-key override rows cannot be offered in an app Draft list and also await review. No other product's localisation, string table or translated UI was consulted or copied. Format identifiers, product names and literal automation parameters retain their spelling where appropriate. Native-speaker review and live Persian/RTL UI verification remain pending. This catalog does not itself change the app's language registry, legacy catalog loader or embedded translation pin.
