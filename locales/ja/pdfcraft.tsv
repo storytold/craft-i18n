@@ -66,10 +66,10 @@
 	A document needs at least one page: copy instead	文書には少なくとも 1 ページが必要です。代わりにコピーしてください
 	A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own.	文書タイムスタンプはファイル全体を対象とし、誰かの署名ではないため、それだけを削除することはできません。
 	a field named {name} already exists	{name} という名前のフィールドは既にあります
-	A folder is asked for when a multiple-file run starts	複数ファイルの実行を開始するときにフォルダを確認します
+	A folder is asked for when a multiple-file run starts	複数ファイルの処理を開始するときにフォルダーの選択を求めます
 	A form field has additional actions	フォームフィールドに追加アクションがあります
 	A link	リンク
-	A link or special file, which isn't followed	A link or special file, which isn't followed
+	A link or special file, which isn't followed	リンクまたは特殊ファイル（たどりません）
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	ローカルモデルは最先端のクラウドモデルではありません。間違うことがあり、長い回答には CPU で時間がかかります。重要な事柄は必ず確認し、ダウンロード前にモデルのサイズをこのマシンと比べてください。
 	A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's.	タブの左側、タイトルバーが表示する位置に出すロゴや名前。PdfCraft のもの、または会社のものを指定できます。
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	ページ数を指定すると、その枚数でフィーダーが止まります。キャンセルすると転送は途中で終わり、すでに受け取ったページは文書に残ります。
@@ -80,7 +80,7 @@
 	A script	スクリプト
 	A selected field has no widget on any page, so the fields can't be edited together.	選択したフィールドの一つがどのページにもウィジェットを持たないため、まとめて編集できません。
 	A setting isn't valid	無効な設定があります
-	A signature that is part of a page's content, like a scanned page, is not a field or an annotation, so it can't be removed on its own, and PdfCraft doesn't erase parts of a page to hide it. To take it out, redact that area (Redact), or delete the picture with Edit PDF when the signature is an image of its own.	スキャンしたページのようにページの内容の一部になっている署名は、フィールドでも注釈でもないため、それだけを削除することはできません。また PdfCraft は署名を隠すためにページの一部を消すことはしません。取り除くには、その範囲を墨消し（墨消し）するか、署名が独立した画像の場合は「PDF を編集」で画像を削除してください。
+	A signature that is part of a page's content, like a scanned page, is not a field or an annotation, so it can't be removed on its own, and PdfCraft doesn't erase parts of a page to hide it. To take it out, redact that area (Redact), or delete the picture with Edit PDF when the signature is an image of its own.	スキャンしたページのようにページ内容の一部になっている署名は、フィールドでも注釈でもないため、それだけを削除できません。PdfCraftは署名を隠すためにページの一部を消去することもありません。取り除くには「墨消し」でその範囲を処理するか、署名が独立した画像の場合は「PDFを編集」で画像を削除してください。
 	A stream refers to an external file	ストリームが外部ファイルを参照しています
 	A stream uses LZW compression	ストリームに LZW 圧縮が使用されています
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	概要は表の目的と構成を説明します。各表に Summary 属性を追加してください。
@@ -245,7 +245,7 @@
 	All multimedia objects are tagged	すべてのマルチメディアオブジェクトにタグがあります
 	All open documents	開いているすべての文書
 	All page content is tagged	すべてのページ内容にタグがあります
-	All pages asks the driver for the whole stack.	「すべてのページ」はドライバにトレイ全体を要求します。
+	All pages asks the driver for the whole stack.	「すべてのページ」では、ドライバーに給紙トレイの用紙すべてを要求します。
 	All pages in document	文書内のすべてのページ
 	All pages in range	範囲内のすべてのページ
 	All permissions	すべての権限
@@ -272,7 +272,7 @@
 	An action with this name already exists.	同じ名前のアクションがすでにあります。
 	an Aruba account needs its domain (the "dominio" Aruba gives with the account): enter it	Aruba のアカウントにはドメイン（Aruba がアカウントと一緒に提供する「dominio」）が必要です。入力してください
 	An embedded file has no AFRelationship	埋め込みファイルに AFRelationship がありません
-	An image asks to be interpolated	画像で補間が要求されています
+	An image asks to be interpolated	画像に補間が指定されています
 	An image has alternates or OPI information	画像に代替画像または OPI 情報があります
 	An open-source PDF workbench — local, private, and scriptable.	ローカルで処理し、プライバシーを守る、スクリプト対応のオープンソース PDF ツール。
 	and {n} more	ほか {n} 件
@@ -301,7 +301,7 @@
 	Apply redactions…	墨消しを適用…
 	Apply scale	縮尺を適用
 	Applying a scale switches units to m / mm.	縮尺を適用すると、単位が m / mm に切り替わります。
-	Applying also sanitizes the document: bookmarks, named destinations, attachments, document information, metadata and XFA form data are deleted, and hidden layers are locked hidden for good.	適用すると文書も無害化されます。しおり、名前付き宛先、添付ファイル、文書情報、メタデータ、XFA フォームデータは削除され、非表示のレイヤーは永久に非表示のままロックされます。
+	Applying also sanitizes the document: bookmarks, named destinations, attachments, document information, metadata and XFA form data are deleted, and hidden layers are locked hidden for good.	適用時には文書の非表示情報も削除されます。しおり、名前付き宛先、添付ファイル、文書情報、メタデータ、XFAフォームデータは削除され、非表示レイヤーは二度と表示できないよう固定されます。
 	Appropriate nesting	適切な入れ子
 	April	4月
 	Arbitrary Mask	任意のマスク
@@ -409,7 +409,7 @@
 	Border shape	境界線の形
 	Border:	境界線:
 	Borders and Colors	境界線と色
-	Both engines, combined as the Strategy says	両方のエンジン（選んだ戦略で組み合わせ）
+	Both engines, combined as the Strategy says	両方のエンジン（選択した結合方式で組み合わせ）
 	Bottom left	左下
 	Bottom right	右下
 	Boundary coordinates run from 0 to 1 across the viewport.	境界の座標はビューポート内の 0 から 1 の範囲です。
@@ -491,7 +491,7 @@
 	Changes here apply to all {n} selected comments	ここでの変更は選択した {n} 件のコメントすべてに適用されます
 	Changing the document	文書の変更
 	Character encoding	文字エンコーディング
-	Character limit 0 means no limit. A comb of characters needs a limit.	文字数の上限が 0 の場合は無制限です。文字の分割には上限が必要です。
+	Character limit 0 means no limit. A comb of characters needs a limit.	文字数の上限が0の場合は無制限です。マス目表示には上限が必要です。
 	Character limit:	文字数の上限:
 	Character spacing	字間
 	characters	文字
@@ -642,7 +642,7 @@
 	Coming in milestone	実装予定のマイルストーン
 	Coming in milestone {m}. Items marked Ready work today.	マイルストーン {m} で対応予定です。「利用可能」の項目は現在使用できます。
 	Coming soon	近日公開
-	Comment	Comment
+	Comment	コメント
 	Comment and form data	注釈とフォームデータ
 	Comment list	コメント一覧
 	Commenting	注釈
@@ -736,7 +736,7 @@
 	Could not save: {e}	保存できませんでした: {e}
 	Couldn't add {name}: {e}	{name} を追加できませんでした: {e}
 	Couldn't attach the file	ファイルを添付できませんでした
-	Couldn't be read: {reason}	Couldn't be read: {reason}
+	Couldn't be read: {reason}	読み取れませんでした: {reason}
 	Couldn't combine files: {e}	ファイルを結合できませんでした: {e}
 	Couldn't copy the image: {e}	画像をコピーできませんでした: {e}
 	Couldn't create a PDF: {e}	PDF を作成できませんでした: {e}
@@ -823,7 +823,7 @@
 	Crop Image	画像を切り抜き
 	Crop page	ページをトリミング
 	Crop pages	ページをトリミング
-	Crop scanner borders to the paper edge	スキャンの余白を用紙の端まで切り抜く
+	Crop scanner borders to the paper edge	用紙の端に合わせてスキャンの余白を切り取る
 	Cross	バツ
 key	Ctrl	Ctrl
 	Currency symbol:	通貨記号:
@@ -911,7 +911,7 @@ key	Delete	Delete
 	Denoise	ノイズ除去
 	Denominator	分母
 	Describe the figure	図の内容を説明
-	Description	概要
+	Description	説明
 	Description writer	概要の作成者
 	Deskew	傾き補正
 	Deskew pages	ページの傾きを補正
@@ -1116,7 +1116,7 @@ key	End	End
 	Enter a scale such as 1:50.	1:50 のように縮尺を入力してください。
 	Enter Full Screen	フルスクリーンにする
 	Enter known map coordinates for at least three page positions.	ページ上の少なくとも 3 点の既知の地図座標を入力してください。
-	Enter page numbers or ranges, such as 1, 3-5. Leave blank for all pages.	ページ番号または範囲を入力します（例：1, 3-5）。すべてのページには空欄にします。
+	Enter page numbers or ranges, such as 1, 3-5. Leave blank for all pages.	ページ番号または範囲を入力してください（例：1, 3-5）。すべてのページを対象にする場合は空欄にしてください。
 	Enter permissions password…	権限パスワードを入力…
 	Enter the device's PIN.	デバイスの PIN を入力してください。
 	Enter the password that opens it	ファイルを開くパスワードを入力してください
@@ -1295,7 +1295,7 @@ scroll speed	Fast	速い
 	First row number	最初の行番号
 	Fit Height	高さに合わせる
 	Fit model	モデルを全体表示
-	Fit one full page	1ページずつ全体を表示
+	Fit one full page	1ページ全体を表示
 	Fit Page	ページに合わせる
 	Fit to height	高さに合わせる
 	Fit to page	ページに合わせる
@@ -1327,7 +1327,7 @@ scroll speed	Fast	速い
 	Flip text up	テキストの上下を反転
 	Flip vertical	上下反転
 	Float panel	パネルをフロート化
-	Folder	Folder
+	Folder	フォルダー
 	Folders	フォルダー
 	Font colour:	文字色:
 	Font file	フォントファイル
@@ -1335,7 +1335,7 @@ scroll speed	Fast	速い
 	Font size:	フォントサイズ:
 	Font: Helvetica	フォント: Helvetica
 	Fonts must map their characters to Unicode so text can be read and copied. Fix the fonts or recreate the PDF.	読み上げやコピーのため、フォントの文字を Unicode に対応付ける必要があります。フォントを修正するか PDF を作り直してください。
-	for images above	対象画像の解像度:
+	for images above	解像度が次の値を超える画像:
 	For page sizes and margins.	ページサイズと余白に使います。
 	Force OCR (override skip options)	OCR を強制（スキップ設定を無視）
 	Form data and PDF forms	フォームデータと PDF フォーム
@@ -1373,7 +1373,7 @@ scroll speed	Fast	速い
 	Fronts scanned: {n}. Flip the stack so the last sheet is on top, reload it, then choose Scan reverse sides.	スキャン済みのおもて面: {n} 枚。最後の1枚が一番上になるように束を裏返してセットし直し、「裏面をスキャン」を選んでください。
 	Full area	全体
 	Full screen mode	全画面表示
-	Full screen mode ({key}); Esc leaves it	全画面表示 ({key}); Esc
+	Full screen mode ({key}); Esc leaves it	全画面表示（{key}）。Escで終了
 	Future placements use this size. Existing signatures are unchanged.	今後の配置にはこのサイズが使われます。既存の署名は変更されません。
 	Generate styled PDF	スタイル付きPDFを生成
 	Geographic	地理座標
@@ -1426,7 +1426,7 @@ scroll speed	Fast	速い
 	Hide toolbars	ツールバーを非表示
 	Hide window controls	ウィンドウコントロールを非表示
 	Hide {app}	{app}を非表示
-	Hides annotation	注釈の隠蔽
+	Hides annotation	注釈を非表示にする
 	HIGH (>= 90%)	高（≥ 90%）
 	Higher image quality trades off against smaller file size. A copy is saved only if it is smaller.	画質を高くするとファイルは大きくなります。元より小さくなる場合のみコピーを保存します。
 	Higher quality, usually larger files. JPEG photos above 450 ppi are reduced to 300 ppi, quality 85. Lossless graphics and masked images keep their pixels.	高画質で、通常はファイルが大きくなります。450 ppi を超える JPEG 写真を 300 ppi、品質 85 に縮小します。可逆圧縮の図版とマスク付き画像は元のピクセルを保持します。
@@ -1451,7 +1451,7 @@ key	Home	Home
 	I confirm sending this document to this printer	この文書をこのプリンターに送信することを確認します
 	I understand that the redacted content is removed for good	墨消しした内容が完全に削除されることを理解しました
 	ICC profile: {name}	ICC プロファイル: {name}
-	Identity	個人情報
+	Identity	アイデンティティ
 	Image (PNG)	画像（PNG）
 	Image field	画像フィールド
 	Image pasted	画像を貼り付けました
@@ -1584,7 +1584,7 @@ key	Home	Home
 	Larger drawing tools. Use two fingers to move or zoom; use Hand to move with one finger.	描画ツールを大きく表示します。2本指で移動やズーム、手のひらツールで1本指による移動ができます。
 	Larger pages	ページを大きく表示
 	Larger text	文字を大きく
-	Larger than 512 MiB	Larger than 512 MiB
+	Larger than 512 MiB	512 MiBを超えています
 	Larger thumbnails	サムネイルを大きく
 	Last page	最後のページ
 	Later in calculation order	計算順序を後ろへ
@@ -1644,7 +1644,7 @@ key	Home	Home
 	Load more sheets, then choose Continue; or choose Finish to keep what was scanned.	用紙を追加して「スキャンを続行」を選ぶか、スキャン済みの分を残すには「完了」を選んでください。
 	Load sheets in the feeder, then choose Try again.	フィーダーに用紙をセットして、「再試行」を選んでください。
 	Load to edit	Load to edit
-	Loading {name}…	Loading {name}…
+	Loading {name}…	{name} を読み込んでいます…
 	Local and private	ローカルでプライベート
 	Local cross-PDF links require the desktop app	PDF 間のローカルリンクにはデスクトップアプリが必要です
 	Location: 	場所: 
@@ -1669,7 +1669,7 @@ key	Home	Home
 	Low resolution	低解像度
 	Low Resolution (150 dpi)	低解像度（150 dpi）
 	LOW-CONFIDENCE WORDS	低信頼度の単語
-	Lowering this forgets the oldest files. At 0 there is no list.	Lowering this forgets the oldest files. At 0 there is no list.
+	Lowering this forgets the oldest files. At 0 there is no list.	値を下げると古いファイルが一覧から消えます。0では一覧を表示しません。
 	Make accessible	アクセシビリティに対応
 	Make Current Properties Default	現在のプロパティを既定にする
 	Make default paper size	既定の用紙サイズに設定
@@ -1714,7 +1714,7 @@ key	Home	Home
 	Match field sizes	フィールドのサイズを揃える
 	Match page at 100%	ページに合わせて100%に設定
 	Matches what was signed	署名されたものと一致しています
-	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
+	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	一致件数: {matches}。一致したファイル: {files}。最後まで読み取ったPDF: {found} 件中 {searched} 件。
 	maximum	最大値
 	May	5月
 	Measure 3D	3Dを測定
@@ -1762,7 +1762,7 @@ key	Home	Home
 	More ways to add files	ファイルを追加するその他の方法
 	Most recently used first	最近使った順
 	Mouse Down	マウスボタンを押す
-	Mouse Enter	マウスが入る
+	Mouse Enter	マウスオーバー時
 	Mouse Exit	マウスが出る
 	Mouse Up	マウスボタンを離す
 	Mouse wheel scroll speed	マウスホイールのスクロール速度
@@ -1805,7 +1805,7 @@ key	Home	Home
 	N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last.	N または {row} は行番号、{col} は列番号、{seq} はセル番号です。どれもない場合は、行番号が末尾に付きます。
 	Name a text watermark to save it	保存するにはテキストの透かしに名前を付けてください
 	Name on new comments	新しい注釈の作成者名
-	Named Destinations	名前付き移動先
+	Named Destinations	名前付き宛先
 	Narrower than	次より細い
 	Native tabs (as in Finder on macOS and File Explorer on Windows)	ネイティブのタブ (macOS の Finder、Windows のエクスプローラーと同じ)
 	Nautical miles	海里
@@ -2049,7 +2049,7 @@ animation effects	On	オン
 	Opening documents	文書を開く
 	Opening the browser's print dialog…	ブラウザーの印刷ダイアログを開いています…
 	Opening {name}…	{name} を開いています…
-	Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply.	プリンタードライバーの基本設定を開きます。設定はこのコンピューターからのすべての印刷に保存されます。ここで選んだ部数、両面、グレースケール、用紙は引き続き適用されます。
+	Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply.	プリンタードライバーの詳細設定を開きます。ここでの設定は、このコンピューターからの今後の印刷すべてに保存されます。部数・両面印刷・グレースケール・用紙は、ここで選んだものが引き続き使われます。
 	Optical resolution {x} × {y} dpi.	光学解像度 {x} × {y} dpi。
 	Optimization cancelled	最適化をキャンセルしました
 	Optimization is already running	最適化はすでに実行中です
@@ -2140,7 +2140,7 @@ animation effects	On	オン
 	Pages per sheet:	1 枚あたりのページ数:
 	Pages selected	選択したページ
 	Pages that are only pictures of text can't be read aloud or searched. Recognize text (OCR) to add a text layer.	テキストの画像だけで構成されたページは読み上げや検索ができません。OCR でテキストを認識し、テキストレイヤーを追加してください。
-	Pages that couldn't be read: {n}	Pages that couldn't be read: {n}
+	Pages that couldn't be read: {n}	読み取れなかったページ：{n}
 	Pages that use Type 3 fonts print as images, because Windows can close PdfCraft while printing them. The other pages print as usual.	Type 3 フォントを使うページは画像として印刷されます。そのまま印刷すると Windows が PdfCraft を終了させることがあるためです。ほかのページは通常どおり印刷されます。
 	Pages to Print	印刷するページ
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	テキストを読み取れなかったページ：{n}。そのページの一致は一覧に含まれません。
@@ -2155,7 +2155,7 @@ animation effects	On	オン
 	Paper size	用紙サイズ
 	Paper:	用紙:
 	Paragraph spacing	段落間隔
-	Part of	関連プロジェクト
+	Part of	所属先
 	Part of this page isn't shown: its content goes past the most PdfCraft draws for one page.	このページの一部は表示されていません。内容が、PdfCraft が 1 ページに描画できる上限を超えています。
 	Passed	合格
 	Password & Security	パスワードとセキュリティ
@@ -2197,7 +2197,7 @@ animation effects	On	オン
 	PdfCraft looks for the libraries device vendors install. Choose one only if your device isn't found.	PdfCraft はデバイスのメーカーがインストールするライブラリを探します。デバイスが見つからない場合のみ選択してください。
 	PdfCraft on GitHub	GitHub の PdfCraft
 	PdfCraft opens the provider's page, where you sign in with your CPF, PIN and one-time code.	PdfCraft がプロバイダーのページを開きます。CPF、PIN、ワンタイムコードでサインインしてください。
-	PdfCraft web page	PdfCraft の Web 版
+	PdfCraft web page	PdfCraft の Web ページ
 	PdfCraft works offline. No telemetry, no account, and no cloud processing unless you add a provider.	PdfCraft はオフラインで動作します。使用状況の送信やアカウント登録はありません。サービス提供元を追加しない限り、クラウド処理も行いません。
 	PdfCraft {v} is available.	PdfCraft {v} が利用できます。
 	PdfCraft's own	PdfCraft のもの
@@ -2352,8 +2352,8 @@ animation effects	On	オン
 	Read this page only	このページのみ読み上げ
 	Read to end of document	文書の最後まで読み上げ
 	Read {n} words on {m} of {t} pages	{t} ページ中 {m} ページで {n} 語を読み取りました
-	Reading colours	読書用の色
-	Reading file {n} of {total}: {name}	Reading file {n} of {total}: {name}
+	Reading colours	閲覧時の配色
+	Reading file {n} of {total}: {name}	ファイルを読み込み中 {n} / {total}：{name}
 	Reading options…	読み上げオプション…
 	Reading page {page}…	{page} ページを読み上げ中…
 	Reading Preferences	読み上げ環境設定
@@ -2402,7 +2402,7 @@ animation effects	On	オン
 	Redact pages…	ページを墨消し…
 	Redact text and images	テキストと画像を墨消し
 	Redacted area fill colour:	墨消し領域の塗りつぶし色:
-	Redaction checklist	塗りつぶしのチェックリスト
+	Redaction checklist	墨消しチェックリスト
 	Redaction code:	墨消しコード:
 	Redaction mark appearance	墨消しマークの外観
 	Redaction properties…	墨消しのプロパティ…
@@ -2420,7 +2420,7 @@ animation effects	On	オン
 	Reference preview	基準のプレビュー
 	Reference:	参照：
 	Reflowable	リフロー型
-	Refresh lists scanners. It does not feed paper.	更新はスキャナー一覧を取り直します。用紙は送りません。
+	Refresh lists scanners. It does not feed paper.	「更新」でスキャナー一覧を再取得します。用紙は給紙されません。
 	Refresh plugins	プラグインを更新
 	Region in inches. Leave the width or the height at zero to scan the whole area.	範囲（インチ）。幅か高さを 0 のままにすると全体をスキャンします。
 	Registration marks	レジストレーションマーク
@@ -2493,7 +2493,7 @@ animation effects	On	オン
 	Rename bookmark	しおりの名前を変更
 	Rename “{name}”	「{name}」の名前を変更
 	Renamed to {name}	{name} に名前を変更しました
-	Rendering: hayro (bootstrap) · UI: egui · Icons: Lucide (ISC) · Fonts: Inter, JetBrains Mono, Dancing Script (OFL)	描画: hayro（暫定） · UI: egui · アイコン: Lucide（ISC） · フォント: Inter、JetBrains Mono、Dancing Script（OFL）
+	Rendering: hayro (bootstrap) · UI: egui · Icons: Lucide (ISC) · Fonts: Inter, JetBrains Mono, Dancing Script (OFL)	描画: hayro（bootstrap） · UI: egui · アイコン: Lucide（ISC） · フォント: Inter、JetBrains Mono、Dancing Script（OFL）
 	Reopen Closed Tab	閉じたタブを再度開く
 	Reopen the files that were open when PdfCraft last closed	前回 PdfCraft を閉じたときに開いていたファイルを再度開く
 	Repair log	修復ログ
@@ -2732,7 +2732,7 @@ animation effects	On	オン
 	Scroll tabs left	タブを左にスクロール
 	Scroll tabs right	タブを右にスクロール
 	Scroll the page	ページをスクロール
-	Search a folder	Search a folder
+	Search a folder	フォルダーを検索
 	Search a folder…	Search a folder…
 	Search comments	注釈を検索
 	Search complete.	検索が完了しました。
@@ -2799,7 +2799,7 @@ animation effects	On	オン
 	Sensitivity (screen pixels)	感度（画面ピクセル）
 	Sent to {printer}: {msg}	{printer} に送信しました: {msg}
 	Sent. The printer can't say whether it printed.	送信しました。プリンターは印刷されたかどうかを答えられません。
-	Separate display coordinate system	表示用の座標系を指定
+	Separate display coordinate system	表示用に別の座標系を使う
 	Separate PDFs	個別の PDF
 	Separate the sheets and load the remaining ones, then choose Continue.	用紙をさばいて残りをセットし、「スキャンを続行」を選んでください。
 	Separate the sheets and load them again, then choose Try again.	用紙をさばいてもう一度セットし、「再試行」を選んでください。
@@ -3040,7 +3040,7 @@ document scrollbar width	Standard	標準
 	Straightens skewed text lines before reading	読み取り前に行の傾きを補正します
 	Strength: {s}	強度: {s}
 	Strikethrough text	テキストに取り消し線
-	String length (0 turns it off)	ひもの長さ（0 で無効）
+	String length (0 turns it off)	文字列の長さ（0 で無効）
 	Stroke colour	線の色
 	Strong	強い
 	Structure Info	構造情報
@@ -3204,7 +3204,7 @@ document scrollbar width	Standard	標準
 	The form asks viewers to make appearances (NeedAppearances)	フォームがビューアーに外観の生成を要求しています（NeedAppearances）
 	The form's purpose and its fields (names, types, tab order)	フォームの目的とフィールド（名前、種類、タブ順）
 	The fronts already scanned are kept for the reverse-side pass.	スキャン済みのおもて面は、裏面のスキャン用に保持されています。
-	The historical model detects its supported scripts automatically; Japanese is not included.	歴史的文字モデルは対応する書体を自動検出します。日本語は含まれていません。
+	The historical model detects its supported scripts automatically; Japanese is not included.	歴史的文書向けモデルは、対応する文字体系を自動で判定します。日本語には対応していません。
 	The image couldn't be used as an icon: {e}	画像をアイコンとして使用できませんでした: {e}
 	The image has been copied ({w} × {h} pixels)	画像をコピーしました（{w} × {h} ピクセル）
 	The image has been copied as a {ext} file	画像を {ext} ファイルとしてコピーしました
@@ -3342,7 +3342,7 @@ document scrollbar width	Standard	標準
 	There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it.	このページには選択できるテキストがありません。スキャンやテキストの画像の場合は、テキストを認識すると選択できるようになります。
 	These files can't be read, so they won't be in the combined PDF:	次のファイルは読み込めないため、結合した PDF には含まれません:
 	These measurements differ by more than 2%: check them.	測定値が 2% 以上ずれています。確認してください。
-	These objects could not be aligned.	これらのオブジェクトを配置できませんでした。
+	These objects could not be aligned.	これらのオブジェクトを揃えられませんでした。
 	These objects could not be moved. Select them again and try a smaller move.	これらのオブジェクトを移動できませんでした。選択し直し、移動量を小さくして試してください。
 	Thick	太い
 	Thin	細い
@@ -3568,7 +3568,7 @@ signature pad	Type	入力
 	Use Flate to encode streams that are not encoded	未エンコードのストリームを Flate でエンコード
 	Use guided actions	ガイド付きアクションを使用
 	Use image resolution	画像の解像度を使用
-	Use it when a printer skips text, shading or transparency. The print is no longer searchable text; with Print in grayscale, the pictures are grey.	プリンターが文字、グラデーション、透明部分を印刷しないときに使います。印刷物は検索できる文字ではなくなります。グレースケール印刷と併用すると画像はグレーになります。
+	Use it when a printer skips text, shading or transparency. The print is no longer searchable text; with Print in grayscale, the pictures are grey.	プリンターが文字、網掛け、透明部分を印刷しないときに使います。印刷結果ではテキスト検索ができなくなります。グレースケール印刷と併用すると、画像もグレーになります。
 	Use JavaScript	JavaScript を使用
 	Use now	使用する
 	Use overlay text	オーバーレイテキストを使用
