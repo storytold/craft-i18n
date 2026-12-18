@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian GridCraft catalog
+
+OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv` from the plain meaning of GridCraft's English keys, reusing and adapting this repository's existing Persian terminology. The source is `storytold/gridcraft@d72108677929c225ff39fa6aee0a36da84a64563`: the interface catalogs under `crates/ui-egui/src/i18n/`, function-argument help in `crates/functions/src/params.rs`, and the live function registry exposed by `gridcraft_engine::cmd::formulas::function_list`. The inventory contains 2,198 distinct context/source keys, including 480 function descriptions and 286 argument names; every one resolves through the Persian app or shared catalog. The earlier Quick Analysis entries held here are retained. No other product's translation was consulted or copied. No native speaker has reviewed these additions. The 1,992 eligible app rows are listed in `drafts/fa/gridcraft.tsv`; the 3 shared-key overrides are ineligible for Weblate draft lists and likewise await native-speaker review.
