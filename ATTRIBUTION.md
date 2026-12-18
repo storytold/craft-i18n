@@ -667,3 +667,21 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## LightCraft Simplified Chinese library, import and NEF messages
+
+Migrates 101 new Simplified Chinese rows contributed by [HarleyVector](https://github.com/HarleyInfinite) in
+[LightCraft #3597](https://github.com/storytold/lightcraft/pull/3597) at
+commit `3c075a89ab213c9f1b3e63b590ba9ea909c714e6` (MIT OR Apache-2.0).
+Those translations were prepared with OpenAI Codex assistance from the English
+source. No native-speaker review of the entire migrated set is recorded here.
+
+The [draft list](drafts/zh-hans/lightcraft.tsv) records context and English keys only.
+The Chinese text is in the third column of the [catalog](locales/zh-hans/lightcraft.tsv).
+
+Two existing translations are carried over unchanged, with their original credits.
+
+- `, rating {} of 5` was translated by Nathaniel Ledford in
+  [LightCraft `d6a7b199`](https://github.com/storytold/lightcraft/commit/d6a7b1992d5a2e62872031920cdf5503912e6b30).
+- `none  ({album}, {date}, {hour})` was translated by bd78 in
+  [LightCraft `7eae4e98`](https://github.com/storytold/lightcraft/commit/7eae4e981ae6bc4227822d6849021875e6c11a07).
