@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## PDFCraft: Swedish rows kept up to date
+
+@kler adds and updates PDFCraft's `sv` rows as PDFCraft gains strings, written from the English meaning with craft-sv-translate. Terms follow the existing Swedish rows. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
