@@ -31,6 +31,7 @@
 	+LOC	+LOC
 	, Expires:	, Läuft ab:
 	, Expires: 	, gültig bis: 
+	-45°	-45°
 	1 difference found	1 Unterschied gefunden
 	1 file done	1 Datei fertig
 	1 file needs attention	1 Datei erfordert Aufmerksamkeit
@@ -43,11 +44,16 @@
 	1 page selected	1 Seite ausgewählt
 	1 page selected.	1 Seite ausgewählt.
 	1 page was scanned.	Es wurde 1 Seite gescannt.
+	100% (opaque)	100 % (deckend)
 	180 degrees	180 Grad
+	25%	25 %
 	3D model	3D-Modell
 	3D model canvas	3D-Modell-Ansicht
 	3D models on this page	3D-Modelle auf dieser Seite
 	4 x 6 in label (101.6 x 152.4 mm)	Etikett 4 × 6 Zoll (101,6 × 152,4 mm)
+	45°	45°
+	50%	50 %
+	75%	75 %
 	9 digit, A letter, O letter or digit, X any character	9 Ziffer, A Buchstabe, O Buchstabe oder Ziffer, X beliebiges Zeichen
 	; 1 image downsampled	; 1 Bild heruntergerechnet
 	; 1 page already had text	; 1 Seite enthielt bereits Text
@@ -124,6 +130,7 @@
 	A link or special file, which isn't followed	Ein Link oder eine Spezialdatei, die nicht verfolgt wird
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Ein lokales Modell ist kein Spitzengroßmodell aus der Cloud: Es kann sich irren, und lange Antworten brauchen auf der CPU ihre Zeit. Prüfen Sie alles Entscheidende und berücksichtigen Sie vor dem Download die Modellgröße im Verhältnis zu diesem Rechner.
 	A logo or name at the left of the tabs, where a title bar would show one: PdfCraft's own, or your company's.	Ein Logo oder ein Name links neben den Tabs, wo eine Titelleiste ihn zeigen würde: das von PdfCraft oder das Ihrer Firma.
+	A matching scale reads the same except where a value falls on a rounding step, which can show one step apart.	Ein passender Maßstab ergibt denselben Messwert, außer wenn ein Wert auf eine Rundungsstufe fällt und um einen Schritt abweicht.
 	A mesh shading's colours change too sharply between its corners to convert to CMYK exactly	Die Farben eines Gitterverlaufs ändern sich zwischen seinen Ecken zu stark für eine exakte Konvertierung in CMYK
 	A name is longer than 127 bytes	Ein Name ist länger als 127 Bytes
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	Eine Seitenzahl stoppt den Einzug nach so vielen Blättern. Abbrechen beendet die Übertragung früher; bereits empfangene Seiten bleiben im Dokument.
@@ -138,8 +145,13 @@
 	A PNG or SVG file. It is read from this place each time PdfCraft starts.	Eine PNG- oder SVG-Datei. Sie wird bei jedem Start von PdfCraft von diesem Ort gelesen.
 	A PrinterMark annotation overlaps the TrimBox or ArtBox	Eine Druckmarken-Anmerkung (PrinterMark) überlappt die TrimBox oder ArtBox
 	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	Eine Gleitkommazahl liegt außerhalb von ±3,403 × 10³⁸ oder ist ungleich null innerhalb von ±1,175 × 10⁻³⁸
+	A run numbers at most {n} files.	Ein Durchgang nummeriert höchstens {n} Dateien.
 	A script	Ein Skript
 	A script edited here can be at most 256 KiB long; that change wasn't made.	Ein hier bearbeitetes Skript darf höchstens 256 KiB groß sein; diese Änderung wurde nicht vorgenommen.
+	A script in this document failed.	Ein Skript in diesem Dokument ist fehlgeschlagen.
+	A script in this document failed: {error}	Ein Skript in diesem Dokument ist fehlgeschlagen: {error}
+	A script in this form failed.	Ein Skript in diesem Formular ist fehlgeschlagen.
+	A script in this form failed: {error}	Ein Skript in diesem Formular ist fehlgeschlagen: {error}
 	a second {} in its table	ein zweites {} in der Tabelle
 	A selected field has no widget on any page, so the fields can't be edited together.	Ein ausgewähltes Feld hat auf keiner Seite ein Widget, daher können die Felder nicht gemeinsam bearbeitet werden.
 	A setting isn't valid	Eine Einstellung ist ungültig
@@ -227,6 +239,7 @@
 	Add at least two files	Fügen Sie mindestens zwei Dateien hinzu
 	Add background	Hintergrund hinzufügen
 	Add background…	Hintergrund hinzufügen…
+	Add Bates Numbering to Files	Bates-Nummerierung zu Dateien hinzufügen
 	Add Bates numbering…	Bates-Nummerierung hinzufügen…
 	Add bookmark	Lesezeichen hinzufügen
 	Add boundary point	Begrenzungspunkt hinzufügen
@@ -289,6 +302,7 @@
 	Add text field table	Textfeldtabelle hinzufügen
 	Add the choices people pick from.	Fügen Sie die Auswahlmöglichkeiten hinzu, aus denen gewählt werden kann.
 	Add the files to combine	Fügen Sie die zusammenzuführenden Dateien hinzu
+	Add the files to number.	Fügen Sie die zu nummerierenden Dateien hinzu.
 	Add the PDFs to combine	Fügen Sie die zu kombinierenden PDFs hinzu
 	Add the steps this action runs, in order.	Fügen Sie die Schritte hinzu, die diese Aktion der Reihe nach ausführt.
 	Add to dictionary	Zum Wörterbuch hinzufügen
@@ -321,6 +335,7 @@
 	Advanced unit formats	Erweiterte Einheitenformate
 	Advanced…	Erweitert…
 	After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes.	Geben Sie nach „Signieren“ den OTT-Code aus der mSzafir-App im Fenster von CloudSigner ein und bestätigen Sie die Signatur in der App. Mit dem dauerhaften OTT-Code in CloudSigner wird der Code nur alle paar Minuten abgefragt.
+	Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port).	Agenten erreichen das geöffnete Fenster über pdfcraft-cli mcp auf dem Steuerungsport (0: beliebiger freier Port).
 	AI Assistant	KI-Assistent
 	AI assistant	KI-Assistent
 	AI chat isn't available in the web build; use the desktop app or CLI.	KI-Chat gibt es nicht im Web-Build; Desktop-App oder CLI verwenden.
@@ -427,6 +442,7 @@
 	Area units	Flächeneinheiten
 	Area…	Fläche…
 	Arrange image	Bild anordnen
+	Artwork	Grafik
 	As declared in the PDF	Wie im PDF angegeben
 	Ask	Fragen
 	Ask about this document	Fragen zu diesem Dokument stellen
@@ -501,6 +517,7 @@
 	Before each selected page (select pages in Organize)	Vor jeder ausgewählten Seite (Seiten unter „Organisieren“ auswählen)
 	Before the number	Vor der Zahl
 	Behind text and images	Hinter Text und Bildern
+	Beside each original	Neben jedem Original
 	Best for: a step up in quality, still light	Am besten für: eine Stufe mehr Qualität, weiterhin leicht
 	Best for: balanced everyday and technical work	Am besten für: die Balance aus Alltäglichem und Technischem
 	Best for: everyday help on the lightest machines	Am besten für: alltägliche Hilfe auf den leichtesten Rechnern
@@ -546,6 +563,7 @@
 	Boundary coordinates run from 0 to 1 across the viewport.	Begrenzungskoordinaten laufen von 0 bis 1 über das Ansichtsfenster.
 	Boundary point	Begrenzungspunkt
 	Box	Rahmen
+	Box edge marks: bleed has one tick, trim has two, and art has three.	Rahmenkanten-Markierungen: Beschnitt hat einen Strich, Endformat zwei und Objektrahmen drei.
 	Bring All to Front	Alle nach vorne bringen
 	Bring forward	Eine Ebene nach vorne
 	Bring to front	In den Vordergrund
@@ -692,6 +710,7 @@
 	Choose a file…	Datei auswählen…
 	Choose a folder for the exported files	Wählen Sie einen Ordner für die exportierten Dateien
 	Choose a folder for the extracted pages	Wählen Sie einen Ordner für die extrahierten Seiten
+	Choose a folder for the numbered copies	Ordner für die nummerierten Kopien auswählen
 	Choose a folder for the results	Wählen Sie einen Ordner für die Ergebnisse
 	Choose a folder for the searchable files	Wählen Sie einen Ordner für die durchsuchbaren Dateien
 	Choose a folder for the split files	Wählen Sie einen Ordner für die geteilten Dateien
@@ -711,6 +730,7 @@
 	Choose an endpoint, the angle vertex, then the other endpoint.	Wählen Sie einen Endpunkt, den Winkelscheitelpunkt und dann den anderen Endpunkt.
 	Choose an image	Bild auswählen
 	Choose another file: the original is kept as it is, and the version without the signature is saved next to it.	Wählen Sie eine andere Datei: Das Original bleibt unverändert, und die Version ohne die Signatur wird daneben gespeichert.
+	Choose at least one page.	Wählen Sie mindestens eine Seite aus.
 	Choose background image…	Hintergrundbild wählen…
 	Choose font…	Schrift auswählen…
 	Choose ICC profile…	ICC-Profil auswählen…
@@ -728,6 +748,7 @@
 	Choose the signature to remove:	Wählen Sie die zu entfernende Signatur:
 	Choose the two endpoints.	Wählen Sie die beiden Endpunkte.
 	Choose three points on the circle.	Wählen Sie drei Punkte auf dem Kreis.
+	Choose where the number goes.	Wählen Sie, wo die Nummer platziert wird.
 	Choose where to save the signed file. The service signs it once you have.	Wählen Sie, wo die signierte Datei gespeichert wird. Der Dienst signiert sie, sobald Sie das getan haben.
 	Choose…	Auswählen…
 	Clause	Abschnitt
@@ -836,6 +857,7 @@
 	Comments panel	Kommentarbereich
 	Comments to send	Zu sendende Kommentare
 	Comments, links and fields must be in the tag tree to be announced. Tag the annotations.	Kommentare, Links und Felder müssen im Tag-Baum stehen, damit sie vorgelesen werden. Tagge die Anmerkungen.
+	Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file.	Kommentare, Links und Messungen werden mit dem Inhalt verschoben, Geodaten-Messungen jedoch nicht. Was durch „Füllen“ ausgeblendet wird, bleibt in der Datei erhalten.
 	Comments: {n}	Kommentare: {n}
 	Commercial print (CMYK)	Gewerblicher Druck (CMYK)
 	Commit selected value immediately	Ausgewählten Wert sofort übernehmen
@@ -897,6 +919,7 @@
 	Copied to clipboard	In die Zwischenablage kopiert
 	Copied {what}	{what} kopiert
 	Copied!	Kopiert!
+	Copies beside the originals need a name ending, so they don't replace them.	Kopien neben den Originalen benötigen eine Namensendung, damit die Originale nicht überschrieben werden.
 	Copies, two-sided printing and colour are chosen in the browser's print dialog.	Exemplare, beidseitiger Druck und Farbe werden im Druckdialog des Browsers gewählt.
 	Copies, two-sided printing, colour and the printer are chosen in the system print dialog, which opens when you print.	Exemplare, beidseitiger Druck, Farbe und Drucker werden im Systemdruckdialog gewählt, der sich beim Drucken öffnet.
 	Copies:	Exemplare:
@@ -907,6 +930,9 @@
 	Copy example	Beispiel kopieren
 	Copy Image	Bild kopieren
 	Copy Image in Original Format	Bild im Originalformat kopieren
+	Copy into Grid	In Raster kopieren
+	Copy into Grid…	In Raster kopieren…
+	Copy name ending	Namensendung der Kopie
 	Copy or cut pages first	Kopieren Sie oder schneiden Sie zuerst Seiten aus
 	Copy page numbers	Seitenzahlen kopieren
 	Copy pages	Seiten kopieren
@@ -915,6 +941,8 @@
 	Copy text	Text kopieren
 	Copy the pages with a match as a list such as 1-3, 7	Die Seiten mit einem Treffer als Liste wie 1-3, 7 kopieren
 	Copy to clipboard	In die Zwischenablage kopieren
+	Copy version info	Versionsinfo kopieren
+	Copying isn't available while preparing a form	Kopieren ist beim Vorbereiten eines Formulars nicht verfügbar
 	Copyright info URL	URL für Copyright-Informationen
 	Copyright notice	Copyright-Vermerk
 	Copyright status	Copyright-Status
@@ -925,9 +953,11 @@
 	Corrected scan	Korrigierter Scan
 	Corrected text	Korrigierter Text
 	Corrected text (Enter commits)	Korrigierter Text (Eingabetaste übernimmt)
+	could not be read	konnte nicht gelesen werden
 	Could not copy the selection because text could not be read on every page	Die Auswahl konnte nicht kopiert werden, weil der Text nicht auf allen Seiten gelesen werden konnte
 	Could not mark the selection because text could not be read on every page	Die Auswahl konnte nicht markiert werden, weil der Text nicht auf allen Seiten gelesen werden konnte
 	Could not save: {e}	Speichern fehlgeschlagen: {e}
+	Could not verify: {why}	Konnte nicht geprüft werden: {why}
 	Couldn't add {name}: {e}	{name} konnte nicht hinzugefügt werden: {e}
 	Couldn't attach the file	Die Datei konnte nicht angehängt werden
 	Couldn't be read: {reason}	Konnte nicht gelesen werden: {reason}
@@ -946,12 +976,14 @@
 	Couldn't import the certificates: {e}	Zertifikate konnten nicht importiert werden: {e}
 	Couldn't import the signature image: {e}	Das Unterschriftsbild konnte nicht importiert werden: {e}
 	Couldn't insert from clipboard: {e}	Konnte nicht aus der Zwischenablage einfügen: {e}
+	couldn't number {name}: {e}	{name} konnte nicht nummeriert werden: {e}
 	Couldn't open revision {n}: {e}	Revision {n} konnte nicht geöffnet werden: {e}
 	Couldn't open the email draft: {e}	E-Mail-Entwurf konnte nicht geöffnet werden: {e}
 	Couldn't open the printer's preferences: {e}	Die Druckereinstellungen konnten nicht geöffnet werden: {e}
 	Couldn't open the result: {e}	Das Ergebnis konnte nicht geöffnet werden: {e}
 	Couldn't open the signed version: {e}	Die signierte Version konnte nicht geöffnet werden: {e}
 	Couldn't open Windows default app settings: {error}	Die Windows-Einstellungen für Standard-Apps konnten nicht geöffnet werden: {error}
+	couldn't open {name}: {e}	{name} konnte nicht geöffnet werden: {e}
 	Couldn't optimize the file	Die Datei konnte nicht optimiert werden
 	Couldn't optimize the file: {e}	Die Datei konnte nicht optimiert werden: {e}
 	Couldn't prepare the email draft: {e}	E-Mail-Entwurf konnte nicht vorbereitet werden: {e}
@@ -959,6 +991,7 @@
 	Couldn't reach the printer	Der Drucker ist nicht erreichbar
 	Couldn't read the ICC profile {name}: {e}	Das ICC-Profil {name} konnte nicht gelesen werden: {e}
 	Couldn't read {name}: {e}	{name} konnte nicht gelesen werden: {e}
+	couldn't read {name}: {e}	{name} konnte nicht gelesen werden: {e}
 	Couldn't recover {name}: {e}	{name} konnte nicht wiederhergestellt werden: {e}
 	Couldn't reload {name}: {e}	{name} konnte nicht neu geladen werden: {e}
 	Couldn't rename {name}: {e}	{name} konnte nicht umbenannt werden: {e}
@@ -1297,6 +1330,8 @@ key	Delete	Entf
 	Duplex	Duplex
 	Duplex is not offered.	Duplex wird nicht angeboten.
 	Duplicate "{name}" onto:	„{name}“ duplizieren auf:
+	Duplicate & insert after	Duplizieren und danach einfügen
+	Duplicate & insert before	Duplizieren und davor einfügen
 	Duplicate Field	Feld duplizieren
 	Duplicate field	Feld duplizieren
 	Duplicate page	Seite duplizieren
@@ -1389,6 +1424,7 @@ key	End	Ende
 	Enter a page number	Geben Sie eine Seitenzahl ein
 	Enter a scale such as 1:50.	Geben Sie einen Maßstab wie 1:50 ein.
 	Enter a URL	Geben Sie eine URL ein
+	Enter a width and a height.	Geben Sie eine Breite und eine Höhe ein.
 	Enter Full Screen	Vollbildmodus aktivieren
 	Enter known map coordinates for at least three page positions.	Geben Sie bekannte Kartenkoordinaten für mindestens drei Seitenpositionen ein.
 	Enter page numbers or ranges, such as 1, 3-5. Leave blank for all pages.	Seitennummern oder Bereiche eingeben, z. B. 1, 3-5. Für alle Seiten leer lassen.
@@ -1536,6 +1572,7 @@ scroll speed	Fast	Schnell
 	Files for {name}	Dateien für {name}
 	Files you open in PdfCraft appear here	Dateien, die Sie in PdfCraft öffnen, erscheinen hier
 	Files you open in PdfCraft appear here. Drop a PDF anywhere to open it.	Dateien, die Sie in PdfCraft öffnen, erscheinen hier. Ziehen Sie ein PDF an eine beliebige Stelle, um es zu öffnen.
+	Files, numbered in this order	Dateien, in dieser Reihenfolge nummeriert
 	Fill	Ausfüllen
 	Fill & Sign	Ausfüllen und unterschreiben
 	Fill & Sign dates	Datumsangaben beim Ausfüllen und Unterschreiben
@@ -1562,6 +1599,7 @@ scroll speed	Fast	Schnell
 	Fill colour: none	Füllfarbe: keine
 	Fill in {name}	{name} ausfüllen
 	Fill opacity	Deckkraft Füllung
+	Fill: cover the size, hiding what overflows	Füllen: Zielgröße ausfüllen und Überstand ausblenden
 	Filling in form fields and signing existing signature fields	Formularfelder ausfüllen und vorhandene Signaturfelder signieren
 	Filling of form fields	Ausfüllen von Formularfeldern
 	Filter comments	Kommentare filtern
@@ -1601,6 +1639,7 @@ scroll speed	Fast	Schnell
 	Fit Visible	Sichtbarer Bereich
 	Fit visible	Sichtbaren Inhalt einpassen
 	Fit Width	Seitenbreite
+	Fit: show the whole page inside the size	Einpassen: gesamte Seite innerhalb der Zielgröße anzeigen
 	Fits this machine	Passt auf diesen Rechner
 	Fix	Korrigieren
 	Fix hairlines	Haarlinien korrigieren
@@ -1675,6 +1714,7 @@ scroll speed	Fast	Schnell
 	Font: Helvetica	Schrift: Helvetica
 	Fonts must map their characters to Unicode so text can be read and copied. Fix the fonts or recreate the PDF.	Schriften müssen ihre Zeichen Unicode zuordnen, damit Text gelesen und kopiert werden kann. Korrigieren Sie die Schriften oder erstellen Sie das PDF neu.
 	Fonts not embedded	Nicht eingebettete Schriftarten
+	Footer excluded from text selection (% of page height)	Von der Textauswahl ausgeschlossene Fußzeile (% der Seitenhöhe)
 	for images above	für Bilder über
 	For page sizes and margins.	Für Seitengrößen und Ränder.
 	For scripts and AI agents	Für Skripte und KI-Agenten
@@ -1733,6 +1773,7 @@ calendar weekday	Fr	Fr
 	Geospatial location	Geografische Position
 	Geospatial map	Geodatenkarte
 	Get help, share feedback and follow development on Discord.	Holen Sie sich Hilfe, geben Sie Feedback und verfolgen Sie die Entwicklung auf Discord.
+	Give these pages their own scale	Diesen Seiten einen eigenen Maßstab geben
 	Go	Gehe zu
 	Go to a page view	Zu einer Seitenansicht wechseln
 	Go to page {p}	Zu Seite {p} wechseln
@@ -1836,8 +1877,13 @@ key	Home	Pos1
 	Identity	Identität
 	Image (PNG)	Bild (PNG)
 	Image field	Bildfeld
+	Image flipped horizontally	Bild horizontal gespiegelt
+	Image flipped vertically	Bild vertikal gespiegelt
+	Image optimization	Bildoptimierung
 	Image pasted	Bild eingefügt
 	Image resolution	Bildauflösung
+	Image rotated clockwise	Bild im Uhrzeigersinn gedreht
+	Image rotated counterclockwise	Bild gegen den Uhrzeigersinn gedreht
 	Image-only PDF	Reines Bild-PDF
 	Images and text	Bilder und Text
 	Images and text (converted to PDF)	Bilder und Text (in PDF konvertiert)
@@ -1851,11 +1897,14 @@ key	Home	Pos1
 	Import list…	Liste importieren…
 	Import {name}	{name} importieren
 	Importing data arrives on the web with file pickers for data files	Daten importieren kommt im Web zusammen mit der Dateiauswahl für Datendateien
+	In a bar at the top	In einer Leiste oben
+	In a folder I choose	In einem gewählten Ordner
 	In multiple files	In mehreren Dateien
 	In multiple files: a file with any text is its own skipped bucket, and nothing is written for it	Bei mehreren Dateien: Eine Datei mit Text wird gesondert als übersprungen gezählt, und für sie wird nichts geschrieben
 	In new window	In neuem Fenster öffnen
 	In streams that use LZW encoding, use Flate instead	In LZW-codierten Streams stattdessen Flate verwenden
 	In tab order	In Tab-Reihenfolge
+	In the rail	In der Navigationsleiste
 	In this file	In dieser Datei
 	Include revocation information when signing (LTV)	Sperrinformationen beim Signieren einbetten (LTV)
 	Include subfolders	Unterordner einbeziehen
@@ -1905,6 +1954,7 @@ key	Home	Pos1
 	Installation type is unknown or this is a development build. Choose a package on the official release page.	Der Installationstyp ist unbekannt oder dies ist eine Entwicklungsversion. Wählen Sie ein Paket auf der offiziellen Release-Seite.
 	Installed fonts…	Installierte Schriftarten…
 	Installed version: {v}	Installierte Version: {v}
+	Instead of {scale}	Anstelle von {scale}
 	Instruction	Anweisung
 	Integrity	Integrität
 	Intended usage	Vorgesehene Verwendung
@@ -1940,6 +1990,7 @@ key	Home	Pos1
 	Item List	Eintragsliste
 	Item:	Eintrag:
 	Items marked Ready work today.	Als „Bereit“ markierte Einträge funktionieren schon heute.
+	Items marked {chip} are not available yet.	Mit {chip} markierte Einträge sind noch nicht verfügbar.
 	its alternate text is inside another element's and will never be read	sein Alternativtext liegt in dem eines anderen Elements und wird nie gelesen
 	its alternate text, actual text or expansion has no language (Lang)	sein Alternativtext, eigentlicher Text oder seine Erweiterung hat keine Sprache (Lang)
 	Its certificate chains to {} in the trust list “{}”.	Das Zertifikat führt in der Kette zu {} in der Vertrauensliste „{}“.
@@ -1996,6 +2047,7 @@ key	Home	Pos1
 	Larger pages	Größere Seiten
 	Larger text	Größerer Text
 	Larger than 512 MiB	Größer als 512 MiB
+	Larger Thumbnails	Größere Miniaturansichten
 	Larger thumbnails	Größere Miniaturen
 	Last page	Letzte Seite
 	Later in calculation order	Später in der Berechnungsreihenfolge
@@ -2023,6 +2075,7 @@ key	Home	Pos1
 	Left-to-right text	Text von links nach rechts
 	Legacy text encoding	Alte Textkodierung
 	less than a minute left	noch weniger als eine Minute
+	Let AI agents use this window	KI-Agenten die Nutzung dieses Fensters erlauben
 	Letter	US-Letter
 	Level {n}	Ebene {n}
 	LI must be a child of L	LI muss ein untergeordnetes Element von L sein
@@ -2077,6 +2130,7 @@ key	Home	Pos1
 	Local cross-PDF links require the desktop app	Lokale Verknüpfungen zwischen PDFs erfordern die Desktop-App
 	Location: 	Ort: 
 	Lock and save	Übernehmen und speichern
+	Lock aspect ratio	Seitenverhältnis sperren
 	Lock comment	Kommentar sperren
 	Lock into the page when saving	Beim Speichern fest in die Seite übernehmen
 	Lock now	Jetzt übernehmen
@@ -2132,6 +2186,7 @@ key	Home	Pos1
 	Mark for redaction	Zum Schwärzen markieren
 	Mark Page Range	Seitenbereich markieren
 	Mark pages for redaction	Seiten zum Schwärzen markieren
+	Mark the selected text instead	Stattdessen den ausgewählten Text markieren
 	Mark this page as reviewed (Ctrl+T)	Diese Seite als geprüft markieren (Strg+T)
 	Mark with checkmark	Mit Häkchen markieren
 	Marked	Markiert
@@ -2144,6 +2199,7 @@ key	Home	Pos1
 	Marquee Zoom	Auswahlrahmen-Zoom
 	Marquee zoom	Auswahlrahmen-Zoom
 	Mask:	Maske:
+	Match each page's orientation	Ausrichtung jeder Seite anpassen
 	Match field sizes	Feldgrößen angleichen
 	Match page at 100%	Papier passend zur Seite (100 %)
 	Matches what was signed	Stimmt mit dem Signierten überein
@@ -2163,6 +2219,7 @@ key	Home	Pos1
 	Measurement information	Messinformationen
 	Measurement snapping	Einrasten beim Messen
 	Measuring tool	Messwerkzeug
+	Measuring…	Wird gemessen…
 	MEDIUM (70-89%)	MITTEL (70–89 %)
 	Menu	Menü
 	Merge all windows	Alle Fenster zusammenführen
@@ -2195,6 +2252,7 @@ calendar weekday	Mo	Mo
 	Monochrome Images	Monochrome Bilder
 	More options	Weitere Optionen
 	More options:	Weitere Optionen:
+	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.	Es können weitere Maßstäbe passen als aufgeführt: Die Liste ist begrenzt, und die Suche bricht in Dokumenten mit sehr vielen Maßstäben vorzeitig ab.
 	more than one H heading in it	mehr als eine H-Überschrift darin
 	More ways to add files	Weitere Möglichkeiten zum Hinzufügen
 	Most recently used first	Zuletzt verwendete zuerst
@@ -2277,6 +2335,7 @@ calendar weekday	Mo	Mo
 	New bookmarks from text styles…	Neue Lesezeichen aus Textstilen…
 	New fields of this type will look like this one	Neue Felder dieses Typs sehen ab jetzt so aus
 	New file only	Nur neue Datei
+	New file, page {p}: {pct}% alike	Neue Datei, Seite {p}: {pct} % ähnlich
 	New file:	Neue Datei:
 	New file: {name}	Neue Datei: {name}
 	New group	Neue Gruppe
@@ -2339,13 +2398,18 @@ calendar weekday	Mo	Mo
 	No local model runtime found.	Keine lokale Modell-Laufzeit gefunden.
 	No matches	Keine Treffer
 	No matches to replace	Keine Treffer zum Ersetzen
+	No matching scale was found among the ones compared; the document has too many scales to compare them all.	Unter den verglichenen Maßstäben wurde kein passender gefunden; das Dokument enthält zu viele Maßstäbe, um alle zu vergleichen.
 	No matching tools	Keine passenden Werkzeuge
 	No model credits were built into this copy.	In diese Version wurden keine Modellnachweise eingebaut.
 	No model installed yet — see the Models tab.	Noch kein Modell installiert — siehe Reiter „Modelle“.
+	No next view	Keine nächste Ansicht
 	No openly licensed document fonts found. Load a font file.	Keine offen lizenzierten Schriftarten gefunden. Laden Sie eine Schriftartdatei.
 	No order can fix a loop. Change one of the formulas.	Keine Reihenfolge kann eine Schleife beheben. Ändern Sie eine der Formeln.
+	No other scale in the document reads the same as the rescaled one.	Kein anderer Maßstab im Dokument ergibt dieselben Messwerte wie der neu skalierte.
+	No other scale reads as {scale} would, so its pages get their own scale either way.	Kein anderer Maßstab entspricht {scale}, daher erhalten diese Seiten in jedem Fall einen eigenen Maßstab.
 	no output folder was chosen	kein Ausgabeordner gewählt
 	No page has text: the document appears to be images of pages	Keine Seite enthält Text: Das Dokument scheint nur aus Seitenbildern zu bestehen
+	No page matches what you typed	Keine Seite entspricht Ihrer Eingabe
 	No pages match those choices	Keine Seiten entsprechen dieser Auswahl
 	No pages selected	Keine Seiten ausgewählt
 	No pages were scanned.	Es wurden keine Seiten gescannt.
@@ -2358,6 +2422,7 @@ calendar weekday	Mo	Mo
 	No plugins installed yet. Install a .wasm plug-in to extend PdfCraft.	Noch keine Plugins installiert. Installieren Sie ein .wasm-Plugin, um PdfCraft zu erweitern.
 	No plugins installed. A plugin is a single .wasm file; install one above.	Keine Plugins installiert. Ein Plugin ist eine einzelne .wasm-Datei; installieren Sie oben eines.
 	No preview	Keine Vorschau
+	No previous view	Keine vorherige Ansicht
 	No printers match.	Keine passenden Drucker.
 	No printers were found. Check that the printer is installed and the print spooler is running, then open Print again.	Es wurden keine Drucker gefunden. Prüfen Sie, ob der Drucker installiert ist und die Druckwarteschlange läuft, und öffnen Sie dann „Drucken“ erneut.
 	No problems found	Keine Probleme gefunden
@@ -2384,6 +2449,7 @@ calendar weekday	Mo	Mo
 	no such document	Dokument nicht vorhanden
 	No suggestions	Keine Vorschläge
 	no summary	keine Zusammenfassung
+	No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed.	In den ersten {n} Tags wurden keine getaggten Abbildungen gefunden. Dieses Dokument enthält mehr Tags als PdfCraft liest, daher werden spätere Abbildungen nicht aufgeführt.
 	No tools are shown. Choose them in Preferences.	Keine Werkzeuge eingeblendet. Sie lassen sich in den Einstellungen auswählen.
 	No tools match your search.	Keine Werkzeuge entsprechen Ihrer Suche.
 	No unlinked web addresses were found in the text	Im Text wurden keine unverlinkten Webadressen gefunden
@@ -2436,6 +2502,7 @@ scroll speed	Normal	Normal
 	nothing to redo	nichts zu wiederholen
 	Nothing to undo	Nichts rückgängig zu machen
 	nothing to undo	nichts rückgängig zu machen
+	Nothing was numbered: {reason}	Es wurde nichts nummeriert: {reason}
 	November	November
 	Number	Zahl
 	Number every page in the footer.	Jede Seite in der Fußzeile nummerieren.
@@ -2443,6 +2510,7 @@ scroll speed	Normal	Normal
 	Number of pages	Seitenanzahl
 	Number pages	Seiten nummerieren
 	Number pages…	Seiten nummerieren…
+	Numbered copies are written; the original files are not changed.	Es werden nummerierte Kopien erstellt; die Originaldateien bleiben unverändert.
 	Numbered list	Nummerierte Liste
 	OCR complete — no text recognized on this page.	OCR abgeschlossen — auf dieser Seite wurde kein Text erkannt.
 	OCR options	OCR-Optionen
@@ -2487,6 +2555,7 @@ animation effects	On	Ein
 	Only send if you trust this document and destination. GET puts form values in the URL.	Nur senden, wenn Sie diesem Dokument und dem Ziel vertrauen. GET fügt die Formularwerte in die URL ein.
 	Only send if you trust this document and destination. The entire PDF leaves this computer.	Nur senden, wenn Sie diesem Dokument und dem Ziel vertrauen. Das gesamte PDF verlässt diesen Computer.
 	Only send if you trust this document and destination. The form values leave this computer.	Nur senden, wenn Sie diesem Dokument und dem Ziel vertrauen. Die Formularwerte verlassen diesen Computer.
+	Only text fields and check boxes with one export value can be copied into a grid	Nur Textfelder und Kontrollkästchen mit einem einzelnen Exportwert können in ein Raster kopiert werden
 	Only the document's owner can change its security (open it with the permissions password)	Nur der Eigentümer des Dokuments kann die Sicherheit ändern (öffnen Sie es mit dem Berechtigungspasswort)
 	Only the first {n} of each kind are listed.	Nur die ersten {n} jeder Art werden aufgeführt.
 	Only the page content changes: links, comments, form fields and bookmarks on the original pages stay.	Nur der Seiteninhalt ändert sich: Links, Kommentare, Formularfelder und Lesezeichen auf den Originalseiten bleiben erhalten.
@@ -2611,6 +2680,9 @@ animation effects	On	Ein
 	Page length	Seitenlänge
 	Page maximum: {n}%	Seitenmaximum: {n} %
 	Page navigation	Seitennavigation
+	Page navigation controls	Seitennavigationssteuerung
+	Page navigation controls moved to the rail	Seitennavigationssteuerung in die Navigationsleiste verschoben
+	Page navigation controls moved to the top bar	Seitennavigationssteuerung in die obere Leiste verschoben
 	Page number	Seitenzahl
 	Page number format	Seitenzahlenformat
 	Page Only	Nur Seite
@@ -2624,6 +2696,7 @@ animation effects	On	Ein
 	Page Range Options	Optionen für Seitenbereich
 	Page setup dialog is not available on this system.	Der Dialog „Seite einrichten“ ist auf diesem System nicht verfügbar.
 	Page Setup…	Seite einrichten…
+	Page similarity	Seitenähnlichkeit
 	Page size	Seitengröße
 	Page Sizing & Handling	Seitengröße und -handhabung
 	Page templates	Seitenvorlagen
@@ -2636,6 +2709,7 @@ animation effects	On	Ein
 	Page X	Seite X
 	Page Y	Seite Y
 	Page {label}	Seite {label}
+	page {list}	Seite {list}
 	Page {n}	Seite {n}
 	page {n} is out of range (1–{count})	Seite {n} liegt außerhalb des Bereichs (1–{count})
 	Page {n} of {total}	Seite {n} von {total}
@@ -2681,6 +2755,7 @@ animation effects	On	Ein
 	Pages with links, comments or fields should tab in structure order. The fix sets each page's tab order to Use Document Structure.	Auf Seiten mit Links, Kommentaren oder Feldern sollte die Tab-Reihenfolge der Struktur folgen. Die Korrektur setzt die Tab-Reihenfolge jeder Seite auf „Dokumentstruktur verwenden“.
 	Pages with renderable text are left alone and reported as skipped	Seiten mit darstellbarem Text bleiben unverändert und werden als übersprungen gemeldet
 	Pages without a TrimBox	Seiten ohne TrimBox
+	pages {list}	Seiten {list}
 	Pages {pages}	Seiten {pages}
 	Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper.	Seiten {pages} wurden nach dem Hinzufügen des Hintergrunds geändert, daher bleiben ihre eigenen weißen Flächen ausgeschaltet. Auf weißem Papier sehen sie gleich aus.
 	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	Die Seiten {pages} haben eine eigene weiße Fläche, die den Hintergrund verdecken würde. Ersetzen
@@ -2850,6 +2925,7 @@ animation effects	On	Ein
 	Print (⌘P)	Drucken (⌘P)
 	Print area…	Bereich drucken…
 	Print as image	Als Bild drucken
+	Print colours as black	Farben als Schwarz drucken
 	Print in grayscale	In Graustufen drucken
 	Print page border	Seitenrahmen drucken
 	Print pages	Seiten drucken
@@ -2871,6 +2947,7 @@ animation effects	On	Ein
 	Printing allowed	Drucken erlaubt
 	Printing condition:	Druckbedingung:
 	Prints only the area you dragged on the page, fitted to the sheet without stretching.	Druckt nur den Bereich, den Sie auf der Seite aufgezogen haben, ohne Strecken an das Blatt angepasst.
+	Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen.	Druckt die Seiten als reine Schwarzweißbilder: Alles, was nicht weiß ist, wird ohne Grauraster durchgehend schwarz gedruckt.
 	Privacy	Datenschutz
 	Private data of other applications	Private Daten anderer Anwendungen
 	Producer	PDF-Erzeuger
@@ -3199,6 +3276,7 @@ animation effects	On	Ein
 	Rotate view clockwise ({key})	Ansicht im Uhrzeigersinn drehen ({key})
 	Rotate view clockwise (⇧⌘+)	Ansicht im Uhrzeigersinn drehen (⇧⌘+)
 	Rotate view counterclockwise	Ansicht gegen den Uhrzeigersinn drehen
+	Rotation presets	Drehungs-Voreinstellungen
 	Rounded	Gerundet
 	ROVER vote	ROVER-Abstimmung
 	Row spacing	Zeilenabstand
@@ -3254,12 +3332,14 @@ calendar weekday	Sa	Sa
 	Save changes to “{name}” before closing?	Änderungen an „{name}“ vor dem Schließen speichern?
 	Save changes to “{name}” before quitting?	Änderungen an „{name}“ vor dem Beenden speichern?
 	Save changes?	Änderungen speichern?
+	Save copies	Kopien speichern
 	Save email draft…	E-Mail-Entwurf speichern…
 	Save file	Datei speichern
 	Save guides as a set	Hilfslinien als Set speichern
 	Save guides as a set…	Hilfslinien als Set speichern…
 	Save image	Bild speichern
 	Save Image As…	Bild speichern unter…
+	Save image as…	Bild speichern unter…
 	Save initials first	Zuerst die Initialen speichern
 	Save measurement	Messung speichern
 	Save model file	Modelldatei speichern
@@ -3301,7 +3381,9 @@ calendar weekday	Sa	Sa
 	Scale corner {n}	Ecke {n} skalieren
 	Scale description	Maßstabsbeschreibung
 	Scale object	Objekt skalieren
+	Scale Pages	Seiten skalieren
 	Scale relative to target page	Relativ zur Zielseite skalieren
+	Scaled pages use	Skalierte Seiten verwenden
 	Scan	Scannen
 	Scan & OCR	Scan und OCR
 	Scan and text recognition	Scan und Texterkennung
@@ -3333,6 +3415,7 @@ calendar weekday	Sa	Sa
 	Scanning reverse side {n}…	Rückseite {n} wird gescannt…
 	Scanning was stopped	Das Scannen wurde angehalten
 	Scanning…	Scannen…
+	Scores by page	Werte nach Seite
 	Screen / email	Bildschirm / E-Mail
 	Screen flicker	Bildschirmflackern
 	Screen readers choose their voice from the document's language. Set it in Document Properties > Advanced > Language.	Screenreader wählen ihre Stimme anhand der Dokumentsprache. Legen Sie sie unter Dokumenteigenschaften > Erweitert > Sprache fest.
@@ -3379,6 +3462,7 @@ calendar weekday	Sa	Sa
 	Security settings must allow assistive technology to read the content ("Enable text access for screen reader devices"). Change the document's security to allow it.	Die Sicherheitseinstellungen müssen Hilfstechnologien das Lesen des Inhalts erlauben („Textzugriff für Screenreader sehbehinderter Personen aktivieren“). Ändern Sie die Sicherheit des Dokuments, um dies zu erlauben.
 	Security will be removed when you save	Die Sicherheit wird beim Speichern entfernt
 	Select (V)	Auswählen (V)
+	Select a comment to copy	Wählen Sie einen Kommentar zum Kopieren aus
 	Select a file first	Wählen Sie zuerst eine Datei aus
 	Select a file for the stamp	Wählen Sie eine Datei für den Stempel
 	Select a password-protected file first	Wählen Sie zuerst eine passwortgeschützte Datei aus
@@ -3389,17 +3473,21 @@ calendar weekday	Sa	Sa
 	Select Action:	Aktion auswählen:
 	Select all	Alles auswählen
 	Select all pages (Organize)	Alle Seiten auswählen (Organisieren)
+	Select an image to see its properties.	Wählen Sie ein Bild aus, um dessen Eigenschaften anzuzeigen.
 	Select at least one other page.	Wählen Sie mindestens eine weitere Seite aus.
 	Select at most 1000 objects at a time.	Wählen Sie höchstens 1000 Objekte gleichzeitig aus.
 	Select data files to merge	Datendateien zum Zusammenführen auswählen
 	Select files to compare	Dateien zum Vergleichen auswählen
 	Select format category:	Formatkategorie auswählen:
 	Select Icon	Symbol auswählen
+	Select one field to copy it into a grid	Wählen Sie ein einzelnes Feld aus, um es in ein Raster zu kopieren
 	Select page {label}	Seite {label} auswählen
 	Select pages	Seiten auswählen
 	Select text on one page to use this action	Wählen Sie Text auf einer Seite für diese Aktion
+	Select text, a picture or a comment to copy	Wählen Sie Text, ein Bild oder einen Kommentar zum Kopieren aus
 	Select text, a text box or an image first	Wählen Sie zuerst Text, eine Textbox oder ein Bild aus
 	Select the items to remove from this document.	Wählen Sie die Elemente aus, die aus diesem Dokument entfernt werden sollen.
+	Select the text it should mark first	Wählen Sie zuerst den zu markierenden Text aus
 	Select the {n} pages with a match, for Extract, Print or Delete	Die {n} Seiten mit einem Treffer auswählen, zum Extrahieren, Drucken oder Löschen
 	Select Tool	Auswahl-Werkzeug
 	Select tool	Auswahlwerkzeug
@@ -3477,6 +3565,7 @@ calendar weekday	Sa	Sa
 	SHA-256 digest	SHA-256-Fingerabdruck
 	Shadings	Verläufe
 	Shared Field Properties	Gemeinsame Feldeigenschaften
+	Shared Measuring Scale	Gemeinsamer Messmaßstab
 	Sheet {s} of {n}	Blatt {s} von {n}
 	Sheets	Tabellenblätter
 	Sheets printed: {done} of {total}	Gedruckte Blätter: {done} von {total}
@@ -3489,6 +3578,7 @@ key	Shift	Shift
 	Shift-click to select several objects. Drag empty space to select an area.	Mit Shift-Klick mehrere Objekte auswählen. In einem leeren Bereich ziehen, um einen Auswahlrahmen aufzuziehen.
 	ships in milestone {m}	erscheint mit Meilenstein {m}
 	Shortcut	Tastenkürzel
+	Show a basic title bar for the window buttons instead of the tab strip.	Eine einfache Titelleiste für die Fensterschaltflächen anstelle der Tableiste anzeigen.
 	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Eine einfache Titelleiste für die Fensterschaltflächen statt der Tableiste anzeigen. GNOME zeichnet für Apps keine Titelleisten, daher folgt diese nicht seinem Design.
 	Show a field	Feld einblenden
 	Show a notice when a document is secured	Hinweis anzeigen, wenn ein Dokument geschützt ist
@@ -3510,6 +3600,8 @@ key	Shift	Shift
 	Show layer	Ebene einblenden
 	Show less	Weniger anzeigen
 	Show line weights	Linienstärken anzeigen
+	Show navigation controls at the Top	Navigationssteuerung oben anzeigen
+	Show navigation controls in the Rail	Navigationssteuerung in der Navigationsleiste anzeigen
 	Show on other pages too	Auch auf anderen Seiten anzeigen
 	Show on the page which fields each field reads	Auf der Seite zeigen, welche Felder jedes Feld liest
 	Show or hide the side panel	Seitenleiste ein- oder ausblenden
@@ -3603,6 +3695,7 @@ key	Shift	Shift
 	Skip files that already have text	Dateien überspringen, die bereits Text enthalten
 	Skip pages that already have text	Seiten überspringen, die bereits Text enthalten
 	Skip Rule	Regel überspringen
+	Skip text in the bottom part of each page when selecting and copying. Set to 0 to include the whole page.	Text im unteren Bereich jeder Seite beim Auswählen und Kopieren überspringen. Auf 0 setzen, um die ganze Seite einzubeziehen.
 	Skipped	Übersprungen
 	skipped	übersprungen
 	Slash	Schrägstrich
@@ -3610,6 +3703,7 @@ scroll speed	Slow	Langsam
 	Smaller files for screens and email. Images above 225 ppi are reduced to 150 ppi, JPEG quality 60; line art may lose detail.	Kleinere Dateien für Bildschirme und E-Mails. Bilder über 225 ppi werden auf 150 ppi reduziert, JPEG-Qualität 60; Strichzeichnungen können Details verlieren.
 	Smaller pages	Kleinere Seiten
 	Smaller text	Kleinerer Text
+	Smaller Thumbnails	Kleinere Miniaturansichten
 	Smaller thumbnails	Kleinere Miniaturen
 	Smart card  ·  	Smartcard  ·  
 	Snap	Fangen
@@ -3682,6 +3776,7 @@ document scrollbar width	Standard	Standard
 	Start	Beginnen bei
 action wizard	Start	Starten
 	Start Checking	Prüfung starten
+	Start number	Startnummer
 	Start page number	Erste Seitenzahl
 	Step to add	Hinzuzufügender Schritt
 	Steps	Schritte
@@ -3721,6 +3816,7 @@ certificate	Subject	Zertifikatsinhaber
 	Submit XFDF data	XFDF-Daten senden
 	Subtle background	Dezenter Hintergrund
 	Success	Erfolgreich
+	Suffix	Suffix
 	Suggest edits	Änderungen vorschlagen
 	Suggestions	Vorschläge
 	sum (+)	Summe (+)
@@ -3737,6 +3833,8 @@ certificate	Subject	Zertifikatsinhaber
 	Switch page theme	Seitendesign wechseln
 	Switch the scanner off and on again, wait until it is ready, then choose Continue.	Schalten Sie den Scanner aus und wieder ein und warten Sie, bis er bereit ist. Wählen Sie dann „Weiter scannen“.
 	Switch the scanner off and on again, wait until it is ready, then choose Try again.	Schalten Sie den Scanner aus und wieder ein und warten Sie, bis er bereit ist. Wählen Sie dann „Erneut versuchen“.
+	Switch theme	Design wechseln
+	Switch to a document tab first	Wechseln Sie zuerst zu einem Dokument-Tab
 	Switch to List view to change the pages it takes	Wechseln Sie zur Listenansicht, um die übernommenen Seiten zu ändern
 	Switch to List view to change the pages it takes.	Wechseln Sie zur Listenansicht, um die übernommenen Seiten zu ändern.
 	Switch to two-page view first to show the cover page	Wechseln Sie zuerst zur Doppelseitenansicht, um das Deckblatt anzuzeigen
@@ -3850,6 +3948,7 @@ calendar weekday	Th	Do
 	The comment being edited no longer exists, so its text was not saved.	Der bearbeitete Kommentar existiert nicht mehr, daher wurde sein Text nicht gespeichert.
 	The copied comments are larger than this page; they were placed as they are	Die kopierten Kommentare sind größer als diese Seite; sie wurden unverändert platziert
 	The copy to attach couldn't be written: {e}	Die anzuhängende Kopie konnte nicht geschrieben werden: {e}
+	the copy {name} would replace an original	die Kopie {name} würde ein Original überschreiben
 	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Der Bundzuwachs verschiebt die Seiten des innersten Bogens bei dieser Seitenanzahl zu weit. Verringern Sie den Bundzuwachs.
 	The date language can't be used.	Die Datumssprache kann nicht verwendet werden.
 	The date pattern can't be used.	Das Datumsmuster kann nicht verwendet werden.
@@ -3936,8 +4035,11 @@ calendar weekday	Th	Do
 	The file is PDF {v}, not PDF 2.0	Die Datei ist PDF {v}, nicht PDF 2.0
 	The file is PDF {}	Die Datei ist PDF {}
 	The file is PDF {}, newer than the profile allows	Die Datei ist PDF {}, neuer als das Profil erlaubt
+	the file says {size}	die Datei gibt {size} an
 	The file trailer has no document ID	Der Datei-Trailer hat keine Dokument-ID
+	the files come to more than {n} MB at {name}	die Dateien überschreiten {n} MB bei {name}
 	the first heading is an H{n}; headings should not skip levels	die erste Überschrift ist H{n}; Überschriften sollten keine Ebenen überspringen
+	The first page is numbered {label}.	Die erste Seite erhält die Nummer {label}.
 	the first row number can be at most {max}	die erste Zeilennummer darf höchstens {max} sein
 	the font can't draw it	die Schrift kann es nicht darstellen
 	The font must include Latin letters and numbers for interface controls.	Die Schrift muss lateinische Buchstaben und Ziffern für die Bedienelemente enthalten.
@@ -3981,11 +4083,15 @@ calendar weekday	Th	Do
 	The metadata identifies the file as PDF/UA-{n}, not PDF/UA-{want}	Die Metadaten kennzeichnen die Datei als PDF/UA-{n}, nicht als PDF/UA-{want}
 	The model viewport is too narrow to display.	Der Modell-Viewport ist zu schmal für die Anzeige.
 	The module's tokens hold no digital ID PdfCraft can sign with.	Die Token des Moduls enthalten keine digitale ID, mit der PdfCraft signieren kann.
+	The name ending can't contain / \\ : * ? " < > |	Die Namensendung darf keines der Zeichen / \\ : * ? " < > | enthalten
 	the name is not a plain file name	der Name ist kein einfacher Dateiname
 	the new document could not be opened	das neue Dokument konnte nicht geöffnet werden
 	The new file has no signature left and no earlier revision holding it.	Die neue Datei enthält keine Signatur mehr und keine frühere Revision, die sie enthält.
 	The newest {n} of {total} PDFs	Die neuesten {n} von {total} PDFs
+	The number of digits must be from 1 to 12.	Die Anzahl der Stellen muss zwischen 1 und 12 liegen.
+	the numbers run out at {name}	die Nummern sind bei {name} aufgebraucht
 	The objects are already aligned.	Die Objekte sind bereits ausgerichtet.
+	The opacity of this image can't be read.	Die Deckkraft dieses Bildes kann nicht gelesen werden.
 	The operation failed.	Der Vorgang ist fehlgeschlagen.
 	The order saved in the PDF needs tidying	Die im PDF gespeicherte Reihenfolge muss bereinigt werden
 	The originals are not changed. A file of the same name in the output folder is kept, and the new one gets a number.	Die Originale bleiben unverändert. Eine gleichnamige Datei im Ausgabeordner bleibt erhalten, die neue bekommt eine Nummer.
@@ -4012,6 +4118,8 @@ calendar weekday	Th	Do
 	The page's words were applied as one undoable step ({n} words)	Die Wörter der Seite wurden als ein rückgängig machbarer Schritt übernommen ({n} Wörter)
 	The page's words were cleared (undo in the panel)	Die Wörter der Seite wurden entfernt (im Bereich rückgängig machbar)
 	The pages already scanned were kept in the document.	Die bereits gescannten Seiten wurden im Dokument behalten.
+	The pages are scaled by different amounts, so no one scale matches them all.	Die Seiten sind unterschiedlich stark skaliert, sodass kein einzelner Maßstab für alle passt.
+	The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale.	Die Seiten, die {scale} verwenden, sind unterschiedlich stark skaliert, sodass kein einzelner Maßstab passt und sie einen eigenen Maßstab erhalten.
 	The pages use {} spot colours	Die Seiten verwenden {} Sonderfarben
 	The pages were extracted but not deleted, because the document changed while you were choosing a folder.	Die Seiten wurden extrahiert, aber nicht gelöscht, weil sich das Dokument geändert hat, während Sie einen Ordner ausgewählt haben.
 	the paragraph can't be rewritten	der Absatz lässt sich nicht neu schreiben
@@ -4030,6 +4138,7 @@ calendar weekday	Th	Do
 	The PIN goes only to the card; PdfCraft doesn't keep it.	Die PIN geht nur an die Karte; PdfCraft speichert sie nicht.
 	The PIN is incorrect.	Die PIN ist falsch.
 	The PKCS #11 tokens' digital IDs couldn't be listed: {e}	Die digitalen IDs auf den PKCS-#11-Token konnten nicht aufgelistet werden: {e}
+	The prefix and suffix can have at most 128 characters, and no # or >>.	Präfix und Suffix dürfen höchstens 128 Zeichen lang sein und weder # noch >> enthalten.
 	The preview could not be shown.	Die Vorschau konnte nicht angezeigt werden.
 	The print job stopped unexpectedly	Der Druckauftrag wurde unerwartet beendet
 	The printer accepts none of the formats this document can be sent in	Der Drucker akzeptiert keines der Formate, in denen dieses Dokument gesendet werden kann
@@ -4142,11 +4251,14 @@ calendar weekday	Th	Do
 	The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now.	Die Standardschriften können „{c}“ ({code}) nicht darstellen. Derzeit lassen sich nur westeuropäische Zeichen als Text hinzufügen.
 	The standard it must meet and where the file goes	Der Standard, den es erfüllen muss, und wohin die Datei geht
 	The standard structure type {} is mapped to a type that isn't standard	Der Standard-Strukturtyp {} ist einem nicht standardmäßigen Typ zugeordnet
+	The start number must be at least 1.	Die Startnummer muss mindestens 1 sein.
 	The structure type {} isn't standard and isn't mapped to a standard type	Der Strukturtyp {} ist kein Standardtyp und ist keinem Standardtyp zugeordnet
 	the tesseract engine is not available in the web build	die Engine tesseract ist in der Web-Version nicht verfügbar
 	the tesseract program was not found (install it, or add it to the PATH)	das Programm tesseract wurde nicht gefunden (installieren Sie es oder nehmen Sie es in den PATH auf)
 	The tesseract program, run as an external process	Das Programm tesseract, als externer Prozess ausgeführt
 	The text is the same	Der Text ist identisch
+	The text is too small to draw as subscript.	Der Text ist zu klein, um tiefgestellt dargestellt zu werden.
+	The text is too small to draw as superscript.	Der Text ist zu klein, um hochgestellt dargestellt zu werden.
 	the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)	die Modelle für die Texterkennung sind nicht installiert (installieren Sie PdfCraft neu oder setzen Sie PDFCRAFT_MODELS auf den Ordner, der sie enthält)
 	The text reflows to the reader's screen and font size, in chapters, with the bookmarks as the contents.	Der Text passt sich Bildschirm und Schriftgröße des Lesenden an, in Kapiteln, mit den Lesezeichen als Inhaltsverzeichnis.
 	The text's own font can't show {chars}, so the edited text is set in {font}.	Die eigene Schrift des Texts kann {chars} nicht darstellen, daher ist der bearbeitete Text in {font} gesetzt.
@@ -4226,10 +4338,14 @@ calendar weekday	Th	Do
 	This document contains {n} interactive form fields.	Dieses Dokument enthält {n} interaktive Formularfelder.
 	This document does not allow adding form fields	Dieses Dokument erlaubt keine zusätzlichen Formularfelder
 	This document does not allow measurement edits.	Dieses Dokument erlaubt keine Bearbeitung von Messungen.
+	This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed.	Dieses Dokument hat mehr als {n} Tags, die Höchstzahl, die PdfCraft liest. Abbildungen in späteren Tags werden nicht aufgeführt.
+	This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed.	Dieses Dokument hat mehr als {n} Tags, die Höchstzahl, die PdfCraft liest. Spätere Tags werden nicht aufgeführt.
 	This document has no attachments.	Dieses Dokument hat keine Anhänge.
+	This document has no comments to export	Dieses Dokument enthält keine Kommentare zum Exportieren
 	This document has no comments to flatten	Dieses Dokument hat keine Kommentare zum Reduzieren
 	This document has no document-level scripts.	Dieses Dokument hat keine Skripte auf Dokumentebene.
 	This document has no editable structure tags.	Dieses Dokument enthält keine bearbeitbaren Struktur-Tags.
+	This document has no form fields to export	Dieses Dokument enthält keine Formularfelder zum Exportieren
 	This document has no form fields to flatten	Dieses Dokument hat keine Formularfelder zum Reduzieren
 	This document has no form fields you can fill in	Dieses Dokument hat keine ausfüllbaren Formularfelder
 	This document has no form fields.	Dieses Dokument hat keine Formularfelder.
@@ -4260,11 +4376,13 @@ calendar weekday	Th	Do
 	This document's script is asking	Das Skript dieses Dokuments fragt
 	This drawing exceeds the snapping limit; only the first paths are used.	Diese Zeichnung überschreitet das Einrastlimit; nur die ersten Pfade werden verwendet.
 	This field is locked. Unlock it to change its properties.	Dieses Feld ist gesperrt. Entsperren Sie es, um seine Eigenschaften zu ändern.
+	This field is read-only, so it can't be signed.	Dieses Feld ist schreibgeschützt und kann daher nicht signiert werden.
 	This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Die Schrift dieses Felds kann „{c}“ ({code}) nicht darstellen, daher zeigt PdfCraft an dieser Stelle ? an. Der Wert ist gespeichert, und andere PDF-Viewer zeichnen das Feld anhand des Werts neu.
 	This file can't be used as the logo: it's larger than {max} MB.	Diese Datei kann nicht als Logo verwendet werden: Sie ist größer als {max} MB.
 	This file can't be used as the logo: its path isn't valid UTF-8, so it couldn't be saved with the settings.	Diese Datei kann nicht als Logo verwendet werden, weil der Pfad kein gültiges UTF-8 ist und sich daher nicht mit den Einstellungen speichern ließe.
 	This file changed on disk. Reload it to see the new version; your unsaved changes will be lost.	Diese Datei wurde auf dem Datenträger geändert. Laden Sie sie neu, um die neue Version zu sehen; Ihre ungespeicherten Änderungen gehen dabei verloren.
 	This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version.	Diese Datei wurde auf dem Datenträger geändert. „Neu laden“ zeigt die neue Version und verwirft Ihre ungespeicherten Änderungen; „Speichern“ ersetzt sie durch diese Version.
+	This file is a temporary copy of an email attachment and could be lost. Choose where to save it.	Diese Datei ist eine temporäre Kopie eines E-Mail-Anhangs und könnte verloren gehen. Wählen Sie einen Speicherort aus.
 	This file is already as small as it can be made ({size}). No copy was saved.	Diese Datei ist bereits so klein wie möglich ({size}). Es wurde keine Kopie gespeichert.
 	this file isn't XFDF, FDF, XML or text form data	diese Datei enthält keine Formulardaten als XFDF, FDF, XML oder Text
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Diese Datei war beschädigt und wurde repariert. Beim Speichern bleibt die reparierte Version erhalten.
@@ -4335,6 +4453,7 @@ calendar weekday	Th	Do
 	To:	Bis:
 	Today	Heute
 	Today: {date}	Heute: {date}
+	Toggle fit	Einpassung umschalten
 	Toggle fit page / fit width	Ganze Seite / Seitenbreite umschalten
 	Token  ·  	Token  ·  
 	Token PIN	Token-PIN
@@ -4345,6 +4464,7 @@ calendar weekday	Th	Do
 	Too many windows are open	Es sind zu viele Fenster geöffnet
 	Too many windows for this document	Zu viele Fenster für dieses Dokument
 	Took too long to read	Lesen dauerte zu lange
+	Tool group	Werkzeuggruppe
 	Toolbar	Werkzeugleiste
 	Toolbar size	Symbolleistengröße
 	Tools panel side	Seite des Werkzeugbereichs
@@ -4384,6 +4504,7 @@ calendar weekday	Tu	Di
 	Turned off by your administrator.	Von Ihrem Administrator ausgeschaltet.
 	Turns pages scanned sideways or upside down upright before reading	Richtet seitlich oder kopfüber gescannte Seiten vor dem Lesen auf
 	two cells would both be named {name}	zwei Zellen hätten beide den Namen {name}
+	two copies would be named {name}	zwei Kopien hätten den Namen {name}
 	Two-page view	Doppelseitenansicht
 	Two-sided:	Beidseitig:
 	Two-Up (Cover Page)	Doppelseite mit Deckblatt
@@ -4423,6 +4544,7 @@ signature pad	Type	Tippen
 	Unlocked {n} of {m} files	{n} von {m} Dateien entsperrt
 	Unlocked: the combined file won't be password-protected	Entsperrt: Die zusammengeführte Datei wird nicht passwortgeschützt sein
 	Unlock…	Entsperren…
+	unnamed scale (object {n})	unbenannter Maßstab (Objekt {n})
 	Unpin	Nicht mehr anheften
 	Unpin from Home	Von Start lösen
 	Unpin tab	Tab lösen
@@ -4458,6 +4580,7 @@ signature pad	Type	Tippen
 	Use a Digital ID from a file	Digitale ID aus einer Datei verwenden
 	Use a signature creation device (PKCS #11 module: smart card, token, CloudSigner for mSzafir)	Signaturerstellungseinheit verwenden (PKCS #11-Modul: Smartcard, Token, CloudSigner für mSzafir)
 	Use a smart card or token	Smartcard oder Token verwenden
+	Use an existing scale that matches	Vorhandenen passenden Maßstab verwenden
 	Use basic detection	Einfache Erkennung verwenden
 	Use Column Order	Spaltenreihenfolge verwenden
 	Use Current Properties as New Defaults	Aktuelle Eigenschaften als neue Standards verwenden
@@ -4476,6 +4599,7 @@ signature pad	Type	Tippen
 	Use projected coordinate matrix	Projizierte Koordinatenmatrix verwenden
 	Use Row Order	Zeilenreihenfolge verwenden
 	Use system setting	Systemeinstellung verwenden
+animation effects	Use system setting	Systemeinstellung verwenden
 	Use system title bar	System-Titelleiste verwenden
 	Use the chosen engine's reading alone	Nur die Erkennung der gewählten Engine verwenden
 	Use the default	Standard verwenden
@@ -4629,6 +4753,7 @@ document scrollbar width	Wide	Breit
 	Zoom to page level	Ganze Seite
 	Zoom — type a percentage and press Enter	Zoom – geben Sie einen Prozentwert ein und drücken Sie die Eingabetaste
 	{0}: {1}	{0}: {1}
+	{action} (signature action)	{action} (Signaturaktion)
 	{batch} — 1 field renamed	{batch} — 1 Feld umbenannt
 	{batch} — fields renamed	{batch} — Felder umbenannt
 	{chars} can't be written into the PDF yet: Fill & Sign text is Western European only. Pick a numeric format such as dd.mm.yyyy.	{chars} kann noch nicht in das PDF geschrieben werden: Text beim Ausfüllen und Unterschreiben ist auf westeuropäische Zeichen beschränkt. Wählen Sie ein numerisches Format wie dd.mm.yyyy.
@@ -4669,6 +4794,7 @@ document scrollbar width	Wide	Breit
 	{key} was taken from “{other}”, which now has no shortcut.	{key} wurde von „{other}“ übernommen, das jetzt kein Tastenkürzel mehr hat.
 	{kind} field	Feld vom Typ {kind}
 	{kind} Properties	Eigenschaften: {kind}
+	{kind} {n}	{kind} {n}
 	{kind} · page {p}	{kind} · Seite {p}
 	{kind} — click to show it on the page	{kind} – zum Anzeigen auf der Seite klicken
 	{k} of {n}	{k} von {n}
@@ -4687,9 +4813,13 @@ document scrollbar width	Wide	Breit
 	{name} (default)	{name} (Standard)
 	{name} (pinned)	{name} (angeheftet)
 	{name} (you)	{name} (Sie)
+	{name} already exists	{name} existiert bereits
 	{name} can't be combined: {why}	{name} kann nicht zusammengeführt werden: {why}
 	{name} has no action	{name} hat keine Aktion
+	{name} has no pages	{name} hat keine Seiten
+	{name} is password-protected	{name} ist passwortgeschützt
 	{name} is read-only	{name} ist schreibgeschützt
+	{name} is signed, and numbering it would break the signature	{name} ist signiert, und das Nummerieren würde die Signatur ungültig machen
 	{name} is too large for a word list (at most 1 MB).	{name} ist zu groß für eine Wortliste (höchstens 1 MB).
 	{name} submits the form to {url}; PdfCraft doesn't send form data. Save the document to keep your entries.	{name} sendet das Formular an {url}; PdfCraft sendet keine Formulardaten. Speichern Sie das Dokument, um Ihre Eingaben zu behalten.
 	{name} — unsaved changes	{name} – ungespeicherte Änderungen
@@ -4700,6 +4830,7 @@ document scrollbar width	Wide	Breit
 	{name}: the {other} action isn't supported yet	{name}: Die Aktion {other} wird noch nicht unterstützt
 	{name}: {n} low-confidence word(s) on pages {pages}	{name}: {n} Wort/Wörter mit niedriger Zuverlässigkeit auf den Seiten {pages}
 	{name}_unsigned.pdf	{name}_ohne_Signatur.pdf
+	{notice} — Document: {name}	{notice} - Dokument: {name}
 @plural	{n} byte|{n} bytes	{n} Byte|{n} Bytes
 @plural	{n} calculation now uses the new name.|{n} calculations now use the new name.	{n} Berechnung verwendet jetzt den neuen Namen.|{n} Berechnungen verwenden jetzt den neuen Namen.
 @plural	{n} comment|{n} comments	{n} Kommentar|{n} Kommentare
@@ -4728,6 +4859,7 @@ document scrollbar width	Wide	Breit
 @plural	{n} object selected|{n} objects selected	{n} Objekt ausgewählt|{n} Objekte ausgewählt
 	{n} of {m} pages were scanned.	Es wurden {n} von {m} Seiten gescannt.
 @plural	{n} page is not a scan.|{n} pages are not scans.	{n} Seite ist kein Scan.|{n} Seiten sind keine Scans.
+@plural	{n} page was not scored|{n} pages were not scored	{n} Seite wurde nicht bewertet|{n} Seiten wurden nicht bewertet
 	{n} pages	{n} Seiten
 	{n} pages and no bookmarks	{n} Seiten und keine Lesezeichen
 	{n} pages could not be searched; results are incomplete.	{n} Seiten konnten nicht durchsucht werden; die Ergebnisse sind unvollständig.
@@ -4746,9 +4878,13 @@ document scrollbar width	Wide	Breit
 	{n} word(s) or phrase(s)	Wörter oder Ausdrücke: {n}
 	{n} word(s) to review	{n} Wort/Wörter zu prüfen
 	{n} {kind}	{n} {kind}
+	{pages} and {n} more	{pages} und {n} weitere
 	{page} is not a page number or label	{page} ist keine Seitenzahl und keine Seitenbeschriftung
+	{ppi} ppi	{ppi} ppi
 	{program} can't take a file from PdfCraft.	{program} kann keine Datei von PdfCraft übernehmen.
 	{rule} - {status}	{rule} – {status}
+	{scale} ({pages})	{scale} ({pages})
+	{scale} is also used on {kept}, which keeps it as it is.	{scale} wird auch auf {kept} verwendet und bleibt dort unverändert.
 	{signers} signers; details of the first are shown	{signers} Unterzeichner; die Details des ersten werden angezeigt
 	{s} action	Aktion „{s}“
 	{s} actions run in the JavaScript engine (M6)	{s}-Aktionen laufen in der JavaScript-Engine (M6)
