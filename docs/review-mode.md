@@ -82,6 +82,63 @@ and moderation. No per-language WASM builds.
   expected URL (mock `window.open`).
 - Verify one WASM build serves two languages by switching `?lang`.
 
+## Anonymous submissions and abuse control
+
+Plan, 2026-12-22. Anonymous suggestions lower the barrier for native speakers; the
+default must stay safe.
+
+### Threat model
+
+Vandalism or harassment text in the catalog, spam or advertising, mass low-quality or
+machine-generated suggestions, poisoned terminology, bidi/control-character spoofing
+(Trojan Source style), queue flooding, and using the moderation UI itself to attack
+reviewers.
+
+### Submission path
+
+- Anonymous users **suggest**, never edit. Every anonymous submission lands in a
+  moderation queue; nothing is applied automatically.
+- Suggestions are stored with `origin: anonymous` plus a salted, rotated hash of the
+  client address for rate limiting and abuse investigation - never the raw address.
+- The shipped catalogs and drafts are untouched until a moderator accepts.
+
+### Bot defence, layered
+
+1. **Honeypot + timing**: a hidden field, and reject forms submitted faster than a human
+   could read the row.
+2. **Proof of work or CAPTCHA** (self-hostable, privacy-friendly preferred):
+   Altcha or mCaptcha (proof of work, no third-party tracking), else Cloudflare
+   Turnstile or hCaptcha if already behind Cloudflare. Weblate's own registration
+   captcha covers the account path.
+3. **Rate limits**: N suggestions per address per hour, M per day, one per row per
+   cooldown, and a global queue cap with backpressure.
+4. **Deduplication**: hash `(context, source, suggestion)`; repeated identical
+   submissions collapse into one entry with a count.
+
+### Content validation before queueing
+
+- Placeholders, `@plural` forms and trailing ellipsis must still match the source
+  (the Tier 0 checks run on the suggestion).
+- Length cap, no URLs unless the source has one, no HTML/markdown (render as plain
+  text), reject bidi override and other dangerous control characters except the marks
+  a locale legitimately needs.
+- Script check: the suggestion should use the locale's scripts.
+
+### Moderation
+
+- Queue UI shows source, context, current text, suggestion, glossary hints, the
+  submitter's provenance and a diff; accepting records the moderator in the
+  provenance log.
+- Cheap-model triage may flag obvious spam, but never auto-accepts or auto-rejects.
+- Repeat approved contributors earn a reputation token that skips the CAPTCHA, not the
+  moderation.
+- Moderators can ban a hash/address range and mark rows as protected.
+
+### Privacy
+
+Hashed addresses only, rotated salt, short retention (e.g. 30 days), and a note in the
+review-mode banner that anonymous suggestions are moderated and logged.
+
 ## Open questions
 
 - Actual component names, and whether the self-hosted Weblate URL is stable.
