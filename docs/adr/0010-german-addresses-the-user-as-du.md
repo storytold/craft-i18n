@@ -5,10 +5,11 @@ German text in the Craft apps addresses the user with the informal *du* ("Wähle
 every Craft app in a vote in the German channel of the project's Discord server, which ended on
 22 December 2026.
 
-Three apps had already settled on *du* in writing: FilmCraft in the header of its German catalog,
-LightCraft in `docs/localization-de.md` and Craft Anything in `docs/localization.md`. FontCraft's
-German rows use *du* throughout. The other catalogs use *Sie* (CADCraft, DeckCraft, FigCraft,
-VectorCraft, WordCraft) or both (Craft Launcher, PdfCraft, PhotoCraft, TextureCraft).
+Three apps had already settled on *du* in writing, each in its own repository: FilmCraft in the
+header of `crates/ui-egui/src/i18n/de.tsv`, LightCraft in `docs/localization-de.md` and Craft
+Anything in `docs/localization.md`. FontCraft's German rows use *du* throughout. The other catalogs
+use *Sie* (CADCraft, DeckCraft, FigCraft, VectorCraft, WordCraft) or both (Craft Launcher, PdfCraft,
+PhotoCraft, TextureCraft).
 
 ## Decision
 
@@ -19,10 +20,10 @@ VectorCraft, WordCraft) or both (Craft Launcher, PdfCraft, PhotoCraft, TextureCr
    ("Datei öffnen") does not become "Öffne die Datei".
 4. A sentence does not start with *Ihr* or *Ihre* meaning "their": at the start it reads as the
    formal address.
-5. Shared rows (`common.tsv`) address no one, so every app can use them. One does today, the
-   warning "Ihre Änderungen gehen verloren, wenn Sie sie nicht speichern." It stays as it is
-   ([ADR 0003](0003-shared-catalog-grows-additively.md)), and an app that shows it gives it a *du*
-   override in its own catalog.
+5. Shared rows (`common.tsv`) are written to address no one, so every app can use them. The one
+   exception is an existing row, the warning "Ihre Änderungen gehen verloren, wenn Sie sie nicht
+   speichern." It stays as it is ([ADR 0003](0003-shared-catalog-grows-additively.md)), and an app
+   that shows it gives it a *du* override in its own catalog.
 
 ## Consequences
 
@@ -30,8 +31,8 @@ VectorCraft, WordCraft) or both (Craft Launcher, PdfCraft, PhotoCraft, TextureCr
   "their" (rule 4), change, one app per pull request, so each is reviewed on its own. No shared row
   changes, so ADR 0003 stays as it is.
 - New rows use *du*. A reviewer points open pull requests to this decision; whether they switch
-  before they merge is up to their authors, and rows they add in *Sie* change with the rest of
-  their app's catalog.
+  before they merge is up to their authors. Rows they add in *Sie* change with the rest of their
+  app's catalog, or in a follow-up pull request if that app has already switched.
 - An app whose German catalog still lives in its own repository follows the same rule in it.
 - Only how this repo's catalogs are written changes, so no RFC is needed.
 
