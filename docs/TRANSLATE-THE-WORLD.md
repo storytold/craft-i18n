@@ -167,6 +167,65 @@ translations"; quotas and moderation cover steganography spread across real rows
 A pack channel does not close the moderation gap by itself: appoint community reviewers
 for the language in Weblate as well. The pack makes the state of the language visible.
 
+## Legal and abuse policy - DRAFT FOR REVIEW
+
+**Status: draft policy for review. This is not legal advice; a lawyer must check it
+against the project owner's jurisdiction before it is adopted.**
+
+Scope: user-submitted translation content - suggestions in the review queue, community
+language packs, and anything posted in Weblate.
+
+### Prohibited content
+
+- Sexual content involving minors. Zero tolerance: remove immediately and report to the
+  relevant authorities or hotline; no notice from the user is required.
+- Incitement to violence or hatred, harassment, or threats, as defined by the
+  jurisdiction the project operates in.
+- Defamation of identifiable people.
+- Content infringing copyright or other rights - including another product's localisation
+  or a fan translation of copyrighted material.
+- Personal data of others, doxxing, or impersonation.
+- Malware, phishing, or links to them.
+- Content that is itself illegal to publish where the project is hosted or operated.
+
+### Enforcement
+
+- Moderators may remove content, ban a channel or address hash, and protect rows.
+- Removals of illegal content are logged (who, when, why, which authority if any) with
+  minimal retention.
+- Appeals go to a maintainer; responses aim at 30 days, faster for illegal content.
+- Reports: an abuse contact and a security contact are published in the repo and the
+  app's About page.
+
+### Takedown process
+
+- Notice-and-action: a rights holder reports a row or pack with a URL and evidence; the
+  maintainers acknowledge, remove or explain, and record the outcome.
+- If a US DMCA-style agent is designated, its contact and the counter-notice path are
+  published; other jurisdictions use their equivalent process.
+- Packs are author-hosted, so a takedown usually means delisting the channel and asking
+  the author to remove it, not deleting files we never hosted.
+
+### Contributor terms
+
+- Contributors assert the translation is their own work written from the English source
+  (clean room), and license it under the project's license (DCO sign-off or CLA).
+- Provenance (model, date, reviewer) is recorded and may not be spoofed.
+
+### Data and retention
+
+- Suggestions store text plus a salted, rotated address hash, kept 30 days.
+- No raw IPs, no unrelated personal data.
+- Illegal content may be retained longer only where the law requires it for investigation.
+
+### Open questions for counsel
+
+- Which jurisdiction governs: where the maintainers live, where the server is, or both?
+- Does the EU DSA apply (notice-and-action, transparency reporting)?
+- Is a DMCA-style agent designated, and where?
+- Do we need an age policy or a minors provision beyond the CSAM rule?
+- Is a formal content policy required in Weblate itself?
+
 ## Attestation and submission gate
 
 Model self-sign-off is **recorded, not trusted**. Each automated step emits a
