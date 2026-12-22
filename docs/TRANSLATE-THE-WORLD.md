@@ -80,6 +80,30 @@ per-language equivalent does grammar deltas; [Unicode CLDR](https://cldr.unicode
 defines plural rules; [Google Translate](https://translate.google.com/) is only a
 sanity reference.
 
+## Cross-language context and language bleed
+
+A completed sibling language can help disambiguate vague English ("Filter" as verb or
+noun?), but it is context, never a template:
+
+- **Only this project's own catalogs may be consulted.** Clean room: never another
+  product's localisation or translation memory - including open-source ones. Our
+  `locales/<other>/` files are allowed and useful.
+- **Use the sibling to decide the sense, not the wording.** Ask for a sense
+  classification (verb/noun, menu label/sentence), never for text in the target
+  language, and keep generation prompts isolated to English -> target. Feeding Danish
+  into a Swedish prompt produces "Svorsk"; even when it doesn't, it hides errors the
+  two languages share.
+- **Anchor terminology to the target language's own conventions**: platform glossaries
+  (Microsoft Language Portal, Apple style guides), and for domain terms tutorials and
+  community usage in that language. Treat a platform glossary as terminology
+  reference, not a string table to copy; if the clean-room rule is read strictly,
+  tutorials and community usage replace it.
+- **Sibling consensus is not correctness.** Two languages can share the same wrong
+  reading, or disagree because of grammar, not meaning.
+- **Verify**: script check on the output (language bleed often shows as the wrong
+  script or foreign function words), back-translation to English, and native review.
+  Record the model and the references used in provenance.
+
 ## Reviewing live
 
 Full spec: `docs/review-mode.md`.
