@@ -116,6 +116,43 @@ the suggestion, review, moderation, glossary and history workflow; see
 proof-of-work, [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) and
 [hCaptcha](https://www.hcaptcha.com/) are hosted alternatives.
 
+## Community language packs (a language with no moderator)
+
+A translator can publish a language pack instead of waiting for official review:
+
+- **Pack:** `manifest.json` plus the TSV catalogs and a detached signature
+  (minisign/GPG/ssh). Manifest fields: channel, author, locale, revision, per-file
+  `sha256`, `includes` (other channels it trusts, with hashes), a provenance summary and
+  a timestamp.
+- **Trust is a web of trust:** a channel may merge channels its author trusts; every row
+  keeps its provenance, so users can see who translated what and with which model.
+- **In the WASM app:** `?lang=fa&pack=https://.../manifest.json` (needs the runtime
+  catalog-load hook and CORS), with a banner: "community language pack by X - not
+  verified by ArtCraft". Opt-in, easy to remove, never auto-loaded.
+- **Install:** the stock app or ArtCraft Launcher installs the pack into
+  `~/.local/share/<app>/i18n/<locale>-<channel>/`, verifies the signature and offers
+  uninstall. Do **not** distribute custom installers that wrap the stock app - it is a
+  phishing look-alike risk and breaks updates.
+
+Safety checks, layered:
+
+- **Deterministic:** catalog format checks on the pack (untrusted input); a destructive
+  term in the source must use the official catalog's translation (Delete, Erase, Format,
+  Discard, Overwrite, Reset, Shut down); length and untranslated anomalies.
+- **AI triage (advisory):** classify the source alone and the translation alone as
+  destructive / safe / neutral, then compare (a blind check catches "Erase Harddisk" ->
+  "Save Document" without anchoring on the source); back-translate and flag meaning
+  drift; hate-speech rubric in the target language, confirmed by a second model.
+- **Quarantine, don't block:** flagged rows fall back to English; destructive rows are
+  never applied without a human check. A risk summary is shown before install ("12
+  destructive strings, 0 mismatches; 3 abuse flags pending review").
+- **Limits:** models can be fooled (especially in low-resource languages), and false
+  positives annoy legitimate translators. Signature, provenance, deterministic checks,
+  AI triage and human review are layers, not substitutes.
+
+A pack channel does not close the moderation gap by itself: appoint community reviewers
+for the language in Weblate as well. The pack makes the state of the language visible.
+
 ## Attestation and submission gate
 
 Model self-sign-off is **recorded, not trusted**. Each automated step emits a
