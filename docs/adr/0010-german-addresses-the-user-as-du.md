@@ -19,14 +19,19 @@ VectorCraft, WordCraft) or both (Craft Launcher, PdfCraft, PhotoCraft, TextureCr
    ("Datei öffnen") does not become "Öffne die Datei".
 4. A sentence does not start with *Ihr* or *Ihre* meaning "their": at the start it reads as the
    formal address.
-5. Shared rows (`common.tsv`) address no one today and stay that way, so every app can use them.
+5. Shared rows (`common.tsv`) address no one, so every app can use them. One does today, the
+   warning "Ihre Änderungen gehen verloren, wenn Sie sie nicht speichern." It stays as it is
+   ([ADR 0003](0003-shared-catalog-grows-additively.md)), and an app that shows it gives it a *du*
+   override in its own catalog.
 
 ## Consequences
 
-- Rows of an app's own catalog that use *Sie* change to *du*, one app per pull request, so each is
-  reviewed on its own. No shared row changes, so
-  [ADR 0003](0003-shared-catalog-grows-additively.md) stays as it is.
-- New rows and open pull requests use *du*. A reviewer points to this decision.
+- Rows of an app's own catalog that use *Sie*, or start a sentence with *Ihr* or *Ihre* meaning
+  "their" (rule 4), change, one app per pull request, so each is reviewed on its own. No shared row
+  changes, so ADR 0003 stays as it is.
+- New rows use *du*. A reviewer points open pull requests to this decision; whether they switch
+  before they merge is up to their authors, and rows they add in *Sie* change with the rest of
+  their app's catalog.
 - An app whose German catalog still lives in its own repository follows the same rule in it.
 - Only how this repo's catalogs are written changes, so no RFC is needed.
 
