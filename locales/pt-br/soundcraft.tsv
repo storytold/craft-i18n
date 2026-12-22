@@ -1,0 +1,2124 @@
+# Português (Brasil) (pt-br) interface catalog for SoundCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	 "{name}" is used by {users}	 "{name}" é usado por {users}
+	 (alternate playlist)	 (playlist alternativa)
+	 (resampled to the device rate)	 (reamostrado para a taxa do dispositivo)
+	 It is used by {users}	 Ele é usado por {users}
+	 The file stays on disk.	 O arquivo permanece no disco.
+	 The files stay on disk.	 Os arquivos permanecem no disco.
+	 They are used by {users}	 Eles são usados por {users}
+	 {n} of the files are used by {users}	 {n} dos arquivos são usados por {users}
+	(redo) {r}	(refazer) {r}
+	+	+
+	+ Marker	+ Marcador
+	+ Selection	+ Seleção
+	+Bin	+Bin
+	+LOC	+LOC
+	/	/
+	0 dB	0 dB
+	0 frames	0 quadros
+	0 samples	0 amostras
+	0.5 seconds	0,5 segundos
+	1	1
+	1 bar	1 compasso
+	1 foot	1 pé
+	1 frame	1 frame
+	1 ms	1 ms
+	1 sample	1 amostra
+	1 second	1 segundo
+	1 subframe	1 subframe
+	1 track	1 faixa
+	1 {what}	1 {what}
+	1 — Shortest	1 — Mais curto
+	1/16 note	1/16 nota
+	1/2 frame	1/2 frame
+	1/2 note	1/2 nota
+	1/32 note	1/32 nota
+	1/4 frame	1/4 frame
+	1/4 note	1/4 nota
+	1/64 note	1/64 nota
+	1/8 note	1/8 nota
+	10 ms	10 ms
+	10 samples	10 amostras
+	100 dB in 1.00 s	100 dB em 1,00 s
+	100 ms	100 ms
+	100 samples	100 amostras
+	1000 samples	1000 amostras
+	10000 samples	10000 amostras
+	16-bit	16 bits
+	1st Order Ambisonics	Ambissonia de 1ª ordem
+	2	2
+	2 samples	2 amostras
+	2.00 seconds	2,00 segundos
+	24-bit	24 bits
+	25 minutes	25 minutos
+	29.97 Drop	29,97 Drop
+	2nd Order Ambisonics	Ambissonia de 2ª ordem
+	3	3
+	3 Seconds	3 segundos
+	30 frames	30 quadros
+	32-bit float	32 bits (ponto flutuante)
+	3rd Order Ambisonics	Ambissonia de 3ª ordem
+	4	4
+	4th Order Ambisonics	Ambissonia de 4ª ordem
+	5	5
+	5 frames	5 frames
+	5 minutes	5 minutos
+	5.0	5.0
+	5.0.2	5.0.2
+	5.0.4	5.0.4
+	5.1	5.1
+	5.1.2	5.1.2
+	5.1.4	5.1.4
+	59.94 Drop	59,94 Drop
+	5th Order Ambisonics	Ambissonia de 5ª ordem
+	6.0	6.0
+	6.1	6.1
+	6th Order Ambisonics	Ambissonia de 6ª ordem
+	7.0	7.0
+	7.0 SDDS	7.0 SDDS
+	7.0.2	7.0.2
+	7.0.4	7.0.4
+	7.0.6	7.0.6
+	7.1	7.1
+	7.1 SDDS	7.1 SDDS
+	7.1.2	7.1.2
+	7.1.4	7.1.4
+	7.1.6	7.1.6
+	7th Order Ambisonics	Ambissonia de 7ª ordem
+	9.0.4	9.0.4
+	9.0.6	9.0.6
+	9.1.4	9.1.4
+	9.1.6	9.1.6
+	<ALL>	<TODAS>
+	<factory default>	<padrão de fábrica>
+	@{}: {} PRs, {} commits, +{} / −{} lines (Δ {}), +{} / −{} binary assets, {} – {}	@{}: {} PRs, {} commits, +{} / −{} linhas (Δ {}), +{} / −{} recursos binários, {} – {}
+@msg	`at` required	`at` é obrigatório
+@msg	`bars`/`beats` must describe a positive length	`bars`/`beats` devem descrever um comprimento positivo
+@msg	`buffer_size` must be a number in 16..=8192 or null	`buffer_size` deve ser um número entre 16 e 8192 ou nulo
+@msg	`bus` required	`bus` é obrigatório
+@msg	`by` is required	`by` é obrigatório
+@msg	`clip` id required	o id de `clip` é obrigatório
+@msg	`clip` required	`clip` é obrigatório
+@msg	`clips` must be an array of ids	`clips` deve ser uma lista de ids
+@msg	`color` components must be integers 0..=255	os componentes de `color` devem ser inteiros de 0 a 255
+@msg	`color` must be [r,g,b] or a palette index	`color` deve ser [r,g,b] ou um índice da paleta
+@msg	`color` must be [r,g,b] or null	`color` deve ser [r,g,b] ou nulo
+@msg	`db` (number) required	`db` (número) é obrigatório
+@msg	`db` or `delta_db` required	`db` ou `delta_db` é obrigatório
+@msg	`db` required	`db` é obrigatório
+@msg	`device` must be a string or null	`device` deve ser texto ou nulo
+@msg	`dir` required	`dir` é obrigatório
+@msg	`end_bpm` required	`end_bpm` é obrigatório
+@msg	`feet_frames` required (F+FF)	`feet_frames` é obrigatório (F+FF)
+@msg	`folder` is not a folder track	`folder` não é uma pista de pasta
+@msg	`folder` required	`folder` é obrigatório
+@msg	`format` required	`format` é obrigatório
+@msg	`from` slot	slot `from`
+@msg	`index` required	`index` é obrigatório
+@msg	`name` and `suffix` together must be at most {n} characters	`name` e `suffix` juntos devem ter no máximo {n} caracteres
+@msg	`name` must not be empty	`name` não pode ficar vazio
+@msg	`name` required	`name` é obrigatório
+@msg	`new_name` required	`new_name` é obrigatório
+@msg	`new_tracks: false` needs `track` or a selected audio track	`new_tracks: false` precisa de `track` ou de uma pista de áudio selecionada
+@msg	`number`, `zeros` and `suffix` need a `name`	`number`, `zeros` e `suffix` precisam de um `name`
+@msg	`pan` (number) required	`pan` (número) é obrigatório
+@msg	`param` required	`param` é obrigatório
+@msg	`params` must be an object	`params` deve ser um objeto
+@msg	`params` must be an object of numbers	`params` deve ser um objeto de números
+@msg	`path` or `paths` required	`path` ou `paths` é obrigatório
+@msg	`path` required	`path` é obrigatório
+@msg	`playlist` index required	o índice de `playlist` é obrigatório
+@msg	`plugin` required	`plugin` é obrigatório
+@msg	`process` required	`process` é obrigatório
+@msg	`rows` must be an array	`rows` deve ser uma lista
+@msg	`rows` must contain 1–128 rows	`rows` deve conter de 1 a 128 linhas
+@msg	`slot` must be 0..{n} or a..j	`slot` deve ser de 0 a {n} ou de a a j
+@msg	`slot` must be 0..{n} or a..{m}	`slot` deve ser de 0 a {n} ou de a a {m}
+@msg	`slot` must be a number or a letter	`slot` deve ser um número ou uma letra
+@msg	`slot` required	`slot` é obrigatório
+@msg	`source` id required	o id de `source` é obrigatório
+@msg	`state` is not valid base64 (or is too large)	`state` não é base64 válido (ou é grande demais)
+@msg	`state` must be a base64 string or null	`state` deve ser texto base64 ou nulo
+@msg	`timecode` required (HH:MM:SS:FF)	`timecode` é obrigatório (HH:MM:SS:FF)
+@msg	`to` required	`to` é obrigatório
+@msg	`to` slot	slot `to`
+@msg	`track` is not a MIDI or instrument track	`track` não é uma pista MIDI ou de instrumento
+@msg	`track` required	`track` é obrigatório
+@msg	`tracks` must be an array of track ids or names	`tracks` deve ser uma lista de ids ou nomes de pistas
+@msg	`value` must be a number	`value` deve ser um número
+@msg	`value` required	`value` é obrigatório
+@msg	`vca` must be a VCA Master track	`vca` deve ser uma pista VCA Master
+@msg	`view` required	`view` é obrigatório
+@msg	`{c}` is not available: {why}	`{c}` não está disponível: {why}
+@msg	`{k}` must be a number	`{k}` deve ser um número
+@msg	`{k}` must be a whole number from 0 to {max}	`{k}` deve ser um número inteiro de 0 a {max}
+@msg	`{k}` must be an array of ids	`{k}` deve ser uma lista de ids
+@msg	`{k}` must be text	`{k}` deve ser texto
+@msg	`{k}` required	`{k}` é obrigatório
+@msg	`{name}` has more than a day of clips to scan	`{name}` tem mais de um dia de clipes para analisar
+@msg	`{name}` has no parameter `{param}`	`{name}` não tem o parâmetro `{param}`
+@msg	`{name}` has no parameter(s): {list}	`{name}` não tem o(s) parâmetro(s): {list}
+@msg	`{name}` is a hosted plugin; AudioSuite runs built-in plugins only (engine.plugins)	`{name}` é um plugin hospedado; o AudioSuite só executa plugins internos (engine.plugins)
+@msg	`{name}` is not a built-in instrument	`{name}` não é um instrumento interno
+@msg	`{name}` is not a Video track	`{name}` não é uma pista de vídeo
+@msg	`{name}` is used by {n} clip{plural} on the timeline; pass `with_clips: true` to remove them too	`{name}` é usado por {n} clipe{plural} na linha do tempo; passe `with_clips: true` para removê-los também
+@msg	`{path}` has no track named `{n}`	`{path}` não tem uma pista chamada `{n}`
+@msg	`{plugin}` has no parameter `{k}`	`{plugin}` não tem o parâmetro `{k}`
+@msg	`{plugin}` is not an instrument	`{plugin}` não é um instrumento
+	A bounce is already running	Já há um bounce em execução
+	A browser with WebGPU or WebGL2 is required.	É necessário um navegador com WebGPU ou WebGL2.
+@msg	a bus named `{name}` exists	já existe um bus chamado `{name}`
+	a clip on the timeline, which is removed too.	um clipe na linha do tempo, que também será removido.
+@msg	a group named `{name}` already exists	já existe um grupo chamado `{name}`
+@msg	a group needs at least one track	um grupo precisa de pelo menos uma pista
+@msg	a single creation is limited to 128 tracks	uma única criação é limitada a 128 pistas
+@msg	a track named `{name}` already exists	já existe uma pista chamada `{name}`
+	Ableton Link	Ableton Link
+	About SoundCraft	Sobre o SoundCraft
+	Activate HEAT	Ativar HEAT
+	Active audio end time is unknown (invalid session sample rate)	O fim do áudio ativo é desconhecido (taxa de amostragem da sessão inválida)
+	Active audio ends at {seconds:.2} seconds	O áudio ativo termina em {seconds:.2} segundos
+	Active plugin instances: {plugins}	Instâncias de plugins ativas: {plugins}
+	Add a row below	Adicionar uma linha abaixo
+	Add Automation Breakpoint	Adicionar ponto de automação
+	Add Key Change...	Adicionar mudança de tonalidade...
+	Add MIDI Note	Adicionar nota MIDI
+	Add New Playlists	Adicionar novas playlists
+	Add Note	Adicionar nota
+	Additional Empty Bars in the Score Editor	Compassos vazios adicionais no editor de partitura
+	Adds ±1 LSB triangular dither when writing 16- or 24-bit files. Leave it off when the master chain already dithers.	Adiciona dither triangular de ±1 LSB ao gravar arquivos de 16 ou 24 bits. Deixe desativado se a cadeia master já aplicar dither.
+	Adjusting Pinned Area Resizes Tracks	Ajustar a área fixada redimensiona as pistas
+	Advanced Meter Type Settings	Configurações avançadas do tipo de medidor
+	Advanced Video Logging	Registro avançado de vídeo
+	AFL (After Fader Listen)	AFL (escuta pós-fader)
+	After Every Pass	Após cada passagem
+	After Playback	Após a reprodução
+	After Write Pass, Switch To	Após a passagem de gravação, mudar para
+	AI Agents	Agentes de IA
+	All	Tudo
+	All audio clips checked	Todos os clipes de áudio verificados
+	All audio clips have loaded media within source bounds.	Todos os clipes de áudio têm mídia carregada dentro dos limites da origem.
+	All Automation	Toda a automação
+	All devices	Todos os dispositivos
+	All Files	Todos os arquivos
+@msg	all insert slots are in use	todos os slots de inserção estão em uso
+	All Marker Rulers	Todas as réguas de marcadores
+	All MIDI	Todo MIDI
+	All MIDI Notes Off	Desligar todas as notas MIDI
+@msg	all send slots are in use	todos os slots de envio estão em uso
+	All — Summed	Todos — somados
+	Allow External Track-Arm Commands in Local Mode	Permitir comandos externos de armar pista no modo local
+	Allow External Transport Commands in Local Mode	Permitir comandos externos de transporte no modo local
+	Allow Latch Prime in Stop	Permitir preparar o Latch com a reprodução parada
+	Allow Sends to Persist During Low-Latency Monitoring	Manter os envios durante o monitoramento de baixa latência
+	Always Fill Channel Strips when Banking	Sempre preencher os canais ao trocar de banco
+	Always On	Sempre ativado
+	Always Show Assignable Knob Highlight	Sempre mostrar o destaque do botão atribuível
+	Always Use 32-bit	Sempre usar 32 bits
+	Amp Attack	Ataque do amplificador
+	Amp Decay	Decaimento do amplificador
+	Amp Release	Liberação do amplificador
+	Amp Sustain	Sustentação do amplificador
+	An open-source digital audio workstation from the ArtCraft team.	Uma estação de trabalho de áudio digital de código aberto da equipe ArtCraft.
+@msg	an output named `{name}` exists	já existe uma saída chamada `{name}`
+@msg	analyse at most 20 minutes at a time	analise no máximo 20 minutos por vez
+	Analyses the edit selection on the selected tracks.	Analisa a seleção de edição nas faixas selecionadas.
+	Analyze	Analisar
+	Anonymous Usage Data	Dados de uso anônimos
+	Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).	Aplica-se à seleção de edição (constante: no ponto de inserção; escala: fator = fim / início; alongamento: fator = início / fim).
+	Applies to the selected MIDI clips (or those under the selection).	Aplica-se aos clipes MIDI selecionados (ou aos que estão sob a seleção).
+	Apply to selected tracks (Shift: selected clips)	Aplicar às faixas selecionadas (Shift: clipes selecionados)
+	ARA	ARA
+	ARA Note Overlay	Sobreposição de notas ARA
+	ARA Plugins	Plugins ARA
+	Arrange Panel	Organizar painel
+	Assign Send	Atribuir envio
+	Assign to VCA	Atribuir ao VCA
+	Asymmetry	Assimetria
+	At Bottom	Na parte inferior
+	At Insertion or Selection	Na inserção ou seleção
+	At Selection	Na seleção
+	At Timecode Lock	Ao travar no timecode
+	At Transients	Nos transientes
+	Attack	Ataque
+	audio	áudio
+	Audio as MIDI	Áudio como MIDI
+	Audio Device	Dispositivo de áudio
+	Audio During Fast Forward and Rewind	Áudio durante avanço e retrocesso rápidos
+	Audio Engine Errors Stop All Linked Systems	Erros do motor de áudio param todos os sistemas vinculados
+	Audio files	Arquivos de áudio
+@msg	audio files go on audio tracks	arquivos de áudio vão em pistas de áudio
+@msg	audio has no channels for clip `{name}`	o áudio não tem canais para o clipe `{name}`
+	Audio input: {what} {then}	Entrada de áudio: {what} {then}
+	audio on	áudio ativado
+	Audio output: {cause} {then}	Saída de áudio: {cause} {then}
+@msg	audio path escapes the group folder: {path}	o caminho do áudio sai da pasta do grupo: {path}
+	Audio system	Sistema de áudio
+	Audio Track	Faixa de áudio
+	Audio Track Record Lock	Bloqueio de gravação das pistas de áudio
+@msg	audio unavailable for clip `{name}`	áudio indisponível para o clipe `{name}`
+	Audio Units	Unidades de áudio
+	Audio...	Áudio...
+	Audio: {}	Áudio: {}
+	AudioSuite	AudioSuite
+	AudioSuite Process	Processar no AudioSuite
+	AudioSuite · {title}	AudioSuite · {title}
+	Auto Accept Adjust Bounds	Aceitar automaticamente o ajuste de limites
+	Auto Backup	Backup automático
+	Auto Insert Default Plugins from Control Surfaces	Inserir automaticamente plugins padrão a partir de superfícies de controle
+	Auto Pan	Pan automático
+	Auto Rename...	Renomear automaticamente...
+	Auto Rename…	Renomear automaticamente…
+	auto {}	Automação: {}
+	Auto-Adjust Pinned Area for Tracks	Ajustar automaticamente a área fixada das pistas
+	Auto-Name Memory Locations when Playing	Nomear locais de memória automaticamente durante a reprodução
+	Auto-Name Separated Clips	Nomear automaticamente os clipes separados
+	Auto-Spot Clips	Posicionar clipes automaticamente
+	Auto-Switch Input Language	Alternar automaticamente o idioma de entrada
+	Auto-Update Active Configuration	Atualizar configuração ativa automaticamente
+	Auto-update configuration	Atualizar configuração automaticamente
+	Automatic Analysis on Tick-Based Tracks	Análise automática em pistas baseadas em ticks
+	Automatically Copy Files on Import	Copiar arquivos automaticamente ao importar
+	Automatically Create Click Track in New Sessions	Criar automaticamente a pista de clique em novas sessões
+	Automatically Create Fades	Criar fades automaticamente
+	Automatically Download New Shared Tracks	Baixar automaticamente novas pistas compartilhadas
+	Automation	Automação
+@msg	automation filesystem access is not granted: read authority is absent: {path}	o acesso do sistema de arquivos à automação não foi concedido: falta autorização de leitura: {path}
+	automation filesystem access is not granted: read authority is absent: {shown_path}	acesso ao sistema de arquivos de automação não concedido: autoridade de leitura ausente: {shown_path}
+@msg	automation filesystem access is not granted: write authority is absent: {path}	o acesso do sistema de arquivos à automação não foi concedido: falta autorização de escrita: {path}
+	automation filesystem access is not granted: write authority is absent: {shown_path}	acesso ao sistema de arquivos de automação não concedido: autoridade de escrita ausente: {shown_path}
+	Automation Follows Edit	Automação acompanha a edição
+	Automation Glide Time	Tempo de deslizamento da automação
+	Automation Match Time	Tempo de igualação da automação
+	Automation Mode	Modo de automação
+	Automation mode	Modo de automação
+	Automation mode for {}	Modo de automação da faixa {}
+@msg	automation path rejected: a link that leads nowhere: {path}	caminho de automação rejeitado: um link que não leva a lugar nenhum: {path}
+	automation path rejected: a link that leads nowhere: {}	caminho de automação rejeitado: link que não leva a lugar algum: {}
+@msg	automation path rejected: cannot resolve {path}: {why}	caminho de automação rejeitado: não foi possível resolver {path}: {why}
+	automation path rejected: cannot resolve {}: {e}	caminho de automação rejeitado: não foi possível resolver {}: {e}
+@msg	automation path rejected: outside the read root {root}: {path}	caminho de automação rejeitado: fora da raiz de leitura {root}: {path}
+	automation path rejected: outside the read root {root}: {shown_path}	caminho de automação rejeitado: fora do diretório de leitura {root}: {shown_path}
+@msg	automation path rejected: outside the read roots {root}: {path}	caminho de automação rejeitado: fora das raízes de leitura {root}: {path}
+	automation path rejected: outside the read roots {}: {shown_path}	caminho de automação rejeitado: fora dos diretórios de leitura {}: {shown_path}
+@msg	automation path rejected: outside the write root {root}: {path}	caminho de automação rejeitado: fora da raiz de escrita {root}: {path}
+	automation path rejected: outside the write root {root}: {shown_path}	caminho de automação rejeitado: fora do diretório de escrita {root}: {shown_path}
+@msg	automation path rejected: outside the write roots {root}: {path}	caminho de automação rejeitado: fora das raízes de escrita {root}: {path}
+	automation path rejected: outside the write roots {}: {shown_path}	caminho de automação rejeitado: fora dos diretórios de escrita {}: {shown_path}
+@msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	caminho de automação rejeitado: navegação para o diretório pai abaixo de uma pasta que não existe: {path}
+	automation path rejected: parent traversal below a folder that doesn't exist: {}	caminho de automação rejeitado: travessia acima de uma pasta que não existe: {}
+	automation path rejected: path is empty	caminho de automação rejeitado: o caminho está vazio
+@msg	automation path rejected: reserved device names are not allowed: {path}	caminho de automação rejeitado: nomes de dispositivo reservados não são permitidos: {path}
+	automation path rejected: reserved device names are not allowed: {}	caminho de automação rejeitado: nomes de dispositivo reservados não são permitidos: {}
+	Autosave failed: {e}	Falha ao salvar automaticamente: {e}
+	aux	aux
+	Aux Input	Entrada auxiliar
+	Back/Forward Amount	Quantidade de voltar/avançar
+	Back/Forward Time Scale	Escala de tempo de voltar/avançar
+	Backup Every	Fazer backup a cada
+@msg	bad feet	pés inválidos
+@msg	bad frames	quadros inválidos
+@msg	bad parameters for `{c}`: {why}	parâmetros inválidos para `{c}`: {why}
+	bar(s)	compasso(s)
+	Bars per system	Compassos por sistema
+	Bars|Beats	Compassos|Tempos
+	Basics	Básico
+	Beat Analysis	Análise de batidas
+	Beat Detective	Detecção de batidas
+	BED	CAMADA BASE
+	BF-76	BF-76
+	Big Counter	Contador grande
+	Binary assets added	Recursos binários adicionados
+	Binary assets removed	Recursos binários removidos
+	Bit Depth	Profundidade de bits
+	Bit depth	Profundidade de bits
+@msg	bit_depth must be 16, 24 or 32f	bit_depth deve ser 16, 24 ou 32f
+	blocks	Blocos
+	Bounce	Bounce
+	Bounce cancelled	Bounce cancelado
+	Bounce Mix	Renderizar mixagem
+	Bounce Mix...	Renderizar mixagem...
+	Bounce Mix…	Renderizar mixagem…
+	Bounce Stems...	Renderizar stems...
+	Bounce...	Renderizar...
+	Bounced {} (peak {:.1} dBFS, {:.1} LUFS)	Bounce concluído: {} (pico {:.1} dBFS, {:.1} LUFS)
+	Bounces the edit selection, or the whole session when nothing is selected.	Renderiza a seleção de edição ou a sessão inteira quando nada está selecionado.
+	Bouncing {name}	Renderizando {name}
+	Bouncing {} ({:.0}%)	Renderizando {} ({:.0}%)
+	bpm	BPM
+	Bring to Front	Trazer para frente
+	Browse… isn't available on this page yet: type the folder's path.	Procurar… ainda não está disponível nesta página: digite o caminho da pasta.
+	Buffer size	Tamanho do buffer
+	Built-in	Integrados
+@msg	bundle: {why}	pacote: {why}
+	Bus	Bus
+	Bus name: {name}	Nome do bus: {name}
+	Busses	Buses
+	Bypass	Ignorar
+	Bypass Insert	Desativar insert
+	Bypass Inserts	Ignorar inserts
+	BYPASSED	IGNORADO
+	C major	Dó maior
+	C3	C3
+	C4	C4
+	Calibration Mode	Modo de calibração
+	Calibration Reference Level	Nível de referência de calibração
+	Can't Redo	Não é possível refazer
+	Can't Undo	Não é possível desfazer
+	Cancel Zoom Toggle	Cancelar alternância de zoom
+@msg	cannot create `{id}`	não foi possível criar `{id}`
+	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	Não foi possível gravar: nenhum dispositivo de entrada MIDI está conectado (Configuração > Mecanismo de reprodução mostra a lista)
+	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	Não foi possível gravar: o mecanismo de áudio ainda não concluiu a passagem de gravação anterior (o dispositivo de áudio está funcionando?)
+	Cannot record: {err}	Não foi possível gravar: {err}
+@msg	cannot write `{name}` files (supported: {list})	não é possível gravar arquivos `{name}` (suportados: {list})
+	Capture...	Capturar...
+	Cascade	Em cascata
+	Category & Manufacturer	Categoria e fabricante
+	Ceiling	Teto
+	Center Playhead	Centralizar cursor de reprodução
+	Change Documentation and Settings Location	Alterar o local da documentação e das configurações
+	Change Duration...	Alterar duração...
+	Change Edit to Match Timeline	Alterar edição para corresponder à linha do tempo
+	change meter	alterar compasso
+	Change Meter...	Alterar compasso...
+	Change Project Media Cache Location	Alterar o local do cache de mídia do projeto
+	Change Sound Libraries Location	Alterar o local das bibliotecas de sons
+	Change Timeline to Match Edit	Alterar linha do tempo para corresponder à edição
+	Change Track Width	Alterar largura da faixa
+	change velocity	alterar velocidade
+	Change Velocity...	Alterar velocidade...
+	Channel format	Formato de canal
+	Channel Name	Nome do canal
+	Channel Strip	Canal de mixagem
+	Check for Updates…	Verificar atualizações…
+	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	Verifique o dispositivo de áudio e use Reconectar dispositivo de áudio em Configurar › Mecanismo de reprodução.
+	Check the disk, then record again.	Verifique o disco e grave novamente.
+	Checks loaded media only, not files on disk, signal levels, plugins or routing.	Verifica apenas a mídia carregada, não os arquivos no disco, níveis de sinal, plugins ou roteamento.
+	Chord Symbols	Símbolos de acordes
+	Chords	Acordes
+	Chorus	Chorus
+	CLAP	CLAP
+	Clear All Clip Indicators	Limpar todos os indicadores de clipe
+	Clear All Mutes	Limpar todos os mutes
+	Clear All Solos	Limpar todos os solos
+	Clear Automation	Limpar automação
+	Clear Clips	Limpar clipes
+	Clear Recent	Limpar recentes
+	Clear Room Tone	Limpar som ambiente
+	Clear Sampler Sample	Limpar amostra do sampler
+	Clear Special	Limpar especial
+	Clear Trim Automation	Limpar automação de trim
+	Clear…	Limpar…
+	Click	Clique
+	Click a take (or the selection) to promote it to the main playlist	Clique em uma tomada (ou na seleção) para promovê-la à playlist principal
+	Click keys to step-enter notes into the selected MIDI clip at the insertion point.	Clique nas teclas para inserir notas passo a passo no clipe MIDI selecionado, no ponto de inserção.
+	Click to add a MIDI clip to {name} at the insertion point.	Clique para adicionar um clipe MIDI a {name} no ponto de inserção.
+	Click/Countoff...	Metrônomo/contagem inicial...
+	Click: open instrument · right-click: change	Clique: abrir instrumento · botão direito: alterar
+	Clip	Clipe
+	clip	clipe
+	Clip Auto Fade In/Out Length	Duração do fade automático de entrada/saída do clipe
+	Clip Color	Cor do clipe
+	Clip Effects	Efeitos do clipe
+	Clip effects gain (dB)	Ganho dos efeitos do clipe (dB)
+	Clip Effects Status	Status dos efeitos do clipe
+	Clip end pad ms	Margem no fim do clipe (ms)
+@msg	clip fades cannot also specify tracks or an edit range	os fades de clipe não podem especificar também pistas ou um intervalo de edição
+	Clip Gain	Ganho do clipe
+	Clip Gain Info	Informações do ganho do clipe
+	Clip Gain Line	Linha de ganho do clipe
+	Clip Gain Nudge Value	Valor de ajuste fino do ganho do clipe
+@msg	clip group file has too many clips	o arquivo de grupo de clipes tem clipes demais
+	Clip Groups...	Grupos de clipes...
+@msg	clip has no length	o clipe não tem comprimento
+	Clip Indication	Indicação de clipe
+	Clip List	Lista de clipes
+	Clip List Selection Follows Edit Selection	A seleção da lista de clipes acompanha a seleção de edição
+	Clip Looping	Loop de clipe
+@msg	clip must be an id	clip deve ser um id
+@msg	clip not found	clipe não encontrado
+	Clip start pad ms	Margem no início do clipe (ms)
+	clip_gain	Ganho do clipe
+	CLIPS	CLIPES
+	Clips	Clipes
+	Clips/Markers	Clipes/marcadores
+@msg	Clips/Markers is available only for Grid	Clipes/Marcadores só está disponível para Grade
+	Close All Workspaces	Fechar todas as áreas de trabalho
+	Close folder	Fechar pasta
+	Close Plugin Editor	Fechar editor do plugin
+	Close Session	Fechar sessão
+	Close Window	Fechar janela
+	Close “{name}” without saving?	Fechar “{name}” sem salvar?
+	Closed Hat Decay	Decaimento do chimbal fechado
+	Cloud Storage Services	Serviços de armazenamento em nuvem
+	Coalesce Clip Gain to Volume Automation	Converter ganho do clipe em automação de volume
+	Coalesce Pan Guide Automation	Consolidar automação-guia de panorama
+	Coalesce Trim Automation	Consolidar automação de trim
+	Coalesce VCA Controller Automation	Consolidar automação do controlador VCA
+	Coalesce Volume Automation to Clip Gain	Converter automação de volume em ganho do clipe
+	Coalesce when Removing Members from a VCA Group	Mesclar ao remover membros de um grupo VCA
+	Collaboration	Colaboração
+	Collapsed folder. Clips play at these times. {times}	Pasta recolhida. Os clipes são reproduzidos nestes intervalos. {times}
+	Collapsed folder. No clips in view.	Pasta recolhida. Nenhum clipe à vista.
+	Collapsed folder. No clips on the active playlists.	Pasta recolhida. Não há clipes nas listas de reprodução ativas.
+	Color Break High	Quebra de cor alta
+	Color Break Low	Quebra de cor baixa
+	Color Palette	Paleta de cores
+	Columns beside the track headers: inserts, sends, I/O…	Colunas ao lado dos cabeçalhos das faixas: inserts, envios, E/S…
+	Commands Keyboard Focus (single-key editing)	Foco do teclado nos comandos (edição com uma tecla)
+	COMMENTS	COMENTÁRIOS
+	comments	comentários
+	Comments for {}	Comentários de {}
+	Commit	Confirmar
+	Commit...	Consolidar...
+	Comp	Comp
+	Comp Attack	Ataque do comp
+	Comp Makeup	Ganho do comp
+	Comp Ratio	Razão do comp
+	Comp Release	Liberação do comp
+	Comp Thresh	Limiar do comp
+	Compensate Hardware Inputs	Compensar entradas de hardware
+	Compensate Side Chains	Compensar side chains
+	Composer	Compositor
+	Composite Playlist	Playlist composta
+	Compressor/Limiter	Compressor/Limitador
+	Compressor/Limiter Only	Somente compressor/limitador
+	Configuration {n}	Configuração {n}
+	Configurations	Configurações
+	Conform to Tempo	Ajustar ao andamento
+	Console-Style Input Monitoring Indicators	Indicadores de monitoramento de entrada no estilo console
+	Consolidate	Consolidar
+	constant	constante
+	Constant...	Constante...
+	Continuous	Contínuo
+	Contributors	Colaboradores
+	Controlled Device Type	Tipo de dispositivo controlado
+	Controllers	Controladores
+	Convert Aux to Routing Folder	Converter auxiliar em pasta de roteamento
+	Convert Clip Gain to Volume Automation	Converter ganho do clipe em automação de volume
+	Convert Copied Files to Session Format	Converter arquivos copiados para o formato da sessão
+	Convert Imported WAV Files to Broadcast Wave	Converter arquivos WAV importados para Broadcast Wave
+	Convert Volume Automation to Clip Gain	Converter automação de volume em ganho do clipe
+	Copy Selection to...	Copiar seleção para...
+	Copy Special	Copiar especial
+	Copy to Send...	Copiar para envio...
+	Copy/Move Indicators	Indicadores de cópia/movimentação
+	Could not open {path}: {e}	Não foi possível abrir {path}: {e}
+	Could not save the preset	Não foi possível salvar o preset
+	Couldn't recover “{name}”: {e}	Não foi possível recuperar “{name}”: {e}
+	Count Off	Contagem inicial
+	Counters	Contadores
+	Create Click Track	Criar faixa de metrônomo
+	Create Group	Criar grupo
+	Create New Playlists when Loop Recording	Criar novas playlists na gravação em loop
+	Create up to 128 tracks at a time.	Crie até 128 faixas por vez.
+	Create...	Criar...
+	Current Feet+Frames Position...	Posição atual em pés e quadros...
+	Current Session 5.x to 7.x/9.x	Sessão atual 5.x para 7.x/9.x
+	Current Session 7.x/9.x to 5.x	Sessão atual 7.x/9.x para 5.x
+	Current Session Fold Down	Downmix da sessão atual
+	Current Session Includes LFE in Fold Down	A sessão atual inclui o LFE no downmix
+	Current Session Surround to Stereo	Surround para estéreo da sessão atual
+	Current Timecode Position...	Posição atual do timecode...
+@msg	curvature must be a finite number from -1 to 1	a curvatura deve ser um número finito de -1 a 1
+@msg	curvature requires a clip and side	a curvatura exige um clipe e um lado
+	custom	personalizada
+	Custom Fast Forward/Rewind Speed	Velocidade personalizada de avanço/retrocesso rápido
+	Custom Shuttle Lock Speed	Velocidade personalizada de travamento do shuttle
+	cut	recortar
+	Cut Special	Recortar especial
+	Cut Time...	Recortar tempo...
+	Cutoff	Frequência de corte
+	Cymbal Decay	Decaimento do prato
+	D-Verb	D-Verb
+	Dashboard...	Painel...
+	Data Collection and Personalization	Coleta de dados e personalização
+	day	dia
+	DC Offset Removal	Remoção de deslocamento DC
+	DC Rmv	Rem. CC
+	De-Esser	De-Esser
+	Decay	Decaimento
+	Decrease Track Height	Diminuir altura da faixa
+	DeEss	DeEss
+	Default ({default})	Padrão ({default})
+	Default Automatic Naming to English	Nomeação automática padrão em inglês
+	default buffer	buffer padrão
+	Default Clip Color Coding	Codificação de cores padrão dos clipes
+	Default Crossfade	Crossfade padrão
+	Default Dynamics	Dinâmica padrão
+	Default Dynamics Insert Slot	Slot de inserção da dinâmica padrão
+	Default EQ	EQ padrão
+	Default EQ Insert Slot	Slot de inserção do EQ padrão
+	Default Fade In	Fade de entrada padrão
+	Default Fade Out	Fade de saída padrão
+	Default Handle Length	Duração padrão da margem
+	Default Input Gain	Ganho de entrada padrão
+	Default Plugin	Plugin padrão
+	Default Settings	Configurações padrão
+	Default Sliced-Loop Fade	Fade padrão de loop fatiado
+	Default Track Color Coding	Codificação de cores padrão das pistas
+	Degree of Thinning	Grau de simplificação
+	Delay	Atraso
+	Delay (ticks)	Atraso (ticks)
+	Delay after Play Command	Atraso após o comando de reprodução
+	Delay before Locking to Longitudinal Timecode	Atraso antes de travar no timecode longitudinal
+	Delay before Locking to Serial Timecode	Atraso antes de travar no timecode serial
+	Delay Compensation	Compensação de atraso
+	Delay compensation	Compensação de atraso
+	Delay Compensation for External Devices	Compensação de atraso para dispositivos externos
+	Delete Group	Excluir grupo
+	Delete marker	Excluir marcador
+	Delete Memory Location	Excluir localização de memória
+	Delete note	Excluir nota
+	Delete Notes	Excluir notas
+	Delete Unused Playlists	Excluir playlists não usadas
+	Delete Unused...	Excluir não usados...
+@msg	designate a target playlist first (Track › Designate as Target Playlist)	designe primeiro uma playlist de destino (Pista › Designar como playlist de destino)
+	Designate as Target Playlist	Definir como playlist de destino
+	Desktop Drag-and-Drop Conforms to Session Tempo	Arrastar e soltar da área de trabalho ajusta ao andamento da sessão
+	DESTINATION	DESTINO
+	Destructive Punch File Length	Duração do arquivo de punch destrutivo
+	Destructive Record	Gravação destrutiva
+	DestructivePunch	Punch destrutivo
+	Detailed Tool Tips	Dicas de ferramenta detalhadas
+	Device default	Padrão do dispositivo
+	Device default ({} samples)	Padrão do dispositivo ({} amostras)
+	Digital VU	VU digital
+	Direct Gain	Ganho direto
+	Direct Solo	Solo direto
+	Direct to Rear Surrounds	Direto para os surrounds traseiros
+	Disable	Desativar
+	Disable DSP Mode when Disabling Record and Input	Desativar o modo DSP ao desativar gravação e entrada
+	Disable Input Monitoring when Disarming a Stopped Track	Desativar o monitoramento de entrada ao desarmar uma pista parada
+	Disabled While Looping	Desativado durante o loop
+	Disk Allocation...	Alocação de disco...
+	Disk Usage	Uso do disco
+	Display Events as Modified by Real-Time Properties	Exibir eventos conforme modificados pelas propriedades em tempo real
+	Display on All Channels	Exibir em todos os canais
+	Display Waveforms in Low Resolution While Loading	Exibir formas de onda em baixa resolução durante o carregamento
+	Dither	Dither
+	Dither (TPDF)	Dither (TPDF)
+	Divergence (0 = point source)	Divergência (0 = fonte pontual)
+	Do Not Convert Sample Rate on Import	Não converter a taxa de amostragem ao importar
+	Docked MIDI Editor	Editor MIDI acoplado
+	Don't Save	Não salvar
+	Double Edit	Edição dupla
+	Double-Click Selects Automation Breakpoints	Clique duplo seleciona pontos de automação
+	Double-click to import audio/MIDI at the insertion point or open a session.	Clique duas vezes para importar áudio/MIDI no ponto de inserção ou abrir uma sessão.
+	Double-Clicking a MIDI Clip Opens	Clicar duas vezes em um clipe MIDI abre
+	Double-Clicking an Audio Clip Opens	Clicar duas vezes em um clipe de áudio abre
+	Download failed: {}	Falha no download: {}
+	Downmix to Surrounds	Downmix para os surrounds
+	Drag to change the tempo (Shift: fine steps), or click to type it	Arraste para alterar o andamento (Shift: ajustes finos) ou clique para digitá-lo
+	Drive	Drive
+	Drop an audio file here	Solte um arquivo de áudio aqui
+	Drop an audio file on this window	Solte um arquivo de áudio nesta janela
+	Dropped Video Frame Indicator	Indicador de quadros de vídeo perdidos
+	Drum Synth	Sintetizador de bateria
+	Drums	Bateria
+	DSP Management	Gerenciamento de DSP
+	Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.	Licença dupla MIT ou Apache-2.0. Feito com Rust e egui.
+	Duplicate and Extend Edit	Duplicar e estender edição
+	Duplicate Dolby Atmos Plugin Automation to Pan Automation	Duplicar automação do plugin Dolby Atmos para automação de panorama
+	Duplicate of Main Playlist	Duplicata da playlist principal
+	Duplicate Pan Automation to Dolby Atmos Plugin Automation	Duplicar automação de panorama para automação do plugin Dolby Atmos
+	Duplicate Playlist	Duplicar playlist
+	Duplicate...	Duplicar...
+	Duration %	Duração %
+	Dyn3 Compressor/Limiter	Dyn3 Compressor/Limiter
+	Dyn3 De-Esser	Dyn3 De-Esser
+	Dyn3 Expander/Gate	Dyn3 Expander/Gate
+	Dynamic Transport	Transporte dinâmico
+	Dynamic Transport Follows Selection During Playback	O transporte dinâmico acompanha a seleção durante a reprodução
+@msg	each note needs `start` or `start_ticks`	cada nota precisa de `start` ou `start_ticks`
+@msg	each row must be an object without nested rows	cada linha deve ser um objeto sem linhas aninhadas
+	Edit	Edição
+	Edit group	Editar grupo
+	Edit Insertion Follows Scrub and Shuttle	A inserção de edição acompanha scrub e shuttle
+	Edit Lock/Unlock	Bloquear/desbloquear edição
+	Edit Memory Location	Editar localização de memória
+	Edit Mode	Modo de edição
+	Edit Note	Editar nota
+	Edit Parameters…	Editar parâmetros…
+	Edit Selection Follows Clip List Selection	A seleção de edição acompanha a seleção da lista de clipes
+	Edit Tool	Ferramenta de edição
+	Edit Window Default Length	Duração padrão da janela de edição
+	Edit Window Follows Banking	A janela de edição acompanha a troca de banco
+	Edit Window Follows Selection	A janela de edição acompanha a seleção
+	Edit Window Scrolling	Rolagem da janela de edição
+	Edit Window Views	Visualizações da janela de edição
+	Edit/Tool Mode Keyboard Lock	Bloqueio do teclado no modo edição/ferramenta
+	Elastic Audio	Áudio elástico
+	Elastic Properties	Propriedades elásticas
+	Elevation (height speakers)	Elevação (alto-falantes de altura)
+	Eleven Lite	Eleven Lite
+@msg	empty send slot	slot de envio vazio
+@msg	empty slot	slot vazio
+	Enable Analog Console Processing in New Sessions	Ativar o processamento de console analógico em novas sessões
+	Enable Automation in Record	Ativar a automação na gravação
+	Enable DSP Mode for Record-Armed or Input-Monitored Tracks	Ativar o modo DSP para pistas armadas ou com entrada monitorada
+	Enable Elastic Audio on New Tracks	Ativar o Elastic Audio em novas pistas
+	Enable GPU Processing	Ativar o processamento por GPU
+	Enable Session File Auto Backup	Ativar o backup automático do arquivo da sessão
+	Enable Track Notes Dialog	Ativar o diálogo de notas da pista
+	Enabled parameters	Parâmetros habilitados
+	End	Fim
+	end bpm 	andamento final 
+	End tempo (BPM)	Andamento final (BPM)
+	End to Fill Selection	Do fim até preencher a seleção
+	End to Insertion	Do fim até o ponto de inserção
+	English	Inglês
+	EQ	Equalização
+	EQ 1-Band	EQ de 1 banda
+	EQ 7-Band	EQ de 7 bandas
+	EQ and Dynamics Cycling Starts at Insert	A alternância de EQ e dinâmica começa na inserção
+	EQ Curve	Curva de equalização
+	EQ1	EQ1
+	EQ3 1-Band	EQ3 de 1 banda
+	EQ3 7-Band	EQ3 de 7 bandas
+	EQ7	EQ7
+	Equal Power	Potência igual
+	Event	Evento
+	Expanded	Expandido
+	Expanded folder. Clips are shown on their tracks.	Pasta expandida. Os clipes são exibidos em suas faixas.
+	Expanded Sends	Envios expandidos
+	Expander/Gate	Expansor/Gate
+	Expander/Gate Only	Somente expansor/gate
+	Exponential	Exponencial
+	Export Clip Groups...	Exportar grupos de clipes...
+	Export Clips as Files...	Exportar clipes como arquivos...
+	Export — MIDI	Exportar — MIDI
+	Export — MusicXML	Exportar — MusicXML
+	Export — Selected Tracks as New Session	Exportar — Pistas selecionadas como nova sessão
+	Exported {} clip(s) to {}	Exportados {} clipe(s) para {}
+	Extend	Estender
+	Extend Edit Down	Estender edição para baixo
+	Extend Edit Down to Members	Estender edição para baixo até os membros
+	Extend Edit Selection To Marker Lane Above	Estender seleção de edição até a faixa de marcadores acima
+	Extend Edit Selection To Marker Lane Below	Estender seleção de edição até a faixa de marcadores abaixo
+	Extend Edit Up	Estender edição para cima
+	Extend Edit Up to Members	Estender edição para cima até os membros
+	External Timecode Offset...	Deslocamento externo de timecode...
+	Extract Chords from Selection	Extrair acordes da seleção
+	Extract MIDI to New Track	Extrair MIDI para uma nova faixa
+	extreme	máxima
+@msg	factor must be a positive number	o fator deve ser um número positivo
+	Factory Default	Padrão de fábrica
+	Fade to End	Fade até o fim
+	Fade to Start	Fade até o início
+	Fades	Fades
+	Fades Dialog Preview Post-Roll	Post-roll da prévia do diálogo de fades
+	Fades Dialog Preview Pre-Roll	Pre-roll da prévia do diálogo de fades
+	Fast Forward	Avançar rapidamente
+	Feedback	Realimentação
+@msg	feet must be 0.. and frames 0..15	os pés devem ser 0 ou mais e os quadros de 0 a 15
+	Feet+Frames	Pés e quadros
+	file	arquivo
+	File path	Caminho do arquivo
+	File — Print Score	Arquivo — Imprimir partitura
+	File — Save As Template	Arquivo — Salvar como modelo
+	Fill Gaps with Room Tone	Preencher lacunas com som ambiente
+	Fill Window With Session	Preencher janela com a sessão
+	Fill window with session (Alt+A)	Preencher a janela com a sessão (Alt+A)
+	Fills the selection on the selected tracks with a new clip.	Preenche a seleção nas faixas selecionadas com um novo clipe.
+	Filter Attack	Ataque do filtro
+	Filter Decay	Decaimento do filtro
+	Filter Env	Envelope do filtro
+	Filter Release	Liberação do filtro
+	Filter Sustain	Sustentação do filtro
+	Find Talent	Localizar talento
+	Fine	Fino
+	Fine Tune	Afinação fina
+	Finish or cancel the bounce first	Termine ou cancele o bounce primeiro
+	First clip: {}	Primeiro clipe: {}
+	First Invite Shares All Tracks	O primeiro convite compartilha todas as pistas
+	Fit To	Ajustar para
+	Fit to Window	Ajustar à janela
+	fit to window	ajustar à janela
+	Flanger	Flanger
+	Flatten	Consolidar
+	flatten performance	consolidar execução
+	Flatten Performance...	Consolidar execução...
+	folder	pasta
+	Folder Lines	Linhas das pastas
+	Folder path	Caminho da pasta
+	Follow Main Time Scale	Acompanhar escala de tempo principal
+	Follow Session Settings	Seguir as configurações da sessão
+	Format Time	Formatar tempo
+	Freeze	Congelar
+	Freq	Freq
+	FreqShft	FreqShft
+	Frequency Shifter	Deslocador de frequência
+	From {start} to {end}.	De {start} a {end}.
+	front	frente
+	Function Tool Tips	Dicas de função das ferramentas
+	G major	Sol maior
+	Gain	Ganho
+	Gain Reduction Meter Type	Tipo de medidor de redução de ganho
+	Gate	Gate
+	Gate Range	Alcance do gate
+	Gate Release	Liberação do gate
+	Gate Thresh	Limiar do gate
+	General Color	Cor geral
+	Get Info...	Obter informações...
+@msg	give `factor` (0.05..20) or a new `length`	informe `factor` (0,05 a 20) ou um novo `length`
+@msg	give `start` and `end`	informe `start` e `end`
+@msg	give `start` and `length` or `end`	informe `start` e `length` ou `end`
+	Glide	Portamento
+	Glide Pan Only	Deslizar apenas o panorama
+	Glide to All Enabled	Deslizar para todos os habilitados
+	Glide to Current	Deslizar para o atual
+	Global MIDI Playback Offset	Deslocamento global da reprodução MIDI
+	Go to End	Ir para o fim
+	Go to End (End)	Ir para o fim (End)
+	Go to Next Marker	Ir para o próximo marcador
+	Go to Previous Marker	Ir para o marcador anterior
+	Grab bag	Diversos
+	Grabber	Capturador
+	GRID	GRADE
+	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	Modo Grade ({fkey}; novamente para Relativo); Shift+clique: Alinhar à grade nos outros modos
+@msg	Grid mode always snaps	o modo Grade sempre alinha
+	Grid Value	Valor da grade
+	Group	Grupo
+	Group for {}	Grupo da faixa {}
+	Group...	Agrupar...
+	GROUPS	GRUPOS
+	Half-Speed Playback	Reprodução em meia velocidade
+	Halve Edit	Reduzir edição pela metade
+	Handle Length	Duração da margem
+	Hardware...	Hardware...
+	Harmonic	Harmônico
+	Heal Separation	Reparar separação
+	HEAT	HEAT
+	HF Damping	Amortecimento de agudos
+	HF Freq	Freq agudos
+	HF Gain	Ganho agudos
+	HF Q	Q agudos
+	Hide All Floating Windows	Ocultar todas as janelas flutuantes
+	Hide automation	Ocultar automação
+	Hide Track	Ocultar faixa
+	High	Alta
+	High Freq	Freq agudos
+	High Gain	Ganho agudos
+	Highest	Mais alta
+	Highest Key	Tecla mais aguda
+	Highest Velocity	Velocidade mais alta
+	HMF Freq	Freq médio-agudos
+	HMF Gain	Ganho médio-agudos
+	HMF Q	Q médio-agudos
+	Hold	Sustentação
+	Horizontal Zoom	Zoom horizontal
+	hour	hora
+	HP Freq	Freq HP
+	HP Q	Q HP
+	HPF	HPF
+	HPF Freq	Freq HPF
+	HPF Slope	Inclinação do HPF
+	Hz	Hz
+	I/O	E/S
+	I/O Setup	Configuração de E/S
+	I/O...	E/S...
+	Identify beat bars	Compassos para identificar a batida
+	Identify Beat...	Identificar batida...
+	Identify Beat: selection is	Identificar batida: a seleção tem
+	Identify Sync Point	Identificar ponto de sincronização
+	Ignore Track Arming	Ignorar o armamento de pista
+	Import Audio	Importar áudio
+	Import MIDI	Importar MIDI
+	Import Sliced Loops as Clip Groups	Importar loops fatiados como grupos de clipes
+	Import — Clip Groups	Importar — Grupos de clipes
+	Import — Session Data	Importar — Dados de sessão
+	Import — Video	Importar — Vídeo
+	Imported {name}	Importado: {name}
+	Importing {name}{more}	Importando {name}{more}
+	in	em
+	In 1-{}	Entradas 1-{}
+	In {}	Entrada {}
+	Include Control Changes in Undo Queue	Incluir mudanças de controle na fila de desfazer
+	Include Sends in Trim Mode	Incluir envios no modo Trim
+	Includes alternate takes and muted clips. Refresh after editing.	Inclui tomadas alternativas e clipes silenciados. Atualize após editar.
+	Increase Track Height	Aumentar altura da faixa
+@msg	index out of range	índice fora do intervalo
+	Infinite	Infinito
+	Input	Entrada
+	Input device	Dispositivo de entrada
+	Input for {}	Entrada da faixa {}
+	Input Monitoring	Monitoração de entrada
+	Input monitoring	Monitoramento de entrada
+	Input monitoring for {}	Monitoramento de entrada para {}
+	Input Quantize...	Quantização de entrada...
+	Input Trim	Ajuste de entrada
+	Input trim (dB)	Trim de entrada (dB)
+	insert	inserir
+	Insert Plugin	Inserir plugin
+	Insert Silence	Inserir silêncio
+	Insert Time...	Inserir tempo...
+	Insert {} for {}	Insert {} para {}
+	Insertion Follows Playback	Ponto de inserção acompanha a reprodução
+	INSERTS A-E	INSERÇÕES A-E
+	Inserts A-E	Inserts A-E
+	INSERTS F-J	INSERÇÕES F-J
+	Inserts F-J	Inserts F-J
+	Inspect Clip	Inspecionar clipe
+	Inspect Session	Inspecionar sessão
+	Inspect Track	Inspecionar faixa
+	inst	inst
+	INSTRUMENT	INSTRUMENTO
+	Instrument	Instrumento
+	Instrument for {}	Instrumento de {}
+	Instrument Track	Faixa de instrumento
+	Instruments	Instrumentos
+	Integration Time	Tempo de integração
+	Interface scale	Escala da interface
+	internal error (see the log)	erro interno (consulte o registro)
+@msg	internal error in `{c}`: {why}	erro interno em `{c}`: {why}
+	invert	Inverter
+	is unavailable	está indisponível
+	Join us on Discord	Participe no Discord
+	Joining a Project Downloads All Shared Tracks	Entrar em um projeto baixa todas as pistas compartilhadas
+@msg	journal entry cap	limite de entradas do diário atingido
+	jumbo	extra grande
+	K-12	K-12
+	K-14	K-14
+	K-20	K-20
+	Keep Most Recent Session Backups	Manter os backups de sessão mais recentes
+	Keep Unused Folders on Session Close	Manter pastas não usadas ao fechar a sessão
+	Key	Tonalidade
+	Key Signature	Armadura de clave
+	Key Signature Staff	Pauta da armadura de clave
+	Key Tracking	Seguimento de tecla
+	key:Down	Baixo
+	key:Left	Esquerda
+	key:Right	Direita
+	key:Space	Espaço
+	key:Up	Cima
+	Keyboard Focus	Foco do teclado
+	Keyboard Shortcuts...	Atalhos de teclado...
+	Kick Decay	Decaimento do bumbo
+	Kick Tune	Ajuste do bumbo
+	Knee	Joelho
+	large	grande
+	Latch	Latch
+	latch	retenção
+	Latch Audio Tracks	Latch nas pistas de áudio
+	Latch Fast Forward and Rewind	Latch no avanço e retrocesso rápidos
+	Latch Switch Controls in Touch Mode	Latch nos controles de chave no modo Touch
+	Latch Until Next Event	Latch até o próximo evento
+	Layered Editing	Edição em camadas
+	LCR	LCR
+	LCRS	LCRS
+	Learn	Aprender
+@msg	leave Shuffle mode before locking it	saia do modo Shuffle antes de bloqueá-lo
+	Legato	Legato
+	Length	Duração
+@msg	length must be a positive sample count	o comprimento deve ser uma quantidade positiva de amostras
+	Length ratio	Proporção de duração
+	less than a minute ago	há menos de um minuto
+	Levels of Undo	Níveis de desfazer
+	LF Freq	Freq graves
+	LF Gain	Ganho graves
+	LF Q	Q graves
+	Limit	Limite
+	Line delta	Variação de linhas
+	linear	linear
+	Linear Extended	Linear estendido
+	Linear...	Linear...
+	Link Object and Audio Recording	Vincular objeto e gravação de áudio
+	Link Record and Play Faders	Vincular faders de gravação e reprodução
+	Link Timeline and Edit Selection	Vincular linha do tempo e seleção de edição
+	Link to Tempo	Sincronizar com o andamento
+	Link Track and Edit Selection	Vincular faixa e seleção de edição
+	Linked Systems	Sistemas vinculados
+	List CLAP Plugins	Listar plugins CLAP
+	List Commands	Listar comandos
+	List MIDI Notes	Listar notas MIDI
+	List Plugins	Listar plugins
+	List VST3 Plugins	Listar plugins VST3
+	Listen	Escuta
+	Live Peak	Pico ao vivo
+	Live RMS	RMS ao vivo
+	LMF Freq	Freq médio-graves
+	LMF Gain	Ganho médio-graves
+	LMF Q	Q médio-graves
+	Lo-Fi	Lo-Fi
+	Load and edit sounds in the plugin's own editor.	Carregue e edite sons no editor próprio do plugin.
+	Load Sampler Sample	Carregar amostra do sampler
+	Load Sample…	Carregar amostra…
+	Load Track Preset	Carregar predefinição de faixa
+	Loading SoundCraft…	Carregando o SoundCraft…
+	Local Waveform Cache Versions	Versões do cache local de formas de onda
+	Locate	Localizar
+	Location	Localização
+	Lock File Extension	Extensão do arquivo de bloqueio
+	LoFi	LoFi
+	Logarithmic	Logarítmica
+	Logging	Registro
+	Lookahead	Antecipação
+	Loop End	Fim do loop
+	Loop Length	Duração do loop
+	Loop Playback	Reprodução em loop
+	Loop Playback (Cmd+Shift+L)	Reproduzir em loop (Cmd+Shift+L)
+	Loop Rec	Gravação em loop
+	Loop Record	Gravação em loop
+	Loop Start	Início do loop
+	Loop Until End of Session or Next Clip	Repetir até o fim da sessão ou o próximo clipe
+	Loop-recorded {} take(s)	Gravadas em loop: {} tomada(s)
+	Loop...	Loop...
+	Low Cut	Corte grave
+	Low Freq	Freq grave
+	Low Gain	Ganho grave
+	Low Latency Monitoring	Monitoramento de baixa latência
+	Lower Dock	Painel inferior
+	Lower Gain	Ganho inferior
+	Lower Solo	Solo inferior
+	Lowest Key	Tecla mais grave
+	Lowest Velocity	Velocidade mais baixa
+	LP Freq	Freq LP
+	LP Q	Q LP
+	LPF	LPF
+	LPF Freq	Freq LPF
+	LPF Slope	Inclinação do LPF
+	Machine Chases Memory Location	A máquina persegue o local de memória
+	Machine Control	Controle de máquina
+	Machine Cues Intelligently	A máquina posiciona de forma inteligente
+	Machine Follows Edit Insertion and Scrub	A máquina acompanha a inserção de edição e o scrub
+	Machine Track Arming	Armar faixa da máquina
+	Machine Track Arming Profiles...	Perfis de armação de faixa da máquina...
+	Main Counter	Contador principal
+	Main output	Saída principal
+	Main Output Format	Formato da saída principal
+	Main output: {}	Saída principal: {}
+@msg	make a timeline selection first	faça primeiro uma seleção na linha do tempo
+	make an edit selection first	faça uma seleção de edição primeiro
+	Make Inactive	Desativar
+	Makeup	Ganho de compensação
+	Manual	Manual
+	Manual Trigger	Acionador manual
+	Manually	Manualmente
+	marker	marcador
+	Marker Colors	Cores dos marcadores
+	Marker Controls	Controles de marcadores
+	Marker Displays	Exibições de marcadores
+	Marker Target Follows First Selected Track	Alvo do marcador acompanha a primeira faixa selecionada
+	Markers	Marcadores
+	Markers 2	Marcadores 2
+	Markers 3	Marcadores 3
+	Markers 4	Marcadores 4
+	Markers 5	Marcadores 5
+	Markers Follow Edit	Marcadores acompanham a edição
+	master	master
+	Master Fader	Fader master
+	Master Meters	Medidores master
+	Max	Máx.
+	Maxim	Maxim
+	Maximizer	Maximizador
+	media offline	mídia indisponível
+	media offline: {e}	mídia indisponível: {e}
+	media offline: {why}	mídia indisponível: {why}
+	medium	média
+	Melodyne	Melodyne
+	MEMORY LOCATIONS	LOCAIS DE MEMÓRIA
+	Memory Locations	Localizações de memória
+	Merge Markers	Mesclar marcadores
+	Merge MIDI	Mesclar MIDI
+	Messages	Mensagens
+	Metadata Inspector	Inspetor de metadados
+	Meter	Compasso
+	Meter denominator	Denominador do compasso
+	Meter numerator	Numerador do compasso
+	Meter Type	Tipo de medidor
+	Metering	Medição
+	Meters and Faders	Medidores e faders
+	MF Freq	Freq médios
+	MF Gain	Ganho médios
+	MF Q	Q médios
+	Mic Preamps	Pré-amplificadores de microfone
+	micro	micro
+	Mid Freq	Freq médios
+	Mid Gain	Ganho médios
+	Mid Q	Q médios
+	Middle C	Dó central
+	MIDI	MIDI
+	midi	midi
+	MIDI / Score Editor Display	Exibição do editor MIDI / partitura
+	MIDI Beat Clock	Clock de batida MIDI
+	MIDI Beat Clock...	Relógio de batida MIDI...
+	MIDI Controls	Controles MIDI
+	MIDI EDITOR	EDITOR MIDI
+	MIDI Editor	Editor MIDI
+	MIDI Editors	Editores MIDI
+	MIDI Editors to Back	Editores MIDI para trás
+	MIDI Editors to Front	Editores MIDI para frente
+	MIDI Event List	Lista de eventos MIDI
+@msg	MIDI file exceeds a limit of {events} events, {tracks} tracks, or {bytes} bytes of SysEx payload	O arquivo MIDI excede um dos limites: {events} eventos, {tracks} pistas ou {bytes} bytes de dados SysEx
+@msg	MIDI file: more than {n} meter changes	arquivo MIDI: mais de {n} mudanças de compasso
+@msg	MIDI file: more than {n} tempo changes	arquivo MIDI: mais de {n} mudanças de andamento
+@msg	MIDI file: more than {n} tracks	arquivo MIDI: mais de {n} pistas
+	MIDI in: all	Entrada MIDI: todas
+	MIDI input	Entrada MIDI
+	MIDI Input Devices...	Dispositivos de entrada MIDI...
+	MIDI Input Display	Exibição da entrada MIDI
+	MIDI Input Filter...	Filtro de entrada MIDI...
+	MIDI Input Monitoring Follows Selected Track	O monitoramento de entrada MIDI acompanha a pista selecionada
+	MIDI input was dropped during the take: it is incomplete, and notes held at that point end there	Parte da entrada MIDI foi perdida durante o take: ele está incompleto, e as notas que estavam pressionadas terminam nesse ponto
+	MIDI Keyboard	Teclado MIDI
+	MIDI Live Mode	Modo MIDI ao vivo
+	MIDI Merge	Mesclagem MIDI
+	MIDI Merge Release Mode	Modo de liberação da mesclagem MIDI
+	MIDI Note 60	Nota MIDI 60
+	MIDI Note Color Shows Velocity	A cor das notas MIDI mostra a velocity
+	MIDI Notes and Controllers	Notas e controladores MIDI
+	MIDI Operations	Operações MIDI
+	MIDI Operations Window	Janela de operações MIDI
+	MIDI Real-Time Properties	Propriedades MIDI em tempo real
+	MIDI Studio...	Estúdio MIDI...
+	MIDI Thru	MIDI Thru
+	MIDI Timecode	Timecode MIDI
+	MIDI Track	Faixa MIDI
+	MIDI Track Offsets	Deslocamentos de faixa MIDI
+@msg	MIDI track {n}: longer than 24 hours	pista MIDI {n}: mais longa que 24 horas
+	MIDI...	MIDI...
+	Min strip duration ms	Duração mínima do trecho (ms)
+	Min:Secs	Minutos:segundos
+	mini	mini
+	Minimal	Mínimo
+	Minimum Sync Delay	Atraso mínimo de sincronização
+	minute	minuto
+	Mirrored MIDI Editing	Edição MIDI espelhada
+	Miscellaneous	Diversos
+@msg	missing media: {list}	mídia ausente: {list}
+	Mix	Mixagem
+	Mix group	Grupo de mixagem
+	Mix in Separate Window	Mixagem em janela separada
+	Mix Window Follows Banking	A janela de mixagem acompanha a troca de banco
+	Mix Window Follows Selection	A janela de mixagem acompanha a seleção
+	Mix Window View	Visualização da janela de mixagem
+	Mix Window Views	Visualizações da janela de mixagem
+	Mixing	Mixagem
+	Mod Delay	Atraso modulado
+	Mod Delay III	Mod Delay III
+	Mod Depth	Profundidade da modulação
+	Mod Rate	Taxa da modulação
+	Mod Source	Fonte de modulação
+	ModDly	ModDly
+@msg	mode must be shuffle|slip|spot|grid|relative_grid	o modo deve ser shuffle|slip|spot|grid|relative_grid
+@msg	mode must be strip, extract or separate	o modo deve ser strip, extract ou separate
+	modified	modificado
+	Modify Group	Modificar grupo
+	Modify Group…	Modificar grupo…
+	Modulation	Modulação
+	Momentary	Momentâneo
+	Mouse Wheel Scrolling Snaps to Track	A rolagem da roda do mouse se ajusta à pista
+	Move Clips	Mover clipes
+	Move Edit Left	Mover edição para a esquerda
+	Move Edit Right	Mover edição para a direita
+	Move Edit Selection To Marker Lane Above	Mover seleção de edição para a faixa de marcadores acima
+	Move Edit Selection To Marker Lane Below	Mover seleção de edição para a faixa de marcadores abaixo
+	Move Insert	Mover insert
+	Move Notes	Mover notas
+	Move Selection to...	Mover seleção para...
+	move song start	mover início da música
+	Move Song Start...	Mover início da música...
+	Move to Folder	Mover para pasta
+	Move to New Folder...	Mover para uma nova pasta...
+	Move Track	Mover faixa
+	movie missing from session	vídeo ausente da sessão
+	movie offline	filme indisponível
+	Movies	Filmes
+	MusicXML	MusicXML
+	MusicXML...	MusicXML...
+	Mute	Silenciar
+	mute	Mute
+	Mute for {}	Silenciar {}
+	Mute Record-Armed Tracks While Stopped	Silenciar pistas armadas para gravação enquanto parado
+	Mute send	Silenciar envio
+	Mute Sends	Silenciar envios
+	Name Dialog	Diálogo de nome
+	Narrow Mix	Mixagem compacta
+	new	novo
+	New Bus	Novo bus
+	new bus...	novo bus...
+	New Configuration	Nova configuração
+	New Configuration...	Nova configuração...
+	New Configuration…	Nova configuração…
+	New Group…	Novo grupo…
+	New Memory Location	Nova localização de memória
+	New MIDI Clip	Novo clipe MIDI
+	new mono bus	novo bus mono
+	New Playlist	Nova playlist
+	New Session	Nova sessão
+	New Session 5.x to 7.x/9.x	Nova sessão 5.x para 7.x/9.x
+	New Session 7.x/9.x to 5.x	Nova sessão 7.x/9.x para 5.x
+	New Session Fold Down	Downmix da nova sessão
+	New Session Includes LFE in Fold Down	A nova sessão inclui o LFE no downmix
+	New Session Surround to Stereo	Surround para estéreo da nova sessão
+	new stereo bus	novo bus estéreo
+	New Tracks	Novas faixas
+	New Tracks Are Shared	Novas pistas são compartilhadas
+	New Tracks Default to Tick Timebase	Novas pistas usam base de tempo em ticks por padrão
+	New Tracks…	Novas faixas…
+	New Tracks… ({})	Novas pistas… ({})
+	New Workspace	Nova área de trabalho
+	New...	Novo...
+	no audio engine	sem mecanismo de áudio
+@msg	no audio file with id {id}	nenhum arquivo de áudio com o id {id}
+	no audio input device	sem dispositivo de entrada de áudio
+	No audio input: {e}	Sem entrada de áudio: {e}
+	no audio track is record-enabled	nenhuma faixa de áudio ativada para gravação
+	No Audio Units found	Nenhum plugin Audio Units encontrado
+	no automation has been copied	nenhuma automação foi copiada
+	No background tasks are running.	Nenhuma tarefa em segundo plano está em execução.
+@msg	no bus `{name}`	nenhum bus `{name}`
+@msg	no bus named "{name}"	nenhum bus chamado "{name}"
+	No Change	Sem alteração
+	No CLAP plugins found	Nenhum plugin CLAP encontrado
+	no clip effects have been copied	nenhum efeito de clipe foi copiado
+	no clip gain has been copied	nenhum ganho de clipe foi copiado
+@msg	no clip with id {id}	nenhum clipe com o id {id}
+@msg	no clips	nenhum clipe
+@msg	no clips selected	nenhum clipe selecionado
+@msg	no clips to export	não há clipes para exportar
+	No contributor data was built into this copy.	Esta versão não inclui dados de colaboradores.
+	no device (silent clock)	sem dispositivo (relógio silencioso)
+	No engine	Sem mecanismo de áudio
+	No Files	Nenhum arquivo
+	no group	sem grupo
+	no input	sem entrada
+	no insert	sem insert
+	no instrument	sem instrumento
+	no markers on the clipboard	não há marcadores na área de transferência
+@msg	no markers on the clipboard (copy a range that contains markers)	não há marcadores na área de transferência (copie um intervalo que contenha marcadores)
+	No matches	Nenhuma correspondência
+	No MIDI input device found	Nenhum dispositivo de entrada MIDI encontrado
+@msg	no MIDI or instrument tracks to notate	não há pistas MIDI ou de instrumento para notar
+	No model credits were built into this copy.	Esta versão não inclui créditos dos modelos.
+	No object tracks. Use the Object view in the Mix window to route tracks as objects.	Não há faixas de objetos. Use a visualização Objeto na janela Mix para rotear faixas como objetos.
+	no output	sem saída
+@msg	no output `{name}`	nenhuma saída `{name}`
+	No parameters.	Nenhum parâmetro.
+@msg	no path yet: pass `path` (Save As)	ainda não há caminho: informe `path` (Salvar como)
+	no previous selection to restore	nenhuma seleção anterior para restaurar
+	No Recent Sessions	Nenhuma sessão recente
+	No sample	Nenhuma amostra
+	No Scrolling	Sem rolagem
+	no selected clip has a sync point	nenhum clipe selecionado tem um ponto de sincronia
+@msg	no such audio file	arquivo de áudio inexistente
+@msg	no such clip	clipe inexistente
+@msg	no such clip, or it is edit-locked	clipe inexistente ou bloqueado para edição
+@msg	no such playlist	playlist inexistente
+@msg	no such track	pista inexistente
+	No Time	Sem tempo
+@msg	no track	nenhuma pista
+	No track is record-enabled: click the R button on the track to record.	Nenhuma faixa ativada para gravação: clique no botão R da faixa.
+	No Video track — File › Import › Video…	Nenhuma faixa de vídeo — Arquivo › Importar › Vídeo…
+	No VST3 plugins found	Nenhum plugin VST3 encontrado
+	nogrp	sgrp
+	Noise Burst Peak Protection	Proteção de pico contra rajadas de ruído
+	Noise Shaping	Modelagem do ruído
+	Non-destructive, applied at playback to the selected MIDI tracks.	Não destrutivo; aplicado durante a reprodução às faixas MIDI selecionadas.
+	Non-Linear Device	Dispositivo não linear
+	Non-Linear Transport Error Suppression	Supressão de erros de transporte não linear
+	none	nenhum
+@msg	none of the requested tracks hold MIDI	nenhuma das pistas pedidas contém MIDI
+	Normalize	Normalizar
+	Normalize to -0.1 dBFS	Normalizar para -0,1 dBFS
+@msg	not a clip group file: {why}	não é um arquivo de grupo de clipes: {why}
+@msg	not a MIDI clip	não é um clipe MIDI
+@msg	not a MIDI or instrument track	não é uma pista MIDI ou de instrumento
+@msg	not a regular file	não é um arquivo comum
+@msg	not a SoundCraft clip group file	não é um arquivo de grupo de clipes do SoundCraft
+@msg	not a take SoundCraft recorded	não é uma tomada gravada pelo SoundCraft
+	Not available yet.	Ainda não disponível.
+@msg	not in a folder SoundCraft records into	não está em uma pasta em que o SoundCraft grava
+	not opened: the path is not valid	não aberto: o caminho não é válido
+	Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.	Visualização em partitura do clipe MIDI; edite as notas no Editor MIDI ou na Lista de eventos.
+	Note	Nota
+	Note Display	Exibição de notas
+	Note velocity	Velocidade da nota
+	notes	Notas
+	nothing is selected	nada está selecionado
+@msg	nothing to clear: pass `clips` or `sources`, or select them in the Clip List	nada para limpar: informe `clips` ou `sources`, ou selecione-os na Lista de clipes
+@msg	nothing to import	nada para importar
+@msg	nothing to move into that folder	nada para mover para essa pasta
+	Nothing to record on yet: add a track with Track › New…, then click its R button.	Nada para gravar ainda: crie uma faixa em Faixa › Novo… e clique no botão R.
+	nothing to redo	nada para refazer
+	nothing to undo	nada para desfazer
+	Nothing was recorded: the record-enabled tracks received no input	Nada foi gravado: as faixas habilitadas para gravação não receberam entrada
+	Nudge	Deslocamento
+	Nudge Clip Gain Down	Reduzir ganho do clipe por deslocamento
+	Nudge Clip Gain Up	Aumentar ganho do clipe por deslocamento
+	Nudge Value	Valor do deslocamento
+	Number Keys 1–5 Control	Controle das teclas numéricas 1–5
+	Number of Loops	Número de repetições
+	Number of Places	Número de casas
+	Numeric Keypad	Teclado numérico
+	OBJECT	OBJETO
+	Object / Bed	Objeto / leito
+	off	desativado
+	Offline Processing	Processamento offline
+	On Exiting Trim Mode	Ao sair do modo Trim
+	On Grid	Na grade
+	Online Recording Starts	A gravação online começa
+	Only During Playback	Apenas durante a reprodução
+@msg	only instrument tracks have a sampler	apenas pistas de instrumento têm sampler
+@msg	only instrument tracks have an instrument	apenas pistas de instrumento têm instrumento
+	Open folder	Abrir pasta
+	Open Hat Decay	Decaimento do chimbal aberto
+	Open Plugin Editor	Abrir editor do plugin
+	Open Session	Abrir sessão
+	Open Session...	Abrir sessão...
+	Open Unresourced DSP Plugins as Native	Abrir plugins DSP sem recursos como nativos
+	Open/Close Folder	Abrir/fechar pasta
+	opened on first record or monitor	aberto na primeira gravação ou monitoração
+	Opened {name}	Aberto: {name}
+	Opened {name} ({missing} missing media)	Aberto: {name} ({missing} mídias ausentes)
+	Operation	Operação
+	Organize Plugin Menus By	Organizar os menus de plugins por
+	Organize Track I/O Menus By	Organizar os menus de E/S de pista por
+	Original Time Stamp	Registro de data e hora original
+	Original Track Height While Pinned	Altura original da pista quando fixada
+	Osc 2 Detune	Desafinação do osc 2
+	Osc 2 Pitch	Altura do osc 2
+	Osc Mix	Mix do osc
+	Other Displays	Outras exibições
+	Out 1-2	Saída 1-2
+	Outlines	Contornos
+	Output device	Dispositivo de saída
+	Output for {}	Saída da faixa {}
+	Output Meters	Medidores de saída
+	Output window	Janela de saída
+	Outputs	Saídas
+	Overlap Shadows	Sombras de sobreposição
+	Overlapped Crossfades	Fades cruzados sobrepostos
+	Overwrite Indicator	Indicador de sobrescrita
+	Pan	Panorama
+	pan	Panorama
+	Pan Automation	Automação de panorama
+	Panel layout could not be restored: {error}	Não foi possível restaurar o layout dos painéis: {error}
+	Panel move was not applied: {error}	Não foi possível aplicar a movimentação do painel: {error}
+	Panel windows could not be arranged: {error}	Não foi possível organizar as janelas de painéis: {error}
+	parabolic	parabólico
+	Parabolic...	Parabólico...
+	Parallel Task Optimization	Otimização de tarefas paralelas
+@msg	parameter(s) need a numeric value: {list}	o(s) parâmetro(s) precisam de um valor numérico: {list}
+	Parent folder	Pasta superior
+	Parity Report	Relatório de paridade
+@msg	pass `start` and/or `end`	informe `start` e/ou `end`
+	Paste Clip Effects	Colar efeitos do clipe
+	Paste Clip Gain	Colar ganho do clipe
+	Peak	Pico
+	Peak / Clip	Pico / clipe
+	Peak dB	Pico (dB)
+	Peak Hold	Retenção de pico
+	Pencil Resolution for Controller Data	Resolução do lápis para dados de controlador
+	Peripherals...	Periféricos...
+	Personalize the Experience	Personalizar a experiência
+	PFL (Pre Fader Listen)	PFL (escuta pré-fader)
+	Phase Invert	Inverter fase
+	Phaser	Phaser
+	Pin Track	Fixar faixa
+	Pinned Tracks	Faixas fixadas
+	Pitch	Tom
+	Pitch II	Pitch II
+	Pitch Shift	Alteração de tom
+	Pitch Shift Legacy	Alteração de tom (legado)
+	Pitch Shifter	Deslocador de tom
+	Place Audio File	Posicionar arquivo de áudio
+	Place on New Track	Colocar em nova faixa
+	Place on Selected Track	Colocar na faixa selecionada
+	Plate	Placa
+	Plate Reverb	Reverb de placas
+	Play (Space)	Reproduzir (Espaço)
+	Play Edit	Reproduzir edição
+	Play Start Follows Timeline Selection	O início da reprodução acompanha a seleção da linha do tempo
+	Play Start Latency	Latência de início da reprodução
+	Play Timeline	Reproduzir linha do tempo
+	Play/Stop	Reproduzir/parar
+	Playback Engine	Mecanismo de reprodução
+	Playback Engine...	Mecanismo de reprodução...
+	Playback stopped: {cause} {then}	Reprodução interrompida: {cause} {then}
+	Playlists	Playlists
+	Plugin Automation	Automação de plugin
+	Plugin Controls Default to Auto-Enabled	Controles de plugin ativados automaticamente por padrão
+	Polyphonic	Polifônico
+	Portuguese (Brazil)	Português (Brasil)
+	Post-roll	Pós-roll
+	Post-Roll Amount	Duração do pós-roll
+	Power	Energia
+	PPM BBC	PPM BBC
+	PPM Digital	PPM digital
+	PPM DIN	PPM DIN
+	PPM EBU	PPM EBU
+	PPM Nordic	PPM nórdico
+	Pre-Delay	Pré-atraso
+	Pre-fader	Pré-fader
+	Pre-Fader Metering	Medição pré-fader
+	Pre-roll	Pré-roll
+	Pre-Roll Amount	Duração do pré-roll
+	Pre/Post	Pré/Pós
+	Pre/Post-Roll	Pré-roll/pós-roll
+	PREAMP	PRÉ-AMP
+	Preferences...	Preferências...
+	Prepare DPE Tracks	Preparar faixas DPE
+	Preserve Fades when Editing	Preservar fades ao editar
+	Preset name	Nome do preset
+	Presets v	Predefinições v
+	Prevent Others from Overwriting an Open Session	Impedir que outros sobrescrevam uma sessão aberta
+	Prevent Tearing	Evitar rasgos de imagem
+	Print Score...	Imprimir partitura...
+	Priority Compressor/Limiter	Prioridade ao compressor/limitador
+	Priority Expander/Gate	Prioridade ao expansor/gate
+	Pro Tools Projects	Projetos Pro Tools
+	Pro Tools Search	Busca do Pro Tools
+	Processes selected clips offline	Processa os clipes selecionados offline
+	Processes the selected clips and replaces them with rendered audio.	Processa os clipes selecionados e os substitui por áudio renderizado.
+	Processing	Processamento
+	Processing State	Estado do processamento
+	Processor	Processador
+	Project...	Projeto...
+	Promote to Main Playlist	Promover à playlist principal
+	Punch In Frame Offset	Deslocamento de quadros do punch in
+	Punch Out Frame Offset	Deslocamento de quadros do punch out
+	Punch Recording	Gravação punch
+	Punch Recording Crossfade Length	Duração do crossfade da gravação punch
+	Q	Q
+	Quad	Quad
+	Quantize	Quantizar
+	quantize	quantizar
+	Quantize strength	Intensidade da quantização
+	Quantize to Grid	Quantizar para a grade
+	Quantize to the grid	Quantizar para a grade
+	Quantize...	Quantizar...
+	QuickPunch	QuickPunch
+	Quit	Sair
+	Randomize Marker Color Upon Creation	Sortear a cor do marcador ao criá-lo
+	Range	Alcance
+	Rate	Taxa
+	Rate (BPM)	Taxa (BPM)
+	Rating	Classificação
+	Ratio	Razão
+	Read	Leitura
+	read	leitura
+@msg	read {a}; write {b}	leitura {a}; escrita {b}
+	Readout	Leitura
+	Real-Time Properties	Propriedades em tempo real
+	Recall	Recuperar
+	Recall Memory Location	Reativar localização de memória
+	Recall Memory Location at Original Track	Recuperar o local de memória na pista original
+	Receive Play Selections	Receber seleções de reprodução
+	Receive Solos	Receber solos
+	recently	recentemente
+	Reconnect audio device	Reconectar dispositivo de áudio
+	Reconnect it, then use Reconnect audio device in Setup › Playback Engine.	Reconecte-o e use Reconectar dispositivo de áudio em Configurar › Mecanismo de reprodução.
+	Record	Gravar
+	Record (F12 or Cmd+Space)	Gravar (F12 ou Cmd+Espaço)
+	Record Enable	Ativar gravação
+	Record enable	Habilitação de gravação
+	Record Enable Buttons	Botões de armar gravação
+	Record enable for {}	Habilitação de gravação para {}
+@msg	record-enable (or pass) the audio tracks to prepare	habilite a gravação (ou informe) as pistas de áudio a preparar
+	Recorded {} clip(s)	{} clipe(s) gravado(s)
+	Recording at 24-bit uses {per_min:.1} MB per mono track-minute	A gravação em 24 bits usa {per_min:.1} MB por minuto de faixa mono
+	Recording stopped: {cause} The take is kept up to there. {then}	Gravação interrompida: {cause} A gravação foi mantida até aqui. {then}
+	Recording stopped: {what} The take is kept up to there. {then}	Gravação interrompida: {what} A gravação foi mantida até aqui. {then}
+	Recover Unsaved Work	Recuperar trabalho não salvo
+	Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.	Recuperada “{name}”, mas {n} arquivo(s) de áudio estão ausentes. Salve para manter as alterações.
+	Recovered “{name}”. Save it to keep the changes.	Recuperada “{name}”. Salve para manter as alterações.
+	Recti-Fi	Recti-Fi
+	Rectified	Retificado
+	Rectifier	Retificador
+	Rectify	Retificar
+	Redo {l}	Refazer: {l}
+	Reduce motion	Reduzir animações
+	Reduce Visual Effects	Reduzir efeitos visuais
+	Reduce visual effects	Reduzir efeitos visuais
+	Refresh devices	Atualizar dispositivos
+	Refresh Report	Atualizar relatório
+	regions	Regiões
+	Regroup	Reagrupar
+	REL GRID	REL GRADE
+	Release	Liberação
+	Remote Mode	Modo remoto
+	Remove configuration	Remover configuração
+	Remove deletes the loop iterations and keeps the source clip. Flatten keeps each loop iteration as its own clip.	Remover exclui as iterações do loop e mantém o clipe de origem. Consolidar mantém cada iteração do loop como um clipe próprio.
+	Remove Duplicate Notes	Remover notas duplicadas
+	Remove Edit from Bottom	Remover edição da parte inferior
+	Remove Edit from Top	Remover edição da parte superior
+	Remove from Folder	Remover da pasta
+	Remove Insert	Remover insert
+	Remove Pitch Shift	Remover alteração de tom
+	Remove Range Selection after Opening a MIDI or Score Editor	Remover a seleção de intervalo após abrir um editor MIDI ou de partitura
+	Remove Range Selection after Zooming In	Remover a seleção de intervalo após aumentar o zoom
+	Remove Send	Remover envio
+	Remove send	Remover envio
+	Remove Sync Point	Remover ponto de sincronia
+	Remove Tempo Change	Remover mudança de andamento
+	Remove this row	Remover esta linha
+	Remove Warp	Remover deformação
+	Remove {what} from the session?	Remover {what} da sessão?
+	Rename bus…	Renomear bus…
+	Rename Clip	Renomear clipe
+	Rename Marker	Renomear marcador
+	Rename Selected Clips	Renomear clipes selecionados
+	Rename Track	Renomear faixa
+	Rename...	Renomear...
+	Render	Renderizar
+	Render Clip Gain	Renderizar ganho do clipe
+	Rendered File Bit Depth	Profundidade de bits do arquivo renderizado
+	Renderer	Renderizador
+	Renders and AudioSuite processes run to completion before returning.	Renderizações e processos do AudioSuite são concluídos antes de retornar.
+	Renumber Bars...	Renumerar compassos...
+	Reopen the audio devices with these settings	Reabrir os dispositivos de áudio com estas configurações
+	Repeat to Fill Selection	Repetir até preencher a seleção
+	Repeat...	Repetir...
+	Report a problem	Relatar um problema
+	Reserve Voices for Preview in Context	Reservar vozes para a prévia em contexto
+	Reset Advanced Meter Settings	Redefinir as configurações avançadas de medidores
+	Reset Edit Settings	Redefinir configurações de edição
+	Reset Logging	Redefinir o registro
+	Reset Panel Layout	Redefinir layout dos painéis
+	Reset “Don’t Show This Again” Settings	Redefinir as configurações de “Não mostrar novamente”
+	Resonance	Ressonância
+	Restore Last Selection	Restaurar última seleção
+	restore performance	restaurar execução
+	Restore Performance...	Restaurar execução...
+	Retrospective Record	Gravação retrospectiva
+	Return to Zero	Voltar ao zero
+	Return to Zero (Home)	Voltar ao zero (Home)
+	Reverb	Reverberação
+	Revert Session to Saved...	Reverter sessão para a versão salva...
+	Revert to Saved	Reverter para salvo
+	Revert “{name}” to its last saved version?	Reverter “{name}” para a última versão salva?
+	Rewind	Retroceder
+	Ring Modulator	Modulador em anel
+	RingMod	RingMod
+	RMS	RMS
+	Room	Sala
+	Room Reverb	Reverb de sala
+	Room Tone	Som ambiente
+	Root Note	Nota fundamental
+	Route as an immersive object or to the bed	Rotear como objeto imersivo ou para a camada base
+	Routing Coefficients	Coeficientes de roteamento
+	Routing Folder Track	Faixa de pasta de roteamento
+	Ruler Lane Color	Cor da faixa de régua
+	Ruler Lines	Linhas da régua
+	S-Curve	Curva S
+	s-curve	curva em S
+	S-Curve...	Curva em S...
+	Sample Peak	Pico de amostra
+	Sample Rate	Taxa de amostragem
+	Sample rate	Taxa de amostragem
+	Sample Rate Conversion Quality	Qualidade da conversão de taxa de amostragem
+	Sample Start	Início da amostra
+	Sampler	Sampler
+	Samples	Amostras
+	samples	amostras
+	SansAmp PSA-1	SansAmp PSA-1
+	Satur	Satur
+	Saturator	Saturador
+	Save As Template...	Salvar como modelo...
+	Save changes to “{name}” before closing?	Salvar as alterações em “{name}” antes de fechar?
+	Save Logs	Salvar registros
+	Save Session	Salvar sessão
+	Save Session As	Salvar sessão como
+	Save Session As...	Salvar sessão como...
+	Save Session Copy In...	Salvar cópia da sessão em...
+	Save Track Preset...	Salvar predefinição de faixa...
+	saved	salvo
+	Saved preset {clean}	Preset salvo: {clean}
+	SC HPF	HPF SC
+	SC HPF Freq	Freq HPF SC
+	scale	escala
+	Scale...	Escala...
+	Scan CLAP	Procurar CLAP
+	Scan VST3	Procurar VST3
+	Scene And Take	Cena e tomada
+	Sci-Fi	Sci-Fi
+	Score composer	Compositor da partitura
+	Score Editor	Editor de partitura
+	Score Setup	Configuração da partitura
+	Score Setup...	Configuração da partitura...
+	Score title	Título da partitura
+@msg	score too large: over {n} bytes	partitura grande demais: mais de {n} bytes
+	score too large: over {} bytes	partitura muito grande: excedendo {} bytes
+	Scroll Into View	Rolar até a faixa
+	Scroll Timeline	Rolar linha do tempo
+	Scroll to Track Banks Controllers	Rolar até o banco de pistas dos controladores
+	Scroll to Track...	Rolar até a faixa...
+	Scrubber	Varredura
+	Search buses…	Pesquisar buses…
+	Search commands…	Pesquisar comandos…
+	Search inputs…	Buscar entradas…
+	Search instruments…	Buscar instrumentos…
+	Search outputs…	Buscar saídas…
+	Search plugins…	Buscar plugins…
+@msg	select a clip	selecione um clipe
+	select a clip in the Clip List	selecione um clipe na Lista de clipes
+@msg	select a clip in the Clip List, or pass `clips`	selecione um clipe na Lista de clipes ou informe `clips`
+	Select a MIDI clip (or a MIDI track) to edit its notes.	Selecione um clipe MIDI (ou uma pista MIDI) para editar suas notas.
+	Select a MIDI clip or MIDI track.	Selecione um clipe ou uma faixa MIDI.
+	Select a MIDI clip.	Selecione um clipe MIDI.
+@msg	select a MIDI or instrument track	selecione uma pista MIDI ou de instrumento
+@msg	select a range on the timeline	selecione um intervalo na linha do tempo
+@msg	select a range to analyse	selecione um intervalo para analisar
+@msg	select a VCA master	selecione um VCA master
+@msg	select an audio clip	selecione um clipe de áudio
+	Select an audio clip.	Selecione um clipe de áudio.
+@msg	select an audio track to generate on	selecione uma pista de áudio para gerar
+	Select an instrument track	Selecione uma faixa de instrumento
+@msg	select audio clips first	selecione clipes de áudio primeiro
+@msg	select audio on an audio track	selecione áudio em uma pista de áudio
+	select clips or files in the Clip List	selecione clipes ou arquivos na Lista de clipes
+@msg	select MIDI clips	selecione clipes MIDI
+@msg	select one or more aux input tracks	selecione uma ou mais pistas de entrada auxiliar
+	Select Playlist	Selecionar playlist
+@msg	select some audio first	selecione algum áudio primeiro
+	Select Tracks in Group	Selecionar faixas do grupo
+@msg	select two or more clips	selecione dois ou mais clipes
+	Select/Split Notes...	Selecionar/dividir notas...
+	Selected Tracks as New AAF/OMF...	Faixas selecionadas como novo AAF/OMF...
+	Selected Tracks as New Media Composer Compatible Session...	Faixas selecionadas como nova sessão compatível com Media Composer...
+	Selected Tracks as New Session...	Faixas selecionadas como nova sessão...
+	selection	seleção
+@msg	selection is empty	a seleção está vazia
+	Selector	Seletor
+	Semitones	Semitons
+	Send A	Envio A
+	Send B	Envio B
+	Send C	Envio C
+	Send D	Envio D
+	Send E	Envio E
+	Send F	Envio F
+	Send Fully Overlapped Clips to a Playlist While Editing	Enviar clipes totalmente sobrepostos para uma playlist ao editar
+	Send Fully Overlapped Clips to a Playlist While Recording	Enviar clipes totalmente sobrepostos para uma playlist ao gravar
+	Send G	Envio G
+	Send H	Envio H
+	Send I	Envio I
+	Send J	Envio J
+	Send Level	Nível do envio
+	Send level	Nível do envio
+	send level	Nível do envio
+	Send level fader	Fader de nível do envio
+	send mute	Mute do envio
+	send pan	Panorama do envio
+	Send Pans Default to Follow Main Pan	Pan dos envios segue o pan principal por padrão
+	Send To...	Enviar para...
+	Send {which}	Envio {which}
+	Send {which} level for {track}	Nível do envio {which} da faixa {track}
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · right-click for options	Envio {which} para {name}: {db} dB\nClique para abrir o fader do envio · arraste na vertical para ajustar · {fine_drag} ou Shift-arraste para controle fino · Alt-clique para 0 dB · clique com o botão direito para opções
+	Send {which} · Choose destination	Envio {which} · Escolher destino
+	Send {} for {}	Envio {} de {}
+	Send {} · {}	Envio {} · {}
+	SENDS A-E	ENVIOS A-E
+	Sends A-E	Envios A-E
+	Sends Default to	Envios padrão para
+	SENDS F-J	ENVIOS F-J
+	Sends F-J	Envios F-J
+	Separate	Separar
+	Separate Clip Operates on All Related Takes	Separar clipe atua em todos os takes relacionados
+	Separate clips at detected beats	Separar clipes nas batidas detectadas
+	Separate Grid Settings when Zoomed In	Configurações de grade separadas com zoom aproximado
+	Session	Sessão
+	Session Audio Health	Integridade do áudio da sessão
+	Session comments	Comentários da sessão
+	Session Data...	Dados da sessão...
+	Session file: {p}	Arquivo da sessão: {p}
+	Session Info	Informações da sessão
+	Session Info as Text...	Informações da sessão como texto...
+	Session media: {} files, {:.1} MB in memory (32-bit float)	Mídia da sessão: {} arquivos, {:.1} MB na memória (ponto flutuante de 32 bits)
+	Session rate	Taxa da sessão
+	Session Setup	Configuração da sessão
+	Session...	Sessão...
+	Set Clip Effects	Definir efeitos do clipe
+	Set Edit Selection	Definir seleção de edição
+	Set Instrument	Definir instrumento
+	Set Instrument Parameter	Definir parâmetro do instrumento
+	Set Pan	Definir panorama
+	Set Plugin Parameter	Definir parâmetro do plugin
+	Set Plugin Parameters	Definir parâmetros do plugin
+	Set Record Tracks to Input Only	Definir faixas de gravação apenas para entrada
+	Set Room Tone	Definir som ambiente
+	Set Send Surround Pan	Definir panorama surround do envio
+	Set Servo Lock at Play	Definir o servo lock ao reproduzir
+	Set Surround Pan	Definir panorama surround
+	Set Tempo	Definir andamento
+	Set the session tempo from the beats	Definir o andamento da sessão com base nas batidas
+	Set UI State	Definir estado da interface
+	Set Video Start	Definir início do vídeo
+	Set Volume	Definir volume
+	Set Zoom	Definir zoom
+	Setup	Configuração
+@msg	shape must be linear|equal power|s-curve|exponential|logarithmic	a forma deve ser linear|equal power|s-curve|exponential|logarithmic
+	Shift (seconds)	Deslocamento (segundos)
+	Shift...	Deslocar...
+	Show / Hide...	Mostrar/ocultar...
+	Show Dashboard After Closing a Session	Mostrar o painel inicial após fechar uma sessão
+	Show Dashboard Window at Startup	Mostrar a janela do painel inicial ao iniciar
+	Show Edit and Mix at once, e.g. one per monitor	Mostrar Edit e Mix ao mesmo tempo, por exemplo, uma em cada monitor
+	Show Grid Lines	Mostrar linhas da grade
+	Show grid lines	Mostrar linhas da grade
+	Show in the Mix window	Mostrar na janela Mix
+	Show Insert Assignment Gain Reduction Meter	Mostrar o medidor de redução de ganho na atribuição de inserts
+	Show Marker Lane Colors in Timeline Rulers	Mostrar as cores das faixas de marcadores nas réguas da linha do tempo
+	Show Marker Lane Colors in Tracks	Mostrar as cores das faixas de marcadores nas pistas
+	Show Send Assignment Level Meter	Mostrar o medidor de nível na atribuição de envios
+	Show Sound Libraries in Workspace Locations	Mostrar bibliotecas de sons nos locais do espaço de trabalho
+	Show Target Playlist	Mostrar playlist de destino
+	Show Target Playlists after Sending a Clip Selection	Mostrar playlists de destino após enviar uma seleção de clipes
+	Show Track Gain Reduction Meter	Mostrar o medidor de redução de ganho da pista
+	Show track names	Mostrar nomes das faixas
+	Show volume automation	Mostrar automação de volume
+	SHUFFLE	EMBARALHAR
+@msg	Shuffle is locked	o Shuffle está bloqueado
+	Shuffle is locked ({cmd}-click to unlock)	Embaralhar está bloqueado (clique com {cmd} para desbloquear)
+	Shuffle Lock	Bloquear modo Shuffle
+	Shuffle mode ({fkey}); {cmd}-click locks it out	Modo Embaralhar ({fkey}); clique com {cmd} para bloquear
+	Shuttle	Shuttle
+	Sibelius	Sibelius
+	Sibelius...	Sibelius...
+@msg	side must be in or out	o lado deve ser in ou out
+	SigGen	Ger. sin.
+	Sign In	Entrar
+	Signal Generator	Gerador de sinal
+	silent clock	relógio silencioso
+	Simplified Chinese	Chinês simplificado
+	SIP (Solo In Place)	SIP (solo no local)
+	Sketch to Front	Trazer Sketch para frente
+	Sketch...	Sketch...
+	Slewing	Slewing
+	SLIP	DESLIZAR
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	Modo Deslizar ({fkey}); Shift+clique adiciona Alinhar à grade
+@msg	slot out of range	slot fora do intervalo
+	Slow Down	Diminuir velocidade
+	Small	Pequena
+	small	pequena
+	Smart Tool	Ferramenta inteligente
+	Smart Tool (F6+F7 / F7+F8)	Ferramenta inteligente (F6+F7 / F7+F8)
+	Smart Tool Fade Adjustment	Ajuste de fade da ferramenta inteligente
+	Smooth and Thin Data after Pass	Suavizar e simplificar dados após a passagem
+	Snap to	Ajustar a
+	Snap to Grid	Ajustar à grade
+	Snare Decay	Decaimento da caixa
+	Snare Snappy	Estalo da caixa
+	Snare Tune	Ajuste da caixa
+	Solo	Solo
+	Solo for {}	Solo para {}
+	Solo Independent of Linked State	Solo independente do estado vinculado
+	Solo Mode	Modo solo
+	Solo Safe	Solo seguro
+	Some	Alguns
+	Sort	Ordenar
+	Soundbase	Soundbase
+	SoundCraft	SoundCraft
+	SoundCraft failed to start: {}	Falha ao iniciar o SoundCraft: {}
+	SoundCraft hit an internal error (see the log). Restart SoundCraft to be safe.	O SoundCraft encontrou um erro interno (consulte o registro). Reinicie o SoundCraft para garantir.
+	SoundCraft hit an internal error (see the log). Your changes were autosaved: save them, then restart SoundCraft.	O SoundCraft encontrou um erro interno (consulte o registro). Suas alterações foram salvas automaticamente: salve-as e reinicie o SoundCraft.
+	SoundCraft Preferences	Preferências do SoundCraft
+	SoundCraft Session	Sessão do SoundCraft
+	SoundFlow	SoundFlow
+@msg	source channel unavailable	canal de origem indisponível
+@msg	source_bpm must be 5..1000	source_bpm deve estar entre 5 e 1000
+	Space Clips…	Espaçar clipes…
+	Speed Ramp	Rampa de velocidade
+	Speed Up	Aumentar velocidade
+	Splice	Emenda
+	Split into Mono	Dividir em mono
+@msg	split would copy too much audio	a divisão copiaria áudio demais
+	SPOT	POSICIONAR
+	Spot	Posicionar
+	Spot mode ({fkey}); Shift-click adds Snap to Grid	Modo Posicionar ({fkey}); Shift+clique adiciona Alinhar à grade
+	Spot to where it was recorded	Posicionar no ponto em que foi gravado
+	Spread	Espalhamento
+	Standard VCA Logic for Group Attributes	Lógica VCA padrão para atributos de grupo
+	Start	Início
+	Start (ticks)	Início (ticks)
+	start bpm 	andamento inicial 
+	Start Collaboration...	Iniciar colaboração...
+	Start from the demo session	Começar pela sessão de demonstração
+	Start tempo (BPM)	Andamento inicial (BPM)
+	Start to Fill Selection	Do início até preencher a seleção
+	Start to Insertion	Do início até o ponto de inserção
+	Starting Number	Número inicial
+	Steep Breakpoint Smoothing Time	Tempo de suavização de pontos íngremes
+	Step Input...	Entrada passo a passo...
+	Stereo	Estéreo
+	Stop (Space)	Parar (Espaço)
+	Stop at Shuttle Speed Zero	Parar na velocidade zero do shuttle
+	stop recording before changing the audio device	pare a gravação antes de alterar o dispositivo de áudio
+	Stop recording before recovering other work.	Pare a gravação antes de recuperar outro trabalho.
+	Stop recording first	Pare a gravação primeiro
+@msg	stop recording first	pare a gravação primeiro
+	stopped asking for audio	parou de solicitar áudio
+	Store Plugin State	Armazenar estado do plugin
+	Strength %	Intensidade %
+	stretch	alongamento
+@msg	stretch ratio {ratio} is outside 0.1..10	a razão de esticamento {ratio} está fora de 0,1 a 10
+	Stretch...	Alongar...
+	Strip	Canal
+	Strip Silence	Remover silêncio
+	Strip Silence Rectangles	Retângulos de remoção de silêncio
+	Sub	Sub
+	Sub Counter	Subcontador
+	SubHarm	SubHarm
+	Subharmonic	Subharmônico
+	SubSynth	SubSynth
+	Subtractive Synth	Sintetizador subtrativo
+	Suffix	Sufixo
+	Suppress Automation Write-To Warnings	Suprimir avisos de gravação de automação
+	Suppress Name Dialog when Creating New Playlists	Suprimir o diálogo de nome ao criar novas playlists
+	Surround pan: drag the puck · double-click: front centre · Alt-drag: divergence	Panorama surround: arraste o controle · clique duplo: centro frontal · Alt+arraste: divergência
+	Sustain	Sustentação
+	Swing %	Swing %
+	Sync Point	Ponto de sincronização
+	Synchronization	Sincronização
+	System Usage	Uso do sistema
+	Tab	Tab
+	Tab Respects Breakpoints in Automation Lanes	Tab respeita os pontos nas faixas de automação
+	Tab to Transient	Tabulação até o transiente
+	Tagged Loop Files Only	Somente arquivos de loop com marcação
+	Target Playlist	Playlist de destino
+	Task Manager	Gerenciador de tarefas
+	TCE Edit to Timeline Selection	Edição TCE para seleção da linha do tempo
+	Tempo	Andamento
+	Tempo (BPM)	Andamento (BPM)
+	Tempo Change	Mudança de andamento
+	Tempo Change (BPM)	Mudança de andamento (BPM)
+	Tempo Editor	Editor de andamento
+	Tempo Operations	Operações de andamento
+	Tempo Operations Window	Janela de operações de andamento
+	Tempo Sync	Sincronia de andamento
+	Text for naming the clips that editing makes from the selected clips:	Texto para nomear os clipes criados ao editar os clipes selecionados:
+@msg	that playlist is already active	essa playlist já está ativa
+	The audio engine did not answer when the pass ended: the last MIDI notes played may be missing from the take	O mecanismo de áudio não respondeu quando a passagem terminou: as últimas notas MIDI tocadas podem estar faltando no take
+	the audio engine hit an internal error (see the log)	o mecanismo de áudio encontrou um erro interno (veja o registro)
+	The audio settings were changed outside this window; your unapplied changes were replaced.	As configurações de áudio foram alteradas fora desta janela; suas alterações não aplicadas foram substituídas.
+	the clip "{name}"	o clipe "{name}"
+@msg	the clip has no clip effects	o clipe não tem efeitos de clipe
+@msg	the clip is locked	o clipe está bloqueado
+@msg	the clip is too long to stretch: one render holds at most {secs} s of {channels}-channel audio	o clipe é longo demais para esticar: uma renderização comporta no máximo {secs} s de áudio de {channels} canais
+@msg	the clip's audio is not loaded	o áudio do clipe não está carregado
+	the clipboard is empty	a área de transferência está vazia
+@msg	the clips can't land there: past the last track, or on a track that can't hold them	os clipes não podem ficar ali: além da última pista ou em uma pista que não os comporta
+	The device allows {}–{} samples; it runs at its default buffer, {} samples.	O dispositivo aceita {}–{} amostras; ele funciona com o buffer padrão, {} amostras.
+	The device allows {}–{} samples; it runs at its default buffer.	O dispositivo aceita {}–{} amostras; ele funciona com o buffer padrão.
+	The device did not take {} samples; it runs at its default buffer, {} samples.	O dispositivo não aceitou {} amostras; ele funciona com o buffer padrão, {} amostras.
+	The device did not take {} samples; it runs at its default buffer.	O dispositivo não aceitou {} amostras; ele funciona com o buffer padrão.
+	The device runs at {} samples, not {}.	O dispositivo funciona com {} amostras, não {}.
+	The device runs only at {} samples.	O dispositivo funciona apenas com {} amostras.
+	The disk is too slow: this take has lost {lost} ms of input so far.	O disco está muito lento: esta gravação perdeu {lost} ms de entrada.
+	the file "{name}"	o arquivo "{name}"
+	The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	A mixagem é processada em blocos de 512 amostras; o tamanho do buffer define a latência do dispositivo.
+@msg	the range contains more than 10,000 grid boundaries	o intervalo contém mais de 10.000 limites de grade
+@msg	the sampler has no parameter `{k}`	o sampler não tem o parâmetro `{k}`
+@msg	the sampler is not available	o sampler não está disponível
+@msg	the scan was stopped	a análise foi interrompida
+@msg	the selection is empty	a seleção está vazia
+@msg	the selection is not a looped clip	a seleção não é um clipe em loop
+@msg	the selection is too short	a seleção é curta demais
+@msg	the selection must cover a clip start, end or the boundary between two clips	a seleção deve cobrir o início ou o fim de um clipe, ou o limite entre dois clipes
+	the session has no tracks	a sessão não tem faixas
+@msg	the session has no Video track	a sessão não tem pista de vídeo
+	the session has not been saved	a sessão não foi salva
+@msg	the target length must be between 1 sample and {secs} s	o comprimento de destino deve ficar entre 1 amostra e {secs} s
+@msg	the target playlist is the main playlist	a playlist de destino é a playlist principal
+@msg	the track has no instrument	a pista não tem instrumento
+@msg	the track has no playlist	a pista não tem playlist
+@msg	the track's instrument is not the sampler	o instrumento da pista não é o sampler
+@msg	the Video track has no clips	a pista de vídeo não tem clipes
+@msg	there is no audio to prepare	não há áudio a preparar
+	These settings are saved as you change them; Cancel doesn't undo them.	Estas configurações são salvas assim que você as altera; Cancelar não as desfaz.
+	Thin	Compactar
+	Thin All	Simplificar tudo
+	This plugin has no editor of its own, or it is not loaded	Este plugin não tem editor próprio ou não está carregado
+	This preference is not available yet.	Esta preferência ainda não está disponível.
+	Threshold dB	Limiar (dB)
+	Ticks	Ticks
+	Tile	Organizar em mosaico
+	Tile Horizontal	Mosaico horizontal
+	Tile Vertical	Mosaico vertical
+	Time	Tempo
+	Time (seconds)	Tempo (segundos)
+	Time Compression / Expansion	Compressão / expansão de tempo
+	Time Compression Expansion	Compressão e expansão de tempo
+	Time Lock/Unlock	Bloquear/desbloquear tempo
+	Time Mode	Modo de tempo
+	Time Operations	Operações de tempo
+	Time Operations Window	Janela de operações de tempo
+	Time Scale	Escala de tempo
+	Time Shift	Deslocamento de tempo
+	Time Stretch	Time stretch
+	Timebase	Base de tempo
+	Timebase: samples	Base de tempo: amostras
+	Timebase: ticks	Base de tempo: ticks
+	Timecode	Timecode
+	Timecode 2	Timecode 2
+	Timecode burn-in	Sobreposição de timecode
+	Timecode Rate	Taxa de timecode
+	Timecode rate	Taxa de timecode
+	Timeline Insertion and Play Start Follow Playback	A inserção na linha do tempo e o início da reprodução acompanham a reprodução
+	times	vezes
+	To Current Automation Type	Para o tipo de automação atual
+	To File Boundaries	Até os limites do arquivo
+	To File End	Até o fim do arquivo
+	To File Start	Até o início do arquivo
+	To Fill Selection	Até preencher a seleção
+	To Selection	Até a seleção
+	Toggle Group Active	Alternar grupo ativo
+	Toggle Mix/Edit	Alternar mixagem/edição
+	Toggle Recent Playlist	Alternar playlist recente
+	Tom Decay	Decaimento do tom
+	Tom Tune	Ajuste do tom
+	Tone	Tom
+@msg	too many tempo events: use a coarser resolution	eventos de andamento demais: use uma resolução mais grossa
+@msg	too much audio to generate in one command	áudio demais para gerar em um único comando
+	Touch	Toque
+	touch	toque
+	Touch Timeout	Tempo limite do Touch
+	Touch/Latch	Toque/Retenção
+	touch/latch	toque/retenção
+	Track	Faixa
+	Track and Master Meter Types	Tipos de medidor de pista e master
+	Track and Master Meter Types Linked	Tipos de medidor de pista e master vinculados
+	Track Collaboration	Colaboração de pistas
+	Track Color	Cor da faixa
+	Track Comments	Comentários da faixa
+	Track Height	Altura da faixa
+	Track Input	Entrada da faixa
+	Track kind	Tipo de faixa
+	Track Lane	Faixa de trilhas
+	Track Lane Color	Cor da faixa de trilhas
+	Track List	Lista de faixas
+	Track Meters	Medidores de pista
+	Track Number	Número da faixa
+	Track options	Opções da faixa
+	Track Output	Saída da faixa
+	Track Position Numbers Stay with Hidden Tracks	Os números de posição das pistas permanecem com as pistas ocultas
+	Track Presets	Predefinições de faixa
+	Track Timebase	Base de tempo da faixa
+	Track tint in the Edit window	Tonalidade das faixas na janela Edit
+	Track Transcription Lane	Faixa de transcrição
+	Track Type	Tipo de pista
+	Track View	Visualização da faixa
+	Track view for {}	Visualização da faixa {}
+	Track — Save Track Preset	Pista — Salvar predefinição de pista
+	TrackPunch	TrackPunch
+	TRACKS	FAIXAS
+	Tracks	Faixas
+	Tracks and Groups	Pistas e grupos
+	Tracks: {}	Faixas: {}
+	Transcript	Transcrição
+	Transcription Settings...	Configurações de transcrição...
+	Transmit Play Selections	Transmitir seleções de reprodução
+	Transmit Solos	Transmitir solos
+	Transport	Transporte
+	Transport Online	Transporte conectado
+	Transport Record Lock	Bloqueio de gravação do transporte
+	Transport Status	Status do transporte
+	Transpose	Transpor
+	transpose	transpor
+	Transpose...	Transpor...
+	Trim	Ajustar
+	trim	trim
+	Trim and Downmix	Ajustar e reduzir canais
+	Trim Clip	Aparar clipe
+	Trim Playlist	Ajustar playlist
+	Trim to All Enabled	Ajustar a todos os habilitados
+	Trim to Current	Ajustar ao atual
+	Triplet	Tercina
+	TShift	TShift
+	Type to search preferences	Digite para pesquisar as preferências
+	UI Customization	Personalização da interface
+	UI frame time: {:.1} ms	Tempo do quadro da interface: {:.1} ms
+	UI Theme	Tema da interface
+	UNDO HISTORY	HISTÓRICO DE DESFAZER
+	Undo History	Histórico de desfazer
+	Undo steps: {}	Etapas para desfazer: {}
+	Undo {l}	Desfazer: {l}
+	Unfreeze	Descongelar
+	Ungroup All	Desagrupar tudo
+	Universe	Visão geral
+@msg	unknown `group`	`group` desconhecido
+@msg	unknown action `{name}`	ação desconhecida `{name}`
+@msg	unknown automation param `{name}`	parâmetro de automação desconhecido `{name}`
+@msg	unknown bus `{name}`	bus desconhecido `{name}`
+@msg	unknown command `{c}`	comando desconhecido `{c}`
+@msg	unknown focus `{name}`	foco desconhecido `{name}`
+@msg	unknown fold_down `{name}` (use "stereo")	fold_down desconhecido `{name}` (use "stereo")
+@msg	unknown format	formato desconhecido
+@msg	unknown format `{name}`	formato desconhecido `{name}`
+@msg	unknown grid value or format	valor ou formato de grade desconhecido
+@msg	unknown height	altura desconhecida
+@msg	unknown kind `{name}`	tipo desconhecido `{name}`
+	Unknown label	Rótulo desconhecido
+@msg	unknown memory location (give `number`, `id` or `name`)	local de memória desconhecido (informe `number`, `id` ou `name`)
+@msg	unknown mode	modo desconhecido
+@msg	unknown mode `{name}`	modo desconhecido `{name}`
+@msg	unknown nudge value or format	valor ou formato de nudge desconhecido
+@msg	unknown plugin	plugin desconhecido
+@msg	unknown plugin `{name}`	plugin desconhecido `{name}`
+@msg	unknown process `{name}`	processo desconhecido `{name}`
+@msg	unknown ruler	régua desconhecida
+@msg	unknown tool	ferramenta desconhecida
+@msg	unknown track	pista desconhecida
+	Unknown vendor	Fabricante desconhecido
+@msg	unknown view `{name}`	visualização desconhecida `{name}`
+	Unloop	Desativar loop
+	Unloop...	Desativar loop...
+	Unsaved Changes	Alterações não salvas
+	unsaved changes	alterações não salvas
+	unsaved changes and an unfinished recording	alterações não salvas e uma gravação inacabada
+@msg	unsupported: {why}	não suportado: {why}
+	Update Active Configuration	Atualizar configuração ativa
+	Update check is not supported in the web browser.	A verificação de atualizações não é compatível com o navegador.
+	Updated by ArtCraft Launcher.	Atualizado pelo ArtCraft Launcher.
+	Upper Gain	Ganho superior
+	Upper Solo	Solo superior
+	Use	Usar
+	Use Absolute Pan Linking	Usar vinculação de pan absoluta
+@msg	use F+FF, e.g. 12+08	use F+FF, por exemplo 12+08
+	Use F11 for Wait for Note	Usar F11 para Aguardar nota
+	Use MIDI to Tap Tempo	Usar MIDI para marcar o andamento
+	Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	Use Reconectar dispositivo de áudio em Configurar › Mecanismo de reprodução, ou reinicie o SoundCraft.
+	Use Reconnect audio device in Setup › Playback Engine.	Use Reconectar dispositivo de áudio em Configurar › Mecanismo de reprodução.
+	Use Separate Play and Stop Keys	Usar teclas separadas de reproduzir e parar
+	User Media and Settings Location	Local da mídia e das configurações do usuário
+	User presets need the desktop app.	As predefinições do usuário exigem o aplicativo para desktop.
+	User Time Stamp	Registro de data e hora do usuário
+	Uses the edit selection.	Usa a seleção de edição.
+	Value in {suffix}	Valor em {suffix}
+	Vari-Fi	Vari-Fi
+	vca	vca
+	VCA Master	Master VCA
+	Vel +10	Velocidade +10
+	Vel −10	Velocidade −10
+	Velocity	Velocidade
+	Velocity +	Velocidade +
+	Velocity Sens	Sensibilidade à velocidade
+	VENUE Channel Names as Track Names	Usar nomes de canais VENUE como nomes de faixas
+	Version {}	Versão {}
+	Vertical MIDI Zoom	Zoom vertical MIDI
+	video	vídeo
+	Video Sync Offset...	Deslocamento de sincronização de vídeo...
+	Video Track	Faixa de vídeo
+	Video Track Offline	Faixa de vídeo indisponível
+	Video Track Online	Faixa de vídeo conectada
+	Video Universe	Universo de vídeo
+	Video...	Vídeo...
+	View	Visualizar
+	View Flags	Indicadores de visualização
+	Views	Visualizações
+	Voice for {}	Voz da faixa {}
+	Voice: dyn plays the track, off makes it inactive	Voz: dyn reproduz a faixa; off a desativa
+	volume	Volume
+	VST3	VST3
+	VU	VU
+	Warnings & Dialogs	Avisos e diálogos
+	Waveform	Forma de onda
+	waveform	Forma de onda
+	Waveform Zoom	Zoom da forma de onda
+	Waveform zoom in (Cmd+Alt+])	Aumentar zoom da forma de onda (Cmd+Alt+])
+	Waveforms	Formas de onda
+	Wet Solo	Solo wet
+	Whole File	Arquivo inteiro
+	Whole note	Nota inteira
+	Window configuration could not be restored: {error}	Não foi possível restaurar a configuração da janela: {error}
+	Window Configuration List	Lista de configurações de janela
+	Window Configurations	Configurações de janela
+	Without a name, the clips keep their names.	Sem nome, os clipes mantêm seus nomes.
+	Workspace	Área de trabalho
+	Workspaces to Front	Áreas de trabalho para frente
+	Write	Gravação
+	write	gravação
+	Write Automation	Gravar automação
+	Write automation for the selected tracks:	Gravar automação nas faixas selecionadas:
+	Write MIDI Real-Time Properties	Gravar propriedades MIDI em tempo real
+	Write to All Enabled	Gravar em todos os habilitados
+	Write to Current	Gravar na atual
+	Write to Notes	Gravar nas notas
+	Write Trim Automation	Gravar automação de ajuste
+	X-OR (Cancels Previous Solo)	X-OR (cancela o solo anterior)
+	Zeros	Zeros
+	Zoom By	Zoom em
+	Zoom In	Aumentar zoom
+	Zoom in (Cmd+])	Aumentar zoom (Cmd+])
+	Zoom Out	Diminuir zoom
+	Zoom out (Cmd+[)	Diminuir zoom (Cmd+[)
+	Zoom Preset	Predefinição de zoom
+	Zoom preset (click to recall, Cmd-click to store)	Predefinição de zoom (clique para recuperar, Cmd-clique para gravar)
+	Zoom Presets	Predefinições de zoom
+	Zoom to Selection	Zoom na seleção
+	Zoom Toggle	Alternar zoom
+	Zoom Toggle (E)	Alternar zoom (E)
+	Zoom Toggle Follows Edit Selection	A alternância de zoom acompanha a seleção de edição
+	Zoomer	Zoom
+	{bars} bars	{bars} compassos
+	{b}-bit	{b} bits
+	{clips} and {files}	{clips} e {files}
+	{name} (not connected)	{name} (não conectado)
+@msg	{name} (video): {why}	{name} (vídeo): {why}
+	{name} clip preview	{name}, prévia dos clipes
+	{name} loaded into the sampler	{name} carregado no sampler
+	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{name} em {track} produziu áudio inválido, então foi desativado até a reprodução parar ou começar novamente.
+	{name} send level	Nível de envio de {name}
+	{name} · Send {letter}	{name} · Envio {letter}
+@msg	{name}: file is too large to import	{name}: o arquivo é grande demais para importar
+@msg	{name}: no audio	{name}: sem áudio
+@msg	{name}: too long for a sample (ten minutes of 192 kHz stereo at most)	{name}: longo demais para um sample (no máximo dez minutos de estéreo a 192 kHz)
+	{n} ch	{n} canais
+	{n} clips on the timeline, which are removed too.	{n} clipes na linha do tempo, que também serão removidos.
+	{n} tracks	{n} faixas
+	{n} {unit} ago	há {n} {unit}
+	{n} {unit}s ago	há {n} {unit}s
+	{n} {what}s	{n} {what}s
+	{path}\nnot found	{path}\nnão encontrado
+@msg	{path} already exists: pass `replace: true` to replace it	{path} já existe: passe `replace: true` para substituí-lo
+@msg	{path} is not valid Unicode	{path} não é Unicode válido
+@msg	{path}: not a regular file	{path}: não é um arquivo comum
+@msg	{path}: not a SoundCraft track preset	{path}: não é um preset de pista do SoundCraft
+@msg	{path}: too large to import	{path}: grande demais para importar
+	{question} Your changes will be lost.	{question} Suas alterações serão perdidas.
+	{seconds:.2} s	{seconds:.2} s
+	{sr} Hz{note}	{sr} Hz{note}
+	{undo}   {ms:.1} ms/frame	{undo}   {ms:.1} ms/quadro
+	{v} {unit}	{v} {unit}
+	{}  (missing)	{}  (ausente)
+	{} / {} / {}{}	Faixa: {} / Playlist: {} / Clipe: {}{}
+	{} @ {} Hz	{} a {} Hz
+	{} audio clips checked · {} issues	{} clipes de áudio verificados · {} problemas
+	{} ch	{} canais
+	{} contributors · {} commits	{} colaboradores · {} commits
+	{} folder	{} (pasta)
+	{} folder: {}	{} (pasta): {}
+	{} for {}	{} para {}
+	{} object track(s)	{} faixa(s) de objeto
+	{} pan {}	{} pan {}
+	{} samples	{} amostras
+	{} volume	Volume de {}
+	{} · {} Hz · {} ch	{} · {} Hz · {} canais
+	{} · {} Hz · {} ch · {}	{} · {} Hz · {} canais · {}
+	{} · {} Hz · {} · {} · {}	{} · {} Hz · {} · {} · {}
+	{} — {} from channel {}	{} — {} do canal {}
+	{}: missing	{}: ausente
+	·	·
+	ΔLOC	ΔLOC
+	“{name}” has {what} from an earlier run, autosaved {age}.	“{name}” tem {what} de uma execução anterior, salvo automaticamente {age}.
+@msg	“{name}” would need {reps} loops to fill that; a clip loops at most {max} times	“{name}” precisaria de {reps} repetições para preencher isso; um clipe repete no máximo {max} vezes
+	“{}” already exists. Do you want to replace it?	“{}” já existe. Deseja substituí-lo?
+	−	−
+	−LOC	−LOC
+	−∞	−∞
+	♩ = {bpm:.2}   {n}/{d}	♩ = {bpm:.2}   {n}/{d}
+	⬆	⬆
+	🔍 Find clips	🔍 Localizar clipes
