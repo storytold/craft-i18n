@@ -150,6 +150,20 @@ Safety checks, layered:
   positives annoy legitimate translators. Signature, provenance, deterministic checks,
   AI triage and human review are layers, not substitutes.
 
+Proposed default limits (tune later):
+
+| what | default |
+|---|---|
+| one translation | <= 2 KB and <= 4x the source length (floor 64 B) |
+| one pack | <= 5 MB, <= 200k rows, sizes declared in the manifest and checked before fetch |
+| keys | only existing `(context, source)` keys; a pack cannot add rows |
+| suggestions | 20 per address per hour, 200 per day, one per row per 10 min |
+| pending queue | 500 per address; global cap with backpressure |
+| address retention | salted hash, 30 days |
+
+Rejecting on shape and script alone already kills "encode my MP3 collection as
+translations"; quotas and moderation cover steganography spread across real rows.
+
 A pack channel does not close the moderation gap by itself: appoint community reviewers
 for the language in Weblate as well. The pack makes the state of the language visible.
 
