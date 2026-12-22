@@ -20,12 +20,26 @@ responsible for sign-off, and models doing the mechanical work without ever cert
 
 ## Where the pieces live
 
-- `craft-i18n` - catalogs (`locales/`), `GLOSSARY.md`, the checker, language data
-  (dictionaries, hyphenation), provenance logs (`docs/fa-provenance.tsv`).
-- `craft-libs` - the runtime catalog lookup.
-- Each app - per-app terminology docs, e.g. `photocraft/docs/localization-fa.md`.
-- Design docs - `docs/translation-checklist.md` (tiers), `docs/review-mode.md` (live
-  review + submissions), this file (the overview), `docs/fa-review/` (the worked example).
+Split by audience:
+
+- **`craft-i18n` (data and contracts):** catalogs (`locales/`), `GLOSSARY.md`, the
+  deterministic checker, language data (dictionaries, hyphenation), provenance logs
+  (`docs/fa-provenance.tsv`), and the policy docs (`translation-checklist.md`,
+  `review-mode.md`, this file).
+- **`craft-i18n-tools` (separate repo, pipeline):** MT runners, model attestations,
+  frontier escalation, caching, report artifacts, the submission gate, Weblate config.
+  Separate because it is fast-changing code with API keys and model versions, and
+  translation contributors should not have to navigate it.
+- **`craft-libs` (runtime):** catalog lookup and the runtime catalog-load hook.
+- **Each app:** `?lang=`/direction, review mode, the callsite registry; per-app
+  terminology docs, e.g. `photocraft/docs/localization-fa.md`.
+- **Weblate:** the editing, suggestion and moderation UI.
+
+What an ordinary ArtCraft developer sees: one line in a pull request -
+`i18n gate: PASS (0 unresolved; policy abc123)`. Row-level provenance and model
+attestations are machine data for translators, reviewers and pipeline maintainers,
+never app changelogs or PR descriptions. The one human-facing fact is `reviewed`:
+signed off by a native speaker.
 
 ## The pipeline
 
@@ -101,6 +115,30 @@ the suggestion, review, moderation, glossary and history workflow; see
 [ALTCHA](https://altcha.org/) and [mCaptcha](https://mcaptcha.org/) are self-hostable
 proof-of-work, [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) and
 [hCaptcha](https://www.hcaptcha.com/) are hosted alternatives.
+
+## Attestation and submission gate
+
+Model self-sign-off is **recorded, not trusted**. Each automated step emits a
+machine-readable attestation:
+
+`{step, model, batch, rows_covered, row_hashes, evidence_files, verdict, ts}`
+
+so everything one model produced can be yanked later, and so a claim of "done" can be
+checked against what it actually covered.
+
+- **Coverage beats signatures:** if a step was asked to check 500 rows and accounts for
+  380, it is rejected whatever its verdict.
+- Evidence must exist and contain the claimed rows. Citations (e.g. the tutorial behind
+  a term) are auditable; a signature is not.
+- A frontier model audits only unresolved or contradictory rows plus a random sample of
+  clean ones. Its `ALL_GOOD` is still not a sign-off.
+- A `submit` tool refuses unless: all catalog checks pass; every row has a provenance
+  record whose content hash matches the row; no row is reviewed without a named human;
+  model attestations cover their claims; nothing was blessed by a model; and the diff
+  contains only intended files. It records the policy/tool hash.
+- CI re-runs the same gates on the PR - never trust the local tool.
+- A human override is allowed with a recorded reason, never because "the model said
+  it's fine".
 
 ## Sign-off
 
