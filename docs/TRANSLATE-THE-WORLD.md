@@ -283,6 +283,16 @@ a native speaker must confirm before applying anything.
 - Do not build per-language WASM binaries.
 - Not a CAT-tool replacement: Weblate is the editor, the app is the preview.
 
+## Open questions
+
+- **Localised loading screen in the web build.** Should the web shell get a tiny
+  *external* boot script (not inline) that reads `location.search`, swaps the static
+  loading/stalled/stopped text, then loads the module? It works in every deployment, but
+  it is JavaScript on a Rust-only page - a policy change that needs blessing. Note it
+  would need its own copy of the loading strings, which would drift from the catalog
+  unless generated from craft-i18n. Alternatives if not: language-neutral loading text,
+  or server-side injection of the text.
+
 ## TODO - demo backlog
 
 In progress: `?lang=` override, `&dir=` toggle, terminology consistency checker.
