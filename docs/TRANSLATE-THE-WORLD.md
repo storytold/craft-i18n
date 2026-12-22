@@ -134,3 +134,33 @@ a native speaker must confirm before applying anything.
 - Do not mark a catalog reviewed from automated checks alone.
 - Do not build per-language WASM binaries.
 - Not a CAT-tool replacement: Weblate is the editor, the app is the preview.
+
+## TODO - demo backlog
+
+In progress: `?lang=` override, `&dir=` toggle, terminology consistency checker.
+
+Short term (S = hours, M = a day or two):
+
+- [ ] S: provenance coverage check - every catalog row has a provenance row; add a
+      `reviewed` origin and validate it.
+- [ ] S: script/font coverage report - scripts used per catalog vs the font stack, to
+      catch tofu before a demo.
+- [ ] S: CAPTCHA/PoW demo page - ALTCHA or mCaptcha in front of a mock suggestion queue.
+- [ ] M: static review page (HTML+JS, no server) - browse a catalog in order, search
+      English or target text, context/placeholder/glossary hints, export a patch.
+- [ ] M: review overlay lite in the app - a `tr()` wrapper records visible strings;
+      `?review=1` draws a hover highlight and a side panel with status. This is the
+      callsite registry the full spec needs.
+- [ ] M: Weblate deep-link URL builder plus unit tests (demo once an instance exists).
+- [ ] M: real `&revision=n` - a runtime catalog-load hook in craft-libs and a dev
+      endpoint serving catalog TSVs by git revision (`revision=shipped|draft` first).
+
+Later (L):
+
+- [ ] back-translation and grammar-checker delta automation (Tier 2), then frontier
+      escalation for unresolved rows.
+- [ ] anonymous submission backend with a moderation queue (mock first), reputation and
+      bans.
+- [ ] refresh the per-language capability table and repeat the worked example per
+      language.
+- [ ] self-hosted Weblate instance with the suggestion/review workflow.
