@@ -1,0 +1,875 @@
+# Français (fr) interface catalog for FontCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Library sidebar	Barre latérale de la bibliothèque
+	Resize sidebar	Redimensionner la barre latérale
+	Library actions	Actions de la bibliothèque
+	Places	Emplacements
+	All Fonts	Toutes les polices
+	Recently Added	Ajoutées récemment
+	Favourites	Favoris
+	Smart Filters	Filtres intelligents
+	Tags	Étiquettes
+	Folders	Dossiers
+	Online	En ligne
+	Google Fonts and Noto	Google Fonts et Noto
+	Add Folder…	Ajouter un dossier…
+	Add a Folder of Fonts	Ajouter un dossier de polices
+	Remove from Library…	Retirer de la bibliothèque…
+	Remove {folder} from the library?	Retirer {folder} de la bibliothèque ?
+	The folder and its fonts stay on your computer. Collections, tags and favourites keep their fonts, and get them back if you add the folder again.	Le dossier et ses polices restent sur votre ordinateur. Les collections, les étiquettes et les favoris conservent leurs polices et les retrouvent si vous ajoutez de nouveau le dossier.
+	Unavailable	Indisponible
+@plural	{n} folder can't be reached. Its fonts stay in the library as they were until it is back.|{n} folders can't be reached. Their fonts stay in the library as they were until they are back.	{n} dossier est inaccessible. Ses polices restent dans la bibliothèque telles quelles jusqu’à son retour.|{n} dossiers sont inaccessibles. Leurs polices restent dans la bibliothèque telles quelles jusqu’à leur retour.
+	Reading fonts: {done} of {total}	Lecture des polices : {done} sur {total}
+	Your library data couldn't be read	Les données de votre bibliothèque n’ont pas pu être lues
+	Folders, collections, tags and favourites can't be changed until you choose: restore the last backup, or start over with an empty library. The current file is kept beside it.	Les dossiers, collections, étiquettes et favoris ne peuvent pas être modifiés tant que vous n’avez pas choisi : restaurer la dernière sauvegarde, ou repartir d’une bibliothèque vide. Le fichier actuel est conservé à côté.
+	Restore Backup	Restaurer la sauvegarde
+	Start Over	Repartir de zéro
+	That didn't work: {error}	Cela n’a pas fonctionné : {error}
+	The library couldn't be changed: {error}	La bibliothèque n’a pas pu être modifiée : {error}
+	the library data can't be changed until you restore the backup or start over	les données de la bibliothèque ne peuvent pas être modifiées tant que vous n’avez pas restauré la sauvegarde ou recommencé à zéro
+	there is no backup to restore	il n’y a aucune sauvegarde à restaurer
+	the backup can't be read either	la sauvegarde est elle aussi illisible
+	Only folders can be added to the library.	Seuls des dossiers peuvent être ajoutés à la bibliothèque.
+	Add to the library	Ajouter à la bibliothèque
+	No font folders yet	Aucun dossier de polices pour l’instant
+	Add a folder of fonts, or drop one here. The fonts stay where they are.	Ajoutez un dossier de polices, ou déposez-en un ici. Les polices restent où elles sont.
+	No fonts here	Aucune police ici
+	Font families	Familles de polices
+@plural	{n} style|{n} styles	{n} style|{n} styles
+	Library toolbar	Barre d’outils de la bibliothèque
+	Search the library	Rechercher dans la bibliothèque
+	Name A–Z	Nom A–Z
+	Name Z–A	Nom Z–A
+	Recently added	Ajoutées récemment
+	Most styles	Le plus de styles
+	New Smart Filter…	Nouveau filtre intelligent…
+	Smart filter	Filtre intelligent
+	{name} copy	Copie de {name}
+	Delete the smart filter {name}?	Supprimer le filtre intelligent {name} ?
+	The fonts stay in your library.	Les polices restent dans votre bibliothèque.
+	Save Search as Smart Filter…	Enregistrer la recherche comme filtre intelligent…
+	Type something in the search field first.	Saisissez d’abord quelque chose dans le champ de recherche.
+	The library data can't be changed until you restore the backup or start over.	Les données de la bibliothèque ne peuvent pas être modifiées tant que vous n’avez pas restauré la sauvegarde ou recommencé à zéro.
+	Give the filter a name.	Donnez un nom au filtre.
+	New Smart Filter	Nouveau filtre intelligent
+	Edit Smart Filter	Modifier le filtre intelligent
+	Match	Correspondance
+	All rules	Toutes les règles
+	Any rule	N’importe quelle règle
+	Designer	Créateur
+	Foundry	Fonderie
+	Class	Classe
+	Automatic tag	Étiquette automatique
+	Tag	Étiquette
+	File format	Format de fichier
+	Variable font	Police variable
+	Favourite	Favori
+	Number of styles	Nombre de styles
+	Date added	Date d’ajout
+	is	est
+	is not	n’est pas
+	contains	contient
+	does not contain	ne contient pas
+	is before	est antérieur à
+	is after	est postérieur à
+	is fewer than	est inférieur à
+	is more than	est supérieur à
+	a date	une date
+	days ago	jours auparavant
+	Kind of date	Type de date
+	YYYY-MM-DD	AAAA-MM-JJ
+	Add Rule	Ajouter une règle
+	Remove Rule	Supprimer la règle
+	A rule this version doesn't know	Une règle que cette version ne connaît pas
+	This comparison isn't known to this version.	Cette version ne connaît pas cette comparaison.
+	This comparison doesn't apply to this field.	Cette comparaison ne s’applique pas à ce champ.
+	This value doesn't fit the field.	Cette valeur ne convient pas au champ.
+	Nothing has that name.	Rien ne porte ce nom.
+@plural	{n} family matches|{n} families match	{n} famille correspond|{n} familles correspondent
+	Sample text	Texte d’exemple
+	Each family's own sample	L’exemple propre à chaque famille
+	Tiles	Mosaïque
+	Too large to preview	Trop grande pour l’aperçu
+	Can't be previewed	Aperçu impossible
+	{family} styles	Styles de {family}
+	This family has no styles.	Cette famille n’a aucun style.
+	An active font's file can't be moved or renamed. Deactivate it first.	Le fichier d’une police active ne peut être ni déplacé ni renommé. Désactivez-la d’abord.
+	Can't be used: the file is damaged.	Inutilisable : le fichier est endommagé.
+	Details of {family}	Détails de {family}
+	the file header or a table directory can't be read	l’en-tête du fichier ou un répertoire de tables est illisible
+	it lists far more tables than a font has	il liste beaucoup plus de tables qu’une police n’en contient
+	the {table} table lies outside the file	la table {table} se trouve en dehors du fichier
+	the {first} and {second} tables share bytes	les tables {first} et {second} partagent des octets
+	the {table} table is missing	la table {table} est absente
+	the file has no glyph data	le fichier ne contient aucune donnée de glyphes
+	the {table} table can't be read	la table {table} est illisible
+	the header lacks the font magic number	l’en-tête ne contient pas le nombre magique d’une police
+	the units per em, {units}, are out of range	les unités par em, {units}, sont hors limites
+	the glyph locations go backwards	les emplacements des glyphes reculent
+	the glyph locations point past the end of the glyph table	les emplacements des glyphes pointent au-delà de la fin de la table des glyphes
+	the tables disagree on how many glyphs there are	les tables ne s’accordent pas sur le nombre de glyphes
+	the character map points to glyphs that don't exist	la table de caractères pointe vers des glyphes qui n’existent pas
+	it has no PostScript name	elle n’a pas de nom PostScript
+	its PostScript name is not valid	son nom PostScript n’est pas valide
+	the checksum of the {table} table is wrong	la somme de contrôle de la table {table} est incorrecte
+	the file's checksum adjustment is wrong	l’ajustement de la somme de contrôle du fichier est incorrect
+	it has no family name for Windows	elle n’a pas de nom de famille pour Windows
+	it has no version	elle n’a pas de version
+	Font family	Famille de polices
+	Collection or tag	Collection ou étiquette
+	New Collection	Nouvelle collection
+	New Tag	Nouvelle étiquette
+	Colour {n}	Couleur {n}
+	Delete the collection {name}?	Supprimer la collection {name} ?
+	Delete the tag {name}?	Supprimer l’étiquette {name} ?
+@plural	It holds {n} font. The font stays in the library.|It holds {n} fonts. The fonts stay in the library.	Elle contient {n} police. La police reste dans la bibliothèque.|Elle contient {n} polices. Les polices restent dans la bibliothèque.
+	Add to Collection	Ajouter à la collection
+	New Collection…	Nouvelle collection…
+	New Tag…	Nouvelle étiquette…
+	Remove from This Collection	Retirer de cette collection
+	Remove from This Tag	Retirer de cette étiquette
+	Add to Favourites	Ajouter aux favoris
+	Remove from Favourites	Retirer des favoris
+	Partly in this collection	En partie dans cette collection
+	Partly with this tag	En partie avec cette étiquette
+	The library data is read-only until you restore the backup or start over.	Les données de la bibliothèque sont en lecture seule tant que vous n’avez pas restauré la sauvegarde ou recommencé à zéro.
+	Serif	Empattement
+	Slab	Égyptienne
+	Sans	Sans empattement
+	Handwritten	Manuscrite
+	Blackletter	Gothique
+	Decorative	Décorative
+	Heavy	Très grasse
+	Condensed	Étroite
+	Wide	Large
+	High contrast	Fort contraste
+	Monoline	Monolinéaire
+	Large x-height	Grand œil
+	Small x-height	Petit œil
+	Add {family} to Favourites	Ajouter {family} aux favoris
+	Remove {family} from Favourites	Retirer {family} des favoris
+	Matching places	Emplacements correspondants
+	Search also finds	La recherche trouve aussi
+	Collections, tags and folders	Collections, étiquettes et dossiers
+	Collection: {name}	Collection : {name}
+	Tag: {name}	Étiquette : {name}
+	Smart filter: {name}	Filtre intelligent : {name}
+	Folder: {name}	Dossier : {name}
+@plural	{n} family|{n} families	{n} famille|{n} familles
+@plural	{n} selected|{n} selected	{n} sélectionnée|{n} sélectionnées
+	Needs Attention	Nécessite votre attention
+	Activate	Activer
+	Deactivate	Désactiver
+	Activate {family}	Activer {family}
+	Deactivate {family}	Désactiver {family}
+	{on} of {total} styles active	{on} styles actifs sur {total}
+	Installed	Installée
+	Installed on this computer	Installée sur cet ordinateur
+	Needs attention: some wanted styles aren't active	Nécessite votre attention : certains styles voulus ne sont pas actifs
+	Changing activation	Modification de l’activation
+	Another copy of FontCraft is managing activation.	Une autre copie de FontCraft gère l’activation.
+	Activation can't be changed: {reason}	L’activation ne peut pas être modifiée : {reason}
+	Font activation isn't available: {reason}	L’activation des polices n’est pas disponible : {reason}
+@plural	{n} font activated|{n} fonts activated	{n} police activée|{n} polices activées
+@plural	{n} font deactivated|{n} fonts deactivated	{n} police désactivée|{n} polices désactivées
+@plural	{n} skipped|{n} skipped	{n} ignorée|{n} ignorées
+	Partly active	Partiellement active
+	Waiting	En attente
+	Conflict	Conflit
+	Damaged	Endommagée
+	Fonts Need a Decision	Des polices nécessitent une décision
+	These fonts have the same name as a font on this computer or in this request. Choose what to do with each. The other fonts in the request are already done.	Ces polices portent le même nom qu’une police de cet ordinateur ou de cette demande. Choisissez quoi faire pour chacune. Les autres polices de la demande sont déjà traitées.
+@plural	{n} font needs a decision|{n} fonts need a decision	{n} police nécessite une décision|{n} polices nécessitent une décision
+	In your library: {detail}	Dans votre bibliothèque : {detail}
+	Already on this system: {detail}	Déjà sur ce système : {detail}
+	Active from your library: {detail}	Active depuis votre bibliothèque : {detail}
+	shipped with the system	fournie avec le système
+	font store	magasin de polices
+	installed by you or another app	installée par vous ou par une autre app
+	Blocked: the system ships a font with this name, so this one can't be activated.	Bloquée : le système fournit une police de ce nom, donc celle-ci ne peut pas être activée.
+	Skip	Ignorer
+	Activate anyway	Activer quand même
+	Keep the active one	Garder celle qui est active
+	Use this one	Utiliser celle-ci
+	Choice for {font}	Choix pour {font}
+	Apply to all like this	Appliquer à toutes les polices semblables
+	{font}: several files in this request have this name. Only one can be active.	{font} : plusieurs fichiers de cette demande portent ce nom. Un seul peut être actif.
+	Use one of the files for {font}	Utiliser l’un des fichiers pour {font}
+	Damaged files	Fichiers endommagés
+	These files can't be activated.	Ces fichiers ne peuvent pas être activés.
+@plural	{n} active font is waiting for a folder that isn't connected.|{n} active fonts are waiting for a folder that isn't connected.	{n} police active attend un dossier qui n’est pas connecté.|{n} polices actives attendent un dossier qui n’est pas connecté.
+	{folder} is connected again. Its active fonts are on.	{folder} est de nouveau connecté. Ses polices actives sont activées.
+@plural	{n} active font's file is gone from the library.|{n} active fonts' files are gone from the library.	Le fichier de {n} police active a disparu de la bibliothèque.|Les fichiers de {n} polices actives ont disparu de la bibliothèque.
+@plural	{n} font is blocked: its file is damaged, or it would replace a font the system ships.|{n} fonts are blocked: their files are damaged, or they would replace fonts the system ships.	{n} police est bloquée : son fichier est endommagé, ou elle remplacerait une police fournie par le système.|{n} polices sont bloquées : leurs fichiers sont endommagés, ou elles remplaceraient des polices fournies par le système.
+@plural	{n} font wasn't found in the library.|{n} fonts weren't found in the library.	{n} police est introuvable dans la bibliothèque.|{n} polices sont introuvables dans la bibliothèque.
+@plural	{n} font couldn't be activated.|{n} fonts couldn't be activated.	{n} police n’a pas pu être activée.|{n} polices n’ont pas pu être activées.
+	Activation changes couldn't be saved: {error}	Les modifications d’activation n’ont pas pu être enregistrées : {error}
+	Activation is read-only	L’activation est en lecture seule
+	The record of active fonts can't be used ({reason}). Fonts can't be activated or deactivated until you restore its backup.	Le registre des polices actives est inutilisable ({reason}). Les polices ne peuvent être ni activées ni désactivées tant que vous n’avez pas restauré sa sauvegarde.
+	Active fonts stay on until you log out; the app turns them back on when it starts. Deactivating a font turns it off at once.	Les polices actives restent activées jusqu’à la fermeture de session ; l’app les réactive à son démarrage. Désactiver une police la désactive immédiatement.
+	Active fonts stay on across restarts. Deactivating a font turns it off at once.	Les polices actives restent activées après un redémarrage. Désactiver une police la désactive immédiatement.
+	Deactivate all fonts when the app quits	Désactiver toutes les polices à la fermeture de l’app
+	Deactivate All Now	Tout désactiver maintenant
+	Library panes	Volets de la bibliothèque
+	Resize details	Redimensionner les détails
+	Search bar	Barre de recherche
+	The fonts of the Craft App Suite, and the font collections to add to them.	Les polices de la suite Craft App Suite, et les collections de polices à y ajouter.
+	Sort and Filter	Trier et filtrer
+	Samples	Exemples
+@plural	{n} active font in this folder will be deactivated.|{n} active fonts in this folder will be deactivated.	{n} police active de ce dossier sera désactivée.|{n} polices actives de ce dossier seront désactivées.
+	Swap Colours	Inverser les couleurs
+	Start	Début
+	End	Fin
+	Add › New Collection	Ajouter › Nouvelle collection
+	Saved searches go here	Les recherches enregistrées apparaissent ici
+	Drag fonts onto a tag	Faites glisser des polices sur une étiquette
+	Add › Add Folder	Ajouter › Ajouter un dossier
+	Details tabs	Onglets des détails
+	Family	Famille
+	Collections and tags	Collections et étiquettes
+	Active in all apps	Actives dans toutes les apps
+	Not active	Inactive
+	Installed — always available	Installée — toujours disponible
+@plural	Waiting: {n} wanted style isn't active|Waiting: {n} wanted styles aren't active	En attente : {n} style voulu n’est pas actif|En attente : {n} styles voulus ne sont pas actifs
+	Added	Ajoutée
+	Looks	Aspect
+	PostScript name	Nom PostScript
+	File size	Taille du fichier
+	Copy PostScript Name	Copier le nom PostScript
+	Integrity	Intégrité
+	Technical notes	Notes techniques
+	No problems found	Aucun problème détecté
+	No fonts in this collection yet	Aucune police dans cette collection pour l’instant
+	No fonts have this tag yet	Aucune police n’a cette étiquette pour l’instant
+	Drag fonts onto it in the sidebar.	Faites-y glisser des polices depuis la barre latérale.
+	No favourites yet	Aucun favori pour l’instant
+	Mark a family with the star to find it here.	Marquez une famille avec l’étoile pour la retrouver ici.
+	No active fonts	Aucune police active
+	Activate a family with its circle.	Activez une famille avec son cercle.
+	Greek	Grec
+	Cyrillic	Cyrillique
+	Armenian	Arménien
+	Georgian	Géorgien
+	Hebrew	Hébreu
+	Arabic	Arabe
+	Gurmukhi	Gurmukhî
+	Tamil	Tamoul
+	Telugu	Télougou
+	Thai	Thaï
+	Tibetan	Tibétain
+	Myanmar	Birman
+	Sinhala	Cingalais
+	Ethiopic	Éthiopien
+	Math	Maths
+	Features	Fonctionnalités
+	{size} pt: {text}	{size} pt : {text}
+	Reading the axes	Lecture des axes
+	The axes of this style could not be read.	Les axes de ce style n’ont pas pu être lus.
+@plural	{n} palette|{n} palettes	{n} palette|{n} palettes
+	SVG (not shown)	SVG (non affiché)
+	By Script	Par script
+	This font has no features to turn on	Cette police n’a aucune fonctionnalité à activer
+	Lining figures	Chiffres alignés
+	Oldstyle figures	Chiffres elzéviriens
+	Proportional figures	Chiffres proportionnels
+	Tabular figures	Chiffres tabulaires
+	Slashed zero	Zéro barré
+	Small capitals	Petites capitales
+	Capitals to small capitals	Capitales en petites capitales
+	Petite capitals	Très petites capitales
+	Capitals to petite capitals	Capitales en très petites capitales
+	Case-sensitive forms	Formes pour capitales
+	Titling	Capitales de titrage
+	Standard ligatures	Ligatures standard
+	Discretionary ligatures	Ligatures conditionnelles
+	Historical ligatures	Ligatures historiques
+	Contextual alternates	Variantes contextuelles
+	Stylistic alternates	Variantes stylistiques
+	Swashes	Lettres ornées
+	Contextual swashes	Lettres ornées contextuelles
+	Historical forms	Formes historiques
+	Alternate annotation forms	Formes d’annotation alternatives
+	Stylistic set {number}	Jeu stylistique {number}
+	Character variant {number}	Variante de caractère {number}
+	Reset Text	Réinitialiser le texte
+	Comparison controls	Commandes de comparaison
+	Style of {family}	Style de {family}
+	Remove {family} from the comparison	Retirer {family} de la comparaison
+	A comparison holds at most {most} families.	Une comparaison contient au plus {most} familles.
+@plural	Comparing {n} family|Comparing {n} families	Comparaison de {n} famille|Comparaison de {n} familles
+@plural	{n} family added to the comparison|{n} families added to the comparison	{n} famille ajoutée à la comparaison|{n} familles ajoutées à la comparaison
+@plural	{n} family removed from the comparison|{n} families removed from the comparison	{n} famille retirée de la comparaison|{n} familles retirées de la comparaison
+	{family} moved to place {at} of {total}	{family} déplacée à la place {at} sur {total}
+	Comparison cleared	Comparaison effacée
+	Find a glyph	Rechercher un glyphe
+	Character, U+0026 or name	Caractère, U+0026 ou nom
+	Extra glyphs	Glyphes supplémentaires
+	Matches for “{query}”	Résultats pour « {query} »
+	No glyphs in this category	Aucun glyphe dans cette catégorie
+	This font's glyphs can't be shown: its file can't be read or is too large.	Les glyphes de cette police ne peuvent pas être affichés : son fichier est illisible ou trop volumineux.
+	This glyph has no character of its own, so it can't be copied as text.	Ce glyphe n’a pas de caractère propre ; il ne peut donc pas être copié comme texte.
+	Copied “{text}”	« {text} » copié
+	Glyph	Glyphe
+	Comparison layout	Disposition de la comparaison
+	No {feature}	Sans {feature}
+	Web Download	Téléchargement web
+	Installed fonts are always available	Les polices installées sont toujours disponibles
+	No installed fonts here	Aucune police installée ici
+	Fonts installed on this computer show here.	Les polices installées sur cet ordinateur apparaissent ici.
+	{installed} of {total} families installed	{installed} familles installées sur {total}
+	Sans serif	Sans empattement
+	Script & handwriting	Scriptes et manuscrites
+	Symbols & icons	Symboles et icônes
+	Chinese	Chinois
+	No main script	Aucun script principal
+	Clear Filters	Effacer les filtres
+@plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden	{n} police de symboles, de maths ou d’emoji masquée|{n} polices de symboles, de maths et d’emoji masquées
+@plural	{n} family shown|{n} families shown	{n} famille affichée|{n} familles affichées
+	Main script	Script principal
+	Compare mode on: click a family to add it or take it out	Mode comparaison activé : cliquez sur une famille pour l’ajouter ou la retirer
+	Compare mode off	Mode comparaison désactivé
+	Click families in the list to compare them.	Cliquez sur des familles de la liste pour les comparer.
+	In the comparison, {at} of {total}	Dans la comparaison, {at} sur {total}
+	Filters	Filtres
+	Sample bar	Barre d’exemple
+	Type to preview…	Saisissez pour afficher un aperçu…
+	{shown} of {families}	{shown} sur {families}
+	Copy Name	Copier le nom
+	Symbols, maths & emoji	Symboles, maths et emoji
+	Any language	N’importe quelle langue
+	Monospaced	Chasse fixe
+	Has italics	Avec italiques
+	Filters set	Filtres appliqués
+@plural	{n} font can't show this text|{n} fonts can't show this text	{n} police ne peut pas afficher ce texte|{n} polices ne peuvent pas afficher ce texte
+	Show them	Les afficher
+	Hide them	Les masquer
+@plural	Missing {n} character|Missing {n} characters	Il manque {n} caractère|Il manque {n} caractères
+	Only fonts with every character	Seulement les polices avec tous les caractères
+	Widen	Élargir
+	Back to list	Retour à la liste
+@plural	{n} character|{n} characters	{n} caractère|{n} caractères
+@plural	{n} extra glyph|{n} extra glyphs	{n} glyphe supplémentaire|{n} glyphes supplémentaires
+	Glyph {gid}	Glyphe {gid}
+	Selected glyph	Glyphe sélectionné
+	Copy Character	Copier le caractère
+	Copy Code Point	Copier le point de code
+	Copy HTML Entity	Copier l’entité HTML
+	Copy Glyph Name	Copier le nom du glyphe
+	Sample	Exemple
+	Your text	Votre texte
+	Contextual ligatures	Ligatures contextuelles
+	Numerators	Numérateurs
+	Denominators	Dénominateurs
+	Scientific inferiors	Indices scientifiques
+	Test	Essai
+	Waterfall	Cascade
+	Show default below	Afficher la police par défaut en dessous
+@plural	{n} feature in {family}|{n} features in {family}	{n} fonctionnalité dans {family}|{n} fonctionnalités dans {family}
+	Features are switches built into the font file. Select one to learn what it does, then tick it to see the change.	Les fonctionnalités sont des commutateurs intégrés au fichier de la police. Sélectionnez-en une pour savoir ce qu’elle fait, puis cochez-la pour voir le changement.
+	Ligatures & contextual	Ligatures et contextuelles
+	Numerals	Chiffres
+	Capitals & case	Capitales et casse
+	Stylistic sets & variants	Jeux stylistiques et variantes
+	Use {row}	Utiliser {row}
+	On by default	Activée par défaut
+	Use it for:	À utiliser pour :
+	Feature sample	Exemple de fonctionnalité
+	Without {tag}	Sans {tag}
+	With {tag}	Avec {tag}
+	CSS for the ticked features	CSS des fonctionnalités cochées
+	Reset to defaults	Rétablir les valeurs par défaut
+	Copy CSS	Copier le CSS
+	Sets figures at the height of capitals, all standing on the baseline.	Compose les chiffres à la hauteur des capitales, tous posés sur la ligne de base.
+	Tables, forms and text in capitals, where figures should line up with the letters around them.	Tableaux, formulaires et textes en capitales, où les chiffres doivent s’aligner avec les lettres voisines.
+	Sets figures with rising and falling strokes, like lowercase letters, so they blend into running text.	Compose les chiffres avec des traits montants et descendants, comme les minuscules, pour qu’ils se fondent dans le texte courant.
+	Body text with dates and numbers, where lining figures would stand out.	Texte courant avec des dates et des nombres, où des chiffres alignés ressortiraient.
+	Gives each figure its own width, so a narrow 1 takes less room than a wide 0.	Donne à chaque chiffre sa propre chasse, de sorte qu’un 1 étroit prenne moins de place qu’un 0 large.
+	Numbers in running text, where even spacing reads better than aligned columns.	Nombres dans le texte courant, où un espacement régulier se lit mieux que des colonnes alignées.
+	Gives every figure the same width, so digits line up in columns.	Donne à tous les chiffres la même chasse, pour que les chiffres s’alignent en colonnes.
+	Tables, prices, timers and any numbers that change in place or must align.	Tableaux, prix, minuteurs et tout nombre qui change sur place ou doit être aligné.
+	Draws zero with a slash or a dot, so it can't be taken for the capital O.	Dessine le zéro avec une barre oblique ou un point, pour qu’on ne le prenne pas pour la capitale O.
+	Codes, serial numbers and data where 0 and O must be told apart.	Codes, numéros de série et données où il faut distinguer 0 et O.
+	Turns figures around a slash, such as 1/2, into one fraction with a small numerator and denominator.	Transforme les chiffres autour d’une barre oblique, comme 1/2, en une seule fraction avec un petit numérateur et un petit dénominateur.
+	Recipes, measurements and any text that writes fractions with a slash.	Recettes, mesures et tout texte qui écrit les fractions avec une barre oblique.
+	Sets figures as the small figures that stand above a fraction bar.	Compose les chiffres comme les petits chiffres placés au-dessus d’une barre de fraction.
+	Building fractions by hand, together with denominators.	Construction de fractions à la main, avec les dénominateurs.
+	Sets figures as the small figures that stand below a fraction bar.	Compose les chiffres comme les petits chiffres placés sous une barre de fraction.
+	Building fractions by hand, together with numerators.	Construction de fractions à la main, avec les numérateurs.
+	Sets figures small and lowered below the baseline.	Compose les chiffres en petit, abaissés sous la ligne de base.
+	Chemical formulas such as H2O and scientific notation.	Formules chimiques comme H2O et notation scientifique.
+	Swaps characters for small raised forms the designer drew for the purpose.	Remplace des caractères par de petites formes en exposant que le créateur a dessinées à cet effet.
+	Footnote marks and exponents: they keep the weight of the text, where shrunk and raised text looks thin.	Appels de note et exposants : ils gardent la graisse du texte, alors qu’un texte réduit et surélevé paraît maigre.
+	Swaps characters for small lowered forms the designer drew for the purpose.	Remplace des caractères par de petites formes en indice que le créateur a dessinées à cet effet.
+	Chemical formulas and indices, in place of shrunk and lowered text.	Formules chimiques et indices, à la place d’un texte réduit et abaissé.
+	Raises the letters after a number, as in 1st or 2º, into small ordinal forms.	Surélève les lettres après un nombre, comme dans 1er ou 2º, en petites formes ordinales.
+	Dates and rankings, above all in languages that write ordinals with raised letters.	Dates et classements, surtout dans les langues qui écrivent les ordinaux avec des lettres en exposant.
+	Turns lowercase letters into capitals drawn about as tall as lowercase.	Transforme les minuscules en capitales dessinées à peu près à la hauteur des minuscules.
+	Acronyms in running text, headings and the first words of a chapter.	Sigles dans le texte courant, titres et premiers mots d’un chapitre.
+	Turns capital letters into small capitals.	Transforme les capitales en petites capitales.
+	Together with small capitals, to set a word or an acronym all in small capitals.	Avec les petites capitales, pour composer un mot ou un sigle entièrement en petites capitales.
+	Turns lowercase letters into capitals smaller still than small capitals, close to the height of lowercase.	Transforme les minuscules en capitales encore plus petites que les petites capitales, proches de la hauteur des minuscules.
+	Fonts with short lowercase, where small capitals still look too large.	Polices à minuscules courtes, où les petites capitales paraissent encore trop grandes.
+	Turns capital letters into petite capitals.	Transforme les capitales en très petites capitales.
+	Together with petite capitals, to set a word all in petite capitals.	Avec les très petites capitales, pour composer un mot entièrement en très petites capitales.
+	Moves brackets, hyphens, colons and similar marks up to suit capitals.	Remonte les parenthèses, les traits d’union, les deux-points et les signes semblables pour les accorder aux capitales.
+	Text in capitals and figures among capitals, such as (NEW) or 10:30.	Texte en capitales et chiffres parmi des capitales, comme (NEW) ou 10:30.
+	Swaps in capitals drawn for large sizes, often finer than the text capitals.	Remplace par des capitales dessinées pour les grandes tailles, souvent plus fines que les capitales de texte.
+	Headlines and display lines set large in capitals.	Titres et lignes de titrage composés en grand et en capitales.
+	Joins letters that would collide, such as fi and fl, into one shape.	Réunit en une seule forme des lettres qui se heurteraient, comme fi et fl.
+	Leave on for text. Turn off for letter-spaced text, or where each character must stay separate.	À laisser activé pour le texte. À désactiver pour un texte espacé, ou quand chaque caractère doit rester séparé.
+	Joins letters into one shape only where the letters around them call for it.	Réunit des lettres en une seule forme seulement quand les lettres voisines l’exigent.
+	Leave on for text. Turn off where a join looks wrong in a word.	À laisser activé pour le texte. À désactiver quand une liaison paraît fausse dans un mot.
+	Joins letters into decorative ligatures, such as ct or st, that the font offers as an extra.	Réunit des lettres en ligatures décoratives, comme ct ou st, que la police propose en supplément.
+	Display type, invitations and period styles, used sparingly.	Caractères de titrage, invitations et styles d’époque, avec modération.
+	Joins letters into ligatures from older printing.	Réunit des lettres en ligatures de l’imprimerie ancienne.
+	Period settings and reproductions of historical texts.	Compositions d’époque et reproductions de textes historiques.
+	Swaps a shape for another depending on the letters around it: joining script letters, or building arrows from -> and =>.	Remplace une forme par une autre selon les lettres voisines : lettres liées d’une écriture cursive, ou flèches construites à partir de -> et =>.
+	Leave on in most cases. Turn off where every character must show as typed, as in source code.	À laisser activé dans la plupart des cas. À désactiver quand chaque caractère doit s’afficher tel qu’il a été saisi, comme dans du code source.
+	Swaps in alternate shapes the designer drew for some characters.	Remplace par des formes alternatives que le créateur a dessinées pour certains caractères.
+	Changing the tone of a headline or a logo without changing the font.	Changer le ton d’un titre ou d’un logo sans changer de police.
+	Swaps in letters with long, flourished strokes.	Remplace par des lettres aux traits longs et enjolivés.
+	The first or last letter of a display line, an initial or a monogram.	La première ou la dernière lettre d’une ligne de titrage, une lettrine ou un monogramme.
+	Swaps in flourished letters only where the letters around them leave room.	Remplace par des lettres ornées seulement quand les lettres voisines leur laissent la place.
+	Script display type, where flourishes should show at word ends without colliding.	Caractères de titrage scripts, où les ornements doivent apparaître en fin de mot sans collision.
+	Swaps in letter shapes from older printing, such as the long s.	Remplace par des formes de lettres de l’imprimerie ancienne, comme le s long.
+	Swaps characters for forms in circles, boxes or other frames.	Remplace des caractères par des formes dans des cercles, des cadres ou d’autres encadrements.
+	Numbered callouts, steps and labels in diagrams.	Appels numérotés, étapes et étiquettes dans des schémas.
+	Moves particular pairs of letters, such as AV or To, closer or apart so the spacing looks even.	Rapproche ou éloigne certaines paires de lettres, comme AV ou To, pour que l’espacement paraisse régulier.
+	Leave on for almost everything. Turn off only to check the spacing itself.	À laisser activé presque partout. À désactiver seulement pour vérifier l’espacement lui-même.
+	Swaps in a group of alternate shapes the designer made into one set.	Remplace par un groupe de formes alternatives que le créateur a réunies en un jeu.
+	Giving text a different character, such as rounder letters or simpler figures. Tick it and compare to see what changes.	Donner au texte un autre caractère, par exemple des lettres plus rondes ou des chiffres plus simples. Cochez-le et comparez pour voir ce qui change.
+	Swaps in an alternate shape for one character or a few related ones.	Remplace par une forme alternative pour un caractère ou quelques caractères apparentés.
+	Picking the form of a single letter, such as a single-storey a, without changing the rest.	Choisir la forme d’une seule lettre, comme un a à un seul étage, sans changer le reste.
+	A feature the font's designer added. Its tag doesn't say what it does here.	Une fonctionnalité ajoutée par le créateur de la police. Sa balise n’indique pas ce qu’elle fait ici.
+	Tick it and compare Without and With to see what it changes.	Cochez-la et comparez Sans et Avec pour voir ce qu’elle change.
+@plural	{n} axis in {family}|{n} axes in {family}	{n} axe dans {family}|{n} axes dans {family}
+	CSS for the axis values	CSS des valeurs d’axe
+	These are the fonts on this computer	Voici les polices de cet ordinateur
+	Add your own fonts from a folder, or find free fonts to download.	Ajoutez vos propres polices depuis un dossier, ou trouvez des polices gratuites à télécharger.
+	Add a folder of your fonts	Ajouter un dossier de vos polices
+	Browse free fonts	Parcourir les polices gratuites
+	No fonts match these rules	Aucune police ne correspond à ces règles
+	Change the rules to find more fonts.	Modifiez les règles pour trouver plus de polices.
+	No fonts match these filters	Aucune police ne correspond à ces filtres
+	Clear them to see every font here.	Effacez-les pour voir toutes les polices d’ici.
+	No fonts match “{search}”	Aucune police ne correspond à « {search} »
+	Check the spelling, or try other words.	Vérifiez l’orthographe ou essayez d’autres mots.
+	No font can draw this text	Aucune police ne peut dessiner ce texte
+	Show the fonts anyway, dimmed, or change the sample text.	Affichez quand même les polices, estompées, ou changez le texte d’exemple.
+	This folder can't be reached	Ce dossier est inaccessible
+	Its fonts come back when it can.	Ses polices reviennent quand il le redevient.
+	Allow font downloads	Autoriser le téléchargement de polices
+	Every Craft app shares this setting. Installing fonts from Google Fonts and Noto needs it.	Toutes les apps Craft partagent ce réglage. L’installation de polices depuis Google Fonts et Noto en a besoin.
+	Show font previews	Afficher les aperçus de polices
+	Fonts you haven't installed show a sample from the font preview server.	Les polices que vous n’avez pas installées affichent un exemple provenant du serveur d’aperçus de polices.
+	Font preview server	Serveur d’aperçus de polices
+	Leave it empty to use the suite's server. Previews come from this server, and installs try it first.	Laissez vide pour utiliser le serveur de la suite. Les aperçus viennent de ce serveur, et les installations l’essaient en premier.
+	Set by the {name} environment variable.	Défini par la variable d’environnement {name}.
+	The {name} environment variable names an address that can't be used: {address}. No previews show until it is changed or removed.	La variable d’environnement {name} désigne une adresse inutilisable : {address}. Aucun aperçu ne s’affiche tant qu’elle n’est pas modifiée ou supprimée.
+	No font preview server is set, so fonts you haven't installed show no previews.	Aucun serveur d’aperçus de polices n’est défini : les polices que vous n’avez pas installées n’affichent donc aucun aperçu.
+	The address wasn't saved: {error}	L’adresse n’a pas été enregistrée : {error}
+	The setting couldn't be changed: {error}	Le réglage n’a pas pu être modifié : {error}
+	All alternates	Toutes les variantes
+	Stacked fractions	Fractions empilées
+	Kerning for proportional East Asian widths	Crénage pour chasses proportionnelles d’Asie orientale
+	Punctuation spacing in context	Espacement contextuel de la ponctuation
+	Centred East Asian punctuation	Ponctuation d’Asie orientale centrée
+	Capital spacing	Espacement des capitales
+	Dotless forms	Formes sans point
+	Expert forms	Formes expertes
+	Line-end alternates	Variantes de fin de ligne
+	Flattened accents	Accents aplatis
+	Full-width forms	Formes pleine chasse
+	Half-width punctuation	Ponctuation demi-chasse
+	Kana for horizontal text	Kana pour texte horizontal
+	Hanja to Hangul	Hanja vers Hangul
+	Hojo kanji forms	Formes kanji Hojo
+	Half-width forms	Formes demi-chasse
+	Italic forms	Formes italiques
+	Justification alternates	Variantes de justification
+	JIS 1978 forms	Formes JIS 1978
+	JIS 1983 forms	Formes JIS 1983
+	JIS 1990 forms	Formes JIS 1990
+	JIS 2004 forms	Formes JIS 2004
+	Optical left edge	Bord gauche optique
+	Optical right edge	Bord droit optique
+	Optical edges	Bords optiques
+	Mathematical Greek	Grec mathématique
+	NLC kanji forms	Formes kanji NLC
+	Ornaments	Ornements
+	Proportional East Asian spacing	Espacement proportionnel d’Asie orientale
+	Proportional kana	Kana proportionnels
+	Proportional widths	Chasses proportionnelles
+	Quarter-width forms	Formes quart de chasse
+	Random alternates	Variantes aléatoires
+	Ruby forms	Formes ruby
+	Optical size range	Plage de corps optique
+	Simplified forms	Formes simplifiées
+	Maths script sizes	Tailles de script mathématique
+	Traditional name forms	Formes traditionnelles de noms
+	Traditional forms	Formes traditionnelles
+	Third-width forms	Formes tiers de chasse
+	Alternate vertical spacing	Espacement vertical alternatif
+	Vertical kerning for proportional forms	Crénage vertical pour formes proportionnelles
+	Vertical punctuation spacing in context	Espacement contextuel de la ponctuation verticale
+	Vertical forms	Formes verticales
+	Half-height vertical punctuation	Ponctuation verticale demi-hauteur
+	Kana for vertical text	Kana pour texte vertical
+	Vertical kerning	Crénage vertical
+	Proportional vertical spacing	Espacement vertical proportionnel
+	Vertical forms and rotation	Formes verticales et rotation
+	Vertical forms for rotation	Formes verticales pour rotation
+	Unnamed feature	Fonctionnalité sans nom
+	Gathers every alternate shape the font has for a character, so a layout app can offer them one by one.	Rassemble toutes les formes alternatives de la police pour un caractère, afin qu’une app de mise en page puisse les proposer une à une.
+	Picking one alternate by hand in a layout app. Ticked here, it shows the first alternate of each character.	Choisir une variante à la main dans une app de mise en page. Cochée ici, elle affiche la première variante de chaque caractère.
+	Turns figures around a slash, such as 3/4, into a fraction with the figures stacked over a level bar.	Transforme les chiffres autour d’une barre oblique, comme 3/4, en une fraction dont les chiffres sont empilés sur une barre horizontale.
+	Recipes and measurements set large, where a stacked fraction reads better than a slanted one.	Recettes et mesures composées en grand, où une fraction empilée se lit mieux qu’une fraction penchée.
+	Adds a little space around capital letters, so words in capitals don't look cramped.	Ajoute un peu d’espace autour des capitales, pour que les mots en capitales ne paraissent pas serrés.
+	Headings, labels and acronyms set all in capitals.	Titres, étiquettes et sigles composés entièrement en capitales.
+	Swaps i and j for forms without their dot, so an accent can sit in its place.	Remplace i et j par des formes sans point, pour qu’un accent puisse prendre leur place.
+	Mathematical notation, and text that puts accents over i and j.	Notation mathématique et textes qui placent des accents sur i et j.
+	Swaps in a different form for the last letter of a line.	Remplace la dernière lettre d’une ligne par une autre forme.
+	Justified display text, and scripts with their own shapes for the end of a line.	Texte de titrage justifié et écritures qui ont leurs propres formes pour la fin de ligne.
+	Swaps in flatter accents for capital letters, so accented capitals fit under the line above.	Remplace par des accents plus plats pour les capitales, afin que les capitales accentuées tiennent sous la ligne du dessus.
+	Tightly spaced headlines in capitals with accented letters.	Titres en capitales accentuées, très serrés.
+	Swaps characters for italic forms kept in the same font.	Remplace des caractères par des formes italiques conservées dans la même police.
+	Fonts, often for East Asian text, that carry italic Latin letters inside the upright font.	Polices, souvent pour du texte d’Asie orientale, qui contiennent des lettres latines italiques dans la police droite.
+	Swaps in wider or narrower forms of some letters, so a justified line fills its width more evenly.	Remplace par des formes plus larges ou plus étroites de certaines lettres, pour qu’une ligne justifiée remplisse mieux sa largeur.
+	Justified text, above all in scripts such as Arabic whose letters can stretch.	Texte justifié, surtout dans des écritures comme l’arabe dont les lettres peuvent s’étirer.
+	Moves characters at the edge of a line a little past the margin, so the edge looks straight to the eye.	Déplace légèrement au-delà de la marge les caractères en bord de ligne, pour que le bord paraisse droit à l’œil.
+	Display text and pull quotes, where quotation marks and hyphens at the margin make the edge look ragged.	Texte de titrage et citations mises en exergue, où les guillemets et les traits d’union dans la marge rendent le bord irrégulier.
+	Swaps Greek letters for the forms used in mathematics.	Remplace les lettres grecques par les formes utilisées en mathématiques.
+	Formulas and scientific text.	Formules et textes scientifiques.
+	Swaps characters for decorative ornaments the font carries.	Remplace des caractères par des ornements décoratifs que contient la police.
+	Borders, dividers and decoration in display and invitation work.	Bordures, séparateurs et décorations pour le titrage et les invitations.
+	Picks one of several forms of a letter at random, so repeated letters don't look identical.	Choisit au hasard l’une des formes d’une lettre, pour que les lettres répétées ne soient pas identiques.
+	Script and handwriting fonts, to make text look written by hand.	Polices scriptes et manuscrites, pour que le texte paraisse écrit à la main.
+	Swaps in forms of maths symbols drawn for small raised and lowered positions.	Remplace par des formes de symboles mathématiques dessinées pour les positions en exposant et en indice.
+	Exponents and indices in mathematical formulas.	Exposants et indices dans les formules mathématiques.
+	Draws capitals and lowercase at one height, mixing the two into a single case.	Dessine capitales et minuscules à une même hauteur, en mêlant les deux dans une seule casse.
+	Logos, headlines and display lines with a playful, even look.	Logos, titres et lignes de titrage d’aspect enjoué et régulier.
+	Swaps in forms used in Chinese, Japanese or Korean typesetting, such as other widths, other spacing or shapes for vertical text.	Remplace par des formes utilisées dans la composition chinoise, japonaise ou coréenne, comme d’autres chasses, d’autres espacements ou des formes pour le texte vertical.
+	East Asian text that calls for these forms. Tick it and compare Without and With to see what it changes.	Texte d’Asie orientale qui demande ces formes. Cochez-la et comparez Sans et Avec pour voir ce qu’elle change.
+	The rest are installed on this computer.	Les autres sont installées sur cet ordinateur.
+	Remove Folder	Retirer le dossier
+	Leave it empty to use the suite's server, {address}. Previews come from this server, and installs try it first.	Laissez vide pour utiliser le serveur de la suite, {address}. Les aperçus viennent de ce serveur, et les installations l’essaient en premier.
+	More actions for {family}	Autres actions pour {family}
+@plural	{n} style couldn't be activated|{n} styles couldn't be activated	{n} style n’a pas pu être activé|{n} styles n’ont pas pu être activés
+	Activate {style}	Activer {style}
+	Deactivate {style}	Désactiver {style}
+	Couldn't be activated. {reason}	Activation impossible. {reason}
+	Not active yet: its file can't be reached.	Pas encore actif : son fichier est inaccessible.
+	Another font with the same name is already in use.	Une autre police du même nom est déjà utilisée.
+	The system has its own font with this name.	Le système a sa propre police de ce nom.
+	The system says the font file is damaged.	Le système indique que le fichier de la police est endommagé.
+	The system couldn't use the font file: {reason}	Le système n’a pas pu utiliser le fichier de la police : {reason}
+	Can't show {file} in its folder: the file is gone.	Impossible d’afficher {file} dans son dossier : le fichier n’existe plus.
+	Removing a folder leaves its files where they are.	Retirer un dossier laisse ses fichiers où ils sont.
+	No folders yet.	Aucun dossier pour l’instant.
+	Remove {folder}	Retirer {folder}
+	Show hidden fonts	Afficher les polices masquées
+	Fonts in files and folders whose names start with a dot.	Polices dans des fichiers et des dossiers dont le nom commence par un point.
+	Show fonts installed on this computer	Afficher les polices installées sur cet ordinateur
+	Off leaves them out of All Fonts and the counts. The fonts in your folders still show.	Désactivé, elles sont exclues de Toutes les polices et des totaux. Les polices de vos dossiers s’affichent toujours.
+	Show symbol, maths and emoji fonts	Afficher les polices de symboles, de maths et d’emoji
+	Off keeps them out of All Fonts and Recently Added unless you pick their category in the filters.	Désactivé, elles sont exclues de Toutes les polices et de Ajoutées récemment, sauf si vous choisissez leur catégorie dans les filtres.
+	Import folder	Dossier d’importation
+	Fonts you import or drop on the window are copied into this folder. A folder outside the library is added to it. With none chosen, FontCraft uses its own folder, shown here.	Les polices que vous importez ou déposez sur la fenêtre sont copiées dans ce dossier. Un dossier extérieur à la bibliothèque y est ajouté. Si aucun n’est choisi, FontCraft utilise son propre dossier, indiqué ici.
+	(FontCraft’s own folder)	(dossier propre à FontCraft)
+	Choose the Standard Font Folder	Choisir le dossier de polices standard
+	Use as Standard Folder	Utiliser comme dossier standard
+	Stop Using as Standard Folder	Ne plus utiliser comme dossier standard
+	Standard folder	Dossier standard
+	Upper-Case Alphabet	Alphabet en majuscules
+	Lower-Case Alphabet	Alphabet en minuscules
+	Numerals and Punctuation	Chiffres et ponctuation
+	Right to Left	De droite à gauche
+	Persian	Persan
+	Urdu	Ourdou
+	Arabic and Latin	Arabe et latin
+	Justify, Last Line at Start	Justifier, dernière ligne au début
+	Justify, Last Line Centred	Justifier, dernière ligne centrée
+	Justify, Last Line at End	Justifier, dernière ligne à la fin
+	Start-up	Démarrage
+	Start at sign-in	Démarrer à l’ouverture de session
+	FontCraft opens when you log in and turns your active fonts back on.	FontCraft s’ouvre quand vous ouvrez une session et réactive vos polices actives.
+	FontCraft opens when you sign in to this computer.	FontCraft s’ouvre quand vous ouvrez une session sur cet ordinateur.
+	This installation of FontCraft can't start at sign-in.	Cette installation de FontCraft ne peut pas démarrer à l’ouverture de session.
+	Start at sign-in couldn't be changed: {error}	Le démarrage à l’ouverture de session n’a pas pu être modifié : {error}
+	Look	Aspect
+	x-height	Hauteur d’x
+	Very small	Très petite
+	Very large	Très grande
+	Very high	Très élevé
+	{from} to {to}	{from} à {to}
+	{measure}: {range}	{measure} : {range}
+@plural	{n} font can't be measured|{n} fonts can't be measured	{n} police ne peut pas être mesurée|{n} polices ne peuvent pas être mesurées
+	is below	est inférieur à
+	is above	est supérieur à
+	Copy CSS @font-face	Copier le CSS @font-face
+	Copied the CSS @font-face rules	Règles CSS @font-face copiées
+	Export to Folder…	Exporter vers un dossier…
+	Export Web Font Kit…	Exporter un kit de polices web…
+	Export the Collection to a Folder	Exporter la collection vers un dossier
+	Make a Web Font Kit in a Folder	Créer un kit de polices web dans un dossier
+	Exporting fonts: {done} of {total}…	Exportation des polices : {done} sur {total}…
+@plural	{n} font file|{n} font files	{n} fichier de police|{n} fichiers de police
+@plural	{n} licence file|{n} licence files	{n} fichier de licence|{n} fichiers de licence
+	Copied {fonts} of {collection} to {folder}.	{fonts} de {collection} copiées dans {folder}.
+	Copied {fonts} and {licences} of {collection} to {folder}.	{fonts} et {licences} de {collection} copiés dans {folder}.
+	Made a web font kit of {collection} in {folder}: {fonts} as WOFF2 and their @font-face rules in fonts.css.	Kit de polices web de {collection} créé dans {folder} : {fonts} en WOFF2 et leurs règles @font-face dans fonts.css.
+	Nothing of {collection} could be exported to {folder}.	Rien de {collection} n’a pu être exporté vers {folder}.
+@plural	{n} font of the collection is missing from the library.|{n} fonts of the collection are missing from the library.	{n} police de la collection est absente de la bibliothèque.|{n} polices de la collection sont absentes de la bibliothèque.
+	Not exported: {file} ({why})	Non exporté : {file} ({why})
+	a font collection file, which WOFF2 can't hold	un fichier de collection de polices, que le WOFF2 ne peut pas contenir
+	a WOFF file, which can't be turned into WOFF2 here	un fichier WOFF, qui ne peut pas être converti en WOFF2 ici
+	System fonts and the font store's fonts can't be moved: only fonts in the library's folders can.	Les polices système et celles du magasin de polices ne peuvent pas être déplacées : seules celles des dossiers de la bibliothèque le peuvent.
+	Move to Trash	Mettre à la corbeille
+	Move to Recycle Bin	Mettre à la corbeille
+	Move {what} ({files}) to the Trash?	Mettre {what} ({files}) à la corbeille ?
+	Move {what} ({files}) to the Recycle Bin?	Mettre {what} ({files}) à la corbeille ?
+@plural	{n} file|{n} files	{n} fichier|{n} fichiers
+	Some of these files also hold other families' fonts, which go with them.	Certains de ces fichiers contiennent aussi des polices d’autres familles, qui les suivent.
+@plural	{n} active font will be deactivated first.|{n} active fonts will be deactivated first.	{n} police active sera d’abord désactivée.|{n} polices actives seront d’abord désactivées.
+	Their system fonts and the font store's fonts stay where they are.	Leurs polices système et celles du magasin de polices restent où elles sont.
+	Some of these fonts are active and can't be deactivated now, so nothing was moved: {reason}	Certaines de ces polices sont actives et ne peuvent pas être désactivées maintenant ; rien n’a donc été déplacé : {reason}
+@plural	Moved {n} file to the Trash.|Moved {n} files to the Trash.	{n} fichier mis à la corbeille.|{n} fichiers mis à la corbeille.
+@plural	Moved {n} file to the Recycle Bin.|Moved {n} files to the Recycle Bin.	{n} fichier mis à la corbeille.|{n} fichiers mis à la corbeille.
+	Some Files Were Not Moved	Certains fichiers n’ont pas été déplacés
+@plural	{n} file stayed where it was:|{n} files stayed where they were:	{n} fichier est resté où il était :|{n} fichiers sont restés où ils étaient :
+	{file}: {reason}	{file} : {reason}
+	it is still active	il est toujours actif
+	Hidden copies	Copies masquées
+	In use	Utilisée
+	Not in use	Non utilisée
+	Use This Copy	Utiliser cette copie
+	Hide This Copy	Masquer cette copie
+	Copy in {folder}	Copie dans {folder}
+	Hidden copy in {folder}	Copie masquée dans {folder}
+@plural	{n} copy|{n} copies	{n} copie|{n} copies
+	Import Fonts	Importer des polices
+	Choose a Standard Font Folder	Choisir un dossier de polices standard
+	Where should imported fonts go?	Où placer les polices importées ?
+	Imported fonts are copied into the standard font folder. Choose one now and it becomes the standard folder; you can change it in Settings › Library.	Les polices importées sont copiées dans le dossier de polices standard. Choisissez-en un maintenant et il deviendra le dossier standard ; vous pouvez le changer dans Réglages › Bibliothèque.
+	Choose Folder…	Choisir un dossier…
+	Fonts Already in the Library	Polices déjà dans la bibliothèque
+@plural	{n} font you are importing is already in the library.|{n} fonts you are importing are already in the library.	{n} police que vous importez est déjà dans la bibliothèque.|{n} polices que vous importez sont déjà dans la bibliothèque.
+	{file}: in the library at {existing}	{file} : dans la bibliothèque à {existing}
+	What to do with them	Que faire de ces polices
+	Keep both: copy the new one with a number after its name	Garder les deux : copier la nouvelle avec un numéro après son nom
+	Copy it into this folder too	La copier aussi dans ce dossier
+	Use the font already in the library	Utiliser la police déjà dans la bibliothèque
+	Replace the file in the import folder	Remplacer le fichier dans le dossier d’importation
+	Skip them	Les ignorer
+@plural	Imported {n} font into {folder}.|Imported {n} fonts into {folder}.	{n} police importée dans {folder}.|{n} polices importées dans {folder}.
+	No fonts were imported.	Aucune police n’a été importée.
+@plural	{n} font skipped.|{n} fonts skipped.	{n} police ignorée.|{n} polices ignorées.
+@plural	{n} font was already in the library.|{n} fonts were already in the library.	{n} police était déjà dans la bibliothèque.|{n} polices étaient déjà dans la bibliothèque.
+@plural	{n} file couldn't be read as a font.|{n} files couldn't be read as fonts.	{n} fichier n’a pas pu être lu comme police.|{n} fichiers n’ont pas pu être lus comme polices.
+@plural	{n} file isn't a font and was left out.|{n} files aren't fonts and were left out.	{n} fichier n’est pas une police et a été écarté.|{n} fichiers ne sont pas des polices et ont été écartés.
+	{file} couldn't be copied: {error}	{file} n’a pas pu être copié : {error}
+	The folder {folder} is missing, so nothing was imported.	Le dossier {folder} est absent ; rien n’a donc été importé.
+	Fonts you import or drop on the window are copied into your import folder ({folder}). Fonts dropped on a folder in the sidebar are copied into that folder. Folders you add with “Add Folder” stay where they are. You can choose another import folder in Settings › Library.	Les polices que vous importez ou déposez sur la fenêtre sont copiées dans votre dossier d’importation ({folder}). Les polices déposées sur un dossier de la barre latérale sont copiées dans ce dossier. Les dossiers que vous ajoutez avec « Ajouter un dossier » restent où ils sont. Vous pouvez choisir un autre dossier d’importation dans Réglages › Bibliothèque.
+	Fonts you import or drop on the window are copied into the import folder, which you can choose in Settings › Library. Fonts dropped on a folder in the sidebar are copied into that folder.	Les polices que vous importez ou déposez sur la fenêtre sont copiées dans le dossier d’importation, que vous pouvez choisir dans Réglages › Bibliothèque. Les polices déposées sur un dossier de la barre latérale sont copiées dans ce dossier.
+	After importing	Après l’importation
+	Activate imported fonts	Activer les polices importées
+	Show a report after importing	Afficher un rapport après l’importation
+	Off, the report shows only when something went wrong.	Désactivé, le rapport ne s’affiche que si un problème est survenu.
+	Put imported fonts into a new collection (“Imported” with the date)	Placer les polices importées dans une nouvelle collection (« Importées » avec la date)
+	When importing folders	Lors de l’importation de dossiers
+	Add the folder to the library where it is (nothing is copied)	Ajouter le dossier à la bibliothèque là où il est (rien n’est copié)
+	Copy all its fonts into the import folder, together	Copier toutes ses polices ensemble dans le dossier d’importation
+	Copy its fonts into the import folder and keep its folder structure	Copier ses polices dans le dossier d’importation en conservant son arborescence
+	Fonts already in the library	Polices déjà dans la bibliothèque
+	Don't ask if a font is already in the library from the same place	Ne pas demander si une police est déjà dans la bibliothèque depuis le même endroit
+	Don't ask if a font is already in the library	Ne pas demander si une police est déjà dans la bibliothèque
+	Read the font again (it may have changed)	Relire la police (elle a peut-être changé)
+	Import the font as a duplicate	Importer la police en doublon
+	Replace the font in the import folder with the new one	Remplacer la police du dossier d’importation par la nouvelle
+	Skip the font	Ignorer la police
+	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen FontCraft asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.	« Depuis le même endroit » signifie que le fichier que vous importez est exactement celui que la bibliothèque lit déjà, comme une police de l’un de vos dossiers de bibliothèque ou du dossier d’importation. « Déjà dans la bibliothèque » signifie que la bibliothèque a la même police dans un autre fichier : même contenu, ou même nom PostScript et même version.\nQuand FontCraft pose la question, le choix ci-dessus y est présélectionné. Remplacer n’écrase que des fichiers du dossier d’importation ; vos propres fichiers de polices ailleurs ne sont jamais modifiés.
+	Imported {date}	Importé le {date}
+@plural	{n} font you are importing is already in the library from the same place.|{n} fonts you are importing are already in the library from the same place.	{n} police que vous importez est déjà dans la bibliothèque depuis le même endroit.|{n} polices que vous importez sont déjà dans la bibliothèque depuis le même endroit.
+	What to do with the fonts from the same place	Que faire des polices venant du même endroit
+	Group styles into families	Regrouper les styles en familles
+	Off lists each style on its own, named by family and style.	Désactivé, chaque style est listé séparément, nommé par famille et style.
+	Font list	Liste des polices
+	Text alignment	Alignement du texte
+	Preview size	Taille de l’aperçu
+	Scrolling	Défilement
+	Font list scroll speed	Vitesse de défilement de la liste des polices
+	Slow	Lente
+	The buttons over the font list change these too.	Les boutons au-dessus de la liste des polices modifient aussi ces réglages.
+	Families	Familles
+	Missing letters	Lettres manquantes
+	Mark letters a font doesn't have	Marquer les lettres qu’une police n’a pas
+	When your sample text has letters a font lacks, they show as a crossed box and the font's row says how many are missing. Off draws them in another font, with no mark.	Quand votre texte d’exemple contient des lettres qu’une police n’a pas, elles s’affichent comme un carré barré et la ligne de la police indique combien en manquent. Désactivé, elles sont dessinées dans une autre police, sans marque.
+	System fonts	Polices système
+	Clean Font Caches	Nettoyer les caches de polices
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Trash, and your fonts stay as they are.	Les apps gardent leurs propres listes de vos polices. Quand une police manque dans le menu de polices d’une app, apparaît en double ou s’affiche mal, nettoyer le cache de polices de cette app aide souvent. Les fichiers de cache vont à la corbeille, et vos polices restent intactes.
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Recycle Bin, and your fonts stay as they are.	Les apps gardent leurs propres listes de vos polices. Quand une police manque dans le menu de polices d’une app, apparaît en double ou s’affiche mal, nettoyer le cache de polices de cette app aide souvent. Les fichiers de cache vont à la corbeille, et vos polices restent intactes.
+	Looking for font caches…	Recherche des caches de polices…
+	No app font caches were found on this computer.	Aucun cache de polices d’app n’a été trouvé sur cet ordinateur.
+	Adobe apps	Apps Adobe
+	The font lists of Photoshop, Illustrator, InDesign, Acrobat and other Adobe apps. Adobe Fonts stay as they are.	Les listes de polices de Photoshop, Illustrator, InDesign, Acrobat et d’autres apps Adobe. Les polices Adobe Fonts restent intactes.
+	The font cache of Word, Excel, PowerPoint and Outlook, with the cloud fonts Office downloaded. Office downloads them again when they are used.	Le cache de polices de Word, Excel, PowerPoint et Outlook, avec les polices cloud téléchargées par Office. Office les télécharge de nouveau quand elles sont utilisées.
+	QuarkXPress's font cache.	Le cache de polices de QuarkXPress.
+	Affinity's font caches. The fonts Affinity added and your font substitutions stay as they are.	Les caches de polices d’Affinity. Les polices ajoutées par Affinity et vos substitutions de polices restent intactes.
+	Fontconfig cache	Cache fontconfig
+	The font cache most apps on this computer share for your user.	Le cache de polices que la plupart des apps de cet ordinateur partagent pour votre utilisateur.
+	Quit {apps} first: an app that is open writes its cache again.	Quittez d’abord {apps} : une app ouverte réécrit son cache.
+	macOS font database	Base de données de polices de macOS
+	Windows Font Cache service	Service de cache de polices de Windows
+	System fontconfig cache	Cache fontconfig du système
+	Needs administrator rights: not cleaned here.	Nécessite des droits d’administrateur : non nettoyé ici.
+	Clean	Nettoyer
+	Tick the caches to clean.	Cochez les caches à nettoyer.
+	Moved the font caches of {apps} to the Trash.	Caches de polices de {apps} mis à la corbeille.
+	Moved the font caches of {apps} to the Recycle Bin.	Caches de polices de {apps} mis à la corbeille.
+	No font caches were moved.	Aucun cache de polices n’a été déplacé.
+	Each app builds its font list again the next time it starts.	Chaque app reconstruit sa liste de polices au prochain démarrage.
+@plural	Undo can put back {n} of them.|Undo can put back {n} of them.	Annuler peut en remettre {n}.|Annuler peut en remettre {n}.
+@plural	Put back {n} file.|Put back {n} files.	{n} fichier remis en place.|{n} fichiers remis en place.
+	Undo Move to Trash	Annuler la mise à la corbeille
+@plural	{n} file was not put back:|{n} files were not put back:	{n} fichier n’a pas été remis en place :|{n} fichiers n’ont pas été remis en place :
+	it is no longer in the Trash	il n’est plus dans la corbeille
+	it is no longer in the Recycle Bin	il n’est plus dans la corbeille
+	Bottom bar	Barre du bas
+	Resize sample bar	Redimensionner la barre d’exemple
+	Print Specimen	Imprimer un spécimen
+	Print Glyphs	Imprimer les glyphes
+	Sheet	Feuille
+	This style	Ce style
+	Every style	Tous les styles
+@plural	{n} page|{n} pages	{n} page|{n} pages
+	Laying out the pages…	Mise en page…
+	No printers were found. Save as PDF still works.	Aucune imprimante trouvée. L’enregistrement en PDF fonctionne toujours.
+	Sent {pages} to {printer}.	{pages} envoyé à {printer}.
+	Saved {pages} as {file}.	{pages} enregistré sous {file}.
+	Couldn't print: {error}	Impression impossible : {error}
+	Couldn't save the PDF: {error}	Enregistrement du PDF impossible : {error}
+	The font of {style} couldn't be read.	La police de {style} n’a pas pu être lue.
+	Page {n} of {count}	Page {n} sur {count}
+	Designer: {name}	Créateur : {name}
+	Foundry: {name}	Fonderie : {name}
+	Print all glyphs at	Imprimer tous les glyphes à
+	Save as PDF…	Enregistrer en PDF…
+	All blocks	Tous les blocs
+@plural	Displaying {shown} of {n} glyph|Displaying {shown} of {n} glyphs	Affichage de {shown} glyphe sur {n}|Affichage de {shown} glyphes sur {n}
+	Glyph name in the font: {name}	Nom du glyphe dans la police : {name}
+	{at} of {total} characters	{at} caractères sur {total}
+	{at} of {total} glyphs	{at} glyphes sur {total}
+	Glyph overview	Aperçu des glyphes
+	{name} · glyphs	{name} · glyphes
+	Activate All	Tout activer
+	Deactivate All	Tout désactiver
+	Handwriting	Écriture manuscrite
+	Monospace	Chasse fixe
+	Font store	Magasin de polices
+	The download setting couldn't be saved: {error}	Le réglage de téléchargement n’a pas pu être enregistré : {error}
+	The Craft apps only setting couldn't be applied: {error}	Le réglage « apps Craft uniquement » n’a pas pu être appliqué : {error}
+	Your system's fonts folder couldn't be updated: {error}	Le dossier de polices de votre système n’a pas pu être mis à jour : {error}
+	Download from {source}?	Télécharger depuis {source} ?
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager télécharge {family} ({size}) depuis {source} et vérifie chaque fichier avant de l’utiliser.
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager télécharge {family} ({size}) depuis {host}, le serveur de {source}, une source que vous avez ajoutée, et vérifie chaque fichier avant de l’utiliser.
+	Downloads stay allowed until you turn them off.	Les téléchargements restent autorisés jusqu’à ce que vous les désactiviez.
+	Search fonts by name	Rechercher des polices par nom
+	Search installed fonts	Rechercher des polices installées
+	Downloads	Téléchargements
+	Allow downloads	Autoriser les téléchargements
+	From each font's source, only when you install or preview a font.	Depuis la source de chaque police, seulement quand vous installez ou prévisualisez une police.
+	Keep fonts in Craft apps only	Garder les polices dans les apps Craft uniquement
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Désactivé : Installer copie aussi les polices dans le dossier de polices de votre système, pour toutes les apps. Les polices déjà installées gardent leur propre réglage.
+	All categories	Toutes les catégories
+	Name in English or in the language	Nom en anglais ou dans la langue
+	Find a language	Trouver une langue
+	Any script	N’importe quel script
+	All sources	Toutes les sources
+	All fonts	Toutes les polices
+	Not installed	Non installées
+	Clear filters	Effacer les filtres
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Toutes les apps Craft utilisent les polices du magasin de polices. Les polices système s’ajoutent et se retirent avec les outils de polices de votre système.
+	Sentence	Phrase
+	Downloads are off	Les téléchargements sont désactivés
+	Nothing is installed until you allow downloads.	Rien n’est installé tant que vous n’autorisez pas les téléchargements.
+	Font previews are unavailable	Les aperçus de polices ne sont pas disponibles
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Impossible de joindre le serveur d’aperçus {server} : {error}. Vérifiez l’adresse dans Réglages → Avancé.
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Les polices qui ne sont pas installées affichent un exemple dès que vous en demandez l’aperçu. Rien n’est téléchargé tant que vous ne l’autorisez pas.
+	No fonts match	Aucune police ne correspond
+	Try another name, or fewer filters.	Essayez un autre nom, ou moins de filtres.
+	Clear search and filters	Effacer la recherche et les filtres
+	The font indexes can't be read: {error}	Les index de polices sont illisibles : {error}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} source de polices n’a pas pu être chargée|{n} sources de polices n’ont pas pu être chargées
+	{source}: {error}	{source} : {error}
+	Try again	Réessayer
+	Looking for installed fonts…	Recherche des polices installées…
+	No installed fonts match	Aucune police installée ne correspond
+	Fonts you install from Browse go here, for every Craft app.	Les polices que vous installez depuis Parcourir arrivent ici, pour toutes les apps Craft.
+	Try another name.	Essayez un autre nom.
+	Installing	Installation
+	Removing	Retrait
+	Downloading	Téléchargement
+	Updating system fonts	Mise à jour des polices système
+	Retry	Réessayer
+	Couldn't install	Installation impossible
+	Couldn't remove	Retrait impossible
+	Couldn't download	Téléchargement impossible
+	Couldn't update system fonts	Mise à jour des polices système impossible
+	Install	Installer
+	Install {family}	Installer {family}
+	More install options	Autres options d’installation
+	Install for all apps	Installer pour toutes les apps
+	Install for Craft apps only	Installer pour les apps Craft uniquement
+	Preview {family}	Aperçu de {family}
+	Remove {family}	Retirer {family}
+	Not curated	Non sélectionnée
+	This family comes from a source you added. Craft doesn't review it.	Cette famille provient d’une source que vous avez ajoutée. Craft ne la contrôle pas.
+	Designed by {designer}	Créée par {designer}
+	Installed on this system	Installée sur ce système
+	Install all	Tout installer
+	More install all options	Autres options pour tout installer
+	Only in Craft apps: {reason}	Seulement dans les apps Craft : {reason}
+	Available to all apps	Disponible pour toutes les apps
+	Kept in Craft apps only	Gardée dans les apps Craft uniquement
+	Make available to all apps	Rendre disponible pour toutes les apps
+	Keep in Craft apps only	Garder dans les apps Craft uniquement
+	Couldn't copy to your system's fonts folder: {error}	Copie dans le dossier de polices de votre système impossible : {error}
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Non copiée dans le dossier de polices de votre système : {file} porte déjà le nom de police {name}
+	Not copied to your system's fonts folder: {file} is in the way	Non copiée dans le dossier de polices de votre système : {file} gêne
+	Remove all	Tout retirer
+	Upstream: {url}	Source : {url}
+	Show licence text	Afficher le texte de la licence
+	Show notice	Afficher l’avis
+	Licence text	Texte de la licence
+	Notice	Avis
+	Loading…	Chargement…
+	Install {style}	Installer {style}
+	Remove {style}	Retirer {style}
+	{size} download	Téléchargement de {size}
+	Preview downloads this font ({size}) for this session without installing it.	L’aperçu télécharge cette police ({size}) pour cette session sans l’installer.
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licences.	Cette famille provient d’une source que vous avez ajoutée ({url}). Craft ne contrôle ni ses polices ni leurs licences.
+	System fonts are removed with your system's own font tools.	Les polices système se retirent avec les outils de polices de votre système.
+	Remove it with your system's font tools	Retirez-la avec les outils de polices de votre système
+	Download size	Taille du téléchargement
+@plural	{n} style installed|{n} styles installed	{n} style installé|{n} styles installés
+	No styles	Aucun style
+	Languages · {n}	Langues · {n}
+	{list} and {n} more	{list} et {n} autres
+	Light	Light
+	Display	Titrage
+	Weight	Graisse
+	Regular	Regular
+	Medium	Medium
+	Bold	Bold
+	Black	Black
+	Block	Bloc
