@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian StencilCraft catalog
+
+OpenAI Codex prepared 283 Persian rows in `locales/fa/stencilcraft.tsv`, using English keys exported from `storytold/stencilcraft@8314f91e7f8e95cdb56f1772c392e5168b4c10fa` and existing Persian Craft catalog terminology. The export combines production Rust translation lookups and label methods with existing Craft catalog keys for dynamic labels. All 507 exported context/source keys resolve through 283 app rows and 224 shared fallback rows. The 281 eligible rows are listed in `drafts/fa/stencilcraft.tsv`; the 2 stable-ID/shared-key override rows cannot be offered in an app Draft list and also await review. No other product's localisation, string table or translated UI was consulted or copied. Format identifiers, product names and literal automation parameters retain their spelling where appropriate. Native-speaker review and live Persian/RTL UI verification remain pending. This catalog does not itself change the app's language registry or embedded translation pin.
