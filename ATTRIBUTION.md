@@ -667,3 +667,9 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## PdfCraft: German print and keyboard-shortcut labels (pdfcraft#8948)
+
+The eight German rows use the wording suggested by the reporter in
+[PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance.
+No other product's localisation was consulted; no native-speaker review is recorded.
