@@ -667,3 +667,9 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## PdfCraft: Scan and OCR German labels from pdfcraft#7864
+
+Adds five German labels to `locales/de/pdfcraft.tsv`. The translations were drafted with AI
+assistance from the plain meaning of the English and approved by the issue contributor; no
+native-speaker review is recorded.
