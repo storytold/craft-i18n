@@ -667,3 +667,11 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian PdfCraft catalog coverage additions
+
+OpenAI Codex added 2,005 rows to `locales/fa/pdfcraft.tsv`, using the plain meaning of the English keys already present in the corresponding catalogs across locales in this repository and following existing Persian terminology. This clean-room comparison excludes keys covered by the Persian shared catalog and is not a fresh extraction from the latest app source. No native speaker has reviewed these additions or corrections. Twenty-seven existing English-only rows were translated, and seven redundant English overrides were removed so the Persian shared translations apply. All 2,005 additions and 27 corrections are listed in `drafts/fa/pdfcraft.tsv` for review.
+
+## Persian PdfCraft source-export completion
+
+OpenAI Codex added 293 clean-room Persian rows to `locales/fa/pdfcraft.tsv` after exporting the current English keys from `storytold/pdfcraft@78522f062a3e6c95d3d5b4b59c012a309343acbf`, reusing this repository's existing Persian terminology. These additions include 273 newly drafted translations and 20 reused Persian translations. The export combines literal production Rust translation lookups, contextual and plural forms, and PdfCraft catalog keys already held here for dynamic labels. All 5,374 exported keys resolve through 5,031 app rows and 343 shared fallback rows. Every prior row from the Persian catalog completion is preserved unchanged. All 293 additions are included in the existing app review list, bringing it to 2,325 Drafts pending native-speaker review. No other product's localisation, string table or translated UI was consulted or copied. Native-speaker review and live Persian/RTL UI verification remain pending.
