@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian WordCraft catalog coverage additions
+
+OpenAI Codex added 396 rows to `locales/fa/wordcraft.tsv`, using the plain meaning of the English keys already present in the corresponding catalogs across locales in this repository and following existing Persian terminology. This clean-room comparison excludes keys covered by the Persian shared catalog and is not a fresh extraction from the latest app source. No native speaker has reviewed these additions or corrections. Eight existing English-only rows were translated. All 396 additions and eight corrections are listed in `drafts/fa/wordcraft.tsv` for review.
