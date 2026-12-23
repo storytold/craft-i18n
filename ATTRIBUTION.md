@@ -667,3 +667,7 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Persian shared catalog additions
+
+Twenty-four rows were added to `locales/fa/common.tsv`: AutoSave, fourteen panel and docking command labels, and nine file-size unit labels. OpenAI Codex drafted these clean-room translations from the plain meaning of the English keys and existing Persian catalog terminology. No native speaker has reviewed these additions. The ten eligible rows are listed in `drafts/fa/common.tsv`; the fourteen `@id` rows cannot be listed for Weblate review and also await native-speaker review.
