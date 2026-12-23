@@ -667,3 +667,11 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## Japanese WordCraft missing-font strings
+
+20 Japanese (`ja`) rows in `locales/ja/wordcraft.tsv` for the missing-font status bar button and menu
+and the Get the Missing Fonts dialog were written by @hsmtsic with AI assistance from the English
+source strings.
+They were reviewed by a native Japanese speaker and by an AI reviewer. No other product's
+localisation, string table, or translated UI was consulted.
