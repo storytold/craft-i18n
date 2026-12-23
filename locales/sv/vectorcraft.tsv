@@ -116,6 +116,7 @@
 	1 bit	1 bit
 	1 Color Job	1-färgsjobb
 	1 Color Job…	1-färgsjobb…
+	1 copy	1 kopia
 	1 file	1 fil
 @msg	1 fill layer was not drawn (a gradient or pattern fill, a color that can't be read, or a shape that stores no pixels)	1 fyllningslager ritades inte (en gradient- eller mönsterfyllning, en färg som inte kan läsas eller en form som inte lagrar några pixlar)
 @msg	1 hidden object	1 dolt objekt
@@ -1150,6 +1151,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a color default must be a color object or a hex string such as "#3a7bd5"	ett standardvärde för färg måste vara ett färgobjekt eller en hexsträng som "#3a7bd5"
 @msg	a color group holds solid colors only, and {_1} is not one	en färggrupp innehåller bara enhetliga färger, och {_1} är inte en sådan
 @msg	a color object or a hex string such as "#3a7bd5"	ett färgobjekt eller en hexsträng som "#3a7bd5"
+	A color point is outside the drawing's coordinate limit. Reopen this dialog to continue.	En färgpunkt ligger utanför ritningens koordinatgräns. Öppna dialogrutan igen för att fortsätta.
 @msg	a colour index is 0 to {_1}, not {n}	ett färgindex är 0 till {_1}, inte {n}
 @msg	a colour is an index, #rrggbb or a preset name, not {v}	en färg är ett index, #rrggbb eller namnet på en förinställning, inte {v}
 @msg	a comma in an XPath expression must separate function arguments	ett kommatecken i ett XPath-uttryck måste skilja funktionsargument åt
@@ -1158,6 +1160,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a container of the listed objects is gone	en behållare för de listade objekten finns inte längre
 @msg	a content stream can't be read	en innehållsström kan inte läsas
 @msg	a content stream isn't a stream	en innehållsström är ingen ström
+	A continuous arc follows the incoming direction and has only one side	En kontinuerlig båge följer den inkommande riktningen och har bara en sida
 @msg	a control is not a value	en kontroll är inte ett värde
 @msg	A crease does not divide two panels.	En biglinje delar inte två paneler.
 @msg	A crease ends inside a panel.	En biglinje slutar inuti en panel.
@@ -1264,6 +1267,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a line or other open path that encloses no area contributes no area to the compound shape; to include it, apply Object › Path › Outline Stroke to it first	en linje eller annan öppen bana som inte omsluter någon yta lägger inte till någon yta i den sammansatta formen; för att ta med den, använd först Objekt › Bana › Konvertera kontur till form på den
 @msg	a line or other open path that encloses no area does not change the result's shape; to include it, apply Object › Path › Outline Stroke to it first	en linje eller annan öppen bana som inte omsluter någon yta ändrar inte resultatets form; för att ta med den, använd först Objekt › Bana › Konvertera kontur till form på den
 	A linked color swatch can only be applied in its own document.	En länkad färgruta kan bara användas i sitt eget dokument.
+	A linked color swatch changed. Reopen this dialog to continue.	En länkad färgruta har ändrats. Öppna dialogrutan igen för att fortsätta.
 @msg	a linked file's editing data can't be read to check it against the read roots	redigeringsdata för en länkad fil kan inte läsas för att kontrolleras mot läsrötterna
 @msg	a linked file's export folder is outside the read roots	exportmappen för en länkad fil ligger utanför läsrötterna
 @msg	a linked image can't become a gradient mesh: embed it first	en länkad bild kan inte bli ett gradientnät: bädda in den först
@@ -1417,6 +1421,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a series goes on the left or the right value axis	en serie hamnar på den vänstra eller den högra värdeaxeln
 @msg	a shape has no outline	en form har ingen kontur
 @msg	a sheet sets at most {MAX_FONTS} fonts: give `filter` or `families`	ett blad anger högst {MAX_FONTS} typsnitt: ange `filter` eller `families`
+	a shortcut can't be a mouse button	ett kortkommando kan inte vara en musknapp
 @msg	a slice in the slices' descriptor has no bounds	en skiva i skivornas deskriptor saknar gränser
 @msg	a slice size must be a positive number of points	en skivstorlek måste vara ett positivt antal punkter
 @msg	a slice's bounds in the slices' descriptor aren't numbers	gränserna för en skiva i skivornas deskriptor är inte tal
@@ -1493,6 +1498,7 @@ swatch	[Registration]	[Passmärke]
 	Above Text	Ovanför text
 @msg	absolute needs objects selected: ruler guides have no bounding box angle	absolute kräver markerade objekt: linjalstödlinjer har ingen vinkel för avgränsningsram
 	Absolute Position	Absolut position
+	Absolute Spacing	Absolut avstånd
 	Abutting	Angränsande
 	Accelerated	Accelererad
 	Acceleration:	Acceleration:
@@ -1505,15 +1511,18 @@ swatch	[Registration]	[Passmärke]
 	Action Options…	Alternativ för åtgärd…
 	Action Set:	Åtgärdsuppsättning:
 file-filter	Action sets	Åtgärdsuppsättningar
+	Action sets	Åtgärdsuppsättningar
 @msg	action step {_1} (`{id}`) failed: {reason}	åtgärdssteg {_1} (`{id}`) misslyckades: {reason}
 	Action {n}	Åtgärd {n}
 	Activate Document	Aktivera dokument
+	Activate the target document before opening this dialog.	Aktivera måldokumentet innan du öppnar dialogrutan.
 	Active	Aktiv
 	Active Artboard	Aktiv rityta
 	Active Artboard Only	Endast aktiv rityta
 	Active Perspective Plane	Aktivt perspektivplan
 @msg	activeDataset must be a Dataset	activeDataset måste vara en Dataset
 @msg	add a format to export	lägg till ett format att exportera
+	Add a symbol to the drawing to use it as a Repeater source.	Lägg till en symbol i ritningen för att använda den som källa för en upprepning.
 	Add Anchor (Pen)	Lägg till ankarpunkt (penna)
 	Add Anchor Point	Lägg till ankarpunkt
 	Add Anchor Point Tool	Verktyget Lägg till ankarpunkt
@@ -1528,6 +1537,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Add Artboards When Full	Lägg till ritytor när de är fulla
 	Add as Effect	Lägg till som effekt
 	Add as Single Graphic	Lägg till som enkel grafik
+	Add Bookmark	Lägg till bokmärke
 	Add Bounding Circle	Lägg till omslutande cirkel
 	Add Bounding Circle…	Lägg till omslutande cirkel…
 	Add Bounding Rectangle	Lägg till omslutande rektangel
@@ -1568,19 +1578,24 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Add space to fit	Lägg till utrymme för att passa
 	Add Spine Point	Lägg till ryggradspunkt
 	Add Swatches	Lägg till färgrutor
+	Add Symbol	Lägg till symbol
 	Add This Color to Swatches	Lägg till den här färgen bland färgrutorna
 	Add to	Lägg till i
 	Add to Brushes	Lägg till i penslar
 	Add to Character Styles	Lägg till i teckenstilar
 	Add to Custom Dictionary	Lägg till i egen ordlista
+	Add to Document	Lägg till i dokumentet
+	Add to Favorites	Lägg till i favoriter
 	Add to Graphic Styles	Lägg till i grafikstilar
 	Add to Library	Lägg till i biblioteket
 	Add to Profiles	Lägg till i profiler
 	Add to Profiles…	Lägg till i profiler…
+	Add to Quick Actions	Lägg till i snabbåtgärder
 	Add to Selection	Lägg till i markering
 	Add to Stack	Lägg till i stacken
 	Add to Symbols	Lägg till i symboler
 	Add to the Current Shortcuts	Lägg till i aktuella kortkommandon
+	Add Tool	Lägg till verktyg
 	Add Tool…	Lägg till verktyg…
 	Add Used Colors	Lägg till använda färger
 @msg	add: give a list's items as an array	add: ange en listas objekt som en array
@@ -1594,6 +1609,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Adds spiky details along the outlines of paths.	Lägger till spetsiga detaljer längs banornas konturer.
 	Adds text at a point, or in a frame you drag.	Lägger till text vid en punkt eller i en ram som du drar upp.
 	Adds wrinkles along the outlines of paths.	Lägger till rynkor längs banornas konturer.
+	Add…	Lägg till…
 	Adjust Adjoining Width Points	Justera angränsande breddpunkter
 	Adjust Color Balance…	Justera färgbalans…
 	Adjust Colors	Justera färger
@@ -1602,6 +1618,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Adjust Vertical Diacritic Position	Justera lodrät position för diakritiska tecken
 	Adjustment	Justering
 	Adjustments	Justeringar
+	Adjustment…	Justering…
 	Advanced Character Formats	Avancerade teckenformat
 	Advanced Options	Avancerade alternativ
 	After First:	Efter första:
@@ -1619,6 +1636,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Align and Distribute measure area type by the ink of its glyphs instead of its frame.	Justera och Fördela mäter områdestext efter glyfernas gränser i stället för dess ram.
 	Align and Distribute measure point type by the ink of its glyphs instead of its em box.	Justera och Fördela mäter punkttext efter glyfernas gränser i stället för dess em-ruta.
 	Align Bottom	Justera nederkant
+	Align by Optical Center	Justera efter optiskt centrum
 	Align Center	Centrera vertikalt
 	Align New Objects to Pixel Grid	Justera nya objekt mot pixelrutnät
 	Align Objects:	Justera objekt:
@@ -1660,13 +1678,17 @@ file-filter	All placeable files	Alla filer som kan placeras
 file-filter	All readable files	Alla läsbara filer
 	All Scripts	Alla skript
 	All shortcuts reset to defaults.	Alla kortkommandon har återställts till standard.
+	All Sources	Alla källor
 	All Text Objects	Alla textobjekt
 	All the art	All grafik
 	All Tools	Alla verktyg
 	Allow Continue	Tillåt fortsättning
 	Allow Once	Tillåt en gång
+	Allow Snapping	Tillåt fästfunktion
 @msg	allowContinue must be true or false	allowContinue måste vara true eller false
 @msg	allPages takes true or false	allPages tar true eller false
+	Along Path	Längs banan
+	Alphabet	Alfabet
 @msg	already editing a pattern	redigerar redan ett mönster
 @msg	already editing an opacity mask	redigerar redan en opacitetsmask
 @msg	already editing another object's opacity mask	redigerar redan ett annat objekts opacitetsmask
@@ -1688,6 +1710,8 @@ swatch	Amber	Bärnsten
 	Amber to Lime	Bärnsten till lime
 	Amber Tube	Bärnstensrör
 	Ambient Light	Omgivande ljus
+	Ambient Occlusion	Ambient occlusion
+	Amplitude:	Amplitud:
 @msg	an action in the action set file has more than 10,000 steps	en åtgärd i filen med åtgärdsuppsättningen har fler än 10 000 steg
 @msg	an action is already playing	en åtgärd spelas redan upp
 @msg	an action is already recording	en åtgärd spelas redan in
@@ -1844,6 +1868,8 @@ file-filter	Applications	Program
 	Apply Effect	Använd effekt
 	Apply Fill to Stroke	Använd fyllning på kontur
 	Apply Font	Använd typsnitt
+	Apply Geometry Preset	Använd geometriförinställning
+	Apply Geometry Style	Använd geometristil
 	Apply Gradient Preset	Använd gradientförinställning
 	Apply Graphic Style	Använd grafikstil
 @msg	apply is "fill" or "stroke", not `{other}`	apply är "fill" eller "stroke", inte `{other}`
@@ -1895,6 +1921,7 @@ swatch	Aqua	Akvamarin
 	Area Type Options…	Alternativ för områdestext…
 	Area Type Tool	Områdestextverktyg
 @msg	area type {_1} is named twice	områdestext {_1} anges två gånger
+	Arms:	Armar:
 	Around Object	Runt objektet
 	Arrange by Column	Ordna efter kolumn
 	Arrange by Row	Ordna efter rad
@@ -1913,6 +1940,7 @@ swatch	Aqua	Akvamarin
 	Arrow Style	Pilstil
 	Arrow Style:	Pilstil:
 @msg	arrowAlign must be extend|tip, got {o}	arrowAlign måste vara extend|tip, fick {o}
+	Arrowhead	Pilspets
 	Arrowheads	Pilspetsar
 	Arrowheads:	Pilspetsar:
 @msg	arrowScale must be [start, end]	arrowScale måste vara [start, end]
@@ -1927,6 +1955,8 @@ swatch	Aqua	Akvamarin
 	Art Ribbons	Konstband
 	Art using a deleted global swatch keeps its colour.	Grafik som använder en borttagen global färgruta behåller sin färg.
 	Artboard Guides with Cmd/Ctrl + Ruler Drag	Stödlinjer för rityta med Cmd/Ctrl + dra från linjal
+	Artboard Guides with Command + Ruler Drag	Stödlinjer för ritytor med Command + dra från linjal
+	Artboard Guides with Ctrl + Ruler Drag	Stödlinjer för ritytor med Ctrl + dra från linjal
 @msg	artboard is a 0-based index	artboard är ett 0-baserat index
 	Artboard Layout	Layout för ritytor
 @msg	artboard must be a 0-based index	artboard måste vara ett 0-baserat index
@@ -1980,6 +2010,7 @@ swatch	Aqua	Akvamarin
 @msg	asset `{_1}` has no art to export	resursen `{_1}` har inget innehåll att exportera
 	Asset Export	Resursexport
 	Asset Export Settings	Inställningar för resursexport
+	Asset exports would write the same file: {path}. Rename an asset or use subfolders.	Resursexporterna skulle skriva till samma fil: {path}. Byt namn på en resurs eller använd undermappar.
 @msg	asset {id} is a 3D asset: assets.export3D writes it	resurs {id} är en 3D-resurs: assets.export3D skriver den
 @msg	asset {id} isn't a 3D asset	resurs {id} är ingen 3D-resurs
 	Assets	Resurser
@@ -1993,6 +2024,7 @@ swatch	Aqua	Akvamarin
 @msg	assignment to the import '{ident}'	tilldelning till importen '{ident}'
 	At 100% zoom, one inch of the document fills an inch of the display, or 96 screen points where the system reports no usable display size.	Vid 100 % zoom fyller en tum av dokumentet en tum av skärmen, eller 96 skärmpunkter om systemet inte anger en användbar skärmstorlek.
 	At 100% zoom, one inch of the document takes 96 screen points instead of 72.	Vid 100 % zoom tar en tum av dokumentet upp 96 skärmpunkter i stället för 72.
+	At a Variation of 0, the value does not change.	Vid en variation på 0 ändras inte värdet.
 @msg	at least one row that isn't excluded needs a weight above 0	minst en rad som inte är utesluten behöver en vikt över 0
 	At least {sent} of {total} bytes had gone out before the send failed; the cutter may still cut what it received.	Minst {sent} av {total} byte hade skickats innan överföringen misslyckades; skärplottern kan ändå skära det den tog emot.
 @msg	at most {MAX_ALLOWED_COMMANDS} commands in `commandAllowlist`	högst {MAX_ALLOWED_COMMANDS} kommandon i `commandAllowlist`
@@ -2027,6 +2059,7 @@ swatch	Aqua	Akvamarin
 	Auto Size	Automatisk storlek
 	Auto Size New Area Type	Automatisk storlek för ny områdestext
 	Auto Spell Check	Automatisk stavningskontroll
+	Auto Unroll:	Automatisk utrullning:
 	Auto-Between	Auto-mellan
 	Auto-Centered	Auto-centrerad
 	Auto-Collapse Iconic Panels	Fäll ihop ikonpaneler automatiskt
@@ -2043,6 +2076,7 @@ swatch	Aqua	Akvamarin
 	Automatic flatness	Automatisk planhet
 	Automatic Plane Positioning	Automatisk planplacering
 @msg	Automatic Plane Positioning is off: turn on anchorPoint or gridlineIntersection (perspective.widget.options)	Automatisk planplacering är avstängd: slå på anchorPoint eller gridlineIntersection (perspective.widget.options)
+	Automatic Render Threads	Automatiskt antal renderingstrådar
 @msg	automaticAlignTo must be true or false	automaticAlignTo måste vara true eller false
 	Automatically Save Recovery Data	Spara återställningsdata automatiskt
 	Automation asked to install this plug-in. To install it, choose Object › Plug-ins › Install Plug-in… yourself.	En automatisering bad om att installera det här pluginet. Välj själv Objekt › Plugins › Installera plugin… för att installera det.
@@ -2083,6 +2117,7 @@ swatch	Azure	Azurblå
 	Back One Level	En nivå tillbaka
 	Back to Skills	Tillbaka till färdigheter
 	Back to skills	Tillbaka till färdigheter
+	Backdrop Content	Fondinnehåll
 	Background	Bakgrund
 	Background Color:	Bakgrundsfärg:
 	Background Contents:	Bakgrundsinnehåll:
@@ -2140,6 +2175,9 @@ swatch	Azure	Azurblå
 	Bas Relief	Basrelief
 	Bas Relief…	Basrelief…
 	Base Along:	Bas längs:
+	Base Color	Basfärg
+	Base X:	Baspunkt X:
+	Base Y:	Baspunkt Y:
 	Based on:	Baserad på:
 @msg	basedOnUnits: unknown units `{u}`	basedOnUnits: okända enheter `{u}`
 @msg	baseFrame must be a TextFrame	baseFrame måste vara en TextFrame
@@ -2149,6 +2187,7 @@ swatch	Azure	Azurblå
 @msg	baseFrame: type made from a path inside a compound path cannot be threaded	baseFrame: text som skapats från en bana i en sammansatt bana kan inte länkas samman
 	Baseline (Standard)	Baseline (standard)
 	Baseline Optimized	Baseline optimerad
+	Baseline shift	Baslinjeförskjutning
 @msg	baselineShift must be from -1296 to 1296 points	baselineShift måste vara mellan -1296 och 1296 punkter
 	Basic Character Formats	Grundläggande teckenformat
 	Basic Paragraph Formats	Grundläggande styckeformat
@@ -2171,6 +2210,7 @@ swatch	Azure	Azurblå
 	Behind Selection	Bakom markeringen
 @msg	below and above must name a panel floating in another group	below och above måste ange en panel som flyter i en annan grupp
 	Below Object	Under objektet
+	Bending:	Böjning:
 	Bends art by dragging pins placed on it.	Böjer teckningar genom att dra i nålar som placerats på dem.
 	Bengali	Bengali
 digits	Bengali	Bengali
@@ -2189,17 +2229,20 @@ digits	Bengali	Bengali
 	Bevels	Fasningar
 	Binary assets added	Binära resurser tillagda
 	Binary assets removed	Binära resurser borttagna
+	Binary glTF	Binär glTF
 @msg	bind something to a variable first	koppla något till en variabel först
 	Bind Variable	Bind variabel
 swatch	Black	Svart
 	Black and White	Svartvitt
 	Black and White Logo	Svartvit logotyp
 	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	Svart förblir svart och vitt förblir vitt. Andra färger blir mörkare toner av konturfärgen när de är mörka och ljusare toner av den när de är ljusa.
+	Black Angle	Vinkel för svart
 	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	Svart blir konturfärgen och vitt förblir vitt. Andra färger blir ljusare toner av konturfärgen, och ju ljusare en färg är, desto ljusare är dess ton.
 	Black Outline	Svart kontur
 	Black Overprint	Svart övertryck
 	Blade Depth:	Knivdjup:
 	Blade Offset (mm):	Knivförskjutning (mm):
+	Blade Offset:	Knivförskjutning:
 	BLANK DOCUMENT PRESETS	FÖRINSTÄLLNINGAR FÖR TOMMA DOKUMENT
 	Bleed	Utfall
 @msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}	bleed måste vara 0–{MAX_BLEED} pt: ett tal, [top, bottom, left, right] eller {{top, bottom, left, right}}
@@ -2212,6 +2255,7 @@ swatch	Black	Svart
 	Blend Horizontally	Blanda horisontellt
 	Blend Info	Blandningsinfo
 	Blend Mode	Blandningsläge
+	Blend modes	Blandningslägen
 @msg	blend must be a mode name	blend måste vara namnet på ett läge
 	Blend Options	Blandningsalternativ
 @msg	Blend Options is no longer open	Blandningsalternativ är inte längre öppet
@@ -2254,10 +2298,12 @@ axis	Both	Båda
 	Bottom to Top	Nedifrån och upp
 	Bottom-Justified Tab	Bottenjusterad tabb
 	Bottom-to-Bottom Leading	Radavstånd nederkant till nederkant
+	Boundary	Gräns
 	Bounding Box	Avgränsningsram
 	Bounds	Gränser
 	Bounds (Fill Proportionally)	Gränser (fyll proportionellt)
 	Bounds (Fit Proportionally)	Gränser (anpassa proportionellt)
+	Bounds measurement reached its work limit. The displayed bounds are approximate.	Mätningen av gränser nådde sin arbetsgräns. De visade gränserna är ungefärliga.
 	Bow	Båge
 	Box	Ram
 	Box Channel	Rutans kanal
@@ -2278,6 +2324,10 @@ axis	Both	Båda
 	Brick by Column	Tegel per kolumn
 	Brick by Row	Tegel per rad
 	Brick Offset:	Tegelförskjutning:
+	Bridge Count	Antal bryggor
+	Bridge Placement	Placering av bryggor
+	Bridge Width	Bryggbredd
+	Bridges	Bryggor
 swatch	Bright Blue	Klarblå
 swatch	Bright Green	Klargrön
 swatch	Bright Red	Klarröd
@@ -2305,6 +2355,7 @@ swatch	Brights	Ljusa toner
 	Bronze	Brons
 swatch	Brown	Brun
 	Browser	Webbläsare
+	Browser storage	Webbläsarlagring
 	Brush Affects:	Penseln påverkar:
 	Brush Art	Penselgrafik
 	Brush Definition	Penseldefinition
@@ -2364,6 +2415,7 @@ swatch	Brown	Brun
 	By Object	Efter objekt
 	By Rows	Radvis
 	By Size or Row	Efter storlek eller rad
+	By Spacing	Efter avstånd
 @msg	byColor can't regroup a trace with a live Pathfinder effect: expand without byColor	byColor kan inte gruppera om en kalkering med en aktiv banfinnareffekt: expandera utan byColor
 @msg	byColor can't split Auto Grouping groups: trace without Auto Grouping	byColor kan inte dela upp grupper från Automatisk gruppering: vektorisera utan Automatisk gruppering
 @msg	byColor must be true or false	byColor måste vara true eller false
@@ -2407,6 +2459,10 @@ swatch	Brown	Brun
 @msg	can't write the pages' user units: {why}	kan inte skriva sidornas användarenheter: {why}
 	Cancel Concept to Vector	Avbryt Koncept till vektor
 	Cancel Concept to Vector Job	Avbryt jobb för Koncept till vektor
+	Cancel did not undo the repeat because an Action has recorded it.	Avbryt ångrade inte upprepningen eftersom en åtgärd har spelat in den.
+	Cancel did not undo the repeat because another document is active.	Avbryt ångrade inte upprepningen eftersom ett annat dokument är aktivt.
+	Cancel did not undo the repeat because another edit is in progress.	Avbryt ångrade inte upprepningen eftersom en annan redigering pågår.
+	Cancel did not undo the repeat because the history changed after it was made.	Avbryt ångrade inte upprepningen eftersom historiken ändrades efter att den skapades.
 	Cancel Export	Avbryt export
 	Cancel Font Search	Avbryt typsnittssökning
 	Cancel Image Trace	Avbryt bildkalkering
@@ -2486,10 +2542,12 @@ swatch	Brown	Brun
 	Canvas Color	Arbetsytans färg
 	Canvas display profile:	Arbetsytans skärmprofil:
 	Canvas Weave	Kanvasväv
+	Canvas:	Arbetsyta:
 	Cap	Ände
 3d	Cap	Lock
 	Cap Height	Versalhöjd
 	Cap:	Ände:
+	Capitals	Versaler
 	Caps Lock Cursor State	Caps Lock-status för textmarkör
 	Capture Data Set	Registrera datauppsättning
 	Case	Skiftläge
@@ -2558,11 +2616,15 @@ swatch	Brown	Brun
 	Character Direction	Teckenriktning
 	Character options	Teckenalternativ
 	Character Rotation	Teckenrotation
+	Character scaling	Teckenskalning
 	Character Set	Teckenuppsättning
 	Character Set:	Teckenuppsättning:
 	Character Style	Teckenstil
 	Character Style Options	Alternativ för teckenstil
+	Character styles	Teckenstilar
 	Character:	Tecken:
+	Characters After Break:	Tecken efter brytning:
+	Characters Before Break:	Tecken före brytning:
 	Characters fill swatch	Färgruta för teckenfyllning
 	Charcoal	Kol
 	Charcoal Dust	Koldamm
@@ -2587,6 +2649,8 @@ swatch	Brown	Brun
 @msg	Check the fold lines first.	Kontrollera falslinjerna först.
 	Checked	Ikryssad
 	Checkerboard	Schackruta
+	Checking linked artwork before printing.	Kontrollerar länkat bildmaterial före utskrift.
+	Checking the document for the Summary.	Kontrollerar dokumentet för sammanfattningen.
 	Checkpoint	Kontrollpunkt
 	Checks update after edits. Linked files are rechecked every two seconds.	Kontrollerna uppdateras efter redigeringar. Länkade filer kontrolleras om varannan sekund.
 	Chevron	Chevron
@@ -2610,6 +2674,7 @@ swatch	Chocolate	Choklad
 @msg	choose a folder to export to	välj en mapp att exportera till
 @msg	choose a location for the package	välj en plats för paketet
 @msg	Choose a precision from 0 to 6	Välj en precision från 0 till 6
+	Choose a printer to see its own options, such as the paper tray and the media type.	Välj en skrivare för att se dess egna alternativ, till exempel pappersfack och medietyp.
 @msg	choose a source folder	välj en källmapp
 	Choose Align To at playback	Välj Justera mot vid uppspelning
 @msg	choose anchors where two sides meet at an angle: only those take a corner	välj ankarpunkter där två sidor möts i en vinkel: bara de kan få ett hörn
@@ -2617,7 +2682,9 @@ swatch	Chocolate	Choklad
 @msg	choose at least one status	välj minst en status
 	Choose how to merge the template first.	Välj först hur mallen ska sammanfogas.
 @msg	Choose original artwork, not a dimension's generated paths	Välj ursprungligt bildmaterial, inte banor som genererats av ett mått
+	Choose Saved Geometry	Välj sparad geometri
 	Choose Size, Rotation or Stacking Order.	Välj Storlek, Rotation eller Staplingsordning.
+	Choose Symbol	Välj symbol
 	Choose the file to relink each linked file to. Files with the size and contents saved with the link come first.	Välj filen som varje länkad fil ska länkas om till. Filer med samma storlek och innehåll som sparades med länken visas först.
 @msg	choose the font files to add	välj de typsnittsfiler som ska läggas till
 @msg	choose the object to detach with its Select/Move widget	välj objektet som ska lossas med dess Markera/Flytta-reglage
@@ -2651,6 +2718,7 @@ swatch	Chocolate	Choklad
 	Clear Events	Rensa händelser
 	Clear existing fields and use the template's	Rensa befintliga fält och använd mallens
 	Clear Hold	Rensa håll
+	Clear Material	Rensa material
 	Clear Overrides	Rensa lokala ändringar
 	Clear Plug-in Cache	Töm pluginets cache
 	Clear Recent Commands	Rensa senaste kommandon
@@ -2704,7 +2772,9 @@ swatch	Chocolate	Choklad
 @msg	clipBounds must be four finite numbers [x0, y0, x1, y1]	clipBounds måste vara fyra ändliga tal [x0, y0, x1, y1]
 @msg	clipBounds must have its right edge right of its left edge and its bottom edge below its top edge	clipBounds måste ha högerkanten till höger om vänsterkanten och nederkanten nedanför överkanten
 @msg	clipBounds must have x1 greater than x0 and y1 greater than y0	clipBounds måste ha x1 större än x0 och y1 större än y0
+	Clipped Content	Urklippt innehåll
 	Clipping Masks	Klippmasker
+	Clipping masks	Klippmasker
 @msg	clipping paths	urklippsbanor
 @msg	clippingMask must be true or false	clippingMask måste vara true eller false
 	Clockwise	Medurs
@@ -2722,6 +2792,7 @@ swatch	Chocolate	Choklad
 @msg	closed must be a boolean	closed måste vara ett booleskt värde
 	Closest Passing Color	Närmaste godkända färg
 	Closing bracket with no opening one	Avslutande parentes utan inledande
+	Closing Cut asked the send to stop when {sent} of {total} bytes had been confirmed.	När Skär stängdes ombads överföringen att stoppa när {sent} av {total} byte hade bekräftats.
 @msg	closing needs three anchors	att sluta banan kräver tre ankarpunkter
 	Closing the connection…	Stänger anslutningen…
 	Cloud	Moln
@@ -2734,6 +2805,7 @@ swatch	Chocolate	Choklad
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	CMX-sidor längre än 163 830 pt öppnades med den längden, och grafik nära deras kanter ligger utanför ritytan
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	text, bilder, rektanglar, ellipser, urklippsbanor och andra CMX-objekt som VectorCraft ännu inte läser utelämnades
 	CMYK	CMYK
+	CMYK colors	CMYK-färger
 	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-färger skrivs ut med sina egna värden; om det är av går de också genom färginställningarna.
 	CMYK Equivalents	CMYK-motsvarigheter
 	CMYK Images	CMYK-bilder
@@ -2780,6 +2852,7 @@ swatch	Coffee	Kaffe
 	Color Group Options…	Färggruppsalternativ…
 	Color Group:	Färggrupp:
 	Color Group: {name}	Färggrupp: {name}
+	Color Groups	Färggrupper
 	Color Guide	Färgguide
 	Color Guide Options	Alternativ för färgguide
 	Color Guide Options…	Alternativ för färgguide…
@@ -2801,14 +2874,21 @@ swatch	Coffee	Kaffe
 	Color panel parameters must be an object or null	Parametrarna för panelen Färg måste vara ett objekt eller null
 	Color Picker...	Färgväljare...
 	Color Picker…	Färgväljare…
+	Color point	Färgpunkt
+	Color point removed	Färgpunkt borttagen
+	Color point {number} added	Färgpunkt {number} tillagd
+	Color profiles	Färgprofiler
 	Color Reduction:	Färgreducering:
 	Color Scheme	Färgschema
+	Color spaces	Färgrymder
+	Color swatch	Färgruta
 	Color Swatches	Färgrutor
 	Color Table (4 colors)	Färgtabell (4 färger)
 	Color Table ({n} color)	Färgtabell ({n} färg)
 @plural	Color Table ({n} color)|Color Table ({n} colors)	Färgtabell ({n} färg)|Färgtabell ({n} färger)
 	Color Table ({n} colors)	Färgtabell ({n} färger)
 	Color Theme	Färgtema
+	Color theme is incomplete because the clipping work limit was reached	Färgtemat är ofullständigt eftersom arbetsgränsen för klippning nåddes
 	Color Theme Picker	Färgtemaväljare
 	Color Themes	Färgteman
 	Color Type:	Färgtyp:
@@ -2823,6 +2903,8 @@ swatch	Coffee	Kaffe
 	Coloring Controls	Kontroller för färgläggning
 	Colorization	Färgläggning
 	Colorization Tips	Tips om färgläggning
+	Colorizer	Färgsättare
+	Colorizer:	Färgläggare:
 @msg	colorMode must be rgb or cmyk, not `{m}`	colorMode måste vara rgb eller cmyk, inte `{m}`
 @msg	colorModel must be {own} (the document's mode), grayscale or bitmap	colorModel måste vara {own} (dokumentets läge), grayscale eller bitmap
 @msg	colors in CDR color models VectorCraft doesn't read were opened as black	färger i CDR-färgmodeller som VectorCraft inte läser öppnades som svarta
@@ -2869,6 +2951,7 @@ swatch	Coffee	Kaffe
 @msg	command {name}: `label` must be 1-64 printable characters	kommando {name}: `label` måste ha 1-64 utskrivbara tecken
 @msg	command {name}: use an id of 1-{MAX_COMMAND_ID} characters from a-z 0-9 _ that starts with a letter	kommando {name}: använd ett id med 1-{MAX_COMMAND_ID} tecken av a-z 0-9 _ som börjar med en bokstav
 @msg	command {name}: {e}	kommando {name}: {e}
+	Command-Click to Select Objects Behind	Command-klicka för att markera objekt bakom
 @msg	commands[{i}]: `prefs.import` runs on its own, not as a batch step	commands[{i}]: `prefs.import` körs för sig, inte som ett batchsteg
 @msg	commands[{i}]: missing `command`	commands[{i}]: `command` saknas
 	Comment not closed	Kommentaren är inte avslutad
@@ -2889,6 +2972,7 @@ swatch	Coffee	Kaffe
 	Complementary Coral	Korall komplementär
 	Complementary Teal	Blågrön komplementär
 	Complete	Klar
+	Complexity	Komplexitet
 	Complexity:	Komplexitet:
 @msg	composer must be "singleLine" or "everyLine"	composer måste vara "singleLine" eller "everyLine"
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer måste vara "singleLine", "everyLine", "standardSingleLine" eller "standardEveryLine"
@@ -2919,6 +3003,7 @@ file-filter	Composite fonts	Sammansatta typsnitt
 	Compression:	Komprimering:
 @msg	concat exceeds the maximum safe length	concat överskrider den största säkra längden
 	Concave	Konkav
+	Concentric	Koncentrisk
 	Concentric Dividers:	Koncentriska avdelare:
 	Concept to Vector	Koncept till vektor
 @msg	Concept to Vector jobs are not saved, so a recorded insert or cancel does not play again: generate again	Jobb för Koncept till vektor sparas inte, så en inspelad infogning eller avbrytning spelas inte upp igen: generera igen
@@ -2951,6 +3036,8 @@ file-filter	Composite fonts	Sammansatta typsnitt
 	Constrain Ratio:	Begränsa förhållande:
 	Constrain Width and Height Proportions	Behåll proportioner för bredd och höjd
 	Construction Guides	Konstruktionsstödlinjer
+	Content	Innehåll
+	Content:	Innehåll:
 @msg	contents must be a string	contents måste vara en sträng
 @msg	contents must be a string or a number	contents måste vara en sträng eller ett tal
 	Contextual Alternates	Kontextuella alternativ
@@ -2962,6 +3049,7 @@ file-filter	Composite fonts	Sammansatta typsnitt
 	Continue in Background	Fortsätt i bakgrunden
 	Continuous Arc	Kontinuerlig båge
 	Contour	Kantlinje
+	Contour Gradient	Kantlinjegradient
 	Contour Tool	Kantlinjeverktyg
 @msg	Contour: select paths or shapes	Kantlinje: markera banor eller former
 @msg	Contour: the Offset Path effect is not available	Kantlinje: effekten Förskjut bana är inte tillgänglig
@@ -3024,6 +3112,7 @@ file-filter	Composite fonts	Sammansatta typsnitt
 @msg	Copied the script report	Kopierade skriptrapporten
 @msg	Copied the troubleshooting info	Kopierade felsökningsinformationen
 @msg	Copied the value	Kopierade värdet
+	copies	kopior
 	Copies per Row:	Kopior per rad:
 	Copies per Sheet (as many as fit, in a grid)	Kopior per ark (så många som får plats, i ett rutnät)
 	Copies the color and other attributes of one object to the selection.	Kopierar färgen och andra attribut från ett objekt till markeringen.
@@ -3040,6 +3129,7 @@ swatch	Copper	Koppar
 	Copy Color Value (Hex)	Kopiera färgvärde (hex)
 	Copy Finding	Kopiera anmärkning
 	Copy Fonts Used in the Document	Kopiera typsnitt som används i dokumentet
+	Copy Geometry	Kopiera geometri
 	Copy Guide	Kopiera stödlinje
 	Copy in Perspective	Kopiera i perspektiv
 	Copy Info	Kopiera info
@@ -3050,6 +3140,7 @@ swatch	Copper	Koppar
 @msg	copy needs path: the file to copy into the document's folder	copy behöver path: filen som ska kopieras till dokumentets mapp
 	Copy only fonts you own or are licensed to install.	Kopiera bara typsnitt som du äger eller har licens att installera.
 	Copy Report	Kopiera rapport
+	Copy Scale:	Skala för kopior:
 	Copy Script Console	Kopiera skriptkonsolen
 	Copy Selected	Kopiera markerade
 	Copy Selected Style	Kopiera markerad stil
@@ -3084,6 +3175,7 @@ swatch	Copper	Koppar
 	Corners…	Hörn…
 @msg	could not decode image: {0}	kunde inte avkoda bilden: {0}
 @msg	could not decode image: {_1}	det gick inte att avkoda bilden: {_1}
+	Could not verify linked artwork. Try Print again.	Det gick inte att verifiera länkat bildmaterial. Försök att skriva ut igen.
 	Couldn't copy to the system clipboard: {e}	Det gick inte att kopiera till systemets urklipp: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Kunde inte kopiera till systemets urklipp: {e}
 	Couldn't get the list of Language packs: {error}	Kunde inte hämta listan över språkpaket: {error}
@@ -3107,6 +3199,7 @@ swatch	Copper	Koppar
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Kunde inte spara återställningsdata: {e}. Kopiorna sparas i {folder}, standardmappen för återställning; om du vill använda en annan mapp anger du Inställningar → Filhantering → Dataåterställning → Mapp (recoveryFolder)
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Kunde inte spara återställningsdata: {e}. Kopiorna sparas i {folder}, mappen som angetts i Inställningar; om du vill använda en annan mapp anger du Inställningar → Filhantering → Dataåterställning → Mapp (recoveryFolder)
 @msg	Couldn't save the disabled plug-ins for the next launch	De inaktiverade pluginen kunde inte sparas till nästa start
+	Couldn't save {title} automatically: {error}	Kunde inte spara {title} automatiskt: {error}
 @msg	couldn't start the download: {e}	det gick inte att starta hämtningen: {e}
 	Couldn't {} {name}: {e}	Det gick inte att {} {name}: {e}
 	Count	Antal
@@ -3199,6 +3292,7 @@ liquify-tool	Crystallize	Kristallisera
 @msg	CSV is not UTF-16	CSV-filen är inte UTF-16
 @msg	CSV is not UTF-8	CSV-filen är inte UTF-8
 @msg	CSV would be larger than {MAX_CSV_BYTES} bytes	CSV-filen skulle bli större än {MAX_CSV_BYTES} byte
+	Ctrl-Click to Select Objects Behind	Ctrl-klicka för att markera objekt bakom
 	Currency & Symbols	Valuta och symboler
 	Current Brush	Aktuell pensel
 	Current Color	Aktuell färg
@@ -3220,26 +3314,33 @@ liquify-tool	Crystallize	Kristallisera
 	Curve Tolerance:	Kurvtolerans:
 	Curved	Böjd
 	Cusp	Spets
+	Custom color	Anpassad färg
 	Custom Scale	Anpassad skala
 	Custom size and units	Anpassad storlek och enheter
 	Custom Transparency Flattener Options	Anpassade alternativ för transparensutplattning
 	Custom…	Anpassad…
 	Cut Artboard	Klipp ut rityta
+	Cut Contours	Skärkonturer
+	Cut Layer	Skärlager
 	Cut Line	Skärlinje
 	Cut order, by start point in mm: {starts}.	Skärordning, efter startpunkt i mm: {starts}.
 	Cut Path	Dela bana
 	Cut Path at Selected Anchor Points	Dela bana vid markerade ankarpunkter
+	Cut Stroke Swatch	Färgruta för skärkontur
 	Cutout	Urklipp
 	Cutout…	Urklipp…
 	Cutter for This Machine	Skärplotter för den här datorn
+	Cutter Panel	Skärplotterns panel
 	Cutter:	Skärplotter:
 	Cutting Tools	Skärverktyg
 swatch	Cyan	Cyan
+	Cyan Angle	Vinkel för cyan
 	Cyan Glow	Cyansken
 swatch	Cyan Green	Cyangrön
 	Cyan Neon	Cyan neon
 	Cyan to Blue	Cyan till blå
 	Cycle Display Sizes	Växla visningsstorlekar
+	Cycle Sources	Cykliska källor
 	Cyrillic	Kyrillisk
 	Czech	Tjeckiska
 	Damage Flash	Skada
@@ -3274,9 +3375,11 @@ swatch	Cyan Green	Cyangrön
 	Dashed Arrow	Streckad pil
 	Dashed Border	Streckad kant
 	Dashed Line	Streckad linje
+	Dashed strokes	Streckade konturer
 	Dashes to Geometry	Streck till geometri
 	Dashes to Geometry…	Streck till geometri…
 @msg	dashOffset needs a dash pattern	dashOffset kräver ett streckmönster
+	Data Format:	Dataformat:
 @msg	data key `{k}`: letters, digits, -, _ and . (not name or vc-…)	datanyckel `{k}`: bokstäver, siffror, -, _ och . (inte name eller vc-…)
 @msg	data must be an object of key: value, not {v}	data måste vara ett objekt med nyckel: värde, inte {v}
 	Data Recovery	Dataåterställning
@@ -3314,6 +3417,7 @@ swatch	Cyan Green	Cyangrön
 	Dawn	Gryning
 @msg	DCS files can only be placed linked: use File › Place with Link on	DCS-filer kan bara placeras länkade: använd Fil › Placera med Länka aktiverat
 	De-Interlace…	Avfläta…
+	Decay:	Avtagande:
 	Decimal-Justified Tab	Decimaljusterad tabb
 	Decimal:	Decimal:
 @msg	decimals must be {_1}–{_2} (got {_3})	decimals måste vara {_1}–{_2} (fick {_3})
@@ -3457,6 +3561,7 @@ swatch	Cyan Green	Cyangrön
 	Dense Flecks	Täta fläckar
 	Dense Hatching	Tät skraffering
 	Dense Stipple	Tät prickning
+	Density:	Täthet:
 	Deny	Neka
 	Depth:	Djup:
 	Desaturate	Avmätta
@@ -3516,6 +3621,7 @@ digits	Devanagari	Devanagari
 	Direction	Riktning
 	Direction Handles	Riktningshandtag
 	Directives	Direktiv
+	DirectX Normal	DirectX-normal
 	Disable and Continue	Inaktivera och fortsätt
 	Disable Auto Add/Delete	Inaktivera Lägg till/radera automatiskt
 	Disable Listed Plug-ins and Continue	Inaktivera listade plugins och fortsätt
@@ -3529,6 +3635,7 @@ digits	Devanagari	Devanagari
 	Discarded {} recovered document(s)	Slängde {} återställda dokument
 	Discretionary Hyphen	Mjukt bindestreck
 	Dismiss	Stäng
+	Dispersed	Utspridd
 	Display All Blacks Accurately	Visa alla svarta korrekt
 	Display All Blacks as Rich Black	Visa alla svarta som djupsvart
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	Visa alla svarta som djupsvart visar ren CMYK-svart (bara svart färg på 100 %) som RGB-svart på arbetsytan; Visa alla svarta korrekt konverterar den genom arbets-CMYK-färgrymden.
@@ -3545,6 +3652,7 @@ digits	Devanagari	Devanagari
 	Distort Appearance	Förvräng utseende
 	Distort Linear Gradients	Förvräng linjära gradienter
 	Distort Pattern Fills	Förvräng mönsterfyllningar
+	Distorted	Förvrängd
 	Distribute Evenly	Fördela jämnt
 	Distribute Objects:	Fördela objekt:
 	Distribute Spacing	Fördela avstånd
@@ -3727,6 +3835,7 @@ digits	Devanagari	Devanagari
 	Duplicate Brush	Duplicera pensel
 	Duplicate Brushes	Duplicera penslar
 	Duplicate Character Style	Duplicera teckenstil
+	Duplicate color point	Duplicera färgpunkt
 	Duplicate Effect	Duplicera effekt
 	Duplicate Effects	Duplicera effekter
 @msg	duplicate expanded attribute `{key}`	dubblerat expanderat attribut `{key}`
@@ -3839,6 +3948,7 @@ digits	Devanagari	Devanagari
 	Edit Artboards	Redigera ritytor
 	Edit Bevels	Redigera fasningar
 	Edit Bevels…	Redigera fasningar…
+	Edit Bookmark…	Redigera bokmärke…
 	Edit Character Style	Redigera teckenstil
 	Edit Clipping Path	Redigera klippbana
 	Edit Color Group	Redigera färggrupp
@@ -3871,6 +3981,7 @@ digits	Devanagari	Devanagari
 	Edit Points Only…	Redigera endast punkter…
 	Edit Print Preset	Redigera utskriftsförinställning
 	Edit Profile	Redigera profil
+	Edit Quick Actions	Redigera snabbåtgärder
 	Edit selected paths within:	Redigera markerade banor inom:
 	Edit Selection	Redigera markering
 	Edit Selection…	Redigera markering…
@@ -3901,6 +4012,7 @@ digits	Devanagari	Devanagari
 	Effective PPI	Effektiv PPI
 @msg	effects of objects whose appearances differ can't be moved together	effekter för objekt med olika utseende kan inte flyttas tillsammans
 	Effect…	Effekt…
+	Elbow	Vinklad
 	Electric Lime	Elektrisk lime
 	Ellipse Properties:	Ellipsegenskaper:
 @msg	ellipse with inscribed true is not available yet	ellipse med inscribed true finns inte än
@@ -3934,6 +4046,7 @@ digits	Devanagari	Devanagari
 	embedding not allowed	inbäddning inte tillåten
 	Ember	Glöd
 swatch	Emerald	Smaragd
+	Emission	Emission
 	Empty Artboards	Tomma ritytor
 @msg	empty brush stroke	tomt penseldrag
 @msg	empty cutter	tom klippform
@@ -3985,6 +4098,7 @@ swatch	Emerald	Smaragd
 	Engraving	Gravyr
 	Enhanced	Förbättrad
 	Enter Isolation Mode	Gå till isoleringsläge
+	Enter up to eight different sizes from 1 to 1296 pt, separated by commas.	Ange upp till åtta olika storlekar från 1 till 1296 pt, avgränsade med kommatecken.
 	Entire Document	Hela dokumentet
 	Entire Font	Hela typsnittet
 	Entry:	Post:
@@ -4015,6 +4129,7 @@ swatch	Espresso	Espresso
 @msg	EvalError: {e}	EvalError: {e}
 	Even	Jämn
 	Even-Numbered Anchors	Jämna ankare
+	Evenly Along the Path	Jämnt längs banan
 @msg	event size ({len} bytes, limit {max})	händelsestorlek ({len} byte, gräns {max})
 	Event:	Händelse:
 	Events	Händelser
@@ -4119,7 +4234,9 @@ swatch	Espresso	Espresso
 	Export Layer	Exportera lager
 	Export Library	Exportera bibliotek
 	Export Library…	Exportera bibliotek…
+	Export Material	Exportera material
 	Export Option	Exportalternativ
+	Export outputs would write the same file: {path}. Choose a different destination.	Exportens utdata skulle skriva till samma fil: {path}. Välj ett annat mål.
 	Export PDF Presets	Exportera PDF-förinställningar
 	Export PDFs As:	Exportera PDF-filer som:
 	Export Perspective Grid Presets	Exportera förinställningar för perspektivrutnät
@@ -4128,6 +4245,7 @@ swatch	Espresso	Espresso
 	Export Preset:	Exportförinställning:
 	Export Presets	Exportförinställningar
 file-filter	Export presets	Exportförinställningar
+	Export presets	Exportförinställningar
 @msg	export presets file is larger than {MAX_PRESET_FILE_BYTES} bytes	filen med exportförinställningar är större än {MAX_PRESET_FILE_BYTES} byte
 	Export Preset…	Exportera förinställning…
 	Export Print Presets	Exportera utskriftsförinställningar
@@ -4170,6 +4288,8 @@ file-filter	Export presets	Exportförinställningar
 @msg	extension {e} is listed twice	filändelsen {e} anges två gånger
 @msg	extension {e}: use 1-16 lower-case letters and digits, without the dot	filändelse {e}: använd 1-16 gemener och siffror, utan punkt
 	Extension:	Förlängning:
+	Extent H:	Utsträckning H:
+	Extent W:	Utsträckning B:
 	External	Yttre
 	External References	Externa referenser
 	Extract	Extrahera
@@ -4280,6 +4400,7 @@ arrowhead	Feather	Fjäder
 @msg	fill on a symbol instance must be a solid color or none	fill för en symbolinstans måste vara en enfärgad färg eller none
 	Fill Pattern	Fyllnadsmönster
 	Fill Rule	Fyllningsregel
+	Fill rules	Fyllningsregler
 	Fill the Artboard	Fyll ritytan
 	Fill Tint	Fyllnadsfärgton
 	Fill with Placeholder Text	Fyll med platshållartext
@@ -4343,6 +4464,7 @@ arrowhead	Feather	Fjäder
 	Finnish	Finska
 	First Artboard	Första ritytan
 	First Baseline	Första baslinje
+	First baseline	Första baslinje
 	First Column in Front	Första kolumnen längst fram
 	First Line Indent:	Indrag för första raden:
 @msg	First measured segment no longer exists	Det första mätta segmentet finns inte längre
@@ -4369,7 +4491,13 @@ arrowhead	Feather	Fjäder
 	Fix All Issues	Åtgärda alla problem
 	Fix Issues	Åtgärda problem
 	Fix Selected	Åtgärda markerade
+	Fixed Count (0 = Auto):	Fast antal (0 = auto):
 	Fixed Number of Digits	Fast antal siffror
+	Fixed Rings (0 = Auto):	Fast antal ringar (0 = auto):
+	Fixed Segment Gap	Fast mellanrum mellan segment
+	Fixed Segments (0 = Auto):	Fast antal segment (0 = auto):
+	Fixed Stripes (0 = Auto):	Fast antal ränder (0 = auto):
+	Fixed Tile Count	Fast antal delsidor
 	Flag	Flagga
 	Flag Wave	Vajande flagga
 @msg	flags cannot be given with a RegExp object	flaggor kan inte anges tillsammans med ett RegExp-objekt
@@ -4413,6 +4541,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Flip Along Horizontal Axis	Vänd längs vågrät axel
 	Flip Along Vertical Axis	Vänd längs lodrät axel
 	Flip Arc	Vänd båge
+	Flip Arc (C)	Vänd båge (C)
 	Flip Row Order	Vänd radordning
 	Flip:	Vänd:
 @msg	flipProfile must be along|across, got {o}	flipProfile måste vara along|across, fick {o}
@@ -4472,6 +4601,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	For Fractions:	För bråkdelar:
 	For you	För dig
 	Force	Tvinga
+	Force (g):	Kraft (g):
 	Force:	Kraft:
 	Forced Line Break	Tvingad radbrytning
 	Foreground Level	Förgrundsnivå
@@ -4505,6 +4635,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Freeze Edge	Frost
 	Frequencies and angles are the output device's to apply.	Frekvenser och vinklar tillämpas av utenheten.
 @msg	frequency must be between 1 and 300 lines per inch	frequency måste vara mellan 1 och 300 linjer per tum
+	Frequency:	Frekvens:
 	Fresco	Fresk
 	Fresco…	Fresk…
 @msg	from and to must be finite	from och to måste vara ändliga
@@ -4572,6 +4703,10 @@ file-filter	Flattener presets	Förinställningar för plattning
 @msg	generators need the ECMAScript 2015 built-ins, and this realm was made without them	generatorer kräver de inbyggda objekten i ECMAScript 2015, och den här körmiljön skapades utan dem
 	Geometric Guides	Geometriska stödlinjer
 	Geometric Patterns	Geometriska mönster
+	Geometry Name	Geometrinamn
+	Geometry Preset	Geometriförinställning
+	Geometry Style	Geometristil
+	Geometry:	Geometri:
 	German: Swiss	Tyska: Schweiz
 	Get Preferences	Hämta inställningar
 	Get started	Kom igång
@@ -4725,6 +4860,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Glow Orb	Lysande klot
 	Glowing Edges	Glödande kanter
 	Glowing Edges…	Glödande kanter…
+	glTF	glTF
 	Glyph Bounds	Glyfgränser
 	Glyph Categories	Glyfkategorier
 	Glyph Scaling	Glyfskalning
@@ -4752,9 +4888,12 @@ breakText	Glyphs	Glyfer
 	Gradient Finishes	Gradientytor
 	Gradient Mesh	Gradientnät
 	Gradient Meshes	Gradientnät
+	Gradient midpoints	Gradientens mittpunkter
 @msg	gradient must be "objects" or "mesh"	gradient måste vara "objects" eller "mesh"
 	Gradient Objects	Objekt med gradienter
 	Gradient Presets	Gradientförinställningar
+	Gradient preview	Förhandsgranskning av gradient
+	Gradient shapes	Gradientformer
 	Gradient swatches	Gradientfärgrutor
 	Gradient Vector	Gradientvektor
 	Gradient within stroke	Gradient inom konturen
@@ -4867,6 +5006,8 @@ digits	Gurmukhi	Gurmukhi
 	Halftone Field	Halvtonsfält
 	Halftone Pattern…	Rastermönster…
 	Halo	Halo
+	Halton	Halton
+	Hammersley	Hammersley
 	Hand-Drawn	Handritad
 @msg	handle must be 0..3	handle måste vara 0..3
 @msg	handle must be in or out	handle måste vara in eller out
@@ -4894,12 +5035,13 @@ digits	Gurmukhi	Gurmukhi
 	HDTV 1080p	HDTV 1080p
 	HDTV 720p	HDTV 720p
 	Head:	Huvud:
-	Heal	Läkning
+	Heal	Retuschering
 	Health Check	Hälsokontroll
 	Health Fill	Hälsa
 	Heavy Blur	Kraftig oskärpa
 	Heavy Ink	Kraftig tryckfärg
 @msg	HEIC and HEIF images can't be opened in this build	HEIC- och HEIF-bilder kan inte öppnas i den här versionen
+	Height Strength	Höjdstyrka
 	Height/Width	Höjd/bredd
 @msg	heightWidth must be from 1 to 1000 %	heightWidth måste vara från 1 till 1000 %
 	Help Bar	Hjälpfält
@@ -4951,6 +5093,7 @@ digits	Gurmukhi	Gurmukhi
 	Hide Text Threads	Dölj textflöden
 	Hide Thumbnail	Dölj miniatyr
 	Hide Thumbnails	Dölj miniatyrer
+	Hide thumbnails	Dölj miniatyrer
 	Hide Toolbar	Dölj verktygsfältet
 	Hide Transparency Grid	Dölj transparensrutnät
 	Hide Units	Dölj enheter
@@ -5016,6 +5159,7 @@ effect	Horizontal	Horisontell
 	Horizontal Gap	Horisontellt mellanrum
 	Horizontal Grid:	Horisontellt rutnät:
 	Horizontal Guide	Horisontell stödlinje
+	Horizontal Offset	Horisontell förskjutning
 	Horizontal Plane	Horisontellt plan
 	Horizontal Scale	Horisontell skala
 	Horizontal Scale %	Horisontell skala %
@@ -5087,7 +5231,10 @@ effect	Horizontal	Horisontell
 	Ignore White	Ignorera vitt
 @msg	image '{key}' has no pixels and was left out	bilden '{key}' har inga pixlar och utelämnades
 	Image Brush	Bildpenslar
+	Image clipping	Bildklippning
 @msg	image data `{_1}` is missing	bilddata `{_1}` saknas
+	Image files	Bildfiler
+	Image formats	Bildformat
 @msg	image has no bounds	bilden har inga gränser
 	Image Info	Bildinfo
 @msg	image is empty	bilden är tom
@@ -5140,6 +5287,7 @@ liquify-kind	images	bilder
 	Import Library	Importera bibliotek
 	Import Library…	Importera bibliotek…
 	Import Matches	Importera matchningar
+	Import Material	Importera material
 	Import Metadata Template…	Importera metadatamall…
 	Import Options	Importalternativ
 	Import PDF	Importera PDF
@@ -5210,6 +5358,7 @@ liquify-kind	images	bilder
 	Includes	Inkluderar
 	Includes itself	Inkluderar sig själv
 	Incoming	Inkommande
+	Incoming handle	Inkommande handtag
 	Increase Arc Size	Öka bågstorlek
 	Increase Font Size by Five Steps	Öka teckenstorleken fem steg
 @msg	index 0 of an Image Trace object is its source image; use index 1 or more	index 0 för ett bildkalkeringsobjekt är dess källbild; använd index 1 eller högre
@@ -5222,6 +5371,7 @@ liquify-kind	images	bilder
 @msg	indexes must be an array of guide indexes	indexes måste vara en array av stödlinjeindex
 swatch	Indigo	Indigo
 	Indigo and Peach	Indigo och persika
+	Infinite	Oändlig
 	Inflate	Blås upp
 @msg	Inflate	Blås upp
 @msg	Inflate maps graphics onto its front and back, not onto a side	Blås upp placerar grafik på framsidan och baksidan, inte på en sida
@@ -5239,6 +5389,7 @@ swatch	Indigo	Indigo
 	Inner Corner Tile	Innerhörnsruta
 	Inner Light	Inre ljus
 	Inner Radius:	Inre radie:
+	Inner Turns:	Inre varv:
 	Input Black	Svart ingång
 @msg	input contains NaN or infinite coordinates	indata innehåller NaN eller oändliga koordinater
 @msg	input path could not be closed	den inkommande banan kunde inte slutas
@@ -5248,6 +5399,7 @@ swatch	Indigo	Indigo
 @msg	inseparable: at most {KINSOKU_CATEGORY_MAX} characters in all	inseparable: högst {KINSOKU_CATEGORY_MAX} tecken totalt
 	Insert Aki Left	Infoga aki till vänster
 	Insert Aki Right	Infoga aki till höger
+	Insert at Center	Infoga i centrum
 	Insert Break Character	Infoga brytningstecken
 	Insert Character	Infoga tecken
 	Insert Concept to Vector Styles	Infoga stilar för Koncept till vektor
@@ -5315,6 +5467,7 @@ swatch	Indigo	Indigo
 @msg	Invalid dimension font name	Ogiltigt typsnittsnamn för mått
 @msg	Invalid dimension offset	Ogiltig måttförskjutning
 @msg	Invalid drawing scale	Ogiltig ritningsskala
+	Invalid gradient draft	Ogiltigt gradientutkast
 @msg	invalid group	ogiltig grupp
 @msg	invalid ICC profile: {0}	ogiltig ICC-profil: {0}
 @msg	invalid id {_1}: use 1-64 characters from A-Z a-z 0-9 . _ -	ogiltigt id {_1}: använd 1-64 tecken bland A-Z a-z 0-9 . _ -
@@ -5351,6 +5504,7 @@ swatch	Indigo	Indigo
 	Inverted Round	Inverterad rund
 	Invisible Geometry	Osynlig geometri
 	Invoke Distance Guides	Anropa mätstödlinjer för avstånd
+	Inward	Inåt
 	Iris Sheen	Irisglans
 @msg	is a color picker's answer, whose `value` must be a color or null	är svaret från en färgväljare, vars `value` måste vara en färg eller null
 @msg	is a confirm's answer, whose `value` must be true or false	är svaret på en confirm, vars `value` måste vara true eller false
@@ -5365,6 +5519,7 @@ swatch	Indigo	Indigo
 	Isolate Selected Group	Isolera markerad grupp
 	Isolate Selected Object	Isolera markerat objekt
 	Isolate Selected Path	Isolera markerad bana
+	Isolated blending	Isolerad blandning
 	Isolation mode	Isoleringsläge
 	Isolation path	Isoleringssökväg
 	Isometric Bottom	Isometrisk underifrån
@@ -5502,6 +5657,7 @@ digits	Kannada	Kannada
 	Keep selected	Behåll markerad
 	Keep settings of its own	Spara egna inställningar
 	Keep Shared Points Together	Håll ihop gemensamma punkter
+	Keep Stroke	Behåll kontur
 	Keep the pasted color as a new swatch with a numbered name.	Behåll den inklistrade färgen som en ny färgruta med numrerat namn.
 	Keep this row's colors (exclude)	Behåll radens färger (undanta)
 	Keep Tools Beside the Canvas	Verktyg bredvid arbetsytan
@@ -5536,6 +5692,7 @@ digits	Kannada	Kannada
 	Kite	Drake
 	Knife	Kniv
 	Knockout Group	Utsparningsgrupp
+	Knockout groups	Utsparningsgrupper
 @msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	utsparningsgrupper med penselkonturer över andra genomskinliga element skrivs som PDF-utsparningsgrupper: deras genomskinliga element sparar ut allt de täcker helt
 @msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	utsparningsgrupper med för många överlappande genomskinliga element skrivs som PDF-utsparningsgrupper: deras genomskinliga element sparar ut allt de täcker helt
 @msg	knockout must be "on", "off", "neutral" or a bool, not {v}	knockout måste vara "on", "off", "neutral" eller ett booleskt värde, inte {v}
@@ -5543,6 +5700,7 @@ digits	Kannada	Kannada
 	Korean Composition Settings	Inställningar för koreansk sättning
 	Korean Line Break Anywhere	Koreansk radbrytning var som helst
 	Kurikaeshi Moji Shori	Kurikaeshi Moji Shori
+	Lab colors	Lab-färger
 	Lab Spot Colors	Lab-dekorfärger
 	Lab Spot Colors:	Lab-dekorfärger:
 	Lab Values	Lab-värden
@@ -5555,6 +5713,7 @@ digits	Kannada	Kannada
 @msg	lang must be one of {_1}	lang måste vara något av {_1}
 	Language Level 2	Språknivå 2
 	Language Level 3	Språknivå 3
+	Language level:	Språknivå:
 	Language Packs	Språkpaket
 	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	Språkpaket lägger till stavning och avstavning för andra språk än engelska. De delas med de andra Craft-apparna.
 	Language packs aren't available: there is no font store folder for this user.	Språkpaket är inte tillgängliga: det finns ingen typsnittsmapp för den här användaren.
@@ -5573,6 +5732,7 @@ digits	Kannada	Kannada
 	Largest:	Störst:
 	Laser Bolt	Laserskott
 	Last Artboard	Sista ritytan
+	Last Document State	Senaste dokumenttillstånd
 	Last Effect: {name}	Senaste effekten: {name}
 	Last Effect: {}	Senaste effekten: {}
 	Last Effect…	Senaste effekten…
@@ -5586,6 +5746,7 @@ digits	Kannada	Kannada
 	Lattice Braid	Gallerfläta
 	Lavender	Lavendel
 @msg	layer `{name}` has no art to export	lagret `{name}` har ingen grafik att exportera
+	Layer Comp	Lagerkomposition
 @msg	layer must name a layer or sublayer	layer måste ange namnet på ett lager eller underlager
 	Layer Names	Lagernamn
 	Layer Options	Lageralternativ
@@ -5610,6 +5771,7 @@ digits	Kannada	Kannada
 	Leaf Vine	Bladranka
 	Learn	Lär dig
 	Leave as is	Lämna som det är
+	Leave As Set	Behåll inställningen
 	Leave Out of Global Edit	Uteslut från global redigering
 	Leave Strokes	Behåll konturer
 	Left Axis	Vänster axel
@@ -5682,6 +5844,7 @@ swatch	Lime	Lime
 	Line Arrow	Linjepil
 	Line Art	Streckteckning
 	Line Art and Text Resolution:	Upplösning för streckteckning och text:
+	Line Breaking Options	Radbrytningsalternativ
 	Line Breaks	Radbrytningar
 	Line Color	Linjefärg
 	Line Cut	Linjesnitt
@@ -5733,6 +5896,7 @@ breakText	Lines	Rader
 	Link start and end arrowhead scales	Länka skalan för start- och slutpilspetsar
 	Link the mask	Länka masken
 	Linked	Länkad
+	Linked artwork changed. Review the updated preview before printing.	Länkat bildmaterial har ändrats. Granska den uppdaterade förhandsgranskningen före utskrift.
 	Linked File	Länkad fil
 variable-kind	Linked File	Länkad fil
 	Linked file changed; update it before delivery	Den länkade filen har ändrats; uppdatera den före leverans
@@ -5742,6 +5906,7 @@ variable-kind	Linked File	Länkad fil
 	Linked files	Länkade filer
 @msg	Linked image is missing	Den länkade bilden saknas
 	Linked Images	Länkade bilder
+	Linked images	Länkade bilder
 	Linked pages show the file's own text.	Länkade sidor visar filens egen text.
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	länkade bilder visar förhandsgranskningen med låg upplösning som sparats i filen tills deras filer hittas: länka om dem i panelen Länkar
 @msg	linked pictures with no preview in the file show a placeholder until their files are found: relink them in the Links panel	länkade bilder utan förhandsgranskning i filen visar en platshållare tills deras filer hittas: länka om dem i panelen Länkar
@@ -5857,6 +6022,7 @@ variable-kind	Linked File	Länkad fil
 	Mac	Mac
 	Machine:	Maskin:
 swatch	Magenta	Magenta
+	Magenta Angle	Vinkel för magenta
 	Magenta Glow	Magentasken
 	Magenta Laser	Magenta laser
 	Magenta to Orange	Magenta till orange
@@ -5897,6 +6063,7 @@ swatch	Magenta	Magenta
 	Make Sides Equal	Gör sidorna lika
 	Make Slice	Skapa skiva
 	Make Smooth	Gör mjuk
+	Make Template Repeater	Skapa mallupprepning
 	Make Text Dynamic	Gör text dynamisk
 	Make Text Wrap	Skapa textombrytning
 	Make the bleed values differ	Tillåt olika utfallsvärden
@@ -5961,8 +6128,16 @@ digits	Malayalam	Malayalam
 	Match User Interface Brightness	Matcha gränssnittets ljusstyrka
 @msg	Matches replaced: {n}	Ersatta träffar: {n}
 	Matching fonts	Matchande typsnitt
+	Material	Material
+	Material data exceeds the size limit	Materialdata överskrider storleksgränsen
+	Material files	Materialfiler
+	Material File…	Materialfil…
+	Material imported	Material importerat
+	Material Properties	Materialegenskaper
 	Materials	Material
 	Materials…	Material…
+	MaterialX and texture maps (ZIP)	MaterialX och texturkartor (ZIP)
+	MaterialX and Textures (ZIP)	MaterialX och texturer (ZIP)
 @msg	matrix must be a Matrix with a finite {k}	matrix måste vara en Matrix med ett ändligt {k}
 @msg	matrix must be finite and invertible, depth finite	matrix måste vara ändlig och inverterbar, depth ändligt
 	Matte	Bakgrundsfärg
@@ -5974,11 +6149,15 @@ digits	Malayalam	Malayalam
 	Max. Radius	Max. radie
 	Maximize Editability	Maximera redigerbarhet
 	Maximum angle	Största vinkel
+	Maximum Bridge Spacing	Maximalt bryggavstånd
 	Maximum Editability	Maximal redigerbarhet
 	Maximum must be more than Minimum.	Maximum måste vara större än minimum.
+	Maximum Scale	Maximal skala
+	Maximum Tile Size:	Största rutstorlek:
 	Maximum:	Maximum:
 	Measure & Inspect	Mät och granska
 	Measure & Inspect Tool	Mät och granska-verktyget
+	Measure Gaps Between	Mät avstånd mellan
 	Measure Tool	Verktyget Mät
 	Measure Type by Glyph Bounds	Mät text efter glyfgränser
 @msg	Measured anchor no longer exists	Den mätta ankarpunkten finns inte längre
@@ -5989,7 +6168,9 @@ digits	Malayalam	Malayalam
 	Media	Media
 	Media Controls	Mediekontroller
 	Media Length (mm):	Materiallängd (mm):
+	Media loaded: {width} × {length} mm.	Media inläst: {width} × {length} mm.
 	Media Width (mm):	Materialbredd (mm):
+	Media: {length} mm long.	Media: {length} mm lång.
 	Media: {width} mm wide.	Material: {width} mm brett.
 	Media: {width} × {length} mm.	Material: {width} × {length} mm.
 	Medium (150 ppi)	Medel (150 ppi)
@@ -6028,6 +6209,7 @@ liquify-kind	meshes	nät
 	Metallic	Metallisk
 	Metallic Gradients	Metalliska gradienter
 	Meters	Meter
+	Middle Eastern & South Asian Balanced Composer	Balanserad sättningsmotor för Mellanöstern och Sydasien
 	Middle Eastern & South Asian Every-line Composer	Flerradssättning (Mellanöstern och Sydasien)
 	Middle Eastern & South Asian Single-line Composer	Enradssättare (Mellanöstern och Sydasien)
 	Midnight Layers	Midnattslager
@@ -6037,6 +6219,10 @@ liquify-kind	meshes	nät
 	Minimum Dot	Minsta punkt
 	Minimum must not exceed Desired, nor Desired Maximum.	Minimum får inte överstiga Önskat, och Önskat inte Maximum.
 	Minimum PPI:	Minsta PPI:
+	Minimum Scale	Minimal skala
+	Minimum Separation	Minsta avstånd
+	Minimum Separation:	Minsta avstånd:
+	Minimum Tile Size:	Minsta rutstorlek:
 	Minimum:	Minimum:
 @msg	minPpi must be from 1 to 9600	minPpi måste vara från 1 till 9600
 	Mint Halo	Mintgloria
@@ -6159,6 +6345,7 @@ liquify-kind	meshes	nät
 @msg	missing segment	segment saknas
 @msg	missing stops	stopp saknas
 @msg	missing subpaths	delbanor saknas
+	Missing swatch: {name}	Färgruta saknas: {name}
 @msg	missing target	mål saknas
 @msg	missing to	to saknas
 @msg	missing value	värde saknas
@@ -6202,6 +6389,7 @@ liquify-kind	meshes	nät
 	More Options	Fler alternativ
 	More Paragraph options	Fler styckealternativ
 	More Pathfinder options	Fler alternativ för banfinnare
+	More Quick Actions	Fler snabbåtgärder
 	More Settings	Fler inställningar
 @msg	more than 10000 linked files: package dependencies in smaller parts	fler än 10000 länkade filer: paketera beroenden i mindre delar
 @msg	more than 256 commands	fler än 256 kommandon
@@ -6232,6 +6420,7 @@ liquify-kind	meshes	nät
 	Move Direction Handle	Flytta riktningshandtag
 	Move Direction Handles	Flytta riktningshandtag
 	Move Document	Flytta dokument
+	Move Earlier	Flytta tidigare
 	Move Effect	Flytta effekt
 	Move Envelope Mesh Point	Flytta nätpunkt i kuvert
 	Move Envelope Point	Flytta kuvertpunkt
@@ -6239,6 +6428,8 @@ liquify-kind	meshes	nät
 	Move Guide	Flytta stödlinje
 	Move Guide to Layer	Flytta stödlinje till lager
 	Move in Perspective	Flytta i perspektiv
+	Move Later	Flytta senare
+	Move Left	Flytta åt vänster
 	Move Library Group	Flytta biblioteksgrupp
 	Move Library Item to Group	Flytta biblioteksobjekt till grupp
 	Move Light to Back	Flytta ljus bakåt
@@ -6255,6 +6446,7 @@ liquify-kind	meshes	nät
 	Move Plane to Match Object	Flytta plan så att det matchar objekt
 @msg	move requires a destination panel	flyttning kräver en målpanel
 @msg	move requires an existing destination panel	flyttning kräver en befintlig målpanel
+	Move Right	Flytta åt höger
 	Move Rows	Flytta rader
 	Move Slice	Flytta skiva
 	Move Slices	Flytta skivor
@@ -6272,7 +6464,9 @@ liquify-kind	meshes	nät
 	Movie Clip	Filmklipp
 @msg	Multichannel PSD files can't be read: save it in RGB, CMYK or Grayscale mode	PSD-filer med flera kanaler kan inte läsas: spara filen i RGB-, CMYK- eller gråskaleläge
 	Multiple Files	Flera filer
+	Multiple fills	Flera fyllningar
 	Multiple objects	Flera objekt
+	Multiple strokes	Flera konturer
 @msg	multiple windows land with M11.5	flera fönster kommer med M11.5
 	Multiply Tint	Multiplicera-ton
 @msg	must be 1-{MAX_FAMILY} printable characters	måste vara 1-{MAX_FAMILY} utskrivbara tecken
@@ -6387,6 +6581,7 @@ liquify-kind	meshes	nät
 	New Group…	Ny grupp…
 	New Layer Options…	Alternativ för nytt lager…
 	New Library Group	Ny biblioteksgrupp
+	New Material	Nytt material
 	New Name	Nytt namn
 	New Opacity Masks Are Clipping	Nya opacitetsmasker är klippande
 	New Opacity Masks Are Inverted	Nya opacitetsmasker är inverterade
@@ -6499,6 +6694,7 @@ liquify-kind	meshes	nät
 @msg	no colour group `{name}`	ingen färggrupp `{name}`
 @msg	no colour group `{n}`	ingen färggrupp `{n}`
 	No commands match	Inga kommandon matchar
+	No comments	Inga kommentarer
 @msg	no composite font	inget sammansatt typsnitt
 @msg	no composite font named `{n}`	inget sammansatt typsnitt heter `{n}`
 @msg	no composite fonts to export	inga sammansatta typsnitt att exportera
@@ -6530,6 +6726,7 @@ liquify-kind	meshes	nät
 @msg	No document	Inget dokument
 	no document	inget dokument
 @msg	no document	inget dokument
+	No document is open.	Inget dokument är öppet.
 @msg	no document open	inget dokument är öppet
 	No document open.	Inget dokument är öppet.
 	No downsampling	Ingen nedsampling
@@ -6543,6 +6740,7 @@ liquify-kind	meshes	nät
 	No equivalent	Ingen motsvarighet
 @msg	no export preset `{name}` (see document.exportPresets.list)	ingen exportförinställning `{name}` (se document.exportPresets.list)
 @msg	no export preset `{n}` (see document.exportPresets.list)	ingen exportförinställning `{n}` (se document.exportPresets.list)
+	No favorite matching fonts.	Inga matchande typsnitt bland favoriterna.
 @msg	no field {field}	inget fält {field}
 @msg	no fields	inga fält
 @msg	no file manager here	ingen filhanterare här
@@ -6614,10 +6812,12 @@ liquify-kind	meshes	nät
 @msg	no library `{id}`	inget bibliotek `{id}`
 @msg	no library `{key}`	inget bibliotek `{key}`
 @msg	no library `{key}` (see {list})	inget bibliotek `{key}` (se {list})
+	No library is open	Inget bibliotek är öppet
 @msg	No line breaks to remove	Inga radbrytningar att ta bort
 @msg	No linked files to look for	Inga länkade filer att leta efter
 @msg	no Live Paint edge near that point	ingen direktmålningskant nära den punkten
 @msg	no Live Paint face at that point	ingen direktmålningsyta vid den punkten
+	No longer aligned to the grid	Inte längre justerad mot rutnätet
 @msg	no map value {key}	inget mappningsvärde {key}
 @msg	no match of `find` at bytes {_1}..{_2} of object {_3}	ingen träff för `find` vid byte {_1}..{_2} i objekt {_3}
 @msg	No matches found	Inga träffar hittades
@@ -6686,6 +6886,7 @@ liquify-kind	meshes	nät
 @msg	no print service	ingen utskriftstjänst
 	No printer settings to open here	Det finns inga skrivarinställningar att öppna här
 @msg	no profile named `{name}`	ingen profil med namnet `{name}`
+	No Quick Actions	Inga snabbåtgärder
 @msg	no random numbers ({e})	inga slumptal ({e})
 @msg	no readable files in the folder	inga läsbara filer i mappen
 	No recent commands	Inga senaste kommandon
@@ -6752,6 +6953,7 @@ liquify-kind	meshes	nät
 @msg	no such anchor	ankaret finns inte
 @msg	no such artboard	ritytan finns inte
 @msg	no such artboard {v}	ritytan {v} finns inte
+	no such asset {id}	resursen {id} finns inte
 @msg	no such assets (see assets.list)	inga sådana resurser (se assets.list)
 @msg	no such color	färgen finns inte
 @msg	no such document	dokumentet finns inte
@@ -6834,6 +7036,7 @@ liquify-kind	meshes	nät
 	No window	Inget fönster
 	no window	inget fönster
 @msg	no window	inget fönster
+	No window is open.	Inget fönster är öppet.
 @msg	no window to ask in	inget fönster att fråga i
 @msg	no window to open the dialog in	inget fönster att öppna dialogrutan i
 @msg	no window to show Recolor Artwork in	inget fönster att visa Färga om grafik i
@@ -6850,6 +7053,7 @@ liquify-kind	meshes	nät
 @msg	node {_1} is not text	nod {_1} är inte text
 @msg	node {_1} is not type	nod {_1} är inte text
 @msg	node {_1} is on a locked artboard	nod {_1} ligger på en låst rityta
+	Nodes and Segment Centers	Noder och segmentens mittpunkter
 @msg	Non-finite dimension	Måttet är inte ett ändligt tal
 	Nonbreaking Hyphen	Hårt bindestreck
 	None (/)	Ingen (/)
@@ -6911,6 +7115,7 @@ liquify-kind	meshes	nät
 @msg	not a tracing presets file: {why}	inte en fil med förinställningar för vektorisering: {why}
 @msg	not a valid plug-in module: {0}	inte ett giltigt plugin: {0}
 @msg	not a valid SVGZ file: {e}	inte en giltig SVGZ-fil: {e}
+	not a valid value	inte ett giltigt värde
 @msg	not a VectorCraft file: {0}	inte en VectorCraft-fil: {0}
 @msg	not a VectorCraft proof setup file	inte en fil med provtrycksinställningar för VectorCraft
 @msg	not a VectorCraft shortcut set (missing `overrides`)	inte en kortkommandouppsättning för VectorCraft (`overrides` saknas)
@@ -7080,6 +7285,7 @@ liquify-kind	meshes	nät
 @msg	objects can't be nested more than 32 deep	objekt kan inte kapslas djupare än 32 nivåer
 @msg	objects inside a blend, envelope, repeat or Intertwine group can't be attached to a path	objekt inuti en blandning, ett kuvert, en upprepning eller en sammanflätningsgrupp kan inte fästas på en bana
 @msg	objects must be none, move or copy	objects måste vara none, move eller copy
+	Objects of an unknown kind	Objekt av okänd typ
 	Objects on Path	Objekt på bana
 	Objects on Path Options	Alternativ för objekt på bana
 	Objects on Path Tool	Verktyg för objekt på bana
@@ -7122,6 +7328,7 @@ digits	Odia	Oriya
 @msg	Offset Path: {e}	Förskjut bana: {e}
 	Offset Path…	Förskjut bana…
 	Offset Rings	Förskjutna ringar
+	Offset Spiral	Förskjuten spiral
 	Offset X	Förskjutning X
 	Ogee	Karnis
 @msg	OK was not filed	OK har inte registrerats
@@ -7208,10 +7415,12 @@ digits	Odia	Oriya
 	Opal Ribbon	Opalband
 	Opaque	Ogenomskinlig
 shape	Open	Öppen
+	Open a Copy	Öppna en kopia
 @msg	Open a document before drawing a graph	Öppna ett dokument innan du ritar ett diagram
 	Open a document before drawing a shape	Öppna ett dokument innan du ritar en form
 @msg	Open a document before editing paths.	Öppna ett dokument innan du redigerar banor.
 @msg	Open a document before using Split Into Grid.	Öppna ett dokument innan du använder Dela i rutnät.
+	Open a document to change this panel's size	Öppna ett dokument för att ändra storleken på den här panelen
 	Open a document to check it before delivery.	Öppna ett dokument för att kontrollera det före leverans.
 	Open a document to check it for issues.	Öppna ett dokument för att kontrollera det efter problem.
 	Open a document to convert lengths.	Öppna ett dokument för att konvertera längder.
@@ -7219,6 +7428,7 @@ shape	Open	Öppen
 	Open a document to draw with the Smart Pen.	Öppna ett dokument för att rita med smart penna.
 	Open a document to edit its anchor points.	Öppna ett dokument för att redigera dess ankarpunkter.
 	Open a document to edit its patterns.	Öppna ett dokument för att redigera dess mönster.
+	Open a document to edit its SVG source.	Öppna ett dokument för att redigera dess SVG-källa.
 @msg	open a document to look for its linked files	öppna ett dokument för att söka efter dess länkade filer
 	Open a document to mark its fold lines.	Öppna ett dokument för att markera dess falslinjer.
 	Open a document to navigate it.	Öppna ett dokument för att navigera i det.
@@ -7229,8 +7439,10 @@ shape	Open	Öppen
 	Open a document to see its graphic styles.	Öppna ett dokument för att se dess grafikstilar.
 	Open a document to see its history.	Öppna ett dokument för att se dess historik.
 	Open a document to see its properties.	Öppna ett dokument för att se dess egenskaper.
+	Open a document to see its quick actions.	Öppna ett dokument för att se dess snabbåtgärder.
 	Open a document to see its swatches.	Öppna ett dokument för att se dess färgrutor.
 @msg	open a document with data sets	öppna ett dokument med datauppsättningar
+	Open a drawing before importing a material.	Öppna en ritning innan du importerar ett material.
 	Open a drawing to convert its images	Öppna en ritning för att konvertera dess bilder
 	Open Arrow	Öppen pil
 	Open Brush Library	Öppna penselbibliotek
@@ -7295,6 +7507,7 @@ shape	Open	Öppen
 	Opens files in other apps	Öppnar filer i andra appar
 	Opens network connections	Öppnar nätverksanslutningar
 	OpenType Features	OpenType-funktioner
+	OpenType features	OpenType-funktioner
 @msg	operand too large	operanden är för stor
 	Optical	Optisk
 	Optical Effects	Optiska effekter
@@ -7345,6 +7558,7 @@ swatch	Orange Red	Orangeröd
 	Out:	Ut:
 	Outer Corner Tile	Yttre hörnplatta
 	Outgoing	Utgående
+	Outgoing handle	Utgående handtag
 	Outline	Konturvy
 imageTrace	Outline	Kontur
 	Outline Object	Konvertera objekt till konturer
@@ -7381,6 +7595,7 @@ imageTrace	Outline	Kontur
 @msg	output.outputIntent: “{name}” is a grey profile, which can't be a {std} output intent	output.outputIntent: ”{name}” är en gråskaleprofil, som inte kan vara en {std}-utgångsavsikt
 	Outside Stroke	Yttre linje
 	Outside the document	Utanför dokumentet
+	Outward	Utåt
 	Overcast	Mulet
 	Overcut (mm):	Överskärning (mm):
 	Overlap	Överlappning
@@ -7426,6 +7641,7 @@ imageTrace	Outline	Kontur
 @msg	Packaged {n} file(s) {note}	Paketerade {n} fil(er) {note}
 	Packaged {n} file(s){note}	Paketerade {n} fil(er){note}
 @msg	Packaged {n} file(s){note}	Paketerade {n} fil(er){note}
+@plural	Packaged {n} file{note}|Packaged {n} files{note}	Paketerade {n} fil{note}|Paketerade {n} filer{note}
 @plural	Packaged {n} file|Packaged {n} files	Paketerade {n} fil|Paketerade {n} filer
 	Packaging Tools	Förpackningsverktyg
 @msg	Packaging {_1}	Paketerar {_1}
@@ -7448,6 +7664,7 @@ imageTrace	Outline	Kontur
 @msg	page takes a number	page tar ett tal
 @msg	page thumbnail: {e}	sidminiatyr: {e}
 @msg	page {0} does not exist (the PDF has {1})	sidan {0} finns inte (PDF-filen har {1})
+	Page {n} of {total}	Sida {n} av {total}
 @msg	page {page} of the PDF has no objects	sida {page} i PDF-filen har inga objekt
 @msg	page {page}: `{file}` has {n} {artboards}	sida {page}: `{file}` har {n} {artboards}
 @msg	page {page}: `{name}` has {n} {pages}	sida {page}: `{name}` har {n} {pages}
@@ -7457,6 +7674,7 @@ imageTrace	Outline	Kontur
 	Paint Daubs	Färgklickar
 	Paint Daubs…	Färgklickar…
 	Paint Fills	Måla fyllningar
+	Paint of an unknown kind	Färg av okänd typ
 	Paint Opacity:	Målningsopacitet:
 	Paint Stops At	Färgen stannar vid
 	Paint Stops At:	Målningen stannar vid:
@@ -7474,6 +7692,7 @@ imageTrace	Outline	Kontur
 @msg	panel is required	panel krävs
 @msg	panel must name a registered panel	panel måste ange en registrerad panel
 @msg	panel position must be finite	panelens position måste vara ändlig
+	Panel:	Panel:
 @msg	panels can't be shown in Presentation Mode	paneler kan inte visas i presentationsläge
 	Panels Except Tools and Control	Paneler utom Verktyg och Kontroll
 @msg	Panels: {panels}, hinges: {hinges}	Paneler: {panels}, gångjärn: {hinges}
@@ -7483,8 +7702,10 @@ imageTrace	Outline	Kontur
 	Paper Cutouts	Pappersutklipp
 @msg	paper must be a printer driver's paper keyword, such as `Letter` or `CR80`, not {v}	paper måste vara ett pappersnyckelord från skrivardrivrutinen, till exempel `Letter` eller `CR80`, inte {v}
 	Paragraph options	Styckealternativ
+	Paragraph spacing	Styckeavstånd
 	Paragraph Style	Styckestil
 	Paragraph Style Options	Alternativ för styckestil
+	Paragraph styles	Styckestilar
 	Paragraph Symbol	Styckesymbol
 	Paragraph:	Stycke:
 @msg	parameter `{k}`: {what}	parameter `{k}`: {what}
@@ -7508,6 +7729,7 @@ imageTrace	Outline	Kontur
 	Passes:	Antal varv:
 @msg	passwords can have up to {MAX_PASSWORD} bytes	lösenord får vara högst {MAX_PASSWORD} byte
 	Paste Design	Klistra in design
+	Paste Geometry	Klistra in geometri
 	Paste in Back	Klistra in bakom
 	Paste in Front	Klistra in framför
 	Paste in Place	Klistra in på plats
@@ -7545,6 +7767,7 @@ imageTrace	Outline	Kontur
 @msg	path is empty	path är tom
 	Path Length	Banlängd
 @msg	path must be a list of child indices	path måste vara en lista med underordnade index
+	Path Nodes	Banans noder
 	Path Only	Endast bana
 	Path Precision Tools	Precisionsverktyg för banor
 	Pathfinder	Banfinnare
@@ -7595,8 +7818,10 @@ imageTrace	Outline	Kontur
 	PDF Preset:	PDF-förinställning:
 	PDF Presets	PDF-förinställningar
 file-filter	PDF presets	PDF-förinställningar
+	PDF presets	PDF-förinställningar
 	PDF Presets…	PDF-förinställningar…
 	PDF Print	Tryck-PDF
+	PDF Print (adds printer's marks when chosen)	Tryck-PDF (lägger till tryckmärken om det väljs)
 @msg	PDF security settings are not an object	PDF-säkerhetsinställningarna är inte ett objekt
 	PDF Settings	PDF-inställningar
 @msg	PDF settings are not an object	PDF-inställningarna är inte ett objekt
@@ -7641,6 +7866,7 @@ file-filter	PDF-compatible .ai	PDF-kompatibel .ai
 @msg	Persistent libraries not found: {files}	Beständiga bibliotek hittades inte: {files}
 	Perspective Distort	Perspektivförvrängning
 	Perspective Grid	Perspektivrutnät
+	Perspective grid hidden.	Perspektivrutnätet är dolt.
 	Perspective Grid Options	Alternativ för perspektivrutnät
 	Perspective Grid Preset	Förinställning för perspektivrutnät
 	Perspective Grid Presets	Förinställningar för perspektivrutnät
@@ -7811,6 +8037,7 @@ anchor	Points:	Punkter:
 	Polygon Properties:	Polygonegenskaper:
 	Polygonal Lasso	Polygonlasso
 	Polygonal Lasso Tool	Polygonlassoverktyg
+	Polygonal Spiral	Polygonal spiral
 	Pooling Wash	Lavering med kant
 	Portrait (flipped)	Stående (vänd)
 @msg	position must be normal, superscript or subscript	position måste vara normal, superscript eller subscript
@@ -7822,10 +8049,14 @@ anchor	Points:	Punkter:
 	Poster 18 × 24 in	Affisch 18 × 24 tum
 	Poster 24 × 36 in	Affisch 24 × 36 tum
 	Poster Edges…	Affischkanter…
+	PostScript	PostScript
+	PostScript Printer Descriptions	PostScript-skrivarbeskrivningar (PPD)
 @msg	PostScript prints only to a file: set jobOptions.file	PostScript skrivs bara ut till fil: ange jobOptions.file
 	PostScript:	PostScript:
 	Potion	Dryck
 	Power Saving (integrated)	Energisparläge (integrerad)
+	PPD files are unavailable here. Saved paper settings are used instead.	PPD-filer är inte tillgängliga här. Sparade pappersinställningar används i stället.
+	PPD:	PPD:
 	PPI	PPI
 @msg	ppi can't be more than {max} for this image	ppi kan inte vara mer än {max} för den här bilden
 @msg	ppi must be a positive number, not {ppi}	ppi måste vara ett positivt tal, inte {ppi}
@@ -7920,6 +8151,7 @@ file-filter	Preferences	Inställningar
 file-filter	Print presets	Utskriftsförinställningar
 	Print Presets…	Utskriftsförinställningar…
 	Print Preview	Förhandsgranskning av utskrift
+	Print preview updated after linked artwork changed.	Förhandsgranskningen av utskrift uppdaterades efter att länkat bildmaterial ändrats.
 @msg	print settings are not an object	utskriftsinställningarna är inte ett objekt
 @msg	print settings: {e}	utskriftsinställningar: {e}
 	Print Setup	Utskriftsinställningar
@@ -7930,7 +8162,9 @@ file-filter	Print presets	Utskriftsförinställningar
 @msg	printAllArtboards	printAllArtboards
 @msg	PrintColorManagementOptions.name must name a color profile for CUSTOMPROFILE	PrintColorManagementOptions.name måste ange en färgprofil för CUSTOMPROFILE
 @msg	PrintCoordinateOptions.{name} above {MAX_PRINT_SCALE} is not available yet	PrintCoordinateOptions.{name} över {MAX_PRINT_SCALE} finns inte än
+	Printer Default	Skrivarens standard
 	Printer mark type:	Typ av skrivarmärken:
+	Printer marks are temporarily unavailable in the preview.	Tryckmärken är tillfälligt otillgängliga i förhandsgranskningen.
 	Printer profile:	Skrivarprofil:
 	Printer Setup…	Skrivarinställningar…
 	Printer's Marks Type:	Typ av tryckmärken:
@@ -7971,6 +8205,7 @@ file-filter	Print presets	Utskriftsförinställningar
 	Proportional Metrics	Proportionella mått
 	Proportional Oldstyle	Proportionella medievalsiffror
 	Proportional Resizing	Proportionell storleksändring
+	Proportional Scaling	Proportionell skalning
 	Protanopia	Protanopi
 	Protect Corners	Skydda hörn
 	Proximity Guides	Närhetsstödlinjer
@@ -8024,9 +8259,11 @@ gradient-kind	Radial	Radiell
 	Radial Dividers:	Radiella avdelare:
 	Radial Glows	Radiellt sken
 	Radial gradient	Radiell gradient
+	Radial gradients	Radiella gradienter
 	Radial Repeat	Radiell upprepning
 swatch	Radial White, Black	Radiell vit, svart
 	Radiating Lenses	Strålande linser
+	Radius (0 = Auto):	Radie (0 = auto):
 	Radius 1	Radie 1
 	Radius 2	Radie 2
 	Radius1	Radie1
@@ -8035,11 +8272,15 @@ swatch	Radial White, Black	Radiell vit, svart
 	Rainbow	Regnbåge
 	Ramp:	Styrka:
 @msg	Ran {name}	Körde {name}
+	Random Seed:	Slumpmässigt startvärde:
+	Random Sources	Slumpmässiga källor
+	Randomize	Slumpa
 	Randomize Colors	Slumpa färger
 	Randomize Fill Colors	Slumpa fyllnadsfärger
 	Randomize Fill Colors…	Slumpa fyllnadsfärger…
 	Randomize Opacity	Slumpmässig opacitet
 	Randomize Opacity…	Slumpmässig opacitet…
+	Randomize Sources	Slumpa källor
 	Randomly change color order	Ändra färgordningen slumpmässigt
 	Randomly change saturation and brightness	Ändra mättnad och ljusstyrka slumpmässigt
 @msg	range `{s}` is empty	intervallet `{s}` är tomt
@@ -8073,13 +8314,18 @@ swatch	Radial White, Black	Radiell vit, svart
 	Read and write folder	Läs och skriv mapp
 	Read file	Läs fil
 	Read files you open in its format and make documents from them	Läsa filer som du öppnar i dess format och skapa dokument av dem
+	Read Panel Settings	Läs panelinställningar
 	Read Proof Setup	Läs in korrekturinställningar
 	Read Shortcut Set File	Läs fil med kortkommandon
 	Read the objects it is given	Läsa objekten den får
 	Read the objects it is given, and the document's settings, artboards, layers and swatches	Läsa objekten den får, och dokumentets inställningar, ritytor, lager och färgrutor
+	Read the panel settings of the {model}.	Läs panelinställningarna för {model}.
+	Read the panel settings.	Läs panelinställningarna.
 @msg	read-only field '{field}' changed	det skrivskyddade fältet '{field}' ändrades
+	Reading printer options…	Läser skrivaralternativ…
 	Reading the file…	Läser filen…
 	Reading the installed fonts…	Läser de installerade typsnitten…
+	Reading the panel settings…	Läser panelinställningarna…
 	Reads or sets environment variables	Läser eller anger miljövariabler
 	Real World:	Verkligt mått:
 	Real-time Drawing and Editing	Ritning och redigering i realtid
@@ -8126,6 +8372,7 @@ swatch	Radial White, Black	Radiell vit, svart
 @msg	Recolor completed; {objects} were left unchanged	Omfärgning klar; utan ändring: {objects}
 	Recolor this row	Färga om den här raden
 	Recolor with Preset	Färga om med förinställning
+	Recolored without linking to swatches that are gone: {names}	Färgades om utan länk till färgrutor som inte längre finns: {names}
 	Record	Spela in
 	Record Stop	Spela in stopp
 	Recover Documents	Återställ dokument
@@ -8147,6 +8394,7 @@ swatch	Radial White, Black	Radiell vit, svart
 	Rectangular Grid	Rektangulärt rutnät
 	Rectangular Grid Tool	Verktyg för rektangulärt rutnät
 	Rectangular Grid Tool Options	Alternativ för verktyget för rektangulärt rutnät
+	Recursion Tiles	Rekursiva rutor
 swatch	Red	Röd
 	Red Glow	Rött sken
 	Red to Amber	Röd till bärnsten
@@ -8260,10 +8508,12 @@ effect	Regular	Normal
 	Remove Asset	Ta bort resurs
 	Remove Background…	Ta bort bakgrund…
 	Remove blank lines between paragraphs	Ta bort tomma rader mellan stycken
+	Remove Bookmark	Ta bort bokmärke
 	Remove Breaks	Ta bort brytningar
 	Remove Brush Stroke	Ta bort penseldrag
 	Remove Color	Ta bort färg
 	Remove Color Mask	Ta bort färgmask
+	Remove color point	Ta bort färgpunkt
 	Remove Color Profile…	Ta bort färgprofil…
 	Remove Color Tool	Verktyget Ta bort färg
 	Remove Command	Ta bort kommando
@@ -8272,6 +8522,9 @@ effect	Regular	Normal
 	Remove Effects	Ta bort effekter
 	Remove Event	Ta bort händelse
 	Remove Fold Line Role	Ta bort linjetyp
+	Remove from Favorites	Ta bort från favoriter
+	Remove from Library	Ta bort från biblioteket
+	Remove from Quick Actions	Ta bort från snabbåtgärder
 	Remove from Selection	Ta bort från markering
 	Remove from Shaper Group	Ta bort från formgivargrupp
 	Remove from Toolbar	Ta bort från verktygsfältet
@@ -8290,6 +8543,7 @@ effect	Regular	Normal
 	Remove Selected Entry	Ta bort markerad post
 	Remove Strokes	Ta bort konturer
 	Remove the shortcut	Ta bort kortkommandot
+	Remove this material from your library?	Vill du ta bort materialet från biblioteket?
 	Remove Threading	Ta bort textlänkning
 	Remove Tool	Ta bort verktyg
 	Remove Unused Texts	Ta bort oanvända texter
@@ -8335,6 +8589,8 @@ diagnostics	render	rendering
 	Reopen Rearrange Artboards after reverting the drawing	Öppna Ordna om ritytor igen när ritningen har återgått till sparad version
 	Reopen Symbolism Tools Options after reverting the drawing	Öppna Alternativ för symbolverktyg igen när ritningen har återgått till sparad version
 	Reopen the color adjustment after reverting the drawing	Öppna färgjusteringen igen när ritningen har återgått till sparad version
+	Reopen this dialog after Undo, Redo or a canceled edit.	Öppna dialogrutan igen efter Ångra, Gör om eller en avbruten redigering.
+	Reopen Warichu Settings after Undo, Redo or a canceled edit.	Öppna Inställningar för Warichu igen efter Ångra, Gör om eller en avbruten redigering.
 	Reorder	Ändra ordning
 	Reorder Appearance	Ändra ordning på utseende
 	Reorder Appearance Item	Ändra ordning på utseendeobjekt
@@ -8345,6 +8601,10 @@ diagnostics	render	rendering
 	Repeat Pathfinder	Upprepa banfinnare
 	Repeat Tab	Upprepa tabb
 	Repeat {name}	Upprepa {name}
+	Repeater	Upprepning
+	Repeater Adjustment	Upprepningsjustering
+	Repeater Style	Upprepningsstil
+	Repeater Tool	Upprepningsverktyg
 	Repeating	Upprepad
 	Repeats	Upprepningar
 liquify-kind	repeats	upprepningar
@@ -8383,6 +8643,7 @@ liquify-kind	repeats	upprepningar
 	Reset all	Återställ alla
 	Reset all 3D settings to their defaults.	Återställ alla 3D-inställningar till standardvärdena.
 	Reset all preferences to their defaults?	Återställa alla inställningar till standard?
+	Reset All Preferences…	Återställ alla inställningar…
 	Reset all Revolve settings to their defaults.	Återställ alla inställningar för Rotera runt axel till standardvärdena.
 	Reset All Warning Dialogs	Återställ alla varningsdialogrutor
 	Reset Automation	Återställ automatisering
@@ -8405,6 +8666,7 @@ liquify-kind	repeats	upprepningar
 	Reset Profile	Återställ profil
 	Reset Profiles	Återställ profiler
 	Reset progress	Återställ framsteg
+	Reset Quick Actions	Återställ snabbåtgärder
 	Reset Retype Panel	Återställ panelen Skriv om
 	Reset Rotate View	Återställ Rotera vy
 	Reset Ruler Origin	Återställ linjalens origo
@@ -8474,6 +8736,7 @@ liquify-kind	repeats	upprepningar
 	Return to the document where this dialog opened.	Gå tillbaka till dokumentet där dialogrutan öppnades.
 	Return to the opening drawing, or reopen this dialog after File Revert.	Gå tillbaka till ritningen som dialogrutan öppnades från, eller öppna dialogrutan igen efter Fil › Återgå.
 	Return to the original drawing to apply Blend Options.	Gå tillbaka till originalritningen för att använda blandningsalternativ.
+	Return to the original drawing to apply the adjustment.	Gå tillbaka till originalritningen för att använda justeringen.
 	Return to the original drawing to apply the effect	Gå tillbaka till originalritningen för att använda effekten
 	Return to the original drawing to apply the envelope	Gå tillbaka till originalritningen för att använda kuvertet
 	Return to the original drawing to apply the transform	Gå tillbaka till originalritningen för att använda transformeringen
@@ -8516,7 +8779,9 @@ liquify-kind	repeats	upprepningar
 	Reverse Spine	Vänd ryggrad
 	Reverse Traps	Omvända överfyllningar
 	Reverse Triangle	Omvänd triangel
+	Reversed	Omvänd
 	Revert to the saved version of “{name}”?	Vill du återgå till den sparade versionen av ”{name}”?
+	Review the updated preview before printing.	Granska den uppdaterade förhandsgranskningen före utskrift.
 	Revoke	Återkalla
 	Revoke removes the access kept for every version of the script. A folder's access covers everything in it.	Återkalla tar bort åtkomsten som sparats för varje version av skriptet. Åtkomst till en mapp omfattar allt i den.
 	Revoke Script File Permissions	Återkalla behörigheter för skriptfiler
@@ -8562,8 +8827,12 @@ liquify-kind	repeats	upprepningar
 	Right-click an item to move it into this group.	Högerklicka på ett objekt för att flytta det till den här gruppen.
 	Right-Justified Tab	Högerjusterad tabb
 	Right-to-Left Paragraph Direction	Styckeriktning höger till vänster
+	Right-to-left type	Text från höger till vänster
 	Ring	Ring
+	Ring Shift:	Ringförskjutning:
+	Ring Spacing:	Ringavstånd:
 	Rings	Ringar
+	Rings (0 = Auto):	Ringar (0 = auto):
 	Ripple Lines	Krusningslinjer
 	Ripple Magnitude	Krusningsstyrka
 	Ripple Size	Krusningsstorlek
@@ -8588,12 +8857,15 @@ swatch	Rose	Rosa
 	Rotate 90° CW	Rotera 90° medurs
 	Rotate Bounding Box	Rotera avgränsningsram
 	Rotate Bounding Box…	Rotera avgränsningsram…
+	Rotate by Path	Rotera efter banan
+	Rotate by Tone	Rotera efter ton
 	Rotate Tool	Rotationsverktyg
 	Rotate View	Rotera vyn
 	Rotate View to Selection	Rotera vyn efter markeringen
 	Rotate View Tool	Verktyget Rotera vy
 	Rotate:	Rotation:
 	Rotate…	Rotera…
+	Rotation by Tone	Rotation efter ton
 @msg	rotation must be a number of degrees	rotation måste vara ett antal grader
 @msg	rotation must be finite	rotation måste vara ändlig
 @msg	rotation must be from -360 to 360 degrees	rotation måste vara från -360 till 360 grader
@@ -8619,6 +8891,7 @@ swatch	Rose	Rosa
 	Round Join	Rund fog
 	Round Pen	Rund penna
 	Round Point	Rund punkt
+	Round Sizes	Avrunda storlekar
 	Rounded	Rundad
 3d	Rounded	Rundad
 	Rounded Rectangle Tool	Verktyg för rundad rektangel
@@ -8626,6 +8899,7 @@ swatch	Rose	Rosa
 	Rounded Square	Rundad kvadrat
 	Rounding	Avrundning
 	Roundness	Rundhet
+	Route	Dragning
 	Row Size:	Radstorlek:
 	Rows	Rader
 @msg	rows and cols must be 1..50	rows och cols måste vara 1..50
@@ -8633,6 +8907,7 @@ swatch	Rose	Rosa
 @msg	rows of objects whose appearances differ can't be reordered together	rader med objekt vars utseende skiljer sig åt kan inte ordnas om tillsammans
 	Rows:	Rader:
 	Ruby	Ruby
+	Ruby readings omitted to keep text layout bounded	Ruby-läsningar utelämnade för att hålla textlayouten begränsad
 	Ruby…	Ruby…
 	Rule:	Regel:
 @msg	ruler guides can't be isolated	linjalstödlinjer kan inte isoleras
@@ -8661,6 +8936,7 @@ swatch	Rust	Rost
 	Sample	Sampla
 	Sample Color	Ta färgprov
 	Sample Color from Screen	Hämta färg från skärmen
+	Sample Colors	Sampla färger
 	Sample Key Color from Brush Preview	Sampla nyckelfärg från förhandsgranskning av pensel
 	Sample Text:	Exempeltext:
 @msg	sampled text would exceed the canvas (coordinates out of range)	den samplade texten skulle hamna utanför arbetsytan (koordinater utanför intervallet)
@@ -8704,6 +8980,10 @@ swatch	Sand	Sand
 	Save for Web Settings	Inställningar för Spara för webben
 @msg	Save for Web settings: {e}	Inställningar för Spara för webben: {e}
 @msg	Save for Web: the image is empty	Spara för webb: bilden är tom
+	Save Geometry Preset	Spara geometriförinställning
+	Save Geometry Preset…	Spara geometriförinställning…
+	Save Geometry Style	Spara geometristil
+	Save Geometry Style…	Spara geometristil…
 	Save Gradient Preset	Spara gradientförinställning
 	Save Gradient Preset…	Spara gradientförinställning…
 	Save Graphic Style Library	Spara grafikstilsbibliotek
@@ -8723,6 +9003,7 @@ swatch	Sand	Sand
 	Save Recovery Data	Spara återställningsdata
 	Save Save for Web Preset	Spara förinställning för Spara för webben
 	Save selected colors as swatches	Spara markerade färger som färgrutor
+	Save Summary was canceled because the document or an option changed. Press Save Summary… again to save it.	Spara sammanfattning avbröts eftersom dokumentet eller ett alternativ ändrades. Tryck på Spara sammanfattning… igen för att spara den.
 	Save Summary…	Spara sammanfattning…
 	Save Swatch Library	Spara färgrutebibliotek
 	Save Swatch Library…	Spara färgrutebibliotek…
@@ -8823,6 +9104,7 @@ swatch	Sand	Sand
 	Saves the current bars, toolbar and panel layout.	Sparar aktuella fält, verktygsfält och panellayout.
 	Saving	Sparar
 @msg	Saving	Sparar
+	Saving changes to the file automatically waits until the agent's request ends.	Ändringar i filen sparas automatiskt först när agentens begäran är klar.
 	Saving Poster.vectorcraft	Sparar Poster.vectorcraft
 @msg	Saving recovery data for {_1}	Sparar återställningsdata för {_1}
 	Saving recovery data for {}	Sparar återställningsdata för {}
@@ -8838,6 +9120,8 @@ swatch	Sand	Sand
 	Scale Design	Skala design
 	Scale in Perspective	Skala i perspektiv
 	Scale Lineweights	Skala linjebredder
+	Scale Max:	Skala max:
+	Scale Min:	Skala min:
 	Scale mode	Skalningsläge
 @msg	scale must be a number above 0, at most 64	scale måste vara ett tal över 0, högst 64
 @msg	scale must be a number from {_1} to {_2}, not {_3}	scale måste vara ett tal från {_1} till {_2}, inte {_3}
@@ -8863,6 +9147,7 @@ swatch	Sand	Sand
 	Scale: Maximum	Skala: maximum
 	Scale: Mode	Skala: läge
 @msg	scale: width ({_1}%) and height ({_2}%) must be equal while scale.linked is on	scale: bredd ({_1} %) och höjd ({_2} %) måste vara lika när scale.linked är på
+	Scaled Path	Skalad bana
 @msg	scaleTypeValue must be {range} with ExportForScreensScaleType.{how}	scaleTypeValue måste vara {range} med ExportForScreensScaleType.{how}
 @msg	scaleX and scaleY must not be 0	scaleX och scaleY får inte vara 0
 @msg	scaleX and scaleY must not be 0 and at most 100000 percent	scaleX och scaleY får inte vara 0 och får vara högst 100 000 procent
@@ -8880,6 +9165,7 @@ liquify-tool	Scallop	Bågkant
 	Scatter Graph Tool	Verktyg för punktdiagram
 	Scatter Shapes	Spridningsformer
 	Scatter:	Spridning:
+	Scattered	Spridd
 @msg	scheme tint needs a `swatch`: a global or spot color swatch	schemat tint kräver en `swatch`: en global färgruta eller en dekorfärgsruta
 	Scissors	Sax
 	Scissors Tool	Saxverktyg
@@ -8890,6 +9176,7 @@ liquify-tool	Scallop	Bågkant
 @msg	scope must be selection or all (got {other})	scope måste vara selection eller all (fick {other})
 @msg	scope {v} is not each|selected|all|missingInFolder	scope {v} är inte each|selected|all|missingInFolder
 	Scratches	Repor
+preflight-output	Screen	Skärm
 	Screen (72 ppi)	Skärm (72 ppi)
 	Screen Light	Skärm-ljus
 	Screen Mode Controls	Kontroller för skärmläge
@@ -8947,6 +9234,8 @@ liquify-tool	Scallop	Bågkant
 @msg	script source limit reached (32 MiB)	gränsen för skriptets källkod har nåtts (32 MiB)
 	Scroll	Rullning
 	Scroll Sideways with Cmd/Ctrl + Wheel	Rulla horisontellt med Cmd/Ctrl + mushjulet
+	Scroll Sideways with Command + Wheel	Rulla i sidled med Command + hjul
+	Scroll Sideways with Ctrl + Wheel	Rulla i sidled med Ctrl + hjul
 	Scrollwork	Snirkel
 	Scrub Numeric Fields by Dragging	Ändra numeriska fält genom att dra
 	Scrunch:	Dra ihop:
@@ -8971,6 +9260,7 @@ liquify-tool	Scallop	Bågkant
 	Secondary	Sekundär
 @msg	seconds must be a whole number from 1 to 60	seconds måste vara ett heltal från 1 till 60
 	Section Symbol	Paragraftecken
+	Seed	Startvärde
 	Seed:	Startvärde:
 	Segment Angle	Segmentvinkel
 @msg	segment does not exist	segmentet finns inte
@@ -8998,6 +9288,8 @@ liquify-tool	Scallop	Bågkant
 @msg	select a path that is neither locked nor hidden: text, images and symbol instances can't have a fold line role	markera en bana som varken är låst eller dold: text, bilder och symbolinstanser kan inte ha rollen viklinje
 @msg	select a path, a compound path or an embedded image	markera en bana, en sammansatt bana eller en inbäddad bild
 @msg	select a repeat	markera en upprepning
+	Select a repeat to open Repeat Options.	Markera en upprepning för att öppna Upprepningsalternativ.
+	Select a Repeater.	Markera en upprepning.
 @msg	select a Shaper group	markera en formningsgrupp
 @msg	select a stroke with a variable width	markera en kontur med variabel bredd
 @msg	select a symbol instance	markera en symbolinstans
@@ -9015,6 +9307,7 @@ liquify-tool	Scallop	Bågkant
 	Select All Instances	Markera alla instanser
 	Select All Pins	Markera alla nålar
 	Select All Unused	Markera alla oanvända
+	Select an action to play	Markera en åtgärd att spela upp
 @msg	select an envelope	markera ett kuvert
 @msg	select an image	markera en bild
 @msg	select an image (or an Image Trace group)	markera en bild (eller en bildkalkeringsgrupp)
@@ -9059,6 +9352,7 @@ liquify-tool	Scallop	Bågkant
 	Select artwork to open a dialog with Map Art	Markera bildmaterial för att öppna en dialogruta med Mappa bildmaterial
 @msg	select artwork to recolor	markera grafik att färga om
 @msg	select artwork to recolour, or give a colour `group`	markera grafik att färga om, eller ange en färggrupp (`group`)
+	Select artwork to see its quick actions.	Markera grafik för att se dess snabbåtgärder.
 @msg	select at least two objects	markera minst två objekt
 	Select at least two objects to blend.	Markera minst två objekt att blanda.
 @msg	select at most 2000 circles to bridge	markera högst 2000 cirklar att förbinda
@@ -9112,6 +9406,7 @@ liquify-tool	Scallop	Bågkant
 @msg	Select only dimensions	Markera endast mått
 @msg	select only one path	markera bara en bana
 @msg	select open paths to close	markera öppna banor att stänga
+	Select outlined text or an image, then Find Matching Fonts.	Markera text omvandlad till banor eller en bild och välj sedan Sök matchande typsnitt.
 	Select outlined text, then Find Matching Fonts.	Markera text som gjorts om till konturer och välj sedan Sök matchande typsnitt.
 	Select Path	Markera bana
 @msg	select paths	markera banor
@@ -9142,6 +9437,7 @@ liquify-tool	Scallop	Bågkant
 	Select Text by Font	Markera text efter typsnitt
 	Select text or click into text with the Type tool to insert glyphs	Markera text eller klicka i text med textverktyget för att infoga glyfer
 @msg	Select text or click into text with the Type tool to insert glyphs	Markera text eller klicka i text med textverktyget för att infoga glyfer
+	Select text to change this panel's size	Markera text för att ändra storleken på den här panelen
 @msg	select text to redefine the style from	markera text att omdefiniera stilen från
 	Select text to set its OpenType features.	Markera text för att ange dess OpenType-funktioner.
 	Select the art (and, on top of it, the mask object)	Markera grafiken (och, ovanpå den, maskobjektet)
@@ -9167,6 +9463,8 @@ liquify-tool	Scallop	Bågkant
 	Select the original artwork to export it, or reopen Text Export Options.	Markera den ursprungliga grafiken för att exportera den, eller öppna Alternativ för textexport igen.
 	Select the original blends before applying these options.	Markera de ursprungliga blandningarna innan du använder de här alternativen.
 	Select the original image to create the mosaic.	Markera originalbilden för att skapa mosaiken.
+	Select the shapes to repeat and a path for them to fill, then click Make. Or select the shapes, choose the Repeater tool and click the path.	Markera formerna som ska upprepas och en bana som de ska fylla, och klicka sedan på Skapa. Eller markera formerna, välj upprepningsverktyget och klicka på banan.
+	Select the shapes to repeat and a path for them to fill.	Markera formerna som ska upprepas och en bana som de ska fylla.
 	Select Tool	Välj verktyg
 @msg	select two closed paths	markera två slutna banor
 @msg	select two open path ends, or two open paths, to average and join	markera två ändar av öppna banor, eller två öppna banor, att medelvärdesberäkna och foga samman
@@ -9187,6 +9485,7 @@ liquify-tool	Scallop	Bågkant
 @msg	select type on a path or area type	markera text på bana eller områdestext
 	Select Unused	Markera oanvända
 	Select › Same › Fill Color, Stroke Color and Fill & Stroke match only the same tint of a global or spot swatch, not any tint of it.	Markera › Samma › Fyllnadsfärg, Konturfärg och Fyllning och kontur hittar bara samma nyans av en global färgruta eller en dekorfärg, inte vilken nyans som helst av den.
+	selected	markerade
 	Selected Artboards: {n}	Markerade ritytor: {n}
 	Selected Artwork	Markerad grafik
 	Selected Brushes Only	Endast markerade penslar
@@ -9200,6 +9499,7 @@ liquify-tool	Scallop	Bågkant
 	Selected Swatches Only	Endast markerade färgrutor
 	Selected Swatches Only (0)	Endast markerade färgrutor (0)
 	Selected Symbols Only	Endast markerade symboler
+	Selected Text	Markerad text
 	Selected Text Only	Endast markerad text
 	Selected: {n}, Total number of files to export: {m}	Markerade: {n}, totalt antal filer att exportera: {m}
 	Selection & Anchor Display	Visning av markering och ankarpunkter
@@ -9209,6 +9509,7 @@ liquify-tool	Scallop	Bågkant
 	Selection Only	Endast markering
 	Selection Size in Units	Markeringens storlek i enheter
 	Selection Tools	Markeringsverktyg
+	Selection widgets	Markeringswidgetar
 	Selection:	Markering:
 @msg	selection: give an item of this list, its index or null	selection: ange ett objekt i listan, dess index eller null
 	Selects anchor points and path segments to reshape a path.	Markerar ankarpunkter och bansegment för att ändra formen på en bana.
@@ -9217,6 +9518,7 @@ liquify-tool	Scallop	Bågkant
 	Send	Skicka
 	Send PDF directly (bypass driver)	Skicka PDF direkt (förbikoppla drivrutinen)
 	Send to Current Layer	Flytta till aktuellt lager
+	Sending stopped with {sent} of {total} bytes confirmed.	Överföringen stoppades när {sent} av {total} byte hade bekräftats.
 	Sending to a cutter is experimental: it has not been tried on a machine yet.	Att skicka till en skärplotter är experimentellt: det har inte provats på en maskin än.
 	Sending to a cutter needs the desktop app: export the cut file instead.	Att skicka till en skärplotter kräver skrivbordsappen: exportera skärfilen i stället.
 	Sending: {sent} of {total} bytes.	Skickar: {sent} av {total} byte.
@@ -9225,12 +9527,14 @@ liquify-tool	Scallop	Bågkant
 @msg	Sent to {_1}	Skickat till {_1}
 	Sent to {printer}	Skickade till {printer}
 	Sent {bytes} bytes to the cutter.	Skickade {bytes} byte till skärplottern.
+	Sent {bytes} bytes.	Skickade {bytes} byte.
 @msg	Sent “{title}” to {to}	Skickade “{title}” till {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	Skickade “{title}” till {to}. Svar från utskriftskön: {note}
 	Sentence case	Inledande versal
 	Separate colors into rows	Dela upp färgerna i rader
 	Separate Scales	Separata skalor
 	Separate several keywords with commas.	Avgränsa flera nyckelord med kommatecken.
+	Separate the words with commas.	Separera orden med kommatecken.
 	Separations	Separationer
 	Separations list the document's inks here: one page per ink that prints.	Här listas dokumentets tryckfärger i separationerna: en sida per tryckfärg som skrivs ut.
 	Separations Preview	Förhandsgranskning av separationer
@@ -9260,6 +9564,7 @@ liquify-tool	Scallop	Bågkant
 	Set Keyboard Shortcut	Ange kortkommando
 	Set Mesh Point Color	Ange färg för nätpunkt
 	Set New Art Appearance	Ange utseende för ny grafik
+	Set Opacity to {percent}%	Ange opacitet till {percent} %
 	Set Options	Alternativ för uppsättning
 	Set Options…	Alternativ för uppsättning…
 	Set Panel View	Ange panelvy
@@ -9332,6 +9637,8 @@ antiAlias	Sharp	Skarp
 	Shield	Sköld
 	Shield Buff	Sköld
 	Shift to Color…	Skifta till färg…
+	Shift X:	Förflyttning X:
+	Shift Y:	Förflyttning Y:
 	Shift+Click	Shift+klick
 	Shift+Drag	Shift+dra
 	Shift-click: break into paragraphs	Shift-klicka: dela upp i stycken
@@ -9351,6 +9658,7 @@ antiAlias	Sharp	Skarp
 @msg	Show All Hidden Attributes: nothing is hidden	Visa alla dolda attribut: ingenting är dolt
 	Show All Layers	Visa alla lager
 	Show all open documents	Visa alla öppna dokument
+	Show all options	Visa alla alternativ
 	Show All Plates	Visa alla plåtar
 	Show all plates	Visa alla plåtar
 	Show All Swatches	Visa alla färgrutor
@@ -9358,6 +9666,8 @@ antiAlias	Sharp	Skarp
 	Show and separate through the working CMYK space, as in older documents.	Visa och separera via arbets-CMYK-rymden, som i äldre dokument.
 	Show Artboards	Visa ritytor
 	Show axis	Visa axel
+	Show Black	Visa svart
+	Show Bookmarks Only	Visa endast bokmärken
 	Show Bounding Box	Visa avgränsningsram
 	Show Bounding Box While Moving and Drawing	Visa avgränsningsram vid flyttning och ritning
 	Show brightness and hue on wheel	Visa ljusstyrka och nyans på hjulet
@@ -9375,6 +9685,7 @@ antiAlias	Sharp	Skarp
 	Show Corner Widget	Visa hörnwidget
 	Show Cross Hairs	Visa hårkors
 	Show Curvature Comb	Visa krökningskam
+	Show Cyan	Visa cyan
 	Show DCS Transparency Interactions	Visa DCS-genomskinlighetsinteraktioner
 	Show Diameter	Visa diameter
 	Show Document Colors	Visa dokumentfärger
@@ -9383,6 +9694,8 @@ antiAlias	Sharp	Skarp
 	Show Effect	Visa effekt
 	Show Embedded	Visa inbäddade
 	Show External Script Warning	Visa varning för externa skript
+	Show Favorites	Visa favoriter
+	Show fewer options	Visa färre alternativ
 	Show Fill	Visa fyllning
 	Show Find Field	Visa sökfält
 	Show Fold Lines	Visa falslinjer
@@ -9408,6 +9721,7 @@ antiAlias	Sharp	Skarp
 	Show Link Info	Visa länkinfo
 	Show List View	Visa listvy
 	Show Live Paint Gaps	Visa mellanrum i direktmålning
+	Show Magenta	Visa magenta
 	Show Message	Visa meddelande
 	Show Missing	Visa saknade
 	Show Missing Links	Visa saknade länkar
@@ -9466,6 +9780,7 @@ antiAlias	Sharp	Skarp
 	Show Vivid/Muted	Visa livfull/dämpad
 	Show Warm/Cool	Visa varm/kall
 	Show where this tool is	Visa var det här verktyget finns
+	Show Yellow	Visa gul
 	Show {kind} Brushes	Visa {kind}-penslar
 	Show/hide plate (Alt-click: only this plate)	Visa/dölj plåt (Alt-klick: endast den här plåten)
 	Show/hide plate (Alt-click: only this plate; Alt-click again: all plates)	Visa/dölj plåt (Alt-klick: endast den här plåten; Alt-klick igen: alla plåtar)
@@ -9516,6 +9831,7 @@ antiAlias	Sharp	Skarp
 @msg	side is left or right, not `{v}`	side är left eller right, inte `{v}`
 	Side Length	Sidlängd
 	Side Length:	Sidlängd:
+	Side Shape:	Sidoform:
 	Side Tile	Sidoruta
 	Sides	Sidor
 	Silhouettes	Silhuetter
@@ -9558,6 +9874,7 @@ antiAlias	Sharp	Skarp
 @msg	sizeMode is "fixed" or "pressure", not {other}	sizeMode är "fixed" eller "pressure", inte {other}
 @msg	sizeMode is {MODES}, not `{other}`	sizeMode är {MODES}, inte `{other}`
 @msg	sizeMode is {MODES}, not {other}	sizeMode är {MODES}, inte {other}
+	Sizes (pt, comma-separated):	Storlekar (pt, kommaavgränsade):
 @msg	sizeVariation must be 0 or more	sizeVariation måste vara 0 eller mer
 	Sketched Art	Skissad grafik
 	Sketchy Line	Skissartad linje
@@ -9565,6 +9882,7 @@ antiAlias	Sharp	Skarp
 	Skill Icons	Färdighetsikoner
 	Skills	Färdigheter
 	Skin Tone Ramps	Hudtonsskalor
+	Skip	Hoppa över
 	Skip Blank Artboards	Hoppa över tomma ritytor
 	Skip Next	Hoppa till nästa
 	Skip Objects with Spot Colors	Hoppa över objekt med dekorfärger
@@ -9591,6 +9909,7 @@ antiAlias	Sharp	Skarp
 	Small Thumbnails	Små miniatyrer
 	Small to Large	Från liten till stor
 @msg	smallCaps must be true or false	smallCaps måste vara true eller false
+	Smaller than the art on the clipboard ({size})	Mindre än grafiken i Urklipp ({size})
 	Smaller ↔ Larger	Mindre ↔ Större
 	Smallest File Size	Minsta filstorlek
 	Smart Guides (View → Smart Guides)	Smarta stödlinjer (Visa → Smarta stödlinjer)
@@ -9610,6 +9929,7 @@ antiAlias	Sharp	Skarp
 	Smooth Bridge…	Mjuk brygga…
 	Smooth Color	Jämn färg
 	Smooth Tool	Utjämningsverktyg
+	Smoothing:	Utjämning:
 	Smoothness:	Mjukhet:
 	Smooths the edges of artwork on the canvas.	Jämnar ut kanterna på grafiken på arbetsytan.
 	Smooth…	Jämna ut…
@@ -9632,6 +9952,9 @@ antiAlias	Sharp	Skarp
 	Snap Tolerance:	Fästtolerans:
 	Snap When Smart Guides Are Off	Fäst när smarta stödlinjer är av
 	Snap Where the Arc Continues a Path	Fäst där bågen fortsätter en bana
+	Snapped to a horizontal gridline	Fäst mot en horisontell stödlinje
+	Snapped to a vertical gridline	Fäst mot en vertikal stödlinje
+	Snapped to the horizontal and vertical gridlines	Fäst mot de horisontella och vertikala stödlinjerna
 	Snapping	Fäst
 	Snapping Tolerance	Fästtolerans
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	Fäster ritande, flyttning och skalning mot rutnätets underindelningar, även när rutnätet är dolt; medan det är på gäller inte Fäst mot pixel.
@@ -9673,6 +9996,7 @@ effect	Soft	Mjuk
 3d	Solid	Massiv
 	Solid Arrow	Massiv pil
 	Some affected artwork could not be selected. Unlock it or its artboard, or leave isolation mode, then try again.	En del berört bildmaterial kunde inte markeras. Lås upp det eller dess rityta, eller lämna isoleringsläget, och försök sedan igen.
+	Some files have already been exported. Cancel skips only the remaining files.	Vissa filer har redan exporterats. Avbryt hoppar bara över de återstående filerna.
 @msg	Some islands could not be joined to the area around the art	Vissa öar kunde inte förbindas med området runt teckningen
 	Some lists were cut short at their limit.	Vissa listor kortades av vid gränsvärdet.
 @msg	some raster effects were not made into images: they would take more than 1,024 images or 256 megapixels in all	vissa rastereffekter gjordes inte om till bilder: de skulle kräva mer än 1 024 bilder eller totalt 256 megapixlar
@@ -9692,16 +10016,19 @@ effect	Soft	Mjuk
 	Sort Objects…	Sortera objekt…
 	Sort Swatches	Sortera färgrutor
 	Sort Variables	Sortera variabler
-	Source	Källa
 	Source Folder:	Källmapp:
 	Source Image	Källbild
 @msg	source must be the id of a Shaper Group's original shape	source måste vara id för en originalform i en formgivargrupp
 @msg	source paths are too large for Shaper	källbanorna är för stora för Formning
 	Source Sans 3	Source Sans 3
 @msg	source text transform is collapsed or unrepresentable	källans texttransformering är kollapsad eller kan inte återges
+	Sources	Källor
+	Sources by Backdrop	Källor efter fond
 3d	Space	Rymd
 	Space After Paragraph	Avstånd efter stycke
 	Space Before Paragraph	Avstånd före stycke
+	Space X:	Avstånd X:
+	Space Y:	Avstånd Y:
 	Spacing (mm):	Avstånd (mm):
 	Spacing Guides	Avståndsstödlinjer
 @msg	span must be "object" or "selection", got {v}	span måste vara "object" eller "selection", fick {v}
@@ -9732,6 +10059,7 @@ effect	Soft	Mjuk
 	Spike	Spets
 	Spin	Snurra
 	Spin:	Rotera:
+	Spinning:	Snurrning:
 	Spiral	Spiral
 	Spiral Copies	Spiralkopior
 	Spiral Tool	Spiralverktyg
@@ -9756,6 +10084,7 @@ effect	Soft	Mjuk
 	spot	dekor
 	Spot Color Objects	Objekt med dekorfärger
 	Spot Colors	Dekorfärger
+	Spot colors	Dekorfärger
 	Spot Colors (0)	Dekorfärger (0)
 	Spot Colors…	Dekorfärger…
 	Spot Ink Names	Namn på dekorfärger
@@ -9796,6 +10125,7 @@ effect	Soft	Mjuk
 @msg	Stale {_1}	Inaktuell {_1}
 	Stamp	Stämpel
 	Stamp…	Stämpel…
+	Standard Balanced Composer	Balanserad standardsättningsmotor
 	Standard Every-line Composer	Standard-flerradssättning
 	Standard Legend	Standardförklaring
 	Standard Single-line Composer	Standard-enradssättare
@@ -9874,14 +10204,18 @@ effect	Soft	Mjuk
 	Stretch Curve	Sträck kurvan
 	Stretch to fit	Sträck för att passa
 	Stretch to Fit Stroke Length	Sträck för att passa konturlängden
+	Stretch:	Sträck:
 	String not closed	Strängen är inte avslutad
 @msg	String.prototype.toString was called on a value that is not a string	String.prototype.toString anropades på ett värde som inte är en sträng
 @msg	String.prototype[Symbol.iterator] was called on null or undefined	String.prototype[Symbol.iterator] anropades på null eller undefined
 	Striped Ribbon	Randigt band
 	Stroke (X), double-click for the Color Picker	Kontur (X), dubbelklicka för färgväljaren
+	Stroke alignment	Konturjustering
 @msg	stroke cannot be set on a symbol instance	stroke kan inte anges för en symbolinstans
+	Stroke caps	Konturändar
 	Stroke Direction	Penseldragsriktning
 	Stroke Gradient	Konturgradient
+	Stroke joins	Konturhörn
 	Stroke options	Konturalternativ
 	Stroke Pattern	Konturmönster
 	Stroke Pressure	Konturtryck
@@ -9896,6 +10230,7 @@ effect	Soft	Mjuk
 	Stroke: click for swatches, Shift-click for the color mixer	Kontur: klicka för färgrutor, Shift-klicka för färgmixern
 	Stroke: click to edit the gradient, Shift-click for the color mixer	Kontur: klicka för att redigera gradienten, Shift-klicka för färgmixern
 @msg	strokeCap must be a StrokeCap value	strokeCap måste vara ett StrokeCap-värde
+	Stroked type	Text med kontur
 @msg	strokeDashOffset must be from -1000000 to 1000000 points	strokeDashOffset måste vara från -1000000 till 1000000 punkter
 @msg	strokeDashOffset needs strokeDashes first	strokeDashOffset kräver strokeDashes först
 @msg	strokeJoin must be a StrokeJoin value	strokeJoin måste vara ett StrokeJoin-värde
@@ -9935,6 +10270,7 @@ effect	Soft	Mjuk
 	Suggestions:	Förslag:
 	Sumi-e…	Sumi-e…
 	Sun	Sol
+	Sunflower	Solros
 	Sunflower Sheet	Solrosark
 	Sunset	Solnedgång
 swatch	Sunset	Solnedgång
@@ -9943,6 +10279,7 @@ swatch	Sunset	Solnedgång
 @msg	super() needs new.target	super() behöver new.target
 @msg	super() was already called	super() har redan anropats
 	Superscript (on the roadmap)	Upphöjd (planeras)
+	Superscript and subscript	Upphöjd och nedsänkt
 	Superscript Position:	Position för upphöjd text:
 	Superscript Size:	Storlek för upphöjd text:
 	Superscript:	Upphöjd:
@@ -9957,6 +10294,7 @@ file-filter	SVG Compressed	SVG komprimerad
 @msg	SVG options: {e}	SVG-alternativ: {e}
 @msg	SVG parse error: {0}	SVG-tolkningsfel: {0}
 	SVG Profile:	SVG-profil:
+	SVG Source	SVG-källa
 	Swallowtail	Svalstjärt
 	Swap Fill and Stroke	Byt plats på fyllning och kontur
 	Swap Fill and Stroke (Shift+X)	Byt plats på fyllning och kontur (Shift+X)
@@ -9972,6 +10310,7 @@ file-filter	SVG Compressed	SVG komprimerad
 @msg	swatch exchange version {major}.{minor} isn't supported (only 1.x)	version {major}.{minor} av filer för färgruteutbyte stöds inte (endast 1.x)
 	Swatch Libraries	Färgrutebibliotek
 file-filter	Swatch libraries	Färgrutebibliotek
+	Swatch libraries	Färgrutebibliotek
 	Swatch Libraries Menu	Meny för färgrutebibliotek
 	Swatch Library	Färgrutebibliotek
 	Swatch Name:	Färgrutenamn:
@@ -9982,11 +10321,15 @@ file-filter	Swatch libraries	Färgrutebibliotek
 	Swatch:	Färgruta:
 @msg	swatchConflict must be "merge" or "add", not {v}	swatchConflict måste vara "merge" eller "add", inte {v}
 	Swedish	Svenska
+	Swirling Lines	Virvlande linjer
 @msg	switch back to the document where this style was opened	växla tillbaka till dokumentet där stilen öppnades
 	Switch back to the document where you clicked to draw the shape	Växla tillbaka till dokumentet där du klickade för att rita formen
 	Switch Orientation	Byt orientering
 	Switch Selection and Drawing Modes	Växla mellan markerings- och ritläge
 	Switch Selection Tools	Växla markeringsverktyg
+	Switch Selection Tools Keeps the Drawing Tool During a Command Hold	Växla markeringsverktyg behåller ritverktyget medan Command hålls ned
+	Switch Selection Tools Keeps the Drawing Tool During a Ctrl Hold	Växla markeringsverktyg behåller ritverktyget medan Ctrl hålls ned
+	Switch to object controls to change this panel's size	Växla till objektkontroller för att ändra storleken på den här panelen
 	Switch Units	Byt enheter
 	Switch workspace	Byt arbetslayout
 	Switch x/y	Växla x/y
@@ -10036,7 +10379,9 @@ liquify-kind	symbols	symboler
 	System Title Bar takes precedence over this option while it is on.	Systemets namnlist har företräde framför det här alternativet så länge den är på.
 @msg	t, dx and dy must be finite	t, dx och dy måste vara ändliga
 @msg	Tab has hidden the toolbars: press Tab to show them	Tab har dolt verktygsfälten: tryck på Tab för att visa dem
+	Tab leaders	Utfyllnadstecken för tabbar
 	Tab Stops	Tabbstopp
+	Tab stops	Tabbstopp
 @msg	table budget (the module defines {count} tables, the largest with {largest} elements; limit {MAX_TABLES} tables of {MAX_TABLE_ELEMENTS} elements)	tabellbudget (modulen definierar {count} tabeller, den största med {largest} element; gräns {MAX_TABLES} tabeller med {MAX_TABLE_ELEMENTS} element)
 @msg	table must be true or false	table måste vara true eller false
 	Tablet 1024×1366	Surfplatta 1024×1366
@@ -10051,6 +10396,7 @@ liquify-kind	symbols	symboler
 	Tag (open)	Tagg (öppen)
 	Tail:	Svans:
 @msg	takes one name	tar ett namn
+	Takes what you type	Tar emot det du skriver
 	Tamil	Tamil
 digits	Tamil	Tamil
 swatch	Tan	Sandbrun
@@ -10060,6 +10406,7 @@ swatch	Tan	Sandbrun
 	Tangents	Tangenter
 	Tangents:	Tangenter:
 	Tap	Kort tryck
+	Tap a key to run its usual shortcut. Hold it past the delay to run its Hold assignment once. For example, assign Hold V to Direct Selection and tap V for Selection. Hold assignments take priority over temporary tool shortcuts in Preferences › General.	Tryck kort på en tangent för att köra dess vanliga kortkommando. Håll den längre än fördröjningen för att köra dess håll-tilldelning en gång. Tilldela till exempel Håll V till Direktmarkering och tryck kort på V för Markering. Håll-tilldelningar går före tillfälliga verktygskortkommandon i Inställningar › Allmänt.
 	Tapered Hatching	Avsmalnande skraffering
 	Tapered Ink	Avsmalnande tusch
 @msg	Targa depth {_1}: 16, 24 or 32 bits per pixel	Targa-djup {_1}: 16, 24 eller 32 bitar per pixel
@@ -10105,7 +10452,10 @@ file-filter	Templates	Mallar
 	Tetrad 3	Tetrad 3
 	Tetrad Coral	Korall tetrad
 	Tetrad Teal	Blågrön tetrad
+	Text alignment	Textjustering
 	Text and Path	Text och bana
+	Text columns	Textkolumner
+	Text direction	Textriktning
 	Text Displayed in Cell	Text som visas i cellen
 	Text Displayed in Cell:	Text som visas i cellen:
 	Text Export Options	Alternativ för textexport
@@ -10113,7 +10463,9 @@ file-filter	Templates	Mallar
 	Text Fill & Stroke Color	Textens fyllnads- och konturfärg
 	Text Fill Color	Textens fyllnadsfärg
 	Text Flow	Textflöde
+	Text frames of an unknown kind	Textramar av okänd typ
 	Text Import Options	Alternativ för textimport
+	Text insets	Inre textmarginaler
 @msg	text must be {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}	text måste vara {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}
 @msg	text must be {{characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}}	text måste vara {{characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}}
 	Text Objects	Textobjekt
@@ -10139,7 +10491,9 @@ file-filter	Templates	Mallar
 @msg	TextFrames: path positions are not available yet	TextFrames: banpositioner är inte tillgängliga än
 @msg	textPath must be a PathItem	textPath måste vara en PathItem
 	Texture Coverage	Texturtäckning
+	Texture Folder…	Texturmapp…
 	Texture Image	Texturbild
+	Texture Maps	Texturkartor
 @msg	texture too large	texturen är för stor
 @msg	textureImage: give {path} or {name, dataBase64} of an image file, or a texture as effect.list gives it	textureImage: ange {path} eller {name, dataBase64} för en bildfil, eller en textur så som effect.list anger den
 @msg	textureImage: give {{path}} or {{name, dataBase64}} of an image file, or a texture as effect.list gives it	textureImage: ange {{path}} eller {{name, dataBase64}} för en bildfil, eller en textur så som effect.list anger den
@@ -10199,6 +10553,8 @@ file-filter	Templates	Mallar
 @msg	the Affinity document has no page with a size	Affinity-dokumentet har ingen sida med en storlek
 	The agent settings were changed while automation used this window, so they were put back: only the person at the keyboard can change them. Close Preferences and open it again to change them.	Agentinställningarna ändrades medan automatiseringen använde det här fönstret, så de återställdes: bara personen vid tangentbordet kan ändra dem. Stäng Inställningar och öppna det igen för att ändra dem.
 	The angle of the axes that arrow keys move along and that Shift holds drawing and moving to.	Vinkeln på de axlar som piltangenterna flyttar längs och som Skift låser ritande och flyttande till.
+	The arc preview colors changed.	Bågens förhandsgranskningsfärger har ändrats.
+	The arc preview now follows the changed General preferences.	Förhandsgranskningen av bågen följer nu de ändrade allmänna inställningarna.
 @msg	the argument list is not an object	argumentlistan är inte ett objekt
 @msg	the array buffer is too large	arraybufferten är för stor
 @msg	the array's length is read-only	arrayens längd är skrivskyddad
@@ -10211,6 +10567,8 @@ file-filter	Templates	Mallar
 @msg	the art of a graph design in a graph series is drawn again from the design: edit the design to change it	grafiken för en diagramdesign i en diagramserie ritas om från designen: redigera designen för att ändra den
 @msg	the art on them differs from the page's in {_1}% of it	grafiken på dem skiljer sig från sidans i {_1} % av ytan
 @msg	the art on them differs from the page's in {_1}% of it: they come from its editing data all the same	grafiken på dem skiljer sig från sidans i {_1} % av ytan: de hämtas ändå från dess redigeringsdata
+	The Artboard and Real World scale fields are hidden.	Skalfälten för rityta och verklig storlek är dolda.
+	The Artboard and Real World scale fields are shown.	Skalfälten för rityta och verklig storlek visas.
 @msg	the artboard is locked	ritytan är låst
 @msg	The artboard no longer exists.	Ritytan finns inte längre.
 @msg	the artboard to fit must be a positive size up to {_1} pt	ritytan som ska anpassas måste ha en positiv storlek på högst {_1} pt
@@ -10292,6 +10650,7 @@ file-filter	Templates	Mallar
 @msg	the cut cannot be made on this art: {e}	snittet kan inte göras i de här objekten: {e}
 @msg	The cut lines do not enclose an area.	Skärlinjerna omsluter inget område.
 	The cutter may have received part of the job before the send failed and may still cut what it received.	Skärplottern kan ha tagit emot en del av jobbet innan överföringen misslyckades och kan fortfarande skära det den har tagit emot.
+	The cutter may still cut what it received.	Skärplottern kan fortfarande skära det den har tagit emot.
 @msg	the data isn't an EMF or WMF picture	data är inte en EMF- eller WMF-bild
 @msg	the data isn't an EPS or PostScript picture	data är inte en EPS- eller PostScript-bild
 @msg	the data set is in another document	datauppsättningen finns i ett annat dokument
@@ -10321,6 +10680,7 @@ file-filter	Templates	Mallar
 	The dictionary text is too large	Ordlistans text är för stor
 	The distance between major gridlines, in every open document and in new ones; a VectorCraft document opens with the grid it was saved with.	Avståndet mellan rutnätets huvudlinjer i varje öppet dokument och i nya; ett VectorCraft-dokument öppnas med det rutnät det sparades med.
 @msg	the document already has an SVG filter named {name}	dokumentet har redan ett SVG-filter med namnet {name}
+	The document check finished. The Summary lists its warnings.	Dokumentkontrollen är klar. Sammanfattningen visar dess varningar.
 @msg	the document has another SVG filter named {name}: use svgFilter.apply, or svgFilter.define with `replace` to edit it	dokumentet har ett annat SVG-filter med namnet {name}: använd svgFilter.apply, eller svgFilter.define med `replace` för att redigera det
 @msg	the document has never been saved	dokumentet har aldrig sparats
 @msg	the document has never been saved: give `folder`	dokumentet har aldrig sparats: ange `folder`
@@ -10346,6 +10706,7 @@ file-filter	Templates	Mallar
 @msg	the document has unsaved changes: save them first, or close with SaveOptions.SAVECHANGES or SaveOptions.DONOTSAVECHANGES	dokumentet har osparade ändringar: spara dem först, eller stäng med SaveOptions.SAVECHANGES eller SaveOptions.DONOTSAVECHANGES
 @msg	the document has {count} slices, more than the {MAX_SLICES} a PSD file holds	dokumentet har {count} skivor, fler än de {MAX_SLICES} som en PSD-fil rymmer
 @msg	the document information the plug-in asks for is too large to hand over: at most {MAX_CONTEXT_ITEMS} artboards, layers and swatches in {MAX_CONTEXT_BYTES} bytes	dokumentinformationen som pluginet begär är för stor för att lämnas över: högst {MAX_CONTEXT_ITEMS} ritytor, lager och färgrutor på {MAX_CONTEXT_BYTES} byte
+	The document is still open because its SVG Source draft is unsaved. Open SVG Source to review the draft.	Dokumentet är fortfarande öppet eftersom utkastet i SVG-källa inte är sparat. Öppna SVG-källa för att granska utkastet.
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	dokumentet är för stort för att sparas komprimerat ({0}): spara det med Använd komprimering avstängt
 @msg	the document it was dropped on was closed	dokumentet det drogs till har stängts
 @msg	the document it was dropped on was reverted	dokumentet det drogs till har återställts
@@ -10368,6 +10729,7 @@ file-filter	Templates	Mallar
 @msg	the document's color mode is {_1}, not RGB	dokumentets färgläge är {_1}, inte RGB
 @msg	the document's swatches hold {_1} colors; the document reduction takes at most 255	dokumentets färgrutor innehåller {_1} färger; reduceringen document tar högst 255
 @msg	the DocumentPreset settings would hold more than {_1} bytes	DocumentPreset-inställningarna skulle ta mer än {_1} byte
+	The drawing dragged from changed through Undo or Redo.	Ritningen som du drog från ändrades genom Ångra eller Gör om.
 	The drawing dragged from was reverted.	Ritningen du drog från har återgått till sparad version.
 @msg	the drawing has no layout `{_1}` (it has {_2})	ritningen har ingen layout `{_1}` (den har {_2})
 @msg	the drawing is no longer loaded	ritningen är inte längre inläst
@@ -10588,6 +10950,7 @@ file-filter	Templates	Mallar
 	The list of Language packs hasn't been fetched yet: Refresh List gets it.	Listan med språkpaket har inte hämtats än: Uppdatera listan hämtar den.
 @msg	the list {_1} has no item {k}	listan {_1} har inget element {k}
 @msg	The list's items changed before the choice was taken	Listans objekt ändrades innan valet togs emot
+	The local Materials library is unavailable here.	Det lokala materialbiblioteket är inte tillgängligt här.
 @msg	the main script engine is new for each run and is never kept, so it cannot be dropped	huvudskriptmotorn är ny för varje körning och sparas aldrig, så den kan inte tas bort
 @msg	the manifest in the `{MANIFEST_SECTION}` custom section must give `abi` as {ABI_VERSION}, the ABI version this host implements	manifestet i det anpassade avsnittet `{MANIFEST_SECTION}` måste ange `abi` som {ABI_VERSION}, den ABI-version som den här värden implementerar
 @msg	the margin leaves no room on the sheet	marginalen lämnar inget utrymme på arket
@@ -10657,6 +11020,7 @@ file-filter	Templates	Mallar
 @msg	the open and permissions passwords must differ	lösenorden för öppning och behörigheter måste vara olika
 @msg	the open dialog has no Reset	den öppna dialogrutan har ingen Återställ-knapp
 @msg	the open edit could not be settled	den öppna redigeringen kunde inte slutföras
+	The opening artboard was deleted. Reopen this dialog to continue.	Ritytan som dialogrutan öppnades med har raderats. Öppna dialogrutan igen för att fortsätta.
 @msg	the operand stack overflowed	operandstacken flödade över
 @msg	the operator looks for a mark on the stack and finds none	operatorn letar efter en markering på stacken och hittar ingen
 @msg	the operator needs more values than the stack holds	operatorn behöver fler värden än stacken innehåller
@@ -10664,6 +11028,7 @@ file-filter	Templates	Mallar
 @msg	the options must be a {class} object	alternativen måste vara ett {class}-objekt
 @msg	the options must be an object	alternativen måste vara ett objekt
 @msg	the options must be an {_1} object	alternativen måste vara ett {_1}-objekt
+	The original will stay in place and may be offered again. Use Save As to keep your changes.	Originalet blir kvar på sin plats och kan erbjudas igen. Använd Spara som för att behålla dina ändringar.
 @msg	the output	utdata
 @msg	the output holds `{kind}`, which the importer's `outputKinds` doesn't list	utdata innehåller `{kind}`, som importfunktionens `outputKinds` inte anger
 @msg	the package came back damaged	paketet kom tillbaka skadat
@@ -10744,6 +11109,8 @@ file-filter	Templates	Mallar
 @msg	The point type is aligned that way already	Punkttexten är redan justerad så
 @msg	the pointer is beyond the plane's horizon	pekaren är bortom planets horisont
 @msg	the position table does not match the instructions	positionstabellen stämmer inte med instruktionerna
+	The PPD's imageable area sets the unprintable edges. The margin applies to a PPD page size without an imageable area.	PPD-filens utskrivbara område anger de kanter som inte skrivs ut. Marginalen gäller för en sidstorlek i PPD-filen som saknar utskrivbart område.
+	The PPD's printer reads PostScript Level 2.	PPD-filens skrivare läser PostScript nivå 2.
 @msg	the preferences are not readable	inställningarna kan inte läsas
 @msg	The preferences file is larger than 1 MB	Inställningsfilen är större än 1 MB
 @msg	The preferences file is not valid UTF-8	Inställningsfilen är inte giltig UTF-8
@@ -10759,6 +11126,7 @@ file-filter	Templates	Mallar
 	The Print Tiling tool placed the pages (uncheck to place them with the placement again)	Verktyget Utskriftsindelning placerade sidorna (avmarkera för att placera dem enligt placeringen igen)
 	The Print Tiling tool placed the pages.	Verktyget Utskriftsindelning placerade sidorna.
 @msg	The printer {_1} is no longer installed: the script's print jobs were not sent	Skrivaren {_1} är inte längre installerad: skriptets utskriftsjobb skickades inte
+	The printer's driver applies these with the job. Presets keep them; a printer that doesn't offer an option prints without it.	Skrivardrivrutinen tillämpar dem med utskriftsjobbet. Förinställningar sparar dem; en skrivare som inte erbjuder ett alternativ skriver ut utan det.
 @msg	The printer's paper sizes are still loading; try Print again in a moment.	Skrivarens pappersstorlekar läses fortfarande in; välj Skriv ut igen om en stund.
 @msg	the profile question changed since it was asked: answer the question it asks now	profilfrågan har ändrats sedan den ställdes: besvara frågan som den ställer nu
 	The profile's file is a link or a folder, so new documents get the default settings	Profilens fil är en länk eller en mapp, så nya dokument får standardinställningarna
@@ -10859,6 +11227,7 @@ file-filter	Templates	Mallar
 @msg	the selected objects' colors differ: give `color`	de markerade objektens färger skiljer sig: ange `color`
 @msg	the selected objects' colors differ: give `opacity` or `color`	de markerade objektens färger skiljer sig: ange `opacity` eller `color`
 @msg	the selected paths are painted with brushes of different types	de markerade banorna är målade med penslar av olika typer
+	The selected repeats changed. Reopen this dialog to continue.	De markerade upprepningarna har ändrats. Öppna dialogrutan igen för att fortsätta.
 @msg	the selected stroke's profile is already listed as {_1}	den markerade konturens profil finns redan som {_1}
 	The selected text changed. Restore the selection to continue.	Den markerade texten har ändrats. Återställ markeringen för att fortsätta.
 	The selection changed. Run Export Selection again.	Markeringen har ändrats. Kör Exportera markering igen.
@@ -10886,6 +11255,7 @@ file-filter	Templates	Mallar
 @msg	the set “{_1}” has more than one action “{_2}”	uppsättningen ”{_1}” har mer än en åtgärd ”{_2}”
 @msg	the set “{_1}” has no action “{_2}”	uppsättningen ”{_1}” har ingen åtgärd ”{_2}”
 @msg	the sets must be a list of Kinsoku sets	uppsättningarna måste vara en lista med Kinsoku-uppsättningar
+	The setting's place in the cutter's panel list, from 0.	Inställningens plats i skärplotterns panellista, från 0.
 	The shape click document is missing	Dokumentet där formen klickades saknas
 	The shape click position is missing	Klickpositionen för formen saknas
 @msg	The shape contains invalid coordinates	Formen innehåller ogiltiga koordinater
@@ -10948,10 +11318,12 @@ file-filter	Templates	Mallar
 @msg	the SVG filter is too large once its attributes are written out	SVG-filtret blir för stort när dess attribut skrivs ut
 @msg	the SVG filter isn't valid XML: {e}	SVG-filtret är inte giltig XML: {e}
 @msg	the SVG has no drawable objects	SVG-filen har inga ritbara objekt
+	The SVG Source draft was left out of the save. Open SVG Source to see the issue.	Utkastet i SVG-källa togs inte med när du sparade. Öppna SVG-källa för att se problemet.
 @msg	the SVG's elements are nested more than {0} deep	SVG-filens element är nästlade mer än {0} nivåer djupt
 @msg	the SVG's style sheets take too long to match	matchningen av SVG-filens formatmallar tar för lång tid
 @msg	the SVG's styles expand to more than {0} MB	SVG-filens stilar expanderar till mer än {0} MB
 @msg	the SVGZ file unpacks to more than {_1} MB	SVGZ-filen packas upp till mer än {_1} MB
+	The swatch changed. Reopen this dialog to continue.	Färgrutan har ändrats. Öppna den här dialogrutan igen för att fortsätta.
 	The swatch could not be kept because another swatch has its name and color.	Färgrutan kunde inte behållas eftersom en annan färgruta har samma namn och färg.
 @msg	the swatch exchange file holds more than {ASE_MAX_ENTRIES} colors and groups	filen för färgruteutbyte innehåller fler än {ASE_MAX_ENTRIES} färger och grupper
 @msg	the swatch exchange file is cut short	filen för färgruteutbyte är avkortad
@@ -10966,6 +11338,7 @@ file-filter	Templates	Mallar
 	The target must be gradientStop	Målet måste vara gradientStop
 @msg	the template name can't be empty	mallnamnet får inte vara tomt
 @msg	the template name isn't usable as a file name	mallnamnet kan inte användas som filnamn
+	The text changed. Reopen this dialog to continue.	Texten har ändrats. Öppna den här dialogrutan igen för att fortsätta.
 @msg	the text file is too large to place as type (at most {_1} MB)	textfilen är för stor för att placeras som text (högst {_1} MB)
 @msg	the text frame is not {_1} type	textramen är inte av typen {_1}
 @msg	the text is empty	texten är tom
@@ -11033,6 +11406,7 @@ file-filter	Templates	Mallar
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	Zoom med hjulet glider in mjukt, och Zoomverktyget zoomar medan du drar åt sidan eller håller det nedtryckt; avstängt zoomar Zoomverktyget till området du drar över.
 @msg	the window has no dock	fönstret saknar dockningsyta
 @msg	the window has not drawn a frame	fönstret har inte ritat någon bildruta
+	The window is not ready to ask about replacing files. Try again.	Fönstret är inte redo att fråga om filer ska ersättas. Försök igen.
 @msg	the window launch identity was already selected	fönstrets startidentitet var redan vald
 @msg	the window's {what} ({points} points × {scale} DPI) cannot size a screenshot	fönstrets {what} ({points} punkter × {scale} DPI) kan inte bestämma en skärmbilds storlek
 @msg	the wireframe has more than {MAX_WIRE_EDGES} edges	trådramen har fler än {MAX_WIRE_EDGES} kanter
@@ -11109,10 +11483,12 @@ file-filter	Templates	Mallar
 	There is no window to show Proof Setup in.	Det finns inget fönster att visa Provtrycksinställningar i.
 	There is no window to show the dialog in	Det finns inget fönster att visa dialogrutan i
 @msg	There is no window to show the dialog in.	Det finns inget fönster att visa dialogrutan i.
+	These apply when the Printer is PostScript File.	Dessa gäller när Skrivare är PostScript-fil.
 	These changes belong to the document this dialog was opened for.	De här ändringarna hör till dokumentet som dialogrutan öppnades för.
 	These checks do not certify an exported file.	De här kontrollerna certifierar inte en exporterad fil.
 	These fonts aren't available. Their text shows in another font.	De här typsnitten är inte tillgängliga. Deras text visas med ett annat typsnitt.
 	These machine settings have not been checked on the machine itself.	De här maskininställningarna har inte kontrollerats på själva maskinen.
+	These options take effect when View › Snap to Glyph is on.	De här alternativen gäller när Visa › Fäst mot glyf är på.
 	These options take effect when View › Snap to Pixel is on.	De här alternativen gäller när Visa › Fäst mot pixel är på.
 @msg	these paths are too degenerate for Shaper	banorna är för degenererade för Formning
 @msg	these shapes are too small to measure	formerna är för små för att mätas
@@ -11142,6 +11518,7 @@ file-filter	Templates	Mallar
 @msg	this export dialog is no longer open	den här exportdialogrutan är inte längre öppen
 	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.	Den här filen är inte det plugin som tidigare installerades med detta id. Den får de inställningar och den cache som sparats för detta id.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	den här filen sparades utan PDF-kompatibilitet och dess redigeringsdata kan inte läsas ({why})
+	This file's layer comps can't be read: its layers come in as the file stores them.	Den här filens lagerkompositioner kan inte läsas: lagren läses in så som filen lagrar dem.
 @msg	this file's PostScript couldn't be read ({why}): {what}	den här filens PostScript kunde inte läsas ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	det här formatet rymmer en rityta: exportera flera som PDF eller med document.exportForScreens
 @msg	this function's script run has ended	skriptkörningen för den här funktionen har avslutats
@@ -11188,9 +11565,10 @@ file-filter	Templates	Mallar
 	This library is empty.	Det här biblioteket är tomt.
 @msg	This name can't be used.	Det här namnet kan inte användas.
 	This panel is on the roadmap (see the parity plan).	Den här panelen finns i färdplanen (se paritetsplanen).
-	This PDF can also open with its text as outlines, which keep the shapes of the fonts it embeds (Preferences › File Handling › PDF Text).	Den här PDF-filen kan även öppnas med texten som konturlinjer, som behåller formerna hos de typsnitt den bäddar in (Inställningar › Filhantering › PDF-text).
+	This PDF can also open with its text as outlines, which keep the shapes of the fonts it embeds (Preferences › File Handling › Import PDF Text As).	Den här PDF-filen kan även öppnas med texten som konturlinjer, som behåller formerna hos de typsnitt den bäddar in (Inställningar › Filhantering › Importera PDF-text som).
 	This plug-in is no longer installed.	Det här pluginet är inte längre installerat.
 @msg	this PostScript file can't be read ({why}): save it as PDF or SVG in the app that made it	den här PostScript-filen kan inte läsas ({why}): spara den som PDF eller SVG i appen som skapade den
+	This printer lists no options of its own here. Printer options are read from the printer's driver on macOS and Linux.	Den här skrivaren visar inga egna alternativ här. Skrivaralternativ läses från skrivarens drivrutin i macOS och Linux.
 @msg	this question has no such choice	frågan har inget sådant alternativ
 	This script has added a great many objects. Continue, or stop it and undo what it did?	Det här skriptet har lagt till väldigt många objekt. Fortsätta, eller stoppa det och ångra det det gjort?
 @msg	this script's file access can be allowed only once	det här skriptets filåtkomst kan bara tillåtas en gång
@@ -11205,6 +11583,7 @@ file-filter	Templates	Mallar
 	This workspace name is not available	Namnet på arbetslayouten är inte ledigt
 	Thread Text	Länka text
 	Threaded Text	Länkad text
+	Threaded type	Länkad text
 @msg	threaded type can't be numbered: its frames share one story	länkad text kan inte numreras: dess ramar delar en artikel
 	Threads	Länkar
 	Three Point	Trepunkts
@@ -11244,10 +11623,12 @@ file-filter	Templates	Mallar
 	Tile Edge Color	Rutkantsfärg
 	Tile Edge Color…	Rutkantsfärg…
 	Tile Full Pages	Dela upp i hela sidor
+	Tile Horizontally	Lägg sida vid sida vågrätt
 	Tile Imageable Areas	Dela upp i utskrivbara områden
 	Tile Range:	Rutomfång:
 	Tile Spacing:	Avstånd mellan plattor:
 	Tile Type:	Ruttyp:
+	Tile Vertically	Lägg sida vid sida lodrätt
 	tile {number}	ruta {number}
 @msg	tileRange of {what}: {e}	tileRange för {what}: {e}
 	Tiles	Rutor
@@ -11294,6 +11675,7 @@ file-filter	Templates	Mallar
 	Tone 2	Ton 2
 	Tone 3	Ton 3
 	Tone 4	Ton 4
+	Tone Rotation:	Tonrotation:
 	Tones	Toner
 @msg	too large for a zip archive: package to a folder	för stort för ett zip-arkiv: paketera till en mapp
 	Too large to check	För stor för att kontrolleras
@@ -11323,6 +11705,7 @@ file-filter	Templates	Mallar
 @msg	too many swatch exchange blocks	för många block i filen för färgruteutbyte
 @msg	Too many type objects to change at once	För många textobjekt att ändra på en gång
 @msg	too many type objects: at most {MAX_TEXTS}	för många textobjekt: högst {MAX_TEXTS}
+	Too small	För liten
 @msg	tool (a tool id) is required	tool (ett verktygs-id) krävs
 	Tool Condition:	Verktygsinställning:
 	Tool Icons	Verktygsikoner
@@ -11356,6 +11739,7 @@ file-filter	Templates	Mallar
 	Top Right:	Uppe till höger:
 @msg	top scope out of range	översta omfånget ligger utanför giltigt intervall
 	Top to Bottom	Uppifrån och ned
+	Top, Bottom and Sides	Överkant, nederkant och sidor
 	Top-Justified Tab	Toppjusterad tabb
 	Top-to-Top Leading	Radavstånd överkant till överkant
 @msg	toPrecision() argument must be between 1 and 21	argumentet till toPrecision() måste vara mellan 1 och 21
@@ -11383,6 +11767,7 @@ file-filter	Templates	Mallar
 	Tracing images…	Vektoriserar bilder…
 	Tracing Presets	Förinställningar för vektorisering
 file-filter	Tracing presets	Förinställningar för vektorisering
+	Tracing presets	Förinställningar för vektorisering
 	Tracing Presets…	Förinställningar för vektorisering…
 	Tracing Result	Vektoriseringsresultat
 	Tracing Result with Outlines	Vektoriseringsresultat med konturlinjer
@@ -11428,6 +11813,7 @@ file-filter	Tracing presets	Förinställningar för vektorisering
 	Transparency Flattener Presets	Förinställningar för transparensutjämning
 	Transparency Flattener Presets…	Förinställningar för transparensutjämning…
 	Transparency Grid	Transparensrutnät
+	Transparency Grid Preview	Förhandsgranskning med transparensrutnät
 	Transparency Info	Transparensinfo
 	Transparency is flattened with the preset. Type is written as outlines; gradients as bands of colour.	Transparensen plattas ut med förinställningen. Text skrivs som konturlinjer och gradienter som färgband.
 	Transparency is flattened with the preset. Type is written as outlines; gradients stay smooth.	Transparensen plattas ut med förinställningen. Text skrivs som konturlinjer och gradienter förblir mjuka.
@@ -11486,8 +11872,10 @@ file-filter	Tracing presets	Förinställningar för vektorisering
 	Tweak…	Finjustera…
 	Twin Curl	Dubbel snirkel
 liquify-tool	Twirl	Virvel
+	Twirl Rate	Virvelhastighet
 	Twirl Rate:	Virvelhastighet:
 	Twirl Tool	Virvelverktyg
+	Twirl:	Virvel:
 	Twisted	Vriden
 	Twists the outlines of paths into swirls.	Vrider banornas konturer till virvlar.
 	Twist…	Vridning…
@@ -11521,6 +11909,7 @@ liquify-kind	type	text
 	Type Object Selection by Path Only	Markera textobjekt endast via bana
 @msg	type objects can't be isolated	textobjekt kan inte isoleras
 	Type on a Path	Text på bana
+	Type on a path	Text på bana
 @msg	type on a path in a thread cannot be centered on its top or bottom: {frames}	text på bana i länkad text kan inte centreras överst eller nederst: {frames}
 @msg	type on a path in a thread cannot use Dynamic Text: {frames}	text på bana i länkad text kan inte använda dynamisk text: {frames}
 @msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})	text på bana behåller minst två ankarpunkter på sin bana, inom arbetsytan (objekt {id})
@@ -11563,6 +11952,7 @@ diagnostics	ui	gränssnitt
 	Umber	Umbra
 	Unbind Variable	Koppla bort variabel
 	Underline	Understrykning
+	Underline and strikethrough	Understrykning och genomstrykning
 	Underpainting	Undermålning
 	Underpainting…	Undermålning…
 	Undo Changes	Ångra ändringar
@@ -11803,6 +12193,7 @@ variable-kind	Unknown	Okänd
 	URL:	URL:
 	Use 	Använd 
 	Use Artboards	Använd ritytor
+	Use Artwork Color	Använd bildmaterialets färg
 	Use at most 255 characters for the layer name.	Använd högst 255 tecken för lagernamnet.
 	Use Black Point Compensation	Använd svartpunktskompensering
 	Use Compression	Använd komprimering
@@ -11824,6 +12215,7 @@ variable-kind	Unknown	Okänd
 	Use Profile Defaults	Använd profilens standardvärden
 	Use Ratio	Använd förhållande
 	Use Registration Point for Symbol	Använd registreringspunkt för symbol
+	Use Selected Template Group	Använd markerad mallgrupp
 	Use Square for Previews	Använd kvadrat för förhandsgranskningar
 	Use System Defaults for Edit Original	Använd systemets standardinställningar för Redigera original
 	Use Text for Previews	Använd text för förhandsgranskningar
@@ -11897,6 +12289,7 @@ font-technology	Variable	Variabla
 @msg	variable `{name}` is declared twice	variabeln `{name}` deklareras två gånger
 @msg	variable `{to}` already exists	variabeln `{to}` finns redan
 	Variable Font	Variabelt typsnitt
+	Variable font axes	Axlar för variabla typsnitt
 	Variable Options	Variabelalternativ
 	Variable Options…	Variabelalternativ…
 	Variable Width Profile	Profil för variabel bredd
@@ -11931,6 +12324,7 @@ font-technology	Variable	Variabla
 	Vector Halftone…	Vektorrastrering…
 	Vector illustration — fast, open, scriptable.	Vektorillustration – snabb, öppen, skriptbar.
 	Vector Packs	Vektorpaket
+	Vector Quality:	Vektorkvalitet:
 	VectorCraft Coated CMYK (FOGRA51)	VectorCraft bestruken CMYK (FOGRA51)
 	VectorCraft copies the fonts to {folder}.	VectorCraft kopierar typsnitten till {folder}.
 	VectorCraft Default	VectorCraft-standard
@@ -11971,6 +12365,7 @@ effect	Vertical	Vertikal
 	Vertical Align Bottom	Justera nederkant vertikalt
 	Vertical Align Center	Centrera vertikalt
 	Vertical Align Top	Justera överkant vertikalt
+	Vertical alignment	Lodrät justering
 	Vertical Area Type	Vertikal områdestext
 	Vertical Area Type Tool	Verktyg för vertikal områdestext
 	Vertical Distribute Bottom	Fördela nederkant vertikalt
@@ -11978,8 +12373,10 @@ effect	Vertical	Vertikal
 	Vertical Distribute Space	Fördela avstånd vertikalt
 	Vertical Distribute Top	Fördela överkant vertikalt
 	Vertical Dividers:	Vertikala avdelare:
+	Vertical First	Vertikalt först
 	Vertical Gap	Vertikalt mellanrum
 	Vertical Guide	Vertikal stödlinje
+	Vertical Offset	Vertikal förskjutning
 	Vertical Scale	Vertikal skala
 	Vertical Scale %	Vertikal skala %
 	Vertical Shear	Vertikal skjuvning
@@ -11988,7 +12385,6 @@ effect	Vertical	Vertikal
 	Vertical Type on a Path	Vertikal text på bana
 	Vertical Type on a Path Tool	Verktyg för vertikal text på bana
 	Vertical:	Vertikalt:
-	Vertically	Vertikalt
 	Vertically Scaled	Vertikalt skalad
 @msg	verticalScale	verticalScale
 	Video 1920×1080	Video 1920×1080
@@ -12033,6 +12429,8 @@ variable-kind	Visibility	Synlighet
 	Vivid Yellow	Livfull gul
 	Volume	Volym
 	W: {:.1}%\nH: {:.1}%	B: {:.1}%\nH: {:.1}%
+	Wait for the canceled cutter operation to finish.	Vänta tills den avbrutna skäråtgärden har slutförts.
+	Wait for the cutter panel request to finish before exporting a cut file.	Vänta tills begäran till skärplotterns panel är klar innan du exporterar en skärfil.
 	Waiting for the cutter to be ready…	Väntar på att skärplottern ska bli redo…
 	Waiting for the cutter to find the registration marks…	Väntar på att skärplottern ska hitta passmärkena…
 swatch	Walnut	Valnöt
@@ -12057,6 +12455,7 @@ liquify-tool	Warp	Förvräng
 	Watercolor	Akvarell
 	Watercolor…	Akvarell…
 	Wave	Våg
+	Waves	Vågor
 	Wavy Edge	Vågig kant
 	Wax Crayon	Vaxkrita
 	WCAG 2.2 contrast minimums: normal text AA 4.5:1 (1.4.3) and AAA 7:1 (1.4.6), large text AA 3:1 and AAA 4.5:1, graphics and controls AA 3:1 (1.4.11).	Minsta kontrast enligt WCAG 2.2: normal text AA 4.5:1 (1.4.3) och AAA 7:1 (1.4.6), stor text AA 3:1 och AAA 4.5:1, grafik och kontroller AA 3:1 (1.4.11).
@@ -12157,9 +12556,12 @@ liquify-tool	Wrinkle	Skrynkla
 	Write each artboard, or the bounds of all art when off	Skriv varje rityta, eller gränserna för all grafik när det är av
 	Write Layers	Skriv lager
 	Write pages longer than 200 in at full size in points	Skriv sidor längre än 200 in i full storlek i punkter
+	Write Panel Settings	Skriv panelinställningar
 	Write the document as a file in its own format	Skriva dokumentet som en fil i sitt eget format
 	Writes the print-ready PDF to the printer's TCP/IP RAW port, for PCL-only drivers that change the custom page size.	Skriver den tryckfärdiga PDF:en till skrivarens TCP/IP RAW-port, för drivrutiner med enbart PCL som ändrar den anpassade sidstorleken.
 	Writes, moves or deletes files	Skriver, flyttar eller raderar filer
+	Writing the panel settings…	Skriver panelinställningarna…
+	Wrote the panel settings to the cutter.	Panelinställningarna har skrivits till skärplottern.
 	Wrote {bytes} bytes to {file}.	Skrev {bytes} byte till {file}.
 	X (mm):	X (mm):
 @msg	x and y must be finite	x och y måste vara ändliga
@@ -12192,6 +12594,7 @@ axis	Y Axis	Y-axel
 	YakumonoZenkaku	YakumonoZenkaku
 	Yards	Yard
 swatch	Yellow	Gul
+	Yellow Angle	Vinkel för gul
 	Yellow Glow	Gult sken
 swatch	Yellow Green	Gulgrön
 	Yellow to Green	Gul till grön
@@ -12206,6 +12609,7 @@ swatch	Yellow Green	Gulgrön
 	Zig Zag Edge	Sicksackkant
 	Zig Zag…	Sicksack…
 	Zigzag	Sicksack
+	ZigZag	Sicksack
 @msg	zipped 1-bit PSD image data with prediction can't be read	zippad 1-bitars PSD-bilddata med prediktion kan inte läsas
 @msg	zipped 32-bit PSD image data with prediction can't be read	zippad 32-bitars PSD-bilddata med prediktion kan inte läsas
 @msg	zone is tab, center, left, right, top, bottom, above or below, not `{other}`	zone ska vara tab, center, left, right, top, bottom, above eller below, inte `{other}`
@@ -12502,6 +12906,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 @msg	{message}: {path}	{message}: {path}
 @msg	{method} needs a File	{method} behöver en File
 @msg	{METRICS} is not available now	{METRICS} är inte tillgängligt nu
+	{mm} mm	{mm} mm
 @msg	{mode_key} is one of {ERASER_MODES}, not `{id}`	{mode_key} är ett av {ERASER_MODES}, inte `{id}`
 @msg	{mode_key} is one of {ERASER_MODES}, not {other}	{mode_key} är ett av {ERASER_MODES}, inte {other}
 	{ms} ms	{ms} ms
@@ -12665,6 +13070,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 	{title} (selection)	{title} (markering)
 @msg	{title}: not saved, so not closed	{title}: inte sparat, så inte stängt
 	{toolbar}, in the {tool} group	{toolbar}, i gruppen {tool}
+	{tool} Group	Gruppen {tool}
 @msg	{tool} isn't in a toolbar group of several tools	{tool} ingår inte i en verktygsgrupp med flera verktyg
 	{tool} Options	Alternativ för {tool}
 	{tool} Tool Options	Alternativ för verktyget {tool}
@@ -12676,6 +13082,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 @msg	{v} is not an asset id	{v} är inte ett resurs-id
 @msg	{v} names no layer or sublayer	{v} anger inget lager eller underlager
 	{warning}: click to correct to the closest color ({hex})	{warning}: klicka för att korrigera till närmaste färg ({hex})
+	{well}, double-click for the Color Picker	{well}, dubbelklicka för färgväljaren
 @msg	{what} can't be exported in 3D: {e}	{what} kan inte exporteras i 3D: {e}
 @msg	{what} can't be intertwined	{what} kan inte flätas samman
 @msg	{what} cannot be empty	{what} får inte vara tom
@@ -12779,11 +13186,13 @@ variable-list-two	{0}, {1}	{0} och {1}
 	“{name}” already exists. Replace it?	”{name}” finns redan. Vill du ersätta den?
 @msg	“{name}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants	”{name}” begär en tung budget (varje körning upp till {minutes} minuter och {times} gånger det vanliga antalet instruktioner): en person måste godkänna det i skrivbordsappen, eller så skickar du `allowHeavy: true` i en session som startats med --allow-plugin-grants
 @msg	“{name}” asks for the permissions {asked}: a person has to approve them in the desktop app, or pass `grant` in a session started with --allow-plugin-grants	”{name}” begär behörigheterna {asked}: en person måste godkänna dem i skrivbordsappen, eller skicka `grant` i en session som startats med --allow-plugin-grants
+	“{name}” is already in use. Choose another name or change the save options.	”{name}” används redan. Välj ett annat namn eller ändra sparalternativen.
 @msg	“{name}” is another module than the plug-in with id {_1} and would get the settings and cache kept for it: install it with `replace: true` once the user agrees	”{name}” är en annan modul än pluginet med id {_1} och skulle få de inställningar och den cache som sparats för det: installera det med `replace: true` när användaren har godkänt
 @msg	“{name}” is not a file	”{name}” är inte en fil
 @msg	“{name}” is not a word the custom dictionary takes	”{name}” är inte ett ord som den egna ordlistan godtar
 	“{name}” is not tagged with a {model} profile.	”{name}” har ingen {model}-profil.
 	“{name}” is tagged with the {model} profile “{profile}”, which is not the {model} working space “{working}”.	”{name}” har {model}-profilen ”{profile}”, som inte är {model}-arbetsfärgrymden ”{working}”.
+	“{name}” is too long. Choose another name or change the save options.	”{name}” är för långt. Välj ett annat namn eller ändra sparalternativen.
 @msg	“{name}” lists `{id}` in `commandAllowlist`, which a plug-in may not call	”{name}” anger `{id}` i `commandAllowlist`, som ett plugin inte får anropa
 @msg	“{name}” wasn't granted `{p}`, which its output needs: nothing was changed	”{name}” beviljades inte `{p}`, som dess utdata behöver: ingenting ändrades
 @msg	“{name}” › {label}: {e}	”{name}” › {label}: {e}
