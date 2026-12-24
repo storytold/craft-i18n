@@ -1,0 +1,927 @@
+# Simplified Chinese (zh-hans) interface catalog for FontCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Library sidebar	字体库侧边栏
+	Resize sidebar	调整侧边栏大小
+	Library actions	字体库操作
+	Places	位置
+	All Fonts	所有字体
+	Recently Added	最近添加
+	Favourites	收藏
+	Collections	字体集
+	Smart Filters	智能筛选器
+	Tags	标签
+	Folders	文件夹
+	Online	在线
+	Google Fonts and Noto	Google Fonts 和 Noto
+	Add Folder…	添加文件夹…
+	Add a Folder of Fonts	添加字体文件夹
+	Remove from Library…	从字体库中移除…
+	Remove {folder} from the library?	要从字体库中移除 {folder} 吗？
+	The folder and its fonts stay on your computer. Collections, tags and favourites keep their fonts, and get them back if you add the folder again.	该文件夹及其中的字体仍保留在你的电脑上。字体集、标签和收藏会保留其中的字体，重新添加该文件夹后会恢复。
+	Unavailable	不可用
+@plural	{n} folder can't be reached. Its fonts stay in the library as they were until it is back.|{n} folders can't be reached. Their fonts stay in the library as they were until they are back.	有 {n} 个文件夹无法访问。在其恢复之前，其中的字体会保持原样留在字体库中。
+	Reading fonts: {done} of {total}	正在读取字体：{done}/{total}
+	Your library data couldn't be read	无法读取字体库数据
+	Folders, collections, tags and favourites can't be changed until you choose: restore the last backup, or start over with an empty library. The current file is kept beside it.	在你做出选择之前，无法更改文件夹、字体集、标签和收藏：可以恢复上一个备份，或以空字体库重新开始。当前文件会保留在旁边。
+	Restore Backup	恢复备份
+	Start Over	重新开始
+	That didn't work: {error}	操作未成功：{error}
+	The library couldn't be changed: {error}	无法更改字体库：{error}
+	the library data can't be changed until you restore the backup or start over	在恢复备份或重新开始之前，无法更改字体库数据
+	there is no backup to restore	没有可恢复的备份
+	the backup can't be read either	备份同样无法读取
+	Only folders can be added to the library.	只能向字体库添加文件夹。
+	Add to the library	添加到字体库
+	No font folders yet	还没有字体文件夹
+	Add a folder of fonts, or drop one here. The fonts stay where they are.	添加字体文件夹，或将文件夹拖放到此处。字体仍保留在原位置。
+	No fonts here	此处没有字体
+	Font families	字体系列
+@plural	{n} style|{n} styles	{n} 种样式
+	Library toolbar	字体库工具栏
+	Search the library	搜索字体库
+	Name A–Z	名称 A–Z
+	Name Z–A	名称 Z–A
+	Recently added	最近添加
+	Most styles	样式最多
+	New Smart Filter…	新建智能筛选器…
+	Smart filter	智能筛选器
+	{name} copy	{name} 副本
+	Delete the smart filter {name}?	要删除智能筛选器 {name} 吗？
+	The fonts stay in your library.	字体仍保留在你的字体库中。
+	Save Search as Smart Filter…	将搜索存储为智能筛选器…
+	Type something in the search field first.	请先在搜索栏中输入内容。
+	The library data can't be changed until you restore the backup or start over.	在恢复备份或重新开始之前，无法更改字体库数据。
+	Give the filter a name.	请为筛选器命名。
+	New Smart Filter	新建智能筛选器
+	Edit Smart Filter	编辑智能筛选器
+	Match	匹配
+	All rules	所有规则
+	Any rule	任一规则
+	Designer	设计师
+	Foundry	字体厂商
+	Class	分类
+	Automatic tag	自动标签
+	Tag	标签
+	Collection	字体集
+	Script	文字系统
+	File format	文件格式
+	Variable font	可变字体
+	Favourite	收藏
+	Number of styles	样式数量
+	Date added	添加日期
+	is	是
+	is not	不是
+	contains	包含
+	does not contain	不包含
+	is before	早于
+	is after	晚于
+	is fewer than	少于
+	is more than	多于
+	a date	某个日期
+	days ago	天前
+	Kind of date	日期类型
+	Add Rule	添加规则
+	Remove Rule	移除规则
+	A rule this version doesn't know	此版本无法识别的规则
+	This comparison isn't known to this version.	此版本无法识别该比较方式。
+	This comparison doesn't apply to this field.	该比较方式不适用于此字段。
+	This value doesn't fit the field.	该值不适用于此字段。
+	Nothing has that name.	没有叫这个名称的项目。
+@plural	{n} family matches|{n} families match	{n} 个字体系列匹配
+	Sample text	示例文本
+	Each family's own sample	各字体系列自带的示例
+	Tiles	平铺
+	Too large to preview	文件过大，无法预览
+	Can't be previewed	无法预览
+	{family} styles	{family} 的样式
+	This family has no styles.	此字体系列没有样式。
+	An active font's file can't be moved or renamed. Deactivate it first.	已激活字体的文件无法移动或重命名。请先停用。
+	Can't be used: the file is damaged.	无法使用：文件已损坏。
+	Details of {family}	{family} 的详细信息
+	the file header or a table directory can't be read	无法读取文件头或表目录
+	it lists far more tables than a font has	所列的表数量远超字体应有的数量
+	the {table} table lies outside the file	{table} 表位于文件范围之外
+	the {first} and {second} tables share bytes	{first} 表和 {second} 表占用了相同的字节
+	the {table} table is missing	缺少 {table} 表
+	the file has no glyph data	文件中没有字形数据
+	the {table} table can't be read	无法读取 {table} 表
+	the header lacks the font magic number	文件头缺少字体魔数
+	the units per em, {units}, are out of range	每 em 单位数 {units} 超出范围
+	the glyph locations go backwards	字形位置的顺序是倒退的
+	the glyph locations point past the end of the glyph table	字形位置指向字形表末尾之外
+	the tables disagree on how many glyphs there are	各表记录的字形数量不一致
+	the character map points to glyphs that don't exist	字符映射表指向不存在的字形
+	it has no PostScript name	没有 PostScript 名称
+	its PostScript name is not valid	PostScript 名称无效
+	the checksum of the {table} table is wrong	{table} 表的校验和有误
+	the file's checksum adjustment is wrong	文件的校验和调整值有误
+	it has no family name for Windows	没有适用于 Windows 的字体系列名称
+	it has no version	没有版本信息
+	Font family	字体系列
+	Collection or tag	字体集或标签
+	New Collection	新建字体集
+	New Tag	新建标签
+	Colour {n}	颜色 {n}
+	Delete the collection {name}?	要删除字体集 {name} 吗？
+	Delete the tag {name}?	要删除标签 {name} 吗？
+@plural	It holds {n} font. The font stays in the library.|It holds {n} fonts. The fonts stay in the library.	其中有 {n} 个字体。这些字体仍保留在字体库中。
+	Add to Collection	添加到字体集
+	New Collection…	新建字体集…
+	New Tag…	新建标签…
+	Remove from This Collection	从此字体集中移除
+	Remove from This Tag	从此标签中移除
+	Add to Favourites	添加到收藏
+	Remove from Favourites	从收藏中移除
+	Partly in this collection	部分在此字体集中
+	Partly with this tag	部分带有此标签
+	The library data is read-only until you restore the backup or start over.	在恢复备份或重新开始之前，字体库数据为只读。
+	Serif	衬线
+	Slab	粗衬线
+	Sans	无衬线
+	Handwritten	手写
+	Blackletter	哥特体
+	Decorative	装饰
+	Variable	可变
+	Heavy	特重
+	Condensed	窄体
+	Wide	宽体
+	High contrast	高对比
+	Monoline	等线
+	Large x-height	大 x 高度
+	Small x-height	小 x 高度
+	Add {family} to Favourites	将 {family} 添加到收藏
+	Remove {family} from Favourites	将 {family} 从收藏中移除
+	Matching places	匹配的位置
+	Search also finds	搜索还会找到
+	Collections, tags and folders	字体集、标签和文件夹
+	Collection: {name}	字体集：{name}
+	Tag: {name}	标签：{name}
+	Smart filter: {name}	智能筛选器：{name}
+	Folder: {name}	文件夹：{name}
+@plural	{n} family|{n} families	{n} 个字体系列
+@plural	{n} selected|{n} selected	已选择 {n} 项
+	Needs Attention	需要处理
+	Activate	激活
+	Deactivate	停用
+	Activate {family}	激活 {family}
+	Deactivate {family}	停用 {family}
+	{on} of {total} styles active	已激活 {on}/{total} 种样式
+	Installed	已安装
+	Installed on this computer	已安装在此电脑上
+	Needs attention: some wanted styles aren't active	需要处理：部分所需样式未激活
+	Changing activation	正在更改激活状态
+	Another copy of FontCraft is managing activation.	另一个 FontCraft 正在管理激活。
+	Activation can't be changed: {reason}	无法更改激活状态：{reason}
+	Font activation isn't available: {reason}	字体激活不可用：{reason}
+@plural	{n} font activated|{n} fonts activated	已激活 {n} 个字体
+@plural	{n} font deactivated|{n} fonts deactivated	已停用 {n} 个字体
+@plural	{n} skipped|{n} skipped	已跳过 {n} 个
+	, 	，
+	Activation	激活状态
+	Partly active	部分已激活
+	Inactive	未激活
+	Waiting	等待中
+	Conflict	冲突
+	Damaged	已损坏
+	Fonts Need a Decision	字体需要你来决定
+	These fonts have the same name as a font on this computer or in this request. Choose what to do with each. The other fonts in the request are already done.	这些字体与此电脑上或本次请求中的某个字体同名。请为每个字体选择处理方式。本次请求中的其他字体已处理完毕。
+@plural	{n} font needs a decision|{n} fonts need a decision	有 {n} 个字体需要你来决定
+	In your library: {detail}	在你的字体库中：{detail}
+	Already on this system: {detail}	已在此系统中：{detail}
+	Active from your library: {detail}	已从你的字体库激活：{detail}
+	shipped with the system	系统自带
+	font store	字体商店
+	installed by you or another app	由你或其他应用安装
+	Blocked: the system ships a font with this name, so this one can't be activated.	已阻止：系统自带同名字体，因此无法激活此字体。
+	Skip	跳过
+	Activate anyway	仍然激活
+	Keep the active one	保留已激活的字体
+	Use this one	使用此字体
+	Choice for {font}	{font} 的选择
+	Apply to all like this	对所有类似情况应用
+	{font}: several files in this request have this name. Only one can be active.	{font}：本次请求中有多个文件使用此名称。只能激活其中一个。
+	Use one of the files for {font}	为 {font} 选择其中一个文件
+	Damaged files	已损坏的文件
+	These files can't be activated.	这些文件无法激活。
+@plural	{n} active font is waiting for a folder that isn't connected.|{n} active fonts are waiting for a folder that isn't connected.	有 {n} 个已激活字体在等待一个未连接的文件夹。
+	{folder} is connected again. Its active fonts are on.	{folder} 已重新连接。其中已激活的字体已启用。
+@plural	{n} active font's file is gone from the library.|{n} active fonts' files are gone from the library.	有 {n} 个已激活字体的文件已不在字体库中。
+@plural	{n} font is blocked: its file is damaged, or it would replace a font the system ships.|{n} fonts are blocked: their files are damaged, or they would replace fonts the system ships.	有 {n} 个字体被阻止：其文件已损坏，或会替换系统自带的字体。
+@plural	{n} font wasn't found in the library.|{n} fonts weren't found in the library.	字体库中找不到 {n} 个字体。
+@plural	{n} font couldn't be activated.|{n} fonts couldn't be activated.	{n} 个字体无法激活。
+	Activation changes couldn't be saved: {error}	无法存储激活状态的更改：{error}
+	Activation is read-only	激活状态为只读
+	The record of active fonts can't be used ({reason}). Fonts can't be activated or deactivated until you restore its backup.	无法使用已激活字体的记录（{reason}）。在你恢复其备份之前，无法激活或停用字体。
+	Active fonts stay on until you log out; the app turns them back on when it starts. Deactivating a font turns it off at once.	已激活的字体会保持启用，直到你退出登录；应用在启动时会重新启用它们。停用字体会立即将其关闭。
+	Active fonts stay on across restarts. Deactivating a font turns it off at once.	已激活的字体在重新启动后仍保持启用。停用字体会立即将其关闭。
+	Deactivate all fonts when the app quits	退出应用时停用所有字体
+	Deactivate All Now	立即全部停用
+	Library panes	字体库窗格
+	Resize details	调整详细信息大小
+	Search bar	搜索栏
+	The fonts of the Craft App Suite, and the font collections to add to them.	Craft App Suite 的字体，以及可添加的字体集。
+	Sort and Filter	排序与筛选
+	Samples	示例
+@plural	{n} active font in this folder will be deactivated.|{n} active fonts in this folder will be deactivated.	此文件夹中的 {n} 个已激活字体将被停用。
+	Swap Colours	交换颜色
+	Start	起始对齐
+	Centre	居中
+	End	末尾对齐
+	Add › New Collection	添加 › 新建字体集
+	Saved searches go here	已存储的搜索会放在这里
+	Drag fonts onto a tag	将字体拖到标签上
+	Add › Add Folder	添加 › 添加文件夹
+	Details tabs	详细信息标签页
+	Family	字体系列
+	Collections and tags	字体集和标签
+	Active in all apps	在所有应用中已激活
+	Not active	未激活
+	Installed — always available	已安装：始终可用
+@plural	Waiting: {n} wanted style isn't active|Waiting: {n} wanted styles aren't active	等待中：有 {n} 种所需样式未激活
+	Added	添加时间
+	Looks	外观
+	PostScript name	PostScript 名称
+	File size	文件大小
+	Copy PostScript Name	复制 PostScript 名称
+	Integrity	完整性
+	Technical notes	技术说明
+	No problems found	未发现问题
+	No fonts in this collection yet	此字体集中还没有字体
+	No fonts have this tag yet	还没有字体带有此标签
+	Drag fonts onto it in the sidebar.	在侧边栏中将字体拖到它上面。
+	No favourites yet	还没有收藏
+	Mark a family with the star to find it here.	用星标标记字体系列，即可在此处找到它。
+	No active fonts	没有已激活的字体
+	Activate a family with its circle.	点击字体系列的圆圈即可激活。
+	Latin	拉丁文
+	Greek	希腊文
+	Cyrillic	西里尔文
+	Armenian	亚美尼亚文
+	Georgian	格鲁吉亚文
+	Hebrew	希伯来文
+	Arabic	阿拉伯文
+	Devanagari	天城文
+	Bengali	孟加拉文
+	Gurmukhi	古木基文
+	Gujarati	古吉拉特文
+	Odia	奥里亚文
+	Tamil	泰米尔文
+	Telugu	泰卢固文
+	Kannada	卡纳达文
+	Malayalam	马拉雅拉姆文
+	Thai	泰文
+	Lao	老挝文
+	Tibetan	藏文
+	Myanmar	缅甸文
+	Khmer	高棉文
+	Sinhala	僧伽罗文
+	Ethiopic	埃塞俄比亚文
+	Hangul	谚文
+	Hiragana	平假名
+	Katakana	片假名
+	Han	汉字
+	Math	数学符号
+	Emoji	表情符号
+	Features	功能
+	{size} pt: {text}	{size} pt：{text}
+	Axes	轴
+	Reading the axes	正在读取轴
+	The axes of this style could not be read.	无法读取此样式的轴。
+@plural	{n} palette|{n} palettes	{n} 个调色板
+	Bitmap (sbix)	位图 (sbix)
+	Bitmap (CBDT)	位图 (CBDT)
+	SVG (not shown)	SVG（不显示）
+	{name} ({count})	{name}（{count}）
+	By Script	按文字系统
+	This font has no features to turn on	此字体没有可开启的功能
+	Lining figures	等高数字
+	Oldstyle figures	老式数字
+	Proportional figures	比例数字
+	Tabular figures	等宽数字
+	Slashed zero	带斜线的零
+	Small capitals	小型大写字母
+	Capitals to small capitals	大写转小型大写字母
+	Petite capitals	微型大写字母
+	Capitals to petite capitals	大写转微型大写字母
+	Case-sensitive forms	大小写敏感字形
+	Titling	标题字形
+	Standard ligatures	标准连字
+	Discretionary ligatures	任意连字
+	Historical ligatures	历史连字
+	Contextual alternates	上下文替代字
+	Stylistic alternates	样式替代字
+	Swashes	花体字
+	Contextual swashes	上下文花体字
+	Historical forms	历史字形
+	Alternate annotation forms	注释替代字形
+	Stylistic set {number}	样式集 {number}
+	Character variant {number}	字符变体 {number}
+	Reset Text	重置文本
+	Comparison controls	比较控件
+	{family}, {style}	{family}，{style}
+	Style of {family}	{family} 的样式
+	Remove {family} from the comparison	从比较中移除 {family}
+	A comparison holds at most {most} families.	一次比较最多包含 {most} 个字体系列。
+@plural	Comparing {n} family|Comparing {n} families	正在比较 {n} 个字体系列
+@plural	{n} family added to the comparison|{n} families added to the comparison	已将 {n} 个字体系列添加到比较
+@plural	{n} family removed from the comparison|{n} families removed from the comparison	已从比较中移除 {n} 个字体系列
+	{family} moved to place {at} of {total}	{family} 已移到第 {at} 位（共 {total} 个）
+	Comparison cleared	已清除比较
+	Find a glyph	查找字形
+	Character, U+0026 or name	字符、U+0026 或名称
+	Extra glyphs	其他字形
+	Matches for “{query}”	“{query}”的匹配项
+	No glyphs in this category	此类别中没有字形
+	This font's glyphs can't be shown: its file can't be read or is too large.	无法显示此字体的字形：文件无法读取或过大。
+	This glyph has no character of its own, so it can't be copied as text.	此字形没有对应的字符，因此无法作为文本复制。
+	Copied “{text}”	已复制“{text}”
+	Glyph	字形
+	Comparison layout	比较布局
+	No {feature}	无{feature}
+	{family}, {style}, {note}	{family}，{style}，{note}
+	Web Download	网络下载
+	Installed fonts are always available	已安装的字体始终可用
+	No installed fonts here	此处没有已安装的字体
+	Fonts installed on this computer show here.	安装在此电脑上的字体会显示在这里。
+	{folder} ({parent})	{folder}（{parent}）
+	{installed} of {total} families installed	已安装 {installed}/{total} 个字体系列
+	Category	类别
+	Sans serif	无衬线
+	Script & handwriting	手写与书法
+	Symbols & icons	符号与图标
+	Maths	数学
+	Chinese	中文
+	No main script	无主要文字系统
+	Clear Filters	清除筛选条件
+@plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden	已隐藏 {n} 个符号、数学和表情符号字体
+@plural	{n} family shown|{n} families shown	显示 {n} 个字体系列
+	Main script	主要文字系统
+	Compare mode on: click a family to add it or take it out	比较模式已开启：点击字体系列即可添加或移除
+	Compare mode off	比较模式已关闭
+	Click families in the list to compare them.	点击列表中的字体系列即可进行比较。
+	In the comparison, {at} of {total}	比较中的第 {at} 个，共 {total} 个
+	Filters	筛选器
+	Sample bar	示例栏
+	Type to preview…	输入文字以预览…
+	{shown} of {families}	{shown}/{families}
+	Copy Name	复制名称
+	Symbols, maths & emoji	符号、数学和表情符号
+	Any language	任意语言
+	Monospaced	等宽
+	Has italics	含斜体
+	Filters set	已设置的筛选条件
+@plural	{n} font can't show this text|{n} fonts can't show this text	有 {n} 个字体无法显示此文本
+	Show them	显示这些字体
+	Hide them	隐藏这些字体
+@plural	Missing {n} character|Missing {n} characters	缺少 {n} 个字符
+	Only fonts with every character	仅显示包含所有字符的字体
+	Widen	加宽
+	Back to list	返回列表
+@plural	{n} character|{n} characters	{n} 个字符
+@plural	{n} extra glyph|{n} extra glyphs	{n} 个其他字形
+	Glyph {gid}	字形 {gid}
+	Selected glyph	所选字形
+	Copy Character	复制字符
+	Copy Code Point	复制码位
+	Copy HTML Entity	复制 HTML 实体
+	Copy Glyph Name	复制字形名称
+	Sample	示例
+	Your text	你的文本
+	Contextual ligatures	上下文连字
+	Numerators	分子
+	Denominators	分母
+	Scientific inferiors	科学用下标
+	Test	测试
+	Waterfall	瀑布流
+	Show default below	在下方显示默认效果
+@plural	{n} feature in {family}|{n} features in {family}	{family} 中有 {n} 项功能
+	Features are switches built into the font file. Select one to learn what it does, then tick it to see the change.	功能是内置在字体文件中的开关。选中一项即可了解其作用，再勾选它即可查看效果。
+	Ligatures & contextual	连字与上下文
+	Numerals	数字
+	Capitals & case	大写与大小写
+	Stylistic sets & variants	样式集与变体
+	Use {row}	使用{row}
+	On by default	默认开启
+	Use it for:	适用于：
+	Feature sample	功能示例
+	Without {tag}	不使用 {tag}
+	With {tag}	使用 {tag}
+	CSS for the ticked features	已勾选功能的 CSS
+	Reset to defaults	恢复默认值
+	Copy CSS	复制 CSS
+	Sets figures at the height of capitals, all standing on the baseline.	将数字设为与大写字母等高，且都落在基线上。
+	Tables, forms and text in capitals, where figures should line up with the letters around them.	表格、表单和全大写文本，数字应与周围字母对齐的场合。
+	Sets figures with rising and falling strokes, like lowercase letters, so they blend into running text.	将数字设为有升有降的笔画，像小写字母一样，以便融入正文。
+	Body text with dates and numbers, where lining figures would stand out.	含日期和数字的正文，等高数字会显得突兀的场合。
+	Gives each figure its own width, so a narrow 1 takes less room than a wide 0.	让每个数字有各自的宽度，因此窄的 1 比宽的 0 占用的空间更少。
+	Numbers in running text, where even spacing reads better than aligned columns.	正文中的数字，间距均匀比列对齐更易阅读的场合。
+	Gives every figure the same width, so digits line up in columns.	让每个数字宽度相同，使数字能按列对齐。
+	Tables, prices, timers and any numbers that change in place or must align.	表格、价格、计时器，以及原位变化或必须对齐的任何数字。
+	Draws zero with a slash or a dot, so it can't be taken for the capital O.	用斜线或圆点绘制零，避免被误认为大写字母 O。
+	Codes, serial numbers and data where 0 and O must be told apart.	代码、序列号以及必须区分 0 和 O 的数据。
+	Turns figures around a slash, such as 1/2, into one fraction with a small numerator and denominator.	将斜线两侧的数字（如 1/2）转换为分子和分母较小的单个分数。
+	Recipes, measurements and any text that writes fractions with a slash.	食谱、测量值，以及用斜线书写分数的任何文本。
+	Sets figures as the small figures that stand above a fraction bar.	将数字设为位于分数线上方的小数字。
+	Building fractions by hand, together with denominators.	与分母配合，手动构造分数。
+	Sets figures as the small figures that stand below a fraction bar.	将数字设为位于分数线下方的小数字。
+	Building fractions by hand, together with numerators.	与分子配合，手动构造分数。
+	Sets figures small and lowered below the baseline.	将数字设为小号并降到基线以下。
+	Chemical formulas such as H2O and scientific notation.	H2O 之类的化学式和科学记数法。
+	Swaps characters for small raised forms the designer drew for the purpose.	将字符替换为设计师专门绘制的小号上标字形。
+	Footnote marks and exponents: they keep the weight of the text, where shrunk and raised text looks thin.	脚注标记和指数：它们能保持正文的字重，而缩小并抬高的文本会显得偏细。
+	Swaps characters for small lowered forms the designer drew for the purpose.	将字符替换为设计师专门绘制的小号下标字形。
+	Chemical formulas and indices, in place of shrunk and lowered text.	化学式和索引，用来取代缩小并降低的文本。
+	Raises the letters after a number, as in 1st or 2º, into small ordinal forms.	将数字后的字母（如 1st 或 2º）抬高，转为小号序数字形。
+	Dates and rankings, above all in languages that write ordinals with raised letters.	日期和排名，尤其适用于用上标字母书写序数的语言。
+	Turns lowercase letters into capitals drawn about as tall as lowercase.	将小写字母转为高度与小写字母相近的大写字母。
+	Acronyms in running text, headings and the first words of a chapter.	正文中的首字母缩写、标题和章节开头的几个词。
+	Turns capital letters into small capitals.	将大写字母转为小型大写字母。
+	Together with small capitals, to set a word or an acronym all in small capitals.	与小型大写字母配合，将整个词或缩写全部设为小型大写字母。
+	Turns lowercase letters into capitals smaller still than small capitals, close to the height of lowercase.	将小写字母转为比小型大写字母更小、接近小写字母高度的大写字母。
+	Fonts with short lowercase, where small capitals still look too large.	小写字母较矮的字体，小型大写字母仍显得过大的场合。
+	Turns capital letters into petite capitals.	将大写字母转为微型大写字母。
+	Together with petite capitals, to set a word all in petite capitals.	与微型大写字母配合，将整个词全部设为微型大写字母。
+	Moves brackets, hyphens, colons and similar marks up to suit capitals.	将括号、连字符、冒号及类似符号上移，以适合大写字母。
+	Text in capitals and figures among capitals, such as (NEW) or 10:30.	大写文本，以及夹在大写字母之间的数字，例如 (NEW) 或 10:30。
+	Swaps in capitals drawn for large sizes, often finer than the text capitals.	换用为大字号绘制的大写字母，通常比正文大写字母更纤细。
+	Headlines and display lines set large in capitals.	以大写字母设置的大字号标题和展示行。
+	Joins letters that would collide, such as fi and fl, into one shape.	将会相互碰撞的字母（如 fi 和 fl）连成一个字形。
+	Leave on for text. Turn off for letter-spaced text, or where each character must stay separate.	正文保持开启。对加了字距的文本，或必须逐个分开字符的场合，请关闭。
+	Joins letters into one shape only where the letters around them call for it.	仅在周围字母需要时，才将字母连成一个字形。
+	Leave on for text. Turn off where a join looks wrong in a word.	正文保持开启。当某处连接在单词中显得不对时，请关闭。
+	Joins letters into decorative ligatures, such as ct or st, that the font offers as an extra.	将字母连成装饰性连字（如 ct 或 st），这是字体提供的额外功能。
+	Display type, invitations and period styles, used sparingly.	展示字体、请柬和复古风格，应少量使用。
+	Joins letters into ligatures from older printing.	将字母连成旧式印刷中的连字。
+	Period settings and reproductions of historical texts.	复古排版，以及历史文献的复刻。
+	Swaps a shape for another depending on the letters around it: joining script letters, or building arrows from -> and =>.	根据周围的字母更换字形：连接手写体字母，或用 -> 和 => 构成箭头。
+	Leave on in most cases. Turn off where every character must show as typed, as in source code.	大多数情况下保持开启。需要让每个字符按输入原样显示时（如源代码）请关闭。
+	Swaps in alternate shapes the designer drew for some characters.	换用设计师为部分字符绘制的替代字形。
+	Changing the tone of a headline or a logo without changing the font.	在不更换字体的情况下，改变标题或徽标的气质。
+	Swaps in letters with long, flourished strokes.	换用笔画修长、带装饰的字母。
+	The first or last letter of a display line, an initial or a monogram.	展示行的首字母或末字母、首字大写字母或字母组合图案。
+	Swaps in flourished letters only where the letters around them leave room.	仅在周围字母留有空间时，才换用带装饰的字母。
+	Script display type, where flourishes should show at word ends without colliding.	手写展示字体，让装饰笔画出现在词尾而不发生碰撞。
+	Swaps in letter shapes from older printing, such as the long s.	换用旧式印刷中的字母形状，例如长 s。
+	Swaps characters for forms in circles, boxes or other frames.	将字符替换为带圈、带框或其他外框的形式。
+	Numbered callouts, steps and labels in diagrams.	图示中带编号的标注、步骤和标签。
+	Moves particular pairs of letters, such as AV or To, closer or apart so the spacing looks even.	将特定字母对（如 AV 或 To）靠近或拉开，使间距看起来均匀。
+	Leave on for almost everything. Turn off only to check the spacing itself.	几乎所有情况下都保持开启。仅在检查间距本身时关闭。
+	Swaps in a group of alternate shapes the designer made into one set.	换用设计师制成一组的替代字形。
+	Giving text a different character, such as rounder letters or simpler figures. Tick it and compare to see what changes.	赋予文本不同的气质，例如更圆的字母或更简洁的数字。勾选后对比查看有何变化。
+	Swaps in an alternate shape for one character or a few related ones.	为一个字符或几个相关字符换用替代字形。
+	Picking the form of a single letter, such as a single-storey a, without changing the rest.	选择单个字母的形态（如单层结构的 a），而不改变其余部分。
+	A feature the font's designer added. Its tag doesn't say what it does here.	字体设计师添加的功能。其标签并未说明它在此处的作用。
+	Tick it and compare Without and With to see what it changes.	勾选它，并对比“不使用”和“使用”，查看它改变了什么。
+@plural	{n} axis in {family}|{n} axes in {family}	{family} 中有 {n} 个轴
+	CSS for the axis values	轴值的 CSS
+	These are the fonts on this computer	这些是此电脑上的字体
+	Add your own fonts from a folder, or find free fonts to download.	从文件夹添加你自己的字体，或查找可下载的免费字体。
+	Add a folder of your fonts	添加你的字体文件夹
+	Browse free fonts	浏览免费字体
+	No fonts match these rules	没有字体符合这些规则
+	Change the rules to find more fonts.	更改规则以找到更多字体。
+	No fonts match these filters	没有字体符合这些筛选条件
+	Clear them to see every font here.	清除筛选条件即可在此查看所有字体。
+	No fonts match “{search}”	没有字体匹配“{search}”
+	Check the spelling, or try other words.	请检查拼写，或换用其他词语。
+	No font can draw this text	没有字体能显示此文本
+	Show the fonts anyway, dimmed, or change the sample text.	仍然以变暗方式显示这些字体，或更改示例文本。
+	This folder can't be reached	无法访问此文件夹
+	Its fonts come back when it can.	它恢复后，其中的字体会重新出现。
+	Allow font downloads	允许下载字体
+	Every Craft app shares this setting. Installing fonts from Google Fonts and Noto needs it.	所有 Craft 应用共用此设置。从 Google Fonts 和 Noto 安装字体需要开启它。
+	Show font previews	显示字体预览
+	Fonts you haven't installed show a sample from the font preview server.	未安装的字体会显示来自字体预览服务器的示例。
+	Font preview server	字体预览服务器
+	Leave it empty to use the suite's server. Previews come from this server, and installs try it first.	留空则使用套件的服务器。预览来自此服务器，安装也会先尝试它。
+	Set by the {name} environment variable.	由环境变量 {name} 设定。
+	The {name} environment variable names an address that can't be used: {address}. No previews show until it is changed or removed.	环境变量 {name} 指定了无法使用的地址：{address}。在更改或移除之前，不会显示预览。
+	No font preview server is set, so fonts you haven't installed show no previews.	未设置字体预览服务器，因此未安装的字体不显示预览。
+	The address wasn't saved: {error}	未保存该地址：{error}
+	The setting couldn't be changed: {error}	无法更改此设置：{error}
+	All alternates	所有替代字形
+	Stacked fractions	堆叠分数
+	Kerning for proportional East Asian widths	比例东亚字宽的字距调整
+	Punctuation spacing in context	随上下文调整标点间距
+	Centred East Asian punctuation	居中东亚标点
+	Capital spacing	大写字母间距
+	Dotless forms	无点字形
+	Expert forms	专业字形
+	Line-end alternates	行末替代字形
+	Flattened accents	扁平重音符号
+	Full-width forms	全角字形
+	Half-width punctuation	半角标点
+	Kana for horizontal text	横排假名
+	Hanja to Hangul	汉字转谚文
+	Hojo kanji forms	补助汉字字形
+	Half-width forms	半角字形
+	Italic forms	斜体字形
+	Justification alternates	两端对齐替代字形
+	JIS 1978 forms	JIS 1978 字形
+	JIS 1983 forms	JIS 1983 字形
+	JIS 1990 forms	JIS 1990 字形
+	JIS 2004 forms	JIS 2004 字形
+	Optical left edge	光学左边缘
+	Optical right edge	光学右边缘
+	Optical edges	光学边缘
+	Mathematical Greek	数学希腊字母
+	NLC kanji forms	NLC 汉字字形
+	Ornaments	装饰符
+	Proportional East Asian spacing	比例东亚间距
+	Proportional kana	比例假名
+	Proportional widths	比例字宽
+	Quarter-width forms	四分之一宽字形
+	Random alternates	随机替代字形
+	Ruby forms	注音字形
+	Optical size range	光学字号范围
+	Simplified forms	简体字形
+	Maths script sizes	数学上下标字号
+	Traditional name forms	繁体姓名字形
+	Traditional forms	繁体字形
+	Third-width forms	三分之一宽字形
+	Unicase	单一大小写字形
+	Alternate vertical spacing	替代竖排间距
+	Vertical kerning for proportional forms	比例字形的竖排字距调整
+	Vertical punctuation spacing in context	随上下文调整竖排标点间距
+	Vertical forms	竖排字形
+	Half-height vertical punctuation	半高竖排标点
+	Kana for vertical text	竖排假名
+	Vertical kerning	竖排字距调整
+	Proportional vertical spacing	比例竖排间距
+	Vertical forms and rotation	竖排字形与旋转
+	Vertical forms for rotation	用于旋转的竖排字形
+	Unnamed feature	未命名功能
+	Gathers every alternate shape the font has for a character, so a layout app can offer them one by one.	汇集字体中某个字符的所有替代字形，以便排版应用逐个提供选择。
+	Picking one alternate by hand in a layout app. Ticked here, it shows the first alternate of each character.	在排版应用中手动选择某个替代字形。在此勾选后，会显示每个字符的第一个替代字形。
+	Turns figures around a slash, such as 3/4, into a fraction with the figures stacked over a level bar.	将斜线两侧的数字（如 3/4）转换为分数，数字叠放在水平分数线上下。
+	Recipes and measurements set large, where a stacked fraction reads better than a slanted one.	大字号的食谱和测量值，堆叠分数比斜分数更易阅读。
+	Adds a little space around capital letters, so words in capitals don't look cramped.	在大写字母周围增加少许间距，使全大写的单词不显得拥挤。
+	Headings, labels and acronyms set all in capitals.	全部以大写字母书写的标题、标签和缩写。
+	Swaps i and j for forms without their dot, so an accent can sit in its place.	将 i 和 j 换成无点字形，以便在原位置放置重音符号。
+	Mathematical notation, and text that puts accents over i and j.	数学记法，以及在 i 和 j 上加重音符号的文本。
+	Swaps in a different form for the last letter of a line.	为一行的最后一个字母换用不同的字形。
+	Justified display text, and scripts with their own shapes for the end of a line.	两端对齐的展示文本，以及行尾有专用字形的文字系统。
+	Swaps in flatter accents for capital letters, so accented capitals fit under the line above.	为大写字母换用更扁平的重音符号，使带重音的大写字母能放进上一行下方。
+	Tightly spaced headlines in capitals with accented letters.	行距紧密、含带重音字母的全大写标题。
+	Swaps characters for italic forms kept in the same font.	将字符替换为同一字体中包含的斜体字形。
+	Fonts, often for East Asian text, that carry italic Latin letters inside the upright font.	常用于东亚文本的字体，在直立字体中带有斜体拉丁字母。
+	Swaps in wider or narrower forms of some letters, so a justified line fills its width more evenly.	换用部分字母更宽或更窄的字形，使两端对齐的行宽度分布更均匀。
+	Justified text, above all in scripts such as Arabic whose letters can stretch.	两端对齐的文本，尤其是阿拉伯文等字母可以拉伸的文字系统。
+	Moves characters at the edge of a line a little past the margin, so the edge looks straight to the eye.	将行边缘的字符略微移出页边距，使边缘在视觉上显得平直。
+	Display text and pull quotes, where quotation marks and hyphens at the margin make the edge look ragged.	展示文本和引语，边距处的引号和连字符会让边缘显得参差的场合。
+	Swaps Greek letters for the forms used in mathematics.	将希腊字母换成数学中使用的字形。
+	Formulas and scientific text.	公式和科学文本。
+	Swaps characters for decorative ornaments the font carries.	将字符替换为字体自带的装饰符。
+	Borders, dividers and decoration in display and invitation work.	展示和请柬设计中的边框、分隔线和装饰。
+	Picks one of several forms of a letter at random, so repeated letters don't look identical.	从字母的多种形态中随机选取一种，使重复的字母看起来不完全相同。
+	Script and handwriting fonts, to make text look written by hand.	手写体和书法字体，让文本看起来像手写。
+	Swaps in forms of maths symbols drawn for small raised and lowered positions.	换用为小号上标和下标位置绘制的数学符号字形。
+	Exponents and indices in mathematical formulas.	数学公式中的指数和索引。
+	Draws capitals and lowercase at one height, mixing the two into a single case.	以同一高度绘制大写和小写字母，将两者混合为单一大小写。
+	Logos, headlines and display lines with a playful, even look.	风格活泼、整齐划一的徽标、标题和展示行。
+	Swaps in forms used in Chinese, Japanese or Korean typesetting, such as other widths, other spacing or shapes for vertical text.	换用中文、日文或韩文排版中使用的字形，例如其他字宽、其他间距或竖排文本用的形状。
+	East Asian text that calls for these forms. Tick it and compare Without and With to see what it changes.	需要这些字形的东亚文本。勾选后对比“不使用”和“使用”，查看它改变了什么。
+	The rest are installed on this computer.	其余字体已安装在此电脑上。
+	Remove Folder	移除文件夹
+	Leave it empty to use the suite's server, {address}. Previews come from this server, and installs try it first.	留空则使用套件的服务器 {address}。预览来自此服务器，安装也会先尝试它。
+	More actions for {family}	{family} 的更多操作
+@plural	{n} style couldn't be activated|{n} styles couldn't be activated	{n} 种样式无法激活
+	Activate {style}	激活 {style}
+	Deactivate {style}	停用 {style}
+	Couldn't be activated. {reason}	无法激活。{reason}
+	Not active yet: its file can't be reached.	尚未激活：无法访问其文件。
+	Another font with the same name is already in use.	另一个同名字体已在使用中。
+	The system has its own font with this name.	系统自带同名字体。
+	The system says the font file is damaged.	系统报告该字体文件已损坏。
+	The system couldn't use the font file: {reason}	系统无法使用该字体文件：{reason}
+	Can't show {file} in its folder: the file is gone.	无法在文件夹中显示 {file}：文件已不存在。
+	Removing a folder leaves its files where they are.	移除文件夹不会改动其中的文件。
+	No folders yet.	还没有文件夹。
+	Remove {folder}	移除 {folder}
+	Show hidden fonts	显示隐藏字体
+	Fonts in files and folders whose names start with a dot.	名称以点开头的文件和文件夹中的字体。
+	Show fonts installed on this computer	显示安装在此电脑上的字体
+	Off leaves them out of All Fonts and the counts. The fonts in your folders still show.	关闭后，它们不会出现在“所有字体”和计数中。你文件夹中的字体仍会显示。
+	Show symbol, maths and emoji fonts	显示符号、数学和表情符号字体
+	Off keeps them out of All Fonts and Recently Added unless you pick their category in the filters.	关闭后，除非在筛选器中选择它们的类别，否则它们不会出现在“所有字体”和“最近添加”中。
+	Import folder	导入文件夹
+	Fonts you import or drop on the window are copied into this folder. A folder outside the library is added to it. With none chosen, FontCraft uses its own folder, shown here.	导入的字体，或拖放到窗口上的字体，会被复制到此文件夹。位于字体库之外的文件夹会被添加到字体库。若未选择文件夹，FontCraft 会使用自己的文件夹，如此处所示。
+	(FontCraft’s own folder)	（FontCraft 自己的文件夹）
+	Choose the Standard Font Folder	选择标准字体文件夹
+	Use as Standard Folder	用作标准文件夹
+	Stop Using as Standard Folder	停止用作标准文件夹
+	Standard folder	标准文件夹
+	Upper-Case Alphabet	大写字母表
+	Lower-Case Alphabet	小写字母表
+	Numerals and Punctuation	数字和标点
+	Right to Left	从右到左
+	Persian	波斯语
+	Urdu	乌尔都语
+	Arabic and Latin	阿拉伯文和拉丁文
+	Justify, Last Line at Start	两端对齐，末行起始对齐
+	Justify, Last Line Centred	两端对齐，末行居中
+	Justify, Last Line at End	两端对齐，末行末尾对齐
+	Start-up	启动
+	Start at sign-in	登录时启动
+	FontCraft opens when you log in and turns your active fonts back on.	你登录时 FontCraft 会打开，并重新启用你已激活的字体。
+	FontCraft opens when you sign in to this computer.	你登录此电脑时 FontCraft 会打开。
+	This installation of FontCraft can't start at sign-in.	此 FontCraft 安装无法在登录时启动。
+	Start at sign-in couldn't be changed: {error}	无法更改“登录时启动”：{error}
+	Look	外观
+	x-height	x 高度
+	Thin	极细
+	Extra Light	特细
+	Semibold	半粗
+	Extra Bold	特粗
+	Ultra Condensed	极窄
+	Extra Condensed	特窄
+	Semi Condensed	半窄
+	Semi Expanded	半宽
+	Expanded	宽
+	Extra Expanded	特宽
+	Ultra Expanded	极宽
+	Very small	极小
+	Very large	极大
+	Very high	极高
+	{from} to {to}	{from} 到 {to}
+	{measure}: {range}	{measure}：{range}
+@plural	{n} font can't be measured|{n} fonts can't be measured	有 {n} 个字体无法测量
+	is below	低于
+	is above	高于
+	Copy CSS @font-face	复制 CSS @font-face
+	Copied the CSS @font-face rules	已复制 CSS @font-face 规则
+	Export to Folder…	导出到文件夹…
+	Export Web Font Kit…	导出网页字体套件…
+	Export the Collection to a Folder	将字体集导出到文件夹
+	Make a Web Font Kit in a Folder	在文件夹中制作网页字体套件
+	Exporting fonts: {done} of {total}…	正在导出字体：{done}/{total}…
+@plural	{n} font file|{n} font files	{n} 个字体文件
+@plural	{n} licence file|{n} licence files	{n} 个许可证文件
+	Copied {fonts} of {collection} to {folder}.	已将 {collection} 的{fonts}复制到 {folder}。
+	Copied {fonts} and {licences} of {collection} to {folder}.	已将 {collection} 的{fonts}和{licences}复制到 {folder}。
+	Made a web font kit of {collection} in {folder}: {fonts} as WOFF2 and their @font-face rules in fonts.css.	已在 {folder} 中制作 {collection} 的网页字体套件：{fonts}（WOFF2 格式）及其 @font-face 规则（位于 fonts.css）。
+	Nothing of {collection} could be exported to {folder}.	无法将 {collection} 中的任何内容导出到 {folder}。
+@plural	{n} font of the collection is missing from the library.|{n} fonts of the collection are missing from the library.	此字体集中有 {n} 个字体已不在字体库中。
+	Not exported: {file} ({why})	未导出：{file}（{why}）
+	a font collection file, which WOFF2 can't hold	字体集合文件，WOFF2 无法容纳
+	a WOFF file, which can't be turned into WOFF2 here	WOFF 文件，此处无法转换为 WOFF2
+	System fonts and the font store's fonts can't be moved: only fonts in the library's folders can.	系统字体和字体商店的字体无法移动：只能移动字体库文件夹中的字体。
+	Move to Trash	移到废纸篓
+	Move to Recycle Bin	移到回收站
+	Move {what} ({files}) to the Trash?	要将 {what}（{files}）移到废纸篓吗？
+	Move {what} ({files}) to the Recycle Bin?	要将 {what}（{files}）移到回收站吗？
+@plural	{n} file|{n} files	{n} 个文件
+	Some of these files also hold other families' fonts, which go with them.	其中一些文件还包含其他字体系列的字体，这些字体会一并移动。
+@plural	{n} active font will be deactivated first.|{n} active fonts will be deactivated first.	将先停用 {n} 个已激活的字体。
+	Their system fonts and the font store's fonts stay where they are.	它们的系统字体和字体商店的字体会保持原样。
+	Some of these fonts are active and can't be deactivated now, so nothing was moved: {reason}	其中一些字体已激活，且现在无法停用，因此未移动任何内容：{reason}
+@plural	Moved {n} file to the Trash.|Moved {n} files to the Trash.	已将 {n} 个文件移到废纸篓。
+@plural	Moved {n} file to the Recycle Bin.|Moved {n} files to the Recycle Bin.	已将 {n} 个文件移到回收站。
+	Some Files Were Not Moved	部分文件未移动
+@plural	{n} file stayed where it was:|{n} files stayed where they were:	有 {n} 个文件仍留在原处：
+	{file}: {reason}	{file}：{reason}
+	it is still active	它仍处于激活状态
+	Hidden copies	隐藏的副本
+	In use	使用中
+	Not in use	未使用
+	Use This Copy	使用此副本
+	Hide This Copy	隐藏此副本
+	Copy in {folder}	位于 {folder} 的副本
+	Hidden copy in {folder}	位于 {folder} 的隐藏副本
+@plural	{n} copy|{n} copies	{n} 个副本
+	Import Fonts	导入字体
+	Choose a Standard Font Folder	选择标准字体文件夹
+	Where should imported fonts go?	导入的字体应放到哪里？
+	Imported fonts are copied into the standard font folder. Choose one now and it becomes the standard folder; you can change it in Settings › Library.	导入的字体会被复制到标准字体文件夹。现在选择一个，它就会成为标准文件夹；你可以在“设置 › 字体库”中更改。
+	Choose Folder…	选择文件夹…
+	Fonts Already in the Library	字体库中已有的字体
+@plural	{n} font you are importing is already in the library.|{n} fonts you are importing are already in the library.	你要导入的 {n} 个字体已在字体库中。
+	{file}: in the library at {existing}	{file}：已在字体库中，位于 {existing}
+	What to do with them	处理方式
+	Keep both: copy the new one with a number after its name	两者都保留：复制新字体，并在其名称后加上编号
+	Copy it into this folder too	也将它复制到此文件夹
+	Use the font already in the library	使用字体库中已有的字体
+	Replace the file in the import folder	替换导入文件夹中的文件
+	Skip them	跳过它们
+@plural	Imported {n} font into {folder}.|Imported {n} fonts into {folder}.	已将 {n} 个字体导入 {folder}。
+	No fonts were imported.	未导入任何字体。
+@plural	{n} font skipped.|{n} fonts skipped.	已跳过 {n} 个字体。
+@plural	{n} font was already in the library.|{n} fonts were already in the library.	{n} 个字体已在字体库中。
+@plural	{n} file couldn't be read as a font.|{n} files couldn't be read as fonts.	{n} 个文件无法作为字体读取。
+@plural	{n} file isn't a font and was left out.|{n} files aren't fonts and were left out.	{n} 个文件不是字体，已忽略。
+	{file} couldn't be copied: {error}	无法复制 {file}：{error}
+	The folder {folder} is missing, so nothing was imported.	文件夹 {folder} 不存在，因此未导入任何内容。
+	Fonts you import or drop on the window are copied into your import folder ({folder}). Fonts dropped on a folder in the sidebar are copied into that folder. Folders you add with “Add Folder” stay where they are. You can choose another import folder in Settings › Library.	导入的字体，或拖放到窗口上的字体，会被复制到你的导入文件夹（{folder}）。拖放到侧边栏中某个文件夹上的字体，会被复制到该文件夹。通过“添加文件夹”添加的文件夹会留在原处。你可以在“设置 › 字体库”中选择其他导入文件夹。
+	Fonts you import or drop on the window are copied into the import folder, which you can choose in Settings › Library. Fonts dropped on a folder in the sidebar are copied into that folder.	导入的字体，或拖放到窗口上的字体，会被复制到导入文件夹，你可以在“设置 › 字体库”中选择它。拖放到侧边栏中某个文件夹上的字体，会被复制到该文件夹。
+	After importing	导入之后
+	Activate imported fonts	激活导入的字体
+	Show a report after importing	导入后显示报告
+	Off, the report shows only when something went wrong.	关闭后，仅在出现问题时才显示报告。
+	Put imported fonts into a new collection (“Imported” with the date)	将导入的字体放入新字体集（以“已导入”加日期命名）
+	When importing folders	导入文件夹时
+	Add the folder to the library where it is (nothing is copied)	将文件夹按原位置添加到字体库（不复制任何内容）
+	Copy all its fonts into the import folder, together	将其所有字体一起复制到导入文件夹
+	Copy its fonts into the import folder and keep its folder structure	将其字体复制到导入文件夹，并保留其文件夹结构
+	Fonts already in the library	字体库中已有的字体
+	Don't ask if a font is already in the library from the same place	字体已从同一位置在字体库中时，不再询问
+	Don't ask if a font is already in the library	字体已在字体库中时，不再询问
+	Read the font again (it may have changed)	重新读取该字体（它可能已更改）
+	Import the font as a duplicate	将该字体作为副本导入
+	Replace the font in the import folder with the new one	用新字体替换导入文件夹中的字体
+	Skip the font	跳过该字体
+	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen FontCraft asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.	“来自同一位置”是指你导入的文件正是字体库已在读取的那个文件，例如字体库文件夹或导入文件夹中的字体。“已在字体库中”是指字体库在另一个文件中有相同的字体：内容相同，或 PostScript 名称和版本相同。\nFontCraft 询问时，上面所选的方式会预先选好。“替换”只会覆盖导入文件夹中的文件；你在其他位置的字体文件绝不会被更改。
+	Imported {date}	已导入 {date}
+@plural	{n} font you are importing is already in the library from the same place.|{n} fonts you are importing are already in the library from the same place.	你要导入的 {n} 个字体已从同一位置在字体库中。
+	What to do with the fonts from the same place	对来自同一位置的字体如何处理
+	Group styles into families	将样式归入字体系列
+	Off lists each style on its own, named by family and style.	关闭后，每种样式单独列出，以字体系列和样式命名。
+	Font list	字体列表
+	Text alignment	文本对齐
+	Preview size	预览大小
+	Scrolling	滚动
+	Font list scroll speed	字体列表滚动速度
+	Slow	慢
+	The buttons over the font list change these too.	字体列表上方的按钮也会更改这些设置。
+	Families	字体系列
+	Missing letters	缺失的字母
+	Mark letters a font doesn't have	标出字体缺少的字母
+	When your sample text has letters a font lacks, they show as a crossed box and the font's row says how many are missing. Off draws them in another font, with no mark.	当你的示例文本含有字体所缺的字母时，它们会显示为带叉的方框，字体所在行会说明缺少多少个。关闭后，会改用其他字体绘制这些字母，不加标记。
+	System fonts	系统字体
+	Clean Font Caches	清理字体缓存
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Trash, and your fonts stay as they are.	各个应用会保存自己的字体列表。当某个字体在应用的字体菜单中缺失、重复出现或显示异常时，清理该应用的字体缓存通常会有帮助。缓存文件会移到废纸篓，你的字体保持原样。
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Recycle Bin, and your fonts stay as they are.	各个应用会保存自己的字体列表。当某个字体在应用的字体菜单中缺失、重复出现或显示异常时，清理该应用的字体缓存通常会有帮助。缓存文件会移到回收站，你的字体保持原样。
+	Looking for font caches…	正在查找字体缓存…
+	No app font caches were found on this computer.	在此电脑上未找到应用的字体缓存。
+	Adobe apps	Adobe 应用
+	The font lists of Photoshop, Illustrator, InDesign, Acrobat and other Adobe apps. Adobe Fonts stay as they are.	Photoshop、Illustrator、InDesign、Acrobat 及其他 Adobe 应用的字体列表。Adobe Fonts 保持原样。
+	The font cache of Word, Excel, PowerPoint and Outlook, with the cloud fonts Office downloaded. Office downloads them again when they are used.	Word、Excel、PowerPoint 和 Outlook 的字体缓存，以及 Office 下载的云端字体。使用这些字体时，Office 会重新下载。
+	QuarkXPress's font cache.	QuarkXPress 的字体缓存。
+	Affinity's font caches. The fonts Affinity added and your font substitutions stay as they are.	Affinity 的字体缓存。Affinity 添加的字体和你的字体替换设置保持原样。
+	Fontconfig cache	Fontconfig 缓存
+	The font cache most apps on this computer share for your user.	此电脑上大多数应用为你的用户共用的字体缓存。
+	Quit {apps} first: an app that is open writes its cache again.	请先退出 {apps}：已打开的应用会重新写入其缓存。
+	macOS font database	macOS 字体数据库
+	Windows Font Cache service	Windows 字体缓存服务
+	System fontconfig cache	系统 fontconfig 缓存
+	Needs administrator rights: not cleaned here.	需要管理员权限：此处不会清理。
+	Clean	清理
+	Tick the caches to clean.	请勾选要清理的缓存。
+	Moved the font caches of {apps} to the Trash.	已将 {apps} 的字体缓存移到废纸篓。
+	Moved the font caches of {apps} to the Recycle Bin.	已将 {apps} 的字体缓存移到回收站。
+	No font caches were moved.	未移动任何字体缓存。
+	Each app builds its font list again the next time it starts.	各个应用会在下次启动时重新生成其字体列表。
+@plural	Undo can put back {n} of them.|Undo can put back {n} of them.	可以放回其中的 {n} 个。
+@plural	Put back {n} file.|Put back {n} files.	已放回 {n} 个文件。
+	Undo Move to Trash	撤销移到废纸篓
+@plural	{n} file was not put back:|{n} files were not put back:	有 {n} 个文件未能放回：
+	it is no longer in the Trash	它已不在废纸篓中
+	it is no longer in the Recycle Bin	它已不在回收站中
+	Bottom bar	底部栏
+	Resize sample bar	调整示例栏大小
+	Print Specimen	打印字体样张
+	Print Glyphs	打印字形
+	Sheet	页面
+	This style	此样式
+	Every style	所有样式
+@plural	{n} page|{n} pages	{n} 页
+	{paper}, {pages}	{paper}，{pages}
+	Laying out the pages…	正在排版页面…
+	No printers were found. Save as PDF still works.	未找到打印机。仍可另存为 PDF。
+	Sent {pages} to {printer}.	已将 {pages} 发送到 {printer}。
+	Saved {pages} as {file}.	已将 {pages} 存储为 {file}。
+	Couldn't print: {error}	无法打印：{error}
+	Couldn't save the PDF: {error}	无法存储 PDF：{error}
+	The font of {style} couldn't be read.	无法读取 {style} 的字体。
+	Page {n} of {count}	第 {n} 页，共 {count} 页
+	Designer: {name}	设计师：{name}
+	Foundry: {name}	字体厂商：{name}
+	Print all glyphs at	打印所有字形，大小为
+	Save as PDF…	另存为 PDF…
+	All blocks	所有区块
+@plural	Displaying {shown} of {n} glyph|Displaying {shown} of {n} glyphs	显示 {shown}/{n} 个字形
+	Glyph name in the font: {name}	字体中的字形名称：{name}
+	{at} of {total} characters	第 {at} 个，共 {total} 个字符
+	{at} of {total} glyphs	第 {at} 个，共 {total} 个字形
+	Glyph overview	字形概览
+	{name} · glyphs	{name} · 字形
+	Activate All	全部激活
+	Deactivate All	全部停用
+	Handwriting	手写
+	Monospace	等宽
+	Font store	字体商店
+	The download setting couldn't be saved: {error}	无法存储下载设置：{error}
+	The Craft apps only setting couldn't be applied: {error}	无法应用“仅限 Craft 应用”设置：{error}
+	Your system's fonts folder couldn't be updated: {error}	无法更新你系统的字体文件夹：{error}
+	Download from {source}?	要从 {source} 下载吗？
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager 会从 {source} 下载 {family}（{size}），并在使用前检查每个文件。
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager 会从 {host}（{source} 的服务器，由你添加的来源）下载 {family}（{size}），并在使用前检查每个文件。
+	Downloads stay allowed until you turn them off.	在你关闭之前，下载会保持允许状态。
+	Search fonts by name	按名称搜索字体
+	Search installed fonts	搜索已安装的字体
+	Downloads	下载
+	Allow downloads	允许下载
+	From each font's source, only when you install or preview a font.	仅在你安装或预览字体时，从各字体的来源下载。
+	Keep fonts in Craft apps only	仅在 Craft 应用中保留字体
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	关闭后：安装时还会将字体复制到你系统的字体文件夹，供所有应用使用。已安装的字体保持各自的设置。
+	All categories	所有类别
+	Name in English or in the language	英文名称或该语言的名称
+	Find a language	查找语言
+	Any script	任意文字系统
+	All sources	所有来源
+	All fonts	所有字体
+	Not installed	未安装
+	Clear filters	清除筛选条件
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	每个 Craft 应用都使用字体商店中的字体。系统字体需通过你系统自带的字体工具添加和移除。
+	Sentence	句子
+	Alphabet	字母表
+	Downloads are off	下载已关闭
+	Nothing is installed until you allow downloads.	在你允许下载之前，不会安装任何内容。
+	Font previews are unavailable	字体预览不可用
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	无法连接预览服务器 {server}：{error}。请检查“设置 → 高级”中的地址。
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	未安装的字体在你预览时会显示示例。在你允许之前，不会下载任何内容。
+	No fonts match	没有匹配的字体
+	Try another name, or fewer filters.	请尝试其他名称，或减少筛选条件。
+	Clear search and filters	清除搜索和筛选条件
+	The font indexes can't be read: {error}	无法读取字体索引：{error}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} 个字体来源无法加载
+	{source}: {error}	{source}：{error}
+	Try again	重试
+	Looking for installed fonts…	正在查找已安装的字体…
+	No installed fonts match	没有匹配的已安装字体
+	Fonts you install from Browse go here, for every Craft app.	你从“浏览”安装的字体会放在这里，供所有 Craft 应用使用。
+	Try another name.	请尝试其他名称。
+	Installing	正在安装
+	Removing	正在移除
+	Downloading	正在下载
+	Updating system fonts	正在更新系统字体
+	{what} {percent} %	{what} {percent}%
+	Retry	重试
+	Couldn't install	无法安装
+	Couldn't remove	无法移除
+	Couldn't download	无法下载
+	Couldn't update system fonts	无法更新系统字体
+	Install	安装
+	Install {family}	安装 {family}
+	More install options	更多安装选项
+	Install for all apps	为所有应用安装
+	Install for Craft apps only	仅为 Craft 应用安装
+	Preview {family}	预览 {family}
+	Remove {family}	移除 {family}
+	Not curated	未经审核
+	This family comes from a source you added. Craft doesn't review it.	此字体系列来自你添加的来源。Craft 不会审核它。
+	Designed by {designer}	设计师：{designer}
+	Installed on this system	已安装在此系统中
+	Install all	全部安装
+	More install all options	更多“全部安装”选项
+	Only in Craft apps: {reason}	仅限 Craft 应用：{reason}
+	Available to all apps	所有应用可用
+	Kept in Craft apps only	仅保留在 Craft 应用中
+	Make available to all apps	设为所有应用可用
+	Keep in Craft apps only	仅保留在 Craft 应用中
+	Couldn't copy to your system's fonts folder: {error}	无法复制到你系统的字体文件夹：{error}
+	Not copied to your system's fonts folder: {file} already has the font name {name}	未复制到你系统的字体文件夹：{file} 已使用字体名称 {name}
+	Not copied to your system's fonts folder: {file} is in the way	未复制到你系统的字体文件夹：{file} 造成了阻碍
+	Remove all	全部移除
+	Upstream: {url}	上游：{url}
+	Show licence text	显示许可证文本
+	Show notice	显示声明
+	Licence text	许可证文本
+	Notice	声明
+	Loading…	正在加载…
+	Install {style}	安装 {style}
+	Remove {style}	移除 {style}
+	{size} download	下载大小 {size}
+	Preview downloads this font ({size}) for this session without installing it.	预览会为本次会话下载此字体（{size}），但不安装它。
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licences.	此字体系列来自你添加的来源（{url}）。Craft 不会审核其字体或许可证。
+	System fonts are removed with your system's own font tools.	系统字体需通过你系统自带的字体工具移除。
+	Remove it with your system's font tools	请使用你系统的字体工具移除
+	Licence	许可证
+	Download size	下载大小
+@plural	{n} style installed|{n} styles installed	已安装 {n} 种样式
+	No styles	没有样式
+	Languages · {n}	语言 · {n}
+	{list} and {n} more	{list}及另外 {n} 种
+	Library	字体库
+	Remove	移除
+	Duplicate	创建副本
+	Mono	等宽
+	Light	细体
+	Active	已激活
+	Scripts	文字系统
+	Kerning	字偶间距
+	Display	展示
+	Source	来源
+	Black	超粗
+	Normal	标准
+	Copies	副本
+	Block	区块
