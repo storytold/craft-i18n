@@ -201,6 +201,12 @@ general knowledge of each language's unit symbols. No native-speaker review is r
 locales have no rows and show the English symbols. The `{n} byte|{n} bytes` row moved from 20
 locales' `pdfcraft.tsv` to their `common.tsv` unchanged; its credit stays with PdfCraft's above.
 
+## PdfCraft email handoff (storytold/pdfcraft#9162)
+
+The 139 new PdfCraft rows across 35 locales were drafted with OpenAI Codex from the
+English source text. They have not been reviewed by native speakers. Each added row
+is listed in the corresponding `drafts/<locale>/pdfcraft.tsv`.
+
 ## PdfCraft: rows from open pull requests (moved after the cutover)
 
 After PdfCraft read its catalogs from here (storytold/pdfcraft#6055, `pdfcraft@9ce6d89`), the
