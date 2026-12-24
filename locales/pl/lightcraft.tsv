@@ -497,7 +497,6 @@
 	Forward	Dalej
 	Frame time	Czas klatki
 	Frame update	Aktualizacja klatki
-	Free	Wolne
 	Fresh & Bright	Świeżo i jasno
 	Friday	Piątek
 	Full	Pełny
@@ -1429,7 +1428,7 @@
 	this photo	To zdjęcie
 	true	prawda
 	unknown	nieznany
-	volumes (Linux, case-sensitive APFS) `img_1.JPG` next to `IMG_1.JPG` is a different photo and the renamed one gets	Zdjęcie
+	volumes (Linux, case-sensitive APFS) `img_1.JPG` next to `IMG_1.JPG` is a different photo and the renamed one gets	woluminach (Linux, APFS z rozróżnianiem wielkości liter) `img_1.JPG` obok `IMG_1.JPG` to inne zdjęcie, a zmienione otrzymuje nazwę
 	weeks	tygodnie
 	year, 2 digits	Rok, 2 cyfry
 	year, 4 digits	Rok, 4 cyfry
@@ -1781,7 +1780,7 @@
 	is up, and only when Settings ▸ Performance ▸ Use the GPU for rendering is on; if LightCraft ever dies while	działa, i tylko jeśli w Ustawienia → Wydajność włączono używanie GPU do renderowania; jeśli LightCraft kiedykolwiek zakończy się awaryjnie podczas
 	isn't added, a second tab shows a message instead of overwriting the first, `?reset` asks first, and the page says	nie zostaje dodana, druga karta pokazuje komunikat zamiast nadpisywać pierwszą, `?reset` najpierw pyta, a strona informuje
 	it away from the other (issue #92). Find Missing Photos also finds renamed files by their content, prefers a content match	z dala od drugiego pliku (zgłoszenie #92). Znajdź brakujące zdjęcia wyszukuje również pliki o zmienionych nazwach na podstawie zawartości, preferuje zgodność zawartości
-	its photos and XMP sidecars, and the photos point at it again. If something now occupies the old place, the undo	ego zdjęcia i pliki XMP, a zdjęcia ponownie na niego wskazują. Jeśli stare miejsce jest już zajęte, cofnięcie
+	its photos and XMP sidecars, and the photos point at it again. If something now occupies the old place, the undo	swoimi zdjęciami i plikami XMP, a zdjęcia ponownie na niego wskazują. Jeśli stare miejsce jest już zajęte, cofnięcie
 	layout is read from each file instead of assumed.	układ jest odczytywany z każdego pliku, zamiast przyjmować go z góry.
 	leaves no DNG and keeps the raw. Smart previews are written the same way; a damaged one (cut short by a crash or	nie pozostawia pliku DNG i zachowuje RAW. Podglądy inteligentne zapisuje się tak samo; uszkodzony podgląd (ucięty przez awarię lub
 	library) are written atomically and saved as soon as you open another library, not only at quit. Quitting while	biblioteki) są zapisywane atomowo i natychmiast po otwarciu innej biblioteki, nie tylko przy wychodzeniu. Zamykanie programu, gdy
@@ -1814,7 +1813,7 @@
 	the JPEG uses `IMG_0001.JPG.xmp`.	a JPEG korzysta z `IMG_0001.JPG.xmp`.
 	the Local folder tree and Auto Import read the disk on worker threads too. The import progress window has Cancel.	drzewo folderów Lokalnie i Automatyczny import również odczytują dysk w wątkach roboczych. Okno postępu importu ma przycisk Anuluj.
 	the Photo menu and the photo context menu) picks up the full-size preview and fills in the camera metadata they	menu Zdjęcie i menu kontekstowym zdjęcia) pobiera pełnowymiarowy podgląd i uzupełnia metadane aparatu, których
-	the camera; mapped-out sensor defects are filled in. `.rwl` and `.raw` files are imported too. Photos already	gdy aparat; uszkodzone piksele matrycy są wypełniane. Importowane są również pliki `.rwl` i `.raw`. Zdjęcia wcześniej
+	the camera; mapped-out sensor defects are filled in. `.rwl` and `.raw` files are imported too. Photos already	aparacie; uszkodzone piksele matrycy są wypełniane. Importowane są również pliki `.rwl` i `.raw`. Zdjęcia wcześniej
 	the same name and "Overwrite" (or Export with Previous repeating it), an exact output path from the control	tej samej nazwie i wybraniu „Nadpisz” (lub ponownym eksporcie z poprzednimi ustawieniami), dokładna ścieżka wyjściowa z kanału sterującego
 	their folder has not been browsed for 30 days — your files and sidecars stay, and browsing the folder shows them	ich folder nie był przeglądany przez 30 dni — pliki i XMP pozostają na dysku, a ponowne wejście do folderu je pokazuje
 	to the camera's own JPEG.	wyglądu JPEG prosto z aparatu.
@@ -3010,7 +3009,7 @@
 	Add “{}” to Favorites	Dodaj „{}” do ulubionych
 	Added {what} to {name}	Dodano {what} do {name}
 	Adding photos… {} of {}	Dodawanie zdjęć… {} z {}
-	All {n} selected photos move by the same amount.	Wszystkie {n} zaznaczone zdjęcia zostaną przesunięte o tę samą wartość.
+	All {n} selected photos move by the same amount.	Wszystkie zaznaczone zdjęcia ({n}) zostaną przesunięte o tę samą wartość.
 	Auto ({})	Automatycznie ({})
 	Auto Sync: edits apply to {n} photos	Automatyczna synchronizacja: zmiany obejmują zdjęcia ({n})
 	Automatic ({} MB)	Automatycznie ({} MB)
@@ -3021,7 +3020,7 @@
 	Click {}:1	Kliknij {}:1
 	Collapse {name}	Zwiń {name}
 	Couldn't open the editor: {e}	Nie można otworzyć edytora: {e}
-	Create {n} Virtual Copies	Utwórz {n} kopii wirtualnych
+	Create {n} Virtual Copies	Utwórz kopie wirtualne ({n})
 	Decoder: {reason}	Dekoder: {reason}
 	Delete "{label}"	Usuń „{label}”
 	Delete "{label}" (and the mask)	Usuń „{label}” (wraz z maską)
@@ -3088,9 +3087,9 @@
 	Virtual copy “{name}” of {of}	Kopia wirtualna „{name}” zdjęcia {of}
 	Working on {what} for {} photos…	Przetwarzanie: {what} (zdjęcia: {})…
 	none (CPU rendering): {why}	brak (renderowanie na CPU): {why}
-	the {n} selected photos	{n} zaznaczonych zdjęć
+	the {n} selected photos	zaznaczone zdjęcia ({n})
 	the {} photos in view	{} zdjęć w bieżącym widoku
-	these {count} photos	te {count} zdjęcia
+	these {count} photos	te zdjęcia ({count})
 	{f} folders (and their subfolders)	{f} folderów (wraz z podfolderami)
 	{label} Grading	Gradacja: {label}
 	{label} {d:+} on every selected photo	{label}: {d:+} na każdym zaznaczonym zdjęciu
@@ -3153,14 +3152,14 @@
 	A keyword name can't end with an asterisk: “{name}”	Nazwa słowa kluczowego nie może kończyć się gwiazdką: „{name}”
 	Remove “{name}”	Usuń „{name}”
 	There is a keyword set “{name}” already	Istnieje już zestaw słów kluczowych „{name}”
-	; {n} gained synonyms	; {n} otrzymało synonimy
+	; {n} gained synonyms	; synonimy otrzymało: {n}
 	 — Capture One won't import a list with ; , < or > in a keyword: {names}	 — Capture One nie zaimportuje listy zawierającej ; , < lub > w słowie kluczowym: {names}
 	 — left out, as a keyword list can't hold them: {names}	 — pominięto, ponieważ lista słów kluczowych ich nie obsługuje: {names}
 	{done} of {total}	{done} z {total}
 	{done} of {total} MB	{done} z {total} MB
 	+{n} more	+{n} więcej
 	1 task is still running: {names}. Quitting stops it.	Wciąż trwa 1 zadanie: {names}. Zamknięcie programu je zatrzyma.
-	{n} tasks are still running: {names}. Quitting stops them.	Wciąż trwają {n} zadania: {names}. Zamknięcie programu je zatrzyma.
+	{n} tasks are still running: {names}. Quitting stops them.	Wciąż trwają zadania ({n}): {names}. Zamknięcie programu je zatrzyma.
 	{what} merge cancelled	Scalanie anulowane: {what}
 	Import warnings ({n}):\n{warnings}	Ostrzeżenia importu ({n}):\n{warnings}
 	Lightroom geometry for {path} was not preserved; Guided Upright saved transform is unsupported.	Geometria z Lightrooma dla {path} nie została zachowana; zapisane przekształcenie Guided Upright nie jest obsługiwane.
