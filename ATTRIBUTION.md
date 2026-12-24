@@ -298,6 +298,16 @@ The 85 translated values are in the locale catalogs, for example
 [`locales/de/lightcraft.tsv`](locales/de/lightcraft.tsv). The [draft lists](docs/catalog-format.md#draft-lists)
 identify those rows by context and English source for review in Weblate.
 
+## LightCraft: ignore and restore faces
+
+The 17 LightCraft catalogs (cs, de, es, fi, fr, id, it, ja, ka, pl, pt-br, ru, sv, uk,
+vi, zh-hans and zh-hant) carry 350 rows from [LightCraft #3757](https://github.com/storytold/lightcraft/pull/3757)
+at [9898386e6](https://github.com/storytold/lightcraft/tree/9898386e6c1c48df270475571e760267a74db87d/crates/ui-egui/locales)
+under MIT OR Apache-2.0. Contributor: @lostwald. AI-assisted, written from the English
+meaning; no native-speaker review recorded. The draft lists cover 348 rows. The two
+Chinese “Page” overrides are not eligible for draft lists. Another 22 translations
+already resolve through `common.tsv`.
+
 ## FilmCraft Script window
 
 The Spanish, Japanese, Brazilian Portuguese and Simplified Chinese Script window
