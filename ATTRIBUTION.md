@@ -760,3 +760,17 @@ reviewed these rows during the port. All 650 rows are listed as Drafts in
 (storytold/craft-i18n#730), drafted with AI assistance from the English labels
 in `craft-libs@823197fc` and the existing French terminology. Native-speaker
 review is not recorded.
+
+## GridCraft: Insert > Charts `Hierarchy` label (gridcraft#1798)
+
+The `Hierarchy` row was moved from GridCraft's in-repo interface catalogs
+(`crates/ui-egui/src/i18n/*.rs`) into `locales/<code>/gridcraft.tsv` for `cs`,
+`de`, `el`, `es`, `fr`, `it`, `ja`, `ko`, `nl`, `pl`, `pt-br`, `ro`, `ru`,
+`sr-latn`, `tr`, `uk`, `vi` and `zh-hans`. In `cs`, `el`, `it`, `ja`, `nl`,
+`pl`, `pt-br`, `ro` and `uk` the row corresponds to the former `Hierarchy & more`
+label; in the other nine it was added in the same pull request. The wording is
+carried over unchanged from GridCraft (commits `05130401` and `ecfd4847`),
+where the translations are AI-assisted and no native-speaker review is
+recorded. No other product's localisation was consulted. GridCraft has not cut
+over to craft-i18n yet, so it keeps its own catalogs and shows English for this
+label until it does, as AGENTS.md section 16 expects.
