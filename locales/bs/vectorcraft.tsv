@@ -244,6 +244,7 @@ swatch	[Registration]	[Registracija]
 @msg	a preset named `{_1}` exists	predložak s nazivom `{_1}` postoji
 	A saved copy of the selected preset	Sačuvana kopija odabranog predloška
 @msg	a slice size must be a positive number of points	veličina isječka mora biti pozitivan broj tačaka
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Izvor koji dodate niko ne pregledava: dodajte samo indekse kojima vjerujete. Svaki font se ipak prije upotrebe provjerava prema svom indeksu.
 @msg	a spine keeps at least two points	kičma zadržava barem dvije tačke
 @msg	a stream runs past the end	tok ide preko kraja
 @msg	a stream's length is wrong	dužina toka je pogrešna
@@ -267,6 +268,7 @@ swatch	[Registration]	[Registracija]
 	Activate Document	Aktiviraj dokument
 	Active Perspective Plane	Aktivna ravan perspektive
 @msg	add a format to export	dodajte format za izvoz
+	Add a source	Dodaj izvor
 	Add Anchor (Pen)	Dodaj sidro (pero)
 	Add Anchor Point	Dodaj sidrenu tačku
 	Add Anchor Point Tool	Alat za dodavanje sidrene tačke
@@ -301,6 +303,7 @@ swatch	[Registration]	[Registracija]
 	Add to Stack	Dodaj u stog
 	Add to the Current Shortcuts	Dodaj u trenutne prečice
 	Add Used Colors	Dodaj korištene boje
+	Added. It downloads once downloads are allowed.	Dodano. Izvor će se preuzeti kada preuzimanja budu dozvoljena.
 	Additional Fonts Folder	Dodatni folder fontova
 	Additional Plug-ins Folder	Dodatni folder dodataka
 	Adjust Adjoining Width Points	Podesi susjedne tačke širine
@@ -327,6 +330,7 @@ swatch	[Registration]	[Registracija]
 	Alignment Guides	Vodilice za poravnanje
 	All Affected Objects	Svi zahvaćeni objekti
 	All Artwork Above	Sav crtež iznad
+	All categories	Sve kategorije
 	All colours are within the CMYK gamut	Sve boje su unutar CMYK gamuta
 	All in One Folder	Sve u jednom folderu
 	All on Active Artboard	Sve na aktivnoj radnoj ploči
@@ -335,11 +339,15 @@ file-filter	All placeable files	Sve datoteke koje se mogu postaviti
 	All printer's marks	Sve štamparske oznake
 	All Rasterized Regions	Sva rasterizirana područja
 file-filter	All readable files	Sve datoteke koje se mogu pročitati
-	All Scripts	Sve skripte
+	All Scripts	Sva pisma
 	All shortcuts reset to defaults.	Sve prečice su vraćene na zadane.
+	All sources	Svi izvori
 	All Text Objects	Svi tekstualni objekti
 	All the art	Sav crtež
 	All Tools	Svi alati
+	Allow downloads to update	Dozvolite preuzimanja za ažuriranje
+	Allow font downloads	Dozvoli preuzimanje fontova
+	Alphabet	Abeceda
 @msg	already editing a pattern	već se uređuje uzorak
 	Alt key toggles to Smooth Tool	Tipka Alt prebacuje na alat za zaglađivanje
 	Alt+Click	Alt+klik
@@ -377,6 +385,8 @@ swatch	Amber	Jantar
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art ili type
 	Any except extracting pages	Sve osim izdvajanja stranica
 	Any Kind	Bilo koja vrsta
+	Any language	Bilo koji jezik
+	Any script	Bilo koje pismo
 	Appearance Attribute	Atribut izgleda
 	Appearance Item	Stavka izgleda
 	Appearance of Black	Izgled crne
@@ -476,6 +486,7 @@ swatch	Aqua	Akva
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	putanja automatizacije odbijena: prelazak na nadređeni ispod foldera koji ne postoji: {path}
 @msg	automation path rejected: path is empty	putanja automatizacije odbijena: putanja je prazna
 @msg	automation path rejected: reserved device names are not allowed: {path}	putanja automatizacije odbijena: rezervisani nazivi uređaja nisu dozvoljeni: {path}
+	Available to all apps	Dostupno svim aplikacijama
 	Average…	Prosjek…
 	Away from the Line	Dalje od linije
 	Axis	Osa
@@ -622,6 +633,7 @@ swatch	Brown	Smeđa
 @msg	can't parse shortcut `{c}`	nije moguće raščlaniti prečicu `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	nije moguće raščlaniti prečicu `{s}` za `{k}`
 	Can't print these settings: see the Summary	Nije moguće štampati s ovim postavkama: pogledajte Sažetak
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Server za preglede {server} nije dostupan: {error}. Provjerite adresu u Postavke → Napredno.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	nije moguće sačuvati verziju {0}: VectorCraft zapisuje verzije od {MIN_VERSION} do {VERSION}
 	Can't save “{name}”.	Nije moguće sačuvati „{name}”.
 @msg	can't write .{ext} images	nije moguće zapisati .{ext} slike
@@ -649,6 +661,7 @@ swatch	Brown	Smeđa
 	Change to Global Rulers	Prebaci na globalna ravnala
 	Change to Left-to-Right Layout	Prebaci na raspored s lijeva nadesno
 	Change to Right-to-Left Layout	Prebaci na raspored s desna nalijevo
+	Changed since added	Promijenjeno od dodavanja
 	Changed since the last Refresh.	Promijenjeno od posljednjeg osvježavanja.
 	Changes allowed:	Dozvoljene promjene:
 	Changes made since it was last saved will be lost.	Promjene napravljene od posljednjeg čuvanja bit će izgubljene.
@@ -703,7 +716,9 @@ swatch	Chocolate	Čokoladna
 	Clear Amount	Očisti količinu
 	Clear Appearance	Očisti izgled
 	Clear Events	Očisti događaje
+	Clear Filters	Očisti filtere
 	Clear Overrides	Očisti zamjene
+	Clear Search	Očisti pretragu
 	Click	Kliknite
 	Click an anchor point	Kliknite sidrenu tačku
 	Click or drag	Kliknite ili prevucite
@@ -912,15 +927,22 @@ swatch	Copper	Bakarna
 @msg	could not decode image: {0}	nije moguće dekodirati sliku: {0}
 	Couldn't copy to the system clipboard: {e}	Nije moguće kopirati u sistemski međuspremnik: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Nije moguće kopirati u sistemski međuspremnik: {e}
+	Couldn't copy to your system's fonts folder: {error}	Nije moguće kopirati u sistemski folder fontova: {error}
+	Couldn't download	Preuzimanje nije uspjelo
+	Couldn't install	Instaliranje nije uspjelo
 	Couldn't paste from the clipboard: {e}	Nije moguće zalijepiti iz međuspremnika: {e}
 @msg	Couldn't paste from the clipboard: {e}	Nije moguće zalijepiti iz međuspremnika: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Nije moguće postaviti {name}: dokument na koji je ispušten je zatvoren
 @msg	Couldn't place {name}: {e}	Nije moguće postaviti {name}: {e}
 @msg	Couldn't read {name}: {e}	Nije moguće pročitati {name}: {e}
+	Couldn't remove	Uklanjanje nije uspjelo
 	Couldn't save recovery data: {e}	Nije moguće sačuvati podatke za oporavak: {e}
 @msg	Couldn't save recovery data: {e}	Nije moguće sačuvati podatke za oporavak: {e}
+	Couldn't update system fonts	Ažuriranje sistemskih fontova nije uspjelo
 	Couldn't {} {name}: {e}	Nije moguće {} {name}: {e}
 	Cove	Udubina
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager preuzima porodicu {family} ({size}) sa {host}, servera izvora {source} koji ste vi dodali, i provjerava svaku datoteku prije upotrebe.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager preuzima porodicu {family} ({size}) iz izvora {source} i provjerava svaku datoteku prije upotrebe.
 	Craquelure	Krakelura
 	Craquelure…	Krakelura…
 	Create Compound Path From Ellipses	Kreiraj složenu putanju od elipsi
@@ -1074,6 +1096,7 @@ swatch	Cyan Green	Cijan-zelena
 	Delete “{name}”?	Izbrisati „{name}”?
 	Depth:	Dubina:
 	Descender	Donji produžetak
+	Designed by {designer}	Dizajn: {designer}
 	Design…	Dizajn…
 	Desired	Željeno
 	Destination Folder:	Odredišni folder:
@@ -1169,11 +1192,16 @@ swatch	Cyan Green	Cijan-zelena
 	Double-click to rename	Dvostruki klik za preimenovanje
 	Double-click to target the contents	Dvostruki klik za ciljanje sadržaja
 	Down (right reading)	Dolje (čitljivo zdesna)
+	Download from {source}?	Preuzeti iz izvora {source}?
 	Download:	Preuzimanje:
 @msg	Downloaded {_1} file(s)	Preuzeto datoteka: {_1}
 	Downloaded {what}	Preuzeto: {what}
 @msg	Downloaded {what}	Preuzeto: {what}
 	Downloaded {} file(s)	Preuzeto datoteka: {}
+	Downloading	Preuzimanje
+	Downloading the sources…	Preuzimanje izvora…
+	Downloads are off	Preuzimanja su isključena
+	Downloads stay allowed until you turn them off.	Preuzimanja ostaju dozvoljena dok ih ne isključite.
 	Drag	Prevucite
 	Drag a handle	Prevucite ručku
 	Drag an item here, or right-click one, to put it in this group.	Prevucite stavku ovdje ili desno kliknite na nju da je stavite u ovu grupu.
@@ -1346,6 +1374,7 @@ swatch	Espresso	Espresso
 	Even	Ravnomjerno
 	Event:	Događaj:
 	Every (minutes)	Svakih (minuta)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Svaka aplikacija Craft koristi fontove iz skladišta fontova. Sistemski fontovi se dodaju i uklanjaju alatima za fontove vašeg sistema.
 @msg	every numbered name for it is taken in the Fonts folder	svi numerisani nazivi za njega su zauzeti u folderu Fontovi
 @msg	every numbered name for {name} is taken in the document's folder	svi numerisani nazivi za {name} su zauzeti u folderu dokumenta
 	Every option is at its default.	Sve opcije su na zadanim vrijednostima.
@@ -1436,6 +1465,7 @@ swatch	Espresso	Espresso
 	Eyedropper Picks Up:	Kapaljka uzima:
 	Eyedropper: click the art to sample the key color	Kapaljka: kliknite crtež da uzmete uzorak ključne boje
 	Eyedropper: click the art to sample the stop's colour	Kapaljka: kliknite crtež da uzmete uzorak boje tačke
+	Families	Porodice fontova
 	Farsi	Farsi
 	Feather…	Omekšaj ivice…
 	Feet	Stope
@@ -1541,11 +1571,19 @@ file-filter	Flattener presets	Predlošci spljoštavanja
 	Font Family:	Porodica fonta:
 	Font List	Lista fontova
 	Font Preview Size	Veličina pregleda fonta
+	Font previews are unavailable	Pregledi fontova nisu dostupni
+	Font sources	Izvori fontova
+	Font store	Skladište fontova
 	Font Style:	Stil fonta:
+@id	fontPicker.classScript	Pisani
 	Fonts in Document	Fontovi u dokumentu
 	Fonts in Document: {count}	Fontovi u dokumentu: {count}
 	fonts not copied: {fonts}	fontovi nisu kopirani: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Fontovi koji nisu instalirani prikazuju uzorak tek kada otvorite njihov pregled. Ništa se ne preuzima dok to ne dozvolite.
 	Fonts whose licence doesn't allow embedding are not copied.	Fontovi čija licenca ne dozvoljava ugrađivanje ne kopiraju se.
+	Fonts you install from Browse go here, for every Craft app.	Ovdje se nalaze fontovi koje instalirate s kartice Pregledaj, za svaku aplikaciju Craft.
+@id	fontsBrowse.tabInstalled	Instalirani
+@id	fontsPanel.display	Za naslove
 	For Fractions:	Za razlomke:
 	Force	Prisili
 	Forced Line Break	Prisilni prelom reda
@@ -1566,6 +1604,7 @@ file-filter	Flattener presets	Predlošci spljoštavanja
 	Frequencies and angles are the output device's to apply.	Frekvencije i uglove primjenjuje izlazni uređaj.
 	Fresco	Freska
 	Fresco…	Freska…
+	From each font's source, only when you install or preview a font.	Iz izvora svakog fonta, i to samo kada font instalirate ili otvorite njegov pregled.
 	from the format's public description	iz javnog opisa formata
 	from your earlier imports	iz vaših ranijih uvoza
 	Front	Prednja strana
@@ -1680,6 +1719,7 @@ swatch	Green	Zelena
 	Hand-Drawn	Ručno crtano
 @msg	handle must be in or out	handle mora biti in ili out
 	Handles	Ručke
+	Handwriting	Rukopisni
 	Harmony Rules	Pravila harmonije
 	Harmony Rules:	Pravila harmonije:
 	Harmony Sets	Skupovi harmonije
@@ -1825,6 +1865,7 @@ effect	Horizontal	Vodoravno
 	Includes	Uključuje
 	Includes itself	Uključuje sam sebe
 	Increase Font Size by Five Steps	Povećaj veličinu fonta za pet koraka
+	Index address	Adresa indeksa
 @msg	index must be a number or first, previous, next or last	index mora biti broj ili first, previous, next ili last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index mora biti broj ili first, previous, next ili last, a ne `{other}`
 @msg	index must be ≥ 0	index mora biti ≥ 0
@@ -1844,8 +1885,17 @@ swatch	Indigo	Indigo
 	Insert Whitespace Character	Umetni znak razmaka
 	Inserting, deleting and rotating pages	Umetanje, brisanje i rotiranje stranica
 	Inspect Object	Pregledaj objekat
+	Install	Instaliraj
+	Install for All Apps	Instaliraj za sve aplikacije
+	Install for Craft Apps Only	Instaliraj samo za aplikacije Craft
+	Install {family}	Instaliraj {family}
+	Install {style}	Instaliraj {style}
+	Installed	Instalirano
+	Installed from {source}	Instalirano iz izvora {source}
+	Installed on this system	Instalirano na ovom sistemu
 @msg	Installed plug-in {_1}	Instaliran dodatak {_1}
 	Installed plug-in {}	Instaliran dodatak {}
+	Installing	Instaliranje
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	instaliranje s putanje nije dostupno na webu; proslijedite modul kao `dataBase64`
 	Intensity:	Intenzitet:
 	Intent:	Namjera:
@@ -1927,8 +1977,10 @@ mark-style	Japanese	Japanski
 	Justify with last line aligned right	Obostrano s posljednjim redom desno
 	Keep a link to an image file instead of only embedding it	Zadrži vezu na slikovnu datoteku umjesto samo ugrađivanja
 	Keep both sides the same width	Zadrži obje strane iste širine
+	Keep fonts in Craft apps only	Zadrži fontove samo u aplikacijama Craft
 	Keep Formatting	Zadrži oblikovanje
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Čuvajte grafike, boje i stilove teksta ovdje da ih koristite u bilo kojem dokumentu. Biblioteke se čuvaju na ovom računaru — račun nije potreban.
+	Keep in Craft apps only	Zadrži samo u aplikacijama Craft
 	Keep Original	Zadrži original
 	Keep Plain Text	Zadrži običan tekst
 	Keep selected	Zadrži odabrano
@@ -1936,6 +1988,7 @@ mark-style	Japanese	Japanski
 	Keep this row's colors (exclude)	Zadrži boje ovog reda (isključi)
 	Keep visible surfaces only when expanding	Pri proširivanju zadrži samo vidljive površine
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Dokument ostaje uređiv: VectorCraft ponovo otvara PDF bez gubitaka. Za datoteke koje ćete ponovo uređivati.
+	Kept in Craft apps only	Zadržano samo u aplikacijama Craft
 	Kerning (0 = Auto)	Podrezivanje (0 = automatski)
 	Key Color:	Ključna boja:
 	Keyboard Increment	Korak tastature
@@ -1954,6 +2007,7 @@ mark-style	Japanese	Japanski
 @msg	lang must be one of {_1}	lang mora biti jedno od {_1}
 	Language Level 2	Jezički nivo 2
 	Language Level 3	Jezički nivo 3
+	Languages · {n}	Jezici · {n}
 	Large Gaps	Velike praznine
 	Large List View	Prikaz velike liste
 	Large Tabs	Velike kartice
@@ -2001,6 +2055,7 @@ mark-style	Japanese	Japanski
 @msg	library panel `{given}` isn't open	panel biblioteke `{given}` nije otvoren
 	Library Panel Options	Opcije panela biblioteke
 	Library:	Biblioteka:
+	License	Licenca
 	Ligatures are off while the text is tracked.	Ligature su isključene dok tekst ima razmak slova.
 3d	Light	Svjetlo
 lighting	Light	Svjetlo
@@ -2078,7 +2133,9 @@ swatch	Lime	Limeta
 	Load Texture…	Učitaj teksturu…
 	Load Variable Library…	Učitaj biblioteku varijabli…
 	Loaded Texture	Učitana tekstura
+	Loading fonts…	Učitavanje fontova…
 @msg	Loading VectorCraft…	Učitavanje VectorCrafta…
+	Loading…	Učitavanje…
 	Loads native code	Učitava izvorni kod
 	Local Libraries	Lokalne biblioteke
 	Locate Library…	Pronađi biblioteku…
@@ -2092,6 +2149,7 @@ swatch	Lime	Limeta
 	Logo 1000×1000	Logotip 1000×1000
 	Long	Dugo
 	Longest:	Najduže:
+	Looking for installed fonts…	Traženje instaliranih fontova…
 	Lossless (lossy WebP isn't available yet)	Bez gubitaka (WebP s gubicima još nije dostupan)
 	Lossy:	S gubicima:
 	Low Fidelity Photo	Fotografija niske vjernosti
@@ -2108,6 +2166,7 @@ swatch	Magenta	Magenta
 	Make a theme on Create and save it.	Napravite temu na Kreiraj i sačuvajte je.
 	Make all bleed settings the same	Izjednači sve postavke napusta
 	Make and Expand	Napravi i proširi
+	Make available to all apps	Učini dostupnim svim aplikacijama
 	Make Blend	Napravi stapanje
 	Make Clipping Mask	Napravi masku isijecanja
 	Make Compound Path	Napravi složenu putanju
@@ -2211,6 +2270,7 @@ swatch	Magenta	Magenta
 	Mojikumi Set	Mojikumi skup
 	Monochromatic	Monohromatske
 	Monochrome images	Jednobojne slike
+	Monospace	Jednake širine
 	Monospaced	Neproporcionalni
 	More Align options	Više opcija poravnanja
 	More Options	Više opcija
@@ -2380,6 +2440,7 @@ swatch	Magenta	Magenta
 	No filter plug-ins installed	Nisu instalirani dodaci filtera
 	No fonts are available.	Nema dostupnih fontova.
 @msg	No fonts are missing in this document	U ovom dokumentu ne nedostaje nijedan font
+	No fonts match	Nema odgovarajućih fontova
 @msg	no format to export to	nema formata za izvoz
 @msg	no free recovery area	nema slobodnog područja za oporavak
 @msg	no gradient stop or freeform point is selected	nije odabrana tačka gradijenta ni tačka slobodnog oblika
@@ -2390,6 +2451,7 @@ swatch	Magenta	Magenta
 	No Group	Bez grupe
 @msg	no history to clear	nema historije za brisanje
 	No images	Nema slika
+	No installed fonts match	Nema odgovarajućih instaliranih fontova
 @msg	no interaction in progress	nema interakcije u toku
 	No items in this library match “{query}”.	Nijedna stavka u ovoj biblioteci ne odgovara „{query}”.
 @msg	no key object	nema ključnog objekta
@@ -2433,6 +2495,7 @@ swatch	Magenta	Magenta
 @msg	no selection bounds	nema granica odabira
 @msg	no slice selected	nije odabran isječak
 	No Slices	Bez isječaka
+	No styles	Nema stilova
 @msg	no such action	nema takve akcije
 @msg	no such anchor	nema takvog sidra
 @msg	no such artboard	nema takve radne ploče
@@ -2484,11 +2547,15 @@ swatch	Magenta	Magenta
 @msg	not a VectorCraft file: {0}	nije VectorCraft datoteka: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	nije VectorCraft skup prečica (nedostaje `overrides`)
 @msg	not an EMF or WMF file	nije EMF ni WMF datoteka
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Nije kopirano u sistemski folder fontova: datoteka {file} već sadrži font s nazivom {name}
+	Not copied to your system's fonts folder: {file} is in the way	Nije kopirano u sistemski folder fontova: smeta datoteka {file}
+	Not curated	Nije pregledano
 	Not followed: outside the script's folder	Nije praćeno: izvan foldera skripte
 	Not found	Nije pronađeno
 @msg	not found	nije pronađeno
 @msg	not in pattern editing mode	nije u načinu uređivanja uzorka
 	not known yet	još nije poznato
+	Not Now	Ne sada
 	Not read	Nije pročitano
 	Not read: a limit was reached	Nije pročitano: dostignuto je ograničenje
 	Not valid UTF-8: unreadable bytes were replaced	Nije važeći UTF-8: nečitljivi bajtovi su zamijenjeni
@@ -2497,6 +2564,7 @@ swatch	Magenta	Magenta
 	Note:	Napomena:
 @msg	nothing encoded	ništa nije kodirano
 @msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for	ništa iz skupa podataka {name} nije primijenjeno: nijedan objekat nije vezan za varijablu za koju ima vrijednost
+	Nothing is installed until you allow downloads.	Ništa se ne instalira dok ne dozvolite preuzimanja.
 	Nothing is selected. Select the art to export, then open this tab again.	Ništa nije odabrano. Odaberite crtež za izvoz, zatim ponovo otvorite ovu karticu.
 	Nothing matches the Show filter.	Ništa ne odgovara filteru Prikaži.
 @msg	nothing selected	ništa nije odabrano
@@ -2511,6 +2579,7 @@ swatch	Magenta	Magenta
 @msg	nothing to undo	nema ničeg za poništavanje
 @msg	nothing to warp	nema ničeg za iskrivljenje
 @msg	nothing to wrap	nema ničeg za omotavanje
+	Notice	Pravna napomena
 	Nudge	Pomak
 	Nudge in Perspective	Pomak u perspektivi
 	Number (####)	Broj (####)
@@ -2553,6 +2622,7 @@ swatch	Ocean	Okean
 	Off-Axis Right	Van ose desno
 	Off-Axis Top	Van ose vrh
 	Off: an editable copy of its art, embedded in this document.	Isključeno: kopija njegovog crteža koja se može uređivati, ugrađena u ovaj dokument.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Isključeno: dugme Instaliraj kopira fontove i u sistemski folder fontova, za sve aplikacije. Već instalirani fontovi zadržavaju svoju postavku.
 	Offset Path	Odmak putanje
 @msg	Offset Path: select paths	Odmak putanje: odaberite putanje
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	Odmak putanje: odmak ne ostavlja ništa od odabranih putanja (umetak veći od oblika)
@@ -2578,6 +2648,7 @@ swatch	Ocean	Okean
 	One Point Perspective Preset 5	Predložak perspektive s jednom tačkom 5
 @msg	only a dock group above or below others collapses, not one beside another	skuplja se samo grupa sidrišta iznad ili ispod drugih, a ne ona pored druge
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	u pregledniku se otvaraju samo http, https i mailto URL-ovi, a ne „{url}”
+	Only in Craft apps: {reason}	Samo u aplikacijama Craft: {reason}
 @msg	onto must name a floating panel	onto mora navesti plutajući panel
 @msg	onto must name a panel floating in another group	onto mora navesti panel koji pluta u drugoj grupi
 	Opacity & Mask Define Knockout Shape	Neprozirnost i maska određuju oblik izbijanja
@@ -2912,6 +2983,7 @@ effect	Points	Tačke
 	Press Quality	Štamparski kvalitet
 	Preview (1 inch on the page)	Pregled (1 inč na stranici)
 	Preview All Layers	Pregledaj sve slojeve
+	Preview downloads this font ({size}) for this session without installing it.	Pregled preuzima ovaj font ({size}) za ovu sesiju, bez instaliranja.
 	Preview in Browser	Pregledaj u pregledniku
 	Preview in Browser needs the desktop app (the web downloads files instead)	Pregledaj u pregledniku zahtijeva desktop aplikaciju (web umjesto toga preuzima datoteke)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Pregledaj u pregledniku zahtijeva desktop aplikaciju (web umjesto toga preuzima datoteke)
@@ -3106,6 +3178,7 @@ effect	Regular	Obično
 @msg	Reload the page to go on (changes not saved yet may be lost).	Ponovo učitajte stranicu da nastavite (još nesačuvane promjene mogu biti izgubljene).
 	Remember Import Matches	Zapamti uparivanja uvoza
 	Remember My Choices	Zapamti moje izbore
+	Remove All	Ukloni sve
 	Remove Anchor Points	Ukloni sidrene tačke
 	Remove Asset	Ukloni resurs
 	Remove blank lines between paragraphs	Ukloni prazne redove između pasusa
@@ -3113,6 +3186,7 @@ effect	Regular	Obično
 	Remove Color Profile…	Ukloni profil boja…
 	Remove Effect	Ukloni efekat
 	Remove Guide	Ukloni vodilicu
+	Remove it with your system's font tools	Uklonite ga alatima za fontove vašeg sistema
 	Remove Item	Ukloni stavku
 	Remove JavaScript File	Ukloni JavaScript datoteku
 	Remove Plug-in	Ukloni dodatak
@@ -3120,7 +3194,11 @@ effect	Regular	Obično
 	Remove Selected Entry	Ukloni odabrani unos
 	Remove the shortcut	Ukloni prečicu
 	Remove Threading	Ukloni povezivanje teksta
+	Remove {source}	Ukloni {source}
+	Remove {style}	Ukloni {style}
 	Remove “{keyword}”	Ukloni „{keyword}”
+	Remove…	Ukloni…
+	Removing	Uklanjanje
 	Rename Asset	Preimenuj resurs
 	Rename Character Style	Preimenuj stil znakova
 	Rename Data Set	Preimenuj skup podataka
@@ -3216,6 +3294,7 @@ diagnostics	render	iscrtavanje
 @msg	result would exceed the canvas (coordinates out of range)	rezultat bi premašio platno (koordinate izvan raspona)
 	Reticulation	Retikulacija
 	Reticulation…	Retikulacija…
+	Retry	Pokušaj ponovo
 	Reverse Front to Back	Obrni od naprijed prema nazad
 	Reverse Gradient	Obrni gradijent
 	Reverse Order	Obrni redoslijed
@@ -3286,9 +3365,12 @@ swatch	Rust	Hrđa
 	Same file	Ista datoteka
 	Same item as a later row	Ista stavka kao kasniji red
 	Same size	Ista veličina
+	Sample	Uzorak
 	Sample Color	Uzmi uzorak boje
 	Sample Color from Screen	Uzmi uzorak boje s ekrana
+	Sample Text	Uzorak teksta
 swatch	Sand	Pijesak
+	Sans serif	Bez serifa
 	Sans Serif / Gothic	Bez serifa / gotika
 	Saturate	Zasiti
 	Saturate…	Zasiti…
@@ -3433,13 +3515,16 @@ swatch	Sand	Pijesak
 	Screen Mode Controls	Kontrole načina prikaza ekrana
 	Screens	Ekrani
 	Scribble…	Škrabanje…
+	Script	Pismo
 	Script / Brush	Rukopisno / četkica
 	Scrub Numeric Fields by Dragging	Mijenjaj numerička polja prevlačenjem
 	Search All	Pretraži sve
 	Search commands and tools	Pretraži naredbe i alate
 	Search commands and tools…	Pretraži naredbe i alate…
 	Search Commands…	Pretraži naredbe…
+	Search fonts	Pretraži fontove
 	Search Fonts Folder	Pretraži folder fontova
+	Search installed fonts	Pretraži instalirane fontove
 @msg	searching a folder isn't available on the web	pretraživanje foldera nije dostupno na webu
 	Searching…	Pretraga…
 @msg	Second measured segment no longer exists	Drugi izmjereni segment više ne postoji
@@ -3525,6 +3610,7 @@ swatch	Sand	Pijesak
 	Selected Swatches	Odabrani uzorci boja
 	Selected Swatches Only	Samo odabrani uzorci boja
 	Selected Swatches Only (0)	Samo odabrani uzorci boja (0)
+	Selected text	Odabrani tekst
 	Selection & Anchor Display	Prikaz odabira i sidara
 @msg	selection has no bounds	odabir nema granice
 	Selection Only	Samo odabir
@@ -3532,6 +3618,7 @@ swatch	Sand	Pijesak
 	Send to Current Layer	Pošalji u trenutni sloj
 	Sends messages to other apps	Šalje poruke drugim aplikacijama
 @msg	Sent to {_1}	Poslano na {_1}
+	Sentence	Rečenica
 	Sentence case	Veliko početno slovo rečenice
 	Separate colors into rows	Razdvoji boje u redove
 	Separate several keywords with commas.	Odvojite više ključnih riječi zarezima.
@@ -3539,6 +3626,7 @@ swatch	Sand	Pijesak
 	Separations list the document's inks here: one page per ink that prints.	Separacije ovdje navode tinte dokumenta: jedna stranica po tinti koja se štampa.
 	Separations Preview	Pregled separacija
 	Serialize Document	Serijaliziraj dokument
+	Serif	Serifni
 	Serif / Mincho	Serif / Mincho
 	Server-side (.map)	Na strani servera (.map)
 	Set 1	Skup 1
@@ -3607,6 +3695,7 @@ swatch	Sand	Pijesak
 	Show Color Groups	Prikaži grupe boja
 	Show Color Swatches	Prikaži uzorke boja
 	Show Corner Widget	Prikaži widget ugla
+	Show Details	Prikaži detalje
 	Show East Asian Options	Prikaži istočnoazijske opcije
 	Show Edges	Prikaži ivice
 	Show Embedded	Prikaži ugrađeno
@@ -3888,6 +3977,7 @@ file-filter	Swatch libraries	Biblioteke uzoraka boja
 	Symbolism Tool	Alat simbolizam
 	Symbolism Tools Options	Opcije alata simbolizam
 	Syntax newer than ES3	Sintaksa novija od ES3
+	System fonts are removed with your system's own font tools.	Sistemski fontovi se uklanjaju alatima za fontove vašeg sistema.
 	System Layout	Sistemski raspored
 	System Title Bar	Sistemska naslovna traka
 @msg	t, dx and dy must be finite	t, dx i dy moraju biti konačni
@@ -3952,6 +4042,7 @@ file-filter	Templates	Predlošci
 @msg	the Color Picker is not open	birač boja nije otvoren
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	komprimirana datoteka se raspakuje na više nego što VectorCraft čita ({_1} MB dokumenta, {_2} MB po slici)
 @msg	the compressed file unpacks to more than {_1} MB	komprimirana datoteka se raspakuje na više od {_1} MB
+	The Craft apps only setting couldn't be applied: {error}	Nije moguće primijeniti postavku „samo u aplikacijama Craft”: {error}
 	The dialog was closed before its file dialog answered	Dijalog je zatvoren prije nego što je njegov dijalog za datoteke odgovorio
 @msg	the document has never been saved	dokument nikad nije sačuvan
 @msg	the document has no artboard	dokument nema radnu ploču
@@ -3962,6 +4053,7 @@ file-filter	Templates	Predlošci
 @msg	the document has no symbols	dokument nema simbola
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	dokument je prevelik za komprimirano čuvanje ({0}): sačuvajte ga s isključenim Koristi kompresiju
 	The document was closed while its file dialog was open	Dokument je zatvoren dok je njegov dijalog za datoteke bio otvoren
+	The download setting couldn't be saved: {error}	Nije moguće sačuvati postavku preuzimanja: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	crtež nema raspored `{_1}` (ima {_2})
 @msg	the drawing is no longer loaded	crtež više nije učitan
 @msg	the drawing is too large to open	crtež je prevelik za otvaranje
@@ -3981,6 +4073,7 @@ file-filter	Templates	Predlošci
 @msg	the file's preview header points outside the file	zaglavlje pregleda datoteke pokazuje izvan datoteke
 @msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them	varijable i skupovi podataka datoteke nisu pročitani (varijable: {variables}, skupovi podataka: {data_sets}): panel Varijable ih ne navodi
 @msg	the files come to more than 1 GB: add fewer at a time	datoteke zajedno prelaze 1 GB: dodajte ih manje odjednom
+	The font indexes can't be read: {error}	Indekse fontova nije moguće pročitati: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	Grafički procesor koji je prvi pokušan nije mogao prikazati prozor, pa se VectorCraft ponovo pokrenuo na {summary}
 @msg	The graphics were lost and couldn't be restarted.	Grafika je izgubljena i nije je moguće ponovo pokrenuti.
 @msg	The graphics were lost and have been restarted	Grafika je izgubljena i ponovo je pokrenuta
@@ -3992,6 +4085,7 @@ file-filter	Templates	Predlošci
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	Slika je praćena pri {_1} × {_2} piksela, smanjena s {_3} × {_4} (najviše {_5} megapiksela).
 @msg	the image's pixels can't be read	pikseli slike se ne mogu pročitati
 @msg	the image's pixels don't match its size	pikseli slike ne odgovaraju njenoj veličini
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	Indeks na ovoj adresi nije onaj koji je prvi put preuzet s nje. Provjerite izvor prije nego što nešto instalirate iz njega.
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	Ključna boja postaje boja poteza. Ostale boje pomjeraju nijansu za isti iznos i zadržavaju zasićenje i svjetlinu.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Posljednje pokretanje VectorCrafta završilo je na {name} prije nego što se pojavio prozor, pa je pokrenut na {summary}. Da ponovo pokušate taj grafički procesor, promijenite Postavke › Performanse › Grafički procesor ili pokrenite s postavljenim WGPU_BACKEND
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Posljednje pokretanje VectorCrafta završilo je dok je izlistavao grafičke procesore, pa je pokrenut na {summary} samo s OpenGL-om. Da ponovo pokušate druge grafičke pozadinske sisteme, promijenite Postavke › Performanse › Grafički procesor ili pokrenite s postavljenim WGPU_BACKEND
@@ -4047,6 +4141,8 @@ file-filter	Templates	Predlošci
 @msg	the selection isn't in perspective	odabir nije u perspektivi
 @msg	The shape is too complex for a 3D effect	Oblik je previše složen za 3D efekat
 @msg	the Simplify slider is not open	klizač Pojednostavi nije otvoren
+	The source couldn't be added: {error}	Nije moguće dodati izvor: {error}
+	The source couldn't be removed: {error}	Nije moguće ukloniti izvor: {error}
 @msg	the spine has no segments	kičma nema segmenata
 @msg	the stroke has no weight	potez nema debljinu
 @msg	the SVG's elements are nested more than {0} deep	elementi SVG-a ugniježđeni su dublje od {0} nivoa
@@ -4063,6 +4159,7 @@ file-filter	Templates	Predlošci
 	Third Space	Trećina razmaka
 	Third Vanishing Point:	Treća tačka nestajanja:
 	This document already has a swatch named “{name}” with another color.	Ovaj dokument već ima uzorak boje „{name}” s drugom bojom.
+	This family comes from a source you added. Craft doesn't review it.	Ova porodica dolazi iz izvora koji ste vi dodali. Craft je ne pregledava.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	ova datoteka je sačuvana bez PDF kompatibilnosti, a njeni podaci za uređivanje se ne mogu pročitati ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	PostScript ove datoteke nije moguće pročitati ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	ovaj format sadrži jednu radnu ploču: izvezite više njih kao PDF ili pomoću document.exportForScreens
@@ -4188,6 +4285,8 @@ file-filter	Templates	Predlošci
 	True Colors	Prave boje
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	Prava boja zahtijeva verziju 2004 ili noviju: zapisuje se najbliža od 256 boja.
 @msg	truncated	skraćeno
+	Try Again	Pokušaj ponovo
+	Try another name.	Pokušajte s drugim nazivom.
 	Turn off Data Recovery for complex documents	Isključi oporavak podataka za složene dokumente
 	Tweak…	Podesi…
 	Twirl Rate:	Brzina kovitlaca:
@@ -4213,6 +4312,7 @@ file-filter	Templates	Predlošci
 diagnostics	ui	interfejs
 	UI Brightness	Svjetlina interfejsa
 	UI Scaling	Skaliranje interfejsa
+	Unavailable	Nedostupno
 	Unbind Variable	Odveži varijablu
 	Underpainting	Podslikavanje
 	Underpainting…	Podslikavanje…
@@ -4285,9 +4385,12 @@ diagnostics	ui	interfejs
 	Update Links	Ažuriraj veze
 	Update Modified Links	Ažuriraj izmijenjene veze
 	Update Selection	Ažuriraj odabir
+	Update sources	Ažuriraj izvore
 @msg	Updated {_1} image(s)	Ažurirano slika: {_1}
 @msg	Updated {_1} linked file(s) changed on disk	Ažurirano povezanih datoteka promijenjenih na disku: {_1}
 	Updated {} image(s)	Ažurirano slika: {}
+	Updating system fonts	Ažuriranje sistemskih fontova
+	Upstream: {url}	Izvorni projekat: {url}
 	URL:	URL:
 	Use 	Koristite 
 	Use Artboards	Koristi radne ploče
@@ -4474,6 +4577,8 @@ axis	Y Axis	Y osa
 swatch	Yellow	Žuta
 swatch	Yellow Green	Žuto-zelena
 	Your browser downloads the files (several as one .zip).	Vaš preglednik preuzima datoteke (više njih kao jedan .zip).
+	Your system's fonts folder couldn't be updated: {error}	Nije moguće ažurirati sistemski folder fontova: {error}
+	Your text	Vaš tekst
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Vaše nesačuvane promjene čuvaju se u ovom pregledniku: ponovo učitajte stranicu da ih vratite.
 	Zig Zag…	Cik-cak…
 @msg	zipped 32-bit PSD image data with prediction can't be read	zipovani 32-bitni PSD podaci slike s predviđanjem ne mogu se pročitati
@@ -4528,15 +4633,18 @@ swatch	Yellow Green	Žuto-zelena
 @msg	{label}: select paths	{label}: odaberite putanje
 @msg	{label}: select paths, compound paths, groups or text	{label}: odaberite putanje, složene putanje, grupe ili tekst
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} i još {n}
 	{name} (spot)	{name} (spot)
 @msg	{name}: CRC mismatch	{name}: CRC se ne podudara
 @msg	{name}: no local header	{name}: nema lokalnog zaglavlja
 @msg	{name}: no such recovery entry	{name}: nema takvog unosa za oporavak
 @plural	{n} area highlighted|{n} areas highlighted	Istaknuto {n} područje|Istaknuta {n} područja|Istaknuto {n} područja
 @plural	{n} color|{n} colors	{n} boja|{n} boje|{n} boja
+@plural	{n} family|{n} families	{n} porodica|{n} porodice|{n} porodica
 @plural	{n} fill|{n} fills	{n} ispuna|{n} ispune|{n} ispuna
 @msg	{n} font file(s) are now in {folder}	Datoteke fontova ({n}) sada su u {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	Datoteke fontova ({n}) sada su u {folder}; {failed} nije moguće dodati: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	Nije moguće učitati {n} izvor fontova|Nije moguće učitati {n} izvora fontova|Nije moguće učitati {n} izvora fontova
 @msg	{n} font(s) aren't available here: their text shows in another font	Fontovi koji ovdje nisu dostupni: {n}; njihov tekst se prikazuje drugim fontom
 @plural	{n} glyph|{n} glyphs	{n} glif|{n} glifa|{n} glifova
 @plural	{n} more export waiting|{n} more exports waiting	Čeka još {n} izvoz|Čekaju još {n} izvoza|Čeka još {n} izvoza
@@ -4548,6 +4656,8 @@ swatch	Yellow Green	Žuto-zelena
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} prečica je dodijeljena više puta|{n} prečice su dodijeljene više puta|{n} prečica je dodijeljeno više puta
 @plural	{n} star|{n} stars	{n} zvjezdica|{n} zvjezdice|{n} zvjezdica
 @plural	{n} stroke|{n} strokes	{n} potez|{n} poteza|{n} poteza
+@plural	{n} style installed|{n} styles installed	Instaliran {n} stil|Instalirana {n} stila|Instalirano {n} stilova
+@plural	{n} style|{n} styles	{n} stil|{n} stila|{n} stilova
 	{pages} in all, {count} per copy	Ukupno {pages}, {count} po kopiji
 	{page} of {count}	{page} od {count}
 @msg	{path} can't be found: relink it first	{path} nije moguće pronaći: prvo ga ponovo povežite
@@ -4560,12 +4670,16 @@ swatch	Yellow Green	Žuto-zelena
 	{ready} of {total} ready	Spremno {ready} od {total}
 	{secs} sec	{secs} sek.
 	{shortcut} with the tool sizes the brush	{shortcut} s alatom određuje veličinu četkice
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (odabir)
 @msg	{tool} isn't in a toolbar group of several tools	{tool} nije u grupi trake s alatima s više alata
 	{tool} Options	Opcije za {tool}
 	{tool} Tool Options	Opcije alata {tool}
 	{warning}: click to correct to the closest color ({hex})	{warning}: kliknite za ispravku na najbližu boju ({hex})
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent} %
+	{what}…	{what}…
 	“{file}” is protected by a password.	„{file}” je zaštićen lozinkom.
 	“{name}” already exists. Replace it?	„{name}” već postoji. Zamijeniti?
 @msg	“{name}” is not a file	„{name}” nije datoteka
