@@ -1,0 +1,3255 @@
+# తెలుగు (te) interface catalog for WordCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	(All)	(అన్నీ)
+	(no style)	(శైలి లేదు)
+	(no suggestions)	(సూచనలు లేవు)
+	(normal text)	(సాధారణ టెక్స్ట్)
+	(not matched)	(సరిపోలలేదు)
+	(picture or object)	(చిత్రం లేదా ఆబ్జెక్ట్)
+	*Bold* and _italic_ as real formatting	*బోల్డ్* మరియు _ఇటాలిక్_ నిజమైన ఫార్మాటింగ్‌గా
+	+Bin	+బైనరీ
+	+LOC	+పంక్తులు
+	0 picks a free port; AI apps find it by themselves	0 ఇస్తే ఖాళీగా ఉన్న పోర్ట్ ఎంచుకోబడుతుంది; AI యాప్‌లు దాన్ని స్వయంగా కనుగొంటాయి
+	1. Formatting restrictions	1. ఫార్మాటింగ్ పరిమితులు
+	1.5 Line Spacing	1.5 పంక్తుల అంతరం
+	1.5 lines	1.5 పంక్తులు
+	1/4 Em Space	1/4 ఎమ్ స్పేస్
+	1×2 Empty Matrix	1×2 ఖాళీ మాత్రిక
+	1×3 Empty Matrix	1×3 ఖాళీ మాత్రిక
+	2. Editing restrictions	2. సవరణ పరిమితులు
+	2×1 Empty Matrix	2×1 ఖాళీ మాత్రిక
+	2×2 Determinant	2×2 నిర్ధారకం
+	2×2 Empty Matrix	2×2 ఖాళీ మాత్రిక
+	2×2 Identity Matrix	2×2 తత్సమ మాత్రిక
+	2×2 Identity Matrix (sparse)	2×2 తత్సమ మాత్రిక (విరళం)
+	2×2 Matrix in Brackets	చతురస్ర బ్రాకెట్‌లలో 2×2 మాత్రిక
+	2×2 Matrix in Double Bars	జంట నిలువు గీతలలో 2×2 మాత్రిక
+	2×2 Matrix in Parentheses	గుండ్రని బ్రాకెట్‌లలో 2×2 మాత్రిక
+	2×3 Empty Matrix	2×3 ఖాళీ మాత్రిక
+	3. Start enforcement	3. అమలును ప్రారంభించండి
+	3D Models	3D మోడల్‌లు
+	3×1 Empty Matrix	3×1 ఖాళీ మాత్రిక
+	3×2 Empty Matrix	3×2 ఖాళీ మాత్రిక
+	3×3 Empty Matrix	3×3 ఖాళీ మాత్రిక
+	3×3 Identity Matrix	3×3 తత్సమ మాత్రిక
+	3×3 Identity Matrix (sparse)	3×3 తత్సమ మాత్రిక (విరళం)
+	<< Less	<< తక్కువ
+	<< Remove	<< తీసివేయి
+	<<Selection in document>>	<<పత్రంలో ఎంచుకున్నది>>
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} పంక్తులు (Δ {delta}), +{binAdded} / −{binDeleted} బైనరీ ఫైల్‌లు, {first} – {last}
+	[ ] needs at least one character	[ ]లో కనీసం ఒక అక్షరం ఉండాలి
+	[{from}-{to}] is not in ascending order	[{from}-{to}] ఆరోహణ క్రమంలో లేదు
+	A ( needs a closing )	( ఉంటే దానికి ముగింపు ) అవసరం
+	A ) has no ( before it	) కు ముందు ( లేదు
+	A [ needs a closing ]	[ ఉంటే దానికి ముగింపు ] అవసరం
+	A \\ must be followed by a character it can escape	\\ తర్వాత అది ఎస్కేప్ చేయగల అక్షరం ఉండాలి
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	ప్రధాన నిఘంటువుతో పాటు ఉపయోగించే అనుకూల పదాల నిఘంటువు ఫైల్ (.dic లేదా సాదా టెక్స్ట్). ఖాళీగా ఉంచితే custom-dictionary.txt ఉపయోగించబడుతుంది.
+@msg	a diagram holds at most {MAX_ITEMS} items	ఒక రేఖాచిత్రంలో గరిష్ఠంగా {MAX_ITEMS} అంశాలు ఉండవచ్చు
+	a drawing canvas can't be ungrouped	డ్రాయింగ్ కాన్వాస్ సమూహాన్ని రద్దు చేయడం సాధ్యం కాదు
+	a drawing canvas can't go inside a text box	డ్రాయింగ్ కాన్వాస్‌ను టెక్స్ట్ బాక్స్ లోపల ఉంచడం సాధ్యం కాదు
+	A file dialog is already open.	ఒక ఫైల్ డైలాగ్ ఇప్పటికే తెరిచి ఉంది.
+	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rustలో మొదటి నుండి రాసిన ఉచిత, ఓపెన్ సోర్స్ వర్డ్ ప్రాసెసర్.\nArtCraft బృందం రూపొందించిన Crafting Appsలో భాగం.
+	a group holding Word ink can't be ungrouped yet	Word ఇంక్ ఉన్న సమూహాన్ని ఇంకా రద్దు చేయడం సాధ్యం కాదు
+	A group name must be a word, used once	సమూహం పేరు ఒక పదంగా ఉండాలి, ఒక్కసారే ఉపయోగించాలి
+	A mail merge field	మెయిల్ మెర్జ్ ఫీల్డ్
+	A number between {low} and {high} is required. Closest value inserted.	{low} మరియు {high} మధ్య సంఖ్య అవసరం. అత్యంత దగ్గరి విలువ చేర్చబడింది.
+	A numbered sequence (figures, tables…)	సంఖ్యల వరుసక్రమం (బొమ్మలు, పట్టికలు…)
+	A password is required to open this document.	ఈ పత్రాన్ని తెరవడానికి పాస్‌వర్డ్ అవసరం.
+	A range of a [ ] class must go up, as in [a-z]	[ ] వర్గంలోని పరిధి ఆరోహణ క్రమంలో ఉండాలి, ఉదా. [a-z]
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	పునరావృత సంఖ్య అంటే ఒక సంఖ్య, లేదా ఒక సంఖ్య మరియు కామా, లేదా మొదటిది రెండవదానికంటే ఎక్కువ కాని రెండు సంఖ్యలు
+	a shape inside a drawing canvas is placed by the canvas	డ్రాయింగ్ కాన్వాస్ లోపలి ఆకారం స్థానాన్ని కాన్వాసే నిర్ణయిస్తుంది
+	A table of contents	విషయ సూచిక
+	A value between {low} and {high} is required. Closest value inserted.	{low} మరియు {high} మధ్య విలువ అవసరం. అత్యంత దగ్గరి విలువ చేర్చబడింది.
+	A window for “{name}” could not be opened, so that document has no window.	“{name}” కోసం విండోను తెరవడం సాధ్యం కాలేదు, కాబట్టి ఆ పత్రానికి విండో లేదు.
+	About WordCraft	WordCraft గురించి
+	About {app}	{app} గురించి
+	Above Chart	చార్ట్ పైన
+	Above the item	అంశం పైన
+	Above/below	పైన/కింద
+	Absolute value cases	పరమ మూల్యం సందర్భాలు
+	Accent	యాక్సెంట్
+	Accent Gradient	యాక్సెంట్ గ్రేడియంట్
+	Accent with Reflection	ప్రతిబింబంతో యాక్సెంట్
+	Accent {n}	యాక్సెంట్ {n}
+	Accents	యాక్సెంట్‌లు
+	Accept	అంగీకరించు
+	Accept All Changes	అన్ని మార్పులను అంగీకరించు
+	Accept All Changes and Stop Tracking	అన్ని మార్పులను అంగీకరించి ట్రాకింగ్ ఆపు
+	Accept and Move to Next	అంగీకరించి తదుపరిదానికి వెళ్లు
+	Accept This Change	ఈ మార్పును అంగీకరించు
+	Accepted	అంగీకరించబడింది
+	Accessed on	చూసిన తేదీ
+	Accessibility findings	యాక్సెసిబిలిటీ సమస్యలు
+	Accessibility Pane	యాక్సెసిబిలిటీ పేన్
+	Account	ఖాతా
+	Acute	అక్యూట్
+	Add >>	జోడించు >>
+	Add a language	భాషను జోడించు
+	Add a language…	భాషను జోడించు…
+	Add a period with double-space	రెండుసార్లు స్పేస్ నొక్కితే పూర్ణవిరామాన్ని జోడించు
+	Add a reply	ప్రత్యుత్తరాన్ని జోడించండి
+	Add a Table	పట్టికను జోడించు
+	Add at least one field.	కనీసం ఒక ఫీల్డ్‌ను జోడించండి.
+	Add Blank Paragraphs Between	మధ్యలో ఖాళీ పేరాలను జోడించు
+	Add Chart Element	చార్ట్ మూలకాన్ని జోడించు
+	Add Field	ఫీల్డ్‌ను జోడించు
+	Add Font…	ఫాంట్‌ను జోడించు…
+	Add line numbering	పంక్తి సంఖ్యలను జోడించు
+	Add New Source…	కొత్త మూలాన్ని జోడించు…
+	Add Note	గమనికను జోడించు
+	Add Object to Selection	ఎంచుకున్నదానికి ఆబ్జెక్ట్‌ను జోడించు
+	Add Pen	పెన్‌ను జోడించు
+	Add Row	అడ్డు వరుసను జోడించు
+	Add Series	శ్రేణిని జోడించు
+	Add Shape	ఆకారాన్ని జోడించు
+	Add Space Before Paragraph	పేరాకు ముందు అంతరాన్ని జోడించు
+	Add space between Asian and Latin text	ఆసియా మరియు లాటిన్ టెక్స్ట్ మధ్య అంతరాన్ని జోడించు
+	Add space between Asian text and numbers	ఆసియా టెక్స్ట్ మరియు సంఖ్యల మధ్య అంతరాన్ని జోడించు
+	Add tab stop at:	ఇక్కడ ట్యాబ్ స్టాప్‌ను జోడించు:
+	Add Text	టెక్స్ట్‌ను జోడించు
+	Add the chapter number	అధ్యాయం సంఖ్యను జోడించు
+	Add to AutoCorrect	ఆటో కరెక్ట్‌కు జోడించు
+	Add to Document	పత్రానికి జోడించు
+	Add to Quick Access Toolbar	త్వరిత యాక్సెస్ టూల్‌బార్‌కు జోడించు
+	Add to Style Gallery	శైలుల గ్యాలరీకి జోడించు
+	Add whether it is above or below	పైన ఉందా, కింద ఉందా అనేది జోడించు
+	Add/Edit Bibliography	గ్రంథ పట్టికను జోడించు/సవరించు
+	Add/Edit Citation	ఉల్లేఖనాన్ని జోడించు/సవరించు
+	Add/Edit\nBibliography	గ్రంథ పట్టికను\nజోడించు/సవరించు
+	Add/Edit\nCitation	ఉల్లేఖనాన్ని\nజోడించు/సవరించు
+	Add\nNote	గమనికను\nజోడించు
+	Add\nPen	పెన్‌ను\nజోడించు
+	Add\nShape	ఆకారాన్ని\nజోడించు
+	Added 1 font	1 ఫాంట్ జోడించబడింది
+	Added Fonts	జోడించిన ఫాంట్‌లు
+	Added {n} fonts	{n} ఫాంట్‌లు జోడించబడ్డాయి
+	Address	చిరునామా
+	Address Block	చిరునామా బ్లాక్
+	Address labels	చిరునామా లేబుల్‌లు
+	Address part	చిరునామా భాగం
+	Address parts	చిరునామా భాగాలు
+	Address:	చిరునామా:
+	Address\nBlock	చిరునామా\nబ్లాక్
+	Adjust spaces when pasting after punctuation	విరామ చిహ్నాల తర్వాత అతికించేటప్పుడు స్పేస్‌లను సర్దుబాటు చేయి
+	Advanced Find	అధునాతన శోధన
+	Advanced Find…	అధునాతన శోధన…
+	Advanced Properties…	అధునాతన లక్షణాలు…
+	Afrikaans	ఆఫ్రికాన్స్
+	After	తర్వాత
+	After text	టెక్స్ట్ తర్వాత
+	After:	తర్వాత:
+	Agents	ఏజెంట్‌లు
+	Agents can connect on 127.0.0.1:{port}.	ఏజెంట్‌లు 127.0.0.1:{port} వద్ద కనెక్ట్ కాగలవు.
+	Agents can't connect: Allow Agent Control is off in the preferences file.	ఏజెంట్‌లు కనెక్ట్ కాలేవు: ప్రాధాన్యతల ఫైల్‌లో ఏజెంట్ నియంత్రణను అనుమతించు ఆఫ్‌లో ఉంది.
+	Agents can't connect: the control port {port} is outside 0 to 65535.	ఏజెంట్‌లు కనెక్ట్ కాలేవు: నియంత్రణ పోర్ట్ {port} 0 నుండి 65535 పరిధిలో లేదు.
+	Agents can't connect: the token file could not be written: {error}	ఏజెంట్‌లు కనెక్ట్ కాలేవు: టోకెన్ ఫైల్‌ను రాయడం సాధ్యం కాలేదు: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).	ఏజెంట్‌లు కనెక్ట్ కాలేవు: {app}కు సెట్టింగ్‌ల ఫోల్డర్ లేదు (హోమ్ ఫోల్డర్ లేదు).
+	Agents can't open or save files: there is no agent folder. Choose one below.	ఏజెంట్‌లు ఫైల్‌లను తెరవలేవు లేదా సేవ్ చేయలేవు: ఏజెంట్ ఫోల్డర్ లేదు. కింద ఒకదాన్ని ఎంచుకోండి.
+	Agents can't open or save files: {error}	ఏజెంట్‌లు ఫైల్‌లను తెరవలేవు లేదా సేవ్ చేయలేవు: {error}
+	AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there.	ఈ కంప్యూటర్‌లోని AI యాప్‌లు `wordcraft-cli mcp` ద్వారా కనెక్ట్ అవుతాయి; WordCraft ఏజెంట్ ఫోల్డర్‌లను దానికి మూల ఫోల్డర్‌లుగా ఇవ్వాలి (WordCraft సెట్టింగ్‌ల ఫైల్ వేరే వాటిని పేర్కొనకపోతే Documents/ArtCraft/Agents/WordCraft). అవి ఫైల్‌లను అక్కడ మాత్రమే తెరుస్తాయి, సేవ్ చేస్తాయి.
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	ArtCraft Launcher › సెట్టింగ్‌లు › AI ఏజెంట్‌లు › Craft యాప్‌లను ఉపయోగించడానికి AI ఏజెంట్‌లను అనుమతించు ఆన్‌లో ఉన్నప్పుడు, Claude వంటి AI యాప్‌లు ఈ విండోలో పత్రాలను తెరవగలవు, సవరించగలవు మరియు సేవ్ చేయగలవు. ఈ కంప్యూటర్‌లోని ప్రోగ్రామ్‌లు మాత్రమే కనెక్ట్ కాగలవు.
+	Albanian	అల్బేనియన్
+	Align Bottom Center	కింద మధ్యకు అమర్చు
+	Align Bottom Left	కింద ఎడమకు అమర్చు
+	Align Bottom Right	కింద కుడికి అమర్చు
+	Align Center	మధ్యకు అమర్చు
+	Align Center Left	మధ్యలో ఎడమకు అమర్చు
+	Align Center Right	మధ్యలో కుడికి అమర్చు
+	Align Top Center	పైన మధ్యకు అమర్చు
+	Align Top Left	పైన ఎడమకు అమర్చు
+	Align Top Right	పైన కుడికి అమర్చు
+	Aligned at:	అమరిక స్థానం:
+	All - Linear	అన్నీ - లీనియర్
+	All - Professional	అన్నీ - ప్రొఫెషనల్
+	All Borders	అన్ని అంచులు
+	All caps	అన్నీ పెద్ద అక్షరాలు
+	All Classes	అన్ని వర్గాలు
+	All Commands	అన్ని కమాండ్‌లు
+	All documents based on the Normal template?	Normal టెంప్లేట్ ఆధారంగా ఉన్న అన్ని పత్రాలకా?
+	All done. We made {n} replacements.	అంతా పూర్తయింది. చేసిన భర్తీలు: {n}.
+	All Fonts	అన్ని ఫాంట్‌లు
+	All Levels	అన్ని స్థాయిలు
+	All Markup	మొత్తం మార్కప్
+	All pages in the range	పరిధిలోని అన్ని పేజీలు
+	All releases are listed at	అన్ని విడుదలల జాబితా ఇక్కడ ఉంది:
+	All Scripts	అన్ని లిపులు
+	All symbol sets	అన్ని గుర్తుల సమితులు
+	All system fonts are already available.	సిస్టమ్ ఫాంట్‌లు అన్నీ ఇప్పటికే అందుబాటులో ఉన్నాయి.
+	Allow Agent Control	ఏజెంట్ నియంత్రణను అనుమతించు
+	Allow hanging punctuation	మార్జిన్ దాటే విరామ చిహ్నాలను అనుమతించు
+	Allow Latin text to wrap in the middle of a word	లాటిన్ టెక్స్ట్ పదం మధ్యలో తర్వాతి పంక్తికి వెళ్లడానికి అనుమతించు
+	Allow line breaks	పంక్తి విరామాలను అనుమతించు
+	Allow row to break across pages	అడ్డు వరుస పేజీల మధ్య విడిపోవడానికి అనుమతించు
+	Alphabetical	అకారాది క్రమం
+	Alt Text	ప్రత్యామ్నాయ టెక్స్ట్
+	Alt text	ప్రత్యామ్నాయ టెక్స్ట్
+	Alt Text Pane	ప్రత్యామ్నాయ టెక్స్ట్ పేన్
+	Alt:	ప్రత్యామ్నాయం:
+	Alt\nText	ప్రత్యామ్నాయ\nటెక్స్ట్
+	an agent	ఒక ఏజెంట్
+	An installed Language pack is used after this folder.	ఈ ఫోల్డర్ తర్వాత ఇన్‌స్టాల్ చేసిన భాషా ప్యాక్ ఉపయోగించబడుతుంది.
+	An integer between {low} and {high} is required. Closest value inserted.	{low} మరియు {high} మధ్య పూర్ణ సంఖ్య అవసరం. అత్యంత దగ్గరి విలువ చేర్చబడింది.
+	An opening brace needs a closing brace	ప్రారంభ వంకర బ్రాకెట్‌కు ముగింపు వంకర బ్రాకెట్ అవసరం
+	An opening bracket needs a closing bracket	ప్రారంభ చతురస్ర బ్రాకెట్‌కు ముగింపు చతురస్ర బ్రాకెట్ అవసరం
+	And	మరియు
+	Angle Brackets	కోణ బ్రాకెట్‌లు
+	Angle Brackets with Separator	విభాజకంతో కోణ బ్రాకెట్‌లు
+	Angle Brackets with Two Separators	రెండు విభాజకాలతో కోణ బ్రాకెట్‌లు
+	Angola	అంగోలా
+	Animate the caret (it glides and fades)	కేరెట్‌ను యానిమేట్ చేయి (అది జారుతూ, మసకబారుతూ కనిపిస్తుంది)
+	Animation effects are turned off because the window is drawn using software rendering.	విండో సాఫ్ట్‌వేర్ రెండరింగ్‌తో చిత్రించబడుతున్నందున యానిమేషన్ ప్రభావాలు ఆఫ్ చేయబడ్డాయి.
+	Animation effects:	యానిమేషన్ ప్రభావాలు:
+	Annotation Reference	వ్యాఖ్యానం రిఫరెన్స్
+	Annotation Subject	వ్యాఖ్యానం విషయం
+	Annotation Text	వ్యాఖ్యానం టెక్స్ట్
+	Another file	మరొక ఫైల్
+	Any Character	ఏదైనా అక్షరం లేదా గుర్తు
+	Any Digit	ఏదైనా అంకె
+	Any Kind	ఏ రకమైనా
+	Any Letter	ఏదైనా అక్షరం
+	Any Number of Characters	ఎన్ని అక్షరాలైనా
+	Any Single Character	ఏదైనా ఒక అక్షరం
+	Anyone can open this document. Encrypt it with a password to keep it private.	ఈ పత్రాన్ని ఎవరైనా తెరవవచ్చు. దీన్ని గోప్యంగా ఉంచడానికి పాస్‌వర్డ్‌తో ఎన్‌క్రిప్ట్ చేయండి.
+	Applies the next time WordCraft starts.	WordCraft తదుపరిసారి ప్రారంభమైనప్పుడు వర్తిస్తుంది.
+	Apply as you type	టైప్ చేస్తున్నప్పుడు వర్తింపజేయి
+	Apply Asian line-breaking rules (kinsoku)	ఆసియా పంక్తి విభజన నియమాలను వర్తింపజేయి (kinsoku)
+	Apply formatting to:	దీనికి ఫార్మాటింగ్‌ను వర్తింపజేయి:
+	Apply Style	శైలిని వర్తింపజేయి
+	Apply Styles	శైలులను వర్తింపజేయి
+	Apply to the whole document	మొత్తం పత్రానికి వర్తింపజేయి
+	Arabic	అరబిక్
+numerals	Arabic	అరబిక్
+	Arch Down	కిందికి వంపు
+	Arch Up	పైకి వంపు
+	Argentina	అర్జెంటీనా
+	Armenian	ఆర్మేనియన్
+	Around	చుట్టూ
+	Arrange All	అన్నీ అమర్చు
+	Arrange\nAll	అన్నీ\nఅమర్చు
+	artboard, canvas	ఆర్ట్‌బోర్డ్, కాన్వాస్
+	Article I.	అధికరణ I.
+	Artistic Effects	కళాత్మక ప్రభావాలు
+	As Recommended	సిఫార్సు చేసినట్లు
+	As you type	టైప్ చేస్తున్నప్పుడు
+	ASAP	వీలైనంత త్వరగా
+	Asian text font:	ఆసియా టెక్స్ట్ ఫాంట్:
+	Asian Typography	ఆసియా టైపోగ్రఫీ
+	Ask to open {app}	{app}ను తెరవమని అడుగు
+	At	విలువ
+	At least	కనీసం
+	At least {n}	కనీసం {n}
+	Atelier	అటెలియర్
+	Atmosphere	వాతావరణం
+	Attach Template	టెంప్లేట్‌ను జతచేయి
+	Australia	ఆస్ట్రేలియా
+	Austria	ఆస్ట్రియా
+	Auto orientation	స్వయంచాలక దిశ
+	Auto-Collapse Iconic Panels	చిహ్నాల ప్యానెల్‌లను స్వయంచాలకంగా ముడుచు
+	AutoCorrect	ఆటో కరెక్ట్
+	AutoCorrect Options	ఆటో కరెక్ట్ ఎంపికలు
+	AutoCorrect Options…	ఆటో కరెక్ట్ ఎంపికలు…
+	AutoFit	ఆటో ఫిట్
+	AutoFit behavior	ఆటో ఫిట్ తీరు
+	AutoFit Column by Double-Clicking	డబుల్-క్లిక్‌తో నిలువు వరుసను ఆటో ఫిట్ చేయి
+	AutoFit Contents	కంటెంట్‌కు ఆటో ఫిట్
+	AutoFit to contents	కంటెంట్‌కు ఆటో ఫిట్
+	AutoFit to window	విండోకు ఆటో ఫిట్
+	AutoFit Window	విండోకు ఆటో ఫిట్
+	AutoFormat As You Type	టైప్ చేస్తున్నప్పుడు ఆటో ఫార్మాట్
+	Automatic ({language})	స్వయంచాలకం ({language})
+	Automatic ({region})	స్వయంచాలకం ({region})
+	Automatic bulleted lists	స్వయంచాలక బుల్లెట్ జాబితాలు
+	Automatic follows your system's language. Menus and commands change; your documents don't.	స్వయంచాలకం మీ సిస్టమ్ భాషను అనుసరిస్తుంది. మెనూలు మరియు కమాండ్‌లు మారతాయి; మీ పత్రాలు మారవు.
+	Automatic numbered lists	స్వయంచాలక సంఖ్యల జాబితాలు
+	Automatic Table 1 (3 levels)	స్వయంచాలక పట్టిక 1 (3 స్థాయిలు)
+	Automatic Table 2 (2 levels)	స్వయంచాలక పట్టిక 2 (2 స్థాయిలు)
+	Automatically add words to list (First Letter)	పదాలను జాబితాకు స్వయంచాలకంగా జోడించు (మొదటి అక్షరం)
+	Automatically add words to list (INitial CAps)	పదాలను జాబితాకు స్వయంచాలకంగా జోడించు (మొదటి రెండు పెద్ద అక్షరాలు)
+	Automatically as you type	టైప్ చేస్తున్నప్పుడు స్వయంచాలకంగా
+	Automatically hyphenate document	పత్రాన్ని స్వయంచాలకంగా హైఫనేట్ చేయి
+	Automatically Update Document Styles	పత్రం శైలులను స్వయంచాలకంగా అప్‌డేట్ చేయి
+	Automatically update document styles	పత్రం శైలులను స్వయంచాలకంగా అప్‌డేట్ చేయి
+	AutoSave documents you have saved in WordCraft	WordCraftలో మీరు సేవ్ చేసిన పత్రాలను ఆటో సేవ్ చేయి
+	AutoSave failed: {error}. Save the document to turn AutoSave back on.	ఆటో సేవ్ విఫలమైంది: {error}. ఆటో సేవ్‌ను మళ్లీ ఆన్ చేయడానికి పత్రాన్ని సేవ్ చేయండి.
+	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	బ్రౌజర్‌లో ఆటో సేవ్ అందుబాటులో లేదు: అది మీ ఫైల్‌లలో రాయలేదు. సేవ్ చేయి అనేది ఒక కాపీని డౌన్‌లోడ్ చేస్తుంది.
+	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	ఆటో సేవ్ .docx, .odt మరియు .rtf ఫైల్‌లకు మాత్రమే పనిచేస్తుంది; {name} మొత్తం ఫార్మాటింగ్‌ను ఉంచలేదు. ఆటో సేవ్‌ను ఆన్ చేయడానికి .docxగా సేవ్ చేయండి.
+	AutoSave saves every change to the file (needs a saved document)	ఆటో సేవ్ ప్రతి మార్పును ఫైల్‌లో సేవ్ చేస్తుంది (సేవ్ చేసిన పత్రం అవసరం)
+	AutoSave writes your changes to the file a moment after you stop typing.	మీరు టైప్ చేయడం ఆపిన కొద్దిసేపటికి ఆటో సేవ్ మీ మార్పులను ఫైల్‌లో రాస్తుంది.
+	AutoText	ఆటో టెక్స్ట్
+	Back	వెనుకకు
+	Back-references (\\1) work in Replace with, not in Find what	వెనుక సూచనలు (\\1) 'దీనితో భర్తీ చేయి'లో పని చేస్తాయి, 'కనుగొనాల్సినది'లో కాదు
+	Back-references and look-around are not supported	వెనుక సూచనలకు, ముందు-వెనుక పరిశీలనకు మద్దతు లేదు
+	background, bg	నేపథ్యం, బ్యాక్‌గ్రౌండ్
+	Balloons	బెలూన్‌లు
+	Banded Columns	పట్టీల నిలువు వరుసలు
+	Banded Rows	పట్టీల అడ్డు వరుసలు
+	Base text:	మూల టెక్స్ట్:
+	Based on: {style}	ఆధారం: {style}
+	Baseline Dots	ఆధార రేఖ చుక్కలు
+	Basic Cycle	ప్రాథమిక చక్రం
+	Basic List	ప్రాథమిక జాబితా
+	Basic Math	ప్రాథమిక గణితం
+	Basic Matrix	ప్రాథమిక మాత్రిక
+	Basic Process	ప్రాథమిక ప్రక్రియ
+	Basic Pyramid	ప్రాథమిక పిరమిడ్
+	Basic Radial	ప్రాథమిక రేడియల్
+	Basic Venn	ప్రాథమిక వెన్
+	Bayes' rule	బేయస్ నియమం
+	Before	ముందు
+	Before text	టెక్స్ట్‌కు ముందు
+	Before:	ముందు:
+	Beginning of Word	పదం ప్రారంభం
+	Behind Text	టెక్స్ట్ వెనుక
+	Belarus	బెలారస్
+	Belarusian	బెలారసియన్
+	Belgium	బెల్జియం
+	Below text	టెక్స్ట్ కింద
+	Below the item	అంశం కింద
+	Bengali	బెంగాలీ
+	Between	మధ్య
+	Bibliography	గ్రంథ పట్టిక
+	Binomial Coefficient	ద్విపద గుణకం
+	Binomial Coefficient (angle)	ద్విపద గుణకం (కోణ)
+	Binomial Coefficient with Angle Brackets	కోణ బ్రాకెట్‌లతో ద్విపద గుణకం
+	Binomial expansion of (x+a)ⁿ	(x+a)ⁿ ద్విపద విస్తరణ
+	Blackletter	బ్లాక్‌లెటర్
+	Blank	ఖాళీ
+	Blank (Three Columns)	ఖాళీ (మూడు నిలువు వరుసలు)
+	Blank document	ఖాళీ పత్రం
+	Blank Page	ఖాళీ పేజీ
+	Block Authors	రచయితలను నిరోధించు
+	Block\nAuthors	రచయితలను\nనిరోధించు
+	Blue:	నీలం:
+	Body Text	ప్రధాన టెక్స్ట్
+	Body text in a short paragraph to show spacing.	అంతరాన్ని చూపడానికి చిన్న పేరాలో ప్రధాన టెక్స్ట్.
+	Bolivia	బొలీవియా
+	Book	పుస్తకం
+	Book Title	పుస్తకం శీర్షిక
+	Book title	పుస్తకం శీర్షిక
+	Booklets: duplex on the short edge. Blank pages are added at the end.	చిన్న పుస్తకాలు: పొట్టి అంచు వైపు తిప్పి రెండు వైపులా ముద్రణ. చివరలో ఖాళీ పేజీలు జోడించబడతాయి.
+	Bookmark	బుక్‌మార్క్
+	Bookmark name:	బుక్‌మార్క్ పేరు:
+	Bookmark text	బుక్‌మార్క్ టెక్స్ట్
+	Bookmark:	బుక్‌మార్క్:
+	Bookmarks	బుక్‌మార్క్‌లు
+	Border lines	అంచు గీతలు
+	Border Painter	అంచు పెయింటర్
+	Border\nPainter	అంచు\nపెయింటర్
+	Borders and Shading	అంచులు మరియు షేడింగ్
+	Borders and Shading…	అంచులు మరియు షేడింగ్…
+	Borders:	అంచులు:
+	Bosnia and Herzegovina	బోస్నియా మరియు హెర్జెగోవినా
+	Bosnian	బోస్నియన్
+	Both Sides	రెండు వైపులా
+	Bottom Border	దిగువ అంచు
+	Bottom left	దిగువ ఎడమ
+	Bottom Left Cell	దిగువ ఎడమ గడి
+	Bottom Margin	దిగువ మార్జిన్
+	Bottom of Page	పేజీ దిగువన
+	Bottom right	దిగువ కుడి
+	Bottom Right Cell	దిగువ కుడి గడి
+	Box	బాక్స్
+	Boxed Formula	బాక్స్‌లో సూత్రం
+	Boxed Formula (example)	బాక్స్‌లో సూత్రం (ఉదాహరణ)
+	Boxed Formulas	బాక్స్‌లో సూత్రాలు
+	Braces	వంకర బ్రాకెట్‌లు
+	Braces with Separator	విభాజకంతో వంకర బ్రాకెట్‌లు
+	Bracket	బ్రాకెట్
+	Brackets	బ్రాకెట్‌లు
+	Brackets with Separators	విభాజకాలతో బ్రాకెట్‌లు
+	Brazil	బ్రెజిల్
+	Breaks	విరామాలు
+	Breve	బ్రీవ్
+	Bright Green	ప్రకాశవంతమైన ఆకుపచ్చ
+	Brighter +20%	మరింత ప్రకాశవంతం +20%
+	Brightness, contrast and sharpness	ప్రకాశం, కాంట్రాస్ట్ మరియు పదును
+	Browse in WordCraft…	WordCraftలో బ్రౌజ్ చేయి…
+	Building Block Gallery Content Control	బిల్డింగ్ బ్లాక్ గ్యాలరీ కంటెంట్ నియంత్రణ
+	Built in	అంతర్నిర్మితం
+	Built-In	అంతర్నిర్మితం
+	Built-in Heading styles	అంతర్నిర్మిత హెడింగ్ శైలులు
+	Built-in style	అంతర్నిర్మిత శైలి
+	Built-in styles can't be deleted.	అంతర్నిర్మిత శైలులను తొలగించడం సాధ్యం కాదు.
+	Bulgarian	బల్గేరియన్
+	Bullet character	బుల్లెట్ అక్షరం
+	Bullet Library	బుల్లెట్ లైబ్రరీ
+	Bullets	బుల్లెట్లు
+	By	పరిమాణం
+	By author	రచయిత వారీగా
+	by {developer}	రూపకర్త: {developer}
+	Cabo Verde	కాబో వెర్డే
+	Calendar	క్యాలెండర్
+	Can't be deleted	తొలగించడం సాధ్యం కాదు
+	can't split at the first row	మొదటి అడ్డు వరుస వద్ద విభజించడం సాధ్యం కాదు
+	Canada	కెనడా
+	Cancel printing	ముద్రణను రద్దు చేయి
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	రద్దు అయిందో లేదో ఇక్కడ నిర్ధారించడం సాధ్యం కాలేదు. ప్రింటర్ డ్రైవర్ ఇంకా ఈ పనిని ప్రాసెస్ చేస్తూ ఉండవచ్చు. ఇది సిస్టమ్ ముద్రణ క్యూలో కనిపిస్తే, అక్కడే రద్దు చేయండి.
+	Cancelled	రద్దు చేయబడింది
+	Cannot auto-update this installation type. Please download manually.	ఈ రకమైన ఇన్‌స్టాలేషన్‌ను స్వయంచాలకంగా అప్‌డేట్ చేయడం సాధ్యం కాదు. దయచేసి మాన్యువల్‌గా డౌన్‌లోడ్ చేయండి.
+	Canvas Member	కాన్వాస్ సభ్యాంశం
+	Cap type	గీత కొన రకం
+	Capitalize Each Word	ప్రతి పదం మొదటి అక్షరాన్ని పెద్దదిగా చేయి
+	Capitalize first letter of sentences	వాక్యాల మొదటి అక్షరాన్ని పెద్దదిగా చేయి
+	Capitalize first letter of table cells	పట్టిక గడుల మొదటి అక్షరాన్ని పెద్దదిగా చేయి
+	Capitalize names of days	రోజుల పేర్ల మొదటి అక్షరాన్ని పెద్దదిగా చేయి
+	Capitalize the first word of a sentence	వాక్యంలోని మొదటి పదం మొదటి అక్షరాన్ని పెద్దదిగా చేయి
+	Caps Only	పెద్ద అక్షరాలు మాత్రమే
+	Caption Numbering	క్యాప్షన్ సంఖ్యల క్రమం
+	Caption text	క్యాప్షన్ టెక్స్ట్
+	Caption:	క్యాప్షన్:
+	Captions	క్యాప్షన్‌లు
+	Caret Character	కేరెట్ అక్షరం
+	Case	అక్షరాల కేస్
+	Case changes	అక్షరాల కేస్ మార్పులు
+	Case-sensitive	పెద్ద, చిన్న అక్షరాల తేడాతో
+	Cases (Three Conditions)	సందర్భాలు (మూడు షరతులు)
+	Cases (Two Conditions)	సందర్భాలు (రెండు షరతులు)
+	Cases and Stacks	సందర్భాలు మరియు స్టాక్‌లు
+	Catalan	కాటలాన్
+	Catalan (Valencian)	కాటలాన్ (వాలెన్సియన్)
+	Categories	వర్గాలు
+	Categories:	వర్గాలు:
+	Category {n}	వర్గం {n}
+	Ceiling	సీలింగ్
+	Cell	గడి
+	Cell Margins	గడి మార్జిన్‌లు
+	Cell\nMargins	గడి\nమార్జిన్‌లు
+	Center Glow	మధ్యలో మెరుపు
+	center, centre	మధ్య, సెంటర్, కేంద్రం
+	Centered as Group	సమూహంగా మధ్యలో
+	Centimetres	సెంటీమీటర్లు
+	Centre	మధ్య
+	Change Chart Type	చార్ట్ రకాన్ని మార్చు
+	Change Colors	రంగులను మార్చు
+	Change in y over change in x	xలో మార్పుకు yలో మార్పు నిష్పత్తి
+	Change Layout	లేఅవుట్ మార్చు
+	Change List Level	జాబితా స్థాయిని మార్చు
+	Change Password…	పాస్‌వర్డ్‌ను మార్చు…
+	Change Picture	చిత్రాన్ని మార్చు
+	Change Picture…	చిత్రాన్ని మార్చు…
+	Change Shape	ఆకారాన్ని మార్చు
+	Change Structure	నిర్మాణాన్ని మార్చు
+	Change to Display	ప్రదర్శన రూపానికి మార్చు
+	Change to Inline	ఇన్‌లైన్ రూపానికి మార్చు
+	Change to Level {n}	స్థాయి {n}కి మార్చు
+	Change to:	ఇలా మార్చు:
+	Change view	వీక్షణను మార్చు
+	Change\nChart Type	చార్ట్ రకాన్ని\nమార్చు
+	Change\nColors	రంగులను\nమార్చు
+	Changed lines:	మారిన పంక్తులు:
+	Changes	మార్పులు
+	Change…	మార్చు…
+	Chapter 1	అధ్యాయం 1
+	Chapter in a book	పుస్తకంలోని అధ్యాయం
+	Chapters begin at:	అధ్యాయాలు ఈ శైలితో మొదలవుతాయి:
+	Character Border	అక్షర అంచు
+	Character code:	అక్షర కోడ్:
+	Character in Range	పరిధిలోని అక్షరం
+	Character level	అక్షర స్థాయి
+	Character Position	అక్షర స్థానం
+	Character Scale	అక్షర స్కేల్
+	Character Shading	అక్షర షేడింగ్
+	Character Spacing	అక్షరాల అంతరం
+	Character spacing	అక్షరాల అంతరం
+	Character style	అక్షర శైలి
+	Characters (no spaces)	అక్షరాలు (స్పేస్‌లు లేకుండా)
+	Characters (with spaces)	అక్షరాలు (స్పేస్‌లతో)
+	Characters per line	ఒక్కో పంక్తికి అక్షరాలు
+	Chart	చార్ట్
+	Chart data	చార్ట్ డేటా
+	Chart Design	చార్ట్ డిజైన్
+	Chart Layouts	చార్ట్ లేఅవుట్‌లు
+	Chart Title	చార్ట్ శీర్షిక
+	Chart types	చార్ట్ రకాలు
+	charts and diagrams can't be moved or resized yet	చార్ట్‌లను, రేఖాచిత్రాలను ఇంకా జరపడం లేదా పరిమాణం మార్చడం సాధ్యం కాదు
+	Check	చెక్ చిహ్నం
+	Check Accessibility	యాక్సెసిబిలిటీని తనిఖీ చేయి
+	Check Again	మళ్లీ తనిఖీ చేయి
+	Check box	చెక్‌బాక్స్
+	Check Box Content Control	చెక్‌బాక్స్ కంటెంట్ నియంత్రణ
+	Check Compatibility	అనుకూలతను తనిఖీ చేయి
+	Check for Errors	లోపాల కోసం తనిఖీ చేయి
+	Check for\nUpdates…	అప్‌డేట్‌ల కోసం\nతనిఖీ చేయి…
+	Check Now	ఇప్పుడే తనిఖీ చేయి
+	Check Spelling as You Type	టైప్ చేస్తున్నప్పుడు అక్షరక్రమాన్ని తనిఖీ చేయి
+	Check spelling as you type	టైప్ చేస్తున్నప్పుడు అక్షరక్రమాన్ని తనిఖీ చేయి
+	Check\nAccessibility	యాక్సెసిబిలిటీని\nతనిఖీ చేయి
+	Checked	టిక్ చేయబడింది
+	Checked styles are allowed:	టిక్ చేసిన శైలులు అనుమతించబడతాయి:
+	Checked symbol	టిక్ చేసిన గుర్తు
+	Checking for updates…	అప్‌డేట్‌ల కోసం తనిఖీ చేస్తోంది…
+	Checkmark	టిక్ గుర్తు
+	Chevron Down	కిందికి షెవ్రాన్
+	Chevron Up	పైకి షెవ్రాన్
+	Chile	చిలీ
+	China	చైనా
+	Chinese (Simplified)	చైనీస్ (సరళీకృత)
+	Chinese (Traditional)	చైనీస్ (సాంప్రదాయ)
+	Choose a command	కమాండ్‌ను ఎంచుకోండి
+	Choose a workspace	కార్యస్థలాన్ని ఎంచుకోండి
+	Choose date	తేదీని ఎంచుకోండి
+	Choose item	అంశాన్ని ఎంచుకోండి
+	Choose List Item	జాబితా అంశాన్ని ఎంచుకో
+	Choose the sheet that holds the recipients.	గ్రహీతలు ఉన్న షీట్‌ను ఎంచుకోండి.
+	Circle area from its radius	వ్యాసార్థం నుండి వృత్త వైశాల్యం
+	Circled Dot	వృత్తంలో చుక్క
+	Circled Plus	వృత్తంలో కూడిక గుర్తు
+	Circled Times	వృత్తంలో గుణకారం గుర్తు
+	Citation Provider	ఉల్లేఖనాల ప్రదాత
+	Citation Style	ఉల్లేఖన శైలి
+	Citations	ఉల్లేఖనాలు
+	Citations & Bibliography	ఉల్లేఖనాలు & గ్రంథ పట్టిక
+	Clear All Formatting	మొత్తం ఫార్మాటింగ్‌ను క్లియర్ చేయి
+	Clear Character Formatting	అక్షర ఫార్మాటింగ్‌ను క్లియర్ చేయి
+	Clear Character Style	అక్షర శైలిని క్లియర్ చేయి
+	Clear Formatting Level	ఫార్మాటింగ్ స్థాయిని క్లియర్ చేయి
+	Clear Highlighting	హైలైట్‌ను క్లియర్ చేయి
+	Clear Paragraph Formatting	పేరా ఫార్మాటింగ్‌ను క్లియర్ చేయి
+	Clear search	శోధనను క్లియర్ చేయి
+	Clear Similar Fonts	సారూప్య ఫాంట్‌లను క్లియర్ చేయి
+	Click a border between two cells to merge them. Esc stops.	రెండు గడులను విలీనం చేయడానికి వాటి మధ్య అంచుపై క్లిక్ చేయండి. ఆపడానికి Esc నొక్కండి.
+	Click an item to paste it.	అంశాన్ని అతికించడానికి దానిపై క్లిక్ చేయండి.
+	Click level to modify:	సవరించాల్సిన స్థాయిపై క్లిక్ చేయండి:
+	Click the empty text box the text should continue in (Esc cancels)	టెక్స్ట్ కొనసాగాల్సిన ఖాళీ టెక్స్ట్ బాక్స్‌పై క్లిక్ చేయండి (రద్దు చేయడానికి Esc)
+	Click to sort.	క్రమపరచడానికి క్లిక్ చేయండి.
+	Click to switch back to inserting	తిరిగి చొప్పించే మోడ్‌కు మారడానికి క్లిక్ చేయండి
+	Clipboard Contents	క్లిప్‌బోర్డ్ కంటెంట్
+	Clipboard Items	క్లిప్‌బోర్డ్ అంశాలు
+	Clipboard Pane	క్లిప్‌బోర్డ్ పేన్
+	Clipped to the layer below	కింది లేయర్‌కు క్లిప్ చేయబడింది
+	Close Document	పత్రాన్ని మూసివేయి
+	Close Equation	సమీకరణాన్ని మూసివేయి
+	Close Header and Footer	హెడర్ మరియు ఫుటర్‌ను మూసివేయి
+	Close Outline View	అవుట్‌లైన్ వీక్షణను మూసివేయి
+	Close Outline\nView	అవుట్‌లైన్ వీక్షణను\nమూసివేయి
+	Close panel window	ప్యానెల్ విండోను మూసివేయి
+	Close Tab Group	ట్యాబ్ సమూహాన్ని మూసివేయి
+	Close {name}	{name}ను మూసివేయి
+	Close {tab}	{tab}ను మూసివేయి
+	Close\nOutline View	అవుట్‌లైన్ వీక్షణను\nమూసివేయి
+	Clustered Bar	సమూహ బార్
+	Clustered Column	సమూహ కాలమ్
+	Collapse (Alt-click: all groups)	ముడుచు (Alt-క్లిక్: అన్ని సమూహాలు)
+	Collapse all pages	అన్ని పేజీలను ముడుచు
+	Collapse Class and Tag List	వర్గాలు మరియు ట్యాగ్‌ల జాబితాను ముడుచు
+	Collapse column to icons	నిలువు వరుసను చిహ్నాలుగా ముడుచు
+	Collapse Selection	ఎంచుకున్నదాన్ని ముడుచు
+	Collapse the Ribbon	రిబ్బన్‌ను ముడుచు
+	Collapse to Icons	చిహ్నాలుగా ముడుచు
+	Collapse {row}	{row}ను ముడుచు
+	Collate copies	కాపీలను క్రమంలో అమర్చు
+	Collect entries from:	నమోదులను ఇక్కడి నుండి సేకరించు:
+	Colombia	కొలంబియా
+	Colon Equal	కోలన్ సమానం
+	Color model:	రంగు మోడల్:
+	Color only	రంగు మాత్రమే
+	color, colour	రంగు, కలర్
+	Color: {color}	రంగు: {color}
+	Colorful	రంగురంగుల
+	Column	నిలువు వరుస
+	Column Break	నిలువు వరుస విరామం
+	Column divider	నిలువు వరుస విభజన గీత
+	Column Selection	నిలువు వరుస ఎంపిక
+	Column {n}	నిలువు వరుస {n}
+	Column:	నిలువు వరుస:
+	Combine Documents	పత్రాలను కలుపు
+	Combo Box Content Control	కాంబో బాక్స్ కంటెంట్ నియంత్రణ
+	Commands	కమాండ్‌లు
+	Commas	కామాలు
+	Comment edits paused. Reopen the comment with the draft.	వ్యాఖ్య సవరణలు పాజ్ చేయబడ్డాయి. చిత్తుప్రతి ఉన్న వ్యాఖ్యను మళ్లీ తెరవండి.
+	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	PDFలు, ముద్రణలు మరియు చిత్రాలలో ప్రతి పేజీ పక్కన వ్యాఖ్యలు మరియు ట్రాక్ చేసిన మార్పులు; వెబ్ పేజీలు, Markdown మరియు టెక్స్ట్‌లో చివరన వ్యాఖ్యల జాబితా.
+	Comments Pane	వ్యాఖ్యల పేన్
+	Comments {n}	వ్యాఖ్యలు {n}
+	Common Accent Objects	సాధారణ యాక్సెంట్ ఆబ్జెక్ట్‌లు
+	Common Brackets	సాధారణ బ్రాకెట్‌లు
+	Common Fractions	సాధారణ భిన్నాలు
+	Common Functions	సాధారణ ఫంక్షన్‌లు
+	Common Large Operators	సాధారణ పెద్ద ఆపరేటర్‌లు
+	Common Operator Structures	సాధారణ ఆపరేటర్ నిర్మాణాలు
+	Common Operators	సాధారణ ఆపరేటర్‌లు
+	Common Radicals	సాధారణ కరణులు
+	Common Subscripts and Superscripts	సాధారణ సబ్‌స్క్రిప్ట్‌లు మరియు సూపర్‌స్క్రిప్ట్‌లు
+	Communication	కమ్యూనికేషన్
+	Community\nDiscord	కమ్యూనిటీ\nDiscord
+	Compact	కాంపాక్ట్
+	Compare Documents	పత్రాలను పోల్చు
+	Compare to	దీనితో పోల్చు
+	Compared: {changes} changes	పోల్చబడింది: {changes} మార్పులు
+	Comparing with another file needs the desktop app.	మరొక ఫైల్‌తో పోల్చడానికి డెస్క్‌టాప్ యాప్ అవసరం.
+	Comparison settings	పోలిక సెట్టింగ్‌లు
+	Completed	పూర్తయింది
+	Compress Pictures	చిత్రాలను కుదించు
+	Compress punctuation at the start of a line	పంక్తి ప్రారంభంలో విరామ చిహ్నాలను కుదించు
+	Conference	సదస్సు
+	Conference paper	సదస్సు పత్రం
+	CONFIDENTIAL	గోప్యం
+	Confirm password:	పాస్‌వర్డ్‌ను నిర్ధారించండి:
+	Connect Shapes	ఆకారాలను అనుసంధానించు
+	Connection sites	అనుసంధాన బిందువులు
+	Container Title	సంకలనం శీర్షిక
+	Content Control at Selection	ఎంచుకున్నచోట కంటెంట్ నియంత్రణ
+	Content Control Properties	కంటెంట్ నియంత్రణ లక్షణాలు
+	Content controls	కంటెంట్ నియంత్రణలు
+	Contents can't be edited	కంటెంట్‌ను సవరించడం సాధ్యం కాదు
+	Context	సందర్భం
+numerals	Context	సందర్భం
+	Context Menu	సందర్భ మెనూ
+	Contextual Tabs	సందర్భ ట్యాబ్‌లు
+	Continue from previous section	మునుపటి విభాగం నుండి కొనసాగించు
+	Continue without restoring	పునరుద్ధరించకుండా కొనసాగించు
+	Continuous	నిరంతరం
+	Continuous numbering	నిరంతర సంఖ్యల క్రమం
+	Contour Integral	పరిరేఖా సమాకలని
+	Contour Integral with Limits	అవధులతో పరిరేఖా సమాకలని
+	Contour Integral with Stacked Limits	పైన, కింద అవధులతో పరిరేఖా సమాకలని
+	Contour Integrals	పరిరేఖా సమాకలనులు
+	Control Port	నియంత్రణ పోర్ట్
+	Controls	నియంత్రణలు
+	Conversions	మార్పిడులు
+	Convert Indents to Spaces	ఇండెంట్‌లను స్పేస్‌లుగా మార్చు
+	Convert Line Breaks to Paragraphs	పంక్తి విరామాలను పేరాలుగా మార్చు
+	Convert Notes	గమనికలను మార్చు
+	Convert Spaces to Indentation	స్పేస్‌లను ఇండెంట్‌గా మార్చు
+	Convert Text to Table	టెక్స్ట్‌ను పట్టికగా మార్చు
+	Convert Text to Table…	టెక్స్ట్‌ను పట్టికగా మార్చు…
+	Convert to Shapes	ఆకారాలుగా మార్చు
+	Convert to Text	టెక్స్ట్‌గా మార్చు
+	Coproduct	సహలబ్ధం
+	Coproduct with Limits	అవధులతో సహలబ్ధం
+	Coproduct with Lower Limit	దిగువ అవధితో సహలబ్ధం
+	Coproduct with Subscript-Superscript Limits	సబ్‌స్క్రిప్ట్-సూపర్‌స్క్రిప్ట్ అవధులతో సహలబ్ధం
+	Copy Formatting	ఫార్మాటింగ్‌ను కాపీ చేయి
+	Copy of the text a bookmark marks	బుక్‌మార్క్ గుర్తించిన టెక్స్ట్ కాపీ
+	Copy Styles	శైలులను కాపీ చేయి
+	Copy text	టెక్స్ట్‌ను కాపీ చేయి
+	Copy to	ఇక్కడికి కాపీ చేయి
+	Copyright Sign	కాపీరైట్ గుర్తు
+	Corporate Author	సంస్థాగత రచయిత
+	Correct accidental usage of cAPS LOCK key	పొరపాటున cAPS LOCK కీ వాడితే సరిదిద్దు
+	Correct TWo INitial CApitals	మొదటి రెండు పెద్ద అక్షరాలను సరిదిద్దు
+	Corrections	దిద్దుబాట్లు
+	Cosecant Function	కోసీకెంట్ ఫంక్షన్
+	Cosine 2x	కొసైన్ 2x
+	Cosine Function	కొసైన్ ఫంక్షన్
+	Costa Rica	కోస్టా రికా
+	Cotangent Function	కోటాంజెంట్ ఫంక్షన్
+	Could not save the preferences: {error}	ప్రాధాన్యతలను సేవ్ చేయడం సాధ్యం కాలేదు: {error}
+	Couldn't download {name}: {error}	{name}ను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు: {error}
+	Couldn't get the list of languages: {error}	భాషల జాబితాను పొందడం సాధ్యం కాలేదు: {error}
+	Couldn't install: {error}	ఇన్‌స్టాల్ చేయడం సాధ్యం కాలేదు: {error}
+	Couldn't listen on 127.0.0.1:{port}: {error}	127.0.0.1:{port} వద్ద కనెక్షన్‌లను స్వీకరించడం సాధ్యం కాలేదు: {error}
+	Couldn't make WordCraft the default: {error}	WordCraftను డిఫాల్ట్‌గా చేయడం సాధ్యం కాలేదు: {error}
+	Couldn't open {path}: {error}	{path}ను తెరవడం సాధ్యం కాలేదు: {error}
+	Couldn't publish the agent connection: {error}	ఏజెంట్ కనెక్షన్ వివరాలను ప్రచురించడం సాధ్యం కాలేదు: {error}
+	Couldn't remove: {error}	తీసివేయడం సాధ్యం కాలేదు: {error}
+	Couldn't save preferences: {error}. Retrying…	ప్రాధాన్యతలను సేవ్ చేయడం సాధ్యం కాలేదు: {error}. మళ్లీ ప్రయత్నిస్తోంది…
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	{name}ను సేవ్ చేయడం సాధ్యం కాలేదు, కాబట్టి అది ఇంకా తెరిచే ఉంది, ఏదీ పోలేదు: {error}
+	Couldn't turn on downloading: {error}	డౌన్‌లోడ్ చేయడాన్ని ఆన్ చేయడం సాధ్యం కాలేదు: {error}
+	Count by:	లెక్కింపు విరామం:
+	Count words in text boxes and notes	టెక్స్ట్ బాక్స్‌లు మరియు గమనికలలోని పదాలను లెక్కించు
+	Counts go up to {max}	సంఖ్యల గరిష్ఠ పరిమితి {max}
+	Courtesy Title	గౌరవ సంబోధన
+	Cover Page	ముఖపత్రం
+	Craft	క్రాఫ్ట్
+	Create a Style	శైలిని సృష్టించు
+	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	మీ పత్రానికి ఇంటరాక్టివ్ అవుట్‌లైన్‌ను సృష్టించండి.\n\nమీరు ఎక్కడ ఉన్నారో తెలుసుకోవడానికి లేదా మీ కంటెంట్‌ను త్వరగా అటూ ఇటూ తరలించడానికి ఇది మంచి మార్గం.\n\nప్రారంభించడానికి, హోమ్ ట్యాబ్‌కు వెళ్లి మీ పత్రంలోని శీర్షికలకు హెడింగ్ శైలులను వర్తింపజేయండి.
+	Create Graphic	గ్రాఫిక్‌ను సృష్టించు
+	Create Link	లింక్‌ను సృష్టించు
+	Create New Document from Current State	ప్రస్తుత స్థితి నుండి కొత్త పత్రాన్ని సృష్టించు
+	Create New Snapshot	కొత్త స్నాప్‌షాట్‌ను సృష్టించు
+	Create New Style	కొత్త శైలిని సృష్టించు
+	Create Source	మూలాన్ని సృష్టించు
+	Created	సృష్టించబడింది
+	Croatian	క్రొయేషియన్
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	పేజీపై క్రాప్ చేయడం తిప్పని చిత్రాలకు మాత్రమే పనిచేస్తుంది: ముందు భ్రమణాన్ని 0°కి సెట్ చేయండి, లేదా క్రాప్ బాక్స్‌లను ఉపయోగించండి
+	Cross-reference	క్రాస్-రిఫరెన్స్
+	Cross-reference text:	క్రాస్-రిఫరెన్స్ టెక్స్ట్:
+	Cross-reference:	క్రాస్-రిఫరెన్స్:
+	Cuba	క్యూబా
+	Cube Root	ఘనమూలం
+	Current - Linear	ప్రస్తుత - లీనియర్
+	Current - Professional	ప్రస్తుత - ప్రొఫెషనల్
+	Current Document	ప్రస్తుత పత్రం
+	Current Position	ప్రస్తుత స్థానం
+	Current record	ప్రస్తుత రికార్డ్
+	Current style: {style}	ప్రస్తుత శైలి: {style}
+	Curved Arrow Connector	వంపు బాణం కనెక్టర్
+	Curved Connector	వంపు కనెక్టర్
+	Custom dictionary	అనుకూల నిఘంటువు
+	Custom Margins…	అనుకూల మార్జిన్‌లు…
+	Custom mark:	అనుకూల గుర్తు:
+	Custom Properties	అనుకూల లక్షణాలు
+	Custom range	అనుకూల పరిధి
+	Custom size	అనుకూల పరిమాణం
+	Custom Table of Contents…	అనుకూల విషయ సూచిక…
+	Custom Watermark	అనుకూల వాటర్‌మార్క్
+	Custom Watermark…	అనుకూల వాటర్‌మార్క్…
+	Customize	అనుకూలీకరించు
+	Customize Keyboard	కీబోర్డ్‌ను అనుకూలీకరించు
+	Customize Quick Access Toolbar	త్వరిత యాక్సెస్ టూల్‌బార్‌ను అనుకూలీకరించు
+	Customize Quick Access Toolbar…	త్వరిత యాక్సెస్ టూల్‌బార్‌ను అనుకూలీకరించు…
+	Customize Ribbon	రిబ్బన్‌ను అనుకూలీకరించు
+	Customize the Ribbon…	రిబ్బన్‌ను అనుకూలీకరించు…
+	Cycle	చక్రం
+	Cyprus	సైప్రస్
+	Czech	చెక్
+	Danish	డానిష్
+	Dark Blue	ముదురు నీలం
+	Dark Mode	డార్క్ మోడ్
+	Dark page (white text on black)	ముదురు పేజీ (నలుపుపై తెలుపు టెక్స్ట్)
+	Dark Red	ముదురు ఎరుపు
+	Dark Variations	ముదురు వైవిధ్యాలు
+	Dark with Shadow	నీడతో ముదురు
+	Dark Yellow	ముదురు పసుపు
+	Darker −20%	మరింత ముదురు −20%
+	Darkroom	డార్క్‌రూమ్
+	Dash type	డ్యాష్ రకం
+	Data Labels	డేటా లేబుల్‌లు
+	Date & Time	తేదీ & సమయం
+	Date formats:	తేదీ ఫార్మాట్‌లు:
+	Date Picker Content Control	తేదీ ఎంపిక కంటెంట్ నియంత్రణ
+	Day	రోజు
+	Decibels	డెసిబెల్‌లు
+	Decimal	దశాంశం
+	Decorative	అలంకారం
+	Decorative objects only add visual interest: screen readers skip them.	అలంకార ఆబ్జెక్ట్‌లు చూడటానికి ఆకర్షణ కోసమే: స్క్రీన్ రీడర్‌లు వాటిని దాటవేస్తాయి.
+	Decorative Text	అలంకార టెక్స్ట్
+	Decorative Text Styles	అలంకార టెక్స్ట్ శైలులు
+	Decrease Indent	ఇండెంట్ తగ్గించు
+	Deep	లోతైన
+	Default (field language)	డిఫాల్ట్ (ఫీల్డ్ భాష)
+	Default font	డిఫాల్ట్ ఫాంట్
+	Default format saved.	డిఫాల్ట్ ఫార్మాట్ సేవ్ చేయబడింది.
+	Default formatting	డిఫాల్ట్ ఫార్మాటింగ్
+	Default local file location:	డిఫాల్ట్ స్థానిక ఫైల్ స్థానం:
+	Default Paragraph Font	డిఫాల్ట్ పేరా ఫాంట్
+	Default tab stops:	డిఫాల్ట్ ట్యాబ్ స్టాప్‌లు:
+	Define New Bullet	కొత్త బుల్లెట్‌ను నిర్వచించు
+	Define New Bullet…	కొత్త బుల్లెట్‌ను నిర్వచించు…
+	Define New Multilevel List	కొత్త బహుళ స్థాయి జాబితాను నిర్వచించు
+	Define New Multilevel List…	కొత్త బహుళ స్థాయి జాబితాను నిర్వచించు…
+	Define New Number Format	కొత్త సంఖ్యా ఫార్మాట్‌ను నిర్వచించు
+	Deflate	కుదించిన రూపం
+	Degrees	డిగ్రీలు
+	Delete All Comments in Document	పత్రంలోని అన్ని వ్యాఖ్యలను తొలగించు
+	Delete All Resolved Comments	పరిష్కరించిన అన్ని వ్యాఖ్యలను తొలగించు
+	Delete Around Caret in Equation	సమీకరణంలో కేరెట్ చుట్టూ తొలగించు
+	Delete Back in Equation	సమీకరణంలో వెనుకకు తొలగించు
+	Delete Blank Paragraphs	ఖాళీ పేరాలను తొలగించు
+	Delete Blank Paragraphs in the Whole Document	మొత్తం పత్రంలోని ఖాళీ పేరాలను తొలగించు
+	Delete Bookmark	బుక్‌మార్క్‌ను తొలగించు
+	Delete Cells	గడులను తొలగించు
+	Delete Clipboard Item	క్లిప్‌బోర్డ్ అంశాన్ని తొలగించు
+	Delete Columns	నిలువు వరుసలను తొలగించు
+	Delete Comment	వ్యాఖ్యను తొలగించు
+	Delete Current State	ప్రస్తుత స్థితిని తొలగించు
+	Delete in Equation	సమీకరణంలో తొలగించు
+	Delete Label	లేబుల్‌ను తొలగించు
+	Delete Next Word	తదుపరి పదాన్ని తొలగించు
+	Delete Previous Sentence	మునుపటి వాక్యాన్ని తొలగించు
+	Delete Previous Word	మునుపటి పదాన్ని తొలగించు
+	Delete Rows	అడ్డు వరుసలను తొలగించు
+	Delete Selected Ink	ఎంచుకున్న ఇంక్‌ను తొలగించు
+	Delete Table	పట్టికను తొలగించు
+	Delete Table Style	పట్టిక శైలిని తొలగించు
+	Deletions:	తొలగింపులు:
+	Delivery address:	డెలివరీ చిరునామా:
+	Delta Equal To	డెల్టా సమానం
+	Delta over arrow	బాణంపై డెల్టా
+	Demote	స్థాయి తగ్గించు
+	Demote to Body Text	ప్రధాన టెక్స్ట్‌కు స్థాయి తగ్గించు
+	Density:	సాంద్రత:
+	Derivative as a limit	అవధిగా అవకలజం
+	Describe what this object shows, for people who can't see it.	ఈ ఆబ్జెక్ట్‌ను చూడలేని వారి కోసం, ఇది ఏమి చూపుతుందో వివరించండి.
+	Describe what this table shows, for people who can't see it.	ఈ పట్టికను చూడలేని వారి కోసం, ఇది ఏమి చూపుతుందో వివరించండి.
+	Design	డిజైన్
+	Design Mode	డిజైన్ మోడ్
+	Detach Template	టెంప్లేట్‌ను వేరు చేయి
+	Detect language automatically	భాషను స్వయంచాలకంగా గుర్తించు
+	Devanagari	దేవనాగరి
+	Developer	డెవలపర్
+	development build	డెవలప్‌మెంట్ బిల్డ్
+	Diagonal Dots	వికర్ణ చుక్కలు
+	Diagram	రేఖాచిత్రం
+	Diagram Design	రేఖాచిత్రం డిజైన్
+	Diagram Styles	రేఖాచిత్రం శైలులు
+	Dictate	చెప్పి రాయించు
+	Dictionaries	నిఘంటువులు
+	Dictionaries folder:	నిఘంటువుల ఫోల్డర్:
+	Dictionary file:	నిఘంటువు ఫైల్:
+	Dictionary files	నిఘంటువు ఫైల్‌లు
+	Different First Page	మొదటి పేజీ భిన్నంగా
+	Different Odd & Even Pages	బేసి & సరి పేజీలు భిన్నంగా
+	Differential	అవకలని
+	Differential theta	అవకలని థీటా
+	Differential x	అవకలని x
+	Differential y	అవకలని y
+	Differentials	అవకలనులు
+	Direct formatting	నేరు ఫార్మాటింగ్
+	Directory	డైరెక్టరీ
+	Discard recovery copy	పునరుద్ధరణ కాపీని విస్మరించు
+	Discard the recovery copy of {name}?	{name} పునరుద్ధరణ కాపీని విస్మరించాలా?
+	Discard…	విస్మరించు…
+	Discord community	Discord కమ్యూనిటీ
+	Display for Review	సమీక్ష కోసం ప్రదర్శన
+	Display server:	డిస్‌ప్లే సర్వర్:
+	Display text	ప్రదర్శించే టెక్స్ట్
+	Distance from text	టెక్స్ట్ నుండి దూరం
+	Distance from text:	టెక్స్ట్ నుండి దూరం:
+	Distribute Columns	నిలువు వరుసలను సమానంగా పంచు
+	Distribute letters	అక్షరాలను సమానంగా పంచు
+	Distribute Rows	అడ్డు వరుసలను సమానంగా పంచు
+	Distribute spacing	అంతరాన్ని సమానంగా పంచు
+	Distributed	సమానంగా పంచినది
+	Do Not Check Spelling or Grammar	అక్షరక్రమం లేదా వ్యాకరణాన్ని తనిఖీ చేయవద్దు
+	Do not check spelling or grammar	అక్షరక్రమం లేదా వ్యాకరణాన్ని తనిఖీ చేయవద్దు
+	DO NOT COPY	కాపీ చేయవద్దు
+	Do Not Show in TOC	విషయ సూచికలో చూపవద్దు
+	Dock Left	ఎడమ వైపు డాక్ చేయి
+	Dock Right	కుడి వైపు డాక్ చేయి
+	Document background	పత్రం నేపథ్యం
+	Document End	పత్రం ముగింపు
+	Document fitted to 1 page (font: -2.0 pt, spacing: 88%).	పత్రం 1 పేజీలో సరిపోయేలా అమర్చబడింది (ఫాంట్: -2.0 pt, అంతరం: 88%).
+	Document Fonts	పత్రంలోని ఫాంట్‌లు
+	Document Formatting	పత్రం ఫార్మాటింగ్
+	Document Grid	పత్రం గ్రిడ్
+	Document Information	పత్రం సమాచారం
+	Document name	పత్రం పేరు
+	Document Preferences	పత్రం ప్రాధాన్యతలు
+	Document Property	పత్రం లక్షణం
+	Document Setup	పత్రం సెటప్
+	Document Start	పత్రం ప్రారంభం
+	Document Tabs	పత్రం ట్యాబ్‌లు
+	Document template:	పత్రం టెంప్లేట్:
+	Document Text	పత్రం టెక్స్ట్
+	Document1	పత్రం1
+	Document\nPreferences	పత్రం\nప్రాధాన్యతలు
+	Documents you open will show up here.	మీరు తెరిచే పత్రాలు ఇక్కడ కనిపిస్తాయి.
+	Does not contain	కలిగి లేదు
+	Dominican Republic	డొమినికన్ రిపబ్లిక్
+	Don't add space between paragraphs of the same style	ఒకే శైలిలోని పేరాల మధ్య అంతరాన్ని జోడించవద్దు
+	Don't capitalize after:	వీటి తర్వాత పెద్ద అక్షరం చేయవద్దు:
+	Don't hyphenate	హైఫనేట్ చేయవద్దు
+	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Zotero, Mendeley లేదా EndNote ఉల్లేఖనాలను, గ్రంథ పట్టికలను చదవవద్దు
+	Don't Replace	భర్తీ చేయవద్దు
+	Don't show again	మళ్లీ చూపవద్దు
+	Don't show this again	దీన్ని మళ్లీ చూపవద్దు
+	Dot dash	చుక్క డ్యాష్
+	Dot-dash	చుక్క-డ్యాష్
+	Dot-dot-dash	చుక్క-చుక్క-డ్యాష్
+	Double	డబుల్
+	Double Bar	డబుల్ బార్
+	Double Closing Quote	ముగింపు డబుల్ కొటేషన్ గుర్తు
+	Double Dot	రెండు చుక్కలు
+	Double Integral	ద్వి సమాకలని
+	Double Integral with Limits	అవధులతో ద్వి సమాకలని
+	Double Integral with Stacked Limits	పైన, కింద అవధులతో ద్వి సమాకలని
+	Double Left Arrow with Text Above	పైన టెక్స్ట్‌తో డబుల్ ఎడమ బాణం
+	Double Left Arrow with Text Below	కింద టెక్స్ట్‌తో డబుల్ ఎడమ బాణం
+	Double Left Right Arrow with Text Above	పైన టెక్స్ట్‌తో డబుల్ ఎడమ-కుడి బాణం
+	Double Left Right Arrow with Text Below	కింద టెక్స్ట్‌తో డబుల్ ఎడమ-కుడి బాణం
+	Double Opening Quote	ప్రారంభ డబుల్ కొటేషన్ గుర్తు
+	Double Right Arrow with Text Above	పైన టెక్స్ట్‌తో డబుల్ కుడి బాణం
+	Double Right Arrow with Text Below	కింద టెక్స్ట్‌తో డబుల్ కుడి బాణం
+	Double Spacing	డబుల్ అంతరం
+	Double Square Brackets	డబుల్ చతురస్ర బ్రాకెట్‌లు
+	Double Strikethrough	డబుల్ కొట్టివేత
+	Double strikethrough	డబుల్ కొట్టివేత
+	Double summation	ద్వి సంకలనం
+	Double Underline	డబుల్ అండర్‌లైన్
+	Double Vertical Bars	జంట నిలువు గీతలు
+	Doughnut	డోనట్
+	Download the font. If it comes as a .zip file, unpack it.	ఫాంట్‌ను డౌన్‌లోడ్ చేయండి. అది .zip ఫైల్‌గా వస్తే, దాన్ని అన్‌ప్యాక్ చేయండి.
+	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	డౌన్‌లోడ్ చేయడం ఆఫ్‌లో ఉంది. భాషను జోడించు… లేదా ఇన్‌స్టాల్ చేయి క్లిక్ చేస్తే అది ఆన్ అవుతుంది: అప్పుడు WordCraft భాషా ప్యాక్‌లను, ఫాంట్‌లను GitHub నుండి డౌన్‌లోడ్ చేస్తుంది.
+	Downloading the {language} dictionary…	{language} నిఘంటువును డౌన్‌లోడ్ చేస్తోంది…
+	DRAFT	చిత్తుప్రతి
+	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	పట్టికను గీయడానికి దీర్ఘచతురస్రాన్ని లాగండి, లేదా గడులను విభజించడానికి వాటి మీదుగా గీతను లాగండి. Esc నొక్కితే ఆగుతుంది.
+	Drag its edge to resize it.	పరిమాణం మార్చడానికి దాని అంచును లాగండి.
+	Drag to move the column.	నిలువు వరుసను తరలించడానికి లాగండి.
+	Draw Ink	ఇంక్‌తో గీయి
+	Draw Table	పట్టికను గీయి
+	Draw\nTable	పట్టికను\nగీయి
+	Drawing Canvas	డ్రాయింగ్ కాన్వాస్
+	Drawing Tools	డ్రాయింగ్ సాధనాలు
+	Drawing\nCanvas	డ్రాయింగ్\nకాన్వాస్
+	Drop Cap	డ్రాప్ క్యాప్
+	Drop cap	డ్రాప్ క్యాప్
+	Drop Cap Options…	డ్రాప్ క్యాప్ ఎంపికలు…
+	drop caps can't go in a table	డ్రాప్ క్యాప్‌లను పట్టికలో ఉంచడం సాధ్యం కాదు
+	Drop-Down List Content Control	డ్రాప్-డౌన్ జాబితా కంటెంట్ నియంత్రణ
+	Dropped	టెక్స్ట్‌లోకి దించినది
+	Drops all formatting and pastes plain text.	ఫార్మాటింగ్ మొత్తాన్ని వదిలేసి సాదా టెక్స్ట్‌ను అతికిస్తుంది.
+	duplicate, clone	నకలు, డూప్లికేట్, క్లోన్
+	E-mail Address	ఇమెయిల్ చిరునామా
+	E-mail address:	ఇమెయిల్ చిరునామా:
+	E-mail Messages	ఇమెయిల్ సందేశాలు
+	East	తూర్పు
+	East Asian	తూర్పు ఆసియా
+	Ecuador	ఈక్వెడార్
+	Edit Comment	వ్యాఖ్యను సవరించు
+	Edit Data	డేటాను సవరించు
+	Edit Document	పత్రాన్ని సవరించు
+	Edit Equation	సమీకరణాన్ని సవరించు
+	Edit Field Code	ఫీల్డ్ కోడ్‌ను సవరించు
+	Edit Field…	ఫీల్డ్‌ను సవరించు…
+	Edit Footer	ఫుటర్‌ను సవరించు
+	Edit Header	హెడర్‌ను సవరించు
+	Edit Hyperlink	హైపర్‌లింక్‌ను సవరించు
+	Edit Individual Documents…	విడివిడి పత్రాలను సవరించు…
+	Edit Items	అంశాలను సవరించు
+	Edit Recipient List	గ్రహీతల జాబితాను సవరించు
+	Edit Source	మూలాన్ని సవరించు
+	Edit\nData	డేటాను\nసవరించు
+	Edit\nRecipient List	గ్రహీతల జాబితాను\nసవరించు
+	Edited	సవరించబడింది
+	Editing endnote	చివరి సూచికను సవరిస్తున్నారు
+	Editing footnote	పాదసూచికను సవరిస్తున్నారు
+	Editing header/footer	హెడర్/ఫుటర్‌ను సవరిస్తున్నారు
+	Editing in this document is restricted.	ఈ పత్రంలో సవరించడం పరిమితం చేయబడింది.
+	Editing — edit the document directly	సవరించడం — పత్రాన్ని నేరుగా సవరించండి
+	Edition	ఎడిషన్
+	Editor	సంపాదకుడు
+	Egypt	ఈజిప్ట్
+	El Salvador	ఎల్ సాల్వడార్
+	Elbow Arrow Connector	మలుపు బాణం కనెక్టర్
+	Elbow Connector	మలుపు కనెక్టర్
+	Emphasis	ఉద్ఘాటన
+	Emphasis Mark	ఉద్ఘాటన గుర్తు
+	Empty Matrices	ఖాళీ మాత్రికలు
+	Enclose Characters	అక్షరాలను ఆకారంలో ఉంచు
+	Enclosure	చుట్టూ ఉండే ఆకారం
+	Encrypt with Password	పాస్‌వర్డ్‌తో ఎన్‌క్రిప్ట్ చేయి
+	Encrypt with Password…	పాస్‌వర్డ్‌తో ఎన్‌క్రిప్ట్ చేయి…
+	End	ముగింపు
+	End of document	పత్రం చివర
+	End of section	విభాగం చివర
+	End of Word	పదం ముగింపు
+	Endnote Mark	చివరి సూచిక గుర్తు
+	Endnote Reference	చివరి సూచిక గుర్తు
+	Endnote Text	చివరి సూచిక టెక్స్ట్
+	Endnotes	చివరి సూచికలు
+	Endnotes to footnotes	చివరి సూచికలను పాదసూచికలుగా
+	English (Australia)	ఇంగ్లీష్ (ఆస్ట్రేలియా)
+	English (Canada)	ఇంగ్లీష్ (కెనడా)
+	English (India)	ఇంగ్లీష్ (భారతదేశం)
+	English (Ireland)	ఇంగ్లీష్ (ఐర్లాండ్)
+	English (New Zealand)	ఇంగ్లీష్ (న్యూజిలాండ్)
+	English (South Africa)	ఇంగ్లీష్ (దక్షిణాఫ్రికా)
+	English (United Kingdom)	ఇంగ్లీష్ (యునైటెడ్ కింగ్‌డమ్)
+	English (United States)	ఇంగ్లీష్ (యునైటెడ్ స్టేట్స్)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	ఇంగ్లీష్, ఈ పత్రంలోని భాషలు, ఇన్‌స్టాల్ చేసిన ప్రతి భాషా ప్యాక్. భాషా ప్యాక్‌లు అక్షరక్రమ నిఘంటువులను, హైఫనేషన్‌ను జోడిస్తాయి.
+	Engrave	చెక్కినట్లు
+	Enlarge symbol	గుర్తును పెద్దది చేయి
+	Enter a number.	సంఖ్యను నమోదు చేయండి.
+	Enter formatting for number:	సంఖ్యకు ఫార్మాటింగ్‌ను నమోదు చేయండి:
+	Enter in Equation	సమీకరణంలో Enter
+	Entire caption	మొత్తం క్యాప్షన్
+	Entry marked.	నమోదు గుర్తించబడింది.
+	Envelope #10	కవరు #10
+	Envelope Address	కవరు చిరునామా
+	Envelope Return	కవరు పంపినవారి చిరునామా
+	Envelope size:	కవరు పరిమాణం:
+	Envelopes	కవర్లు
+	Equal by Definition	నిర్వచనం ప్రకారం సమానం
+	Equal column width	నిలువు వరుసలకు సమాన వెడల్పు
+	Equal Equal	సమానం సమానం
+	Equal to	దీనికి సమానం
+	Equals:	సమానం:
+	Equation	సమీకరణం
+	Equation frame	సమీకరణం ఫ్రేమ్
+	Equation Gallery	సమీకరణాల గ్యాలరీ
+	Equation Info	సమీకరణం సమాచారం
+	Equation Number	సమీకరణం సంఖ్య
+	Equation Options	సమీకరణం ఎంపికలు
+	Equation options	సమీకరణం ఎంపికలు
+	Equatorial Guinea	ఈక్వటోరియల్ గినియా
+	Erase Ink	ఇంక్‌ను చెరిపివేయి
+	Error! Bookmark not defined.	లోపం! బుక్‌మార్క్ నిర్వచించబడలేదు.
+	Error! Reference source not found.	లోపం! రిఫరెన్స్ మూలం కనబడలేదు.
+	Errors ({n})	లోపాలు ({n})
+	Escape	ఎస్కేప్
+	Esperanto	ఎస్పెరాంటో
+	Estonian	ఎస్టోనియన్
+	Euler's identity	ఆయిలర్ సర్వసమీకరణం
+	Even Banded Columns	సరి పట్టీల నిలువు వరుసలు
+	Even Banded Rows	సరి పట్టీల అడ్డు వరుసలు
+	Even Page	సరి పేజీ
+	Every change is recorded as a tracked change.	ప్రతి మార్పు ట్రాక్ చేసిన మార్పుగా నమోదవుతుంది.
+	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	ప్రతి కమాండ్ స్క్రిప్ట్‌లకు, AI ఏజెంట్‌లకు అందుబాటులో ఉంది: MCP సర్వర్ కోసం `wordcraft-cli mcp`ను అమలు చేయండి, లేదా JSON నియంత్రణ ఛానెల్ కోసం యాప్‌ను `--control <port>`తో ప్రారంభించండి.
+	Every field needs a name.	ప్రతి ఫీల్డ్‌కు పేరు అవసరం.
+	Everyone	అందరూ
+	Exactly	ఖచ్చితంగా
+	Exactly {n}	ఖచ్చితంగా {n}
+	Exceptions…	మినహాయింపులు…
+	Executive	ఎగ్జిక్యూటివ్
+	Existing File or Web Page	ఇప్పటికే ఉన్న ఫైల్ లేదా వెబ్ పేజీ
+	Exit Focus	ఫోకస్ నుండి నిష్క్రమించు
+	Exit Focus (Esc)	ఫోకస్ నుండి నిష్క్రమించు (Esc)
+	Expand (Alt-click: all groups)	విస్తరించు (Alt-క్లిక్: అన్ని సమూహాలు)
+	Expand all pages	అన్ని పేజీలను విస్తరించు
+	Expand column	నిలువు వరుసను విస్తరించు
+	Expand or Collapse Heading	హెడింగ్‌ను విస్తరించు లేదా ముడుచు
+	Expand Panels	ప్యానెల్‌లను విస్తరించు
+	Expand Selection	ఎంచుకున్నదాన్ని విస్తరించు
+	Expand {row}	{row}ను విస్తరించు
+	Exponential	ఘాతీయ
+	Exponential series	ఘాతీయ శ్రేణి
+	Export Page as PNG	పేజీని PNGగా ఎగుమతి చేయి
+	Extend Selection	ఎంచుకున్నదాన్ని విస్తరించు
+	Extend Selection by Units	ఎంచుకున్నదాన్ని యూనిట్‌ల వారీగా విస్తరించు
+	Extra space	అదనపు స్పేస్
+	eyedropper, dropper	ఐడ్రాపర్, డ్రాపర్
+	Facing Pages	ఎదురెదురు పేజీలు
+	Faster: {command} is {key} on the keyboard.	మరింత వేగంగా: {command} కోసం కీబోర్డ్‌లో {key} నొక్కండి.
+	Favorite {row}	{row}ను ఇష్టమైనదిగా గుర్తించు
+	Feet	అడుగులు
+	Feet & Inches	అడుగులు & అంగుళాలు
+	Field Code	ఫీల్డ్ కోడ్
+	Field code:	ఫీల్డ్ కోడ్:
+	Field Codes	ఫీల్డ్ కోడ్‌లు
+	Field codes	ఫీల్డ్ కోడ్‌లు
+	Field codes:	ఫీల్డ్ కోడ్‌లు:
+	Field name	ఫీల్డ్ పేరు
+	Field name:	ఫీల్డ్ పేరు:
+	Field names must be different.	ఫీల్డ్ పేర్లు వేర్వేరుగా ఉండాలి.
+	Field names:	ఫీల్డ్ పేర్లు:
+	Field:	ఫీల్డ్:
+	Field…	ఫీల్డ్…
+	Figure	బొమ్మ
+	Figures	అంకెలు
+	File locations	ఫైల్ స్థానాలు
+	File type	ఫైల్ రకం
+	File type: {type}	ఫైల్ రకం: {type}
+	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	ఫైల్ › కొత్తది ఇక్కడ ఉన్న .dotx, .dotm టెంప్లేట్‌లను వ్యక్తిగతం కింద చూపుతుంది; Word టెంప్లేట్‌గా సేవ్ చేయి ఇక్కడి నుండే ప్రారంభమవుతుంది.
+	Files you open show here.	మీరు తెరిచే ఫైల్‌లు ఇక్కడ కనిపిస్తాయి.
+	Fill color:	నింపు రంగు:
+	Filling in forms	ఫారమ్‌లను పూరించడం
+	Film	సినిమా
+	Filter and Sort	ఫిల్టర్ చేసి క్రమపరచు
+	Filter by class	వర్గం వారీగా ఫిల్టర్ చేయి
+	Filter comments	వ్యాఖ్యలను ఫిల్టర్ చేయి
+	Filter Recipients	గ్రహీతలను ఫిల్టర్ చేయి
+	Filtering {filters}	ఫిల్టర్‌లు: {filters}
+	Find in list:	జాబితాలో కనుగొను:
+	Find Next Editable Region	సవరించదగిన తదుపరి ప్రాంతాన్ని కనుగొను
+	Find options	కనుగొనే ఎంపికలు
+	Find Previous	మునుపటిది కనుగొను
+	Find Recipient	గ్రహీతను కనుగొను
+	Find text	టెక్స్ట్‌ను కనుగొను
+	Find What Expression	కనుగొనాల్సిన వ్యక్తీకరణ
+	Find What Text	కనుగొనాల్సిన టెక్స్ట్
+	Find what:	కనుగొనాల్సినది:
+	Find whole words only	పూర్తి పదాలను మాత్రమే కనుగొను
+	Find “{text}” in the document	పత్రంలో “{text}”ను కనుగొను
+	Finding printers…	ప్రింటర్‌లను కనుగొంటోంది…
+	Finish & Merge	ముగించి మెర్జ్ చేయి
+	Finish &\nMerge	ముగించి\nమెర్జ్ చేయి
+	Finished	ముగిసింది
+	Finland	ఫిన్లాండ్
+	Finnish	ఫిన్నిష్
+	First Column	మొదటి నిలువు వరుస
+	First line	మొదటి పంక్తి
+	First line:	మొదటి పంక్తి:
+	First Name	మొదటి పేరు
+	First Record	మొదటి రికార్డ్
+	First row of data contains column headers	డేటా మొదటి అడ్డు వరుసలో నిలువు వరుసల హెడర్‌లు ఉన్నాయి
+	Fit One Page	ఒక పేజీలో అమర్చు
+	Fit\nOne Page	ఒక పేజీలో\nఅమర్చు
+	Fix Position on Page	పేజీలో స్థానాన్ని స్థిరపరచు
+	Fixed Column Width	స్థిర నిలువు వరుస వెడల్పు
+	Flat OpenDocument Text (*.fodt)	ఫ్లాట్ OpenDocument టెక్స్ట్ (*.fodt)
+	Float	ఫ్లోట్
+	Floor	ఫ్లోర్
+	Folder agents can open from	ఏజెంట్‌లు ఫైల్‌లను తెరవగల ఫోల్డర్
+	Folder agents can save to	ఏజెంట్‌లు ఫైల్‌లను సేవ్ చేయగల ఫోల్డర్
+	Folder path	ఫోల్డర్ మార్గం
+	Folder unavailable	ఫోల్డర్ అందుబాటులో లేదు
+	Follow number with:	సంఖ్య తర్వాత ఉంచాల్సినది:
+	font '{family}' is not installed; text may render using a fallback face	'{family}' ఫాంట్ ఇన్‌స్టాల్ చేయలేదు; టెక్స్ట్ ప్రత్యామ్నాయ ఫాంట్‌తో కనిపించవచ్చు
+	Font Color	ఫాంట్ రంగు
+	Font color	ఫాంట్ రంగు
+	Font color:	ఫాంట్ రంగు:
+	Font Dialog	ఫాంట్ డైలాగ్
+	Font information is loading.	ఫాంట్ సమాచారం లోడ్ అవుతోంది.
+	Font Preview Size	ఫాంట్ ప్రివ్యూ పరిమాణం
+	Font preview: {family}	ఫాంట్ ప్రివ్యూ: {family}
+	Font Technology	ఫాంట్ సాంకేతికత
+	font, typeface	ఫాంట్, అక్షర రూపం, టైప్‌ఫేస్
+	Font: {font}	ఫాంట్: {font}
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	ఫాంట్‌లు లైసెన్స్ నిబంధనలతో వస్తాయి. డౌన్‌లోడ్ పేజీలో ప్రచురణకర్త నిబంధనలను చదవండి: వాటిని పాటించడం మీ బాధ్యత.
+	Font…	ఫాంట్…
+	Footer	ఫుటర్
+	Footer Margin	ఫుటర్ మార్జిన్
+	Footnote and Endnote	పాదసూచిక మరియు చివరి సూచిక
+	Footnote Mark	పాదసూచిక గుర్తు
+	Footnote Reference	పాదసూచిక గుర్తు
+	Footnote Text	పాదసూచిక టెక్స్ట్
+	Footnotes	పాదసూచికలు
+	Footnotes and endnotes	పాదసూచికలు మరియు చివరి సూచికలు
+	Footnotes to endnotes	పాదసూచికలను చివరి సూచికలుగా
+	For which item:	ఏ అంశం కోసం:
+	Format Page Numbers	పేజీ సంఖ్యలను ఫార్మాట్ చేయి
+	Format Page Numbers…	పేజీ సంఖ్యలను ఫార్మాట్ చేయి…
+	Format Painter	ఫార్మాట్ పెయింటర్
+	Format Shape	ఆకారాన్ని ఫార్మాట్ చేయి
+	Format Shape Pane	ఆకారం ఫార్మాట్ పేన్
+	Format Shape…	ఆకారాన్ని ఫార్మాట్ చేయి…
+	Formatted	ఫార్మాట్ చేయబడింది
+	Formatted Text	ఫార్మాట్ చేసిన టెక్స్ట్
+	Formatting	ఫార్మాటింగ్
+	Formatting at Selection	ఎంచుకున్నచోట ఫార్మాటింగ్
+	Formatting exceptions	ఫార్మాటింగ్ మినహాయింపులు
+	Formatting marks	ఫార్మాటింగ్ గుర్తులు
+	Formatting saved for new documents:	కొత్త పత్రాల కోసం సేవ్ చేసిన ఫార్మాటింగ్:
+	Formatting, case changes, white space and tables are compared; the other settings are kept for later.	ఫార్మాటింగ్, అక్షరాల కేస్ మార్పులు, ఖాళీ స్థలం, పట్టికలు పోల్చబడతాయి; మిగతా సెట్టింగ్‌లు తర్వాతి కోసం ఉంచబడతాయి.
+	Formula	సూత్రం
+	Formula:	సూత్రం:
+	Forward	ముందుకు
+	Fraction	భిన్నం
+	Fractions (1/2) as fraction characters (½)	భిన్నాలను (1/2) భిన్న అక్షరాలుగా (½)
+	Frames	ఫ్రేమ్‌లు
+	Frames and effects	ఫ్రేమ్‌లు మరియు ప్రభావాలు
+	Frames/Second	ఫ్రేమ్‌లు/సెకను
+	France	ఫ్రాన్స్
+	French (France)	ఫ్రెంచ్ (ఫ్రాన్స్)
+	From Bottom Left Corner	దిగువ ఎడమ మూల నుండి
+	From Bottom Right Corner	దిగువ కుడి మూల నుండి
+	From Center	మధ్య నుండి
+	From text:	టెక్స్ట్ నుండి:
+	From Top Left Corner	ఎగువ ఎడమ మూల నుండి
+	From Top Right Corner	ఎగువ కుడి మూల నుండి
+	from Unicode (hex)	Unicode నుండి (హెక్స్)
+	From {name}	{name} నుండి
+	From:	నుండి:
+	Fuchsia	ఫ్యూషియా
+	Full page of the same label	ఒకే లేబుల్‌తో పూర్తి పేజీ
+	Full Saturation 100%	పూర్తి సంతృప్తత 100%
+	Full Screen View	పూర్తి తెర వీక్షణ
+	Full\nScreen	పూర్తి\nతెర
+	Function	ఫంక్షన్
+	Galician	గెలీషియన్
+	Gallery	గ్యాలరీ
+	Georgian	జార్జియన్
+	German (Germany)	జర్మన్ (జర్మనీ)
+	Germany	జర్మనీ
+	Get Add-ins	యాడ్-ఇన్‌లను పొందు
+	Get the Missing Fonts	లేని ఫాంట్‌లను పొందు
+	Get the Missing Fonts…	లేని ఫాంట్‌లను పొందు…
+	Getting the list of languages…	భాషల జాబితాను పొందుతోంది…
+	GitHub's request limit was reached. Try again later.	GitHub అభ్యర్థనల పరిమితి చేరుకుంది. తర్వాత మళ్లీ ప్రయత్నించండి.
+	Glow Colors	మెరుపు రంగులు
+	Go Back	వెనుకకు వెళ్లు
+	Go To	వెళ్లు
+	Go to	వెళ్లు
+	Go To (⌘⌥G)	వెళ్లు (⌘⌥G)
+	Go to Record	రికార్డ్‌కు వెళ్లు
+	Go to what:	దేనికి వెళ్లాలి:
+	Go To…	వెళ్లు…
+	Good afternoon	శుభ మధ్యాహ్నం
+	Good evening	శుభ సాయంత్రం
+	Good morning	శుభోదయం
+	GOST (name sort)	GOST (పేరు క్రమం)
+	GOST (title sort)	GOST (శీర్షిక క్రమం)
+	Grab bag	వివిధ అంశాలు
+	Gradient fill	గ్రేడియంట్ నింపడం
+	Gradient stops	గ్రేడియంట్ స్టాప్‌లు
+	Grammar built in	వ్యాకరణం అంతర్నిర్మితం
+	Grave	గ్రేవ్ గుర్తు
+	Gray 0%	బూడిద రంగు 0%
+	gray, grey	బూడిద రంగు, గ్రే
+	Gray-25%	బూడిద రంగు-25%
+	Gray-50%	బూడిద రంగు-50%
+	grayscale, greyscale	గ్రేస్కేల్, బూడిద రంగు ఛాయలు
+	Greater than	దీని కంటే ఎక్కువ
+	Greater than or equal	దీని కంటే ఎక్కువ లేదా సమానం
+	Greek	గ్రీక్
+	Greek Letters	గ్రీక్ అక్షరాలు
+	Green:	ఆకుపచ్చ:
+	Greeting Line	పలకరింపు పంక్తి
+	Greeting\nLine	పలకరింపు\nపంక్తి
+	Grid Table 1 Light	గ్రిడ్ పట్టిక 1 లేత
+	Grid Table 4 – Blue	గ్రిడ్ పట్టిక 4 – నీలం
+	Grid Table 4 – Green	గ్రిడ్ పట్టిక 4 – ఆకుపచ్చ
+	Grid Table 4 – Orange	గ్రిడ్ పట్టిక 4 – నారింజ రంగు
+	Grid Table 4 – Purple	గ్రిడ్ పట్టిక 4 – ఊదా
+	Gridlines	గ్రిడ్‌లైన్‌లు
+	Grouping Character Above	పైన సమూహ అక్షరం
+	Grouping Character Below	కింద సమూహ అక్షరం
+	Grow Font 1 Point	ఫాంట్‌ను 1 పాయింట్ పెంచు
+	Guatemala	గ్వాటెమాలా
+	Gujarati	గుజరాతీ
+	Gurmukhi	గురుముఖి
+	Gutter	గట్టర్
+	Handwritten	చేతిరాత
+	Hanging	హ్యాంగింగ్
+	Hanging Indent	హ్యాంగింగ్ ఇండెంట్
+	Hardness:	గట్టిదనం:
+	Hat	హ్యాట్
+	Header	హెడర్
+	Header & Footer	హెడర్ & ఫుటర్
+	Header Margin	హెడర్ మార్జిన్
+	Header Row	హెడర్ అడ్డు వరుస
+	Header row	హెడర్ అడ్డు వరుస
+	Header/Footer Position	హెడర్/ఫుటర్ స్థానం
+	Headers and footers	హెడర్‌లు మరియు ఫుటర్‌లు
+	Heading	హెడింగ్
+	Heading 1	హెడింగ్ 1
+	Heading 2	హెడింగ్ 2
+	Heading 3	హెడింగ్ 3
+	Heading styles (levels 1–{n})	హెడింగ్ శైలులు (స్థాయిలు 1–{n})
+	Heading text	హెడింగ్ టెక్స్ట్
+	Heading {n}	హెడింగ్ {n}
+	Heavy	చాలా మందం
+	Hebrew	హీబ్రూ
+	Hex color	హెక్స్ రంగు
+	Hidden bookmarks	దాచిన బుక్‌మార్క్‌లు
+	Hidden text is not shown unless you display it.	దాచిన టెక్స్ట్‌ను మీరు ప్రదర్శిస్తే తప్ప అది కనిపించదు.
+	Hide bar	పట్టీని దాచు
+	Hide Codes	కోడ్‌లను దాచు
+	Hide Font Classes	ఫాంట్ వర్గాలను దాచు
+	Hide from style lists	శైలి జాబితాల నుండి దాచు
+	Hide Ink	ఇంక్‌ను దాచు
+	Hide Quick Access Toolbar	త్వరిత యాక్సెస్ టూల్‌బార్‌ను దాచు
+	Hide styles	శైలులను దాచు
+	Hide White Space	ఖాళీ స్థలాన్ని దాచు
+	Hide\nInk	ఇంక్‌ను\nదాచు
+	Hierarchy	క్రమానుగతం
+	Highlight	హైలైట్
+	Highlight All	అన్నీ హైలైట్ చేయి
+	Highlight click	క్లిక్‌ను హైలైట్ చేయి
+	Highlight Merge Fields	మెర్జ్ ఫీల్డ్‌లను హైలైట్ చేయి
+	Highlight\nMerge Fields	మెర్జ్ ఫీల్డ్‌లను\nహైలైట్ చేయి
+	Highlighter	హైలైటర్
+numerals	Hindi	హిందీ
+	History Brush Source	చరిత్ర బ్రష్ మూలం
+	Hold {chord}	{chord} నొక్కి ఉంచండి
+	Honduras	హోండురాస్
+	Hong Kong SAR	హాంకాంగ్ SAR
+	Horizontal guide	అడ్డు గైడ్
+	Horizontal Line	అడ్డు గీత
+	How many pages the whole document has	మొత్తం పత్రంలో ఉన్న పేజీల సంఖ్య
+	How many pages this section has	ఈ విభాగంలో ఉన్న పేజీల సంఖ్య
+	How many words the document holds	పత్రంలో ఉన్న పదాల సంఖ్య
+	HTML Format	HTML ఫార్మాట్
+	Hue:	వర్ణం:
+	Hungarian	హంగేరియన్
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	ఇక్కడ ఉన్న Hunspell .aff, .dic ఫైల్‌లు (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) సిస్టమ్ ఫైల్‌ల కంటే ముందు ఉపయోగించబడతాయి.
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	ఇక్కడ ఉన్న Hunspell .aff, .dic ఫైల్‌లు (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) సిస్టమ్ ఫైల్‌ల కంటే ముందు ఉపయోగించబడతాయి.\nఇన్‌స్టాల్ చేసిన భాషా ప్యాక్ ఈ ఫోల్డర్ తర్వాత ఉపయోగించబడుతుంది.
+	Hyperbolic Cosecant Function	అతిపరావలయ కోసీకెంట్ ఫంక్షన్
+	Hyperbolic Cosine Function	అతిపరావలయ కొసైన్ ఫంక్షన్
+	Hyperbolic Cotangent Function	అతిపరావలయ కోటాంజెంట్ ఫంక్షన్
+	Hyperbolic Functions	అతిపరావలయ ఫంక్షన్‌లు
+	Hyperbolic Secant Function	అతిపరావలయ సీకెంట్ ఫంక్షన్
+	Hyperbolic Sine Function	అతిపరావలయ సైన్ ఫంక్షన్
+	Hyperbolic Tangent Function	అతిపరావలయ టాంజెంట్ ఫంక్షన్
+	Hyperlink	హైపర్‌లింక్
+	Hyphenate at:	ఇక్కడ హైఫనేట్ చేయి:
+	Hyphenate words in CAPS	పెద్ద అక్షరాల పదాలను హైఫనేట్ చేయి
+	Hyphenation Options…	హైఫనేషన్ ఎంపికలు…
+	Hyphenation zone:	హైఫనేషన్ ప్రాంతం:
+	Hyphens	హైఫన్‌లు
+	Hyphens (--) as dashes (—)	హైఫన్‌లను (--) డ్యాష్‌లుగా (—)
+	Hypotenuse	కర్ణం
+	Icelandic	ఐస్‌లాండిక్
+	Icon Color	చిహ్నం రంగు
+	Icons	చిహ్నాలు
+	Identity Matrices	తత్సమ మాత్రికలు
+	If you have the font file, add it with Add Font… at the end of this list.	మీ వద్ద ఫాంట్ ఫైల్ ఉంటే, ఈ జాబితా చివర ఉన్న ఫాంట్‌ను జోడించు… ద్వారా దాన్ని జోడించండి.
+	If…Then…Else	ఒకవేళ…అయితే…లేకపోతే
+	If…Then…Else…	ఒకవేళ…అయితే…లేకపోతే…
+	Ignore Once	ఈసారి విస్మరించు
+	Ignore punctuation characters	విరామ చిహ్నాలను విస్మరించు
+	Ignore web and file addresses	వెబ్ మరియు ఫైల్ చిరునామాలను విస్మరించు
+	Ignore white-space characters	ఖాళీ స్థల అక్షరాలను విస్మరించు
+	Ignore words in capitals	పెద్ద అక్షరాల పదాలను విస్మరించు
+	Ignore words with numbers	సంఖ్యలు ఉన్న పదాలను విస్మరించు
+	Illustrations	దృష్టాంత చిత్రాలు
+	image, picture, photo, img, bitmap	చిత్రం, ఫోటో, ఇమేజ్, బొమ్మ, బిట్‌మ్యాప్
+	Immersive	నిమగ్న
+	Immersive Reader	నిమగ్న రీడర్
+	Immersive\nReader	నిమగ్న\nరీడర్
+	Imported 1 source	1 మూలం దిగుమతి చేయబడింది
+	Imported {n} sources	{n} మూలాలు దిగుమతి చేయబడ్డాయి
+	In Default apps, choose WordCraft for the document types you want it to open.	డిఫాల్ట్ యాప్‌లలో, WordCraftతో తెరవాలనుకునే పత్రాల రకాలకు WordCraftను ఎంచుకోండి.
+	In equations, typing a name after a backslash replaces it with its symbol.	సమీకరణాలలో, బ్యాక్‌స్లాష్ తర్వాత పేరును టైప్ చేస్తే అది దాని గుర్తుతో భర్తీ అవుతుంది.
+	In Front of Text	టెక్స్ట్ ముందు
+	In Line with Text	టెక్స్ట్‌తో పాటు పంక్తిలో
+	In margin	మార్జిన్‌లో
+	In the margin	మార్జిన్‌లో
+	Include label and number	లేబుల్‌ను, సంఖ్యను చేర్చు
+	Include level number from:	స్థాయి సంఖ్యను ఇక్కడి నుండి చేర్చు:
+	Include page numbers	పేజీ సంఖ్యలను చేర్చు
+	Increase Indent	ఇండెంట్ పెంచు
+	Indent	ఇండెంట్
+	Indent from left	ఎడమ నుండి ఇండెంట్
+	Indent Leading Spaces	ప్రారంభ స్పేస్‌లను ఇండెంట్ చేయి
+	Indentation	ఇండెంటేషన్
+	Indented	ఇండెంట్ చేసినది
+	Indents	ఇండెంట్‌లు
+	Indents and Spacing	ఇండెంట్‌లు మరియు అంతరం
+	Indents to Leading Spaces	ఇండెంట్‌లను ప్రారంభ స్పేస్‌లుగా
+	Index and Tables	ఇండెక్స్ మరియు పట్టికలు
+	Index Heading	ఇండెక్స్ హెడింగ్
+	Index {n}	ఇండెక్స్ {n}
+	India	భారతదేశం
+	Indic fonts	భారతీయ ఫాంట్‌లు
+	Indigo	ఇండిగో
+	Indonesian	ఇండోనేషియన్
+	Initial column width:	ప్రారంభ నిలువు వరుస వెడల్పు:
+	Initials:	పొడి అక్షరాలు:
+	Ink	ఇంక్
+	Ink Equation	ఇంక్ సమీకరణం
+	Ink Replay	ఇంక్ రీప్లే
+	Ink to Math	ఇంక్ నుండి గణితం
+	Ink to Shape	ఇంక్ నుండి ఆకారం
+	Ink to\nMath	ఇంక్ నుండి\nగణితం
+	Ink to\nShape	ఇంక్ నుండి\nఆకారం
+	Ink\nReplay	ఇంక్\nరీప్లే
+	Inline	ఇన్‌లైన్
+	Input Format	ఇన్‌పుట్ ఫార్మాట్
+	Insert Above	పైన చొప్పించు
+	Insert Below	కింద చొప్పించు
+	Insert Blank Paragraphs Between	మధ్యలో ఖాళీ పేరాలను చొప్పించు
+	Insert Caption	క్యాప్షన్‌ను చొప్పించు
+	Insert Caption…	క్యాప్షన్‌ను చొప్పించు…
+	Insert Chart	చార్ట్‌ను చొప్పించు
+	Insert Citation	ఉల్లేఖనాన్ని చొప్పించు
+	Insert Columns to the Left	ఎడమ వైపు నిలువు వరుసలను చొప్పించు
+	Insert Columns to the Right	కుడి వైపు నిలువు వరుసలను చొప్పించు
+	Insert Date Field	తేదీ ఫీల్డ్‌ను చొప్పించు
+	Insert Diagram	రేఖాచిత్రాన్ని చొప్పించు
+	Insert Endnote	చివరి సూచికను చొప్పించు
+	Insert Footnote	పాదసూచికను చొప్పించు
+	Insert Hyperlink	హైపర్‌లింక్‌ను చొప్పించు
+	Insert Index	ఇండెక్స్‌ను చొప్పించు
+	Insert Left	ఎడమ వైపు చొప్పించు
+	Insert Merge Field	మెర్జ్ ఫీల్డ్‌ను చొప్పించు
+	Insert Merge\nField	మెర్జ్ ఫీల్డ్‌ను\nచొప్పించు
+	Insert New Equation	కొత్త సమీకరణాన్ని చొప్పించు
+	Insert one text or another, depending on a field's value.	ఫీల్డ్ విలువను బట్టి ఒక టెక్స్ట్‌ను లేదా మరొక టెక్స్ట్‌ను చొప్పించండి.
+	Insert Page Field	పేజీ ఫీల్డ్‌ను చొప్పించు
+	Insert reference to:	దీనికి రిఫరెన్స్‌ను చొప్పించు:
+	Insert Right	కుడి వైపు చొప్పించు
+	Insert Row or Column by Clicking	క్లిక్ చేసి అడ్డు లేదా నిలువు వరుసను చొప్పించు
+	Insert Rows Above	పైన అడ్డు వరుసలను చొప్పించు
+	Insert Rows Below	కింద అడ్డు వరుసలను చొప్పించు
+	Insert Shapes	ఆకారాలను చొప్పించు
+	Insert SmartArt	SmartArtను చొప్పించు
+	Insert Spike	సేకరణను చొప్పించు
+	Insert Structure	నిర్మాణాన్ని చొప్పించు
+	Insert Symbol	గుర్తును చొప్పించు
+	Insert Table	పట్టికను చొప్పించు
+	Insert Table of Authorities	న్యాయ ఆధారాల పట్టికను చొప్పించు
+	Insert Table of Figures	బొమ్మల పట్టికను చొప్పించు
+	Insert Table…	పట్టికను చొప్పించు…
+	Insert Time Field	సమయం ఫీల్డ్‌ను చొప్పించు
+	Insert\nAbove	పైన\nచొప్పించు
+	Insert\nCaption	క్యాప్షన్‌ను\nచొప్పించు
+	Insert\nCitation	ఉల్లేఖనాన్ని\nచొప్పించు
+	Insert\nFootnote	పాదసూచికను\nచొప్పించు
+	Inserted	చొప్పించబడింది
+	Insertions and Deletions	చొప్పింపులు మరియు తొలగింపులు
+	Insertions:	చొప్పింపులు:
+	Inside Borders	లోపలి అంచులు
+	Inside Horizontal Border	లోపలి అడ్డు అంచు
+	Inside Vertical Border	లోపలి నిలువు అంచు
+	Inside:	లోపల:
+	Inspect Styles at Selection	ఎంచుకున్నచోట శైలులను పరిశీలించు
+	Install	ఇన్‌స్టాల్ చేయి
+	Install ({size})	ఇన్‌స్టాల్ చేయి ({size})
+	Install Language Pack	భాషా ప్యాక్‌ను ఇన్‌స్టాల్ చేయి
+	Install spelling ({size})	అక్షరక్రమాన్ని ఇన్‌స్టాల్ చేయి ({size})
+	Installed	ఇన్‌స్టాల్ చేయబడింది
+	Installing turns on downloading of fonts and Language packs from GitHub.	ఇన్‌స్టాల్ చేస్తే GitHub నుండి ఫాంట్‌లను, భాషా ప్యాక్‌లను డౌన్‌లోడ్ చేయడం ఆన్ అవుతుంది.
+	Installing…	ఇన్‌స్టాల్ చేస్తోంది…
+	Installing… {percent}%	ఇన్‌స్టాల్ చేస్తోంది… {percent}%
+	Institution	సంస్థ
+	Integral	సమాకలని
+	Integral of e^(−x²)	e^(−x²) సమాకలని
+	Integral with Limits	అవధులతో సమాకలని
+	Integral with Stacked Limits	పైన, కింద అవధులతో సమాకలని
+	Integrals	సమాకలనులు
+	Intense Emphasis	గాఢ ఉద్ఘాటన
+	Intense Quote	గాఢ కొటేషన్
+	Intense Reference	గాఢ రిఫరెన్స్
+	Interface language:	ఇంటర్‌ఫేస్ భాష:
+	Interface size:	ఇంటర్‌ఫేస్ పరిమాణం:
+	Interface theme:	ఇంటర్‌ఫేస్ థీమ్:
+	Interface\nTheme	ఇంటర్‌ఫేస్\nథీమ్
+	Internet addresses as links	ఇంటర్నెట్ చిరునామాలను లింక్‌లుగా
+	Intersection with Limits	అవధులతో ఛేదనం
+	Intersection with Lower Limit	దిగువ అవధితో ఛేదనం
+	Intersection with Subscript-Superscript Limits	సబ్‌స్క్రిప్ట్-సూపర్‌స్క్రిప్ట్ అవధులతో ఛేదనం
+	Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted.	సంఖ్యా నమోదు చెల్లదు. {low} మరియు {high} మధ్య సంఖ్య అవసరం. మునుపటి విలువ చేర్చబడింది.
+	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	సంఖ్యా నమోదు చెల్లదు. {low} మరియు {high} మధ్య విలువ అవసరం. మునుపటి విలువ చేర్చబడింది.
+	Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted.	సంఖ్యా నమోదు చెల్లదు. {low} మరియు {high} మధ్య పూర్ణ సంఖ్య అవసరం. మునుపటి విలువ చేర్చబడింది.
+	Inverse	విలోమ రంగులు
+	Inverse Cosecant Function	విలోమ కోసీకెంట్ ఫంక్షన్
+	Inverse Cosine Function	విలోమ కొసైన్ ఫంక్షన్
+	Inverse Cotangent Function	విలోమ కోటాంజెంట్ ఫంక్షన్
+	Inverse Functions	విలోమ ఫంక్షన్‌లు
+	Inverse Hyperbolic Cosecant Function	విలోమ అతిపరావలయ కోసీకెంట్ ఫంక్షన్
+	Inverse Hyperbolic Cosine Function	విలోమ అతిపరావలయ కొసైన్ ఫంక్షన్
+	Inverse Hyperbolic Cotangent Function	విలోమ అతిపరావలయ కోటాంజెంట్ ఫంక్షన్
+	Inverse Hyperbolic Functions	విలోమ అతిపరావలయ ఫంక్షన్‌లు
+	Inverse Hyperbolic Secant Function	విలోమ అతిపరావలయ సీకెంట్ ఫంక్షన్
+	Inverse Hyperbolic Sine Function	విలోమ అతిపరావలయ సైన్ ఫంక్షన్
+	Inverse Hyperbolic Tangent Function	విలోమ అతిపరావలయ టాంజెంట్ ఫంక్షన్
+	Inverse Secant Function	విలోమ సీకెంట్ ఫంక్షన్
+	Inverse Sine Function	విలోమ సైన్ ఫంక్షన్
+	Inverse Tangent Function	విలోమ టాంజెంట్ ఫంక్షన్
+	Ionosphere	ఐనోఆవరణం
+	Iraq	ఇరాక్
+	Ireland	ఐర్లాండ్
+	Irish	ఐరిష్
+	Is blank	ఖాళీగా ఉంది
+	Is not blank	ఖాళీగా లేదు
+	ISO 690 (author-date)	ISO 690 (రచయిత-తేదీ)
+	ISO 690 (numerical)	ISO 690 (సంఖ్యలతో)
+	Issue	సంచిక
+	Italy	ఇటలీ
+	Item Color	అంశం రంగు
+	Its dictionary couldn't be read: {reason}	దీని నిఘంటువును చదవడం సాధ్యం కాలేదు: {reason}
+	Its licence limits who may use it: read the terms first.	దీన్ని ఎవరు ఉపయోగించవచ్చో దీని లైసెన్స్ పరిమితం చేస్తుంది: ముందుగా నిబంధనలను చదవండి.
+	Jamaica	జమైకా
+	Join Lines	పంక్తులను కలుపు
+	Join the ArtCraft community on Discord	Discordలో ArtCraft కమ్యూనిటీలో చేరండి
+	Join us on Discord: discord.gg/artcraft	Discordలో మాతో చేరండి: discord.gg/artcraft
+	Jordan	జోర్డాన్
+	Journal	జర్నల్
+	Journal article	జర్నల్ వ్యాసం
+	Just now	ఇప్పుడే
+	Justification of a display equation	ప్రదర్శన సమీకరణం అమరిక
+	Justified	రెండు వైపులా అమర్చినది
+	Justify low	రెండు వైపులా అమర్చు (తక్కువ)
+	Kannada	కన్నడ
+	Kazakhstan	కజకిస్తాన్
+	Keep Lines Together	పంక్తులను కలిపి ఉంచు
+	Keep lines together	పంక్తులను కలిపి ఉంచు
+	Keep Text Only	టెక్స్ట్‌ను మాత్రమే ఉంచు
+	Keep with Next	తదుపరిదానితో ఉంచు
+	Keep with next	తదుపరిదానితో ఉంచు
+	Keeps the fonts and formatting of the copied text.	కాపీ చేసిన టెక్స్ట్ ఫాంట్‌లను, ఫార్మాటింగ్‌ను ఉంచుతుంది.
+	Kerning for fonts:	ఈ ఫాంట్‌లకు కెర్నింగ్:
+	Keyboard shortcuts:	కీబోర్డ్ షార్ట్‌కట్‌లు:
+	Kuwait	కువైట్
+	Label changes with:	లేబుల్ దీనితో మారుతుంది:
+	Label:	లేబుల్:
+	Language data	భాషా డేటా
+	Language Packs	భాషా ప్యాక్‌లు
+	Language packs	భాషా ప్యాక్‌లు
+	Language packs aren't available in the browser	బ్రౌజర్‌లో భాషా ప్యాక్‌లు అందుబాటులో లేవు
+	Language packs aren't available in the browser.	బ్రౌజర్‌లో భాషా ప్యాక్‌లు అందుబాటులో లేవు.
+	Language packs come from a test source: {source}	భాషా ప్యాక్‌లు పరీక్ష మూలం నుండి వస్తున్నాయి: {source}
+	Language packs need the font store folder, and there is none on this computer.	భాషా ప్యాక్‌లకు ఫాంట్ స్టోర్ ఫోల్డర్ అవసరం, అది ఈ కంప్యూటర్‌లో లేదు.
+	Language Preferences…	భాషా ప్రాధాన్యతలు…
+	Languages	భాషలు
+	Large\nOperator	పెద్ద\nఆపరేటర్
+	Larger Thumbnails	పెద్ద థంబ్‌నెయిల్‌లు
+	Largest Only	అతిపెద్దది మాత్రమే
+	Lasso Select	లాసోతో ఎంచుకో
+	Lasso selection	లాసో ఎంపిక
+	Last Column	చివరి నిలువు వరుస
+	Last Modified	చివరిగా సవరించినది
+	Last Name	ఇంటి పేరు
+	Last Opened	చివరిగా తెరిచినది
+	Last Record	చివరి రికార్డ్
+	Last, First; Last, First	ఇంటి పేరు, పేరు; ఇంటి పేరు, పేరు
+	Latin	లాటిన్
+	Latin text font:	లాటిన్ టెక్స్ట్ ఫాంట్:
+	Latvian	లాట్వియన్
+	Layout & Properties	లేఅవుట్ & లక్షణాలు
+	Layout Summary	లేఅవుట్ సారాంశం
+	Layouts	లేఅవుట్‌లు
+	Leader	లీడర్
+	Leave a recipient out of the merge when a field has this value.	ఫీల్డ్‌కు ఈ విలువ ఉన్నప్పుడు గ్రహీతను మెర్జ్ నుండి వదిలివేయండి.
+	Leave Equation	సమీకరణం నుండి బయటకు వెళ్లు
+	Leave out the date and time of comments and tracked changes when saving	సేవ్ చేసేటప్పుడు వ్యాఖ్యల, ట్రాక్ చేసిన మార్పుల తేదీని, సమయాన్ని వదిలివేయి
+	Leave the equation (Esc)	సమీకరణం నుండి బయటకు వెళ్లు (Esc)
+	leave the equation first	ముందుగా సమీకరణం నుండి బయటకు వెళ్లండి
+	Leave the label out of the caption	క్యాప్షన్ నుండి లేబుల్‌ను వదిలివేయి
+	Lebanon	లెబనాన్
+	Left Arrow with Text Above	పైన టెక్స్ట్‌తో ఎడమ బాణం
+	Left Arrow with Text Below	కింద టెక్స్ట్‌తో ఎడమ బాణం
+	Left Border	ఎడమ అంచు
+	Left border	ఎడమ అంచు
+	Left Bracket Twice	ఎడమ బ్రాకెట్ రెండుసార్లు
+	Left indent	ఎడమ ఇండెంట్
+	Left Margin	ఎడమ మార్జిన్
+	Left Only	ఎడమ మాత్రమే
+	Left Right Arrow Above	పైన ఎడమ-కుడి బాణం
+	Left Right Arrow with Text Above	పైన టెక్స్ట్‌తో ఎడమ-కుడి బాణం
+	Left Right Arrow with Text Below	కింద టెక్స్ట్‌తో ఎడమ-కుడి బాణం
+	Left Subscript-Superscript	ఎడమ సబ్‌స్క్రిప్ట్-సూపర్‌స్క్రిప్ట్
+	Left-to-right	ఎడమ నుండి కుడికి
+	Left-to-Right Text Direction	ఎడమ నుండి కుడికి టెక్స్ట్ దిశ
+	Leftwards Arrow Above	పైన ఎడమ వైపు బాణం
+	Leftwards Harpoon Above	పైన ఎడమ వైపు హార్పూన్
+	Legal - Half	లీగల్ - సగం
+	Legal style numbering	చట్టపరమైన శైలి సంఖ్యల క్రమం
+	Legend	లెజెండ్
+	Less Contrast −20%	తక్కువ కాంట్రాస్ట్ −20%
+	Less than	దీని కంటే తక్కువ
+	Less than or equal	దీని కంటే తక్కువ లేదా సమానం
+	Let AI agents use this window	ఈ విండోను ఉపయోగించడానికి AI ఏజెంట్‌లను అనుమతించు
+template	Letter	లేఖ
+	Letter - Half	లెటర్ - సగం
+	Letter headings	అక్షరాల హెడింగ్‌లు
+	Letter-Like Symbols	అక్షరాల వంటి గుర్తులు
+	Letters	లేఖలు
+	Level 5	స్థాయి 5
+	Level 6	స్థాయి 6
+	Level 7	స్థాయి 7
+	Level 8	స్థాయి 8
+	Level 9	స్థాయి 9
+	Level {n}	స్థాయి {n}
+	Levels:	స్థాయిలు:
+	Licence: {licence}. Source: {source}	లైసెన్స్: {licence}. మూలం: {source}
+	License	లైసెన్స్
+	Licenses	లైసెన్స్‌లు
+	Liechtenstein	లీచ్‌టెన్‌స్టెయిన్
+	Light Variations	లేత వైవిధ్యాలు
+	Light with Outline	అవుట్‌లైన్‌తో లేత
+	Limit	అవధి
+	Limit and	అవధి మరియు
+	Limit and\nLog	అవధి మరియు\nలాగ్
+	Limit consecutive hyphens to:	వరుస హైఫన్‌ల పరిమితి:
+	Limit Example	అవధి ఉదాహరణ
+	Limit formatting to a selection of styles	ఫార్మాటింగ్‌ను ఎంపిక చేసిన శైలులకు పరిమితం చేయి
+	Line and Page Breaks	పంక్తి మరియు పేజీ విరామాలు
+	Line and Paragraph Spacing	పంక్తుల మరియు పేరాల అంతరం
+	Line between	మధ్యలో గీత
+	Line Break	పంక్తి విరామం
+	Line breaking	పంక్తి విభజన
+	Line End	పంక్తి ముగింపు
+	Line Number	పంక్తి సంఖ్య
+	Line Numbering Options…	పంక్తి సంఖ్యల ఎంపికలు…
+	Line Numbers	పంక్తి సంఖ్యలు
+	Line Spacing	పంక్తుల అంతరం
+	Line Spacing Options…	పంక్తుల అంతరం ఎంపికలు…
+	Line spacing:	పంక్తుల అంతరం:
+	Line Start	పంక్తి ప్రారంభం
+	Linear Diagonal - Bottom Left to Top Right	లీనియర్ వికర్ణం - దిగువ ఎడమ నుండి ఎగువ కుడికి
+	Linear Diagonal - Bottom Right to Top Left	లీనియర్ వికర్ణం - దిగువ కుడి నుండి ఎగువ ఎడమకు
+	Linear Diagonal - Top Left to Bottom Right	లీనియర్ వికర్ణం - ఎగువ ఎడమ నుండి దిగువ కుడికి
+	Linear Diagonal - Top Right to Bottom Left	లీనియర్ వికర్ణం - ఎగువ కుడి నుండి దిగువ ఎడమకు
+	Linear Down	లీనియర్ కిందికి
+	Linear Fraction	లీనియర్ భిన్నం
+	Linear Left	లీనియర్ ఎడమకు
+	Linear Right	లీనియర్ కుడికి
+	Linear Up	లీనియర్ పైకి
+	Lines and characters	పంక్తులు మరియు అక్షరాలు
+	Lines only	పంక్తులు మాత్రమే
+	Lines per page	ఒక్కో పేజీకి పంక్తులు
+	Lines to drop:	దించాల్సిన పంక్తులు:
+	Lines/Centimetre	పంక్తులు/సెంటీమీటర్
+	Lines/Inch	పంక్తులు/అంగుళం
+	Lining	లైనింగ్
+	Link entries to their headings	నమోదులను వాటి హెడింగ్‌లకు లింక్ చేయి
+	Link level to style:	స్థాయిని ఈ శైలికి లింక్ చేయి:
+	Link Text Box	టెక్స్ట్ బాక్స్‌ను లింక్ చేయి
+	Link to Previous	మునుపటిదానికి లింక్ చేయి
+	Link to:	దీనికి లింక్ చేయి:
+	Linked style (paragraph and character)	లింక్ చేసిన శైలి (పేరా మరియు అక్షరం)
+	Links and References	లింక్‌లు మరియు రిఫరెన్స్‌లు
+	Link…	లింక్…
+	Linux display server	Linux డిస్‌ప్లే సర్వర్
+	List	జాబితా
+	List Definition	జాబితా నిర్వచనం
+	List entries	జాబితా నమోదులు
+	List Paragraph	జాబితా పేరా
+	List Table 3 – Blue	జాబితా పట్టిక 3 – నీలం
+	List Table 3 – Green	జాబితా పట్టిక 3 – ఆకుపచ్చ
+	List Table 3 – Orange	జాబితా పట్టిక 3 – నారింజ రంగు
+	List Table 3 – Purple	జాబితా పట్టిక 3 – ఊదా
+	Lit from Bottom	కింది నుండి వెలుగు
+	Lit from Top	పై నుండి వెలుగు
+	Lithuanian	లిథువేనియన్
+	Load System Installed Fonts…	సిస్టమ్‌లో ఇన్‌స్టాల్ చేసిన ఫాంట్‌లను లోడ్ చేయి…
+	Loaded {count} system fonts.	లోడ్ చేసిన సిస్టమ్ ఫాంట్‌లు: {count}.
+	Loading fonts…	ఫాంట్‌లను లోడ్ చేస్తోంది…
+	Local font access is not supported by your browser.	మీ బ్రౌజర్ స్థానిక ఫాంట్ యాక్సెస్‌కు మద్దతు ఇవ్వదు.
+	Local font access was denied.	స్థానిక ఫాంట్ యాక్సెస్‌కు అనుమతి లభించలేదు.
+	Local recovery is unavailable or still loading.	స్థానిక పునరుద్ధరణ అందుబాటులో లేదు లేదా ఇంకా లోడ్ అవుతోంది.
+	Location: {path}	స్థానం: {path}
+	Lock aspect ratio	ఆకార నిష్పత్తిని లాక్ చేయి
+	Lock Fields	ఫీల్డ్‌లను లాక్ చేయి
+	Lock {row}	{row}ను లాక్ చేయి
+	Log	లాగ్
+	Logarithm	సంవర్గమానం
+	Logarithm with Base	ఆధారంతో సంవర్గమానం
+	Logical AND	తార్కిక AND
+	Logical AND with Limits	అవధులతో తార్కిక AND
+	Logical OR	తార్కిక OR
+	Logical OR with Limits	అవధులతో తార్కిక OR
+	Looking for files…	ఫైల్‌ల కోసం వెతుకుతోంది…
+	Luxembourg	లక్సెంబర్గ్
+	Macao SAR	మకావో SAR
+	Macedonian	మాసిడోనియన్
+	Macro name:	మాక్రో పేరు:
+	Macros	మాక్రోలు
+	Made from the author and year when empty	ఖాళీగా ఉంటే రచయిత, సంవత్సరం నుండి తయారవుతుంది
+	Magazine or newspaper article	పత్రిక లేదా వార్తాపత్రిక వ్యాసం
+	Mail Merge	మెయిల్ మెర్జ్
+	Mailings	మెయిలింగ్‌లు
+	Main entry:	ప్రధాన నమోదు:
+	Make WordCraft the default for Word documents…	Word పత్రాలకు WordCraftను డిఫాల్ట్‌గా చేయి…
+	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	రిబ్బన్‌ను, మెనూలను, డైలాగ్‌లను పెద్దవిగా లేదా చిన్నవిగా చేస్తుంది. ఆటో మీ సిస్టమ్ డిస్‌ప్లే స్కేలింగ్‌ను అనుసరిస్తుంది; 100% అంటే ఒక పాయింట్‌కు ఒక స్క్రీన్ పిక్సెల్. పత్రం జూమ్ వేరుగా ఉంటుంది.
+	Malayalam	మలయాళం
+	Malaysia	మలేషియా
+	Manage Sources	మూలాలను నిర్వహించు
+	Manage Styles	శైలులను నిర్వహించు
+	Manage Styles…	శైలులను నిర్వహించు…
+	Managed by the launch options (--control).	ప్రారంభ ఎంపికల (--control) ద్వారా నిర్వహించబడుతోంది.
+	Manual Hyphenation	మాన్యువల్ హైఫనేషన్
+	Manual hyphenation is complete.	మాన్యువల్ హైఫనేషన్ పూర్తయింది.
+	Manual Line Break	మాన్యువల్ పంక్తి విరామం
+	Manual Page Break	మాన్యువల్ పేజీ విరామం
+	Manual…	మాన్యువల్…
+	Many pages	అనేక పేజీలు
+	Mark	గుర్తించు
+	Mark All	అన్నీ గుర్తించు
+	Mark as decorative	అలంకారంగా గుర్తించు
+	Mark Citation	ఉల్లేఖనాన్ని గుర్తించు
+	Mark Entry	నమోదును గుర్తించు
+	Mark Entry…	నమోదును గుర్తించు…
+	Mark grammar errors as you type	టైప్ చేస్తున్నప్పుడు వ్యాకరణ లోపాలను గుర్తించు
+	Mark Index Entry	ఇండెక్స్ నమోదును గుర్తించు
+	Mark selected text as:	ఎంచుకున్న టెక్స్ట్‌ను ఇలా గుర్తించు:
+	Mark the whole document as:	మొత్తం పత్రాన్ని ఇలా గుర్తించు:
+	Mark with checkmark	టిక్ గుర్తుతో గుర్తించు
+	Mark\nCitation	ఉల్లేఖనాన్ని\nగుర్తించు
+	Mark\nEntry	నమోదును\nగుర్తించు
+	Markdown Source	Markdown మూలం
+	Markdown Source takes up to 2 MB of text	Markdown మూలంలో గరిష్ఠంగా 2 MB టెక్స్ట్ ఉండవచ్చు
+	Markdown Source Text	Markdown మూల టెక్స్ట్
+	Marked	గుర్తించబడింది
+	Match case	పెద్ద, చిన్న అక్షరాలను సరిపోల్చు
+	Match Fields	ఫీల్డ్‌లను జతపరచు
+	Match prefix	పదం మొదలును సరిపోల్చు
+	Match suffix	పదం చివరను సరిపోల్చు
+	Matches: {count}	సరిపోలికలు: {count}
+	Math AutoCorrect	గణిత ఆటో కరెక్ట్
+	Matrices with Brackets	బ్రాకెట్‌లతో మాత్రికలు
+	Matrix	మాత్రిక
+	Maximize Frame	ఫ్రేమ్‌ను గరిష్ఠీకరించు
+	Maximum Example	గరిష్ఠం ఉదాహరణ
+	Measured By	కొలిచే ఆధారం
+	Measurement units:	కొలత యూనిట్‌లు:
+	Menu	మెనూ
+	Menu bar	మెనూ పట్టీ
+	Merge cells before split	విభజించే ముందు గడులను విలీనం చేయి
+	Merge Formatting	ఫార్మాటింగ్‌ను విలీనం చేయి
+	Merge Record #	మెర్జ్ రికార్డ్ #
+	Merge to New Document	కొత్త పత్రానికి మెర్జ్ చేయి
+	Merge to Printer	ప్రింటర్‌కు మెర్జ్ చేయి
+	Mesosphere	మీసోఆవరణం
+	Metres	మీటర్లు
+	Mexico	మెక్సికో
+	Midline Dots	మధ్య రేఖ చుక్కలు
+	Millimetres	మిల్లీమీటర్లు
+	Milliseconds	మిల్లీసెకన్లు
+	Minus Equal	మైనస్ సమానం
+	Minutes	నిమిషాలు
+	Mirror indents	ప్రతిబింబ ఇండెంట్‌లు
+	Mirror margins	ప్రతిబింబ మార్జిన్‌లు
+	Mirrored	ప్రతిబింబించినది
+	Missing Fonts	లేని ఫాంట్‌లు
+	Missing fonts	లేని ఫాంట్‌లు
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. కాపీరైట్ (c) 2026 ArtCraft బృందం మరియు WordCraft సహకారులు.
+	Mixed	మిశ్రమం
+	Moderate	మితం
+	Modify Style	శైలిని సవరించు
+	Modify Table Style	పట్టిక శైలిని సవరించు
+	Modify Table Style…	పట్టిక శైలిని సవరించు…
+	Modify…	సవరించు…
+	Mon	సోమ
+	Monaco	మొనాకో
+	Monospace	సమాన వెడల్పు అక్షరాలు
+	Montenegro	మాంటెనెగ్రో
+	Month	నెల
+	More ({row})	మరిన్ని ({row})
+	More >>	మరిన్ని >>
+	More actions	మరిన్ని చర్యలు
+	More Colors…	మరిన్ని రంగులు…
+	More Columns…	మరిన్ని నిలువు వరుసలు…
+	More Commands…	మరిన్ని కమాండ్‌లు…
+	More Contrast +20%	ఎక్కువ కాంట్రాస్ట్ +20%
+	More Gradients…	మరిన్ని గ్రేడియంట్‌లు…
+	More options	మరిన్ని ఎంపికలు
+	More Paper Sizes…	మరిన్ని కాగితం పరిమాణాలు…
+	More Symbols…	మరిన్ని గుర్తులు…
+	More tabs	మరిన్ని ట్యాబ్‌లు
+	More templates →	మరిన్ని టెంప్లేట్‌లు →
+	More Underlines…	మరిన్ని అండర్‌లైన్‌లు…
+	Morocco	మొరాకో
+	Mouse wheel scroll speed:	మౌస్ వీల్ స్క్రోల్ వేగం:
+	Move bar	పట్టీని తరలించు
+	Move in Equation	సమీకరణంలో కదులు
+	Move or Resize	జరుపు లేదా పరిమాణం మార్చు
+	Move panel column	ప్యానెల్ నిలువు వరుసను తరలించు
+	Move Panel To	ప్యానెల్‌ను ఇక్కడికి తరలించు
+	Move panel window	ప్యానెల్ విండోను తరలించు
+	Move Paragraph Down	పేరాను కిందికి జరుపు
+	Move Paragraph Up	పేరాను పైకి జరుపు
+	Move Past Citation	ఉల్లేఖనాన్ని దాటి వెళ్లు
+	Move Past\nCitation	ఉల్లేఖనాన్ని\nదాటి వెళ్లు
+	Move Selected Ink	ఎంచుకున్న ఇంక్‌ను జరుపు
+	Move tab group	ట్యాబ్ సమూహాన్ని తరలించు
+	Move Table by Dragging	లాగి పట్టికను జరుపు
+	Move with Text	టెక్స్ట్‌తో పాటు జరుపు
+	Moved from	ఇక్కడి నుండి తరలించబడింది
+	Moved from:	ఇక్కడి నుండి తరలించబడింది:
+	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	జరిపిన ఆబ్జెక్ట్‌లు పేజీ అంచులకు, మధ్యకు, మార్జిన్‌లకు, ఇతర ఆబ్జెక్ట్‌లకు అతుక్కుంటాయి. స్వేచ్ఛగా జరపడానికి Altను నొక్కి ఉంచండి.
+	Moved to	ఇక్కడికి తరలించబడింది
+	Moved to:	ఇక్కడికి తరలించబడింది:
+	Moves	తరలింపులు
+	Mozambique	మొజాంబిక్
+	Multilevel List	బహుళ స్థాయి జాబితా
+	Multilevel List Library	బహుళ స్థాయి జాబితాల లైబ్రరీ
+	Multiple	బహుళం
+	Multiple Pages	బహుళ పేజీలు
+	Muted 50%	తీవ్రత తగ్గించిన 50%
+	My list has	నా జాబితాలో ఉన్నవి
+	Name of the file this document is saved as	ఈ పత్రం సేవ్ చేయబడిన ఫైల్ పేరు
+	Narrow	ఇరుకైన
+	Narrow  {size} all	ఇరుకైన  {size} అన్ని వైపులా
+	Natural Logarithm	సహజ సంవర్గమానం
+	Nature	ప్రకృతి
+	Navigation Pane	నావిగేషన్ పేన్
+	Navigation views	నావిగేషన్ వీక్షణలు
+	Negated Relations	నిషేధ సంబంధాలు
+	Netherlands	నెదర్లాండ్స్
+	New Comment	కొత్త వ్యాఖ్య
+	New comments and tracked changes are recorded under this name and these initials.	కొత్త వ్యాఖ్యలు, ట్రాక్ చేసిన మార్పులు ఈ పేరుతో, ఈ పొడి అక్షరాలతో నమోదవుతాయి.
+	New Documents Based on This Template	ఈ టెంప్లేట్ ఆధారంగా కొత్త పత్రాలు
+	New documents based on this template	ఈ టెంప్లేట్ ఆధారంగా కొత్త పత్రాలు
+	New documents will use this font.	కొత్త పత్రాలు ఈ ఫాంట్‌ను ఉపయోగిస్తాయి.
+	New documents will use this page setup.	కొత్త పత్రాలు ఈ పేజీ సెటప్‌ను ఉపయోగిస్తాయి.
+	New documents will use this paragraph formatting.	కొత్త పత్రాలు ఈ పేరా ఫార్మాటింగ్‌ను ఉపయోగిస్తాయి.
+	New documents will use this style.	కొత్త పత్రాలు ఈ శైలిని ఉపయోగిస్తాయి.
+	New documents will use WordCraft's built-in formatting.	కొత్త పత్రాలు WordCraft అంతర్నిర్మిత ఫార్మాటింగ్‌ను ఉపయోగిస్తాయి.
+	New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?	కొత్త పత్రాలు WordCraft అంతర్నిర్మిత ఫార్మాటింగ్‌ను ఉపయోగిస్తాయి. మీరు సేవ్ చేసిన డిఫాల్ట్‌లను తిరిగి పొందలేరు. రీసెట్ చేయాలా?
+	New Drawing Canvas	కొత్త డ్రాయింగ్ కాన్వాస్
+	New Entry	కొత్త నమోదు
+	New Label	కొత్త లేబుల్
+	New Label…	కొత్త లేబుల్…
+	New Paragraph	కొత్త పేరా
+	New shortcut:	కొత్త షార్ట్‌కట్:
+	New Tab	కొత్త ట్యాబ్
+	New Table Style	కొత్త పట్టిక శైలి
+	New Table Style…	కొత్త పట్టిక శైలి…
+	New word	కొత్త పదం
+	New Zealand	న్యూజిలాండ్
+	New\nComment	కొత్త\nవ్యాఖ్య
+	New\nWindow	కొత్త\nవిండో
+	Next Comment	తదుపరి వ్యాఖ్య
+	Next Field	తదుపరి ఫీల్డ్
+	Next Footnote	తదుపరి పాదసూచిక
+	Next Record	తదుపరి రికార్డ్
+	Next row	తదుపరి అడ్డు వరుస
+	Next Screen	తదుపరి స్క్రీన్
+	Next Section	తదుపరి విభాగం
+	Next Sentence	తదుపరి వాక్యం
+	Next sentence	తదుపరి వాక్యం
+	Next sheet	తదుపరి షీట్
+	Nicaragua	నికరాగ్వా
+	No accessibility issues found.	యాక్సెసిబిలిటీ సమస్యలు ఏవీ కనబడలేదు.
+	No Border	అంచు లేదు
+	No changes (read only)	మార్పులు లేవు (చదవడానికి మాత్రమే)
+	No color	రంగు లేదు
+	No comments match.	సరిపోలే వ్యాఖ్యలు లేవు.
+	No comments yet.	ఇంకా వ్యాఖ్యలు లేవు.
+	No contributor data was built into this copy.	ఈ కాపీలో సహకారుల డేటా చేర్చబడలేదు.
+	No document is open. Create a document or open one first.	ఏ పత్రం తెరిచి లేదు. ముందుగా పత్రాన్ని సృష్టించండి లేదా తెరవండి.
+	no equation at the caret	కేరెట్ వద్ద సమీకరణం లేదు
+	No errors	లోపాలు లేవు
+	No errors found: every merge field is in the recipient list.	లోపాలు ఏవీ కనబడలేదు: ప్రతి మెర్జ్ ఫీల్డ్ గ్రహీతల జాబితాలో ఉంది.
+	No favorite fonts yet: click the star beside a font to add it.	ఇంకా ఇష్టమైన ఫాంట్‌లు లేవు: జోడించడానికి ఫాంట్ పక్కన ఉన్న నక్షత్రాన్ని క్లిక్ చేయండి.
+	No file picker is available here.	ఇక్కడ ఫైల్ ఎంపిక సాధనం అందుబాటులో లేదు.
+	No files	ఫైల్‌లు లేవు
+	No Fill	నింపు రంగు లేదు
+	No fill	నింపు రంగు లేదు
+	No findings	సమస్యలు ఏవీ లేవు
+	No Glow	మెరుపు లేదు
+	No Gradient	గ్రేడియంట్ లేదు
+	No grid	గ్రిడ్ లేదు
+	No header row	హెడర్ అడ్డు వరుస లేదు
+	No history	చరిత్ర లేదు
+	No icons match your search.	మీ శోధనకు సరిపోలే చిహ్నాలు లేవు.
+	No Indic preset	భారతీయ లిపి ప్రీసెట్ లేదు
+	No items to show.	చూపడానికి అంశాలు లేవు.
+	No language matches your search.	మీ శోధనకు సరిపోలే భాష లేదు.
+	No languages to show yet.	చూపడానికి ఇంకా భాషలు లేవు.
+	No line	గీత లేదు
+	No Markup	మార్కప్ లేదు
+	No matches	సరిపోలికలు లేవు
+	No matches found.	సరిపోలికలు ఏవీ కనబడలేదు.
+	No matching settings	సరిపోలే సెట్టింగ్‌లు లేవు
+	No model credits were built into this copy.	ఈ కాపీలో మోడల్ క్రెడిట్‌లు చేర్చబడలేదు.
+	No new sources in that file	ఆ ఫైల్‌లో కొత్త మూలాలు లేవు
+	No other WordCraft windows are open.	ఇతర WordCraft విండోలు ఏవీ తెరిచి లేవు.
+	No Outline	అవుట్‌లైన్ లేదు
+	No Paragraph Space	పేరా అంతరం లేదు
+	No printers found. Configure a system printer or export a PDF.	ప్రింటర్‌లు ఏవీ కనబడలేదు. సిస్టమ్ ప్రింటర్‌ను సెటప్ చేయండి లేదా PDFను ఎగుమతి చేయండి.
+	No properties	లక్షణాలు లేవు
+	No recovery copies.	పునరుద్ధరణ కాపీలు లేవు.
+	No Reflection	ప్రతిబింబం లేదు
+	No Scaling	స్కేలింగ్ లేదు
+	No Shadow	నీడ లేదు
+	No similar fonts: the current font doesn't say what it looks like.	సారూప్య ఫాంట్‌లు లేవు: ప్రస్తుత ఫాంట్ తన రూపం గురించి సమాచారం ఇవ్వడం లేదు.
+	No Soft Edges	మృదువైన అంచులు లేవు
+	No sources yet.	ఇంకా మూలాలు లేవు.
+	No Spacing	అంతరం లేదు
+	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} కోసం అక్షరక్రమ నిఘంటువు ఇన్‌స్టాల్ చేయలేదు, కాబట్టి దాన్ని తనిఖీ చేయడం లేదు. WordCraft {name} అనే Hunspell నిఘంటువు కోసం WORDCRAFT_DICTIONARIES ఫోల్డర్‌లో, సాధారణ సిస్టమ్ స్థానాలలో వెతుకుతుంది.
+	No templates match your search.	మీ శోధనకు సరిపోలే టెంప్లేట్‌లు లేవు.
+	No Transform	రూపాంతరం లేదు
+	No words yet. Add to Dictionary on a misspelled word puts it here.	ఇంకా పదాలు లేవు. తప్పు అక్షరక్రమం ఉన్న పదంపై నిఘంటువుకు జోడించు ఎంచుకుంటే అది ఇక్కడికి చేరుతుంది.
+	No-Width Non Break	వెడల్పు లేని విడిపోని గుర్తు
+	No-Width Optional Break	వెడల్పు లేని ఐచ్ఛిక విరామం
+	Nonbreaking Hyphen	విడిపోని హైఫన్
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	ఈ పత్రంలో లేని ఫాంట్‌లలో ఏదీ దాని ప్రచురణకర్త నుండి ఉచితంగా డౌన్‌లోడ్ చేయడం సాధ్యం కాదు.
+	Normal  {size} all	సాధారణం  {size} అన్ని వైపులా
+	Normal Indent	సాధారణ ఇండెంట్
+	Normal probability density	సాధారణ సంభావ్యత సాంద్రత
+	Normal speed	సాధారణ వేగం
+	Normal Style	సాధారణ శైలి
+	Normal Table	సాధారణ పట్టిక
+	Normal Text	సాధారణ టెక్స్ట్
+	Normal Word Document	సాధారణ Word పత్రం
+	North	ఉత్తరం
+	Norwegian (Bokmål)	నార్వేజియన్ (బోక్మాల్)
+	Norwegian (Nynorsk)	నార్వేజియన్ (నైనార్స్క్)
+	Not	కాదు
+	Not available right now	ప్రస్తుతం అందుబాటులో లేదు
+	Not available yet	ఇంకా అందుబాటులో లేదు
+	not editing an equation	సమీకరణాన్ని సవరించడం లేదు
+	Not equal to	దీనికి సమానం కాదు
+	not in a protected document	రక్షిత పత్రంలో అందుబాటులో లేదు
+	Not in Dictionary	నిఘంటువులో లేదు
+	not in Read Mode	పఠన మోడ్‌లో అందుబాటులో లేదు
+	Not installed	ఇన్‌స్టాల్ చేయలేదు
+	Not installed — shown as	ఇన్‌స్టాల్ చేయలేదు — ఇలా చూపబడింది
+	Not linked: click a text box	లింక్ చేయలేదు: టెక్స్ట్ బాక్స్‌ను క్లిక్ చేయండి
+	Not saved	సేవ్ చేయలేదు
+	Not saved yet	ఇంకా సేవ్ చేయలేదు
+	Not set	సెట్ చేయలేదు
+	Not set: the system's choice	సెట్ చేయలేదు: సిస్టమ్ ఎంపిక
+	Not set: the system's usual places	సెట్ చేయలేదు: సిస్టమ్ సాధారణ స్థానాలు
+	Not used by any command	ఏ కమాండ్ ఉపయోగించడం లేదు
+	not with tracked changes	ట్రాక్ చేసిన మార్పులతో అందుబాటులో లేదు
+	Not {name}	{name} కాదు
+	Note	గమనిక
+	Nothing	ఏమీ లేదు
+	Nothing before the repeat (*, +, ? or a count)	పునరావృతానికి (*, +, ? లేదా సంఖ్య) ముందు ఏమీ లేదు
+	Nothing collected yet. Items you copy or cut appear here.	ఇంకా ఏమీ సేకరించలేదు. మీరు కాపీ చేసిన లేదా కత్తిరించిన అంశాలు ఇక్కడ కనిపిస్తాయి.
+	nothing is selected	ఏదీ ఎంచుకోలేదు
+	Nothing of this type in the document.	పత్రంలో ఈ రకమైనది ఏదీ లేదు.
+	Noto Sans - Devanagari	Noto Sans - దేవనాగరి
+	Noto Sans - Gujarati	Noto Sans - గుజరాతీ
+	Noto Sans - South Indian	Noto Sans - దక్షిణ భారతీయ
+	Noto Serif - Devanagari	Noto Serif - దేవనాగరి
+	Noto Serif - Gujarati	Noto Serif - గుజరాతీ
+	Noto Serif - South Indian	Noto Serif - దక్షిణ భారతీయ
+	Now used by {command}	ప్రస్తుతం {command} ఉపయోగిస్తోంది
+	Nudge	కొద్దిగా జరుపు
+	Num Occurrences	సంభవాల సంఖ్య
+	Number alignment:	సంఖ్య అమరిక:
+	Number format	సంఖ్యా ఫార్మాట్
+	Number of columns	నిలువు వరుసల సంఖ్య
+	Number of columns:	నిలువు వరుసల సంఖ్య:
+	Number of Pages	పేజీల సంఖ్య
+	Number of rows	అడ్డు వరుసల సంఖ్య
+	Number of rows:	అడ్డు వరుసల సంఖ్య:
+	Number of the page the field sits on	ఫీల్డ్ ఉన్న పేజీ సంఖ్య
+	Number of the section the field sits in	ఫీల్డ్ ఉన్న విభాగం సంఖ్య
+	Number only, without the label's words	లేబుల్ పదాలు లేకుండా సంఖ్య మాత్రమే
+	Number style for this level:	ఈ స్థాయికి సంఖ్యా శైలి:
+	Number the equation; the number sits at the right margin (or type # then the number)	సమీకరణానికి సంఖ్యను ఇవ్వండి; సంఖ్య కుడి మార్జిన్ వద్ద ఉంటుంది (లేదా # టైప్ చేసి సంఖ్యను టైప్ చేయండి)
+	Numbering	సంఖ్యల క్రమం
+	Numbering:	సంఖ్యల క్రమం:
+	Numbering…	సంఖ్యల క్రమం…
+	Numerals	అంకెలు
+	Numerals:	అంకెలు:
+	n×n Identity Matrix	n×n తత్సమ మాత్రిక
+	n×n Matrix	n×n మాత్రిక
+	Object frame	ఆబ్జెక్ట్ ఫ్రేమ్
+	Odd Banded Columns	బేసి పట్టీల నిలువు వరుసలు
+	Odd Banded Rows	బేసి పట్టీల అడ్డు వరుసలు
+	Odd Page	బేసి పేజీ
+	Odia	ఒడియా
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	ఆఫ్‌లో ఉంది: ArtCraft Launcher › సెట్టింగ్‌లు › AI ఏజెంట్‌లులో AI ఏజెంట్‌లను ఆన్ చేయండి.
+	Office 2003 Default	Office 2003 డిఫాల్ట్
+	Offset (pt):	ఆఫ్‌సెట్ (pt):
+	Offset: Bottom	ఆఫ్‌సెట్: కింద
+	Offset: Bottom Left	ఆఫ్‌సెట్: దిగువ ఎడమ
+	Offset: Bottom Right	ఆఫ్‌సెట్: దిగువ కుడి
+	Offset: Center	ఆఫ్‌సెట్: మధ్య
+	Offset: Left	ఆఫ్‌సెట్: ఎడమ
+	Offset: Right	ఆఫ్‌సెట్: కుడి
+	Offset: Top	ఆఫ్‌సెట్: పైన
+	Offset: Top Left	ఆఫ్‌సెట్: ఎగువ ఎడమ
+	Offset: Top Right	ఆఫ్‌సెట్: ఎగువ కుడి
+	Old menu keys	పాత మెనూ కీలు
+	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	పాత మెనూ కీలు: Alt, {keys}. టైప్ చేస్తూ ఉండండి, లేదా రద్దు చేయడానికి Esc నొక్కండి.
+	Oldstyle	పాత శైలి
+	On X11, the touchpad follows the mouse wheel speed.	X11లో, టచ్‌ప్యాడ్ మౌస్ వీల్ వేగాన్ని అనుసరిస్తుంది.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	ఆన్: మీరు టైప్ చేసినప్పుడు లేదా బాణం కీలను ఉపయోగించినప్పుడు కేరెట్ తన కొత్త స్థానానికి మృదువుగా జారుతుంది, దాని మెరుపు క్రమంగా మసకబారుతుంది. ఆఫ్: అది దూకుతుంది, వెలిగి ఆరుతుంది.
+	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	ఆన్: WordCraft ఖాళీ పత్రం, టెంప్లేట్‌లు, మీ ఇటీవలి పత్రాలతో ఫైల్ › హోమ్‌లో తెరుచుకుంటుంది. ఆఫ్: ఇది ఖాళీ పత్రాన్ని తెరుస్తుంది.
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	ఆన్‌లో ఉంటే: . ! లేదా ? తర్వాత వెంటనే అతికించిన పదాలకు ముందు లేని స్పేస్ చేర్చబడుతుంది. కోడ్, చిరునామాలు లేదా డేటాను కాపీ చేసినట్లే అతికించడానికి దీన్ని ఆఫ్ చేయండి.
+	One	ఒకటి
+	One half	సగం
+	One label per recipient	ఒక్కో గ్రహీతకు ఒక లేబుల్
+	One line per item. Enter adds an item.	ఒక్కో అంశానికి ఒక పంక్తి. Enter నొక్కితే అంశం జోడించబడుతుంది.
+	One Page	ఒక పేజీ
+	One-sided	ఒక వైపు
+	Online Pictures	ఆన్‌లైన్ చిత్రాలు
+	Online Video	ఆన్‌లైన్ వీడియో
+	Only allow this kind of editing:	ఈ రకమైన సవరణను మాత్రమే అనుమతించు:
+	Only comments can be added, except in regions marked editable.	సవరించదగినవిగా గుర్తించిన ప్రాంతాలలో తప్ప, వ్యాఖ్యలను మాత్రమే జోడించవచ్చు.
+	only floating connectors in the body text can be glued	ప్రధాన టెక్స్ట్‌లోని తేలియాడే కనెక్టర్‌లను మాత్రమే అతికించి ఉంచవచ్చు
+	only for Markdown (.md) files	Markdown (.md) ఫైల్‌లకు మాత్రమే
+	Only for the selected text	ఎంచుకున్న టెక్స్ట్‌కు మాత్రమే
+	Only form fields can be filled in.	ఫారమ్ ఫీల్డ్‌లను మాత్రమే పూరించవచ్చు.
+	only in Markdown Source	Markdown మూలంలో మాత్రమే
+	only in Outline view	అవుట్‌లైన్ వీక్షణలో మాత్రమే
+	Only label and number	లేబుల్ మరియు సంఖ్య మాత్రమే
+	Only text properties can be changed.	టెక్స్ట్ లక్షణాలను మాత్రమే మార్చవచ్చు.
+	Only the allowed styles can be applied.	అనుమతించిన శైలులను మాత్రమే వర్తింపజేయవచ్చు.
+	only the desktop app has several windows	డెస్క్‌టాప్ యాప్‌లో మాత్రమే అనేక విండోలు ఉంటాయి
+	Only web (http, https) and email (mailto) links can be followed	వెబ్ (http, https), ఇమెయిల్ (mailto) లింక్‌లను మాత్రమే అనుసరించవచ్చు
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	డౌన్‌లోడ్ చేయడాన్ని మీరు మాత్రమే ఆన్ చేయగలరు: బటన్‌ను మీరే క్లిక్ చేయండి. అది ఆన్ అయిన తర్వాత ఏజెంట్‌లు ఇన్‌స్టాల్ చేయగలవు.
+	opacity, transparency	అపారదర్శకత, పారదర్శకత
+spacing	Open	విశాలం
+	Open a document first	ముందుగా పత్రాన్ని తెరవండి
+	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	సిస్టమ్ ఫైల్ డైలాగ్ కనిపించనప్పుడు WordCraft సొంత బ్రౌజర్‌తో ఫైల్‌ను తెరవండి.
+	Open path	మార్గాన్ని తెరువు
+	Open {app}	{app}ను తెరువు
+	Open, and Save As for a document you have not saved yet, start in this folder.	తెరువు, అలాగే మీరు ఇంకా సేవ్ చేయని పత్రానికి ఇలా సేవ్ చేయి, ఈ ఫోల్డర్‌లో ప్రారంభమవుతాయి.
+	OpenDocument Text (*.odt)	OpenDocument టెక్స్ట్ (*.odt)
+	OpenDocument Text Template (*.ott)	OpenDocument టెక్స్ట్ టెంప్లేట్ (*.ott)
+	Opening {name}…	{name}ను తెరుస్తోంది…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	ఇప్పటి నుండి .docx, .doc, .rtf, .odt ఫైల్‌లను, Word టెంప్లేట్‌లను WordCraftతో తెరుస్తుంది.
+	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	సెట్టింగ్‌లు › డిఫాల్ట్ యాప్‌లను తెరుస్తుంది, అక్కడ .docx మరియు ఇతర పత్రాల రకాలకు WordCraftను ఎంచుకోవచ్చు.
+	Operator	ఆపరేటర్
+	Operator Structures	ఆపరేటర్ నిర్మాణాలు
+	Operators	ఆపరేటర్‌లు
+	Optional Hyphen	ఐచ్ఛిక హైఫన్
+	Or	లేదా
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	లేదా దీన్ని ప్రతి యాప్ కోసం ఇన్‌స్టాల్ చేయండి: ఫాంట్ ఫైల్‌లను మీ హోమ్ ఫోల్డర్‌లోని .local/share/fonts ఫోల్డర్‌కు కాపీ చేసి, తర్వాత WordCraftను మళ్లీ ప్రారంభించండి.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	లేదా దీన్ని ప్రతి యాప్ కోసం ఇన్‌స్టాల్ చేయండి: ప్రతి ఫాంట్ ఫైల్‌ను డబుల్-క్లిక్ చేసి Font Bookలో Install ఎంచుకుని, తర్వాత WordCraftను మళ్లీ ప్రారంభించండి.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	లేదా దీన్ని ప్రతి యాప్ కోసం ఇన్‌స్టాల్ చేయండి: ఫాంట్ ఫైల్‌లను ఎంచుకుని, కుడి-క్లిక్ చేసి Install ఎంచుకుని, తర్వాత WordCraftను మళ్లీ ప్రారంభించండి.
+	Or save a copy in another format:	లేదా మరొక ఫార్మాట్‌లో కాపీని సేవ్ చేయండి:
+	Order	క్రమం
+	Ordinals (1st) as superscript	క్రమ సంఖ్యలను (1st) సూపర్‌స్క్రిప్ట్‌గా
+	Organizer	ఆర్గనైజర్
+	Organizer…	ఆర్గనైజర్…
+	Original document	అసలు పత్రం
+	Original size	అసలు పరిమాణం
+	Other Large Operators	ఇతర పెద్ద ఆపరేటర్‌లు
+	Other styles and their TOC level:	ఇతర శైలులు మరియు వాటి విషయ సూచిక స్థాయి:
+	Other:	ఇతరం:
+	Otherwise insert:	లేకపోతే ఇది చొప్పించు:
+	Outline edges	అవుట్‌లైన్ అంచులు
+	Outline Level	అవుట్‌లైన్ స్థాయి
+	Outline level	అవుట్‌లైన్ స్థాయి
+	Outline levels	అవుట్‌లైన్ స్థాయిలు
+	Outline State	అవుట్‌లైన్ స్థితి
+	Outline Tools	అవుట్‌లైన్ సాధనాలు
+	Outlining	అవుట్‌లైనింగ్
+	Outside border	బయటి అంచు
+	Outside Borders	బయటి అంచులు
+	Outside:	బయట:
+	Outward Brackets	బయటి వైపు బ్రాకెట్‌లు
+	Overbar	పై గీత
+	Overbars and Underbars	పై గీతలు మరియు కింది గీతలు
+	Overbrace	పై వంకర బ్రాకెట్
+	Overtype	ఓవర్‌టైప్
+	Overtype (typing replaces the characters after the caret)	ఓవర్‌టైప్ (టైప్ చేస్తే కేరెట్ తర్వాతి అక్షరాలు భర్తీ అవుతాయి)
+	Own name and code	సొంత పేరు మరియు కోడ్
+	Page Background	పేజీ నేపథ్యం
+	Page Border	పేజీ అంచు
+	Page Borders	పేజీ అంచులు
+	Page Break	పేజీ విరామం
+	Page Break Before	ముందు పేజీ విరామం
+	Page break before	ముందు పేజీ విరామం
+	Page Breaks	పేజీ విరామాలు
+	Page Color	పేజీ రంగు
+	Page color	పేజీ రంగు
+	Page display	పేజీ ప్రదర్శన
+	Page Down	పేజీ కిందికి
+	Page image (*.png)	పేజీ చిత్రం (*.png)
+	Page Movement	పేజీ కదలిక
+	Page Number	పేజీ సంఖ్య
+	Page number	పేజీ సంఖ్య
+	Page Number Format	పేజీ సంఖ్య ఫార్మాట్
+	Page number style	పేజీ సంఖ్య శైలి
+	Page numbering	పేజీ సంఖ్యల క్రమం
+	Page numbers at the right margin	కుడి మార్జిన్ వద్ద పేజీ సంఖ్యలు
+	Page on which a bookmarked passage falls	బుక్‌మార్క్ చేసిన భాగం ఉన్న పేజీ
+	Page Setup	పేజీ సెటప్
+	Page text	పేజీ టెక్స్ట్
+	Page title	పేజీ శీర్షిక
+	Page Up	పేజీ పైకి
+	Page Width	పేజీ వెడల్పు
+	Page width	పేజీ వెడల్పు
+	Page X of Y	పేజీ X / Y
+	Page {label}	పేజీ {label}
+	Page {page}	పేజీ {page}
+	Page {page} of {count}	పేజీ {page} / {count}
+	Page\nBorders	పేజీ\nఅంచులు
+	Page\nColor	పేజీ\nరంగు
+	Page\nNumber	పేజీ\nసంఖ్య
+	Pages in the range	పరిధిలోని పేజీలు
+	Pages like 1-3, 5	పేజీలు, ఉదా. 1-3, 5
+	Pages of bookmark:	బుక్‌మార్క్ పేజీలు:
+	Pages per sheet	ఒక్కో షీట్‌కు పేజీలు
+	Panama	పనామా
+	Pane options	పేన్ ఎంపికలు
+	Panel Menu	ప్యానెల్ మెనూ
+	Paper size	కాగితం పరిమాణం
+	Paper size:	కాగితం పరిమాణం:
+	Paragraph Character	పేరా అక్షరం
+	Paragraph Details	పేరా వివరాలు
+	Paragraph Down	పేరా కిందికి
+	Paragraph Mark	పేరా గుర్తు
+	Paragraph marks	పేరా గుర్తులు
+	Paragraph Settings	పేరా సెట్టింగ్‌లు
+	Paragraph Spacing	పేరాల అంతరం
+	Paragraph style	పేరా శైలి
+	Paragraph Tools	పేరా సాధనాలు
+	Paragraph Up	పేరా పైకి
+	Paragraph\nTools	పేరా\nసాధనాలు
+	Paragraphs	పేరాలు
+	Paragraph…	పేరా…
+	Paraguay	పరాగ్వే
+	Parentheses	గుండ్రని బ్రాకెట్‌లు
+	Parentheses with Separator	విభాజకంతో గుండ్రని బ్రాకెట్‌లు
+	Part of	దీనిలో భాగం
+	Partial Differential	పాక్షిక అవకలనం
+	Password:	పాస్‌వర్డ్:
+	Paste (⌘V)	అతికించు (⌘V)
+	Paste All	అన్నీ అతికించు
+	Paste as Nested Table	లోపలి పట్టికగా అతికించు
+	Paste as:	ఇలా అతికించు:
+	Paste Clipboard Item	క్లిప్‌బోర్డ్ అంశాన్ని అతికించు
+	Paste Formatting	ఫార్మాటింగ్ అతికించు
+	Paste function:	ఫంక్షన్‌ను అతికించు:
+	Paste Special…	ప్రత్యేక అతికింపు…
+	Paste: Keep Text Only	అతికించు: టెక్స్ట్‌ను మాత్రమే ఉంచు
+	Paste: Merge Formatting	అతికించు: ఫార్మాటింగ్‌ను విలీనం చేయి
+	Pasteboard	పేజీ చుట్టూ ఉన్న స్థలం
+	Pastes the clipboard's picture.	క్లిప్‌బోర్డ్‌లోని చిత్రాన్ని అతికిస్తుంది.
+	Paused	పాజ్ చేయబడింది
+	PDF document (*.pdf)	PDF పత్రం (*.pdf)
+	Pens	పెన్‌లు
+	People	వ్యక్తులు
+	Per Inch	అంగుళానికి
+	Periodical	నియతకాలిక పత్రిక
+	Persian	పర్షియన్
+	Personal	వ్యక్తిగతం
+	Personal Templates	వ్యక్తిగత టెంప్లేట్‌లు
+	Personalize	వ్యక్తిగతీకరించు
+	Peru	పెరూ
+	Philippines	ఫిలిప్పీన్స్
+	Phonetic Guide	ఉచ్చారణ గైడ్
+	Pi Over 2	పై బై 2
+	Pick a date	తేదీని ఎంచుకోండి
+	Pick a field from the list	జాబితా నుండి ఫీల్డ్‌ను ఎంచుకోండి
+	Pick a template on the desktop app	డెస్క్‌టాప్ యాప్‌లో టెంప్లేట్‌ను ఎంచుకోండి
+	Pick an annotation tool, or type above.	వ్యాఖ్యాన సాధనాన్ని ఎంచుకోండి, లేదా పైన టైప్ చేయండి.
+	Pick by	ఎంచుకునే విధానం
+	Pick the font files:	ఫాంట్ ఫైల్‌లను ఎంచుకోండి:
+	picked	ఎంచుకోబడింది
+	Picked objects	ఎంచుకున్న ఆబ్జెక్ట్‌లు
+	Picture	చిత్రం
+	Picture Border	చిత్రం అంచు
+	Picture border	చిత్రం అంచు
+	Picture Content Control	చిత్రం కంటెంట్ నియంత్రణ
+	Picture Format	చిత్రం ఫార్మాట్
+	Picture right-click menu	చిత్రం కుడి-క్లిక్ మెనూ
+	Picture source	చిత్రం మూలం
+	Picture Styles	చిత్రం శైలులు
+	Picture transparency	చిత్రం పారదర్శకత
+	Pictures	చిత్రాలు
+	Pie	పై
+	Pin bar position	పట్టీ స్థానాన్ని పిన్ చేయి
+	Pin Folder…	ఫోల్డర్‌ను పిన్ చేయి…
+	Pin the folders you open often.	మీరు తరచుగా తెరిచే ఫోల్డర్‌లను పిన్ చేయండి.
+	Pinned folder	పిన్ చేసిన ఫోల్డర్
+	Pinned Folders	పిన్ చేసిన ఫోల్డర్‌లు
+	Pixels/Centimetre	పిక్సెల్‌లు/సెంటీమీటర్
+	Pixels/Inch	పిక్సెల్‌లు/అంగుళం
+	Place in This Document	ఈ పత్రంలోని చోటు
+	Placeholder text	ప్లేస్‌హోల్డర్ టెక్స్ట్
+	Plain Table 1	సాదా పట్టిక 1
+	Plain text (*.txt)	సాదా టెక్స్ట్ (*.txt)
+	Plain Text Content Control	సాదా టెక్స్ట్ కంటెంట్ నియంత్రణ
+	Play/Pause	ప్లే చేయి/పాజ్ చేయి
+	Plus Equal	ప్లస్ సమానం
+	Points and above	పాయింట్‌లు మరియు అంతకంటే పైన
+	Polish	పోలిష్
+	Portugal	పోర్చుగల్
+	Portuguese (Brazil)	పోర్చుగీస్ (బ్రెజిల్)
+	Portuguese (Portugal)	పోర్చుగీస్ (పోర్చుగల్)
+	Possible spelling mistake	అక్షరక్రమ దోషం కావచ్చు
+	Post	పోస్ట్ చేయి
+	Postal Code	పోస్టల్ కోడ్
+	Power series of (1+x)ⁿ	(1+x)ⁿ ఘాత శ్రేణి
+	Preferences can't be saved	ప్రాధాన్యతలను సేవ్ చేయడం సాధ్యం కాదు
+	Preferences saved	ప్రాధాన్యతలు సేవ్ చేయబడ్డాయి
+	Preferences were reset; the unreadable file was kept as {path}.	ప్రాధాన్యతలు రీసెట్ చేయబడ్డాయి; చదవలేని ఫైల్ {path}గా ఉంచబడింది.
+	Preferences won't be saved: {reason}	ప్రాధాన్యతలు సేవ్ కావు: {reason}
+	preferences, settings, prefs	ప్రాధాన్యతలు, సెట్టింగ్‌లు, ప్రిఫరెన్సెస్
+	Preferred width	ప్రాధాన్య వెడల్పు
+	Preferred width:	ప్రాధాన్య వెడల్పు:
+	Preserve formatting during updates	అప్‌డేట్‌ల సమయంలో ఫార్మాటింగ్‌ను అలాగే ఉంచు
+	Preset gradients	ప్రీసెట్ గ్రేడియంట్‌లు
+	Prev	మునుపటి
+	Preview failed	ప్రివ్యూ విఫలమైంది
+	Preview Results	ఫలితాల ప్రివ్యూ
+	Preview\nResults	ఫలితాల\nప్రివ్యూ
+	Previous 1 or More	మునుపటిది 1 లేదా అంతకంటే ఎక్కువ
+	Previous Comment	మునుపటి వ్యాఖ్య
+	Previous Field	మునుపటి ఫీల్డ్
+	Previous Record	మునుపటి రికార్డ్
+	Previous row	మునుపటి అడ్డు వరుస
+	Previous Screen	మునుపటి స్క్రీన్
+	Previous Section	మునుపటి విభాగం
+	Previous Sentence	మునుపటి వాక్యం
+	Previous sentence	మునుపటి వాక్యం
+	Previous sheet	మునుపటి షీట్
+	Print Documents	పత్రాలను ముద్రించు
+	Print Documents…	పత్రాలను ముద్రించు…
+	Print failed: the printing worker stopped.	ముద్రణ విఫలమైంది: ముద్రణ ప్రక్రియ ఆగిపోయింది.
+	Print failed: {error}	ముద్రణ విఫలమైంది: {error}
+	Print job submitted.	ముద్రణ పని పంపబడింది.
+	Print job submitted: spooled {count} sheet(s)	ముద్రణ పని పంపబడింది: స్పూల్ చేసిన షీట్‌లు: {count}
+	Print job submitted: {receipt}	ముద్రణ పని పంపబడింది: {receipt}
+	Print Layout	ముద్రణ లేఅవుట్
+	Print Markup	మార్కప్‌ను ముద్రించు
+	Print settings	ముద్రణ సెట్టింగ్‌లు
+	Print the page color	పేజీ రంగును ముద్రించు
+	Print to PDF	PDFకు ముద్రించు
+	Print\nLayout	ముద్రణ\nలేఅవుట్
+	Printer default	ప్రింటర్ డిఫాల్ట్
+	Printer discovery failed.	ప్రింటర్‌లను కనుగొనడం విఫలమైంది.
+	Printing cancelled. Nothing was sent to the printer.	ముద్రణ రద్దు చేయబడింది. ప్రింటర్‌కు ఏమీ పంపలేదు.
+	Privacy for this document	ఈ పత్రం గోప్యత
+	Privacy Options	గోప్యతా ఎంపికలు
+	Privacy Settings	గోప్యతా సెట్టింగ్‌లు
+	Process	ప్రక్రియ
+	Product	లబ్ధం
+	Product of A	A లబ్ధం
+	Product with Limits	అవధులతో లబ్ధం
+	Product with Lower Limit	దిగువ అవధితో లబ్ధం
+	Product with Subscript-Superscript Limits	సబ్‌స్క్రిప్ట్-సూపర్‌స్క్రిప్ట్ అవధులతో లబ్ధం
+	Products and Coproducts	లబ్ధాలు మరియు సహలబ్ధాలు
+	Professional	ప్రొఫెషనల్
+	Promote	స్థాయి పెంచు
+	Promote to Heading 1	హెడింగ్ 1కి స్థాయి పెంచు
+	Proofing	ప్రూఫింగ్
+	Proofing Issues	ప్రూఫింగ్ సమస్యలు
+	Proofing language	ప్రూఫింగ్ భాష
+	Property names are 1–{max} characters.	లక్షణాల పేర్లలో 1–{max} అక్షరాలు ఉండాలి.
+	Property values are at most {max} bytes.	లక్షణాల విలువలు గరిష్ఠంగా {max} బైట్‌లు ఉండవచ్చు.
+	Protect Document	పత్రాన్ని రక్షించు
+	Provider	ప్రదాత
+	Publisher	ప్రచురణకర్త
+	Puerto Rico	ప్యూర్టో రికో
+	Put the caret in a content control first.	ముందుగా కేరెట్‌ను కంటెంట్ నియంత్రణలో ఉంచండి.
+	Put the caret in a table first.	ముందుగా కేరెట్‌ను పట్టికలో ఉంచండి.
+	Put the default commands back on the Quick Access Toolbar?	త్వరిత యాక్సెస్ టూల్‌బార్‌లో డిఫాల్ట్ కమాండ్‌లను తిరిగి ఉంచాలా?
+	Qatar	ఖతార్
+	Quadratic Root	వర్గ సమీకరణ మూలం
+	Quick Access Toolbar	త్వరిత యాక్సెస్ టూల్‌బార్
+	Quick Parts	త్వరిత భాగాలు
+	Quick Tables	త్వరిత పట్టికలు
+	Quote	కొటేషన్
+	Radical	కరణి
+	Radical with Degree	తరగతితో కరణి
+	Radicals	కరణులు
+	Raised/lowered	పైకి/కిందికి జరిపినది
+	Rating of {name}	{name} రేటింగ్
+	Read Aloud	బిగ్గరగా చదువు
+	Read Aloud Status	బిగ్గరగా చదివే స్థితి
+	Read Mode	పఠన మోడ్
+	Read\nAloud	బిగ్గరగా\nచదువు
+	Read\nMode	పఠన\nమోడ్
+	Reading	పఠనం
+	Reading Column Width	పఠన నిలువు వరుస వెడల్పు
+	Reading Highlight	పఠన హైలైట్
+	Reading Line Spacing	పఠన పంక్తుల అంతరం
+	Reading Mode	పఠన మోడ్
+	Reading Page Color	పఠన పేజీ రంగు
+	Reading Speed	పఠన వేగం
+	Reading Text Size	పఠన టెక్స్ట్ పరిమాణం
+	Reads the clipboard's rich text and keeps its formatting.	క్లిప్‌బోర్డ్‌లోని రిచ్ టెక్స్ట్‌ను చదివి, దాని ఫార్మాటింగ్‌ను ఉంచుతుంది.
+	Reads the clipboard's web content and keeps its formatting.	క్లిప్‌బోర్డ్‌లోని వెబ్ కంటెంట్‌ను చదివి, దాని ఫార్మాటింగ్‌ను ఉంచుతుంది.
+	Recent documents to show:	చూపాల్సిన ఇటీవలి పత్రాలు:
+	Recent file	ఇటీవలి ఫైల్
+	Recently Used Fonts	ఇటీవల ఉపయోగించిన ఫాంట్‌లు
+	Recently used symbols:	ఇటీవల ఉపయోగించిన గుర్తులు:
+	Recipient List	గ్రహీతల జాబితా
+	Recipient lists	గ్రహీతల జాబితాలు
+	Recipients	గ్రహీతలు
+	Recipients: {count}	గ్రహీతలు: {count}
+	Recolor a one-color picture, such as an icon	చిహ్నం వంటి ఒకే రంగు చిత్రానికి రంగు మార్చండి
+	Recolor Selected Ink	ఎంచుకున్న ఇంక్ రంగు మార్చు
+	Record	రికార్డ్
+	Record Macro	మాక్రోను రికార్డ్ చేయి
+	Recording	రికార్డ్ అవుతోంది
+	Records	రికార్డ్‌లు
+	Record…	రికార్డ్ చేయి…
+	Recover documents	పత్రాలను పునరుద్ధరించు
+	Recover Unsaved Documents	సేవ్ చేయని పత్రాలను పునరుద్ధరించు
+	Recovery is disabled while this document has a password.	ఈ పత్రానికి పాస్‌వర్డ్ ఉన్నంతవరకు పునరుద్ధరణ నిలిపివేయబడుతుంది.
+	Red:	ఎరుపు:
+	Reduce Hanging Indent	హ్యాంగింగ్ ఇండెంట్ తగ్గించు
+	Reference type:	రిఫరెన్స్ రకం:
+	References	రిఫరెన్స్‌లు
+	reflect, flip	ప్రతిబింబించు, తిరగేయి, ఫ్లిప్
+	Reflection	ప్రతిబింబం
+	Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately.	బొమ్మలు, పట్టికలు మరియు సమీకరణాల కోసం రూపొందించిన క్యాప్షన్ జాబితాలను, అలాగే గ్రంథ పట్టిక, ఇండెక్స్ మరియు న్యాయ ఆధారాల పట్టికను రిఫ్రెష్ చేస్తుంది. హెడింగ్‌ల ఆధారిత విషయ సూచికలు విడిగా అప్‌డేట్ చేయబడతాయి.
+	Region:	ప్రాంతం:
+	Registered	రిజిస్టర్డ్
+	Registered Sign	రిజిస్టర్డ్ గుర్తు
+	Regular expressions	రెగ్యులర్ ఎక్స్‌ప్రెషన్‌లు
+	Reject	తిరస్కరించు
+	Reject All Changes	అన్ని మార్పులను తిరస్కరించు
+	Reject All Changes and Stop Tracking	అన్ని మార్పులను తిరస్కరించి ట్రాకింగ్ ఆపు
+	Reject and Move to Next	తిరస్కరించి తదుపరిదానికి వెళ్లు
+	Reject Change	మార్పును తిరస్కరించు
+	Rejected	తిరస్కరించబడింది
+	rejected	తిరస్కరించబడింది
+	Relationship	సంబంధం
+	Relative to original picture size	అసలు చిత్రం పరిమాణానికి సాపేక్షంగా
+	Release Notes	విడుదల గమనికలు
+	Remove Added Font	జోడించిన ఫాంట్‌ను తీసివేయి
+	Remove checkmark	టిక్ గుర్తును తీసివేయి
+	Remove Content Control	కంటెంట్ నియంత్రణను తీసివేయి
+	Remove every custom tab and group and show all tabs again?	ప్రతి అనుకూల ట్యాబ్‌ను, సమూహాన్ని తీసివేసి అన్ని ట్యాబ్‌లను మళ్లీ చూపాలా?
+	Remove Extra Spaces	అదనపు స్పేస్‌లను తీసివేయి
+	Remove Extra Spaces in the Whole Document	మొత్తం పత్రంలోని అదనపు స్పేస్‌లను తీసివేయి
+	Remove field	ఫీల్డ్‌ను తీసివేయి
+	Remove Footer	ఫుటర్‌ను తీసివేయి
+	Remove from Quick Access Toolbar	త్వరిత యాక్సెస్ టూల్‌బార్ నుండి తీసివేయి
+	Remove Header	హెడర్‌ను తీసివేయి
+	Remove Hyperlink	హైపర్‌లింక్‌ను తీసివేయి
+	Remove Language Pack	భాషా ప్యాక్‌ను తీసివేయి
+	Remove Leading Spaces	ప్రారంభ స్పేస్‌లను తీసివేయి
+	Remove Leading Spaces in the Whole Document	మొత్తం పత్రంలోని ప్రారంభ స్పేస్‌లను తీసివేయి
+	Remove Line Breaks	పంక్తి విరామాలను తీసివేయి
+	Remove Link	లింక్‌ను తీసివేయి
+	Remove my name from comments, changes and file properties when saving	సేవ్ చేసేటప్పుడు వ్యాఖ్యలు, మార్పులు, ఫైల్ లక్షణాల నుండి నా పేరును తీసివేయి
+	Remove Password	పాస్‌వర్డ్‌ను తీసివేయి
+	Remove Pen	పెన్‌ను తీసివేయి
+	Remove recipient	గ్రహీతను తీసివేయి
+	Remove row	అడ్డు వరుసను తీసివేయి
+	Remove series	శ్రేణిని తీసివేయి
+	Remove Space After Paragraph	పేరా తర్వాతి అంతరాన్ని తీసివేయి
+	Remove Table of Contents	విషయ సూచికను తీసివేయి
+	Remove the control once edited	సవరించిన తర్వాత నియంత్రణను తీసివేయి
+	Remove the space before the punctuation	విరామ చిహ్నం ముందు ఉన్న స్పేస్‌ను తీసివేయి
+	Remove Watermark	వాటర్‌మార్క్‌ను తీసివేయి
+	Remove {name} from Recent	ఇటీవలి జాబితా నుండి {name}ను తీసివేయి
+	remove, delete, erase, clear	తీసివేయి, తొలగించు, చెరిపివేయి, క్లియర్, డిలీట్
+	Removed {count} documents from the recent list	ఇటీవలి జాబితా నుండి తీసివేసిన పత్రాలు: {count}
+	Removed {name} from the recent list	ఇటీవలి జాబితా నుండి {name} తీసివేయబడింది
+	Rename Document	పత్రం పేరు మార్చు
+	Rendering…	రెండర్ చేస్తోంది…
+	Reopen	మళ్లీ తెరువు
+	Reopen this comment to recover its draft.	ఈ వ్యాఖ్య చిత్తుప్రతిని పునరుద్ధరించడానికి దాన్ని మళ్లీ తెరవండి.
+	Repeat as header row on each page	ప్రతి పేజీలో హెడర్ అడ్డు వరుసగా పునరావృతం చేయి
+	Repeat Header Rows	హెడర్ అడ్డు వరుసలను పునరావృతం చేయి
+	Repeated word	పునరావృతమైన పదం
+	Repeating Section Content Control	పునరావృత విభాగం కంటెంట్ నియంత్రణ
+	Replace & Find	భర్తీ చేసి కనుగొను
+	Replace All	అన్నీ భర్తీ చేయి
+	Replace as you type	టైప్ చేస్తున్నప్పుడు భర్తీ చేయి
+	Replace Document Text	పత్రం టెక్స్ట్‌ను భర్తీ చేయి
+	Replace Fonts	ఫాంట్‌లను భర్తీ చేయి
+	Replace text as you type	టైప్ చేస్తున్నప్పుడు టెక్స్ట్‌ను భర్తీ చేయి
+	Replace With	దీనితో భర్తీ చేయి
+	Replace with:	దీనితో భర్తీ చేయి:
+	Replace…	భర్తీ చేయి…
+	Replay	రీప్లే
+	Research	పరిశోధన
+	Researcher	పరిశోధన సహాయకం
+	Researcher needs an online service; WordCraft keeps your documents offline.	పరిశోధన సహాయకానికి ఆన్‌లైన్ సేవ అవసరం; WordCraft మీ పత్రాలను ఆఫ్‌లైన్‌లో ఉంచుతుంది.
+	Reset All…	అన్నీ రీసెట్ చేయి…
+	Reset bar position	పట్టీ స్థానాన్ని రీసెట్ చేయి
+	Reset Character Formatting	అక్షర ఫార్మాటింగ్‌ను రీసెట్ చేయి
+	Reset Crop	క్రాప్‌ను రీసెట్ చేయి
+	Reset Default Formatting	డిఫాల్ట్ ఫార్మాటింగ్‌ను రీసెట్ చేయి
+	Reset Graphic	గ్రాఫిక్‌ను రీసెట్ చేయి
+	Reset Interface Size	ఇంటర్‌ఫేస్ పరిమాణాన్ని రీసెట్ చేయి
+	Reset Paragraph Formatting	పేరా ఫార్మాటింగ్‌ను రీసెట్ చేయి
+	Reset Picture	చిత్రాన్ని రీసెట్ చేయి
+	Reset Section	విభాగాన్ని రీసెట్ చేయి
+	Reset to default	డిఫాల్ట్‌కు రీసెట్ చేయి
+	Reset to default: {value}	డిఫాల్ట్‌కు రీసెట్ చేయి: {value}
+	Reset to Normal	సాధారణానికి రీసెట్ చేయి
+	Reset\nGraphic	గ్రాఫిక్‌ను\nరీసెట్ చేయి
+	Resize Table by Dragging	లాగి పట్టిక పరిమాణం మార్చు
+	Resolve	పరిష్కరించు
+	Resolved	పరిష్కరించబడింది
+	Restart at 1	1 నుండి మళ్లీ ప్రారంభించు
+	Restart Each Page	ప్రతి పేజీలో మళ్లీ ప్రారంభించు
+	Restart Each Section	ప్రతి విభాగంలో మళ్లీ ప్రారంభించు
+	Restart list after:	దీని తర్వాత జాబితాను మళ్లీ ప్రారంభించు:
+	Restart to Update	అప్‌డేట్ కోసం పునఃప్రారంభించు
+	Restore Frame	ఫ్రేమ్‌ను పునరుద్ధరించు
+	Restore opens an unsaved copy. Your original file stays unchanged.	పునరుద్ధరించు ఎంచుకుంటే సేవ్ చేయని కాపీ తెరుచుకుంటుంది. మీ అసలు ఫైల్ మారదు.
+	Restrict Editing	సవరణను పరిమితం చేయి
+	Restrict\nEditing	సవరణను\nపరిమితం చేయి
+	Results	ఫలితాలు
+	Return address labels	పంపినవారి చిరునామా లేబుల్‌లు
+	Return address:	పంపినవారి చిరునామా:
+	Reviewing	సమీక్షించడం
+	Reviewing Pane	సమీక్ష పేన్
+	Reviewing — edits become suggestions	సమీక్షించడం — మీ సవరణలు సూచనలుగా మారతాయి
+	Revised document	సవరించిన పత్రం
+	Rewind	వెనక్కి తిప్పు
+	Ribbon	రిబ్బన్
+	Ribbon and Quick Access Toolbar:	రిబ్బన్ మరియు త్వరిత యాక్సెస్ టూల్‌బార్:
+	Ribbon menu	రిబ్బన్ మెనూ
+	Ribbon tabs	రిబ్బన్ ట్యాబ్‌లు
+	Rich Text Content Control	రిచ్ టెక్స్ట్ కంటెంట్ నియంత్రణ
+	Rich Text Format (*.rtf)	రిచ్ టెక్స్ట్ ఫార్మాట్ (*.rtf)
+	Right (vertical)	కుడి (నిలువు)
+	Right Arrow with Text Above	పైన టెక్స్ట్‌తో కుడి బాణం
+	Right Arrow with Text Below	కింద టెక్స్ట్‌తో కుడి బాణం
+	Right Border	కుడి అంచు
+	Right border	కుడి అంచు
+	Right Bracket Twice	కుడి బ్రాకెట్ రెండుసార్లు
+	Right indent	కుడి ఇండెంట్
+	Right Margin	కుడి మార్జిన్
+	Right Only	కుడి మాత్రమే
+	Right-to-left	కుడి నుండి ఎడమకు
+	Right-to-Left Section	కుడి నుండి ఎడమకు విభాగం
+	Right-to-Left Table	కుడి నుండి ఎడమకు పట్టిక
+	Right-to-Left Text Direction	కుడి నుండి ఎడమకు టెక్స్ట్ దిశ
+	Rightwards Arrow Above	పైన కుడి వైపు బాణం
+	Rightwards Harpoon Above	పైన కుడి వైపు హార్పూన్
+	Romanian	రొమేనియన్
+	Roots of ax²+bx+c	ax²+bx+c మూలాలు
+	Rotate all text 270°	మొత్తం టెక్స్ట్‌ను 270° తిప్పు
+	Rotate all text 90°	మొత్తం టెక్స్ట్‌ను 90° తిప్పు
+	Rotate Left 90°	ఎడమకు 90° తిప్పు
+	Rotate Right 90°	కుడికి 90° తిప్పు
+	Rotate with shape	ఆకారంతో పాటు తిప్పు
+	rotate, turn, spin	తిప్పు, రొటేట్, తిరుగు
+	Rounded	గుండ్రని
+	Row	అడ్డు వరుస
+	Row height is	అడ్డు వరుస ఎత్తు
+	Row:	అడ్డు వరుస:
+	Rows & Columns	అడ్డు & నిలువు వరుసలు
+	Ruby text:	రూబీ టెక్స్ట్:
+	Rules	నియమాలు
+	Run	అమలు చేయి
+	Run-in	పంక్తిలోనే కొనసాగేది
+	Russia	రష్యా
+	Résumé	రెజ్యూమె
+	SAMPLE	నమూనా
+	Sample	నమూనా
+	Sample Text	నమూనా టెక్స్ట్
+	Sans Serif	శాన్స్ సెరిఫ్
+	Saturation and recolor	సంతృప్తత మరియు రంగు మార్పు
+	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	మరొక ఫార్మాట్‌లో కాపీని సేవ్ చేయండి. ముద్రణ PDF ద్వారా జరుగుతుంది, దాన్ని మీరు ఏ వ్యూయర్ నుండైనా ముద్రించవచ్చు.
+	Save and Update	సేవ్ చేసి అప్‌డేట్ చేయి
+	Save as Word Template…	Word టెంప్లేట్‌గా సేవ్ చేయి…
+	Save documents	పత్రాలను సేవ్ చేయి
+	Save Embedded File As	పొందుపరిచిన ఫైల్‌ను ఇలా సేవ్ చేయి
+	Save the document to turn on AutoSave	ఆటో సేవ్‌ను ఆన్ చేయడానికి పత్రాన్ని సేవ్ చేయండి
+	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	ఆటో సేవ్‌ను ఆన్ చేయడానికి పత్రాన్ని సేవ్ చేయండి (మీరు కేవలం తెరిచిన ఫైల్‌ను సేవ్ చేసే వరకు అది మళ్లీ రాయబడదు)
+	Save these pages as PDF…	ఈ పేజీలను PDFగా సేవ్ చేయి…
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	సేవ్ చేయబడింది. ఫార్మాట్ చేసిన వీక్షణలో చేసిన సవరణల వల్ల Markdownను మళ్లీ రాయాల్సి వచ్చింది, కాబట్టి దాని సొంత లేఅవుట్ అలాగే ఉండలేదు.
+	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	మీ టెంప్లేట్‌ల ఫోల్డర్‌లో .dotx టెంప్లేట్‌ను సేవ్ చేస్తుంది. అది ఫైల్ › కొత్తదిలో వ్యక్తిగతం కింద కనిపిస్తుంది.
+	Saving your work…	మీ పనిని సేవ్ చేస్తోంది…
+	Saving {name} was cancelled, so it is still open and nothing was lost.	{name}ను సేవ్ చేయడం రద్దు చేయబడింది, కాబట్టి అది ఇంకా తెరిచే ఉంది, ఏదీ పోలేదు.
+	Scale Drawing	డ్రాయింగ్‌ను స్కేల్ చేయి
+	Scale Font Sizes	ఫాంట్ పరిమాణాలను స్కేల్ చేయి
+	Scale to paper size	కాగితం పరిమాణానికి స్కేల్ చేయి
+	scale, resize	స్కేల్, పరిమాణం మార్చు, రీసైజ్
+	Scatter	స్కాటర్
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	స్క్రీన్‌పై మాత్రమే. పత్రం నేపథ్యాలు, ముద్రణ, ఎగుమతులు వాటి రంగులను అలాగే ఉంచుతాయి. ముదురు పేజీ రంగులకు, పఠన మోడ్‌లో ప్రత్యేకంగా ఎంచుకున్న రంగులకు ప్రాధాన్యం ఉంటుంది.
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	స్క్రీన్‌పై మాత్రమే. సబ్‌పిక్సెల్ స్మూతింగ్ పేజీ టెక్స్ట్ అంచులను పక్కల వైపు మరింత సన్నగా చేస్తుంది, వాటిలో లేత రంగు కనిపిస్తుంది, గీయడానికి ఎక్కువ సమయం పడుతుంది. ముద్రణలో, ఎగుమతులలో మార్పు ఉండదు.
+	Screen Paper Color	స్క్రీన్‌పై కాగితం రంగు
+	Screen paper color:	స్క్రీన్‌పై కాగితం రంగు:
+	Screen Text Smoothing	స్క్రీన్‌పై టెక్స్ట్ స్మూతింగ్
+	Screen text smoothing:	స్క్రీన్‌పై టెక్స్ట్ స్మూతింగ్:
+	Screenshot	స్క్రీన్‌షాట్
+	ScreenTip:	స్క్రీన్ చిట్కా:
+	Script	స్క్రిప్ట్
+	Scroll bars	స్క్రోల్ పట్టీలు
+	Scroll ribbon left	రిబ్బన్‌ను ఎడమకు స్క్రోల్ చేయి
+	Scroll ribbon right	రిబ్బన్‌ను కుడికి స్క్రోల్ చేయి
+	Scrolling	స్క్రోలింగ్
+	Seafoam	సముద్రపు నురుగు ఆకుపచ్చ
+	Search and select fonts	ఫాంట్‌లను శోధించి ఎంచుకోండి
+	Search Commands	కమాండ్‌లను శోధించు
+	Search commands	కమాండ్‌లను శోధించు
+	Search commands and help	కమాండ్‌లను, సహాయాన్ని శోధించు
+	Search commands, tools and panels…	కమాండ్‌లు, సాధనాలు మరియు ప్యానెల్‌లను శోధించండి…
+	Search comments	వ్యాఖ్యలను శోధించు
+	Search document	పత్రంలో శోధించు
+	Search for templates	టెంప్లేట్‌ల కోసం శోధించు
+	Search icons	చిహ్నాలను శోధించు
+	Search menus	మెనూలను శోధించు
+	Search Options	శోధన ఎంపికలు
+	Search settings	సెట్టింగ్‌లను శోధించు
+	Search:	శోధన:
+	Searching… {s}/{p}	శోధిస్తోంది… {s}/{p}
+	Secant Function	సీకెంట్ ఫంక్షన్
+	Seconds	సెకన్లు
+	Section 1.01	విభాగం 1.01
+	Section Break	విభాగ విరామం
+	Section Breaks	విభాగ విరామాలు
+	Section Character	విభాగం అక్షరం
+	Section direction	విభాగం దిశ
+	Section Mark	విభాగం గుర్తు
+	Section Properties	విభాగం లక్షణాలు
+	Sections	విభాగాలు
+	See	చూడండి
+	select a chart first	ముందుగా చార్ట్‌ను ఎంచుకోండి
+	select a connector first	ముందుగా కనెక్టర్‌ను ఎంచుకోండి
+	select a diagram first	ముందుగా రేఖాచిత్రాన్ని ఎంచుకోండి
+	select a drawing canvas first	ముందుగా డ్రాయింగ్ కాన్వాస్‌ను ఎంచుకోండి
+	select a floating picture or shape first	ముందుగా తేలియాడే చిత్రాన్ని లేదా ఆకారాన్ని ఎంచుకోండి
+	select a group first	ముందుగా సమూహాన్ని ఎంచుకోండి
+	select a picture first	ముందుగా చిత్రాన్ని ఎంచుకోండి
+	select a picture or shape first	ముందుగా చిత్రాన్ని లేదా ఆకారాన్ని ఎంచుకోండి
+	Select a picture, shape, chart or table to describe it.	వివరణ ఇవ్వడానికి చిత్రాన్ని, ఆకారాన్ని, చార్ట్‌ను లేదా పట్టికను ఎంచుకోండి.
+	Select a place in this document:	ఈ పత్రంలో ఒక చోటును ఎంచుకోండి:
+	Select a printer	ప్రింటర్‌ను ఎంచుకోండి
+	Select a property to change.	మార్చడానికి లక్షణాన్ని ఎంచుకోండి.
+	select a shape first	ముందుగా ఆకారాన్ని ఎంచుకోండి
+	select a shape or decorative text first	ముందుగా ఆకారాన్ని లేదా అలంకార టెక్స్ట్‌ను ఎంచుకోండి
+	Select a shape, text box or drawing canvas to format it.	ఫార్మాట్ చేయడానికి ఆకారాన్ని, టెక్స్ట్ బాక్స్‌ను లేదా డ్రాయింగ్ కాన్వాస్‌ను ఎంచుకోండి.
+	Select a shape, text box or drawing canvas to format its fill.	నింపడాన్ని ఫార్మాట్ చేయడానికి ఆకారాన్ని, టెక్స్ట్ బాక్స్‌ను లేదా డ్రాయింగ్ కాన్వాస్‌ను ఎంచుకోండి.
+	select a text box first	ముందుగా టెక్స్ట్ బాక్స్‌ను ఎంచుకోండి
+	select a text box linked to another first	ముందుగా మరొకదానికి లింక్ చేసిన టెక్స్ట్ బాక్స్‌ను ఎంచుకోండి
+	select an embedded object first	ముందుగా పొందుపరిచిన ఆబ్జెక్ట్‌ను ఎంచుకోండి
+	Select Canvas Member	కాన్వాస్ సభ్యాంశాన్ని ఎంచుకో
+	Select Cell	గడిని ఎంచుకో
+	Select Column	నిలువు వరుసను ఎంచుకో
+	Select Heading and Content	హెడింగ్‌ను, కంటెంట్‌ను ఎంచుకో
+	Select Line	పంక్తిని ఎంచుకో
+	Select Paragraph	పేరాను ఎంచుకో
+	Select Range	పరిధిని ఎంచుకో
+	Select Recipients	గ్రహీతలను ఎంచుకో
+	select recipients first	ముందుగా గ్రహీతలను ఎంచుకోండి
+	Select recipients first to choose from their fields.	వారి ఫీల్డ్‌ల నుండి ఎంచుకోవడానికి ముందుగా గ్రహీతలను ఎంచుకోండి.
+	Select recipients first to match their fields.	వారి ఫీల్డ్‌లను జతపరచడానికి ముందుగా గ్రహీతలను ఎంచుకోండి.
+	Select Row	అడ్డు వరుసను ఎంచుకో
+	Select Sentence	వాక్యాన్ని ఎంచుకో
+	Select Table	పట్టికను ఎంచుకో
+	Select Table Cells by Clicking	క్లిక్ చేసి పట్టిక గడులను ఎంచుకో
+	Select Text	టెక్స్ట్‌ను ఎంచుకో
+	Select Text with Similar Formatting	ఒకే రకమైన ఫార్మాటింగ్ ఉన్న టెక్స్ట్‌ను ఎంచుకో
+	Select text, then tick who can still edit it.	టెక్స్ట్‌ను ఎంచుకుని, దాన్ని ఇంకా ఎవరు సవరించవచ్చో టిక్ చేయండి.
+	select two or more cells to merge	విలీనం చేయడానికి రెండు లేదా అంతకంటే ఎక్కువ గడులను ఎంచుకోండి
+	select two or more pictures or shapes first (Shift+click)	ముందుగా రెండు లేదా అంతకంటే ఎక్కువ చిత్రాలను లేదా ఆకారాలను ఎంచుకోండి (Shift+క్లిక్)
+	Select Word	పదాన్ని ఎంచుకో
+	Select {name}	{name}ను ఎంచుకో
+	Select\nRecipients	గ్రహీతలను\nఎంచుకో
+	Selected Fields	ఎంచుకున్న ఫీల్డ్‌లు
+	Selected text	ఎంచుకున్న టెక్స్ట్
+	Selection Pane	ఎంపిక పేన్
+	Send the document straight to the system print dialog, or save a copy in another format below.	పత్రాన్ని నేరుగా సిస్టమ్ ముద్రణ డైలాగ్‌కు పంపండి, లేదా కింద మరొక ఫార్మాట్‌లో కాపీని సేవ్ చేయండి.
+	Sentence	వాక్యం
+	Sentence case.	వాక్యం మొదటి అక్షరం పెద్దది.
+	Separate Paragraphs	పేరాలను వేరు చేయి
+	Separate text at	టెక్స్ట్‌ను ఇక్కడ వేరు చేయి
+	Separate text with	టెక్స్ట్‌ను దీనితో వేరు చేయి
+	Separator:	విభాజకం:
+	Sepia	సెపియా
+	Sequence name:	వరుసక్రమం పేరు:
+	Serbian (Cyrillic)	సెర్బియన్ (సిరిలిక్)
+	Serbian (Latin)	సెర్బియన్ (లాటిన్)
+	Series name	శ్రేణి పేరు
+	Series {n}	శ్రేణి {n}
+	Serif	సెరిఫ్
+	Set As Default	డిఫాల్ట్‌గా సెట్ చేయి
+	Set as default	డిఫాల్ట్‌గా సెట్ చేయి
+	Set As Default (Font)	డిఫాల్ట్‌గా సెట్ చేయి (ఫాంట్)
+	Set As Default (Page Setup)	డిఫాల్ట్‌గా సెట్ చేయి (పేజీ సెటప్)
+	Set As Default (Paragraph)	డిఫాల్ట్‌గా సెట్ చేయి (పేరా)
+	Set as Default Language	డిఫాల్ట్ భాషగా సెట్ చేయి
+	Set Caret	కేరెట్‌ను సెట్ చేయి
+	Set Character Formatting	అక్షర ఫార్మాటింగ్‌ను సెట్ చేయి
+	Set Date	తేదీని సెట్ చేయి
+	Set Equation	సమీకరణాన్ని సెట్ చేయి
+	Set left- and first-indent with tabs and backspaces	ట్యాబ్‌లతో, బ్యాక్‌స్పేస్‌లతో ఎడమ మరియు మొదటి పంక్తి ఇండెంట్‌ను సెట్ చేయి
+	Set Numbering Value	సంఖ్యల క్రమం విలువను సెట్ చేయి
+	Set Paragraph Formatting	పేరా ఫార్మాటింగ్‌ను సెట్ చేయి
+	Set Proofing Language…	ప్రూఫింగ్ భాషను సెట్ చేయి…
+	Set status	స్థితిని సెట్ చేయి
+	Set the colors in the Text Pane to use custom colors.	అనుకూల రంగులను ఉపయోగించడానికి టెక్స్ట్ పేన్‌లో రంగులను సెట్ చేయండి.
+	set your name in File › Options	ఫైల్ › ఎంపికలలో మీ పేరును సెట్ చేయండి
+	Set {row} as History Brush Source	{row}ను చరిత్ర బ్రష్ మూలంగా సెట్ చేయి
+	Setting:	సెట్టింగ్:
+	Shading	షేడింగ్
+	Shadow, glow and soft edges	నీడ, మెరుపు మరియు మృదువైన అంచులు
+	Shape color	ఆకారం రంగు
+	Shape Fill	ఆకారం నింపడం
+	Shape Format	ఆకారం ఫార్మాట్
+	Shape Outline	ఆకారం అవుట్‌లైన్
+	Shape Styles	ఆకారం శైలులు
+	Sheet {page} of {pages}	షీట్ {page} / {pages}
+	Sheets	షీట్‌లు
+	Shipping labels	షిప్పింగ్ లేబుల్‌లు
+	Shortcut key:	షార్ట్‌కట్ కీ:
+	Show alignment guides when moving pictures and shapes	చిత్రాలను, ఆకారాలను జరుపుతున్నప్పుడు అమరిక గైడ్‌లను చూపు
+	Show all	అన్నీ చూపు
+	Show all formatting marks	అన్ని ఫార్మాటింగ్ గుర్తులను చూపు
+	Show All Levels	అన్ని స్థాయిలను చూపు
+	Show all revisions inline	అన్ని సవరణలను ఇన్‌లైన్‌లో చూపు
+	Show changes at:	మార్పులను ఇక్కడ చూపు:
+	Show changes in:	మార్పులను ఇందులో చూపు:
+	Show Comments	వ్యాఖ్యలను చూపు
+	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	వీక్షణ › మోడ్‌లను మార్చు లాగా, పత్రాలను విలోమ రంగులతో చూపుతుంది. సేవ్ చేయడం, ముద్రణ, PDFలలో మార్పు ఉండదు.
+	Show every bibliography field	గ్రంథ పట్టికలోని ప్రతి ఫీల్డ్‌ను చూపు
+	Show favorite fonts	ఇష్టమైన ఫాంట్‌లను చూపు
+	Show First Line Only	మొదటి పంక్తిని మాత్రమే చూపు
+	Show Font Classes	ఫాంట్ వర్గాలను చూపు
+	Show fonts similar to {row}	{row}ను పోలిన ఫాంట్‌లను చూపు
+	Show in one column	ఒక నిలువు వరుసలో చూపు
+	Show in the Styles gallery	శైలుల గ్యాలరీలో చూపు
+	Show in two columns	రెండు నిలువు వరుసలలో చూపు
+	Show its list number	దాని జాబితా సంఖ్యను చూపు
+	Show its number relative to this field	ఈ ఫీల్డ్‌కు సాపేక్షంగా దాని సంఖ్యను చూపు
+	Show its number with all higher levels	అన్ని పై స్థాయిలతో దాని సంఖ్యను చూపు
+	Show KeyTips (Alt or F10)	కీ చిట్కాలను చూపు (Alt లేదా F10)
+	Show less	తక్కువ చూపు
+	Show Level	స్థాయిని చూపు
+	Show Level 1	స్థాయి 1ని చూపు
+	Show Level 2	స్థాయి 2ని చూపు
+	Show Level 3	స్థాయి 3ని చూపు
+	Show Level 4	స్థాయి 4ని చూపు
+	Show Level 5	స్థాయి 5ని చూపు
+	Show Level 6	స్థాయి 6ని చూపు
+	Show Level 7	స్థాయి 7ని చూపు
+	Show Level 8	స్థాయి 8ని చూపు
+	Show Level 9	స్థాయి 9ని చూపు
+	Show Markup	మార్కప్‌ను చూపు
+	Show more	మరిన్ని చూపు
+	Show Notes	గమనికలను చూపు
+	Show only comments and formatting in balloons	బెలూన్‌లలో వ్యాఖ్యలను, ఫార్మాటింగ్‌ను మాత్రమే చూపు
+	Show only records that will be merged	మెర్జ్ అయ్యే రికార్డ్‌లను మాత్రమే చూపు
+	Show or Hide Style	శైలిని చూపు లేదా దాచు
+	Show Quick Access Toolbar	త్వరిత యాక్సెస్ టూల్‌బార్‌ను చూపు
+	Show replace	భర్తీ చేయడాన్ని చూపు
+	Show revisions in balloons	సవరణలను బెలూన్‌లలో చూపు
+	Show similar fonts	సారూప్య ఫాంట్‌లను చూపు
+	Show styles	శైలులను చూపు
+	Show Text Formatting	టెక్స్ట్ ఫార్మాటింగ్‌ను చూపు
+	Show the community button in the title bar	శీర్షిక పట్టీలో కమ్యూనిటీ బటన్‌ను చూపు
+	Show the equation in the line of text	సమీకరణాన్ని టెక్స్ట్ పంక్తిలో చూపు
+	Show the equation on a line of its own	సమీకరణాన్ని ప్రత్యేక పంక్తిలో చూపు
+	Show the mini toolbar when text is selected	టెక్స్ట్‌ను ఎంచుకున్నప్పుడు మినీ టూల్‌బార్‌ను చూపు
+	Show the ribbon	రిబ్బన్‌ను చూపు
+	Show the Start screen when WordCraft starts	WordCraft ప్రారంభమైనప్పుడు ప్రారంభ స్క్రీన్‌ను చూపు
+	Show Variable Fonts	వేరియబుల్ ఫాంట్‌లను చూపు
+	Show variable fonts	వేరియబుల్ ఫాంట్‌లను చూపు
+	Show {row}	{row} చూపు
+	Show/Hide ¶	¶ చూపు/దాచు
+	Show\nComments	వ్యాఖ్యలను\nచూపు
+	Showing the first {count} items.	మొదటి {count} అంశాలను చూపుతోంది.
+	Shown as {fonts} · {publisher}	{fonts}గా చూపబడింది · {publisher}
+	Shown in substitute fonts. Click for details.	ప్రత్యామ్నాయ ఫాంట్‌లలో చూపబడింది. వివరాల కోసం క్లిక్ చేయండి.
+	Shows a tree: each item below the item it belongs to.	వృక్ష నిర్మాణాన్ని చూపుతుంది: ప్రతి అంశం అది చెందిన అంశం కింద ఉంటుంది.
+	Shows items around a central idea: the first item is the centre.	కేంద్ర ఆలోచన చుట్టూ అంశాలను చూపుతుంది: మొదటి అంశం కేంద్రంగా ఉంటుంది.
+	Shows items of equal weight as blocks in rows.	సమాన ప్రాధాన్యం ఉన్న అంశాలను వరుసలలో బ్లాక్‌లుగా చూపుతుంది.
+	Shows overlapping ideas as overlapping circles.	ఒకదానితో ఒకటి కలిసే ఆలోచనలను అతివ్యాప్తి చెందే వృత్తాలుగా చూపుతుంది.
+	Shows parts of a whole as quadrants.	మొత్తంలోని భాగాలను నాలుగు పాదాలుగా చూపుతుంది.
+	Shows parts that build on each other, largest at the bottom.	ఒకదానిపై ఒకటి ఆధారపడే భాగాలను చూపుతుంది, అతిపెద్దది అడుగున ఉంటుంది.
+	Shows steps in order, left to right, with arrows between them.	దశలను ఎడమ నుండి కుడికి క్రమంలో, మధ్యలో బాణాలతో చూపుతుంది.
+	Shows steps that repeat, around a circle.	పునరావృతమయ్యే దశలను వృత్తం చుట్టూ చూపుతుంది.
+	Shrink Font 1 Point	ఫాంట్‌ను 1 పాయింట్ తగ్గించు
+	Shrink text	టెక్స్ట్‌ను కుదించు
+	Side to Side	పక్కపక్కన
+	Side\nto Side	పక్క\nపక్కన
+	Sides of a right triangle	లంబకోణ త్రిభుజం భుజాలు
+	Signature Line	సంతకం పంక్తి
+	Similar fonts	సారూప్య ఫాంట్‌లు
+	Simple Frame	సాధారణ ఫ్రేమ్
+	Sine and cosine series of f(x)	f(x) సైన్ మరియు కొసైన్ శ్రేణి
+	Sine Function	సైన్ ఫంక్షన్
+	Sine theta	సైన్ థీటా
+	Singapore	సింగపూర్
+	Single	సింగిల్
+	Single Brackets	సింగిల్ బ్రాకెట్‌లు
+	Single Closing Quote	ముగింపు సింగిల్ కొటేషన్ గుర్తు
+	Single label	ఒకే లేబుల్
+	Single Left Angle	సింగిల్ ఎడమ కోణ బ్రాకెట్
+	Single Left Bar	సింగిల్ ఎడమ నిలువు గీత
+	Single Left Brace	సింగిల్ ఎడమ వంకర బ్రాకెట్
+	Single Left Bracket	సింగిల్ ఎడమ చతురస్ర బ్రాకెట్
+	Single Left Parenthesis	సింగిల్ ఎడమ గుండ్రని బ్రాకెట్
+	Single Opening Quote	ప్రారంభ సింగిల్ కొటేషన్ గుర్తు
+	Single Right Brace	సింగిల్ కుడి వంకర బ్రాకెట్
+	Single Right Bracket	సింగిల్ కుడి చతురస్ర బ్రాకెట్
+	Single Right Parenthesis	సింగిల్ కుడి గుండ్రని బ్రాకెట్
+	Single Spacing	సింగిల్ అంతరం
+	Site name	సైట్ పేరు
+	Size (pt):	పరిమాణం (pt):
+	Size and Crop…	పరిమాణం మరియు క్రాప్…
+	Sketchbook	స్కెచ్‌బుక్
+	Skewed Fraction	ఏటవాలు భిన్నం
+	Skip citations & bibliography	ఉల్లేఖనాలు & గ్రంథ పట్టికను దాటవేయి
+	Skip Citations and Bibliography	ఉల్లేఖనాలు మరియు గ్రంథ పట్టికను దాటవేయి
+	Skip Record If	ఇలా ఉంటే రికార్డ్‌ను దాటవేయి
+	Skip Record If…	ఇలా ఉంటే రికార్డ్‌ను దాటవేయి…
+	Skip Tour	పరిచయాన్ని దాటవేయి
+	Slab Serif	స్లాబ్ సెరిఫ్
+	Slant Down	కిందికి ఏటవాలు
+	Slant Up	పైకి ఏటవాలు
+	Slide {label}	స్లయిడ్ {label}
+	Slider	స్లైడర్
+	Slovak	స్లోవక్
+	Slovenian	స్లోవేనియన్
+	Slow	నెమ్మది
+	Small caps	చిన్న క్యాపిటల్స్
+	Small change	చిన్న మార్పు
+	Smaller Thumbnails	చిన్న థంబ్‌నెయిల్‌లు
+	Smart quotes instead of straight quotes	నేరు కొటేషన్ గుర్తులకు బదులుగా స్మార్ట్ కొటేషన్ గుర్తులు
+	SmartArt Design	SmartArt డిజైన్
+	SmartArt Styles	SmartArt శైలులు
+	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	మృదువైన స్క్రోలింగ్, జూమింగ్, అలాగే క్రమంగా కనిపించే మెనూలు, బటన్‌లు. ఆఫ్ చేస్తే ప్రతి మార్పు వెంటనే కనిపిస్తుంది.
+	Soft Edge	మృదువైన అంచు
+	Soft Edges	మృదువైన అంచులు
+	Soft Glow	మృదువైన మెరుపు
+	Soft gray	మృదువైన బూడిద రంగు
+	Soft green	మృదువైన ఆకుపచ్చ
+	Solid Accent	ఘన యాక్సెంట్
+	Solid fill	ఘన నింపడం
+	Solid line	ఘన గీత
+	Some preferences were reset	కొన్ని ప్రాధాన్యతలు రీసెట్ చేయబడ్డాయి
+	Sometimes	కొన్నిసార్లు
+	Sort by:	క్రమపరిచే విధానం:
+	Sort by: {sort}	క్రమపరిచే విధానం: {sort}
+	Sort order:	క్రమపరిచే క్రమం:
+	Sort Recipients	గ్రహీతలను క్రమపరచు
+	Source code: github.com/storytold/wordcraft	సోర్స్ కోడ్: github.com/storytold/wordcraft
+	Source Manager	మూలాల నిర్వహణ
+	Source type:	మూలం రకం:
+	Sources in this document:	ఈ పత్రంలోని మూలాలు:
+	South	దక్షిణం
+	South Africa	దక్షిణాఫ్రికా
+	Space	స్పేస్
+	Space after	తర్వాతి అంతరం
+	Space after: {pt} pt	తర్వాతి అంతరం: {pt} pt
+	Space before	ముందు అంతరం
+	Space before: {pt} pt	ముందు అంతరం: {pt} pt
+	Spacing (pt):	అంతరం (pt):
+	Spacing after	తర్వాతి అంతరం
+	Spacing before	ముందు అంతరం
+	Spain	స్పెయిన్
+	Spanish (Latin America)	స్పానిష్ (లాటిన్ అమెరికా)
+	Spanish (Mexico)	స్పానిష్ (మెక్సికో)
+	Spanish (Spain)	స్పానిష్ (స్పెయిన్)
+	Spanish (Uruguay)	స్పానిష్ (ఉరుగ్వే)
+	Sparse Matrices	విరళ మాత్రికలు
+	Special Characters	ప్రత్యేక అక్షరాలు
+	Specify height	ఎత్తును పేర్కొను
+	Speech	ప్రసంగం
+	Spelling & Grammar	అక్షరక్రమం & వ్యాకరణం
+	Spelling &\nGrammar	అక్షరక్రమం &\nవ్యాకరణం
+	Spelling and grammar are checked in {language}.	అక్షరక్రమం, వ్యాకరణం {language}లో తనిఖీ చేయబడతాయి.
+	Spelling Suggestions	అక్షరక్రమ సూచనలు
+	Spike	సేకరణ
+	Split Cells	గడులను విభజించు
+	Split Lines into Paragraphs	పంక్తులను పేరాలుగా విభజించు
+	Split Table	పట్టికను విభజించు
+	Spreadsheet Table	స్ప్రెడ్‌షీట్ పట్టిక
+	Square Root	వర్గమూలం
+	Square Root with Degree	తరగతితో వర్గమూలం
+	Square Union	చతురస్ర సమ్మేళనం
+	Stack Object	స్టాక్ ఆబ్జెక్ట్
+	Stack Object (Three)	స్టాక్ ఆబ్జెక్ట్ (మూడు)
+	Stacked Bar	పేర్చిన బార్
+	Stacked Column	పేర్చిన కాలమ్
+	Stacked Fraction	పేర్చిన భిన్నం
+	Stacked, no bar	పేర్చినది, గీత లేకుండా
+	Standard Colors	ప్రామాణిక రంగులు
+	Start Enforcing Protection	రక్షణ అమలును ప్రారంభించు
+	Start Mail Merge	మెయిల్ మెర్జ్‌ను ప్రారంభించు
+	Start Mail\nMerge	మెయిల్ మెర్జ్‌ను\nప్రారంభించు
+	Start-up	స్టార్టప్
+	State	రాష్ట్రం
+	Statement	స్టేట్‌మెంట్
+	Status bar	స్థితి పట్టీ
+	Status bar count:	స్థితి పట్టీలో లెక్క:
+	Status count	స్థితి లెక్క
+	Still rendering…	ఇంకా రెండర్ చేస్తోంది…
+	Stop color	స్టాప్ రంగు
+	Stop Protection	రక్షణను ఆపు
+	Stop Reading	చదవడం ఆపు
+	Stop Recording	రికార్డింగ్‌ను ఆపు
+	Stop recording first	ముందుగా రికార్డింగ్‌ను ఆపండి
+	Stopped	ఆగిపోయింది
+	Straight Arrow Connector	నేరు బాణం కనెక్టర్
+	Straight Connector	నేరు కనెక్టర్
+	Strict Export Report	కఠిన ఎగుమతి నివేదిక
+	Stroke {n} of {total}	స్ట్రోక్ {n} / {total}
+	Strong	దృఢమైన
+	Structure Actions	నిర్మాణ చర్యలు
+	Structures	నిర్మాణాలు
+	Studio cover	స్టూడియో కవర్
+	Studio handbook	స్టూడియో హ్యాండ్‌బుక్
+	Style based on:	ఈ శైలికి ఆధారం:
+	Style Color	శైలి రంగు
+	Style Inspector	శైలి పరిశీలన
+	Style name:	శైలి పేరు:
+	Style Set	శైలి సమితి
+	Style Sets	శైలి సమితులు
+	Style: APA	శైలి: APA
+	Style: {style}	శైలి: {style}
+	Styles Pane	శైలుల పేన్
+	Styles Pane Position	శైలుల పేన్ స్థానం
+	Styles:	శైలులు:
+	Subentry:	ఉప నమోదు:
+	Subject:	విషయం:
+	Submit print job	ముద్రణ పనిని పంపు
+	Submitting print job…	ముద్రణ పనిని పంపుతోంది…
+	Subpixel (LCD)	సబ్‌పిక్సెల్ (LCD)
+	Subscript-Superscript	సబ్‌స్క్రిప్ట్-సూపర్‌స్క్రిప్ట్
+	Subscripts and Superscripts	సబ్‌స్క్రిప్ట్‌లు మరియు సూపర్‌స్క్రిప్ట్‌లు
+	Subset:	ఉపసమితి:
+	Subtle Emphasis	సూక్ష్మ ఉద్ఘాటన
+	Subtle Reference	సూక్ష్మ రిఫరెన్స్
+	Success	విజయవంతమైంది
+	Suggested	సూచించినవి
+	Suggestions	సూచనలు
+	Sum	మొత్తం
+	Sum of cosines	కొసైన్‌ల మొత్తం
+	Sum or difference of sines	సైన్‌ల మొత్తం లేదా తేడా
+	Summation	సంకలనం
+	Summation from 0 to n	0 నుండి n వరకు సంకలనం
+	Summation over binomials	ద్విపదాలపై సంకలనం
+	Summation with Limits	అవధులతో సంకలనం
+	Summation with Lower Limit	దిగువ అవధితో సంకలనం
+	Summation with Subscript Limit	సబ్‌స్క్రిప్ట్ అవధితో సంకలనం
+	Summation with Subscript-Superscript Limits	సబ్‌స్క్రిప్ట్-సూపర్‌స్క్రిప్ట్ అవధులతో సంకలనం
+	Summations	సంకలనాలు
+	Suppress line numbers	పంక్తి సంఖ్యలను చూపవద్దు
+	Surface Integral	ఉపరితల సమాకలని
+	Surface Integral with Limits	అవధులతో ఉపరితల సమాకలని
+	Surface Integral with Stacked Limits	పైన, కింద అవధులతో ఉపరితల సమాకలని
+	Swahili	స్వాహిలి
+	Swap footnotes and endnotes	పాదసూచికలను, చివరి సూచికలను పరస్పరం మార్చు
+	swatch, palette	స్వాచ్, రంగుల పళ్లెం, ప్యాలెట్
+	Swedish	స్వీడిష్
+	Switch Modes	మోడ్‌లను మార్చు
+	Switch Windows	విండోలను మార్చు
+	Switch\nModes	మోడ్‌లను\nమార్చు
+	Switch\nWindows	విండోలను\nమార్చు
+	Switzerland	స్విట్జర్లాండ్
+	Symbol…	గుర్తు…
+	Synchronous Scrolling	ఏకకాల స్క్రోలింగ్
+	Synonyms	పర్యాయపదాలు
+	Syria	సిరియా
+numerals	System	సిస్టమ్
+	System dictionary	సిస్టమ్ నిఘంటువు
+	Tab Character	ట్యాబ్ అక్షరం
+	Tab character	ట్యాబ్ అక్షరం
+	Tab characters	ట్యాబ్ అక్షరాలు
+	Tab leader:	ట్యాబ్ లీడర్:
+	Tab stop position:	ట్యాబ్ స్టాప్ స్థానం:
+	Tab stops to be cleared:	క్లియర్ చేయాల్సిన ట్యాబ్ స్టాప్‌లు:
+	Table Column Width	పట్టిక నిలువు వరుస వెడల్పు
+	Table Design	పట్టిక డిజైన్
+	Table direction	పట్టిక దిశ
+	Table direction:	పట్టిక దిశ:
+	Table Grid	పట్టిక గ్రిడ్
+	Table gridlines	పట్టిక గ్రిడ్‌లైన్‌లు
+	Table Layout	పట్టిక లేఅవుట్
+	Table of Authorities	న్యాయ ఆధారాల పట్టిక
+	Table of Contents	విషయ సూచిక
+	Table of Contents Options	విషయ సూచిక ఎంపికలు
+	Table of Contents Styles	విషయ సూచిక శైలులు
+	Table of Figures	బొమ్మల పట్టిక
+	Table of\nContents	విషయ\nసూచిక
+	Table Properties	పట్టిక లక్షణాలు
+	Table Properties…	పట్టిక లక్షణాలు…
+	Table Row Border	పట్టిక అడ్డు వరుస అంచు
+	Table Row Height	పట్టిక అడ్డు వరుస ఎత్తు
+	Table size	పట్టిక పరిమాణం
+	Table Style Options	పట్టిక శైలి ఎంపికలు
+	Table style preview	పట్టిక శైలి ప్రివ్యూ
+	Table Styles	పట్టిక శైలులు
+	Table styles are edited from Table Design.	పట్టిక శైలులను పట్టిక డిజైన్ నుండి సవరించవచ్చు.
+	Tabs…	ట్యాబ్‌లు…
+	Tabular List	పట్టిక రూప జాబితా
+	Tag	ట్యాగ్
+	Taiwan	తైవాన్
+	Take the last match on the page	పేజీలోని చివరి సరిపోలికను తీసుకో
+	Tamil	తమిళం
+	Tangent formula	టాంజెంట్ సూత్రం
+	Tangent Function	టాంజెంట్ ఫంక్షన్
+	Task Panes	టాస్క్ పేన్‌లు
+	TC entry fields	TC నమోదు ఫీల్డ్‌లు
+	Teal	టీల్
+	Technology	సాంకేతికత
+	Tell me when a document's missing fonts can be downloaded	పత్రంలో లేని ఫాంట్‌లను డౌన్‌లోడ్ చేయగలిగినప్పుడు నాకు తెలియజేయి
+	Telugu	తెలుగు
+	Template	టెంప్లేట్
+	Templates and Add-ins	టెంప్లేట్‌లు మరియు యాడ్-ఇన్‌లు
+	Templates you save in your templates folder show up here.	మీ టెంప్లేట్‌ల ఫోల్డర్‌లో మీరు సేవ్ చేసే టెంప్లేట్‌లు ఇక్కడ కనిపిస్తాయి.
+	Text Box	టెక్స్ట్ బాక్స్
+	Text box frame	టెక్స్ట్ బాక్స్ ఫ్రేమ్
+	Text boxes	టెక్స్ట్ బాక్స్‌లు
+	text boxes can't go inside a text box	టెక్స్ట్ బాక్స్‌లను మరో టెక్స్ట్ బాక్స్ లోపల ఉంచడం సాధ్యం కాదు
+	Text cursor	టెక్స్ట్ కర్సర్
+	Text Direction	టెక్స్ట్ దిశ
+	Text direction	టెక్స్ట్ దిశ
+	Text Effects	టెక్స్ట్ ప్రభావాలు
+	Text Effects and Typography	టెక్స్ట్ ప్రభావాలు మరియు టైపోగ్రఫీ
+	Text Fill	టెక్స్ట్ నింపడం
+	Text from File	ఫైల్ నుండి టెక్స్ట్
+	Text Highlight Color	టెక్స్ట్ హైలైట్ రంగు
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	లేని ఫాంట్‌లోని టెక్స్ట్ మరొక ఫాంట్‌లో చూపబడుతుంది, కాబట్టి అది రాసినట్లుగా కనిపించకపోవచ్చు. డౌన్‌లోడ్‌లు ఉచితం.
+	Text indent at:	టెక్స్ట్ ఇండెంట్ స్థానం:
+	Text of the nearest paragraph with a given style (running headers)	ఇచ్చిన శైలి ఉన్న సమీప పేరా టెక్స్ట్ (మారే హెడర్‌లు)
+	Text Outline	టెక్స్ట్ అవుట్‌లైన్
+	Text over Colon Equal	కోలన్ సమానంపై టెక్స్ట్
+	Text over Equal	సమానంపై టెక్స్ట్
+	Text Pane	టెక్స్ట్ పేన్
+	Text properties only: Word's number, date and yes-no types aren't offered.	టెక్స్ట్ లక్షణాలు మాత్రమే: Word సంఖ్య, తేదీ, అవును-కాదు రకాలు అందుబాటులో లేవు.
+	Text Size	టెక్స్ట్ పరిమాణం
+	Text size	టెక్స్ట్ పరిమాణం
+	Text snaps to characters	టెక్స్ట్ అక్షరాలకు అతుక్కుంటుంది
+	Text to display:	ప్రదర్శించాల్సిన టెక్స్ట్:
+	Text Wrapping	టెక్స్ట్ చుట్టడం
+	Text wrapping	టెక్స్ట్ చుట్టడం
+	text, type	టెక్స్ట్, టైప్, వచనం
+	Text\nBox	టెక్స్ట్\nబాక్స్
+	Text\nDirection	టెక్స్ట్\nదిశ
+	Thai	థాయ్
+	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	ఆ ఫార్మాట్ అన్నింటినీ భద్రపరచదు, కాబట్టి పత్రం ఇంకా తెరిచే ఉంది. కొనసాగించడానికి దాన్ని Word పత్రంగా (.docx) సేవ్ చేయండి.
+	That password isn't right. Check it (passwords are case-sensitive) and try again.	ఆ పాస్‌వర్డ్ సరైనది కాదు. దాన్ని సరిచూసుకుని (పాస్‌వర్డ్‌లలో పెద్ద, చిన్న అక్షరాల తేడా ఉంటుంది) మళ్లీ ప్రయత్నించండి.
+	That place is no longer in the document.	ఆ చోటు ఇప్పుడు పత్రంలో లేదు.
+	The app	యాప్
+	The clipboard is empty.	క్లిప్‌బోర్డ్ ఖాళీగా ఉంది.
+	the Clipboard pane is empty	క్లిప్‌బోర్డ్ పేన్ ఖాళీగా ఉంది
+	The comment was removed. Its draft could not be saved.	వ్యాఖ్య తీసివేయబడింది. దాని చిత్తుప్రతిని సేవ్ చేయడం సాధ్యం కాలేదు.
+	the cursor isn't in a table	కర్సర్ పట్టికలో లేదు
+	The date it is today	ఈ రోజు తేదీ
+	The document has no bookmarks yet.	పత్రంలో ఇంకా బుక్‌మార్క్‌లు లేవు.
+	the document is protected	పత్రం రక్షించబడింది
+	The document is read only, except for regions marked editable.	సవరించదగినవిగా గుర్తించిన ప్రాంతాలు తప్ప, పత్రం చదవడానికి మాత్రమే.
+	The document or selection changed. Check again to continue.	పత్రం లేదా ఎంచుకున్నది మారింది. కొనసాగించడానికి మళ్లీ తనిఖీ చేయండి.
+	The document will be saved with a password. Save it to protect it.	పత్రం పాస్‌వర్డ్‌తో సేవ్ చేయబడుతుంది. దాన్ని రక్షించడానికి సేవ్ చేయండి.
+	The document you are editing keeps the names and dates; only the saved file leaves them out.	మీరు సవరిస్తున్న పత్రంలో పేర్లు, తేదీలు అలాగే ఉంటాయి; సేవ్ చేసిన ఫైల్‌లో మాత్రమే అవి ఉండవు.
+	The expression is too big	వ్యక్తీకరణ చాలా పెద్దది
+	The file is missing	ఫైల్ లేదు
+	The Find what text is longer than {max} characters	కనుగొనాల్సిన టెక్స్ట్ {max} అక్షరాల కంటే పొడవుగా ఉంది
+	the first section has no section before it to link to	మొదటి విభాగానికి లింక్ చేయడానికి దాని ముందు విభాగం లేదు
+	The font list is ready.	ఫాంట్‌ల జాబితా సిద్ధంగా ఉంది.
+	The margins don't fit on a page this size; make the margins smaller first.	ఈ పరిమాణం ఉన్న పేజీలో మార్జిన్‌లు సరిపోవు; ముందుగా మార్జిన్‌లను తగ్గించండి.
+	The new style takes the formatting of the current paragraph.	కొత్త శైలి ప్రస్తుత పేరా ఫార్మాటింగ్‌ను తీసుకుంటుంది.
+	The newest {shown} of {total}	{total}లో సరికొత్త {shown}
+	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.	Normal టెంప్లేట్‌ను చదవడం సాధ్యం కాలేదు, కాబట్టి ఈ పత్రం WordCraft అంతర్నిర్మిత ఫార్మాటింగ్‌ను ఉపయోగిస్తుంది.
+	The number must be a divisor of {max}.	సంఖ్య {max}ను నిశ్శేషంగా భాగించాలి.
+	The number must be between 1 and {max}.	సంఖ్య 1 మరియు {max} మధ్య ఉండాలి.
+	the paragraph is empty	పేరా ఖాళీగా ఉంది
+	the paragraph starts with a space	పేరా స్పేస్‌తో ప్రారంభమవుతుంది
+	The password is optional; without it anyone can stop the protection.	పాస్‌వర్డ్ ఐచ్ఛికం; అది లేకపోతే ఎవరైనా రక్షణను ఆపవచ్చు.
+	The password is removed. Save the document to keep the change.	పాస్‌వర్డ్ తీసివేయబడింది. ఈ మార్పును ఉంచడానికి పత్రాన్ని సేవ్ చేయండి.
+	The picture could not be made	చిత్రాన్ని రూపొందించడం సాధ్యం కాలేదు
+	The picture could not be read	చిత్రాన్ని చదవడం సాధ్యం కాలేదు
+	The picture on the clipboard couldn't be read: {error}	క్లిప్‌బోర్డ్‌లోని చిత్రాన్ని చదవడం సాధ్యం కాలేదు: {error}
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	ప్రాధాన్యతల ఫైల్‌లో {paths} కోసం {app} చదవలేని విలువలు ఉన్నాయి. ఆ సెట్టింగ్‌లు తిరిగి డిఫాల్ట్‌లకు మార్చబడ్డాయి; మీ మిగతా ప్రాధాన్యతలు లోడ్ అయ్యాయి.
+	The preview could not be drawn	ప్రివ్యూను గీయడం సాధ్యం కాలేదు
+	The recipient-list field that fills each part of an address block and greeting line.	చిరునామా బ్లాక్, పలకరింపు పంక్తిలోని ప్రతి భాగాన్ని నింపే గ్రహీతల జాబితా ఫీల్డ్.
+	The spelling and grammar check is complete.	అక్షరక్రమం, వ్యాకరణం తనిఖీ పూర్తయింది.
+	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft ఉపయోగించే అక్షరక్రమం, హైఫనేషన్ డేటా, వాటి లైసెన్స్‌లు.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} అక్షరక్రమ నిఘంటువును చదవడం సాధ్యం కాలేదు, కాబట్టి దాన్ని తనిఖీ చేయడం లేదు. ఫైల్: {file}. కారణం: {reason}
+	the Spike is empty	సేకరణ ఖాళీగా ఉంది
+	The text at the insertion point is marked Do not check spelling or grammar.	చొప్పించే చోట ఉన్న టెక్స్ట్ “అక్షరక్రమం లేదా వ్యాకరణాన్ని తనిఖీ చేయవద్దు” అని గుర్తించబడింది.
+	The thumbnail could not be made	థంబ్‌నెయిల్‌ను రూపొందించడం సాధ్యం కాలేదు
+	The time right now	ప్రస్తుత సమయం
+	The update check failed.	అప్‌డేట్ తనిఖీ విఫలమైంది.
+	The update could not be installed: {reason}	అప్‌డేట్‌ను ఇన్‌స్టాల్ చేయడం సాధ్యం కాలేదు: {reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	అప్‌డేట్ ఇన్‌స్టాల్ చేయబడింది. పూర్తి చేయడానికి {app}ను మూసివేయండి; అది స్వయంగా మళ్లీ ప్రారంభమవుతుంది.
+	The {language} dictionary is installed.	{language} నిఘంటువు ఇన్‌స్టాల్ చేయబడింది.
+	Theme Colors	థీమ్ రంగులు
+	Theme Fonts	థీమ్ ఫాంట్‌లు
+	Theme List	థీమ్ జాబితా
+	Themes	థీమ్‌లు
+	Then add it to WordCraft	తర్వాత దాన్ని WordCraftకు జోడించండి
+	Then by	తర్వాత దీని ప్రకారం
+	Then insert:	అయితే ఇది చొప్పించు:
+	There are no macros yet. Record one to add it here.	ఇంకా మాక్రోలు లేవు. ఇక్కడ జోడించడానికి ఒకదాన్ని రికార్డ్ చేయండి.
+	there is no ink to replay	రీప్లే చేయడానికి ఇంక్ లేదు
+	there is nothing to undo	వెనక్కి తీసుకోవడానికి చర్యలు లేవు
+	there's no citation after the caret	కేరెట్ తర్వాత ఉల్లేఖనం లేదు
+	Thesaurus	పర్యాయపద నిఘంటువు
+	These marks show even when Show/Hide ¶ is off.	¶ చూపు/దాచు ఆఫ్‌లో ఉన్నా ఈ గుర్తులు కనిపిస్తాయి.
+	These merge fields aren't in the recipient list:	ఈ మెర్జ్ ఫీల్డ్‌లు గ్రహీతల జాబితాలో లేవు:
+	These settings aren't available yet.	ఈ సెట్టింగ్‌లు ఇంకా అందుబాటులో లేవు.
+	These settings can't be applied yet.	ఈ సెట్టింగ్‌లను ఇంకా వర్తింపజేయడం సాధ్యం కాదు.
+	These settings will be used for new documents.	ఈ సెట్టింగ్‌లు కొత్త పత్రాలకు ఉపయోగించబడతాయి.
+	Thick	మందం
+	Thick Frame	మందమైన ఫ్రేమ్
+	Thin	సన్నం
+	This cannot be undone. Your original file stays unchanged.	దీన్ని వెనక్కి తీసుకోవడం సాధ్యం కాదు. మీ అసలు ఫైల్ మారదు.
+	this chart was made in another program: WordCraft shows it but can't edit it	ఈ చార్ట్ మరొక ప్రోగ్రామ్‌లో తయారైంది: WordCraft దీన్ని చూపగలదు కానీ సవరించలేదు
+	This comment is resolved. Reopen it to save the draft.	ఈ వ్యాఖ్య పరిష్కరించబడింది. చిత్తుప్రతిని సేవ్ చేయడానికి దాన్ని మళ్లీ తెరవండి.
+	this diagram can't be edited	ఈ రేఖాచిత్రాన్ని సవరించడం సాధ్యం కాదు
+	this diagram was made in another program: WordCraft shows it but can't edit it	ఈ రేఖాచిత్రం మరొక ప్రోగ్రామ్‌లో తయారైంది: WordCraft దీన్ని చూపగలదు కానీ సవరించలేదు
+	This document	ఈ పత్రం
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	ఈ పత్రంలో Markdownలో ఉంచలేని కంటెంట్ ఉంది. ఇక్కడ టెక్స్ట్‌ను మారిస్తే అది తీసివేయబడుతుంది; తర్వాత ఒకసారి చర్యను వెనక్కి తీసుకుంటే అది తిరిగి వస్తుంది.
+	This document has no custom properties.	ఈ పత్రానికి అనుకూల లక్షణాలు లేవు.
+	This document only?	ఈ పత్రానికి మాత్రమేనా?
+	This field has no options.	ఈ ఫీల్డ్‌కు ఎంపికలు లేవు.
+	This flag is not supported	ఈ ఫ్లాగ్‌కు మద్దతు లేదు
+	This folder can't be read: {error}	ఈ ఫోల్డర్‌ను చదవడం సాధ్యం కాదు: {error}
+	This font has no characters to show.	ఈ ఫాంట్‌లో చూపడానికి అక్షరాలు లేవు.
+	This is not a valid regular expression	ఇది చెల్లుబాటు అయ్యే రెగ్యులర్ ఎక్స్‌ప్రెషన్ కాదు
+	this item is already at the top level	ఈ అంశం ఇప్పటికే అత్యున్నత స్థాయిలో ఉంది
+	This page	ఈ పేజీ
+	This password type isn't supported.	ఈ పాస్‌వర్డ్ రకానికి మద్దతు లేదు.
+	This point forward	ఇక్కడి నుండి ముందుకు
+	This section	ఈ విభాగం
+	this session has no Normal template (headless or without preferences)	ఈ సెషన్‌లో Normal టెంప్లేట్ లేదు (హెడ్‌లెస్ లేదా ప్రాధాన్యతలు లేకుండా)
+	this session has no Normal template (headless or without preferences): use "scope": "document"	ఈ సెషన్‌లో Normal టెంప్లేట్ లేదు (హెడ్‌లెస్ లేదా ప్రాధాన్యతలు లేకుండా): "scope": "document" ఉపయోగించండి
+	this text box is already linked: break the link first	ఈ టెక్స్ట్ బాక్స్ ఇప్పటికే లింక్ చేయబడింది: ముందుగా లింక్‌ను తెంచండి
+	This wildcard pattern can't be searched for	ఈ వైల్డ్‌కార్డ్ నమూనాను శోధించడం సాధ్యం కాదు
+	Three	మూడు
+	Through	ఖాళీల గుండా
+	Tight	దగ్గరగా
+	Tilde	టిల్డ్
+	Times	రెట్లు
+	Tip	చిట్కా
+	Tips ({n})	చిట్కాలు ({n})
+preview	Title	శీర్షిక
+	Title Bar	శీర్షిక పట్టీ
+	Title from the document properties	పత్రం లక్షణాల నుండి శీర్షిక
+	Title:	శీర్షిక:
+	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word పత్రాలను డిఫాల్ట్‌గా WordCraftతో తెరవడానికి: Finderలో ఒకదాన్ని ఎంచుకుని, ఫైల్ › సమాచారం పొందు ఎంచుకోండి, దీనితో తెరువు కింద WordCraftను ఎంచుకుని, అన్నీ మార్చు క్లిక్ చేయండి.
+	To:	వరకు:
+	TOA Heading	న్యాయ ఆధారాల పట్టిక హెడింగ్
+	TOC Heading	విషయ సూచిక హెడింగ్
+	TOC {n}	విషయ సూచిక {n}
+	Today	ఈ రోజు
+	tOGGLE cASE	అక్షరాల కేస్ తారుమారు చేయి
+	Toggle Check Box	చెక్‌బాక్స్‌ను టోగుల్ చేయి
+	Toggle Field Codes	ఫీల్డ్ కోడ్‌లను టోగుల్ చేయి
+	Toggle Unicode Character	Unicode అక్షరాన్ని టోగుల్ చేయి
+	Top and Bottom	పైన మరియు కింద
+	Top Border	పై అంచు
+	Top left	ఎగువ ఎడమ
+	Top Left Cell	ఎగువ ఎడమ గడి
+	Top Margin	పై మార్జిన్
+	Top of Page	పేజీ ఎగువన
+	Top of the Document	పత్రం పైభాగం
+	Top right	ఎగువ కుడి
+	Top Right Cell	ఎగువ కుడి గడి
+	Total Row	మొత్తం అడ్డు వరుస
+	Touchpad scroll speed:	టచ్‌ప్యాడ్ స్క్రోల్ వేగం:
+	trace, vectorize	ట్రేస్, వెక్టర్‌గా మార్చు
+	Track Changes	మార్పులను ట్రాక్ చేయి
+	Track Changes Options	మార్పుల ట్రాకింగ్ ఎంపికలు
+	Track Changes: On	మార్పుల ట్రాకింగ్: ఆన్
+	Track formatting	ఫార్మాటింగ్‌ను ట్రాక్ చేయి
+	Track\nChanges	మార్పులను\nట్రాక్ చేయి
+	Track\nChanges ✓	మార్పులను\nట్రాక్ చేయి ✓
+	Tracked changes	ట్రాక్ చేసిన మార్పులు
+	Trademark	ట్రేడ్‌మార్క్
+	Trademark Sign	ట్రేడ్‌మార్క్ గుర్తు
+	Transparency:	పారదర్శకత:
+	Transport	రవాణా
+	Triangle Down	కిందికి త్రిభుజం
+	Triangle Up	పైకి త్రిభుజం
+	Trigonometric Functions	త్రికోణమితి ఫంక్షన్‌లు
+	Triple	ట్రిపుల్
+	Triple Dot	మూడు చుక్కలు
+	Triple Integral	త్రి సమాకలని
+	Triple Integral with Limits	అవధులతో త్రి సమాకలని
+	Triple Integral with Stacked Limits	పైన, కింద అవధులతో త్రి సమాకలని
+	Trust Center	ట్రస్ట్ సెంటర్
+	Tue	మంగళ
+	Turkish	టర్కిష్
+	turn on View Side by Side first	ముందుగా పక్కపక్కన చూడును ఆన్ చేయండి
+	Turning object	తిరుగుతున్న ఆబ్జెక్ట్
+	Turquoise	టర్కాయిస్
+	Two	రెండు
+	Two-sided printing	రెండు వైపులా ముద్రణ
+	Type +2 or -1 to move from the page you are on.	మీరు ఉన్న పేజీ నుండి కదలడానికి +2 లేదా -1 టైప్ చేయండి.
+	Type a New List…	కొత్త జాబితాను టైప్ చేయి…
+	Type a page number, or +2 / -1.	పేజీ సంఖ్యను, లేదా +2 / -1 టైప్ చేయండి.
+	Type a size in any unit, such as 3 cm or 300 px.	ఏదైనా యూనిట్‌లో పరిమాణాన్ని టైప్ చేయండి, ఉదా. 3 cm లేదా 300 px.
+	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	ఏదైనా యూనిట్‌లో పరిమాణాన్ని టైప్ చేయండి, ఉదా. 5 cm లేదా 300 px. రెండో వైపు దానికి తగ్గట్టు మారుతుంది, కాబట్టి చిత్రం నిష్పత్తి అలాగే ఉంటుంది.
+	Type at least one recipient.	కనీసం ఒక గ్రహీతను టైప్ చేయండి.
+	Type Character Code	అక్షర కోడ్‌ను టైప్ చేయి
+	Type equations in LaTeX	సమీకరణాలను LaTeXలో టైప్ చేయండి
+	Type equations in the linear format (UnicodeMath)	సమీకరణాలను లీనియర్ ఫార్మాట్‌లో (UnicodeMath) టైప్ చేయండి
+	Type in Equation	సమీకరణంలో టైప్ చేయి
+	Type normal (non-math) text in the equation	సమీకరణంలో సాధారణ (గణితం కాని) టెక్స్ట్‌ను టైప్ చేయండి
+	Type Text	టెక్స్ట్‌ను టైప్ చేయి
+	Type the categories down the side and a column of values per series.	వర్గాలను పక్కన పై నుండి కిందికి, ఒక్కో శ్రేణికి ఒక నిలువు వరుసలో విలువలను టైప్ చేయండి.
+	Type the field's name and its switches, for example PAGE \\* roman.	ఫీల్డ్ పేరును, దాని స్విచ్‌లను టైప్ చేయండి, ఉదాహరణకు PAGE \\* roman.
+	Type the password to stop the protection.	రక్షణను ఆపడానికి పాస్‌వర్డ్‌ను టైప్ చేయండి.
+	Type the recipients, or load them from a file.	గ్రహీతలను టైప్ చేయండి, లేదా ఫైల్ నుండి లోడ్ చేయండి.
+	Typing replaces selected text	టైప్ చేస్తే ఎంచుకున్న టెక్స్ట్ భర్తీ అవుతుంది
+	U.A.E.	యు.ఎ.ఇ.
+	Ukraine	ఉక్రెయిన్
+	Ukrainian	ఉక్రేనియన్
+	Unchecked	టిక్ చేయలేదు
+	Unchecked symbol	టిక్ చేయని గుర్తు
+	Underbar	కింది గీత
+	Underbrace	కింది వంకర బ్రాకెట్
+	Underline Color	అండర్‌లైన్ రంగు
+	Underline color	అండర్‌లైన్ రంగు
+	Underline Words Only	పదాలకు మాత్రమే అండర్‌లైన్
+	Undo	చర్యను వెనక్కి తీసుకో
+	Undo Actions	చర్యలను వెనక్కి తీసుకో
+	Undo History	వెనక్కి తీసుకోగల చర్యల చరిత్ర
+	Undo {n} Actions	{n} చర్యలను వెనక్కి తీసుకో
+	Unformatted Text	ఫార్మాట్ చేయని టెక్స్ట్
+	Union of intersections	ఛేదనాల సమ్మేళనం
+	Union with Limits	అవధులతో సమ్మేళనం
+	Union with Lower Limit	దిగువ అవధితో సమ్మేళనం
+	Union with Plus	కూడిక గుర్తుతో సమ్మేళనం
+	Union with Subscript-Superscript Limits	సబ్‌స్క్రిప్ట్-సూపర్‌స్క్రిప్ట్ అవధులతో సమ్మేళనం
+	Unions and Intersections	సమ్మేళనాలు మరియు ఛేదనాలు
+	Unit	యూనిట్
+	unite, combine	ఏకం చేయి, కలుపు
+	United Kingdom	యునైటెడ్ కింగ్‌డమ్
+	United States	యునైటెడ్ స్టేట్స్
+	Unknown author	తెలియని రచయిత
+@msg	unknown decorative text style `{id}`	తెలియని అలంకార టెక్స్ట్ శైలి `{id}`
+	Unlink Citations	ఉల్లేఖనాల లింక్‌ను తీసివేయి
+	Unlink Fields	ఫీల్డ్‌ల లింక్‌ను తీసివేయి
+	Unlink\nCitations	ఉల్లేఖనాల\nలింక్‌ను తీసివేయి
+	Unlock Fields	ఫీల్డ్‌లను అన్‌లాక్ చేయి
+	Unpin	అన్‌పిన్ చేయి
+	Unpin {name}	{name}ను అన్‌పిన్ చేయి
+	Unreadable	చదవలేనిది
+	Up Diagonal Dots	పైకి వికర్ణ చుక్కలు
+	Update and Restart	అప్‌డేట్ చేసి పునఃప్రారంభించు
+	Update automatically	స్వయంచాలకంగా అప్‌డేట్ చేయి
+	Update available	అప్‌డేట్ అందుబాటులో ఉంది
+	Update check is not supported in the web browser.	వెబ్ బ్రౌజర్‌లో అప్‌డేట్‌ల తనిఖీకి మద్దతు లేదు.
+	Update checks are turned off in {app}.	{app}లో అప్‌డేట్ తనిఖీలు ఆఫ్ చేయబడ్డాయి.
+	Update Field	ఫీల్డ్‌ను అప్‌డేట్ చేయి
+	Update fields before printing	ముద్రించే ముందు ఫీల్డ్‌లను అప్‌డేట్ చేయి
+	Update Generated Lists	రూపొందించిన జాబితాలను అప్‌డేట్ చేయి
+	Update Index	ఇండెక్స్‌ను అప్‌డేట్ చేయి
+	Update ready. Close {app} to install it.	అప్‌డేట్ సిద్ధంగా ఉంది. దాన్ని ఇన్‌స్టాల్ చేయడానికి {app}ను మూసివేయండి.
+	Update Style to Match Selection	ఎంచుకున్నదానికి సరిపోయేలా శైలిని అప్‌డేట్ చేయి
+	Update Styles from Template	టెంప్లేట్ నుండి శైలులను అప్‌డేట్ చేయి
+	Update Table	పట్టికను అప్‌డేట్ చేయి
+	Update to Match	సరిపోయేలా అప్‌డేట్ చేయి
+	Update to Match Selection	ఎంచుకున్నదానికి సరిపోయేలా అప్‌డేట్ చేయి
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	ఈ విండోలో అప్‌డేట్‌లు ఆఫ్‌లో ఉన్నాయి: WordCraft మరొక ప్రోగ్రామ్ AppImage సెట్టింగ్‌లతో ప్రారంభించబడింది. దాన్ని అప్‌డేట్ చేయడానికి WordCraftను దాని సొంత మెనూ నమోదు నుండి ప్రారంభించండి.
+	Updates have not been checked yet.	అప్‌డేట్‌ల కోసం ఇంకా తనిఖీ చేయలేదు.
+	URGENT	అత్యవసరం
+	Uruguay	ఉరుగ్వే
+	US Business Card	US బిజినెస్ కార్డ్
+	Use "a" before a consonant sound	హల్లు ధ్వని ముందు "a" ఉపయోగించండి
+	Use "an" before a vowel sound	అచ్చు ధ్వని ముందు "an" ఉపయోగించండి
+	Use a key combination with Ctrl, Alt or a function key.	Ctrl, Alt లేదా ఫంక్షన్ కీ ఉన్న కీల కలయికను ఉపయోగించండి.
+	Use an Existing List…	ఇప్పటికే ఉన్న జాబితాను ఉపయోగించు…
+	Use system setting	సిస్టమ్ సెట్టింగ్‌ను ఉపయోగించు
+	Use the browser's full screen (F11)	బ్రౌజర్ పూర్తి తెరను ఉపయోగించండి (F11)
+	Use the current style set and theme for all new documents?	కొత్త పత్రాలన్నింటికీ ప్రస్తుత శైలి సమితిని, థీమ్‌ను ఉపయోగించాలా?
+	Use the Insert key to switch overtype on and off	ఓవర్‌టైప్‌ను ఆన్, ఆఫ్ చేయడానికి Insert కీని ఉపయోగించు
+	Use this formatting as the default for:	ఈ ఫార్మాటింగ్‌ను వీటికి డిఫాల్ట్‌గా ఉపయోగించు:
+	Use wildcards	వైల్డ్‌కార్డ్‌లను ఉపయోగించు
+	User Name	వినియోగదారు పేరు
+	User name:	వినియోగదారు పేరు:
+	User templates:	వినియోగదారు టెంప్లేట్‌లు:
+	Variable	వేరియబుల్
+	Variable fonts	వేరియబుల్ ఫాంట్‌లు
+	Vector A	సదిశ A
+	Vector AB	సదిశ AB
+	Venezuela	వెనిజులా
+	Version History	వెర్షన్ చరిత్ర
+	Version {version} ({build})	వెర్షన్ {version} ({build})
+	Vertical alignment	నిలువు అమరిక
+	Vertical Bars	నిలువు గీతలు
+	Vertical Dots	నిలువు చుక్కలు
+	Vertical guide	నిలువు గైడ్
+	Vietnamese	వియత్నామీస్
+	View Alt Text…	ప్రత్యామ్నాయ టెక్స్ట్‌ను చూడు…
+	View and edit the document's custom properties.	పత్రం అనుకూల లక్షణాలను చూడండి, సవరించండి.
+	View Gridlines	గ్రిడ్‌లైన్‌లను చూడు
+	View Side by Side	పక్కపక్కన చూడు
+	View State	వీక్షణ స్థితి
+	Viewing	చూడటం
+	Views	వీక్షణలు
+	Visibility {row}	{row} కనిపించే స్థితి
+	Visual effects	దృశ్య ప్రభావాలు
+	Vivid 200%	చురుకైన 200%
+	Volume	సంపుటి
+	Volume Integral	ఘనపరిమాణ సమాకలని
+	Volume Integral with Limits	అవధులతో ఘనపరిమాణ సమాకలని
+	Volume Integral with Stacked Limits	పైన, కింద అవధులతో ఘనపరిమాణ సమాకలని
+	v{running} to {version}	v{running} నుండి {version}కు
+	Wait for the print job to finish submitting before closing.	మూసివేసే ముందు ముద్రణ పని పంపడం పూర్తయ్యే వరకు వేచి ఉండండి.
+	Waiting for the save to finish…	సేవ్ చేయడం పూర్తయ్యే వరకు వేచి ఉంది…
+	Waiting for Zotero…	Zotero కోసం వేచి ఉంది…
+	Warm cream	వెచ్చని క్రీమ్ రంగు
+	Warm Gradient with Outline	అవుట్‌లైన్‌తో వెచ్చని గ్రేడియంట్
+	Warnings ({n})	హెచ్చరికలు ({n})
+	Washout	వెలిసినట్లు
+	Weather	వాతావరణ స్థితి
+	Web Layout	వెబ్ లేఅవుట్
+	Web page (*.html)	వెబ్ పేజీ (*.html)
+	Web\nLayout	వెబ్\nలేఅవుట్
+	Wed	బుధ
+	Welsh	వెల్ష్
+	West	పడమర
+	What's New	కొత్తవి ఏమిటి
+	When this document was first created	ఈ పత్రాన్ని మొదట సృష్టించిన సమయం
+	When this document was most recently printed	ఈ పత్రాన్ని ఇటీవల ముద్రించిన సమయం
+	When this document was most recently saved	ఈ పత్రాన్ని ఇటీవల సేవ్ చేసిన సమయం
+	When {app} is closed	{app}ను మూసివేసినప్పుడు
+	White Space	ఖాళీ స్థలం
+	White space	ఖాళీ స్థలం
+	Who the document properties name as author	పత్రం లక్షణాలలో రచయితగా ఉన్నవారి పేరు
+	Whole document	మొత్తం పత్రం
+	Whole page	మొత్తం పేజీ
+	Whole Table	మొత్తం పట్టిక
+	Whole words	పూర్తి పదాలు
+	Whole words only	పూర్తి పదాలు మాత్రమే
+	Wide	వెడల్పైన
+	Widow/Orphan Control	ఒంటరి పంక్తుల నియంత్రణ
+	Widow/Orphan control	ఒంటరి పంక్తుల నియంత్రణ
+	Width and spacing	వెడల్పు మరియు అంతరం
+	With:	దీనితో:
+	Word 2003 XML Document (*.xml)	Word 2003 XML పత్రం (*.xml)
+	Word Count	పదాల లెక్క
+	Word document	Word పత్రం
+	Word document (*.docx)	Word పత్రం (*.docx)
+	Word Left	ఒక పదం ఎడమకు
+	Word level	పద స్థాయి
+	Word Right	ఒక పదం కుడికి
+	Word sources	Word మూలాలు
+	Word template	Word టెంప్లేట్
+	Word XML Document (*.xml)	Word XML పత్రం (*.xml)
+	WordArt Styles	WordArt శైలులు
+	WordCraft is now the default app for Word documents.	Word పత్రాలకు ఇప్పుడు WordCraft డిఫాల్ట్ యాప్.
+	Words only	పదాలు మాత్రమే
+	Work without a window	విండో లేకుండా పని చేయి
+	Wrap Text	టెక్స్ట్‌ను చుట్టు
+	Wrap Text Sides	టెక్స్ట్ చుట్టే వైపులు
+	Wrap\nText	టెక్స్ట్‌ను\nచుట్టు
+	Write & Insert Fields	ఫీల్డ్‌లను రాసి చొప్పించు
+	Write a reply	ప్రత్యుత్తరం రాయండి
+	x bar	x బార్
+	Yards	గజాలు
+	Year	సంవత్సరం
+	Yields	ఫలితంగా ఇస్తుంది
+	You can also right-click the count in the status bar to change it.	దీన్ని మార్చడానికి స్థితి పట్టీలోని లెక్కపై కుడి-క్లిక్ కూడా చేయవచ్చు.
+	Your languages	మీ భాషలు
+	Your own dictionary	మీ సొంత నిఘంటువు
+	Your system has animation effects turned off.	మీ సిస్టమ్‌లో యానిమేషన్ ప్రభావాలు ఆఫ్‌లో ఉన్నాయి.
+	Your system has animation effects turned on.	మీ సిస్టమ్‌లో యానిమేషన్ ప్రభావాలు ఆన్‌లో ఉన్నాయి.
+	Zoom to	ఇంతకు జూమ్ చేయి
+	zoom, magnify	జూమ్, పెద్దదిగా చూపు
+	Zotero: cancelled	Zotero: రద్దు చేయబడింది
+	Zotero: done	Zotero: పూర్తయింది
+	{added}; {count} couldn't be read: {names}	{added}; చదవలేకపోయినవి {count}: {names}
+	{added}; {n} skipped (limit {max})	{added}; దాటవేసినవి {n} (పరిమితి {max})
+	{app} can't find “{text}”.	{app}కు “{text}” కనబడలేదు.
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} మళ్లీ మళ్లీ ప్రయత్నిస్తూ ఉంటుంది; సేవ్ విజయవంతం అయ్యే వరకు, దాన్ని మూసివేస్తే ప్రాధాన్యతల మార్పులు పోతాయి.
+	{app} updated to {version}.	{app} {version}కు అప్‌డేట్ చేయబడింది.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} లాంచర్‌లో ఎంచుకున్న వెర్షన్‌ను అనుసరిస్తుంది, కాబట్టి అది స్వయంగా అప్‌డేట్ కాదు.
+	{app} {running} is the newest version.	{app} {running} సరికొత్త వెర్షన్.
+	{app} {version} is available with the latest features and bug fixes.	సరికొత్త ఫీచర్‌లు మరియు లోపాల పరిష్కారాలతో {app} {version} అందుబాటులో ఉంది.
+	{chars} characters	{chars} అక్షరాలు
+	{chars} characters (no spaces)	{chars} అక్షరాలు (స్పేస్‌లు లేకుండా)
+	{cols}×{rows} Table	{cols}×{rows} పట్టిక
+	{columns}x{rows} Table	{columns}x{rows} పట్టిక
+	{count} is not a valid count	{count} చెల్లుబాటు అయ్యే సంఖ్య కాదు
+	{count} items highlighted	హైలైట్ చేసిన అంశాలు: {count}
+	{count} of {total} pages will print	{total} పేజీలలో {count} ముద్రించబడతాయి
+	{count} of {total} recipients will be merged.	{total} గ్రహీతలలో {count} మంది మెర్జ్ చేయబడతారు.
+	{c} of {n}{more}	{n}{more}లో {c}
+	{distance} above centre	మధ్యకు {distance} పైన
+	{distance} below centre	మధ్యకు {distance} కింద
+	{distance} left of centre	మధ్యకు {distance} ఎడమ వైపున
+	{distance} right of centre	మధ్యకు {distance} కుడి వైపున
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	{family} ఈ కంప్యూటర్‌లో ఇన్‌స్టాల్ చేయలేదు, కాబట్టి దాని టెక్స్ట్ {face}లో చూపబడుతోంది. పంక్తి విరామాలు మరియు పేజీల సంఖ్య పత్రాన్ని రూపొందించిన చోట ఉన్నవాటి కంటే వేరుగా ఉండవచ్చు.
+	{field} must be from {min} to {max}	{field} {min} నుండి {max} వరకు ఉండాలి
+	{field}, record {n}	{field}, రికార్డ్ {n}
+	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} ఈ కంప్యూటర్‌లో ఇన్‌స్టాల్ చేయలేదు, కాబట్టి దాని టెక్స్ట్ {shown}లో చూపబడుతుంది. పంక్తి విరామాలు, పేజీల సంఖ్య పత్రాన్ని తయారు చేసిన చోటి కంటే వేరుగా ఉండవచ్చు. మీ దగ్గర ఫాంట్ ఫైల్ ఉంటే, ఈ జాబితా చివరన ఉన్న ఫాంట్‌ను జోడించు… ద్వారా దాన్ని జోడించండి.
+	{group} settings	{group} సెట్టింగ్‌లు
+	{key}+Click to follow link	లింక్‌ను అనుసరించడానికి {key}+క్లిక్
+	{label} label	{label} లేబుల్
+	{label} options	{label} ఎంపికలు
+	{language} (default)	{language} (డిఫాల్ట్)
+	{language} (dictionary unreadable)	{language} (నిఘంటువును చదవలేము)
+	{language} (no dictionary)	{language} (నిఘంటువు లేదు)
+	{language} is now the document's default language.	ఇప్పుడు పత్రం డిఫాల్ట్ భాష {language}.
+	{language} proofing isn't installed.	{language} ప్రూఫింగ్ ఇన్‌స్టాల్ చేయలేదు.
+	{language}: no dictionary found	{language}: నిఘంటువు కనబడలేదు
+	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft ఇంకా ఈ భాషలో అక్షరక్రమాన్ని లేదా వ్యాకరణాన్ని తనిఖీ చేయదు.
+	{language}: {file} (unreadable: {reason})	{language}: {file} (చదవలేము: {reason})
+	{names} and {n} more	{names} మరియు మరో {n}
+	{name}   {height} × {width} in	{name}   {height} × {width} అంగుళాలు
+	{name}   {height} × {width} mm	{name}   {height} × {width} మి.మీ.
+	{name}  {size} all	{name}  {size} అన్ని వైపులా
+	{name} (missing)	{name} (లేదు)
+	{name} in degrees	{name} డిగ్రీలలో
+	{name} margins	{name} మార్జిన్‌లు
+	{name} opacity	{name} అపారదర్శకత
+	{name} options	{name} ఎంపికలు
+	{name} vertical	{name} నిలువు
+	{name} wasn't found.	{name} కనబడలేదు.
+	{n} cm	{n} సెం.మీ.
+	{n} col	{n} నిలువు వరుసలు
+@plural	{n} day ago|{n} days ago	{n} రోజు క్రితం|{n} రోజుల క్రితం
+	{n} entries marked.	గుర్తించిన నమోదులు: {n}.
+	{n} ft	{n} అడుగులు
+@plural	{n} h ago|{n} h ago	{n} గం. క్రితం|{n} గం. క్రితం
+@plural	{n} hour ago|{n} hours ago	{n} గంట క్రితం|{n} గంటల క్రితం
+	{n} hyphens	{n} హైఫన్‌లు
+	{n} letters	{n} అక్షరాలు
+	{n} lines	{n} పంక్తులు
+	{n} match	{n} సరిపోలిక
+	{n} matches	{n} సరిపోలికలు
+	{n} min	{n} నిమి.
+@plural	{n} min ago|{n} min ago	{n} నిమి. క్రితం|{n} నిమి. క్రితం
+@plural	{n} minute ago|{n} minutes ago	{n} నిమిషం క్రితం|{n} నిమిషాల క్రితం
+	{n} mm	{n} మి.మీ.
+@plural	{n} month ago|{n} months ago	{n} నెల క్రితం|{n} నెలల క్రితం
+	{n} ms	{n} మి.సె.
+	{n} of {total}	{total}లో {n}
+	{n} pica	{n} పైకాలు
+@plural	{n} reply|{n} replies	{n} ప్రత్యుత్తరం|{n} ప్రత్యుత్తరాలు
+	{n} yd	{n} గజాలు
+@plural	{n} year ago|{n} years ago	{n} సంవత్సరం క్రితం|{n} సంవత్సరాల క్రితం
+	{n}/in	{n}/అంగుళం
+	{selected} of {chars} characters	{chars} అక్షరాలలో {selected}
+	{selected} of {chars} characters (no spaces)	{chars} అక్షరాలలో {selected} (స్పేస్‌లు లేకుండా)
+	{selected} of {words} words	{words} పదాలలో {selected}
+	{shown} of {n} results. Keep typing to narrow them.	{n} ఫలితాలలో {shown}. వాటిని తగ్గించడానికి టైప్ చేస్తూ ఉండండి.
+	{status} (not compared: {items})	{status} (పోల్చనివి: {items})
+	{tab}, modified	{tab}, సవరించబడింది
+	{title} settings	{title} సెట్టింగ్‌లు
+	{title} — Edited	{title} — సవరించబడింది
+	{width} × {height} at {x}, {y}	{x}, {y} వద్ద {width} × {height}
+	{width} × {height} mm	{width} × {height} మి.మీ.
+	{width} × {height} pixels	{width} × {height} పిక్సెల్‌లు
+	{words} words	{words} పదాలు
+	ΔLOC	Δపంక్తులు
+	“{text}” ({row}, {series}) isn't a number.	“{text}” ({row}, {series}) సంఖ్య కాదు.
+	…and {n} more	…మరియు మరో {n}
+	−LOC	−పంక్తులు
