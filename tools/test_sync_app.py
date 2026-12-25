@@ -245,6 +245,56 @@ class Sync(unittest.TestCase):
         self.assertEqual([k for k in self.rows("fr") if k[0] == "@msg"], [("@msg", "Saved {n} files")])
         self.assertIn("two placeholders in a row", out)
 
+    def test_counted_messages_are_carried_over_or_reported(self):
+        good = ("@msgplural", "Saved {n} file|Saved {n} files", "{n} fichier enregistré|{n} fichiers enregistrés")
+        self.write_app({"fr.tsv": tsv(good, ("@msgplural", "Lost {n} file", "{n} fichier perdu|{n} fichiers perdus"),
+                                      ("@msgplural", "a file|files", "un fichier|des fichiers"),
+                                      ("@msgplural", "{{n}} a|{{n}} b", "{{n}} c|{{n}} d"),
+                                      ("@msgplural", "{n}{x} a|{n}{x} b", "{n}{x} c|{n}{x} d"))})
+        self.commit()
+        code, out = self.run_sync()
+        self.assertEqual(code, 0, out)
+        self.assertEqual({k: v for k, v in self.rows("fr").items() if k[0] == "@msgplural"}, {good[:2]: good[2]})
+        for problem in ("plural source is not one|other", "no {n}", "two placeholders in a row"):
+            self.assertIn(problem, out)
+
+    def test_counted_messages_an_earlier_sync_left_out_come_in(self):
+        row = ("@msgplural", "Lost {n} file|Lost {n} files", "{n} fichier perdu|{n} fichiers perdus")
+        self.write_app({"fr.tsv": tsv(("", "Save", "Enregistrer"), ("", "Crop", "Rogner"), row)})
+        self.base = self.commit()
+        self.write_app({"fr.tsv": tsv(("", "Save", "Enregistrer"), ("", "Crop", "Rogner"), row, ("", "New", "Nouveau"))})
+        self.commit()
+        self.run_sync()
+        self.assertEqual(self.rows("fr").get(row[:2]), row[2])
+        self.assertEqual(self.run_sync("--check")[0], 0)
+
+    def test_a_region_keeps_its_own_counted_message(self):
+        key = ("@msgplural", "Lost {n} file|Lost {n} files")
+        rows = {"es.tsv": tsv((*key, "{n} archivo|{n} archivos")), "es-MX.tsv": tsv((*key, "{n} fichero|{n} ficheros"))}
+        self.write_app(rows)
+        self.base = self.commit()
+        self.write_app({**rows, "fr.tsv": tsv(("", "New", "Nouveau"))})
+        self.commit()
+        self.run_sync()
+        self.assertEqual((self.rows("es").get(key), self.rows("es-mx").get(key)),
+                         ("{n} archivo|{n} archivos", "{n} fichero|{n} ficheros"))
+
+    def test_a_branch_behind_the_last_sync_brings_no_dropped_message_back(self):
+        old = ("@msgplural", "Lost {n} file|Lost {n} files", "{n} fichier perdu|{n} fichiers perdus")
+        new = ("@msgplural", "{n} file is gone|{n} files are gone", "{n} fichier perdu|{n} fichiers perdus")
+        save = ("", "Save", "Enregistrer")
+        self.write_app({"fr.tsv": tsv(save, old)})
+        before = self.commit()
+        self.write_app({"fr.tsv": tsv(save, new)})
+        last = self.commit()
+        self.run_sync(base=before)
+        self.git("switch", "-q", "-c", "behind", before)
+        self.write_app({"fr.tsv": tsv(save, old, ("", "New", "Nouveau"))})
+        self.commit()
+        self.run_sync(base=last)
+        rows = self.rows("fr")
+        self.assertEqual((old[:2] in rows, new[:2] in rows, ("", "New") in rows), (False, True, True))
+
     def test_check_lists_mismatches(self):
         (self.root / "locales/fr/demo.tsv").write_text(
             header("Français", "fr", "Demo") + "\n", encoding="utf-8")

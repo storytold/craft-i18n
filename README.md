@@ -94,9 +94,9 @@ language](https://github.com/storytold/craft-i18n/issues/new?template=new-langua
    @plural	{n} page|{n} pages	{n} paĝo|{n} paĝoj
    ```
 
-   Keep `{name}` placeholders and a trailing `…`. An `@plural` row lists your language's plural
-   forms, `|`-separated. Rows you haven't done can stay commented out (they show in English) or be
-   deleted. Do the shared strings in `common.tsv` first: every app uses them. Remember the
+   Keep `{name}` placeholders and a trailing `…`. An `@plural` or `@msgplural` row lists your
+   language's plural forms, `|`-separated. Rows you haven't done can stay commented out (they show
+   in English) or be deleted. Do the shared strings in `common.tsv` first: every app uses them. Remember the
    **clean room** rule above.
 4. **Check it** (optional, CI does the same): `cargo test --workspace`. CI names the file and line
    of any row it rejects.

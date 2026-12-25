@@ -129,6 +129,20 @@ class Bridge(unittest.TestCase):
         self.assertEqual(rows[("", 'Say "hi"\\nnow')], 'Sag "hi"\\nnun')
         self.assertEqual(len(listed), 2)
 
+    def test_a_counted_message_is_a_plural_of_its_own_context(self):
+        key = "No room for {n} page|No room for {n} pages"
+        self.write("de", "wordcraft", ("@msgplural", key, "Kein Platz für {n} Seite|Kein Platz für {n} Seiten"),
+                   ("@plural", key, "Kein Raum für {n} Seite|Kein Raum für {n} Seiten"))
+        self.export()
+        self.assertIn('msgctxt "@msgplural"\nmsgid "No room for {n} page"\nmsgid_plural "No room for {n} pages"\n'
+                      'msgstr[0] ""\nmsgstr[1] ""\nmsgstr[2] ""\n', self.po_file("wordcraft", "ru"))
+        self.set_po("wordcraft", "de", '"Kein Platz für {n} Seite"', '"Kein Platz für {n} Blatt"')
+        problems, _ = wb.import_(self.po, self.base, self.root)
+        self.assertEqual(problems, [])
+        rows = sync_app.parse(self.tsv("de", "wordcraft"))[0]
+        self.assertEqual(rows[("@msgplural", key)], "Kein Platz für {n} Blatt|Kein Platz für {n} Seiten")
+        self.assertEqual(rows[("@plural", key)], "Kein Raum für {n} Seite|Kein Raum für {n} Seiten")
+
     def test_a_stale_weblate_copy_never_reverts_main(self):
         self.export()
         self.write("de", "wordcraft", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"),

@@ -80,7 +80,8 @@ commit that has their translations.
   changed since then: new and corrected rows go to `locales/<locale>/<app>.tsv` (never
   `common.tsv`; a changed shared string becomes an override there), deleted rows leave it, and a
   new locale gets its lowercase BCP 47 name and its `@id language.name` row. A row the branch
-  didn't touch keeps craft-i18n's wording. It prints the app SHA it read (record it in
+  didn't touch keeps craft-i18n's wording; an `@msgplural` row the locale lacks comes in, as syncs once
+  left those out. It prints the app SHA it read (record it in
   `ATTRIBUTION.md`) and checks the round trip: every row the app has at `--ref` must resolve to
   the same text from `locales/`. `--check` runs only that check. Re-running changes nothing.
 - **After cutover** (the app has no `i18n/*.tsv`): add rows straight to

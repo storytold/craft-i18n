@@ -515,7 +515,7 @@ by a native speaker. The additions are listed in `drafts/zh-hans/vectorcraft.tsv
 omitting `Pixel` and `RGB` because they override shared strings.
 The report's one other entry, the RTF start message, has an unclosed `{` that no `@msg` template
 can match, so it has no row. The app's `@msgplural` rows are not carried over, since the catalog
-format has no `@msgplural` context.
+format had no `@msgplural` context.
 
 ## CADCraft & StencilCraft: `pt-br` parity additions
 
@@ -545,7 +545,7 @@ status, error and automation messages. @dotCooCoo wrote it from the English mean
 terms of the existing `fa` catalogs. AI assistance is not stated. It is not reviewed by a native speaker,
 and every row except `@id pathfinder.add` is listed in `drafts/fa/vectorcraft.tsv`; that row is excluded
 because draft lists cannot contain `@id` rows. The RTF start message has no row, since its unclosed `{` can never match an
-`@msg` template, and the app's `@msgplural` rows are not carried over, since the catalog format has no
+`@msg` template, and the app's `@msgplural` rows are not carried over, since the catalog format had no
 `@msgplural` context.
 
 ## CADCraft: Hebrew search, command aliases and drafting commands (2026-11-21)
@@ -619,7 +619,7 @@ vectorcraft#8695, and no native-speaker review of these rows is recorded. 5,375 
 `drafts/he/vectorcraft.tsv`; the other 358 are strings that other locales hold in their `common.tsv`, and a
 draft list cannot name an override of a shared string. One more row from that file, `Tracking` as
 `ריווח אותיות` (letter spacing), overrides the shared row `מעקב` for VectorCraft only, as the `he` PhotoCraft
-catalog does. The app's 56 `@msgplural` rows are not carried over, since the catalog format has no
+catalog does. The app's 56 `@msgplural` rows are not carried over, since the catalog format had no
 `@msgplural` context, and neither is one `@msg` row whose unclosed `{` can never match.
 
 ## PhotoCraft Info panel labels (2026-11-17)
@@ -675,7 +675,7 @@ is a native Swedish speaker who spot-checked them without checking every string.
 assistance and native-speaker review are not recorded. 8,495 of these 8,593 rows are listed in
 `drafts/sv/vectorcraft.tsv`; the other 98 are strings that other locales hold in their `common.tsv`, and a
 draft list cannot name an override of a shared string. The app's 56 `@msgplural` rows are not carried over,
-since the catalog format has no `@msgplural` context, and neither are two `@msg` rows whose unclosed `{` can
+since the catalog format had no `@msgplural` context, and neither are two `@msg` rows whose unclosed `{` can
 never match.
 
 The follow-up ports 71 more of Patrik Lermon (@kler)'s rows from `vectorcraft@73baee71572ed594b2ee9b30e5a7eda9115d5f2b`,

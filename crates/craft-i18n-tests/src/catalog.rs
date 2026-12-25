@@ -15,7 +15,7 @@ pub struct Row {
 
 /// The contexts the apps give a meaning to. Any other context starting with `@` is an error;
 /// contexts without `@` are free labels.
-pub const RESERVED: &[&str] = &["@plural", "@id", "@msg"];
+pub const RESERVED: &[&str] = &["@plural", "@id", "@msg", "@msgplural"];
 
 /// Read a catalog whose locale has `forms` plural forms. Returns the rows that pass, and one
 /// problem (`line N: …`) per row that doesn't; a bad row is left out.
@@ -74,6 +74,13 @@ fn parse_row(line: usize, text: &str, forms: usize) -> Result<Row, String> {
         // The source is a command id, not a template.
         "@id" => {}
         "@plural" => check_plural(&row.source, &row.translation, forms)?,
+        "@msgplural" => {
+            check_plural(&row.source, &row.translation, forms)?;
+            if !placeholders(&row.source).contains(&"n") {
+                return Err("@msgplural row has no {n}, the count that chooses the form".into());
+            }
+            row.source.split('|').try_for_each(check_template)?;
+        }
         c if c.starts_with('@') && !RESERVED.contains(&c) => {
             return Err(format!(
                 "unknown reserved context {c:?}; use one of {RESERVED:?}"
@@ -94,8 +101,9 @@ fn parse_row(line: usize, text: &str, forms: usize) -> Result<Row, String> {
     Ok(row)
 }
 
-/// An `@msg` source text with `{` is a template whose placeholders match any text. The apps skip
-/// a template that can never match, so the string would silently stay English. Rules:
+/// An `@msg` source text (or English form of an `@msgplural` row) with `{` is a template whose
+/// placeholders match any text. The apps skip a template that can never match, so the string would
+/// silently stay English. Rules:
 /// - `{` with no closing `}` (craft-launcher's `Template::new`, vectorcraft's `Template::parse`);
 /// - two placeholders in a row, as where one ends and the next begins is unknowable (same two);
 /// - no literal text, `{x}` alone, which would match every message (vectorcraft's
@@ -106,17 +114,19 @@ fn check_template(source: &str) -> Result<(), String> {
     let mut rest = source;
     while let Some((before, after_open)) = rest.split_once('{') {
         let Some((_, after)) = after_open.split_once('}') else {
-            return Err("@msg template has { with no closing }; it can never match".into());
+            return Err("message template has { with no closing }; it can never match".into());
         };
         if before.is_empty() && after_placeholder {
-            return Err("@msg template has two placeholders in a row; it can never match".into());
+            return Err(
+                "message template has two placeholders in a row; it can never match".into(),
+            );
         }
         literal += before.len();
         after_placeholder = true;
         rest = after;
     }
     if after_placeholder && literal + rest.len() == 0 {
-        return Err("@msg template has no literal text; it would match any message".into());
+        return Err("message template has no literal text; it would match any message".into());
     }
     Ok(())
 }
@@ -130,7 +140,7 @@ fn check_plural(source: &str, translation: &str, forms: usize) -> Result<(), Str
         return Err("plural source forms must be nonempty with the same placeholders".into());
     }
     if forms == 0 {
-        return Err("this language has no plural rules, so the apps show plurals in English: leave @plural rows out".into());
+        return Err("this language has no plural rules, so the apps show plurals in English: leave plural rows out".into());
     }
     let translated: Vec<&str> = translation.split('|').collect();
     if translated.len() != forms || translated.iter().any(|f| f.is_empty()) {
@@ -185,10 +195,10 @@ mod tests {
 
     #[test]
     fn valid_rows_pass() {
-        let ok = "# c\n\n\tSave\tEnregistrer\nmenu\tOpen\tOuvrir\n@id\tfile.save\tEnregistrer\n@msg\tno file `{name}`\taucun fichier `{name}`\n@plural\t{n} page|{n} pages\t{n} page|{n} pages\n";
+        let ok = "# c\n\n\tSave\tEnregistrer\nmenu\tOpen\tOuvrir\n@id\tfile.save\tEnregistrer\n@msg\tno file `{name}`\taucun fichier `{name}`\n@plural\t{n} page|{n} pages\t{n} page|{n} pages\n@msgplural\tno room for {n} page|no room for {n} pages\tpas de place pour {n} page|pas de place pour {n} pages\n";
         let (rows, problems) = read_catalog(ok, 2);
         assert_eq!(problems, Vec::<String>::new());
-        assert_eq!(rows.len(), 5);
+        assert_eq!(rows.len(), 6);
         assert_eq!(rows[0].line, 3);
     }
 
@@ -224,6 +234,11 @@ mod tests {
             ("@msg\t{x}\t{x}\n", 1),
             ("@msg\tOpen {a}{b}\tOuvrir {a}{b}\n", 1),
             ("@msg\tOpen {a\tOuvrir {a\n", 1),
+            ("@msgplural\t{n} a\t{n} x|{n} y\n", 1),
+            ("@msgplural\t{n} a|{n} b\t{n} x\n", 1),
+            ("@msgplural\t{n}|{n}\t{n}|{n}\n", 1),
+            ("@msgplural\t{n}{k} a|{n}{k} b\t{n}{k} x|{n}{k} y\n", 1),
+            ("@msgplural\ta page|pages\tune page|des pages\n", 1),
         ] {
             let problems = read_catalog(text, 2).1;
             assert_eq!(problems.len(), 1, "{text:?}: {problems:?}");

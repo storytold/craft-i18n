@@ -22,7 +22,8 @@ shows another app's meaning.
 An `@msg` row is a template that matches runtime messages, not a fixed string. A generic one such
 as `{path}: {e}` in `common.tsv` would match other apps' messages, so `@msg` rows stay in each
 app's catalog even when two or more apps share them. `Couldn't open {name}: {e}`, promoted in 3b,
-stays shared: existing rows never change, and it is specific enough not to over-match.
+stays shared: existing rows never change, and it is specific enough not to over-match. The same
+holds for `@msgplural` rows, which are templates too.
 
 ## Amendment: corrections change a shared row in place (2026-10-31)
 

@@ -23,11 +23,12 @@ ROOT = Path(__file__).resolve().parent.parent
 
 HEADER = r"""# {name} ({locale}) interface catalog for {app}.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
-#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
-#            word is a label that tells apart two meanings of the same English.
+#   context  usually empty. `@plural`, `@id`, `@msg` and `@msgplural` mean something to the
+#            apps; any other word is a label that tells apart two meanings of the same English.
 #   escapes  \n  \t  \\  inside a column. `{{name}}` placeholders must appear in both columns (in any
 #            order), and a trailing "…" in one needs one in the other.
 #   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#            @msgplural too, for a message.
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
 # Clean room: every entry was written from the plain meaning of the English text in ordinary
@@ -36,9 +37,12 @@ HEADER = r"""# {name} ({locale}) interface catalog for {app}.
 """
 
 CATALOG = re.compile(r"(?:^|/)i18n/[^/]+\.tsv$")
-RESERVED = ("@plural", "@id", "@msg")
+RESERVED = ("@plural", "@id", "@msg", "@msgplural")
 NAME = ("@id", "language.name")
 PLURAL = "@plural"
+MSGPLURAL = "@msgplural"
+# The contexts whose columns list forms: English `one|other`, the translation one per plural form.
+PLURALS = (PLURAL, MSGPLURAL)
 # The migration's locale renames (3b's B4); Taiwan's Traditional Chinese is plain `zh-hant`.
 RENAMES = {"zh": "zh-hans", "zh-cn": "zh-hans", "zh-sg": "zh-hans", "zh-tw": "zh-hant"}
 APP_RENAMES = {("photocraft", "sr"): "sr-latn"}
@@ -83,21 +87,21 @@ def placeholders(text):
 
 
 def template_problem(source):
-    """Why an `@msg` source can never match (the checker's `check_template`), or None."""
+    """Why a message template can never match (the checker's `check_template`), or None."""
     literals = re.split(r"\{[^}]*\}", source)
     if "{" in literals[-1]:
-        return "@msg template has { with no closing }"
+        return "message template has { with no closing }"
     if "" in literals[1:-1]:
-        return "@msg template has two placeholders in a row"
+        return "message template has two placeholders in a row"
     if len(literals) > 1 and not "".join(literals):
-        return "@msg template has no literal text"
+        return "message template has no literal text"
     return None
 
 
-def complete_plural(source, value, forms):
+def complete_plural(context, source, value, forms):
     """A plural row read for writing: English as one|other, the value padded to the locale's forms
-    (3b's B7)."""
-    if "|" not in source:
+    (3b's B7). A message is a sentence, whose English plural can't be guessed."""
+    if "|" not in source and context == PLURAL:
         # ponytail: English plural by adding "s" (CADCraft's `{n} commit`).
         source = f"{source}|{source}s"
     parts = value.split("|")
@@ -119,7 +123,7 @@ def unusable_row(context, source, value):
     return None
 
 
-def plural_problem(source, value, forms):
+def plural_problem(context, source, value, forms):
     """Why a completed plural row can't be a plain|other pair, or None."""
     english, parts = source.split("|"), value.split("|")
     if len(english) != 2 or not all(english) or placeholders(english[0]) != placeholders(english[1]):
@@ -128,6 +132,11 @@ def plural_problem(source, value, forms):
         return f"{len(parts)} plural forms, the locale has {forms}"
     if any(placeholders(p) != placeholders(english[1]) for p in parts):
         return "placeholders differ"
+    if context == MSGPLURAL:
+        # Names read as the checker reads them: `{{n}}` is no count.
+        if "n" not in re.findall(r"\{([^}]*)\}", english[1]):
+            return "no {n}, the count that chooses the form"
+        return next(filter(None, map(template_problem, english)), None)
     return None
 
 
@@ -146,12 +155,12 @@ def fix(key, value, forms):
     """The row as craft-i18n holds it, after the migration's format fixes; or (None, problem) for
     a row the checker would reject."""
     context, source, value = escape(key[0]), escape(key[1]), escape(value)
-    if context == PLURAL:
-        source, value = complete_plural(source, value, forms)
+    if context in PLURALS:
+        source, value = complete_plural(context, source, value, forms)
     if (problem := unusable_row(context, source, value)):
         return None, problem
-    if context == PLURAL:
-        if problem := plural_problem(source, value, forms):
+    if context in PLURALS:
+        if problem := plural_problem(context, source, value, forms):
             return None, problem
     elif context != "@id" and (problem := text_problem(context, source, value)):
         return None, problem
@@ -240,7 +249,7 @@ class Tree:
         d = self.dir / locale
         files = sorted(p.stem for p in d.glob("*.tsv")) if d.is_dir() else []
         counts = Counter(v.count("|") + 1 for f in files for (c, _), v in self.rows(locale, f).items()
-                         if c == PLURAL)
+                         if c in PLURALS)
         return counts.most_common(1)[0][0] if counts else self.forms(base_language(locale))
 
     def display_name(self):
@@ -317,7 +326,7 @@ def read_app(checkout, sha, app, tree, notes):
     return catalogs, language_names(checkout, sha, dirs, app)
 
 
-def sync_locale(tree, locale, was, now, touched, notes):
+def sync_locale(tree, locale, was, now, touched, notes, behind):
     """One locale's catalog follows the app: dropped rows leave, foreign rows follow the app unless
     it has one exactly like another source has already."""
     if now is None:
@@ -330,7 +339,12 @@ def sync_locale(tree, locale, was, now, touched, notes):
         rows.pop(key, None)
         touched.add(key)
     for key, value in now.items():
-        if was.get(key) != value:
+        # Syncs before the format had `@msgplural` left its rows out: one the locale lacks comes in now
+        # (also one removed here by hand). On a branch behind the last sync it may be one the app has
+        # dropped since.
+        left_out = (key[0] == MSGPLURAL and not behind and key not in rows
+                    and key not in tree.rows(locale, "common"))
+        if was.get(key) != value or left_out:
             touched.add(key)
             rows.pop(key, None)
             if tree.resolve(locale, key)[0] != value:
@@ -365,13 +379,14 @@ def language_names_still_missing(tree, names, new):
     return notes
 
 
-def sync(tree, old, new, names):
-    """Apply the app's changes from `old` to `new` to its catalogs in `tree`. Returns notes."""
+def sync(tree, old, new, names, behind=False):
+    """Apply the app's changes from `old` to `new` to its catalogs in `tree`. `behind`: `new` is a
+    branch from before the last sync. Returns notes."""
     notes = []
     touched = set()
     # Base languages first: a regional row is compared with its base language's synced result.
     for locale in sorted(old.keys() | new.keys(), key=lambda l: (l.count("-"), l)):
-        sync_locale(tree, locale, old.get(locale, {}), new.get(locale), touched, notes)
+        sync_locale(tree, locale, old.get(locale, {}), new.get(locale), touched, notes, behind)
     gone, gone_notes = drop_unused(tree, old, new, tree.app)
     notes += gone_notes
     keep_english(tree, new, touched - gone)
@@ -383,7 +398,7 @@ def keep_english(tree, new, keys):
     """Where the app translates a shared string differently in most locales both have, the locales
     it leaves the string untranslated in keep English, not another app's meaning (3b)."""
     for key in sorted(keys):
-        if key[0] in (PLURAL, "@id"):
+        if key[0] in (*PLURALS, "@id"):
             continue
         both = [l for l, rows in new.items() if key in rows and key in tree.rows(l, "common")]
         if sum(new[l][key] != tree.rows(l, "common")[key] for l in both) * 2 <= len(both):
@@ -413,10 +428,11 @@ def write_sync(tree, names, notes, checkout, base, ref, app, new):
     """The non-`--check` half of `sync_app.py`: apply the app's changes from `base` to `ref`, write the
     catalogs, and give back the rows that came out (changed only, for the round trip)."""
     merged = git(checkout, "merge-base", base, ref).strip()
-    if merged != git(checkout, "rev-parse", f"{base}^{{commit}}").strip():
+    behind = merged != git(checkout, "rev-parse", f"{base}^{{commit}}").strip()
+    if behind:
         print(f"{base} is not an ancestor of {ref[:12]}: from their merge base {merged}")
     old, _ = read_app(checkout, merged, app, tree, [])
-    notes += sync(tree, old, new, names)
+    notes += sync(tree, old, new, names, behind)
     written = []
     for locale, file, was, now in tree.write(names):
         if file == "common":

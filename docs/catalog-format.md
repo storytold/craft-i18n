@@ -24,6 +24,7 @@ context <TAB> English source text <TAB> translation
     placeholder it is a template that matches any text there, and CI rejects one the apps could
     never match: a `{` with no `}`, two placeholders in a row (`{a}{b}`), or no literal text at all
     (`{x}` alone). The apps skip such a row and show English.
+  - `@msgplural`: an `@msg` template whose wording depends on a count (below).
 - **Escapes** inside a column: `\n`, `\t`, `\\`. No others.
 - `{name}` **placeholders** must appear in both the source text and the translation, in any order.
 - A trailing `…` in one needs one in the other.
@@ -49,11 +50,20 @@ An `@plural` row's source text is `one|other` English forms, both with the same 
 translation lists the locale's plural forms, `|`-separated, in CLDR order (`zero`, `one`, `two`,
 `few`, `many`, `other`, leaving out those the language doesn't use). The number of forms is the
 CLDR cardinal categories whole numbers 0 to 1000 reach: 1 for Japanese, 2 for French, 3 for
-Russian, 6 for Arabic. A language CLDR has no plural rules for (Klingon, `tlh`) has no `@plural` rows:
-the apps show its plurals in English, so CI rejects them.
+Russian, 6 for Arabic. A language CLDR has no plural rules for (Klingon, `tlh`) has no `@plural` or
+`@msgplural` rows: the apps show its plurals in English, so CI rejects them.
 
 ```
 @plural	{n} page|{n} pages	{n} page|{n} pages
+```
+
+An `@msgplural` row does the same for a finished message. The app has only the English text, so it
+finds the row by matching either English form, and `{n}`, which matches only a whole number
+written without grouping, chooses the translated form. Both rule sets apply: those of `@plural`, and
+each English form must be a template as for `@msg`. The row needs `{n}`.
+
+```
+@msgplural	cannot delete {n} page of {file}|cannot delete {n} pages of {file}	impossible de supprimer {n} page de {file}|impossible de supprimer {n} pages de {file}
 ```
 
 ## Locales and files
@@ -104,11 +114,12 @@ Every catalog starts with this header (CI requires the `# Clean room:` line):
 ```
 # <Language> (<locale>) interface catalog for <every Crafting App | AppName>.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
-#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
-#            word is a label that tells apart two meanings of the same English.
+#   context  usually empty. `@plural`, `@id`, `@msg` and `@msgplural` mean something to the
+#            apps; any other word is a label that tells apart two meanings of the same English.
 #   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
 #            order), and a trailing "…" in one needs one in the other.
 #   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#            @msgplural too, for a message.
 #   Lines starting with # and blank lines are ignored. A missing entry shows in English.
 #
 # Clean room: every entry was written from the plain meaning of the English text in ordinary

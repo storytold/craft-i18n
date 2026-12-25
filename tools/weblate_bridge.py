@@ -23,8 +23,8 @@ never reverted by Weblate's stale copy. `--root` (default: this checkout) is the
 
 Offered: `common` and the apps in COMPONENTS (after their cutover), minus `@id` rows and, in an app
 component, every shared string (overrides stay out, spec 11). PO text is the TSV column with `"`
-escaped; both use `\\n`, `\\t` and `\\\\`. A `@plural` row is a PO plural with `msgctxt "@plural"`;
-any other context is the `msgctxt`.
+escaped; both use `\\n`, `\\t` and `\\\\`. A `@plural` or `@msgplural` row is a PO plural with that
+`msgctxt`; any other context is the `msgctxt`.
 
 Drafts (ADR 0007): a row listed in `drafts/<locale>/<component>.tsv` (`context<TAB>source`, columns
 as in the catalog) is exported fuzzy ("Needs editing"). A Reviewer who accepts it in Weblate makes
@@ -37,12 +37,11 @@ import re
 import sys
 from pathlib import Path
 
-from sync_app import parse, render
+from sync_app import PLURAL, PLURALS, parse, render
 
 ROOT = Path(__file__).resolve().parent.parent
 # An app joins at its cutover (docs/integration.md); the value is its name in catalog headers.
 COMPONENTS = {"common": "every Crafting App", "wordcraft": "WordCraft", "pdfcraft": "PdfCraft"}
-PLURAL = "@plural"
 ID = "@id"
 MSG_NOTE = "{name} placeholders are filled in when the app runs: keep each one, in any order."
 
@@ -200,7 +199,7 @@ def _unquote(quoted):
 def entry_key(e, problems, where):
     """(context, source) as the TSV has them."""
     if e["plural"] is not None:
-        return (PLURAL, tsv_column(f"{e['id']}|{e['plural']}", problems, where))
+        return (tsv_column(e["ctx"] or PLURAL, problems, where), tsv_column(f"{e['id']}|{e['plural']}", problems, where))
     return (tsv_column(e["ctx"] or "", problems, where), tsv_column(e["id"], problems, where))
 
 
@@ -264,7 +263,7 @@ def header(component, locale, table):
               "Content-Transfer-Encoding: 8bit\\n"]
     if locale:
         n, expr = table[locale]
-        # gettext needs nplurals >= 1; a locale with 0 (no plural rules) is offered no @plural rows.
+        # gettext needs nplurals >= 1; a locale with 0 (no plural rules) is offered no plural rows.
         lines.append(f"Plural-Forms: nplurals={max(n, 1)}; plural=({expr});\\n")
     return 'msgid ""\nmsgstr ""\n' + "".join(f'"{l}"\n' for l in lines)
 
@@ -272,14 +271,14 @@ def header(component, locale, table):
 def render_entry(key, value, nplurals, flags):
     context, source = key
     out = []
-    if context == "@msg":
+    if context in ("@msg", "@msgplural"):
         out.append(f"#. {MSG_NOTE}\n")
     if flags:
         out.append(f"#, {', '.join(sorted(flags))}\n")
-    if context == PLURAL:
+    if context in PLURALS:
         one, other = source.split("|", 1)
         forms = value.split("|") if value else [""] * nplurals
-        out.append(f'msgctxt "{PLURAL}"\nmsgid "{po_text(one)}"\nmsgid_plural "{po_text(other)}"\n')
+        out.append(f'msgctxt "{po_text(context)}"\nmsgid "{po_text(one)}"\nmsgid_plural "{po_text(other)}"\n')
         out += [f'msgstr[{i}] "{po_text(f)}"\n' for i, f in enumerate(forms)]
     else:
         if context:
@@ -305,7 +304,7 @@ def export(po_dir, base_dir, root):
         d = po_dir / component
         d.mkdir(parents=True, exist_ok=True)
         pot = header(component, None, table) + "".join(
-            "\n" + render_entry(k, "", 2 if k[0] == PLURAL else 1, set()) for k in keys)
+            "\n" + render_entry(k, "", 2 if k[0] in PLURALS else 1, set()) for k in keys)
         write_if_changed(d / f"{component}.pot", pot)
         for locale in locales(root):
             n = table[locale][0]
@@ -326,7 +325,7 @@ def export(po_dir, base_dir, root):
             draft = listed.get((locale, component), set())
             ok = accepted.get((component, locale), {})
             for k in keys:
-                if n == 0 and k[0] == PLURAL:
+                if n == 0 and k[0] in PLURALS:
                     continue
                 value = values.get(k, "")
                 was = old.get(k)

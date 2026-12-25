@@ -211,11 +211,11 @@ fn base_locale<'a>(locale: &str, catalogs: &'a BTreeMap<String, Locale>) -> Opti
 }
 
 /// The keys an app tries for a row, in order: its own, then (for a label context) the plain row
-/// of the same source text, as `tc` does in craft-libs. `@id` and `@plural` rows have no plain
-/// fallback.
+/// of the same source text, as `tc` does in craft-libs. `@id`, `@plural` and `@msgplural` rows have
+/// no plain fallback.
 fn lookup_keys(context: &str, source: &str) -> Vec<(String, String)> {
     let own = (context.to_owned(), source.to_owned());
-    if context.is_empty() || context == "@id" || context == "@plural" {
+    if context.is_empty() || matches!(context, "@id" | "@plural" | "@msgplural") {
         vec![own]
     } else {
         vec![own, (String::new(), source.to_owned())]
