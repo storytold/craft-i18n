@@ -1268,6 +1268,7 @@
 @msg	a slider is only for `number` and `int` parameters
 @msg	a slider needs `min` below `max`, and an `int` slider a range within ±{EXACT_INT}
 @msg	a source page item is inside another one, which is listed too
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.
 @msg	a spine keeps at least two points
 @msg	a Spot stays a spot color; edit it through its Swatch
 @msg	a spot's color must be an RGBColor, a CMYKColor or a LabColor
@@ -1340,6 +1341,7 @@ file-filter	Action sets
 	Active Perspective Plane
 @msg	activeDataset must be a Dataset
 @msg	add a format to export
+	Add a source
 	Add Anchor (Pen)
 	Add Anchors…
 	Add Around Object
@@ -1397,6 +1399,7 @@ file-filter	Action sets
 @msg	add: give a list's items as an array
 @msg	add: give a list's items as the third argument or in properties.items, not both
 @msg	addDocument needs a startup preset's name
+	Added. It downloads once downloads are allowed.
 @msg	addEventListener: give the handler as a function
 	Additional Fonts Folder
 	Additional Plug-ins Folder
@@ -1437,17 +1440,22 @@ file-filter	Action sets
 @msg	alignToPixelGrid must be true or false
 	All Artboards
 	All Artwork Above
+	All categories
 	All Instances
 	All on Active Artboard
 	All on Same Layers
 file-filter	All placeable files
 file-filter	All readable files
+	All sources
 	All Text Objects
 	All the art
 	All Tools
+	Allow downloads to update
+	Allow font downloads
 	Allow Once
 @msg	allowContinue must be true or false
 @msg	allPages takes true or false
+	Alphabet
 @msg	already editing a pattern
 @msg	already editing an opacity mask
 @msg	already editing another object's opacity mask
@@ -1560,6 +1568,8 @@ file-filter	All readable files
 	Anti-alias Rasters
 	Anti-aliased Artwork
 	Anti-aliasing:
+	Any language
+	Any script
 @msg	app.preferences holds at most {MAX_KEYS} keys
 @msg	app.preferences holds at most {MAX_TOTAL_BYTES} bytes
 	Appearance Attribute
@@ -1747,6 +1757,7 @@ file-filter	Applications
 @msg	automation path rejected: {_1} isn't valid text
 @msg	automation path rejected: {command} writes the Language packs into the font store the Craft apps share, outside the automation roots
 @msg	automation path rejected: {why}: {path}
+	Available to all apps
 	Average & Join
 	Average & Join…
 	Axis Angle
@@ -1948,6 +1959,7 @@ liquify-tool	Bloat
 @msg	can't place `{_1}`: {e}
 @msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)
 	Can't print these settings: see the Summary
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.
 @msg	can't read back the written PDF: {e}
 @msg	can't read this Word document: {why}
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}
@@ -2064,6 +2076,7 @@ liquify-tool	Bloat
 	Change to Left-to-Right Layout
 	Change to Right-to-Left Layout
 	Change, add and delete objects in the document
+	Changed since added
 	Changed since the last check.
 	Changed since the last Refresh.
 @msg	changeLineWidths must be from 0 to 100000 percent
@@ -2136,9 +2149,11 @@ liquify-tool	Bloat
 	Clear Appearance
 	Clear Events
 	Clear existing fields and use the template's
+	Clear Filters
 	Clear Plug-in Cache
 	Clear Recent Commands
 	Clear Script Console
+	Clear Search
 	Clear Selection
 @msg	clearingOverrides must be true or false
 	Click
@@ -2441,7 +2456,10 @@ file-filter	Composite fonts
 @msg	could not decode image: {0}
 @msg	could not decode image: {_1}
 @msg	Couldn't copy to the system clipboard: {e}
+	Couldn't copy to your system's fonts folder: {error}
+	Couldn't download
 	Couldn't get the list of Language packs: {error}
+	Couldn't install
 	Couldn't install the {language} Language pack: {error}
 @msg	Couldn't paste from the clipboard: {e}
 @msg	Couldn't paste: the document it was pasted in was closed
@@ -2451,6 +2469,7 @@ file-filter	Composite fonts
 @msg	Couldn't place {name}: the document it was placed in was closed
 @msg	Couldn't place {name}: the document it was placed in was reverted
 @msg	Couldn't place {name}: {e}
+	Couldn't remove
 	Couldn't remove the {language} Language pack: {error}
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)
@@ -2459,9 +2478,12 @@ file-filter	Composite fonts
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)
 @msg	Couldn't save the disabled plug-ins for the next launch
 @msg	couldn't start the download: {e}
+	Couldn't update system fonts
 	Count
 @msg	counterPer `{c}`: item or file
 	Cove
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.
 	Craquelure…
 	Create Compound Path From Ellipses
 	Create Dimension
@@ -2689,6 +2711,7 @@ liquify-tool	Crystallize
 	Deny
 	Depth:
 	Deselect any selected blends before applying the options for new blends.
+	Designed by {designer}
 	Designs
 	Design…
 	Desired
@@ -2813,9 +2836,14 @@ digits	Devanagari
 	Double-click to rename
 	Double-click to replace
 	Double-click to target the contents
+	Download from {source}?
 	Download:
 @msg	Downloaded {what}
+	Downloading
 	Downloading is off. Install or Refresh List turns it on, for every Craft app.
+	Downloading the sources…
+	Downloads are off
+	Downloads stay allowed until you turn them off.
 	Drag
 	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.
 	Drag a handle
@@ -3077,6 +3105,7 @@ liquify-kind	envelopes
 @msg	event size ({len} bytes, limit {max})
 	Events
 	Every (minutes)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.
 @msg	every map is in use
 @msg	every numbered name for it is taken in the Fonts folder
 @msg	every numbered name for the copy is taken
@@ -3203,6 +3232,7 @@ file-filter	Export presets
 	Face
 	Fade Region Outside Artboard
 	Fail
+	Families
 arrowhead	Feather
 @msg	featureChanges lists at most {MAX_FEATURE_CHANGES} tags
 @msg	featureChanges must be a list of tags
@@ -3379,6 +3409,9 @@ file-filter	Flattener presets
 	Font Family:
 	Font List
 	Font Names Containing:
+	Font previews are unavailable
+	Font sources
+	Font store
 	Font Style
 	Font Style:
 	Fonts added in the last 30 days
@@ -3386,8 +3419,10 @@ file-filter	Flattener presets
 @msg	fonts must be a list of composite fonts
 @msg	fonts must be a list of family names
 	fonts not copied: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.
 	Fonts used in this document
 	Fonts whose licence doesn't allow embedding are not copied.
+	Fonts you install from Browse go here, for every Craft app.
 	For Fractions
 	For Fractions:
 	For you
@@ -3420,6 +3455,7 @@ file-filter	Flattener presets
 @msg	frequency must be between 1 and 300 lines per inch
 	Fresco…
 @msg	from and to must be finite
+	From each font's source, only when you install or preview a font.
 @msg	from must be [x0, y0, x1, y1]
 	From Selection
 	From:
@@ -3690,6 +3726,7 @@ digits	Gurmukhi
 @msg	handles[{i}]: missing id
 @msg	handles[{i}]: object {id} has no anchor {ai} in subpath {si}
 @msg	handles[{i}]: object {id} is not a path
+	Handwriting
 	Hanging Punctuation
 	Hard Shadow
 	Harmony color
@@ -3913,6 +3950,7 @@ liquify-kind	images
 	Increase Arc Size
 	Increase Font Size by Five Steps
 @msg	index 0 of an Image Trace object is its source image; use index 1 or more
+	Index address
 @msg	index must be a number or first, previous, next or last
 @msg	index must be a number or first, previous, next or last, not `{other}`
 @msg	index must be a whole number
@@ -3956,12 +3994,19 @@ liquify-kind	images
 	Inspect Object
 	Inspect Plug-in
 	Install
+	Install for All Apps
+	Install for Craft Apps Only
 	Install Language Pack
+	Install {family}
+	Install {style}
 	Install “{name}” in place of the plug-in with the same ID?
 	Install “{name}”, which asks for a heavy budget?
 	Install “{name}”, which asks for these permissions?
 	Installed
+	Installed from {source}
+	Installed on this system
 @msg	Installed plug-in {_1}
+	Installing
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`
 	Installing… {percent}%
 @msg	instances must be 1..1000
@@ -4131,7 +4176,9 @@ digits	Kannada
 	Keep Ends of Selected Segments
 	Keep existing fields, but append those the template has
 	Keep existing fields, but replace those the template has
+	Keep fonts in Craft apps only
 	Keep Formatting
+	Keep in Craft apps only
 	Keep Original
 	Keep Originals
 	Keep Plain Text
@@ -4140,6 +4187,7 @@ digits	Kannada
 	Keep Shared Points Together
 	Keep visible surfaces only when expanding
 	Keep {name} as spot
+	Kept in Craft apps only
 @msg	kerning must be a number, "auto", or "optical"
 	Key Color
 	Keyboard Increment
@@ -4175,6 +4223,7 @@ digits	Kannada
 	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.
 	Language packs aren't available: there is no font store folder for this user.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.
+	Languages · {n}
 @msg	larger than 256 MB
 	Largest:
 	Last Artboard
@@ -4228,6 +4277,7 @@ digits	Kannada
 @msg	library panel `{given}` isn't open
 	Library Panel Options
 	Library:
+	License
 	Ligatures
 	Ligatures are off while the text is tracked.
 @msg	light behind must be true or false
@@ -4354,8 +4404,10 @@ variable-kind	Linked File
 	Load Text into Clipboard
 	Load Variable Library…
 	Loading color profiles requires a desktop file picker.
+	Loading fonts…
 @msg	loading profiles from disk isn't available in the browser
 	Loading scripts…
+	Loading…
 	Loads native code
 	Load…
 	Local Libraries
@@ -4377,6 +4429,7 @@ variable-kind	Linked File
 	Lock Variables
 	Long
 	Longest:
+	Looking for installed fonts…
 	Low Color
 	Low Resolution
 	Low-Latency Drawing
@@ -4387,6 +4440,7 @@ variable-kind	Linked File
 	Maintain Envelope Shape
 	Make a theme on Create and save it.
 	Make and Expand
+	Make available to all apps
 	Make Blend
 	Make Compound Shape
 	Make Corner
@@ -4649,6 +4703,7 @@ liquify-kind	meshes
 @msg	module search limit ({MAX_PROBES} paths) reached
 @msg	module specifier '{specifier}' {why}
 	Mojikumi Set
+	Monospace
 	More Options
 	More Paragraph options
 	More Settings
@@ -4933,6 +4988,7 @@ liquify-kind	meshes
 	No fonts are available.
 @msg	No fonts are missing
 @msg	No fonts are missing in this document
+	No fonts match
 @msg	no fonts to look for: they are all available
 @msg	no format to export to
 @msg	no formats to export
@@ -4960,6 +5016,7 @@ liquify-kind	meshes
 @msg	no images in the folder
 	No images match.
 	No importer plug-ins installed
+	No installed fonts match
 @msg	no instructions
 @msg	no interaction in progress
 	No issues found.
@@ -5093,6 +5150,7 @@ liquify-kind	meshes
 @msg	no startup preset called {name}
 @msg	no stop {i} (the gradient has {n})
 @msg	no style `{name}`
+	No styles
 @msg	no such action
 @msg	no such action set
 @msg	no such action step
@@ -5262,6 +5320,9 @@ liquify-kind	meshes
 @msg	not an image VectorCraft reads (see document.formats)
 @msg	not area type (text in a frame) outside perspective
 	Not checked
+	Not copied to your system's fonts folder: {file} already has the font name {name}
+	Not copied to your system's fonts folder: {file} is in the way
+	Not curated
 @msg	not editing an opacity mask
 	Not followed: outside the script's folder
 	Not found
@@ -5269,6 +5330,7 @@ liquify-kind	meshes
 	Not found: {path}
 @msg	not in pattern editing mode
 @msg	not JSON: {e}
+	Not Now
 	Not read
 	Not read: a limit was reached
 @msg	not the SVG options
@@ -5278,6 +5340,7 @@ liquify-kind	meshes
 	Note:
 	Notes
 @msg	nothing encoded
+	Nothing is installed until you allow downloads.
 	Nothing is selected.
 	Nothing matches the Show filter.
 @msg	nothing prints
@@ -5308,6 +5371,7 @@ liquify-kind	meshes
 @msg	nothing to undo
 @msg	nothing to warp
 @msg	nothing to wrap
+	Notice
 	Nudge
 	Nudge in Perspective
 @msg	numArtBoards must be a whole number from 1 to 100
@@ -5410,6 +5474,7 @@ digits	Odia
 	Off-Axis Right
 	Off-Axis Top
 	Off: an editable copy of its art, embedded in this document.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.
 	Offline Image Trace styles, made on this computer
 	Offline styles do not use prompts
 	Offset Objects
@@ -5459,6 +5524,7 @@ digits	Odia
 @msg	only groups, layers, type and images have a Contents (Characters) row
 @msg	only http, https and mailto URLs open in the browser, not “{url}”
 @msg	Only Image Trace can make a tracing
+	Only in Craft apps: {reason}
 @msg	only interior mesh lines can be deleted
 @msg	Only linear dimensions are horizontal or vertical
 @msg	only paths and compound paths can be aligned to the pixel grid
@@ -5920,6 +5986,7 @@ file-filter	Preferences
 	Pressure Sensitive
 	Preview (1 inch on the page)
 	Preview All Layers
+	Preview downloads this font ({size}) for this session without installing it.
 	Preview in Browser
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)
 	Preview is paused. Return to the document this dialog was opened for.
@@ -6177,6 +6244,7 @@ liquify-tool	Pucker
 	Reload Bevels
 	Reload Plug-ins
 	Remember Import Matches
+	Remove All
 	Remove Asset
 	Remove Background…
 	Remove blank lines between paragraphs
@@ -6194,6 +6262,7 @@ liquify-tool	Pucker
 	Remove Gaps
 	Remove Graphic
 	Remove Guide
+	Remove it with your system's font tools
 	Remove Item
 	Remove JavaScript File
 	Remove Language Pack
@@ -6208,9 +6277,13 @@ liquify-tool	Pucker
 	Remove Threading
 	Remove Unused Texts
 	Remove {count} Assets
+	Remove {source}
+	Remove {style}
 @msg	remove: this is not a ScriptUI window or control
 @msg	removeAll deletes at most {_1} layers at once
 	Removed SVG event {event}
+	Remove…
+	Removing
 	Rename Action
 	Rename Artboards
 	Rename Asset
@@ -6337,6 +6410,7 @@ liquify-kind	repeats
 	Reticulation…
 	Retract Handles
 	Retract Handles…
+	Retry
 	Retry All
 	Retry Plug-in
 	Return to the document where this dialog opened.
@@ -6474,8 +6548,10 @@ liquify-kind	repeats
 	Sample
 	Sample Color
 	Sample Color from Screen
+	Sample Text
 	Sample Text:
 @msg	sampled text would exceed the canvas (coordinates out of range)
+	Sans serif
 	Sanskrit
 	Saturate…
 	Saturation Jitter
@@ -6654,6 +6730,7 @@ liquify-tool	Scallop
 	Screens
 @msg	scribble is too long
 	Scribble…
+	Script
 	Script Alert
 	Script Console
 	Script File Access
@@ -6704,8 +6781,10 @@ liquify-tool	Scallop
 	Search Backwards
 	Search commands
 	Search Commands…
+	Search fonts
 	Search Fonts Folder
 	Search images
+	Search installed fonts
 @msg	searching a folder isn't available on the web
 	Searching…
 @msg	Second measured segment no longer exists
@@ -6918,6 +6997,7 @@ liquify-tool	Scallop
 	Selected Swatches
 	Selected Swatches Only
 	Selected Symbols Only
+	Selected text
 	Selected Text Only
 	Selected: {n}, Total number of files to export: {m}
 @msg	selection `{m}`: one or each
@@ -6931,6 +7011,7 @@ liquify-tool	Scallop
 	Send PDF directly (bypass driver)
 	Send to Current Layer
 	Sends messages to other apps
+	Sentence
 	Sentence case
 	Separate Scales
 	Separations list the document's inks here: one page per ink that prints.
@@ -6938,6 +7019,7 @@ liquify-tool	Scallop
 	Serbian: Cyrillic
 	Serbian: Latin
 	Serialize Document
+	Serif
 	Set Alignment, Keep Position
 	Set Anchor
 	Set Anchors
@@ -7033,6 +7115,7 @@ antiAlias	Sharp
 	Show Corner Widget
 	Show Cross Hairs
 	Show Curvature Comb
+	Show Details
 	Show Document Colors
 	Show East Asian Options
 	Show Edges
@@ -7445,6 +7528,7 @@ file-filter	Swatch libraries
 liquify-kind	symbols
 @msg	symbols.add needs the source art
 	Syntax newer than ES3
+	System fonts are removed with your system's own font tools.
 	System Layout
 	System Title Bar takes precedence over this option while it is on.
 @msg	t, dx and dy must be finite
@@ -7629,6 +7713,7 @@ file-filter	Templates
 @msg	the copy `{user_id}` can't be read as a library
 @msg	the copy was not made
 @msg	the copy would leave the canvas
+	The Craft apps only setting couldn't be applied: {error}
 @msg	the current fill is None: pick a fill or give `color`
 @msg	the curve tolerance must be from 0.01 to 10 points
 @msg	the custom dictionary couldn't be saved to {_1}: {e}
@@ -7700,6 +7785,7 @@ file-filter	Templates
 @msg	the document's color mode is {_1}, not RGB
 @msg	the document's swatches hold {_1} colors; the document reduction takes at most 255
 @msg	the DocumentPreset settings would hold more than {_1} bytes
+	The download setting couldn't be saved: {error}
 	The drawing dragged from was reverted.
 @msg	the drawing has no layout `{_1}` (it has {_2})
 @msg	the drawing is too large to open
@@ -7758,6 +7844,7 @@ file-filter	Templates
 @msg	the first character of a line has no character before it to kern: it moves only up and down (dy)
 @msg	the Flare Tool Options dialog is gone
 @msg	the Flatten Transparency dialog is closed
+	The font indexes can't be read: {error}
 @msg	the font {_1} is not available
 @msg	the format has no file extension
 @msg	the function's prototype is not an object
@@ -7826,6 +7913,7 @@ file-filter	Templates
 @msg	the import did not answer
 @msg	the import walked more layer lists than the test allows
 @msg	the importer returned no objects
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.
 @msg	the Indexed Color dialog is gone
 @msg	the inset leaves artboard {i} ({_1}) no width or height
 @msg	the instance was not made
@@ -8150,6 +8238,8 @@ file-filter	Templates
 @msg	the slices' descriptor lists something other than a slice
 @msg	the slices' descriptor nests too deep
 @msg	The source art must be in this document
+	The source couldn't be added: {error}
+	The source couldn't be removed: {error}
 @msg	the source does not fit in the typed array at that offset
 @msg	the source image has no single resolution
 @msg	the source object has no height
@@ -8351,6 +8441,7 @@ file-filter	Templates
 	This dialog was opened in a different document.
 	This document already has a swatch named “{name}” with another color.
 @msg	this export dialog is no longer open
+	This family comes from a source you added. Craft doesn't review it.
 	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens
@@ -8606,6 +8697,8 @@ file-filter	Tracing presets
 	True colour needs version 2004 or later: the nearest of 256 colours is written.
 @msg	true or false
 @msg	truncated
+	Try Again
+	Try another name.
 	Tsume
 	Turkish
 	Turn Off
@@ -8674,6 +8767,7 @@ diagnostics	ui
 @msg	ui.dock `{operation}` is not available in VectorCraft
 @msg	ui.glyphs.glyphForm needs a form
 @msg	ui.glyphs.show needs a category
+	Unavailable
 	Unbind Variable
 	Underpainting…
 	Undo Changes
@@ -8873,8 +8967,11 @@ variable-kind	Unknown
 	Update Links
 	Update Modified Links
 	Update Selection
+	Update sources
 	Update While Dragging
 @msg	update: this is not a ScriptUI window or container
+	Updating system fonts
+	Upstream: {url}
 	Urdu
 	URL:
 	Use 
@@ -9120,6 +9217,8 @@ axis	Y Axis
 	You finished the last tutorial in this skill.
 @msg	You must choose a side pattern.
 	Your browser downloads the files (several as one .zip).
+	Your system's fonts folder couldn't be updated: {error}
+	Your text
 	Zeros
 	Zig Zag…
 @msg	zipped 1-bit PSD image data with prediction can't be read
@@ -9359,6 +9458,7 @@ variable-list-two	{0}, {1}
 @msg	{label}…
 	{language} spelling and hyphenation need a Language pack.
 @msg	{len} bytes is over the {MAX_CATALOG_BYTES}-byte limit
+	{list} and {n} more
 @msg	{MAX_WAITING} script palette events already wait; this one was not kept
 @msg	{message} (no window to ask in)
 @msg	{message}: {path}
@@ -9415,12 +9515,14 @@ variable-list-two	{0}, {1}
 @msg	{noun} {_1} cannot be distorted this way: its corners would not make a convex shape
 @plural	{n} column|{n} columns
 @plural	{n} earlier line dropped|{n} earlier lines dropped
+@plural	{n} family|{n} families
 @plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?
 @plural	{n} file in {folder}. Show the package folder?|{n} files in {folder}. Show the package folder?
 @plural	{n} file|{n} files
 @plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read
 @plural	{n} folder skipped, such as another app's or the system's folder or a hidden one|{n} folders skipped, such as other apps' and the system's folders and hidden ones
 @plural	{n} folder|{n} folders
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded
 @plural	{n} host call|{n} host calls
 @plural	{n} instance|{n} instances
 @plural	{n} line cut|{n} lines cut
@@ -9432,6 +9534,8 @@ variable-list-two	{0}, {1}
 	{n} ppi
 @plural	{n} result|{n} results
 @plural	{n} row|{n} rows
+@plural	{n} style installed|{n} styles installed
+@plural	{n} style|{n} styles
 @plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.
 @plural	{n} use|{n} uses
 @msg	{ON_LOCKED_ARTBOARD}: {list}
@@ -9457,6 +9561,7 @@ variable-list-two	{0}, {1}
 @plural	{shown} of {n} result. Keep typing to narrow them.|{shown} of {n} results. Keep typing to narrow them.
 	{size} — {file}
 @msg	{source} is not a gradient
+	{source}: {error}
 @msg	{status} ({e})
 @msg	{std} files are CMYK, and the file would have colours in {_1}
 @msg	{std} files embed their fonts, and the file would have one that isn't
@@ -9534,6 +9639,8 @@ variable-list-two	{0}, {1}
 @msg	{what} would print more than {MAX_COPIES_PER_SHEET} copies on a sheet: scale it up
 @msg	{what} would print on more than {MAX_TILES} tiles: scale it down
 @msg	{what} {i} out of range
+	{what} {percent}
+	{what} {percent} %
 @msg	{what}.next was called on a value that is not an {what}
 @msg	{what}: an invalid UnitValue cannot be converted or calculated with
 @msg	{what}: RasterImageLocation.LINK is not available yet
@@ -9564,6 +9671,7 @@ variable-list-two	{0}, {1}
 @msg	{what}: {name} is not a simple property
 @msg	{what}: {name} is not a valid property name
 @msg	{what}: {name} is not an array
+	{what}…
 @msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)
 @msg	{width} × {height} pixels is too large for JPEG (at most 65535 pixels a side): lower the resolution
 @msg	{width} × {height} pixels is too large for Targa (at most 65535 pixels a side): lower the resolution
