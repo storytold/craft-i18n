@@ -1424,6 +1424,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a slider is only for `number` and `int` parameters	ett skjutreglage är bara för parametrar av typen `number` och `int`
 @msg	a slider needs `min` below `max`, and an `int` slider a range within ±{EXACT_INT}	ett skjutreglage kräver att `min` är lägre än `max`, och ett `int`-skjutreglage ett intervall inom ±{EXACT_INT}
 @msg	a source page item is inside another one, which is listed too	ett källobjekt ligger inuti ett annat objekt, som också finns i listan
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	En källa som du lägger till är inte granskad: lägg bara till index som du litar på. Varje typsnitt kontrolleras ändå mot sitt index innan det används.
 @msg	a spine keeps at least two points	en ryggrad behåller minst två punkter
 @msg	a Spot stays a spot color; edit it through its Swatch	en Spot förblir en dekorfärg; redigera den via dess Swatch
 @msg	a spot's color must be an RGBColor, a CMYKColor or a LabColor	färgen för en dekorfärg måste vara en RGBColor, en CMYKColor eller en LabColor
@@ -1514,6 +1515,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Active Perspective Plane	Aktivt perspektivplan
 @msg	activeDataset must be a Dataset	activeDataset måste vara en Dataset
 @msg	add a format to export	lägg till ett format att exportera
+	Add a source	Lägg till en källa
 	Add Anchor (Pen)	Lägg till ankarpunkt (penna)
 	Add Anchor Point	Lägg till ankarpunkt
 	Add Anchor Point Tool	Verktyget Lägg till ankarpunkt
@@ -1586,6 +1588,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 @msg	add: give a list's items as an array	add: ange en listas objekt som en array
 @msg	add: give a list's items as the third argument or in properties.items, not both	add: ange en listas objekt som tredje argument eller i properties.items, inte båda
 @msg	addDocument needs a startup preset's name	addDocument kräver namnet på en startförinställning
+	Added. It downloads once downloads are allowed.	Tillagd. Källan hämtas när hämtningar har tillåtits.
 @msg	addEventListener: give the handler as a function	addEventListener: ange hanteraren som en funktion
 	Additional Fonts Folder	Mapp för ytterligare typsnitt
 	Additional Plug-ins Folder	Mapp för ytterligare plugins
@@ -1648,6 +1651,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	All Anchors	Alla ankare
 	All Artboards	Alla ritytor
 	All Artwork Above	All grafik ovanför
+	All categories	Alla kategorier
 @msg	All colors are within the CMYK gamut	Alla färger ligger inom CMYK-färgomfånget
 	All colours are within the CMYK gamut	Alla färger ligger inom CMYK-färgomfånget
 	All in One Folder	Allt i en mapp
@@ -1658,15 +1662,19 @@ file-filter	All placeable files	Alla filer som kan placeras
 	All printer's marks	Alla tryckmärken
 	All Rasterized Regions	Alla rastrerade områden
 file-filter	All readable files	Alla läsbara filer
-	All Scripts	Alla skript
+	All Scripts	Alla skriftsystem
 	All shortcuts reset to defaults.	Alla kortkommandon har återställts till standard.
+	All sources	Alla källor
 	All Text Objects	Alla textobjekt
 	All the art	All grafik
 	All Tools	Alla verktyg
 	Allow Continue	Tillåt fortsättning
+	Allow downloads to update	Tillåt hämtningar för att uppdatera
+	Allow font downloads	Tillåt hämtning av typsnitt
 	Allow Once	Tillåt en gång
 @msg	allowContinue must be true or false	allowContinue måste vara true eller false
 @msg	allPages takes true or false	allPages tar true eller false
+	Alphabet	Alfabet
 @msg	already editing a pattern	redigerar redan ett mönster
 @msg	already editing an opacity mask	redigerar redan en opacitetsmask
 @msg	already editing another object's opacity mask	redigerar redan ett annat objekts opacitetsmask
@@ -1818,6 +1826,8 @@ swatch	Amber	Bärnsten
 	Any	Någon
 	Any except extracting pages	Alla utom att extrahera sidor
 	Any Kind	Alla typer
+	Any language	Alla språk
+	Any script	Alla skriftsystem
 @msg	app.preferences holds at most {MAX_KEYS} keys	app.preferences rymmer högst {MAX_KEYS} nycklar
 @msg	app.preferences holds at most {MAX_TOTAL_BYTES} bytes	app.preferences rymmer högst {MAX_TOTAL_BYTES} byte
 	Appearance Attribute	Utseendeattribut
@@ -2063,6 +2073,7 @@ swatch	Aqua	Akvamarin
 @msg	automation path rejected: {command} writes the Language packs into the font store the Craft apps share, outside the automation roots	automatiseringssökvägen avvisades: {command} skriver språkpaketen till typsnittsarkivet som Craft-apparna delar, utanför automatiseringsrötterna
 @msg	automation path rejected: {why}: {path}	automatiseringssökvägen avvisades: {why}: {path}
 	Available	Tillgänglig
+	Available to all apps	Tillgänglig för alla appar
 	Average & Join	Medelvärde och foga samman
 	Average & Join…	Medelvärde och foga samman…
 	Average…	Medelvärde…
@@ -2304,6 +2315,7 @@ swatch	Brights	Ljusa toner
 	Broken Hatching	Bruten skraffering
 	Bronze	Brons
 swatch	Brown	Brun
+	Browse	Bläddra
 	Browser	Webbläsare
 	Brush Affects:	Penseln påverkar:
 	Brush Art	Penselgrafik
@@ -2395,6 +2407,7 @@ swatch	Brown	Brun
 @msg	can't place `{_1}`: {e}	kan inte placera `{_1}`: {e}
 @msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)	kan inte placera `{name}`: VectorCraft kan inte läsa formatet (se document.formats)
 	Can't print these settings: see the Summary	Det går inte att skriva ut med de här inställningarna: se Sammanfattning
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Kan inte nå förhandsgranskningsservern {server}: {error}. Kontrollera adressen i Inställningar → Avancerat.
 @msg	can't read back the written PDF: {e}	kan inte läsa in den skrivna PDF-filen igen: {e}
 @msg	can't read this Word document: {why}	kan inte läsa det här Word-dokumentet: {why}
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	kan inte spara version {0}: VectorCraft skriver version {MIN_VERSION} till {VERSION}
@@ -2530,6 +2543,7 @@ swatch	Brown	Brun
 	Change to Right-to-Left Layout	Byt till layout höger till vänster
 	Change to:	Ändra till:
 	Change, add and delete objects in the document	Ändra, lägga till och ta bort objekt i dokumentet
+	Changed since added	Ändrad sedan den lades till
 	Changed since the last check.	Ändrat sedan den senaste kontrollen.
 	Changed since the last Refresh.	Ändrad sedan senaste uppdateringen.
 @msg	changeLineWidths must be from 0 to 100000 percent	changeLineWidths måste vara från 0 till 100 000 procent
@@ -2650,11 +2664,13 @@ swatch	Chocolate	Choklad
 	Clear Appearance	Rensa utseende
 	Clear Events	Rensa händelser
 	Clear existing fields and use the template's	Rensa befintliga fält och använd mallens
+	Clear Filters	Rensa filter
 	Clear Hold	Rensa håll
 	Clear Overrides	Rensa lokala ändringar
 	Clear Plug-in Cache	Töm pluginets cache
 	Clear Recent Commands	Rensa senaste kommandon
 	Clear Script Console	Rensa skriptkonsolen
+	Clear Search	Rensa sökning
 	Clear Selection	Rensa markering
 	Clear Similar Fonts	Rensa liknande typsnitt
 @msg	clearingOverrides must be true or false	clearingOverrides måste vara true eller false
@@ -3086,7 +3102,10 @@ swatch	Copper	Koppar
 @msg	could not decode image: {_1}	det gick inte att avkoda bilden: {_1}
 	Couldn't copy to the system clipboard: {e}	Det gick inte att kopiera till systemets urklipp: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Kunde inte kopiera till systemets urklipp: {e}
+	Couldn't copy to your system's fonts folder: {error}	Kunde inte kopiera till systemets typsnittsmapp: {error}
+	Couldn't download	Kunde inte hämta
 	Couldn't get the list of Language packs: {error}	Kunde inte hämta listan över språkpaket: {error}
+	Couldn't install	Kunde inte installera
 	Couldn't install the {language} Language pack: {error}	Kunde inte installera språkpaketet för {language}: {error}
 	Couldn't open {name}: {e}	Kunde inte öppna {name}: {e}
 	Couldn't paste from the clipboard: {e}	Det gick inte att klistra in från urklipp: {e}
@@ -3099,6 +3118,7 @@ swatch	Copper	Koppar
 @msg	Couldn't place {name}: the document it was placed in was reverted	Kunde inte placera {name}: dokumentet det placerades i har återgått till sparad version
 @msg	Couldn't place {name}: {e}	Kunde inte placera {name}: {e}
 @msg	Couldn't read {name}: {e}	Kunde inte läsa {name}: {e}
+	Couldn't remove	Kunde inte ta bort
 	Couldn't remove the {language} Language pack: {error}	Kunde inte ta bort språkpaketet för {language}: {error}
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Kunde inte spara återställningsdata för {title}: {e}. Kopiorna sparas i {folder}, standardmappen för återställning; om du vill använda en annan mapp anger du Inställningar → Filhantering → Dataåterställning → Mapp (recoveryFolder)
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Kunde inte spara återställningsdata för {title}: {e}. Kopiorna sparas i {folder}, mappen som angetts i Inställningar; om du vill använda en annan mapp anger du Inställningar → Filhantering → Dataåterställning → Mapp (recoveryFolder)
@@ -3108,12 +3128,15 @@ swatch	Copper	Koppar
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Kunde inte spara återställningsdata: {e}. Kopiorna sparas i {folder}, mappen som angetts i Inställningar; om du vill använda en annan mapp anger du Inställningar → Filhantering → Dataåterställning → Mapp (recoveryFolder)
 @msg	Couldn't save the disabled plug-ins for the next launch	De inaktiverade pluginen kunde inte sparas till nästa start
 @msg	couldn't start the download: {e}	det gick inte att starta hämtningen: {e}
+	Couldn't update system fonts	Kunde inte uppdatera systemtypsnitt
 	Couldn't {} {name}: {e}	Det gick inte att {} {name}: {e}
 	Count	Antal
 	Count:	Antal:
 @msg	counterPer `{c}`: item or file	counterPer `{c}`: item eller file
 	Cove	Hålkäl
 	Cracked Glaze	Krackelerad glasyr
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager hämtar {family} ({size}) från {host}, servern för {source}, en källa som du har lagt till, och kontrollerar varje fil innan den används.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager hämtar {family} ({size}) från {source} och kontrollerar varje fil innan den används.
 	Craquelure	Krakelering
 	Craquelure…	Krakelering…
 	Crease Line	Biglinje
@@ -3462,6 +3485,7 @@ swatch	Cyan Green	Cyangrön
 	Desaturate	Avmätta
 	Descender	Nedstapel
 	Deselect any selected blends before applying the options for new blends.	Avmarkera alla markerade blandningar innan du använder alternativen för nya blandningar.
+	Designed by {designer}	Formgivning: {designer}
 	Designs	Designer
 	Design…	Design…
 	Desired	Önskat
@@ -3640,12 +3664,17 @@ digits	Devanagari	Devanagari
 	Double-click to target the contents	Dubbelklicka för att välja innehållet som mål
 	Double-clicking a group, path or image with the Selection tool opens it in isolation mode.	Dubbelklick på en grupp, en bana eller en bild med verktyget Markering öppnar den i isoleringsläge.
 	Down (right reading)	Ned (rättläst)
+	Download from {source}?	Vill du hämta från {source}?
 	Download:	Hämta:
 @msg	Downloaded {_1} file(s)	Hämtade {_1} fil(er)
 	Downloaded {what}	Hämtade {what}
 @msg	Downloaded {what}	Hämtade {what}
 	Downloaded {} file(s)	Hämtade {} fil(er)
+	Downloading	Hämtar
 	Downloading is off. Install or Refresh List turns it on, for every Craft app.	Nedladdning är avstängd. Installera eller Uppdatera listan slår på den för alla Craft-appar.
+	Downloading the sources…	Hämtar källorna…
+	Downloads are off	Hämtningar är avstängda
+	Downloads stay allowed until you turn them off.	Hämtningar är tillåtna tills du stänger av dem.
 	Drag	Dra
 	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.	Dra i en sida, en kant eller ringen för att rotera. Shift roterar runt en skärmaxel.
 	Drag a handle	Dra i ett handtag
@@ -4019,6 +4048,7 @@ swatch	Espresso	Espresso
 	Event:	Händelse:
 	Events	Händelser
 	Every (minutes)	Intervall (minuter)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Alla Craft-appar använder typsnitten i typsnittslagret. Systemtypsnitt läggs till och tas bort med systemets egna typsnittsverktyg.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	Sparar med några minuters mellanrum en återställningskopia av varje dokument med osparade ändringar sedan dess senaste kopia; avstängt görs inga tidsstyrda kopior.
 @msg	every map is in use	alla mappningar används
 @msg	every numbered name for it is taken in the Fonts folder	alla numrerade namn för den är upptagna i mappen Typsnitt
@@ -4191,6 +4221,7 @@ file-filter	Export presets	Exportförinställningar
 	Fade Region Outside Artboard	Tona ned området utanför ritytan
 	Fade to Transparent	Tona till genomskinlig
 	Fail	Underkänd
+	Families	Typsnittsfamiljer
 	Fan Blender	Blandande solfjäder
 	Fan Sweep	Solfjädersdrag
 	Farsi	Farsi
@@ -4452,12 +4483,17 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Font menus list each font by its English name; off, a font that also has a name in its own language shows that name.	Typsnittsmenyerna visar varje typsnitt med dess engelska namn; avstängt visar ett typsnitt som också har ett namn på sitt eget språk det namnet.
 	Font Names Containing:	Typsnittsnamn som innehåller:
 	Font Preview Size	Storlek på typsnittsförhandsgranskning
+	Font previews are unavailable	Förhandsgranskning av typsnitt är inte tillgänglig
 	Font samples are drawn in dark type on white, whatever the interface's brightness; it applies only while in-menu font previews are on.	Typsnittsprov ritas med mörk text på vitt oavsett gränssnittets ljusstyrka; det gäller bara medan förhandsvisningar av typsnitt i menyer är på.
 	Font size	Teckenstorlek
 	Font Size:	Teckenstorlek:
+	Font sources	Typsnittskällor
+	Font store	Typsnittslager
 	Font Style	Typsnittsstil
 	Font Style:	Typsnittsstil:
 	Font Technology	Typsnittsteknik
+@id	fontPicker.classScript	Skrivstil
+@id	fontPicker.sample	Prov
 	Fonts added in the last 30 days	Typsnitt som lagts till de senaste 30 dagarna
 	Fonts in Document	Typsnitt i dokumentet
 	Fonts in Document: {count}	Typsnitt i dokumentet: {count}
@@ -4466,8 +4502,13 @@ file-filter	Flattener presets	Förinställningar för plattning
 @msg	fonts must be a list of family names	fonts måste vara en lista med familjenamn
 	fonts not copied: {fonts}	typsnitt som inte kopierats: {fonts}
 @msg	fonts not copied: {fonts}	typsnitt som inte kopierats: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Typsnitt som inte är installerade visar ett prov när du har förhandsgranskat dem. Inget hämtas förrän du tillåter det.
 	Fonts used in this document	Typsnitt som används i det här dokumentet
 	Fonts whose licence doesn't allow embedding are not copied.	Typsnitt vars licens inte tillåter inbäddning kopieras inte.
+	Fonts you install from Browse go here, for every Craft app.	Typsnitt som du installerar från ”Bläddra” hamnar här, för alla Craft-appar.
+@id	fontsBrowse.cardSample	Prov
+@id	fontsBrowse.tabInstalled	Installerade
+@id	fontsPanel.display	Rubriktypsnitt
 	For Fractions	För bråk
 	For Fractions:	För bråkdelar:
 	For you	För dig
@@ -4509,6 +4550,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Fresco…	Fresk…
 @msg	from and to must be finite	from och to måste vara ändliga
 	From Center	Från mitten
+	From each font's source, only when you install or preview a font.	Från varje typsnitts källa, och bara när du installerar eller förhandsgranskar ett typsnitt.
 @msg	from must be [x0, y0, x1, y1]	from måste vara [x0, y0, x1, y1]
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	Från och med nu öppnas dokument som du öppnar eller skapar som flikar; avstängt öppnas vart och ett i ett flytande fönster. Dokument som redan är öppna stannar där de är.
 	From Selection	Från markering
@@ -4880,6 +4922,7 @@ digits	Gurmukhi	Gurmukhi
 @msg	handles[{i}]: missing id	handles[{i}]: id saknas
 @msg	handles[{i}]: object {id} has no anchor {ai} in subpath {si}	handles[{i}]: objektet {id} har ingen ankarpunkt {ai} i delbanan {si}
 @msg	handles[{i}]: object {id} is not a path	handles[{i}]: objektet {id} är inte en bana
+	Handwriting	Handstil
 	Hanging Punctuation	Hängande skiljetecken
 	Hard Mix	Hård blandning
 	Hard Shadow	Hård skugga
@@ -5213,6 +5256,7 @@ liquify-kind	images	bilder
 	Increase Arc Size	Öka bågstorlek
 	Increase Font Size by Five Steps	Öka teckenstorleken fem steg
 @msg	index 0 of an Image Trace object is its source image; use index 1 or more	index 0 för ett bildkalkeringsobjekt är dess källbild; använd index 1 eller högre
+	Index address	Indexadress
 @msg	index must be a number or first, previous, next or last	index måste vara ett tal eller first, previous, next eller last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index måste vara ett tal eller first, previous, next eller last, inte `{other}`
 @msg	index must be a whole number	index måste vara ett heltal
@@ -5272,13 +5316,20 @@ swatch	Indigo	Indigo
 	Inspect Object	Inspektera objekt
 	Inspect Plug-in	Granska plugin
 	Install	Installera
+	Install for All Apps	Installera för alla appar
+	Install for Craft Apps Only	Installera bara för Craft-appar
 	Install Language Pack	Installera språkpaket
+	Install {family}	Installera {family}
+	Install {style}	Installera {style}
 	Install “{name}” in place of the plug-in with the same ID?	Installera ”{name}” i stället för det plugin som har samma id?
 	Install “{name}”, which asks for a heavy budget?	Installera ”{name}”, som begär en stor beräkningsbudget?
 	Install “{name}”, which asks for these permissions?	Installera ”{name}”, som begär dessa behörigheter?
 	Installed	Installerad
+	Installed from {source}	Installerad från {source}
+	Installed on this system	Installerat på det här systemet
 @msg	Installed plug-in {_1}	Installerade pluginet {_1}
 	Installed plug-in {}	Installerade plugin {}
+	Installing	Installerar
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	installation från en sökväg är inte tillgänglig på webben; skicka modulen som `dataBase64`
 	Installing… {percent}%	Installerar… {percent} %
 @msg	instances must be 1..1000	instances måste vara 1..1000
@@ -5492,10 +5543,12 @@ digits	Kannada	Kannada
 	Keep Ends of Selected Segments	Behåll ändarna på markerade segment
 	Keep existing fields, but append those the template has	Behåll befintliga fält, men lägg till dem som mallen har
 	Keep existing fields, but replace those the template has	Behåll befintliga fält, men ersätt dem som mallen har
+	Keep fonts in Craft apps only	Behåll typsnitt bara i Craft-appar
 	Keep Formatting	Behåll formatering
 	Keep Formatting keeps the styles of text copied from VectorCraft type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Behåll formatering behåller formaten för text som kopierats från ett textobjekt i VectorCraft när den klistras in i ett textobjekt; Behåll oformaterad text ger den formatet där den hamnar.
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Spara grafik, färger och textstilar här för att använda dem i alla dokument. Biblioteken lagras på den här datorn – inget konto krävs.
 	Keep Handles	Behåll handtag
+	Keep in Craft apps only	Behåll bara i Craft-appar
 	Keep Original	Behåll original
 	Keep Originals	Behåll original
 	Keep Plain Text	Behåll oformaterad text
@@ -5509,6 +5562,7 @@ digits	Kannada	Kannada
 	Keep {name} as spot	Behåll {name} som dekorfärg
 @msg	keepColors: none of the colors the trace found matches {c}, so nothing of it is traced.	keepColors: ingen av färgerna som vektoriseringen hittade motsvarar {c}, så ingenting av den vektoriseras.
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Håller dokumentet redigerbart: VectorCraft öppnar PDF-filen igen utan att något går förlorat. För filer du ska redigera igen.
+	Kept in Craft apps only	Finns bara i Craft-appar
 	Kerning	Kerning
 	Kerning (0 = Auto)	Kerning (0 = auto)
 @msg	kerning must be a number, "auto", or "optical"	kerning måste vara ett tal, ”auto” eller ”optical”
@@ -5560,6 +5614,7 @@ digits	Kannada	Kannada
 	Language packs aren't available: there is no font store folder for this user.	Språkpaket är inte tillgängliga: det finns ingen typsnittsmapp för den här användaren.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.	Språkpaket kan inte installeras i webbläsaren än: här stavningskontrolleras bara engelska.
 	Language unavailable	Språket är inte tillgängligt
+	Languages · {n}	Språk · {n}
 	Lantern String	Lyktgirlang
 	Large Gaps	Stora mellanrum
 	Large gives each filter or command plug-in run at least 250 million instructions, with the same time limit; Normal keeps the plug-in's own budget. Live effects, exporters and importers keep theirs.	Stor ger varje körning av en filter- eller kommandoplugin minst 250 miljoner instruktioner med samma tidsgräns; Normal behåller pluginens egen budget. Liveeffekter, exportörer och importörer behåller sin.
@@ -5647,6 +5702,7 @@ digits	Kannada	Kannada
 @msg	library panel `{given}` isn't open	bibliotekspanelen `{given}` är inte öppen
 	Library Panel Options	Alternativ för bibliotekspanelen
 	Library:	Bibliotek:
+	License	Licens
 	Lichen	Lav
 	Lifted Card	Upplyft kort
 	Ligatures	Ligaturer
@@ -5814,9 +5870,11 @@ variable-kind	Linked File	Länkad fil
 	Loaded Stroke	Fylligt penseldrag
 	Loaded Texture	Inläst textur
 	Loading color profiles requires a desktop file picker.	Det krävs en filväljare för skrivbordet för att läsa in färgprofiler.
+	Loading fonts…	Läser in typsnitt…
 @msg	loading profiles from disk isn't available in the browser	det går inte att läsa in profiler från disk i webbläsaren
 	Loading scripts…	Läser in skript…
 @msg	Loading VectorCraft…	Läser in VectorCraft…
+	Loading…	Läser in…
 	Loads native code	Läser in inbyggd kod
 	Load…	Läs in…
 	Local Libraries	Lokala bibliotek
@@ -5842,6 +5900,7 @@ variable-kind	Linked File	Länkad fil
 	Logo 1000×1000	Logotyp 1000×1000
 	Long	Lång
 	Longest:	Längsta:
+	Looking for installed fonts…	Letar efter installerade typsnitt…
 	Lossless	Förlustfri
 	Lossless (lossy WebP isn't available yet)	Förlustfri (förlustbehäftad WebP är inte tillgänglig än)
 	Lossy	Förlustbehäftad
@@ -5870,6 +5929,7 @@ swatch	Magenta	Magenta
 	Make a theme on Create and save it.	Skapa ett tema under Skapa och spara det.
 	Make all bleed settings the same	Gör alla utfallsinställningar lika
 	Make and Expand	Skapa och expandera
+	Make available to all apps	Gör tillgänglig för alla appar
 	Make Blend	Skapa blandning
 	Make Clipping Mask	Skapa klippmask
 	Make Compound Path	Skapa sammansatt bana
@@ -6194,6 +6254,7 @@ liquify-kind	meshes	nät
 	Monochromatic	Monokromatisk
 	Monochrome images	Monokroma bilder
 	Monochrome Stack	Monokrom stapel
+	Monospace	Fast teckenbredd
 	Monospaced	Fast teckenbredd
 	Moon	Måne
 	Moonstone Shift	Månstensskimmer
@@ -6561,6 +6622,7 @@ liquify-kind	meshes	nät
 	No fonts are available.	Inga typsnitt är tillgängliga.
 @msg	No fonts are missing	Inga typsnitt saknas
 @msg	No fonts are missing in this document	Inga typsnitt saknas i det här dokumentet
+	No fonts match	Inga typsnitt matchar
 @msg	no fonts to look for: they are all available	inga typsnitt att leta efter: alla är tillgängliga
 @msg	no format takes it (see document.formats)	inget format tar den (se document.formats)
 @msg	no format to export to	inget format att exportera till
@@ -6591,6 +6653,7 @@ liquify-kind	meshes	nät
 @msg	no images in the folder	inga bilder i mappen
 	No images match.	Ingen bild matchar.
 	No importer plug-ins installed	Inga importplugins är installerade
+	No installed fonts match	Inga installerade typsnitt matchar
 @msg	no instructions	inga instruktioner
 @msg	no interaction in progress	ingen interaktion pågår
 	No issues found.	Inga problem hittades.
@@ -6746,6 +6809,7 @@ liquify-kind	meshes	nät
 @msg	no startup preset called {name}	ingen startförinställning med namnet {name}
 @msg	no stop {i} (the gradient has {n})	inget stopp {i} (gradienten har {n})
 @msg	no style `{name}`	ingen stil `{name}`
+	No styles	Inga stilar
 @msg	no such action	åtgärden finns inte
 @msg	no such action set	åtgärdsuppsättningen finns inte
 @msg	no such action step	åtgärdssteget finns inte
@@ -6931,6 +6995,9 @@ liquify-kind	meshes	nät
 @msg	not an image VectorCraft reads (see document.formats)	inte en bild som VectorCraft kan läsa (se document.formats)
 @msg	not area type (text in a frame) outside perspective	inte områdestext (text i en ram) utanför perspektivet
 	Not checked	Inte kontrollerad
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Kopierades inte till systemets typsnittsmapp: {file} har redan typsnittsnamnet {name}
+	Not copied to your system's fonts folder: {file} is in the way	Kopierades inte till systemets typsnittsmapp: {file} finns redan där
+	Not curated	Inte granskad
 @msg	not editing an opacity mask	redigerar inte en opacitetsmask
 	Not followed: outside the script's folder	Följdes inte: utanför skriptets mapp
 	Not found	Hittades inte
@@ -6941,6 +7008,7 @@ liquify-kind	meshes	nät
 @msg	not in pattern editing mode	inte i läget för mönsterredigering
 @msg	not JSON: {e}	inte JSON: {e}
 	not known yet	ännu okänt
+	Not Now	Inte nu
 	Not read	Lästes inte
 	Not read: a limit was reached	Lästes inte: en gräns nåddes
 @msg	not the SVG options	inte SVG-alternativen
@@ -6953,6 +7021,7 @@ liquify-kind	meshes	nät
 	Notes	Anteckningar
 @msg	nothing encoded	inget kodat
 @msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for	inget i datauppsättningen {name} användes: inget objekt är bundet till en variabel som den har ett värde för
+	Nothing is installed until you allow downloads.	Inget installeras förrän du tillåter hämtningar.
 	Nothing is selected.	Inget är markerat.
 	Nothing is selected. Select the art to export, then open this tab again.	Inget är markerat. Markera teckningen som ska exporteras och öppna fliken igen.
 	Nothing matches the Show filter.	Inget matchar filtret Visa.
@@ -6989,6 +7058,7 @@ liquify-kind	meshes	nät
 @msg	Nothing was traced: Ignore Color leaves out every area of the colors keepColors lists.	Ingenting vektoriserades: Ignorera färg utelämnar alla områden med färgerna som keepColors anger.
 @msg	Nothing was traced: none of the colors the trace found matches keepColors ({_1}).	Ingenting vektoriserades: ingen av färgerna som vektoriseringen hittade motsvarar keepColors ({_1}).
 @msg	Nothing was traced: the colors that match keepColors produce no paths.	Ingenting vektoriserades: färgerna som matchar keepColors ger inga banor.
+	Notice	Juridiskt meddelande
 	Nudge	Flytta stegvis
 	Nudge in Perspective	Flytta stegvis i perspektiv
 @msg	numArtBoards must be a whole number from 1 to 100	numArtBoards måste vara ett heltal från 1 till 100
@@ -7109,6 +7179,7 @@ digits	Odia	Oriya
 	Off-Axis Right	Snett från höger
 	Off-Axis Top	Snett ovanifrån
 	Off: an editable copy of its art, embedded in this document.	Av: en redigerbar kopia av grafiken, inbäddad i det här dokumentet.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Av: ”Installera” kopierar även typsnitt till systemets typsnittsmapp, för alla appar. Typsnitt som redan är installerade behåller sin egen inställning.
 	Offline Image Trace styles, made on this computer	Offlinestilar för Bildkalkering, skapade på den här datorn
 	Offline styles do not use prompts	Offlinestilar använder inga prompter
 	Offset Keyline	Förskjuten konturlinje
@@ -7177,6 +7248,7 @@ digits	Odia	Oriya
 @msg	only groups, layers, type and images have a Contents (Characters) row	endast grupper, lager, text och bilder har en rad för Innehåll (Tecken)
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	bara http-, https- och mailto-URL:er öppnas i webbläsaren, inte ”{url}”
 @msg	Only Image Trace can make a tracing	Endast Bildkalkering kan skapa en vektorisering
+	Only in Craft apps: {reason}	Bara i Craft-appar: {reason}
 @msg	only interior mesh lines can be deleted	endast inre nätlinjer kan raderas
 @msg	Only linear dimensions are horizontal or vertical	Endast linjära mått är vågräta eller lodräta
 @msg	only paths and compound paths can be aligned to the pixel grid	bara banor och sammansatta banor kan justeras mot pixelrutnätet
@@ -7892,6 +7964,7 @@ file-filter	Preferences	Inställningar
 	Preview	Förhandsgranskning
 	Preview (1 inch on the page)	Förhandsgranskning (1 tum på sidan)
 	Preview All Layers	Förhandsgranska alla lager
+	Preview downloads this font ({size}) for this session without installing it.	”Förhandsgranskning” hämtar det här typsnittet ({size}) för den här sessionen utan att installera det.
 	Preview in Browser	Förhandsgranska i webbläsare
 	Preview in Browser needs the desktop app (the web downloads files instead)	Förhandsgranska i webbläsare kräver skrivbordsappen (webbversionen hämtar filerna i stället)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Förhandsgranska i webbläsare kräver skrivbordsappen (webbversionen hämtar filer i stället)
@@ -8256,6 +8329,7 @@ effect	Regular	Normal
 @msg	Reload the page to go on (changes not saved yet may be lost).	Läs in sidan igen för att fortsätta (ändringar som inte sparats än kan gå förlorade).
 	Remember Import Matches	Kom ihåg importmatchningar
 	Remember My Choices	Kom ihåg mina val
+	Remove All	Ta bort alla
 	Remove Anchor Points	Ta bort ankarpunkter
 	Remove Asset	Ta bort resurs
 	Remove Background…	Ta bort bakgrund…
@@ -8278,6 +8352,7 @@ effect	Regular	Normal
 	Remove Gaps	Ta bort mellanrum
 	Remove Graphic	Ta bort grafik
 	Remove Guide	Ta bort stödlinje
+	Remove it with your system's font tools	Ta bort det med systemets typsnittsverktyg
 	Remove Item	Ta bort objekt
 	Remove JavaScript File	Ta bort JavaScript-fil
 	Remove Language Pack	Ta bort språkpaket
@@ -8295,10 +8370,14 @@ effect	Regular	Normal
 	Remove Unused Texts	Ta bort oanvända texter
 	Remove White Overprint	Ta bort övertryck av vitt
 	Remove {count} Assets	Ta bort {count} resurser
+	Remove {source}	Ta bort {source}
+	Remove {style}	Ta bort {style}
 	Remove “{keyword}”	Ta bort ”{keyword}”
 @msg	remove: this is not a ScriptUI window or control	remove: detta är inte ett ScriptUI-fönster eller en ScriptUI-kontroll
 @msg	removeAll deletes at most {_1} layers at once	removeAll raderar högst {_1} lager åt gången
 	Removed SVG event {event}	Tog bort SVG-händelsen {event}
+	Remove…	Ta bort…
+	Removing	Tar bort
 	Rename Action	Byt namn på åtgärd
 	Rename Artboards	Byt namn på ritytor
 	Rename Asset	Byt namn på resurs
@@ -8469,6 +8548,7 @@ liquify-kind	repeats	upprepningar
 	Reticulation…	Retikulering…
 	Retract Handles	Dra in handtag
 	Retract Handles…	Dra in handtag…
+	Retry	Försök igen
 	Retry All	Försök igen med alla
 	Retry Plug-in	Försök igen med pluginet
 	Return to the document where this dialog opened.	Gå tillbaka till dokumentet där dialogrutan öppnades.
@@ -8662,10 +8742,12 @@ swatch	Rust	Rost
 	Sample Color	Ta färgprov
 	Sample Color from Screen	Hämta färg från skärmen
 	Sample Key Color from Brush Preview	Sampla nyckelfärg från förhandsgranskning av pensel
+	Sample Text	Provtext
 	Sample Text:	Exempeltext:
 @msg	sampled text would exceed the canvas (coordinates out of range)	den samplade texten skulle hamna utanför arbetsytan (koordinater utanför intervallet)
 	Sand	Sand
 swatch	Sand	Sand
+	Sans serif	Sans serif
 	Sans Serif / Gothic	Sans serif / Grotesk
 	Sanskrit	sanskrit
 	Saturate	Mätta
@@ -8899,6 +8981,7 @@ liquify-tool	Scallop	Bågkant
 	Scribble Fill	Klotterfyllning
 @msg	scribble is too long	klottret är för långt
 	Scribble…	Klotter…
+	Script	Skriftsystem
 	Script / Brush	Skrivstil / pensel
 	Script Alert	Skriptmeddelande
 	Script Console	Skriptkonsol
@@ -8962,8 +9045,10 @@ liquify-tool	Scallop	Bågkant
 	Search commands, tools, panels and effects	Sök kommandon, verktyg, paneler och effekter
 	Search commands, tools, panels and effects…	Sök kommandon, verktyg, paneler och effekter…
 	Search Commands…	Sök kommandon…
+	Search fonts	Sök typsnitt
 	Search Fonts Folder	Sök i typsnittsmappen
 	Search images	Sök bilder
+	Search installed fonts	Sök bland installerade typsnitt
 	Search Preferences	Sök i inställningar
 @msg	searching a folder isn't available on the web	sökning i en mapp är inte tillgänglig på webben
 	Searching…	Söker…
@@ -9200,6 +9285,7 @@ liquify-tool	Scallop	Bågkant
 	Selected Swatches Only	Endast markerade färgrutor
 	Selected Swatches Only (0)	Endast markerade färgrutor (0)
 	Selected Symbols Only	Endast markerade symboler
+	Selected text	Markerad text
 	Selected Text Only	Endast markerad text
 	Selected: {n}, Total number of files to export: {m}	Markerade: {n}, totalt antal filer att exportera: {m}
 	Selection & Anchor Display	Visning av markering och ankarpunkter
@@ -9227,6 +9313,7 @@ liquify-tool	Scallop	Bågkant
 	Sent {bytes} bytes to the cutter.	Skickade {bytes} byte till skärplottern.
 @msg	Sent “{title}” to {to}	Skickade “{title}” till {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	Skickade “{title}” till {to}. Svar från utskriftskön: {note}
+	Sentence	Mening
 	Sentence case	Inledande versal
 	Separate colors into rows	Dela upp färgerna i rader
 	Separate Scales	Separata skalor
@@ -9238,6 +9325,7 @@ liquify-tool	Scallop	Bågkant
 	Serbian: Latin	Serbiska: latin
 	Serial Port:	Seriell port:
 	Serialize Document	Serialisera dokument
+	Serif	Serif
 	Serif / Mincho	Serif / Mincho
 	Server-side (.map)	Serverbaserad (.map)
 	Set 1	Uppsättning 1
@@ -9376,6 +9464,7 @@ antiAlias	Sharp	Skarp
 	Show Cross Hairs	Visa hårkors
 	Show Curvature Comb	Visa krökningskam
 	Show DCS Transparency Interactions	Visa DCS-genomskinlighetsinteraktioner
+	Show Details	Visa detaljer
 	Show Diameter	Visa diameter
 	Show Document Colors	Visa dokumentfärger
 	Show East Asian Options	Visa östasiatiska alternativ
@@ -10031,6 +10120,7 @@ liquify-kind	symbols	symboler
 	Syntax newer than ES3	Syntax nyare än ES3
 @msg	SyntaxError: {e}	SyntaxError: {e}
 	System	System
+	System fonts are removed with your system's own font tools.	Systemtypsnitt tas bort med systemets egna typsnittsverktyg.
 	System Layout	Systemlayout
 	System Title Bar	Systemets namnlist
 	System Title Bar takes precedence over this option while it is on.	Systemets namnlist har företräde framför det här alternativet så länge den är på.
@@ -10284,6 +10374,7 @@ file-filter	Templates	Mallar
 @msg	the copy was not made	kopian skapades inte
 @msg	the copy would leave the canvas	kopian skulle hamna utanför arbetsytan
 	The corner radius the Rounded Rectangle tool draws with; changing the radius while drawing changes this value too.	Hörnradien som verktyget Rundad rektangel ritar med; ändrar du radien medan du ritar ändras även det här värdet.
+	The Craft apps only setting couldn't be applied: {error}	Kunde inte använda inställningen ”Bara i Craft-appar”: {error}
 @msg	the current fill is None: pick a fill or give `color`	den aktuella fyllningen är Ingen: välj en fyllning eller ange `color`
 	The Curvature tool previews the curve to the pointer before you place the next point.	Krökningsverktyget förhandsvisar kurvan till pekaren innan du placerar nästa punkt.
 @msg	the curve tolerance must be from 0.01 to 10 points	kurvtoleransen måste vara från 0,01 till 10 punkter
@@ -10368,6 +10459,7 @@ file-filter	Templates	Mallar
 @msg	the document's color mode is {_1}, not RGB	dokumentets färgläge är {_1}, inte RGB
 @msg	the document's swatches hold {_1} colors; the document reduction takes at most 255	dokumentets färgrutor innehåller {_1} färger; reduceringen document tar högst 255
 @msg	the DocumentPreset settings would hold more than {_1} bytes	DocumentPreset-inställningarna skulle ta mer än {_1} byte
+	The download setting couldn't be saved: {error}	Kunde inte spara hämtningsinställningen: {error}
 	The drawing dragged from was reverted.	Ritningen du drog från har återgått till sparad version.
 @msg	the drawing has no layout `{_1}` (it has {_2})	ritningen har ingen layout `{_1}` (den har {_2})
 @msg	the drawing is no longer loaded	ritningen är inte längre inläst
@@ -10445,6 +10537,7 @@ file-filter	Templates	Mallar
 @msg	the Flare Tool Options dialog is gone	dialogrutan Alternativ för ljusreflexverktyget finns inte längre
 @msg	the Flatten Transparency dialog is closed	dialogrutan Platta till transparens är stängd
 @msg	The fold lines are too complex to check.	Falslinjerna är för komplexa för att kontrollera.
+	The font indexes can't be read: {error}	Typsnittsindexen kan inte läsas: {error}
 @msg	the font {_1} is not available	typsnittet {_1} är inte tillgängligt
 @msg	the format has no file extension	formatet har ingen filändelse
 @msg	the function's prototype is not an object	funktionens prototyp är inte ett objekt
@@ -10522,6 +10615,7 @@ file-filter	Templates	Mallar
 @msg	the import did not answer	importen svarade inte
 @msg	the import walked more layer lists than the test allows	importen gick igenom fler lagerlistor än testet tillåter
 @msg	the importer returned no objects	importfunktionen returnerade inga objekt
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	Indexet på den här adressen är inte det som först hämtades därifrån. Kontrollera källan innan du installerar från den.
 @msg	the Indexed Color dialog is gone	dialogrutan Indexerad färg finns inte längre
 @msg	the inset leaves artboard {i} ({_1}) no width or height	infällningen lämnar ingen bredd eller höjd åt rityta {i} ({_1})
 @msg	the instance was not made	instansen skapades inte
@@ -10913,6 +11007,8 @@ file-filter	Templates	Mallar
 @msg	the slices' descriptor nests too deep	skivornas deskriptor är kapslad för djupt
 @msg	the Smooth slider is not open	Jämna ut-reglaget är inte öppet
 @msg	The source art must be in this document	Källgrafiken måste finnas i det här dokumentet
+	The source couldn't be added: {error}	Kunde inte lägga till källan: {error}
+	The source couldn't be removed: {error}	Kunde inte ta bort källan: {error}
 @msg	the source does not fit in the typed array at that offset	källan får inte plats i den typade arrayen vid den förskjutningen
 @msg	the source image has no single resolution	källbilden har ingen enhetlig upplösning
 @msg	the source object has no height	källobjektet har ingen höjd
@@ -11140,6 +11236,7 @@ file-filter	Templates	Mallar
 	This document uses no available fonts	Det här dokumentet använder inga tillgängliga typsnitt
 @msg	This effect	Den här effekten
 @msg	this export dialog is no longer open	den här exportdialogrutan är inte längre öppen
+	This family comes from a source you added. Craft doesn't review it.	Den här familjen kommer från en källa som du har lagt till. Craft granskar den inte.
 	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.	Den här filen är inte det plugin som tidigare installerades med detta id. Den får de inställningar och den cache som sparats för detta id.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	den här filen sparades utan PDF-kompatibilitet och dess redigeringsdata kan inte läsas ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	den här filens PostScript kunde inte läsas ({why}): {what}
@@ -11473,6 +11570,8 @@ file-filter	Tracing presets	Förinställningar för vektorisering
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	RGB-färg kräver version 2004 eller senare: närmaste av 256 färger skrivs.
 @msg	true or false	true eller false
 @msg	truncated	avkortad
+	Try Again	Försök igen
+	Try another name.	Prova ett annat namn.
 	Tsume	Tsume
 	Turkish	Turkiska
 	Turn Off	Stäng av
@@ -11561,6 +11660,7 @@ diagnostics	ui	gränssnitt
 @msg	ui.glyphs.show needs a category	ui.glyphs.show kräver en kategori
 	Ult	Ult
 	Umber	Umbra
+	Unavailable	Inte tillgänglig
 	Unbind Variable	Koppla bort variabel
 	Underline	Understrykning
 	Underpainting	Undermålning
@@ -11793,11 +11893,14 @@ variable-kind	Unknown	Okänd
 	Update Links	Uppdatera länkar
 	Update Modified Links	Uppdatera ändrade länkar
 	Update Selection	Uppdatera markering
+	Update sources	Uppdatera källor
 	Update While Dragging	Uppdatera vid dragning
 @msg	update: this is not a ScriptUI window or container	update: detta är inte ett ScriptUI-fönster eller en ScriptUI-behållare
 @msg	Updated {_1} image(s)	Uppdaterade {_1} bild(er)
 @msg	Updated {_1} linked file(s) changed on disk	Uppdaterade {_1} länkade fil(er) som ändrats på disken
 	Updated {} image(s)	Uppdaterade {} bild(er)
+	Updating system fonts	Uppdaterar systemtypsnitt
+	Upstream: {url}	Ursprungsprojekt: {url}
 	Urdu	Urdu
 @msg	URIError: {e}	URIError: {e}
 	URL:	URL:
@@ -12200,6 +12303,8 @@ swatch	Yellow Green	Gulgrön
 	You finished the last tutorial in this skill.	Du har slutfört den sista självstudien i den här färdigheten.
 @msg	You must choose a side pattern.	Du måste välja ett sidomönster.
 	Your browser downloads the files (several as one .zip).	Webbläsaren hämtar filerna (flera som en .zip).
+	Your system's fonts folder couldn't be updated: {error}	Kunde inte uppdatera systemets typsnittsmapp: {error}
+	Your text	Din text
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Dina osparade ändringar finns kvar i den här webbläsaren: läs in sidan igen för att få tillbaka dem.
 	Zero-Opacity Objects	Objekt med 0 % opacitet
 	Zeros	Nollor
@@ -12497,6 +12602,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 @msg	{label}…	{label}…
 	{language} spelling and hyphenation need a Language pack.	Stavning och avstavning för {language} kräver ett språkpaket.
 @msg	{len} bytes is over the {MAX_CATALOG_BYTES}-byte limit	{len} byte överskrider gränsen på {MAX_CATALOG_BYTES} byte
+	{list} and {n} more	{list} och {n} till
 @msg	{MAX_WAITING} script palette events already wait; this one was not kept	{MAX_WAITING} händelser från skriptpaletter väntar redan; den här sparades inte
 @msg	{message} (no window to ask in)	{message} (inget fönster att fråga i)
 @msg	{message}: {path}	{message}: {path}
@@ -12578,6 +12684,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 @plural	{n} color|{n} colors	{n} färg|{n} färger
 @plural	{n} column|{n} columns	{n} kolumn|{n} kolumner
 @plural	{n} earlier line dropped|{n} earlier lines dropped	{n} tidigare rad borttagen|{n} tidigare rader borttagna
+@plural	{n} family|{n} families	{n} familj|{n} familjer
 @plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?	{n} fil i {folder} {note}. Visa paketmappen?|{n} filer i {folder} {note}. Visa paketmappen?
 @plural	{n} file in {folder}. Show the package folder?|{n} files in {folder}. Show the package folder?	{n} fil i {folder}. Visa paketmappen?|{n} filer i {folder}. Visa paketmappen?
 	{n} files	{n} filer
@@ -12589,6 +12696,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 @plural	{n} folder|{n} folders	{n} mapp|{n} mappar
 @msg	{n} font file(s) are now in {folder}	{n} typsnittsfil(er) finns nu i {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} typsnittsfil(er) finns nu i {folder}; {failed} kunde inte läggas till: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} typsnittskälla kunde inte läsas in|{n} typsnittskällor kunde inte läsas in
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} typsnitt är inte tillgängliga här: deras text visas med ett annat typsnitt
 @plural	{n} glyph|{n} glyphs	{n} glyf|{n} glyfer
 	{n} h ago	för {n} h sedan
@@ -12622,6 +12730,8 @@ variable-list-two	{0}, {1}	{0} och {1}
 @msg	{n} slices would lie outside the canvas and were left out	{n} skivor skulle ligga utanför arbetsytan och utelämnades
 @plural	{n} star|{n} stars	{n} stjärna|{n} stjärnor
 @plural	{n} stroke|{n} strokes	{n} kontur|{n} konturer
+@plural	{n} style installed|{n} styles installed	{n} stil installerad|{n} stilar installerade
+@plural	{n} style|{n} styles	{n} stil|{n} stilar
 @msg	{n} type layers came in as pixels: the text isn't editable	{n} textlager kom in som pixlar: texten går inte att redigera
 @plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	{n} namnlöst objekt utelämnat: namnge det eller aktivera Namnlösa objekt i panelmenyn.|{n} namnlösa objekt utelämnade: namnge dem eller aktivera Namnlösa objekt i panelmenyn.
 @plural	{n} use|{n} uses	{n} användning|{n} användningar
@@ -12657,6 +12767,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 	{size} — {file}	{size} – {file}
 	{size}, within {target}	{size}, inom {target}
 @msg	{source} is not a gradient	{source} är ingen gradient
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 @msg	{std} files are CMYK, and the file would have colours in {_1}	{std}-filer är CMYK, och filen skulle innehålla färger i {_1}
 @msg	{std} files embed their fonts, and the file would have one that isn't	{std}-filer bäddar in sina typsnitt, och filen skulle innehålla ett som inte är inbäddat
@@ -12735,6 +12846,8 @@ variable-list-two	{0}, {1}	{0} och {1}
 @msg	{what} would print more than {MAX_COPIES_PER_SHEET} copies on a sheet: scale it up	{what} skulle skriva ut fler än {MAX_COPIES_PER_SHEET} kopior på ett ark: öka skalan
 @msg	{what} would print on more than {MAX_TILES} tiles: scale it down	{what} skulle skrivas ut på fler än {MAX_TILES} rutor: skala ned det
 @msg	{what} {i} out of range	{what} {i} utanför intervallet
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent} %
 @msg	{what}.next was called on a value that is not an {what}	{what}.next anropades på ett värde som inte är en {what}
 @msg	{what}: an invalid UnitValue cannot be converted or calculated with	{what}: ett ogiltigt UnitValue kan inte konverteras eller användas i beräkningar
 @msg	{what}: RasterImageLocation.LINK is not available yet	{what}: RasterImageLocation.LINK finns inte än
@@ -12765,6 +12878,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 @msg	{what}: {name} is not a simple property	{what}: {name} är inte en enkel egenskap
 @msg	{what}: {name} is not a valid property name	{what}: {name} är inte ett giltigt egenskapsnamn
 @msg	{what}: {name} is not an array	{what}: {name} är inte en array
+	{what}…	{what}…
 @msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)	{why} (färgrutan för rollen {_1}; addon.packaging.setRoleSwatch väljer en annan)
 @msg	{width} × {height} pixels is too large for JPEG (at most 65535 pixels a side): lower the resolution	{width} × {height} pixlar är för stort för JPEG (högst 65535 pixlar per sida): sänk upplösningen
 @msg	{width} × {height} pixels is too large for Targa (at most 65535 pixels a side): lower the resolution	{width} × {height} pixlar är för stort för Targa (högst 65535 pixlar per sida): sänk upplösningen

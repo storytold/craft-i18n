@@ -1,0 +1,2008 @@
+# فارسی (fa) interface catalog for GridCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	 (password)	 (گذرواژه)
+	 (password, unlocked)	 (گذرواژه، بازشده)
+	$ English (United States)	$ انگلیسی (ایالات متحده)
+	% Total	درصد از کل
+	'{file}' is protected.	«{file}» محافظت شده است.
+	(No suggestions)	(پیشنهادی نیست)
+	(unnamed)	(بی‌نام)
+	+ Add Level	+ افزودن سطح
+	0 or left out: exact match. -1: exact match or the next smaller value. 1: exact match or the next larger value. 2: wildcards *, ? and ~.	۰ یا خالی: تطبیق دقیق. ‎-1: تطبیق دقیق یا مقدار کوچک‌تر بعدی. ۱: تطبیق دقیق یا مقدار بزرگ‌تر بعدی. ۲: نویسه‌های عام *، ? و ~.
+functionDescription	1 for positive, -1 for negative and 0 for zero.	برای مثبت ۱، برای منفی ‎-1 و برای صفر ۰.
+	1 or left out: first to last. -1: last to first. 2: binary search of ascending values. -2: binary search of descending values.	۱ یا خالی: از اول به آخر. ‎-1: از آخر به اول. ۲: جست‌وجوی دودویی در مقدارهای صعودی. ‎-2: جست‌وجوی دودویی در مقدارهای نزولی.
+	1 or left out: the largest value up to the lookup value (sorted ascending). 0: an exact match. -1: the smallest value from the lookup value up (sorted descending).	۱ یا خالی: بزرگ‌ترین مقدار تا مقدار جست‌وجو (مرتب صعودی). ۰: تطبیق دقیق. ‎-1: کوچک‌ترین مقدار از مقدار جست‌وجو به بالا (مرتب نزولی).
+	100%	۱۰۰٪
+	100% Stacked Area	ناحیه‌ای انباشتهٔ ۱۰۰٪
+	100% Stacked Bar	میله‌ای انباشتهٔ ۱۰۰٪
+	100% Stacked Column	ستونی انباشتهٔ ۱۰۰٪
+	100% Stacked Line	خطی انباشتهٔ ۱۰۰٪
+	100% Stacked Line with Markers	خطی انباشتهٔ ۱۰۰٪ با نشانگر
+	2-Color Scale	طیف دورنگ
+	20% - Accent1	۲۰٪، تأکیدی ۱
+	20% - Accent2	۲۰٪، تأکیدی ۲
+	20% - Accent3	۲۰٪، تأکیدی ۳
+	20% - Accent4	۲۰٪، تأکیدی ۴
+	20% - Accent5	۲۰٪، تأکیدی ۵
+	20% - Accent6	۲۰٪، تأکیدی ۶
+	3 Arrows	۳ فلش
+	3 Symbols	۳ نماد
+	3 Traffic Lights	۳ چراغ راهنمایی
+	3-Color Scale	طیف سه‌رنگ
+	4 Ratings	۴ رتبه
+	40% - Accent1	۴۰٪، تأکیدی ۱
+	40% - Accent2	۴۰٪، تأکیدی ۲
+	40% - Accent3	۴۰٪، تأکیدی ۳
+	40% - Accent4	۴۰٪، تأکیدی ۴
+	40% - Accent5	۴۰٪، تأکیدی ۵
+	40% - Accent6	۴۰٪، تأکیدی ۶
+	5 Arrows	۵ فلش
+	5 Quarters	۵ ربع
+	60% - Accent1	۶۰٪، تأکیدی ۱
+	60% - Accent2	۶۰٪، تأکیدی ۲
+	60% - Accent3	۶۰٪، تأکیدی ۳
+	60% - Accent4	۶۰٪، تأکیدی ۴
+	60% - Accent5	۶۰٪، تأکیدی ۵
+	60% - Accent6	۶۰٪، تأکیدی ۶
+	\\@char has non-numeric argument {argument}	\\@char آرگومان غیرعددی {argument} دارد
+	\\@char with invalid code point {code}	\\@char با نقطهٔ کد نامعتبر {code}
+	\\middle must be within \\left and \\right	\\middle باید درون \\left و \\right باشد
+	\\nonumber must appear at the end of the row	\\nonumber باید در پایان سطر باشد
+	\\tag must appear at the end of the row after the equation body	\\tag باید پس از بدنهٔ معادله در پایان سطر باشد
+	\\tag requires an argument	\\tag به آرگومان نیاز دارد
+	\\verb assertion failed	بررسی شرط \\verb ناموفق بود
+functionArgument	A	A
+functionArgument	a	a
+	A % can't be combined with a link in an equation.	در معادله نمی‌توان % را با پیوند ترکیب کرد.
+	A calculated field can't use Distinct Count.	فیلد محاسباتی نمی‌تواند از شمارش یکتا استفاده کند.
+	A clean-room, open-source, Rust-native spreadsheet. Part of ArtCraft.	صفحه‌گستردهٔ متن‌باز با Rust بومی و توسعهٔ مستقل. بخشی از ArtCraft.
+	A condition that is TRUE or FALSE; the first one that is TRUE gives the result.	شرطی با نتیجهٔ TRUE یا FALSE؛ نخستین شرط TRUE نتیجه را تعیین می‌کند.
+	A condition, value or range that is TRUE or FALSE. AND is TRUE when all of them are.	شرط، مقدار یا بازه با نتیجهٔ TRUE یا FALSE. AND هنگامی TRUE است که همه درست باشند.
+	A condition, value or range that is TRUE or FALSE. OR is TRUE when any of them is.	شرط، مقدار یا بازه با نتیجهٔ TRUE یا FALSE. OR هنگامی TRUE است که دست‌کم یکی درست باشد.
+	A CSV file, web page or PDF is a copy: the workbook keeps its own file.	فایل CSV، صفحهٔ وب یا PDF یک نسخه است: کارپوشه فایل خودش را حفظ می‌کند.
+	A Date Occurring…	وقوع تاریخ…
+	A number format as text, such as "0.00", "#,##0" or "yyyy-mm-dd".	قالب عدد به‌صورت متن، مانند "0.00"، "#,##0" یا "yyyy-mm-dd".
+	A number, cell or range among which to find the largest number.	عدد، خانه یا بازه‌ای برای یافتن بزرگ‌ترین عدد.
+	A number, cell or range among which to find the smallest number.	عدد، خانه یا بازه‌ای برای یافتن کوچک‌ترین عدد.
+	A number, cell or range to average. Text, logical values and blank cells in ranges are skipped.	عدد، خانه یا بازه‌ای برای میانگین‌گیری. متن، مقدار منطقی و خانه‌های خالی بازه نادیده گرفته می‌شوند.
+	A number, cell, range or expression to add. Text and logical values in ranges are skipped.	عدد، خانه، بازه یا عبارتی برای جمع. متن و مقدارهای منطقی بازه نادیده گرفته می‌شوند.
+functionDescription	A random integer between two bounds, inclusive.	عدد صحیح تصادفی میان دو کران، با احتساب کران‌ها.
+functionDescription	A random number between 0 and 1, recalculated every time.	عدد تصادفی بین ۰ و ۱ که هر بار دوباره محاسبه می‌شود.
+	A range or array whose items are multiplied with those of the others at the same position, then added.	بازه یا آرایه‌ای که مواردش با موارد هم‌موقعیت دیگران ضرب و سپس جمع می‌شوند.
+functionDescription	A range or array without its blank outer rows and columns.	بازه یا آرایه بدون سطرها و ستون‌های خالی بیرونی.
+	A range whose cells are tested against the criteria that follows it.	بازه‌ای که خانه‌هایش با معیار پس از آن آزموده می‌شوند.
+functionDescription	A reference shifted from a starting point.	ارجاع جابه‌جاشده از نقطهٔ آغاز.
+functionDescription	A statistic of the FORECAST.ETS model: 1 alpha, 2 beta, 3 gamma, 4 MASE, 5 SMAPE, 6 MAE, 7 RMSE, 8 step size.	آمارهٔ مدل FORECAST.ETS: مقدار ۱ آلفا، ۲ بتا، ۳ گاما، ۴ MASE، ۵ SMAPE، ۶ MAE، ۷ RMSE، ۸ اندازهٔ گام.
+functionDescription	A subtotal that can skip hidden rows.	جمع جزء با امکان نادیده‌گرفتن سطرهای پنهان.
+	A text, number or cell to join.	متن، عدد یا خانه برای پیوند دادن.
+	A text, number, cell or range to join.	متن، عدد، خانه یا بازه برای پیوند دادن.
+	A to Z	از A تا Z
+functionDescription	A value from a PivotTable report, by value field and items.	مقداری از گزارش جدول محوری، بر اساس فیلد مقدار و موارد.
+	A value or expression that is TRUE or FALSE, to turn the other way round.	مقدار یا عبارتی با نتیجهٔ TRUE یا FALSE، برای وارونه‌کردن.
+	A value, cell or range whose non-blank entries are counted.	مقدار، خانه یا بازه‌ای که ورودی‌های غیرخالی‌اش شمرده می‌شوند.
+	A value, cell or range whose numbers are counted.	مقدار، خانه یا بازه‌ای که عددهایش شمرده می‌شوند.
+	A value, reference or expression to choose from.	مقدار، ارجاع یا عبارتی برای انتخاب.
+	About GridCraft	دربارهٔ GridCraft
+	About\nGridCraft	دربارهٔ\nGridCraft
+	Above Average	بالاتر از میانگین
+functionArgument	abs_num	عدد_مطلق
+functionDescription	Absolute value (modulus) of a complex number.	قدر مطلق عدد مختلط.
+functionDescription	Absolute value of a number.	قدر مطلق عدد.
+	Accent1	تأکیدی ۱
+	Accent2	تأکیدی ۲
+	Accent3	تأکیدی ۳
+	Accent4	تأکیدی ۴
+	Accent5	تأکیدی ۵
+	Accent6	تأکیدی ۶
+	Account	حساب
+	Accounting	حسابداری
+	Accounting Number Format	قالب عدد حسابداری
+functionDescription	Accrued interest of a security paying interest at maturity.	بهرهٔ تعلق‌گرفتهٔ اوراق بهادار با پرداخت بهره در سررسید.
+functionDescription	Accrued interest of a security paying periodic interest.	بهرهٔ تعلق‌گرفتهٔ اوراق بهادار با پرداخت بهرهٔ دوره‌ای.
+functionDescription	Accumulates an array into one value.	تجمیع آرایه در یک مقدار.
+	Action	کنش
+	Action Journal	دفتر کنش‌ها
+	Action\nJournal	دفتر\nکنش‌ها
+functionArgument	actual_range	بازهٔ_واقعی
+Paste Special	Add	جمع
+	Add Chart Element	افزودن عنصر نمودار
+	Add Chart\nElement	افزودن عنصر\nنمودار
+	Add footer	افزودن پاصفحه
+	Add header	افزودن سرصفحه
+	Add Level	افزودن سطح
+	Add or Remove Selection	افزودن یا حذف انتخاب
+	Add subtotal to (columns, e.g. C,D):	افزودن جمع جزء به (ستون‌ها، مانند C,D):
+	Add-in and Automation	افزونه و خودکارسازی
+functionDescription	Adds all the numbers in the arguments.	همهٔ عددهای آرگومان‌ها را جمع می‌کند.
+functionDescription	Adds the cells that meet a condition.	خانه‌های مطابق یک شرط را جمع می‌کند.
+functionDescription	Adds the cells that meet every condition.	خانه‌های مطابق همهٔ شرط‌ها را جمع می‌کند.
+functionDescription	Adds the numbers in a field of the records that meet the criteria.	عددهای یک فیلد از رکوردهای مطابق معیارها را جمع می‌کند.
+functionDescription	Adds the squares of the numbers.	مربع عددها را جمع می‌کند.
+	Agent Control	کنترل عامل
+	Agent\nControl	کنترل\nعامل
+	Aggregate duplicates using	تجمیع موارد تکراری با
+functionArgument	aggregation	تجمیع
+	Align with Page Margins	تراز با حاشیه‌های صفحه
+	All Borders	همهٔ حاشیه‌ها
+	All Charts	همهٔ نمودارها
+	All done. We made {count} replacements.	تمام شد. {count} جایگزینی انجام دادیم.
+	All except borders	همه به‌جز حاشیه‌ها
+	All sheets	همهٔ برگه‌ها
+	Allow	اجازه دادن
+	Allow all users of this sheet to:	اجازه به همهٔ کاربران این برگه برای:
+	Allow Edit Ranges	اجازهٔ ویرایش بازه‌ها
+	Allow Edit\nRanges	اجازهٔ ویرایش\nبازه‌ها
+functionArgument	alpha	آلفا
+	Alpha:	آلفا:
+functionDescription	Amount received at maturity for a fully invested security.	مبلغ دریافتی در سررسید اوراق بهادار با سرمایه‌گذاری کامل.
+functionDescription	An aggregate that can skip hidden rows and errors.	تجمیع با امکان نادیده‌گرفتن سطرهای پنهان و خطاها.
+	An equation can be at most 4096 bytes long.	معادله حداکثر ۴۰۹۶ بایت طول دارد.
+	An equation can have at most 2500 matrix cells (rows times the widest row).	معادله حداکثر ۲۵۰۰ خانهٔ ماتریس دارد (تعداد سطر ضرب‌در عرض بزرگ‌ترین سطر).
+	Analysis Tools	ابزارهای تحلیل
+	and:	و:
+functionArgument	angle	زاویه
+	Angle Clockwise	زاویهٔ ساعت‌گرد
+	Angle Counterclockwise	زاویهٔ پادساعت‌گرد
+functionDescription	Angle of a complex number in radians.	زاویهٔ عدد مختلط بر حسب رادیان.
+functionDescription	Angle of the point (x, y) from the x-axis in radians.	زاویهٔ نقطهٔ (x, y) نسبت به محور x بر حسب رادیان.
+	Animations	پویانمایی‌ها
+functionDescription	Annual yield of a discounted security.	بازده سالانهٔ اوراق بهادار تنزیل‌شده.
+functionDescription	Annual yield of a security paying interest at maturity.	بازده سالانهٔ اوراق بهادار با پرداخت بهره در سررسید.
+	Anova: Single Factor	تحلیل واریانس: تک‌عاملی
+	Any value	هر مقدار
+functionDescription	Applies a LAMBDA to each column.	یک LAMBDA را به هر ستون اعمال می‌کند.
+functionDescription	Applies a LAMBDA to each row.	یک LAMBDA را به هر سطر اعمال می‌کند.
+functionDescription	Applies a LAMBDA to each value.	یک LAMBDA را به هر مقدار اعمال می‌کند.
+	applies to	اعمال به
+functionDescription	Approximate lookup in a sorted vector or the first row/column of an array.	جست‌وجوی تقریبی در بردار مرتب‌شده یا نخستین سطر/ستون آرایه.
+functionDescription	Arccosine in radians.	آرک‌کسینوس بر حسب رادیان.
+functionDescription	Arccotangent in radians (0 to pi).	آرک‌کتانژانت بر حسب رادیان (۰ تا پی).
+functionDescription	Arcsine in radians.	آرک‌سینوس بر حسب رادیان.
+functionDescription	Arctangent in radians.	آرک‌تانژانت بر حسب رادیان.
+functionArgument	area_num	شمارهٔ_ناحیه
+functionArgument	argument	آرگومان
+functionDescription	Arithmetic mean of the numbers.	میانگین حسابی عددها.
+functionArgument	array	آرایه
+functionArgument	array_x	آرایهٔ_x
+functionArgument	array_y	آرایهٔ_y
+	Assign Action…	تخصیص کنش…
+	At each change in (column letter):	در هر تغییر در (حرف ستون):
+	Auto Fill Options	گزینه‌های پُرکردن خودکار
+	AutoFit Column Width	برازش خودکار عرض ستون
+	AutoFit Row Height	برازش خودکار ارتفاع سطر
+	Automatic Except for Data Tables	خودکار به‌جز جدول‌های داده
+	Automation in this workbook. GridCraft runs its own scripts; a file's VBA project is preserved but not executed.	خودکارسازی در این کارپوشه. GridCraft اسکریپت‌های خودش را اجرا می‌کند؛ پروژهٔ VBA فایل حفظ می‌شود اما اجرا نمی‌شود.
+	AutoSave	ذخیرهٔ خودکار
+	AutoSave: save after every change (workbooks saved to a file)	ذخیرهٔ خودکار: ذخیره پس از هر تغییر (کارپوشه‌های ذخیره‌شده در فایل)
+	AutoSum	جمع خودکار
+	AutoSum (⌘⇧T)	جمع خودکار (⌘⇧T)
+functionDescription	Average absolute deviation from the mean.	میانگین انحراف مطلق از میانگین.
+functionDescription	Average of the cells that meet a condition.	میانگین خانه‌های مطابق یک شرط.
+functionDescription	Average of the cells that meet every condition.	میانگین خانه‌های مطابق همهٔ شرط‌ها.
+functionArgument	average_range	بازهٔ_میانگین
+functionDescription	Averages the numbers in a field of the records that meet the criteria.	میانگین عددهای یک فیلد از رکوردهای مطابق معیارها را می‌گیرد.
+functionArgument	B	B
+	Back	بازگشت
+	Background Color:	رنگ پس‌زمینه:
+	Bad	بد
+	Bar	میله‌ای
+functionArgument	base	پایه
+functionDescription	Base-10 logarithm of a complex number.	لگاریتم مبنای ۱۰ عدد مختلط.
+functionDescription	Base-10 logarithm.	لگاریتم مبنای ۱۰.
+functionDescription	Base-2 logarithm of a complex number.	لگاریتم مبنای ۲ عدد مختلط.
+functionArgument	basis	مبنای_روز
+	Before sheet (position, 0 = first):	پیش از برگه (موقعیت، ۰ = نخست):
+	Below Average	پایین‌تر از میانگین
+functionDescription	Bessel function of the first kind, J_n(x).	تابع بسل نوع اول، J_n(x).
+functionDescription	Bessel function of the second kind, Y_n(x).	تابع بسل نوع دوم، Y_n(x).
+functionArgument	beta	بتا
+functionDescription	Beta distribution density or probability.	چگالی یا احتمال توزیع بتا.
+	between	بین
+	Between…	بین…
+	Bin Range (blank for automatic bins):	بازهٔ دسته‌ها (خالی برای دسته‌بندی خودکار):
+functionDescription	Binomial probability.	احتمال دوجمله‌ای.
+functionArgument	bins_array	آرایهٔ_دسته‌ها
+functionDescription	Bitwise AND of two non-negative integers.	AND بیتی دو عدد صحیح نامنفی.
+functionDescription	Bitwise exclusive OR of two non-negative integers.	OR انحصاری بیتی دو عدد صحیح نامنفی.
+functionDescription	Bitwise OR of two non-negative integers.	OR بیتی دو عدد صحیح نامنفی.
+	Blank workbook	کارپوشهٔ خالی
+	Blanks	خانه‌های خالی
+	Blue - White - Red	آبی، سفید، قرمز
+	Blue-White-Red Scale	طیف آبی، سفید، قرمز
+	Bold (⌘B)	پررنگ (⌘B)
+functionDescription	Bond-equivalent yield of a Treasury bill.	بازده معادل اوراق قرضه برای اسناد خزانه.
+functionArgument	bottom	پایین
+	Bottom 10 Items	۱۰ مورد پایین
+	Bottom 10%	۱۰٪ پایین
+	Bottom Align	تراز پایین
+	Bottom Border	حاشیهٔ پایین
+	Bottom Double Border	حاشیهٔ دوتایی پایین
+	Bottom Margin	حاشیهٔ پایین
+	Bottom margin (in):	حاشیهٔ پایین (اینچ):
+	Bottom\nAlign	تراز\nپایین
+	Box & Whisker	جعبه و سبیل
+	Breaks	شکست‌ها
+functionDescription	Breaks a row or column into columns of the given length.	سطر یا ستون را به ستون‌هایی با طول مشخص تقسیم می‌کند.
+functionDescription	Breaks a row or column into rows of the given length.	سطر یا ستون را به سطرهایی با طول مشخص تقسیم می‌کند.
+	Bubble	حبابی
+functionDescription	Builds a cell address as text from row and column numbers.	نشانی خانه را از شمارهٔ سطر و ستون به‌صورت متن می‌سازد.
+functionDescription	Builds a complex number as text from real and imaginary parts.	عدد مختلط را از بخش حقیقی و موهومی به‌صورت متن می‌سازد.
+functionDescription	Builds a date serial number from a year, month and day.	شمارهٔ سریال تاریخ را از سال، ماه و روز می‌سازد.
+functionDescription	Builds a summary table grouping values by row and column fields.	جدول خلاصه با گروه‌بندی مقدارها بر اساس فیلدهای سطر و ستون می‌سازد.
+functionDescription	Builds a time (a fraction of a day) from hours, minutes and seconds.	زمان (کسری از روز) را از ساعت، دقیقه و ثانیه می‌سازد.
+functionDescription	Builds an array from a LAMBDA.	آرایه‌ای از LAMBDA می‌سازد.
+functionDescription	Builds an array of evenly stepped numbers.	آرایه‌ای از عددها با گام یکسان می‌سازد.
+functionDescription	Builds an array of random numbers in a range.	آرایه‌ای از عددهای تصادفی در یک بازه می‌سازد.
+	Button	دکمه
+	By changing cell:	با تغییر خانهٔ:
+	By Changing Variable Cells:	با تغییر خانه‌های متغیر:
+	By Column	بر اساس ستون
+	By Row	بر اساس سطر
+functionArgument	by_array	بر_اساس_آرایه
+functionArgument	by_col	بر_اساس_ستون
+functionDescription	Byte version of FIND.	نسخهٔ بایتی FIND.
+functionDescription	Byte version of LEFT (same as LEFT for single-byte text).	نسخهٔ بایتی LEFT (برای متن تک‌بایتی همان LEFT است).
+functionDescription	Byte version of LEN (same as LEN for single-byte text).	نسخهٔ بایتی LEN (برای متن تک‌بایتی همان LEN است).
+functionDescription	Byte version of MID (same as MID for single-byte text).	نسخهٔ بایتی MID (برای متن تک‌بایتی همان MID است).
+functionDescription	Byte version of REPLACE.	نسخهٔ بایتی REPLACE.
+functionDescription	Byte version of RIGHT (same as RIGHT for single-byte text).	نسخهٔ بایتی RIGHT (برای متن تک‌بایتی همان RIGHT است).
+functionDescription	Byte version of SEARCH.	نسخهٔ بایتی SEARCH.
+functionArgument	calc_method	روش_محاسبه
+	Calculate Now	اکنون محاسبه کن
+	Calculate Now (F9)	اکنون محاسبه کن (F9)
+	Calculate Sheet	محاسبهٔ برگه
+	Calculate Sheet (⇧F9)	محاسبهٔ برگه (⇧F9)
+	Calculated Field…	فیلد محاسباتی…
+	Calculation	محاسبه
+functionArgument	calculation	محاسبه
+	Calculation Options	گزینه‌های محاسبه
+	Calculation settings are saved with the workbook.	تنظیمات محاسبه با کارپوشه ذخیره می‌شوند.
+	Calculation\nOptions	گزینه‌های\nمحاسبه
+	Can't use function '{function}' in math mode	تابع '{function}' در حالت ریاضی قابل استفاده نیست
+	Can't use function '{function}' in text mode	تابع '{function}' در حالت متن قابل استفاده نیست
+	Cannot use both \\tag and \\nonumber in the same row	استفادهٔ هم‌زمان از \\tag و \\nonumber در یک سطر ممکن نیست
+functionDescription	Capitalises the first letter of each word and lower-cases the rest.	حرف نخست هر واژه را بزرگ و بقیه را کوچک می‌کند.
+functionArgument	caption	عنوان
+functionArgument	case_sensitivity	حساسیت_به_حروف
+	Cell Color	رنگ خانه
+	Cell Editor	ویرایشگر خانه
+	Cell Styles	سبک‌های خانه
+	Cell Values	مقدارهای خانه
+	Cell\nStyles	سبک‌های\nخانه
+	Center Across Selection	وسط‌چین در سراسر انتخاب
+	Change Chart Type	تغییر نوع نمودار
+	Change File Type	تغییر نوع فایل
+	Change\nChart Type	تغییر\nنوع نمودار
+	Chart	نمودار
+	Chart data range:	بازهٔ دادهٔ نمودار:
+	Chart Design	طراحی نمودار
+	Chart Title	عنوان نمودار
+	Chart\nTitle	عنوان\nنمودار
+	Charts	نمودارها
+	Check Accessibility	بررسی دسترس‌پذیری
+	Check Cell	بررسی خانه
+	Check\nAccessibility	بررسی\nدسترس‌پذیری
+	Checkbox	کادر انتخاب
+functionDescription	Chi-squared density or left-tailed probability.	چگالی یا احتمال دُم چپ کای‌دو.
+functionDescription	Chi-squared test of independence.	آزمون استقلال کای‌دو.
+	Choose a PNG or JPEG no larger than 16 MB.	فایل PNG یا JPEG با اندازهٔ حداکثر ۱۶ مگابایت انتخاب کنید.
+	Choose fields to add to report:	فیلدهای مورد نظر برای گزارش را انتخاب کنید:
+	Circle Invalid Data	دایره دور داده‌های نامعتبر
+	Circular References	ارجاع‌های چرخه‌ای
+	Circular References: {cell}	ارجاع‌های چرخه‌ای: {cell}
+	Clear Comments and Notes	پاک‌کردن نظرها و یادداشت‌ها
+	Clear Contents	پاک‌کردن محتویات
+	Clear Filter	پاک‌کردن پالایه
+	Clear Formats	پاک‌کردن قالب‌ها
+	Clear Hyperlinks	پاک‌کردن پیوندها
+	Clear Print Area	پاک‌کردن ناحیهٔ چاپ
+	Clear Rules	پاک‌کردن قواعد
+	Clear Rules from Entire Sheet	پاک‌کردن قواعد کل برگه
+	Clear Rules from Selected Cells	پاک‌کردن قواعد خانه‌های انتخاب‌شده
+	Clear Validation	پاک‌کردن اعتبارسنجی
+	Click to add data	برای افزودن داده کلیک کنید
+	Close the Sort dialog before switching or changing worksheets.	پیش از تعویض یا تغییر برگه‌ها، پنجرهٔ مرتب‌سازی را ببندید.
+	Clustered Bar	میله‌ای خوشه‌ای
+	Clustered Column	ستونی خوشه‌ای
+functionArgument	coefficients	ضریب‌ها
+functionArgument	col_delimiter	جداکنندهٔ_ستون
+functionArgument	col_fields	فیلدهای_ستون
+functionArgument	col_index_num	شمارهٔ_اندیس_ستون
+functionArgument	col_num	شمارهٔ_ستون
+functionArgument	col_sort_order	ترتیب_مرتب‌سازی_ستون
+functionArgument	col_total_depth	عمق_جمع_ستون
+	Collapse dialog	جمع‌کردن پنجره
+	Color Scale	طیف رنگ
+	Color Scales	طیف‌های رنگ
+functionArgument	cols	ستون‌ها
+	Column	ستونی
+Sort	Column	ستون
+	Column chart	نمودار ستونی
+functionDescription	Column number of a reference.	شمارهٔ ستون یک ارجاع.
+	Column or Bar	ستونی یا میله‌ای
+	Column Width	عرض ستون
+	Column width (characters):	عرض ستون (نویسه):
+	Column widths	پهنای ستون‌ها
+	Column Width…	عرض ستون…
+	Column {letters}	ستون {letters}
+functionArgument	column_num	شمارهٔ_ستون
+functionArgument	columns	ستون‌ها
+	Columns (blank = all, e.g. A,C):	ستون‌ها (خالی = همه، مانند A,C):
+	Combo	فهرست باز‌شو
+	Comma	ویرگول
+Text to Columns	Comma	ویرگول
+	Comma [0]	ویرگول [۰]
+	Comma Style	سبک جداکنندهٔ هزارگان
+	Command\nPalette	پالت\nفرمان
+	Comment:	نظر:
+	Comments and notes (C)	نظرها و یادداشت‌ها (C)
+	Comments pane	پنل نظرها
+	Compact	فشرده
+functionDescription	Compares an expression with a list of values and returns the result paired with the first match.	عبارتی را با فهرست مقدارها مقایسه و نتیجهٔ جفت‌شده با نخستین تطبیق را برمی‌گرداند.
+functionDescription	Complementary error function, 1 - ERF(x).	تابع خطای مکمل، 1 - ERF(x).
+functionDescription	Complex conjugate of a complex number.	مزدوج مختلط عدد مختلط.
+	Conditional formats	قالب‌بندی‌های شرطی
+	Conditional Formatting	قالب‌بندی شرطی
+	Conditional Formatting Rules Manager	مدیر قواعد قالب‌بندی شرطی
+	Conditional\nFormatting	قالب‌بندی\nشرطی
+	Confidence interval	فاصلهٔ اطمینان
+functionDescription	Confidence interval half-width using Student's t distribution.	نیم‌عرض فاصلهٔ اطمینان با توزیع t استیودنت.
+functionDescription	Confidence interval half-width using the normal distribution.	نیم‌عرض فاصلهٔ اطمینان با توزیع نرمال.
+	Confidence Level (%):	سطح اطمینان (٪):
+	Confidence level (%):	سطح اطمینان (٪):
+	Confidence Level for Mean (%), blank for none:	سطح اطمینان میانگین (٪)، خالی برای هیچ:
+functionArgument	confidence_level	سطح_اطمینان
+functionArgument	connection	اتصال
+functionArgument	const	ثابت
+	Constant is Zero	ثابت صفر است
+	Constants	ثابت‌ها
+	Convert Text to Columns	تبدیل متن به ستون‌ها
+	Convert the last ink stroke to a shape	تبدیل آخرین خط جوهری به شکل
+	Convert to Comments	تبدیل به نظرها
+	Convert to Number	تبدیل به عدد
+	Convert to Range	تبدیل به بازه
+	Convert\nto Range	تبدیل\nبه بازه
+functionDescription	Converts a binary number to decimal.	عدد دودویی را به دهدهی تبدیل می‌کند.
+functionDescription	Converts a binary number to hexadecimal.	عدد دودویی را به شانزده‌شانزدهی تبدیل می‌کند.
+functionDescription	Converts a binary number to octal.	عدد دودویی را به هشت‌هشتی تبدیل می‌کند.
+functionDescription	Converts a date written as text into a date serial number.	تاریخ نوشته‌شده به‌صورت متن را به شمارهٔ سریال تاریخ تبدیل می‌کند.
+functionDescription	Converts a decimal number to binary.	عدد دهدهی را به دودویی تبدیل می‌کند.
+functionDescription	Converts a decimal number to hexadecimal.	عدد دهدهی را به شانزده‌شانزدهی تبدیل می‌کند.
+functionDescription	Converts a decimal number to octal.	عدد دهدهی را به هشت‌هشتی تبدیل می‌کند.
+functionDescription	Converts a decimal price to fractional notation.	قیمت دهدهی را به نمایش کسری تبدیل می‌کند.
+functionDescription	Converts a fractional price notation to a decimal number.	نمایش کسری قیمت را به عدد دهدهی تبدیل می‌کند.
+functionDescription	Converts a hexadecimal number to binary.	عدد شانزده‌شانزدهی را به دودویی تبدیل می‌کند.
+functionDescription	Converts a hexadecimal number to decimal.	عدد شانزده‌شانزدهی را به دهدهی تبدیل می‌کند.
+functionDescription	Converts a hexadecimal number to octal.	عدد شانزده‌شانزدهی را به هشت‌هشتی تبدیل می‌کند.
+functionDescription	Converts a measurement from one unit to another.	اندازه‌گیری را از یک واحد به واحد دیگر تبدیل می‌کند.
+functionDescription	Converts a number to Roman numerals in one of five styles.	عدد را با یکی از پنج سبک به عدد رومی تبدیل می‌کند.
+functionDescription	Converts a time written as text into a fraction of a day.	زمان نوشته‌شده به‌صورت متن را به کسری از روز تبدیل می‌کند.
+functionDescription	Converts a value to a number: numbers stay, TRUE is 1, everything else is 0.	مقدار را به عدد تبدیل می‌کند: عددها حفظ می‌شوند، TRUE برابر ۱ و هر چیز دیگر ۰ است.
+functionDescription	Converts an array to text, either as a comma list or as a strict array constant.	آرایه را به متن، به‌صورت فهرست ویرگولی یا ثابت آرایهٔ سخت‌گیرانه تبدیل می‌کند.
+functionDescription	Converts an octal number to binary.	عدد هشت‌هشتی را به دودویی تبدیل می‌کند.
+functionDescription	Converts an octal number to decimal.	عدد هشت‌هشتی را به دهدهی تبدیل می‌کند.
+functionDescription	Converts an octal number to hexadecimal.	عدد هشت‌هشتی را به شانزده‌شانزدهی تبدیل می‌کند.
+functionDescription	Converts any value to text, optionally in strict (quoted) form.	هر مقدار را به متن، در صورت تمایل به شکل سخت‌گیرانه (نقل‌قول‌دار)، تبدیل می‌کند.
+functionDescription	Converts between the euro and the former euro member currencies at the fixed rates.	یورو و ارزهای پیشین اعضای یورو را با نرخ ثابت به یکدیگر تبدیل می‌کند.
+functionDescription	Converts degrees to radians.	درجه را به رادیان تبدیل می‌کند.
+functionDescription	Converts full-width characters to half-width (no change for single-byte text).	نویسه‌های تمام‌عرض را به نیم‌عرض تبدیل می‌کند (متن تک‌بایتی تغییر نمی‌کند).
+functionDescription	Converts half-width characters to full-width (no change in this locale).	نویسه‌های نیم‌عرض را به تمام‌عرض تبدیل می‌کند (در این منطقه تغییری ندارد).
+functionDescription	Converts radians to degrees.	رادیان را به درجه تبدیل می‌کند.
+functionDescription	Converts Roman numerals to a number.	اعداد رومی را به عدد تبدیل می‌کند.
+functionDescription	Converts text that looks like a number, date or time into a number.	متن شبیه عدد، تاریخ یا زمان را به عدد تبدیل می‌کند.
+functionDescription	Converts text to a number using the given decimal and group separators.	متن را با جداکننده‌های اعشار و گروه مشخص به عدد تبدیل می‌کند.
+functionDescription	Converts text to lower case.	متن را به حروف کوچک تبدیل می‌کند.
+functionDescription	Converts text to upper case.	متن را به حروف بزرگ تبدیل می‌کند.
+	Copy (⌘C)	رونوشت (⌘C)
+	Copy Cells	رونوشت خانه‌ها
+	Copy Level	رونوشت سطح
+	Correlation	همبستگی
+functionDescription	Correlation coefficient of two data sets.	ضریب همبستگی دو مجموعهٔ داده.
+functionDescription	Cosecant of a complex number.	کسکانت عدد مختلط.
+functionDescription	Cosecant of an angle in radians.	کسکانت زاویه بر حسب رادیان.
+functionDescription	Cosine of a complex number.	کسینوس عدد مختلط.
+functionDescription	Cosine of an angle in radians.	کسینوس زاویه بر حسب رادیان.
+functionArgument	cost	هزینه
+functionDescription	Cotangent of a complex number.	کتانژانت عدد مختلط.
+functionDescription	Cotangent of an angle in radians.	کتانژانت زاویه بر حسب رادیان.
+	Count	تعداد
+	CountA	شمارش غیرخالی
+functionDescription	Counts days between two dates on a 360-day year (US or European method).	تعداد روز میان دو تاریخ بر پایهٔ سال ۳۶۰روزه (روش آمریکایی یا اروپایی).
+functionDescription	Counts empty cells and empty text in a range.	خانه‌های خالی و متن خالی در بازه را می‌شمارد.
+functionDescription	Counts how many values fall into each bin, as a vertical array.	تعداد مقدارهای هر دسته را به‌صورت آرایهٔ عمودی می‌شمارد.
+functionDescription	Counts non-blank cells in a field of the matching records (or the matching records).	خانه‌های غیرخالی فیلد رکوردهای مطابق (یا رکوردهای مطابق) را می‌شمارد.
+functionDescription	Counts numeric cells in a field of the matching records (or the matching records).	خانه‌های عددی فیلد رکوردهای مطابق (یا رکوردهای مطابق) را می‌شمارد.
+functionDescription	Counts the cells that meet a condition.	خانه‌های مطابق یک شرط را می‌شمارد.
+functionDescription	Counts the cells that meet every condition.	خانه‌های مطابق همهٔ شرط‌ها را می‌شمارد.
+functionDescription	Counts the characters in a text.	نویسه‌های متن را می‌شمارد.
+functionDescription	Counts the columns in an array or range.	ستون‌های آرایه یا بازه را می‌شمارد.
+functionDescription	Counts the items in a cube set (no cube connections; #N/A).	موارد مجموعهٔ مکعب را می‌شمارد (بدون اتصال مکعب؛ #N/A).
+functionDescription	Counts the non-empty values.	مقدارهای غیرخالی را می‌شمارد.
+functionDescription	Counts the numbers.	عددها را می‌شمارد.
+functionDescription	Counts the rows in an array or range.	سطرهای آرایه یا بازه را می‌شمارد.
+functionDescription	Counts whole years, months or days between two dates. unit: Y, M, D, MD, YM or YD.	سال، ماه یا روز کامل میان دو تاریخ را می‌شمارد. واحد: Y، M، D، MD، YM یا YD.
+functionDescription	Counts working days (Monday to Friday) between two dates, excluding holidays.	روزهای کاری (دوشنبه تا جمعه) میان دو تاریخ به‌جز تعطیلات را می‌شمارد.
+functionDescription	Counts working days between two dates with a custom weekend, excluding holidays.	روزهای کاری میان دو تاریخ با آخرهفتهٔ سفارشی و به‌جز تعطیلات را می‌شمارد.
+functionArgument	coupon	بهرهٔ_دوره‌ای
+	Covariance	کوواریانس
+	Create a copy	ساخت یک نسخه
+	Create Forecast Worksheet	ساخت برگهٔ پیش‌بینی
+	Create from Selection	ساختن از انتخاب
+	Create PDF	ساخت PDF
+	Create Sparklines	ساخت ریزنمودارها
+functionDescription	Creates a link; the cell shows the friendly name, or the link itself.	پیوند می‌سازد؛ خانه نام نمایشی یا خود پیوند را نشان می‌دهد.
+functionDescription	Creates a reusable custom function.	تابع سفارشی بازاستفاده‌پذیر می‌سازد.
+functionArgument	criteria	معیار
+functionArgument	criteria_range	بازهٔ_معیار
+	CSV (Comma delimited)	CSV (جداشده با ویرگول)
+	CSV UTF-8 (Comma delimited) (*.csv)	CSV UTF-8 (جداشده با ویرگول) (*.csv)
+	Cube	مکعب
+functionArgument	cumulative	انباشته
+	Cumulative %	درصد انباشته
+functionDescription	Cumulative beta probability.	احتمال انباشتهٔ بتا.
+functionDescription	Cumulative lognormal probability.	احتمال انباشتهٔ لگ‌نرمال.
+	Cumulative Percentage	درصد انباشته
+	Currency	پول
+	Currency [0]	پول [۰]
+	Current Date	تاریخ جاری
+	Current region	ناحیهٔ جاری
+	Current\nDate	تاریخ\nجاری
+	Current\nTime	زمان\nجاری
+	Custom (%):	سفارشی (٪):
+	Custom Margins…	حاشیه‌های سفارشی…
+	Custom Sort	مرتب‌سازی سفارشی
+	Custom Sort…	مرتب‌سازی سفارشی…
+	Cut (⌘X)	برش (⌘X)
+functionDescription	Cuts off the fractional part of a number at the given digits.	بخش کسری عدد را در رقم‌های مشخص قطع می‌کند.
+	Damping factor:	ضریب میرایی:
+	Dark Mode	حالت تیره
+	dashed	خط‌چین
+	Data Analysis	تحلیل داده
+	Data and Model	داده و مدل
+	Data Bars	نوارهای داده
+	Data Labels: None	برچسب‌های داده: هیچ
+	Data Labels: Show	برچسب‌های داده: نمایش
+	Data Range:	بازهٔ داده:
+	Data Table…	جدول داده…
+	Data Validation	اعتبارسنجی داده
+	Data validation	اعتبارسنجی داده
+	Data Validation…	اعتبارسنجی داده…
+	Data\nAnalysis	تحلیل\nداده
+	Data\nValidation	اعتبارسنجی\nداده
+functionArgument	data_all	همهٔ_داده‌ها
+functionArgument	data_array	آرایهٔ_داده
+functionArgument	data_completion	تکمیل_داده
+functionArgument	data_field	فیلد_داده
+functionArgument	data_subset	زیرمجموعهٔ_داده
+	Database	پایگاه داده
+functionArgument	database	پایگاه_داده
+functionArgument	date	تاریخ
+	Date & Time	تاریخ و ساعت
+	Date unit	واحد تاریخ
+functionArgument	date_purchased	تاریخ_خرید
+functionArgument	date_text	متن_تاریخ
+functionArgument	dates	تاریخ‌ها
+	Day	روز
+functionArgument	day	روز
+functionArgument	days	روزها
+functionDescription	Days from settlement to the next coupon date.	روزها از تسویه تا تاریخ بهرهٔ دوره‌ای بعدی.
+functionDescription	Days from the start of the coupon period to settlement.	روزها از آغاز دورهٔ بهره تا تسویه.
+functionDescription	Days in the coupon period that contains settlement.	روزهای دورهٔ بهره که تاریخ تسویه در آن است.
+	Decimal	اعشاری
+functionArgument	decimal_dollar	مبلغ_دهدهی
+functionArgument	decimal_separator	جداکنندهٔ_اعشار
+functionArgument	decimals	ارقام_اعشار
+functionDescription	Declining-balance depreciation over any span of periods, switching to straight line.	استهلاک ماندهٔ نزولی طی هر بازه از دوره‌ها، با تغییر به روش خط مستقیم.
+	Decorative Text	متن تزئینی
+	Decrease Decimal	کاهش رقم اعشار
+	Decrease Indent	کاهش تورفتگی
+	Default Width…	عرض پیش‌فرض…
+functionArgument	default_or_value	پیش‌فرض_یا_مقدار
+	Define Name	تعریف نام
+	Define Name…	تعریف نام…
+functionDescription	Defines a set of cube members (no cube connections; #N/A).	مجموعه‌ای از اعضای مکعب تعریف می‌کند (بدون اتصال مکعب؛ #N/A).
+functionArgument	deg_freedom	درجهٔ_آزادی
+	Delete Cells…	حذف خانه‌ها…
+	Delete chart	حذف نمودار
+	Delete Comment	حذف نظر
+	Delete Level	حذف سطح
+	Delete rows	حذف سطرها
+	Delete Sheet	حذف برگه
+	Delete Sheet Columns	حذف ستون‌های برگه
+	Delete Sheet Rows	حذف سطرهای برگه
+	Delete\nChart	حذف\nنمودار
+functionArgument	delimiter	جداکننده
+functionArgument	denominator	مخرج
+	Description (optional):	توضیح (اختیاری):
+	Descriptive Statistics	آمار توصیفی
+functionDescription	Determinant of a square matrix.	دترمینان ماتریس مربعی.
+	Diagonal ↗	مورب ↗
+	Diagonal ↘	مورب ↘
+	Diagram	نمودارواره
+functionDescription	Difference of two complex numbers.	تفاضل دو عدد مختلط.
+	Different First Page	صفحهٔ اول متفاوت
+	Different Odd & Even Pages	صفحه‌های فرد و زوج متفاوت
+functionArgument	dimension	بُعد
+functionArgument	discount	تخفیف
+functionDescription	Discount rate of a security.	نرخ تنزیل اوراق بهادار.
+	Display options for this workbook	گزینه‌های نمایش این کارپوشه
+	Display theme	پوسته نمایش
+	Display:	نمایش:
+	Distinct Count	شمارش یکتا
+	Distributed	توزیع‌شده
+functionArgument	divisor	مقسوم‌علیه
+	Do you want to save the changes you made to {title}?	تغییرهای {title} ذخیره شوند؟
+	dotted	نقطه‌چین
+	Double	دوخط
+	double	دوتایی
+	Double Accounting	حسابداری دوتایی
+functionDescription	Double factorial of a number.	فاکتوریل دوگانهٔ عدد.
+	Double subscript	زیرنویس دوتایی
+	Double superscript	بالانویس دوتایی
+	Double Underline	زیرخط دوگانه
+functionDescription	Double-declining-balance (or other factor) depreciation for a period.	استهلاک ماندهٔ نزولی دوبرابر (یا ضریب دیگر) برای یک دوره.
+	Doughnut	دونات
+	Doughnut hole size	اندازهٔ سوراخ حلقه
+	Down, then over	پایین، سپس کنار
+	Drag to fill cells. Drag from inside a cell to select a range.	برای پُرکردن خانه‌ها بکشید. برای انتخاب بازه از درون خانه بکشید.
+	Drag to freeze columns	برای ثابت‌کردن ستون‌ها بکشید
+	Drag to freeze rows	برای ثابت‌کردن سطرها بکشید
+	Draw a button that runs a macro or a command	ترسیم دکمه‌ای که ماکرو یا فرمان اجرا می‌کند
+	Draw a slider that sets a whole number in a linked cell	ترسیم لغزنده‌ای که عدد صحیح خانهٔ پیوندی را تعیین می‌کند
+	Draw a spin button that steps a whole number in a linked cell	ترسیم دکمهٔ چرخشی که عدد صحیح خانهٔ پیوندی را گام‌به‌گام تغییر می‌دهد
+	Draw with ink	ترسیم با جوهر
+	Duplicate Values	مقدارهای تکراری
+	Duplicate Values…	مقدارهای تکراری…
+functionDescription	e raised to the given power.	عدد e به توان مشخص.
+	e.g. lookup, average, date	مثلاً جست‌وجو، میانگین، تاریخ
+	Edit chart title	ویرایش عنوان نمودار
+	Edit Formatting Rule	ویرایش قاعدهٔ قالب‌بندی
+	Edit Hyperlink	ویرایش پیوند
+	Edit Hyperlink…	ویرایش پیوند…
+	Edit Name	ویرایش نام
+	Edit Text	ویرایش متن
+	Edit the Rule Description	ویرایش توضیح قاعده
+Options	Editing	ویرایش
+functionArgument	effect_rate	نرخ_مؤثر
+functionDescription	Effective annual rate from a nominal rate and compounding periods.	نرخ مؤثر سالانه از نرخ اسمی و دوره‌های ترکیب.
+	Enable AutoComplete for cell values	فعال‌کردن تکمیل خودکار مقدار خانه‌ها
+	Enable iterative calculation	فعال‌کردن محاسبهٔ تکراری
+	End date:	تاریخ پایان:
+functionArgument	end_date	تاریخ_پایان
+functionArgument	end_period	دورهٔ_پایان
+	Engineering	مهندسی
+	Entire column	کل ستون
+	Entire row	کل سطر
+	equal to	برابر با
+	Equal To…	برابر با…
+	Equation	معادله
+	Equations can nest at most 32 levels deep.	تودرتویی معادله حداکثر ۳۲ سطح است.
+functionDescription	Equivalent interest rate for the growth of an investment.	نرخ بهرهٔ معادل برای رشد سرمایه‌گذاری.
+	Erase ink strokes	پاک‌کردن خطوط جوهری
+	Error at character {position}: {message}	خطا در نویسهٔ {position}: {message}
+	Error Checking	بررسی خطا
+	Error checking options	گزینه‌های بررسی خطا
+functionDescription	Error function integrated from 0 to a limit, or between two limits.	انتگرال تابع خطا از ۰ تا یک کران یا میان دو کران.
+functionDescription	Error function integrated from 0 to x.	انتگرال تابع خطا از ۰ تا x.
+	Error message:	پیام خطا:
+	Error style	سبک خطا
+functionArgument	error_val	مقدار_خطا
+	Errors	خطاها
+	Evaluate Formula	ارزیابی فرمول
+	Every command run in this session (replayable)	همهٔ فرمان‌های اجراشده در این نشست (بازپخش‌پذیر)
+functionArgument	exactly_once	دقیقاً_یک‌بار
+	Excel Workbook (*.xlsx)	کارپوشهٔ Excel (*.xlsx)
+functionDescription	Excess kurtosis of a sample.	کشیدگی اضافی نمونه.
+	Expand dialog	گسترش پنجره
+	Expand formula bar	گسترش نوار فرمول
+	Expected & or \\\\ or \\cr or \\end, got '{got}'	انتظار & یا \\\\ یا \\cr یا \\end می‌رفت، اما '{got}' دریافت شد
+	Expected '{expected}', got '{got}'	انتظار '{expected}' می‌رفت، اما '{got}' دریافت شد
+	Expected \\end after environment body	پس از بدنهٔ محیط انتظار \\end می‌رفت
+	Expected \\right after \\left	پس از \\left انتظار \\right می‌رفت
+	Expected ]	انتظار ] می‌رفت
+	Expected argument for {command}	برای {command} انتظار آرگومان می‌رفت
+	Expected argument to \\begin{{name}}	انتظار آرگومان برای \\begin{{name}} می‌رفت
+	Expected color token	انتظار نشانهٔ رنگ می‌رفت
+	Expected column alignment character	انتظار نویسهٔ ترازبندی ستون می‌رفت
+	Expected delimiter as argument to '{function}'	انتظار جداکننده به‌عنوان آرگومان '{function}' می‌رفت
+	Expected group after '{symbol}'	پس از '{symbol}' انتظار گروه می‌رفت
+	Expected group as argument to '{function}'	انتظار گروه به‌عنوان آرگومان '{function}' می‌رفت
+	Expected l or c or r	انتظار l یا c یا r می‌رفت
+	Expected raw style for \\htmlStyle	انتظار سبک خام برای \\htmlStyle می‌رفت
+	Expected size for \\raisebox	انتظار اندازه برای \\raisebox می‌رفت
+	Expected size for \\rule height	انتظار اندازه برای ارتفاع \\rule می‌رفت
+	Expected size for \\rule width	انتظار اندازه برای عرض \\rule می‌رفت
+	Expected URL	انتظار نشانی وب می‌رفت
+functionArgument	expected_range	بازهٔ_انتظار
+	Explanatory Text	متن توضیحی
+functionDescription	Exponential curve coefficients and optional regression statistics.	ضریب‌های منحنی نمایی و آمار اختیاری رگرسیون.
+functionDescription	Exponential distribution density or probability.	چگالی یا احتمال توزیع نمایی.
+functionDescription	Exponential of a complex number.	تابع نمایی عدد مختلط.
+	Exponential Smoothing	هموارسازی نمایی
+	Export as CSV…	صدور به‌صورت CSV…
+	Export as PDF…	صدور به‌صورت PDF…
+	Export as Web Page (.html)…	صدور به‌صورت صفحهٔ وب (.html)…
+functionArgument	expression	عبارت
+	Extend Selection	گسترش انتخاب
+	Extra }	} اضافی
+functionDescription	Extracts data from XML with an XPath (not available; returns #VALUE!).	داده را از XML با XPath استخراج می‌کند (موجود نیست؛ #VALUE! برمی‌گرداند).
+functionDescription	Extracts the first match, all matches or the capture groups of a regular expression.	نخستین تطبیق، همهٔ تطبیق‌ها یا گروه‌های گیراندازی عبارت منظم را استخراج می‌کند.
+functionDescription	F distribution density or left-tailed probability.	چگالی یا احتمال دُم چپ توزیع F.
+	F-Test Two-Sample for Variances	آزمون F دو نمونه برای واریانس‌ها
+functionArgument	factor	ضریب
+functionDescription	Factorial of a number.	فاکتوریل عدد.
+	FALSE finds an exact match. TRUE or left out finds the closest smaller value, which needs the first column sorted ascending.	FALSE تطبیق دقیق می‌یابد. TRUE یا خالی نزدیک‌ترین مقدار کوچک‌تر را می‌یابد و نیازمند مرتب‌بودن صعودی ستون اول است.
+	FALSE finds an exact match. TRUE or left out finds the closest smaller value, which needs the first row sorted ascending.	FALSE تطبیق دقیق می‌یابد. TRUE یا خالی نزدیک‌ترین مقدار کوچک‌تر را می‌یابد و نیازمند مرتب‌بودن صعودی سطر اول است.
+functionDescription	Fetches data from a web service (not available; returns #VALUE!).	داده را از سرویس وب می‌گیرد (موجود نیست؛ #VALUE! برمی‌گرداند).
+functionArgument	field	فیلد
+functionArgument	field_headers	سرآیندهای_فیلد
+functionArgument	field_relationship	رابطهٔ_فیلد
+	File Path	مسیر فایل
+	File\nName	نام\nفایل
+	File\nPath	مسیر\nفایل
+Format Cells	Fill	پُرکردن
+	Fill Color	رنگ پُرکننده
+	Fill Days	پُرکردن روزها
+	Fill Formatting Only	فقط پُرکردن قالب‌بندی
+	Fill missing points using	پُرکردن نقطه‌های ناموجود با
+	Fill Months	پُرکردن ماه‌ها
+	Fill Series	پُرکردن دنباله
+	Fill Weekdays	پُرکردن روزهای کاری
+	Fill Without Formatting	پُرکردن بدون قالب‌بندی
+	Fill Years	پُرکردن سال‌ها
+	Filter (⌘⇧F)	پالایه (⌘⇧F)
+	Filter by Selected Cell's Value	پالایش با مقدار خانهٔ انتخاب‌شده
+functionArgument	filter_array	آرایهٔ_پالایه
+	Filters	پالایه‌ها
+functionArgument	finance_rate	نرخ_تأمین_مالی
+	Financial	مالی
+	Find & Select	یافتن و انتخاب
+	Find &\nSelect	یافتن و\nانتخاب
+	Find All	یافتن همه
+	Find what:	یافتن چه:
+functionArgument	find_text	متن_جست‌وجو
+	Finding printers…	یافتن چاپگرها…
+functionDescription	Finds a value in the first column of a table and returns the value in the same row of another column.	مقدار را در ستون نخست جدول می‌یابد و مقدار هم‌سطر از ستون دیگر برمی‌گرداند.
+functionDescription	Finds a value in the first row of a table and returns the value in the same column of another row.	مقدار را در سطر نخست جدول می‌یابد و مقدار هم‌ستون از سطر دیگر برمی‌گرداند.
+functionDescription	Finds the position of one text in another (case-sensitive).	موقعیت یک متن در متن دیگر را می‌یابد (حساس به بزرگی حروف).
+functionDescription	Finds the position of one text in another, ignoring case and allowing wildcards.	موقعیت متن در متن دیگر را بدون حساسیت به بزرگی حروف و با پذیرش نویسه‌های عام می‌یابد.
+	First slice angle	زاویهٔ برش نخست
+functionArgument	first_coupon	نخستین_بهرهٔ_دوره‌ای
+functionArgument	first_interest	نخستین_بهره
+functionArgument	first_period	دورهٔ_نخست
+functionDescription	Fisher transformation.	تبدیل فیشر.
+	Fit selection	برازش انتخاب
+	Fit Sheet on One Page	جا دادن برگه در یک صفحه
+	Fits inside the selected cell and moves with its content.	در خانهٔ انتخاب‌شده جا می‌گیرد و با محتوایش حرکت می‌کند.
+functionDescription	Fixed-declining-balance depreciation for a period.	استهلاک ماندهٔ نزولی ثابت برای یک دوره.
+	Flash Fill	پُرکردن هوشمند
+	Flash Fill (⌘E)	پُرکردن هوشمند (⌘E)
+	Flash\nFill	پُرکردن\nهوشمند
+functionDescription	Flattens an array into a single column, optionally skipping blanks or errors.	آرایه را به یک ستون تخت می‌کند، با امکان ردکردن خالی‌ها یا خطاها.
+functionDescription	Flattens an array into a single row, optionally skipping blanks or errors.	آرایه را به یک سطر تخت می‌کند، با امکان ردکردن خالی‌ها یا خطاها.
+	Font Color	رنگ قلم
+	Footer	پاصفحه
+	Footer (in):	پاصفحه (اینچ):
+	Footer Margin	حاشیهٔ پاصفحه
+	Footer:	پاصفحه:
+	For a reference made of several areas, which area to use; the first is 1.	برای ارجاع چندناحیه‌ای، ناحیهٔ مورد استفاده؛ نخستین ناحیه ۱ است.
+	Forecast end (date or number; blank: a third of the history):	پایان پیش‌بینی (تاریخ یا عدد؛ خالی: یک‌سوم سابقه):
+	Forecast Sheet	برگهٔ پیش‌بینی
+	Forecast start (a date or number in the history; blank: after the last point):	آغاز پیش‌بینی (تاریخ یا عددی در سابقه؛ خالی: پس از آخرین نقطه):
+	Forecast\nSheet	برگهٔ\nپیش‌بینی
+functionDescription	Forecasts a value by additive (AAA) exponential smoothing.	مقدار را با هموارسازی نمایی جمعی (AAA) پیش‌بینی می‌کند.
+functionArgument	form	شکل
+functionArgument	format	قالب
+	Format all cells based on their values	قالب‌بندی همهٔ خانه‌ها بر اساس مقدارشان
+	Format as Table	قالب‌بندی به‌صورت جدول
+	Format Cell Alignment…	قالب‌بندی ترازبندی خانه…
+	Format Cells	قالب‌بندی خانه‌ها
+	Format cells	قالب‌بندی خانه‌ها
+	Format cells that are (value):	قالب‌بندی خانه‌هایی که (مقدار):
+	Format cells that contain a date occurring:	قالب‌بندی خانه‌های دارای تاریخ در:
+	Format cells that contain the text:	قالب‌بندی خانه‌های دارای متن:
+	Format Cells…	قالب‌بندی خانه‌ها…
+	Format Chart Area…	قالب‌بندی ناحیهٔ نمودار…
+	Format Chart pane	پنل قالب‌بندی نمودار
+	Format columns	قالب‌بندی ستون‌ها
+	Format Control: {name}	قالب‌بندی کنترل: {name}
+	Format Control…	قالب‌بندی کنترل…
+	Format only cells that contain	قالب‌بندی فقط خانه‌های شامل
+	Format only top or bottom ranked values	قالب‌بندی فقط مقدارهای با رتبهٔ بالا یا پایین
+	Format only unique or duplicate values	قالب‌بندی فقط مقدارهای یکتا یا تکراری
+	Format only values that are above or below average	قالب‌بندی فقط مقدارهای بالاتر یا پایین‌تر از میانگین
+	Format Painter (double-click to keep it on)	قلم‌موی قالب‌بندی (برای ماندگارشدن دوبار کلیک کنید)
+	Format rows	قالب‌بندی سطرها
+	Format Style:	سبک قالب‌بندی:
+	Format values where this formula is true:	قالب‌بندی مقدارها وقتی این فرمول درست است:
+	Format\nas Table	قالب‌بندی\nبه‌صورت جدول
+	Format\nPane	پنل\nقالب‌بندی
+functionArgument	format_text	متن_قالب
+	Formats (T)	قالب‌ها (T)
+functionDescription	Formats a number as currency text, like DOLLAR.	عدد را مانند DOLLAR به متن پولی قالب‌بندی می‌کند.
+functionDescription	Formats a number as currency text.	عدد را به متن پولی قالب‌بندی می‌کند.
+functionDescription	Formats a number as text.	عدد را به متن قالب‌بندی می‌کند.
+	Formatting	قالب‌بندی
+	Formula	فرمول
+	Formula Bar	نوار فرمول
+	Formula Builder	سازندهٔ فرمول
+	Formula:	فرمول:
+	Formulas	فرمول‌ها
+	Formulas (F)	فرمول‌ها (F)
+	Formulas and number formats	فرمول‌ها و قالب‌های عدد
+	Fraction	کسر
+functionArgument	fraction	کسر
+functionArgument	fractional_dollar	مبلغ_کسری
+	Freeze First Column	ثابت‌کردن ستون نخست
+	Freeze Panes	ثابت‌کردن پنل‌ها
+	Freeze Top Row	ثابت‌کردن سطر بالا
+	Freeze\nPanes	ثابت‌کردن\nپنل‌ها
+functionDescription	French degressive depreciation with a life-based coefficient.	استهلاک نزولی فرانسوی با ضریب مبتنی بر عمر.
+functionDescription	French linear depreciation prorated for the first period.	استهلاک خطی فرانسوی با تسهیم دورهٔ نخست.
+functionArgument	frequency	بسامد
+functionArgument	friendly_name	نام_نمایشی
+functionArgument	from_unit	از_واحد
+functionArgument	full_precision	دقت_کامل
+functionArgument	function	تابع
+functionArgument	function_num	شمارهٔ_تابع
+	Funnel	قیفی
+functionDescription	Future value of a principal after a series of compound rates.	ارزش آتی اصل سرمایه پس از دنباله‌ای از نرخ‌های مرکب.
+functionDescription	Future value of an investment with constant payments and rate.	ارزش آتی سرمایه‌گذاری با پرداخت و نرخ ثابت.
+functionArgument	fv	ارزش_آتی
+functionDescription	Gamma distribution density or probability.	چگالی یا احتمال توزیع گاما.
+Options	General	عمومی
+functionDescription	Geometric mean of positive numbers.	میانگین هندسی عددهای مثبت.
+	Get Data\n(Text/CSV)	دریافت داده\n(متن/CSV)
+	Glide the selection outline to the cell you move to instead of jumping there	حرکت نرم خط دور انتخاب به خانهٔ مقصد به‌جای پرش
+	Go To	رفتن به
+	Go to Footer	رفتن به پاصفحه
+	Go to Header	رفتن به سرصفحه
+	Go To Special	رفتن به موارد ویژه
+	Go To Special…	رفتن به موارد ویژه…
+	Go to\nFooter	رفتن به\nپاصفحه
+	Go to\nHeader	رفتن به\nسرصفحه
+	Go To…	رفتن به…
+	Goal Seek	جست‌وجوی هدف
+	Goal Seeking found a solution: {value}	هدف‌یابی راه‌حل یافت: {value}
+	Goal Seek…	هدف‌یابی…
+	Good, Bad and Neutral	خوب، بد و خنثی
+	Got function '{function}' with no arguments as \\tag	تابع '{function}' بدون آرگومان به‌عنوان \\tag دریافت شد
+	Got function '{function}' with no arguments as argument to '{parent}'	تابع '{function}' بدون آرگومان به‌عنوان آرگومان '{parent}' دریافت شد
+	Got function '{function}' with no arguments as subscript	تابع '{function}' بدون آرگومان به‌عنوان زیرنویس دریافت شد
+	Got function '{function}' with no arguments as superscript	تابع '{function}' بدون آرگومان به‌عنوان بالانویس دریافت شد
+	Gradebook	دفتر نمره‌ها
+	greater than	بزرگ‌تر از
+	greater than or equal to	بزرگ‌تر یا برابر با
+	Greater Than…	بزرگ‌تر از…
+functionDescription	Greatest common divisor of integers.	بزرگ‌ترین مقسوم‌علیه مشترک عددهای صحیح.
+	Green - White - Red	سبز، سفید، قرمز
+	Green - Yellow - Red	سبز، زرد، قرمز
+	Green Data Bars	نوارهای دادهٔ سبز
+	Green Fill with Dark Green Text	پُرکردن سبز با متن سبز تیره
+	GRG Nonlinear	GRG غیرخطی
+	GRG Nonlinear: a local optimum of a smooth model, from the current values.	GRG غیرخطی: بهینهٔ محلی مدل هموار، از مقدارهای جاری.
+	GridCraft is fully drivable by agents. Every menu item, button and gesture is a command:	GridCraft کاملاً با عامل‌ها کنترل می‌شود. هر گزینهٔ منو، دکمه و حرکت یک فرمان است:
+	Gridlines	خطوط شبکه
+	Gridlines: None	خطوط شبکه: هیچ
+	Gridlines: Show	خطوط شبکه: نمایش
+	Group by Months	گروه‌بندی بر اساس ماه
+	Group by Quarters	گروه‌بندی بر اساس فصل
+	Group by Years	گروه‌بندی بر اساس سال
+functionArgument	group_separator	جداکنندهٔ_گروه
+	Grouped By:	گروه‌بندی بر اساس:
+functionDescription	Groups rows by key fields and aggregates the values of each group.	سطرها را بر اساس فیلدهای کلیدی گروه‌بندی و مقدارهای هر گروه را تجمیع می‌کند.
+functionDescription	Grows an array to the given size, filling new cells with a pad value.	آرایه را تا اندازهٔ مشخص بزرگ و خانه‌های جدید را با مقدار پُرکننده پُر می‌کند.
+	Growth	رشد
+	Growth Trend	روند رشد
+functionArgument	guess	حدس
+functionDescription	Half-width of the confidence interval around a FORECAST.ETS value.	نیم‌عرض فاصلهٔ اطمینان پیرامون مقدار FORECAST.ETS.
+functionDescription	Harmonic mean of positive numbers.	میانگین هارمونیک عددهای مثبت.
+	Header	سرصفحه
+	Header & Footer	سرصفحه و پاصفحه
+	Header &\nFooter	سرصفحه و\nپاصفحه
+	Header (&L left, &C center, &R right; &P page, &N pages, &D date, &A sheet):	سرصفحه (&L چپ، &C وسط، &R راست؛ &P صفحه، &N تعداد صفحه، &D تاریخ، &A برگه):
+	Header (in):	سرصفحه (اینچ):
+	Header Margin	حاشیهٔ سرصفحه
+	Heading 1	سرتیتر ۱
+	Heading 2	سرتیتر ۲
+	Heading 3	سرتیتر ۳
+	Heading 4	عنوان ۴
+functionArgument	height	ارتفاع
+	Height: {points} ({pixels} pixels)	ارتفاع: {points} ({pixels} پیکسل)
+	Hex	شانزده‌شانزدهی
+	Hidden: {sheets}	پنهان: {sheets}
+	Hide Columns	پنهان‌کردن ستون‌ها
+	Hide Detail	پنهان‌کردن جزئیات
+	Hide Rows	پنهان‌کردن سطرها
+	Hide Sheet	پنهان‌کردن برگه
+	Hierarchy & more	سلسله‌مراتب و بیشتر
+	Highest value	بالاترین مقدار
+	Highlight Cells Rules	قواعد برجسته‌سازی خانه‌ها
+	Highlight the active cell's row	برجسته‌کردن سطر خانهٔ فعال
+	Highlighter	ماژیک
+functionArgument	holidays	تعطیلات
+	Horizontal (Category) Axis Labels:	برچسب‌های محور افقی (دسته):
+	Horizontal axis title:	عنوان محور افقی:
+functionArgument	hour	ساعت
+	Household Budget	بودجهٔ خانوار
+	How agents drive GridCraft (MCP / control channel)	شیوهٔ کنترل GridCraft با عامل‌ها (MCP / کانال کنترل)
+	How many characters to take from the end. Left out, 1.	تعداد نویسه برای برداشتن از پایان. در صورت حذف، ۱.
+	How many characters to take from the start. Left out, 1.	تعداد نویسه برای برداشتن از آغاز. در صورت حذف، ۱.
+	How many characters to take.	تعداد نویسه برای برداشتن.
+	How many decimal places to round to: 0 rounds to a whole number, a negative number to tens, hundreds and so on.	تعداد رقم اعشار برای گردکردن: ۰ به عدد صحیح، مقدار منفی به دهگان، صدگان و غیره گرد می‌کند.
+functionDescription	Hyperbolic cosecant of a complex number.	کسکانت هذلولوی عدد مختلط.
+functionDescription	Hyperbolic cosecant.	کسکانت هذلولوی.
+functionDescription	Hyperbolic cosine of a complex number.	کسینوس هذلولوی عدد مختلط.
+functionDescription	Hyperbolic cosine.	کسینوس هذلولوی.
+functionDescription	Hyperbolic cotangent.	کتانژانت هذلولوی.
+functionDescription	Hyperbolic secant of a complex number.	سکانت هذلولوی عدد مختلط.
+functionDescription	Hyperbolic secant.	سکانت هذلولوی.
+functionDescription	Hyperbolic sine of a complex number.	سینوس هذلولوی عدد مختلط.
+functionDescription	Hyperbolic sine.	سینوس هذلولوی.
+functionDescription	Hyperbolic tangent.	تانژانت هذلولوی.
+functionDescription	Hypergeometric probability of an exact count.	احتمال شمار دقیق در توزیع فوق‌هندسی.
+functionDescription	Hypergeometric probability.	احتمال فوق‌هندسی.
+	Hypothesized Mean Difference:	تفاوت فرض‌شدهٔ میانگین:
+functionArgument	i_num	عدد_موهومی
+	Icon Set	مجموعهٔ نمادها
+	Icon Sets	مجموعه‌های نماد
+	Icons	نمادها
+functionDescription	Identity matrix of the given size.	ماتریس همانی با اندازهٔ مشخص.
+functionArgument	if_empty	اگر_خالی
+functionArgument	if_not_found	اگر_یافت_نشد
+functionArgument	ignore	نادیده‌گرفتن
+	Ignore blank	نادیده‌گرفتن خالی
+	Ignore Once	یک‌بار نادیده بگیر
+functionArgument	ignore_empty	نادیده‌گرفتن_خالی
+functionDescription	Imaginary coefficient of a complex number.	ضریب موهومی عدد مختلط.
+	Import a text or CSV file	درون‌ریزی فایل متن یا CSV
+	In the last 7 days	در ۷ روز گذشته
+	In-cell dropdown	فهرست کشویی درون خانه
+functionArgument	include	گنجاندن
+	Include forecast statistics	گنجاندن آمار پیش‌بینی
+	Increase Decimal	افزایش رقم اعشار
+	Increase Indent	افزایش تورفتگی
+	Indent	تورفتگی
+functionArgument	index_num	شمارهٔ_اندیس
+functionArgument	info_type	نوع_اطلاعات
+	Information	اطلاعات
+functionDescription	Information about a cell.	اطلاعات دربارهٔ خانه.
+functionArgument	initial_value	مقدار_آغازین
+	Ink to\nShape	جوهر به\nشکل
+	Input	ورودی
+	Input message:	پیام ورودی:
+	Input Range:	بازهٔ ورودی:
+	Input X Range:	بازهٔ ورودی X:
+	Input Y Range:	بازهٔ ورودی Y:
+Header Menu	Insert	درج
+Tab	Insert	درج
+	Insert a picture	درج تصویر
+	Insert a slicer to filter a table	درج برش‌دهنده برای پالایش جدول
+	Insert an icon	درج نماد
+	Insert Calculated Field	درج فیلد محاسباتی
+	Insert Cells…	درج خانه‌ها…
+	Insert Chart	درج نمودار
+	Insert checkboxes in the selected cells	درج کادر انتخاب در خانه‌های انتخاب‌شده
+	Insert Copied Cells	درج خانه‌های رونوشت‌شده
+	Insert Copied Cells…	درج خانه‌های رونوشت‌شده…
+	Insert Cut Cells	درج خانه‌های بریده‌شده
+	Insert Function	درج تابع
+	Insert Function (⇧F3)	درج تابع (⇧F3)
+	Insert Hyperlink	درج پیوند
+	Insert Link	درج پیوند
+	Insert Link (⌘K)	درج پیوند (⌘K)
+	Insert New Equation...	درج معادلهٔ جدید...
+	Insert Page Break	درج شکست صفحه
+	Insert Paste	درج و چسباندن
+	Insert rows	درج سطرها
+	Insert Sheet	درج برگه
+	Insert Sheet Columns	درج ستون‌های برگه
+	Insert Sheet Rows	درج سطرهای برگه
+	Insert Slicer	درج برش‌دهنده
+	Insert\nFunction	درج\nتابع
+	Insert\nSlicer	درج\nبرش‌دهنده
+	Insert…	درج…
+	Inside Borders	حاشیه‌های داخلی
+functionArgument	instance_num	شمارهٔ_نمونه
+functionDescription	Integer part of a division.	بخش صحیح تقسیم.
+functionDescription	Interest paid in a period of a loan with even principal payments.	بهرهٔ پرداختی در یک دورهٔ وام با پرداخت‌های مساوی اصل.
+functionDescription	Interest part of a given period's payment.	بخش بهرهٔ پرداخت دورهٔ مشخص.
+functionDescription	Interest rate of a fully invested security.	نرخ بهرهٔ اوراق بهادار با سرمایه‌گذاری کامل.
+functionDescription	Interest rate per period of an annuity, found iteratively.	نرخ بهره در هر دورهٔ مستمری، یافت‌شده با تکرار.
+	Interface size	اندازه رابط کاربری
+functionDescription	Internal rate of return of cash flows on specific dates.	نرخ بازده داخلی جریان‌های نقدی در تاریخ‌های مشخص.
+functionDescription	Internal rate of return of periodic cash flows.	نرخ بازده داخلی جریان‌های نقدی دوره‌ای.
+	Interval:	بازه:
+functionArgument	inumber	عدد_مختلط
+	Invalid color: '{color}'	رنگ نامعتبر: '{color}'
+	Invalid column alignment for array	ترازبندی ستون آرایه نامعتبر است
+	Invalid column alignment for subarray	ترازبندی ستون زیرآرایه نامعتبر است
+	Invalid delimiter '{delimiter}' after '{function}'	جداکنندهٔ نامعتبر '{delimiter}' پس از '{function}'
+	Invalid delimiter type '{type}'	نوع جداکنندهٔ نامعتبر '{type}'
+	Invalid delimiter type '{type}' after '{function}'	نوع جداکنندهٔ نامعتبر '{type}' پس از '{function}'
+	Invalid environment name	نام محیط نامعتبر است
+	Invalid environment name character: {character}	نویسهٔ نامعتبر نام محیط: {character}
+	Invalid size: '{size}'	اندازهٔ نامعتبر: '{size}'
+	Invalid unit: '{unit}'	واحد نامعتبر: '{unit}'
+functionDescription	Inverse hyperbolic cosine.	آرک‌کسینوس هذلولوی.
+functionDescription	Inverse hyperbolic cotangent.	آرک‌کتانژانت هذلولوی.
+functionDescription	Inverse hyperbolic sine.	آرک‌سینوس هذلولوی.
+functionDescription	Inverse hyperbolic tangent.	آرک‌تانژانت هذلولوی.
+functionDescription	Inverse of a square matrix.	وارون ماتریس مربعی.
+functionDescription	Inverse of the cumulative beta distribution.	وارون توزیع انباشتهٔ بتا.
+functionDescription	Inverse of the cumulative lognormal distribution.	وارون توزیع انباشتهٔ لگ‌نرمال.
+functionDescription	Inverse of the Fisher transformation.	وارون تبدیل فیشر.
+functionDescription	Inverse of the gamma cumulative distribution.	وارون توزیع انباشتهٔ گاما.
+functionDescription	Inverse of the left-tailed chi-squared distribution.	وارون توزیع کای‌دو با دُم چپ.
+functionDescription	Inverse of the left-tailed F distribution.	وارون توزیع F با دُم چپ.
+functionDescription	Inverse of the normal cumulative distribution.	وارون توزیع انباشتهٔ نرمال.
+functionDescription	Inverse of the right-tailed chi-squared distribution.	وارون توزیع کای‌دو با دُم راست.
+functionDescription	Inverse of the right-tailed F distribution.	وارون توزیع F با دُم راست.
+functionDescription	Inverse of the standard normal cumulative distribution.	وارون توزیع انباشتهٔ نرمال استاندارد.
+functionArgument	investment	سرمایه‌گذاری
+functionArgument	issue	تاریخ_انتشار
+	Italic (⌘I)	مورب (⌘I)
+functionArgument	item	مورد
+functionDescription	Joins several text values into one.	چند مقدار متنی را در یک متن پیوند می‌دهد.
+functionDescription	Joins text from values and every cell of ranges, without a separator.	متن مقدارها و همهٔ خانه‌های بازه‌ها را بدون جداکننده پیوند می‌دهد.
+functionDescription	Joins text from values and ranges with a delimiter, optionally skipping empty items.	متن مقدارها و بازه‌ها را با جداکننده پیوند می‌دهد و می‌تواند موارد خالی را رد کند.
+	Just now	همین حالا
+functionArgument	k	k
+functionDescription	k-th percentile, k from 0 to 1 inclusive.	صدک kام، با k از ۰ تا ۱ و احتساب کران‌ها.
+functionDescription	k-th percentile, k strictly between 0 and 1.	صدک kام، با k کاملاً بین ۰ و ۱.
+	Keep	نگه‌داشتن
+	Keep Solver Solution	نگه‌داشتن راه‌حل حل‌کننده
+functionDescription	Keeps rows or columns from the start (or end) of an array.	سطرها یا ستون‌هایی را از آغاز (یا پایان) آرایه نگه می‌دارد.
+functionDescription	Keeps the rows or columns of an array whose include flag is TRUE.	سطرها یا ستون‌های آرایه با پرچم include برابر TRUE را نگه می‌دارد.
+functionArgument	known_xs	xهای_معلوم
+functionArgument	known_ys	yهای_معلوم
+functionArgument	kpi_name	نام_شاخص_کلیدی
+functionArgument	kpi_property	ویژگی_شاخص_کلیدی
+	Kth Largest (blank for none):	بزرگ‌ترین مقدار Kام (خالی برای هیچ):
+	Kth Smallest (blank for none):	کوچک‌ترین مقدار Kام (خالی برای هیچ):
+	Labels in first row	برچسب‌ها در سطر نخست
+functionArgument	lambda	لامبدا
+functionDescription	Largest number (0 when there are none).	بزرگ‌ترین عدد (در نبود عدد، ۰).
+functionDescription	Largest number in a field of the matching records.	بزرگ‌ترین عدد در فیلد رکوردهای مطابق.
+	Largest to Smallest	از بزرگ به کوچک
+functionDescription	Largest value among cells that meet every condition.	بزرگ‌ترین مقدار میان خانه‌های مطابق همهٔ شرط‌ها.
+functionDescription	Largest value counting text as 0 and logicals as 1/0.	بزرگ‌ترین مقدار با درنظرگرفتن متن به‌عنوان ۰ و مقدار منطقی به‌عنوان ۱/۰.
+	Last cell	آخرین خانه
+	Last month	ماه گذشته
+	Last week	هفتهٔ گذشته
+functionArgument	last_interest	آخرین_بهره
+functionDescription	Least common multiple of integers.	کوچک‌ترین مضرب مشترک عددهای صحیح.
+functionDescription	Least-squares line coefficients and optional regression statistics.	ضریب‌های خط کمترین مربعات و آمار اختیاری رگرسیون.
+	Left Border	حاشیهٔ چپ
+	Left Margin	حاشیهٔ چپ
+	Left margin (in):	حاشیهٔ چپ (اینچ):
+functionDescription	Left-tailed inverse of Student's t distribution.	وارون دُم چپ توزیع t استیودنت.
+	Legend Entries (Series)	ورودی‌های راهنما (سری‌ها)
+	Legend: Bottom	راهنما: پایین
+	Legend: None	راهنما: هیچ
+	Legend: Right	راهنما: راست
+	Legend: Top	راهنما: بالا
+functionDescription	Length of the repeating pattern detected in a time series.	طول الگوی تکراری تشخیص‌داده‌شده در سری زمانی.
+	less than	کوچک‌تر از
+	less than or equal to	کوچک‌تر یا برابر با
+	Less Than…	کوچک‌تر از…
+	Licence	مجوز
+functionArgument	life	عمر
+	Light Red Fill	پُرکردن قرمز روشن
+	Light Red Fill with Dark Red Text	پُرکردن قرمز روشن با متن قرمز تیره
+	Line	خطی
+	Line chart	نمودار خطی
+	Line or Area	خطی یا ناحیه‌ای
+	Line with Markers	خطی با نشانگر
+	Linear Trend	روند خطی
+	Link to (web address, e-mail or Sheet!A1):	پیوند به (نشانی وب، ایمیل یا Sheet!A1):
+functionArgument	link_location	مکان_پیوند
+	Linked Cell	خانهٔ پیوندی
+	Link…	پیوند…
+	Location Range:	بازهٔ مکان:
+	Lock Cell	قفل خانه
+	Lock the sheet structure so sheets can't be added, moved, renamed or deleted.	قفل ساختار برگه‌ها برای جلوگیری از افزودن، جابه‌جایی، تغییر نام یا حذف آن‌ها.
+	Locking cells or hiding formulas has no effect until you protect the worksheet (Review › Protect Sheet).	قفل خانه یا پنهان‌کردن فرمول تا محافظت برگه اثری ندارد (بازبینی > محافظت برگه).
+functionDescription	Logarithm to the given base (10 by default).	لگاریتم در مبنای مشخص (پیش‌فرض ۱۰).
+	Logical	منطقی
+functionArgument	logical	منطقی
+functionArgument	logical_test	آزمون_منطقی
+functionDescription	Lognormal density or probability.	چگالی یا احتمال لگ‌نرمال.
+	Long Date	تاریخ بلند
+	Lookup & Reference	جست‌وجو و ارجاع
+functionArgument	lookup_array	آرایهٔ_جست‌وجو
+functionArgument	lookup_value	مقدار_جست‌وجو
+functionArgument	lookup_vector	بردار_جست‌وجو
+functionArgument	lower_limit	حد_پایین
+	Lowest value	پایین‌ترین مقدار
+functionArgument	m	m
+functionDescription	Macaulay duration of a security with periodic interest.	دیرش مکالی اوراق بهادار با بهرهٔ دوره‌ای.
+	Macro definitions are not supported in equations.	تعریف ماکرو در معادله پشتیبانی نمی‌شود.
+	Macro “{name}” stopped: {message}	ماکروی «{name}» متوقف شد: {message}
+	Macros	ماکروها
+	Macros and scripts in this workbook (Alt+F8)	ماکروها و اسکریپت‌های این کارپوشه (Alt+F8)
+	Macros…	ماکروها…
+	Make Unconstrained Variables Non-Negative	نامنفی‌کردن متغیرهای بدون محدودیت
+	Manage Rules…	مدیریت قواعد…
+	Manual	دستی
+	Markers	نشانگرها
+	Match case	تطبیق حالت حروف
+	Match entire cell contents	تطبیق کل محتوای خانه
+functionArgument	match_end	انتهای_تطبیق
+functionArgument	match_mode	حالت_تطبیق
+functionArgument	match_type	نوع_تطبیق
+	Math & Trig	ریاضی و مثلثات
+functionDescription	Matrix product of two arrays.	حاصل‌ضرب ماتریسی دو آرایه.
+functionArgument	maturity	سررسید
+	Max	بیشینه
+functionArgument	max	بیشینه
+functionArgument	max_range	بازهٔ_بیشینه
+	Maximum Change must be a number of 0 or more.	بیشترین تغییر باید عددی برابر ۰ یا بیشتر باشد.
+	Maximum Change:	بیشترین تغییر:
+	Maximum Iterations must be a whole number from 1 to 32767.	بیشترین تکرار باید عدد صحیح از ۱ تا ۳۲۷۶۷ باشد.
+	Maximum Iterations:	بیشترین تکرار:
+	Maximum:	بیشینه:
+functionArgument	mean	میانگین
+functionDescription	Mean after trimming a fraction of points from both ends.	میانگین پس از حذف کسری از نقطه‌ها از دو سر.
+functionDescription	Mean counting text as 0 and logical values as 1 or 0.	میانگین با درنظرگرفتن متن به‌عنوان ۰ و مقدار منطقی به‌عنوان ۱ یا ۰.
+	medium	متوسط
+functionArgument	member_expression	عبارت_عضو
+	Merge & Center	ادغام و وسط‌چین
+	Merge Across	ادغام در هر سطر
+functionArgument	method	روش
+	Middle Align	تراز میانه
+functionDescription	Middle value of the numbers.	مقدار میانی عددها.
+	Middle\nAlign	تراز\nمیانه
+	Min	کمینه
+functionArgument	min	کمینه
+functionArgument	min_length	کمترین_طول
+functionArgument	min_range	بازهٔ_کمینه
+	Minimum / Source / Formula:	کمینه / منبع / فرمول:
+functionArgument	minute	دقیقه
+	Mismatch: \\begin{{begin}} matched by \\end{{end}}	عدم تطبیق: \\begin{{begin}} با \\end{{end}} بسته شد
+	Mismatched {command}	{command} نامطابق
+functionArgument	mode	حالت
+functionDescription	Modified Bessel function of the first kind, I_n(x).	تابع بسل اصلاح‌شدهٔ نوع اول، I_n(x).
+functionDescription	Modified Bessel function of the second kind, K_n(x).	تابع بسل اصلاح‌شدهٔ نوع دوم، K_n(x).
+functionDescription	Modified duration of a security with periodic interest.	دیرش تعدیل‌شدهٔ اوراق بهادار با بهرهٔ دوره‌ای.
+functionDescription	Modified internal rate of return using separate borrow and reinvest rates.	نرخ بازده داخلی تعدیل‌شده با نرخ‌های جداگانهٔ وام و سرمایه‌گذاری مجدد.
+	Month	ماه
+functionArgument	month	ماه
+functionArgument	months	ماه‌ها
+	More Accounting Formats…	قالب‌های حسابداری بیشتر…
+	More Borders…	حاشیه‌های بیشتر…
+	More Colors…	رنگ‌های بیشتر…
+	More commands	فرمان‌های بیشتر
+	More entries not shown	ورودی‌های بیشتر نمایش نیافته‌اند
+	More Functions	تابع‌های بیشتر
+	More Functions…	تابع‌های بیشتر…
+	More Number Formats…	قالب‌های عدد بیشتر…
+	More Rules…	قواعد بیشتر…
+	More workbooks	کارپوشه‌های بیشتر
+functionDescription	Most frequently occurring number.	پرتکرارترین عدد.
+	Move or Copy	جابه‌جایی یا رونوشت
+	Move or Copy Sheet…	جابه‌جایی یا رونوشت برگه…
+	Move or Copy…	جابه‌جایی یا رونوشت…
+	Move to Column Labels	انتقال به برچسب‌های ستون
+	Move to Report Filter	انتقال به پالایهٔ گزارش
+	Move to Row Labels	انتقال به برچسب‌های سطر
+	Move to Values	انتقال به مقدارها
+	Moving Average	میانگین متحرک
+functionArgument	multiple	مضرب
+	Multiple \\nonumber in a row	چند \\nonumber در یک سطر
+	Multiple \\tag in a row	چند \\tag در یک سطر
+functionDescription	Multiplies all the numbers in the arguments.	همهٔ عددهای آرگومان‌ها را ضرب می‌کند.
+functionDescription	Multiplies matching elements of equally sized arrays and adds the products.	عناصر هم‌مکان آرایه‌های هم‌اندازه را ضرب و حاصل‌ها را جمع می‌کند.
+functionDescription	Multiplies the numbers in a field of the matching records.	عددهای فیلد رکوردهای مطابق را ضرب می‌کند.
+	My data has headers	داده‌های من سرآیند دارند
+	My list has headers	فهرست من سرآیند دارد
+functionArgument	n	n
+functionArgument	name	نام
+	Name Box	کادر نام
+	Name Manager	مدیر نام‌ها
+	Name\nManager	مدیر\nنام‌ها
+functionDescription	Names intermediate results.	نتیجه‌های میانی را نام‌گذاری می‌کند.
+	Narrow	باریک
+functionDescription	Natural log of the gamma function.	لگاریتم طبیعی تابع گاما.
+functionDescription	Natural logarithm of a complex number.	لگاریتم طبیعی عدد مختلط.
+functionDescription	Natural logarithm.	لگاریتم طبیعی.
+functionDescription	Negative binomial probability.	احتمال دوجمله‌ای منفی.
+functionDescription	Net present value of cash flows on specific dates.	ارزش فعلی خالص جریان‌های نقدی در تاریخ‌های مشخص.
+functionDescription	Net present value of periodic cash flows at a discount rate.	ارزش فعلی خالص جریان‌های نقدی دوره‌ای با نرخ تنزیل.
+	Neutral	خنثی
+	New Comment	نظر جدید
+	New Formatting Rule	قاعدهٔ قالب‌بندی جدید
+	New Macro	ماکروی جدید
+	New Name	نام جدید
+	New Note	یادداشت جدید
+	New Rule…	قاعدهٔ جدید…
+	New sheet (⇧F11)	برگهٔ جدید (⇧F11)
+	New title (Modify):	عنوان جدید (ویرایش):
+	New Workbook	کارپوشهٔ جدید
+	New Worksheet Ply:	برگهٔ جدید:
+	New\nComment	نظر\nجدید
+functionArgument	new_text	متن_جدید
+functionArgument	new_xs	xهای_جدید
+	Next Comment	نظر بعدی
+functionDescription	Next coupon date after settlement.	تاریخ بهرهٔ دوره‌ای بعد از تسویه.
+	Next month	ماه بعد
+	Next sheet	برگ بعدی
+	Next week	هفتهٔ آینده
+	No Border	بدون حاشیه
+	No Fill	بدون پُرکننده
+	No names defined	نامی تعریف نشده است
+	No picture selected	تصویری انتخاب نشده است
+	No printers found. Configure a system printer or export a PDF.	هیچ چاپگری یافت نشد. یک چاپگر سیستمی پیکربندی کنید یا PDF برون‌بری کنید.
+	No ranges yet.	هنوز بازه‌ای نیست.
+	No recent workbooks yet.	هنوز کارپوشهٔ اخیری نیست.
+	No such environment: {name}	چنین محیطی نیست: {name}
+	No workbook is open.	کارپوشه‌ای باز نیست.
+functionArgument	no_commas	بدون_ویرگول
+functionArgument	no_switch	بدون_تغییر_روش
+functionDescription	Nominal annual rate from an effective rate and compounding periods.	نرخ اسمی سالانه از نرخ مؤثر و دوره‌های ترکیب.
+functionArgument	nominal_rate	نرخ_اسمی
+	none	هیچکدام
+functionDescription	Normal distribution density or cumulative probability.	چگالی یا احتمال انباشتهٔ توزیع نرمال.
+	Normal Probability	احتمال نرمال
+	not between	بین نیست
+	not equal to	نابرابر با
+	Not in Dictionary ({cell}):	در واژه‌نامه نیست ({cell}):
+	Not saved yet	هنوز ذخیره نشده
+	Note	یادداشت
+	Note:	یادداشت:
+	Notes	یادداشت‌ها
+	Nothing to print.	چیزی برای چاپ نیست.
+functionArgument	nper	تعداد_دوره‌ها
+functionArgument	npery	دوره_در_سال
+functionArgument	num_bytes	تعداد_بایت
+functionArgument	num_chars	تعداد_نویسه
+functionArgument	num_digits	تعداد_رقم
+functionArgument	number	عدد
+	Number Format	قالب عدد
+functionDescription	Number of areas in a reference.	تعداد ناحیه‌های ارجاع.
+functionDescription	Number of combinations with repetition.	تعداد ترکیب‌ها با تکرار.
+functionDescription	Number of combinations without repetition.	تعداد ترکیب‌ها بدون تکرار.
+functionDescription	Number of coupons payable between settlement and maturity.	تعداد پرداخت‌های بهره میان تسویه و سررسید.
+functionDescription	Number of ordered selections with repetition.	تعداد انتخاب‌های مرتب با تکرار.
+functionDescription	Number of ordered selections without repetition.	تعداد انتخاب‌های مرتب بدون تکرار.
+	Number of Pages	تعداد صفحه‌ها
+functionDescription	Number of periods needed to pay off or accumulate an amount.	تعداد دوره‌های لازم برای تسویه یا انباشت یک مبلغ.
+functionDescription	Number of sheets.	تعداد برگه‌ها.
+	Number Stored as Text	عدد ذخیره‌شده به‌صورت متن
+	Number\nof Pages	تعداد\nصفحه‌ها
+functionArgument	number_chosen	تعداد_انتخاب
+functionArgument	number_f	تعداد_شکست
+functionArgument	number_pop	اندازهٔ_جامعه
+functionArgument	number_s	تعداد_موفقیت
+functionArgument	number_sample	اندازهٔ_نمونه
+functionArgument	number_times	تعداد_بار
+	Numbers	اعداد
+functionArgument	numerator	صورت
+	Numerical Count	شمارش عددها
+functionArgument	occurrence	رخداد
+functionArgument	old_text	متن_قدیمی
+functionDescription	One- or two-tailed Student's t probability.	احتمال یک‌دمی یا دودمی t استیودنت.
+	One-sided	یک‌طرفه
+functionDescription	One-tailed probability of a z-test.	احتمال یک‌دمی آزمون z.
+	only one infix operator per group	فقط یک عملگر میانوندی در هر گروه
+	Open Hyperlink	بازکردن پیوند
+	Operation	عملیات
+functionArgument	options	گزینه‌ها
+	Order	ترتیب
+functionArgument	order	ترتیب
+Page Layout	Orientation	جهت صفحه
+	Orientation (degrees)	جهت (درجه)
+	Other:	دیگر:
+	Output options	گزینه‌های خروجی
+	Output Range:	بازهٔ خروجی:
+	Outside Borders	حاشیه‌های بیرونی
+	Over, then down	کنار، سپس پایین
+functionArgument	pad_with	پُرکردن_با
+	Page Break Preview	پیش‌نمایش شکست صفحه
+	Page Break\nPreview	پیش‌نمایش شکست\nصفحه
+	Page Breaks	شکست‌های صفحه
+	Page Layout	چیدمان صفحه
+	Page Number	شمارهٔ صفحه
+	Page order	ترتیب صفحه‌ها
+	Page Setup	تنظیم صفحه
+	Page Setup…	تنظیم صفحه…
+	Page\nLayout	چیدمان\nصفحه
+	Page\nNumber	شمارهٔ\nصفحه
+	Paper Size	اندازهٔ کاغذ
+functionArgument	par	ارزش_اسمی
+functionArgument	parameter	پارامتر
+	Pareto	پارتو
+	Pareto (sorted histogram)	پارتو (بافت‌نگار مرتب‌شده)
+	Password (optional):	گذرواژه (اختیاری):
+	Password:	گذرواژه:
+	Paste (⌘V)	چسباندن (⌘V)
+	Paste Formatting	چسباندن قالب‌بندی
+	Paste Formulas	چسباندن فرمول‌ها
+	Paste formulas that refer to the copied cells	چسباندن فرمول‌های ارجاع‌دهنده به خانه‌های رونوشت‌شده
+	Paste Link	چسباندن پیوند
+	Paste Special…	چسباندن ویژه…
+	Paste Values	چسباندن مقدارها
+functionArgument	pattern	الگو
+	PDF (*.pdf)	PDF (*.pdf)
+functionDescription	Pearson product-moment correlation coefficient.	ضریب همبستگی گشتاوری پیرسون.
+	Pen\nBlack	قلم\nسیاه
+	Pen\nBlue	قلم\nآبی
+	Pen\nRed	قلم\nقرمز
+functionArgument	per	دوره
+functionArgument	percent	درصد
+	Percent Style	سبک درصد
+functionDescription	Percent-encodes text for use in a URL.	متن را برای استفاده در نشانی وب درصدکدگذاری می‌کند.
+	Percentile	صدک
+functionArgument	period	دوره
+functionDescription	Periodic payment for a loan or annuity with constant payments and rate.	پرداخت دوره‌ای وام یا مستمری با پرداخت و نرخ ثابت.
+functionDescription	Periods needed for an investment to grow to a target value.	تعداد دوره‌های لازم برای رشد سرمایه‌گذاری تا مقدار هدف.
+	Pick From Drop-down List…	انتخاب از فهرست کشویی…
+	Pick From List	انتخاب از فهرست
+functionDescription	Picks a value from the list by its position.	مقدار را از فهرست بر اساس موقعیتش انتخاب می‌کند.
+functionDescription	Picks columns of an array by position (negative counts from the end).	ستون‌های آرایه را بر اساس موقعیت انتخاب می‌کند (منفی از پایان می‌شمارد).
+functionDescription	Picks rows of an array by position (negative counts from the end).	سطرهای آرایه را بر اساس موقعیت انتخاب می‌کند (منفی از پایان می‌شمارد).
+	Picture file path (PNG or JPEG):	مسیر فایل تصویر (PNG یا JPEG):
+	Picture in cell	تصویر در خانه
+	Picture: {alt}	تصویر: {alt}
+	Pictures	تصاویر
+	Pie	دایره‌ای
+	Pie or Doughnut	دایره‌ای یا حلقه‌ای
+functionArgument	pivot_table	جدول_محوری
+	PivotTable	جدول محوری
+	PivotTable Fields	فیلدهای جدول محوری
+	Place in Cell	درج در خانه
+	Place over Cells	درج روی خانه‌ها
+	Place Picture in Cell	درج تصویر در خانه
+	Place Picture over Cells	درج تصویر روی خانه‌ها
+functionArgument	places	ارقام
+functionDescription	Places arrays side by side.	آرایه‌ها را کنار هم قرار می‌دهد.
+	Platform	سکو
+functionArgument	pmt	پرداخت
+functionDescription	Poisson probability.	احتمال پواسون.
+functionDescription	Population covariance of paired values.	کوواریانس جامعهٔ مقدارهای زوجی.
+functionDescription	Population skewness.	چولگی جامعه.
+functionDescription	Population standard deviation counting text as 0 and logicals as 1/0.	انحراف معیار جامعه با درنظرگرفتن متن به‌عنوان ۰ و مقدار منطقی به‌عنوان ۱/۰.
+functionDescription	Population standard deviation of a field over the matching records.	انحراف معیار جامعهٔ یک فیلد در رکوردهای مطابق.
+functionDescription	Population standard deviation.	انحراف معیار جامعه.
+functionDescription	Population variance counting text as 0 and logicals as 1/0.	واریانس جامعه با درنظرگرفتن متن به‌عنوان ۰ و مقدار منطقی به‌عنوان ۱/۰.
+functionDescription	Population variance of a field over the matching records.	واریانس جامعهٔ یک فیلد در رکوردهای مطابق.
+functionDescription	Population variance.	واریانس جامعه.
+functionArgument	population_s	موفقیت‌های_جامعه
+functionDescription	Positive square root.	ریشهٔ دوم مثبت.
+functionArgument	power	توان
+functionArgument	pr	قیمت
+functionDescription	Predicts a value along a linear trend.	مقدار را روی روند خطی پیش‌بینی می‌کند.
+functionDescription	Present value of a series of equal future payments.	ارزش فعلی دنباله‌ای از پرداخت‌های آتی برابر.
+	Previous Comment	نظر پیشین
+functionDescription	Previous coupon date on or before settlement.	تاریخ بهرهٔ دوره‌ای قبلی در روز تسویه یا پیش از آن.
+	Previous sheet	برگ قبلی
+functionDescription	Price per 100 face value of a discounted security.	قیمت به‌ازای ۱۰۰ واحد ارزش اسمی اوراق بهادار تنزیل‌شده.
+functionDescription	Price per 100 face value of a security paying interest at maturity.	قیمت به‌ازای ۱۰۰ واحد ارزش اسمی اوراق بهادار با بهره در سررسید.
+functionDescription	Price per 100 face value of a security paying periodic interest.	قیمت به‌ازای ۱۰۰ واحد ارزش اسمی اوراق بهادار با بهرهٔ دوره‌ای.
+functionDescription	Price per 100 face value of a security with an odd first period.	قیمت به‌ازای ۱۰۰ واحد ارزش اسمی اوراق بهادار با دورهٔ نخست نامنظم.
+functionDescription	Price per 100 face value of a security with an odd last period.	قیمت به‌ازای ۱۰۰ واحد ارزش اسمی اوراق بهادار با دورهٔ آخر نامنظم.
+functionDescription	Price per 100 face value of a Treasury bill.	قیمت به‌ازای ۱۰۰ واحد ارزش اسمی اسناد خزانه.
+functionArgument	principal	اصل_سرمایه
+functionDescription	Principal part of a given period's payment.	بخش اصل سرمایهٔ پرداخت دورهٔ مشخص.
+	Print Active Sheets	چاپ برگه‌های فعال
+	Print Area	ناحیهٔ چاپ
+	Print Entire Workbook	چاپ کل کارپوشه
+	Print failed: the printing worker stopped.	چاپ ناموفق بود: کارگر چاپ متوقف شد.
+	Print failed: {error}	چاپ ناموفق بود: {error}
+	Print job submitted.	کار چاپ ارسال شد.
+	Print job submitted: {receipt}	کار چاپ ارسال شد: {receipt}
+	Print Selection	چاپ انتخاب
+	Print Titles	عنوان‌های چاپ
+	Print What	محتوای چاپ
+	Print\nArea	ناحیهٔ\nچاپ
+	Print\nTitles	عنوان‌های\nچاپ
+	Printer default	پیش‌فرض چاپگر
+	Printer discovery failed.	یافتن چاپگر ناموفق بود.
+functionArgument	prob_range	بازهٔ_احتمال
+functionArgument	probability	احتمال
+functionDescription	Probability from Student's t-test.	احتمال حاصل از آزمون t استیودنت.
+functionDescription	Probability of a number of successes falling in a range.	احتمال قرارگرفتن تعداد موفقیت‌ها در یک بازه.
+functionDescription	Probability that a standard normal value falls between the mean and z.	احتمال قرارگرفتن مقدار نرمال استاندارد بین میانگین و z.
+functionDescription	Probability that values fall between two limits.	احتمال قرارگرفتن مقدارها میان دو کران.
+functionArgument	probability_s	احتمال_موفقیت
+	Product	حاصل‌ضرب
+	Product Information	اطلاعات محصول
+functionDescription	Product of complex numbers.	حاصل‌ضرب عددهای مختلط.
+	prooftree ended with {count} proof stack item(s), expected 1	prooftree با {count} مورد پشتهٔ اثبات پایان یافت؛ انتظار ۱ می‌رفت
+	prooftree has a \\LeftLabel or \\RightLabel without a following inference command	prooftree دارای \\LeftLabel یا \\RightLabel بدون فرمان استنتاج پس از آن است
+functionArgument	property	ویژگی
+	Protect Sheet	محافظت برگه
+	Protect Sheet…	محافظت برگه…
+	Protect Structure and Windows	محافظت ساختار و پنجره‌ها
+	Protect Workbook	محافظت کارپوشه
+	Protect workbook for: Structure (sheets can't be added, moved, renamed, hidden or deleted).	محافظت کارپوشه برای: ساختار (برگه‌ها افزوده، جابه‌جا، تغییر نام، پنهان یا حذف نمی‌شوند).
+	Protect Workbook structure	محافظت ساختار کارپوشه
+	Protect\nSheet	محافظت\nبرگه
+	Protect\nWorkbook	محافظت\nکارپوشه
+	Protection	محافظت
+functionArgument	pv	ارزش_فعلی
+	Python Mode	حالت Python
+functionArgument	quart	چارک
+	Quarterly Sales Dashboard	داشبورد فروش فصلی
+functionDescription	Quartile (0–4) of a data set, inclusive method.	چارک (۰ تا ۴) مجموعهٔ داده، روش شامل.
+functionDescription	Quartile (0–4) of a data set.	چارک (۰ تا ۴) مجموعهٔ داده.
+functionDescription	Quartile (1–3) of a data set, exclusive method.	چارک (۱ تا ۳) مجموعهٔ داده، روش غیرشامل.
+	Quick Analysis (Ctrl+Q)	تحلیل سریع (Ctrl+Q)
+functionDescription	Quotient of two complex numbers.	خارج‌قسمت دو عدد مختلط.
+	Radar	راداری
+functionArgument	radix	مبنای_عدد
+functionDescription	Raises a complex number to a power.	عدد مختلط را به توان می‌رساند.
+functionDescription	Raises a number to a power.	عدد را به توان می‌رساند.
+	Ran macro “{name}” ({steps} step)	ماکروی «{name}» اجرا شد ({steps} گام)
+	Ran macro “{name}” ({steps} steps)	ماکروی «{name}» اجرا شد ({steps} گام)
+functionArgument	range	بازه
+	Range password:	گذرواژهٔ بازه:
+functionArgument	range_lookup	جست‌وجوی_تقریبی
+	Ranges that stay editable when the sheet is protected:	بازه‌های ویرایش‌پذیر هنگام محافظت برگه:
+functionArgument	rank	رتبه
+	Rank and Percentile	رتبه و صدک
+functionDescription	Rank of a number within a list.	رتبهٔ عدد در فهرست.
+functionDescription	Rank of a number within a list; ties get the average rank.	رتبهٔ عدد در فهرست؛ تساوی‌ها میانگین رتبه می‌گیرند.
+functionDescription	Rank of a number within a list; ties share the top rank.	رتبهٔ عدد در فهرست؛ تساوی‌ها رتبهٔ بالاتر مشترک می‌گیرند.
+functionArgument	rate	نرخ
+functionDescription	Ratio of the factorial of a sum to the product of factorials.	نسبت فاکتوریل مجموع به حاصل‌ضرب فاکتوریل‌ها.
+functionDescription	Reads text in a given base as a number.	متن را در مبنای مشخص به‌عنوان عدد می‌خواند.
+functionDescription	Real coefficient of a complex number.	ضریب حقیقی عدد مختلط.
+functionArgument	real_num	بخش_حقیقی
+	Reapply	اعمال دوباره
+	Recently Used	اخیراً استفاده‌شده
+	Recommended Charts	نمودارهای پیشنهادی
+	Recommended\nCharts	نمودارهای\nپیشنهادی
+	Record Macro	ضبط ماکرو
+	Recording	در حال ضبط
+	Recording stopped	ضبط متوقف شد
+	Recursion limit exceeded	حد بازگشت فراتر رفت
+	Red - Yellow - Green	قرمز، زرد، سبز
+	Red Border	حاشیهٔ قرمز
+	Red Text	متن قرمز
+functionArgument	redemption	بازخرید
+	Redo (⌘Y)	ازنو (⌘Y)
+functionArgument	ref	ارجاع
+functionArgument	ref_text	متن_ارجاع
+functionArgument	reference	ارجاع
+	Reference:	مرجع:
+	Refers To	ارجاع به
+	Refers to cells:	ارجاع به خانه‌ها:
+	Refers to:	ارجاع به:
+	Refresh printers	بازخوانی چاپگرها
+	Regression	رگرسیون
+functionArgument	reinvest_rate	نرخ_سرمایه‌گذاری_مجدد
+functionDescription	Relative standing of a value as a fraction of the data set.	جایگاه نسبی مقدار به‌صورت کسری از مجموعهٔ داده.
+functionDescription	Relative standing of a value from 0 to 1 inclusive.	جایگاه نسبی مقدار از ۰ تا ۱ با احتساب کران‌ها.
+functionDescription	Relative standing of a value strictly between 0 and 1.	جایگاه نسبی مقدار کاملاً بین ۰ و ۱.
+functionArgument	relative_to	نسبت_به
+functionDescription	Remainder of a division, with the sign of the divisor.	باقی‌ماندهٔ تقسیم با علامت مقسوم‌علیه.
+	Remove Arrows	حذف فلش‌ها
+	Remove Duplicates	حذف تکراری‌ها
+	Remove Field	حذف فیلد
+	Remove Hyperlink	حذف پیوند
+	Remove Page Break	حذف شکست صفحه
+	Remove the password (Modify)	حذف گذرواژه (ویرایش)
+	Remove\nDuplicates	حذف\nتکراری‌ها
+functionDescription	Removes leading and trailing spaces and collapses runs of spaces to one.	فاصله‌های آغاز و پایان را حذف و فاصله‌های پی‌درپی را یکی می‌کند.
+functionDescription	Removes non-printable control characters from text.	نویسه‌های کنترلی چاپ‌ناپذیر را از متن حذف می‌کند.
+functionDescription	Removes rows or columns from the start (or end) of an array.	سطرها یا ستون‌هایی را از آغاز (یا پایان) آرایه حذف می‌کند.
+	Rename Sheet	تغییر نام برگه
+functionDescription	Repeats a text a given number of times.	متن را به تعداد مشخص تکرار می‌کند.
+	Replace All	جایگزینی همه
+	Replace with:	جایگزینی با:
+functionArgument	replacement	جایگزین
+functionDescription	Replaces matches of a regular expression, all of them or a chosen occurrence.	تطبیق‌های عبارت منظم را، همه یا رخداد انتخاب‌شده، جایگزین می‌کند.
+functionDescription	Replaces occurrences of one text with another, optionally only a given occurrence.	رخدادهای یک متن را با دیگری جایگزین می‌کند، در صورت تمایل فقط رخداد مشخص را.
+functionDescription	Replaces part of a text by position.	بخشی از متن را بر اساس موقعیت جایگزین می‌کند.
+	Replace…	جایگزینی…
+	Report Layout	چیدمان گزارش
+	Reset All Page Breaks	بازنشانی همهٔ شکست‌های صفحه
+	Residuals	باقی‌مانده‌ها
+	Resize formula bar	تغییر اندازهٔ نوار فرمول
+	Restore Down	بازگرداندن اندازهٔ پنجره
+	Restore Original Values	بازیابی مقدارهای اصلی
+functionArgument	result	نتیجه
+functionArgument	result_vector	بردار_نتیجه
+	Return to the original worksheet to insert this picture, or cancel and choose another cell.	برای درج این تصویر به برگهٔ اصلی بازگردید یا لغو و خانهٔ دیگری انتخاب کنید.
+	Return to the original worksheet to sort, or cancel.	برای مرتب‌سازی به برگهٔ اصلی بازگردید یا لغو کنید.
+functionArgument	return_array	آرایهٔ_خروجی
+functionArgument	return_mode	حالت_خروجی
+functionArgument	return_type	نوع_خروجی
+functionDescription	Returns 1 when a number is at least the step, otherwise 0.	اگر عدد دست‌کم برابر گام باشد ۱، وگرنه ۰ برمی‌گرداند.
+functionDescription	Returns 1 when two numbers are equal, otherwise 0.	اگر دو عدد برابر باشند ۱، وگرنه ۰ برمی‌گرداند.
+functionDescription	Returns a code for the kind of value: 1 number, 2 text, 4 logical, 16 error, 64 array.	کد نوع مقدار را برمی‌گرداند: ۱ عدد، ۲ متن، ۴ منطقی، ۱۶ خطا، ۶۴ آرایه.
+functionDescription	Returns a fallback when the value is #N/A, otherwise the value.	اگر مقدار #N/A باشد جایگزین، وگرنه خود مقدار را برمی‌گرداند.
+functionDescription	Returns a fallback when the value is an error, otherwise the value.	اگر مقدار خطا باشد جایگزین، وگرنه خود مقدار را برمی‌گرداند.
+functionDescription	Returns a key performance indicator property from a cube (no cube connections; #N/A).	ویژگی شاخص کلیدی عملکرد را از مکعب برمی‌گرداند (بدون اتصال مکعب؛ #N/A).
+functionDescription	Returns a member or tuple from a cube (no cube connections; #N/A).	عضو یا چندتایی را از مکعب برمی‌گرداند (بدون اتصال مکعب؛ #N/A).
+functionDescription	Returns a property of a cube member (no cube connections; #N/A).	ویژگی عضو مکعب را برمی‌گرداند (بدون اتصال مکعب؛ #N/A).
+functionDescription	Returns an aggregated value from a cube (no cube connections; #N/A).	مقدار تجمیع‌شده را از مکعب برمی‌گرداند (بدون اتصال مکعب؛ #N/A).
+functionDescription	Returns characters from the middle of a text.	نویسه‌هایی از میانهٔ متن برمی‌گرداند.
+functionDescription	Returns information about the operating environment.	اطلاعات محیط اجرا را برمی‌گرداند.
+functionDescription	Returns one value when a condition is TRUE and another when it is FALSE.	اگر شرط TRUE باشد یک مقدار و اگر FALSE باشد مقدار دیگری برمی‌گرداند.
+functionDescription	Returns the #N/A error value.	مقدار خطای #N/A را برمی‌گرداند.
+functionDescription	Returns the 1-based position of a value in a row or column.	موقعیت مقدار در سطر یا ستون را با شمارش از ۱ برمی‌گرداند.
+functionDescription	Returns the character for a code from the Windows-1252 character set.	نویسهٔ متناظر کد مجموعه‌نویسهٔ Windows-1252 را برمی‌گرداند.
+functionDescription	Returns the character for a Unicode code point.	نویسهٔ متناظر نقطهٔ کد یونیکد را برمی‌گرداند.
+functionDescription	Returns the current date and time.	تاریخ و زمان جاری را برمی‌گرداند.
+functionDescription	Returns the current date.	تاریخ جاری را برمی‌گرداند.
+functionDescription	Returns the date a number of months before or after a date.	تاریخ چند ماه پیش یا پس از یک تاریخ را برمی‌گرداند.
+functionDescription	Returns the date a number of working days away with a custom weekend.	تاریخ با فاصلهٔ چند روز کاری و آخرهفتهٔ سفارشی را برمی‌گرداند.
+functionDescription	Returns the date a number of working days before or after a date.	تاریخ چند روز کاری پیش یا پس از یک تاریخ را برمی‌گرداند.
+functionDescription	Returns the day of the month of a date.	روز ماه یک تاریخ را برمی‌گرداند.
+functionDescription	Returns the day of the week of a date as a number.	روز هفتهٔ تاریخ را به‌صورت عدد برمی‌گرداند.
+functionDescription	Returns the distinct rows or columns of an array.	سطرها یا ستون‌های یکتای آرایه را برمی‌گرداند.
+functionDescription	Returns the element, row or column of an array at the given position.	عنصر، سطر یا ستون آرایه در موقعیت مشخص را برمی‌گرداند.
+functionDescription	Returns the field value of the single record that meets the criteria.	مقدار فیلد تنها رکورد مطابق معیارها را برمی‌گرداند.
+functionDescription	Returns the first characters of a text.	نویسه‌های نخست متن را برمی‌گرداند.
+functionDescription	Returns the fraction of a year between two dates under a day-count basis.	کسر سال میان دو تاریخ را بر اساس مبنای شمارش روز برمی‌گرداند.
+functionDescription	Returns the hour (0-23) of a time.	ساعت (۰ تا ۲۳) زمان را برمی‌گرداند.
+functionDescription	Returns the ISO 8601 week number of a date.	شمارهٔ هفتهٔ ISO 8601 یک تاریخ را برمی‌گرداند.
+functionDescription	Returns the last characters of a text.	نویسه‌های پایانی متن را برمی‌گرداند.
+functionDescription	Returns the last day of the month a number of months away.	آخرین روز ماه با فاصلهٔ چند ماه را برمی‌گرداند.
+functionDescription	Returns the logical value FALSE.	مقدار منطقی FALSE را برمی‌گرداند.
+functionDescription	Returns the logical value TRUE.	مقدار منطقی TRUE را برمی‌گرداند.
+functionDescription	Returns the minute (0-59) of a time.	دقیقهٔ (۰ تا ۵۹) زمان را برمی‌گرداند.
+functionDescription	Returns the month (1-12) of a date.	ماه (۱ تا ۱۲) تاریخ را برمی‌گرداند.
+functionDescription	Returns the nth member of a cube set (no cube connections; #N/A).	عضو nام مجموعهٔ مکعب را برمی‌گرداند (بدون اتصال مکعب؛ #N/A).
+functionDescription	Returns the number identifying an error value, or #N/A if it is not an error.	شمارهٔ معرف مقدار خطا را برمی‌گرداند؛ اگر خطا نباشد #N/A.
+functionDescription	Returns the number of days between two dates.	تعداد روزهای میان دو تاریخ را برمی‌گرداند.
+functionDescription	Returns the phonetic (furigana) text; here the text itself.	متن آوایی (فوریگانا) را برمی‌گرداند؛ اینجا خود متن.
+functionDescription	Returns the position of a value in a row or column with flexible match and search modes.	موقعیت مقدار در سطر یا ستون را با حالت‌های انعطاف‌پذیر تطبیق و جست‌وجو برمی‌گرداند.
+functionDescription	Returns the second (0-59) of a time.	ثانیهٔ (۰ تا ۵۹) زمان را برمی‌گرداند.
+functionDescription	Returns the text that comes after a delimiter.	متن پس از جداکننده را برمی‌گرداند.
+functionDescription	Returns the text that comes before a delimiter.	متن پیش از جداکننده را برمی‌گرداند.
+functionDescription	Returns the Unicode code point of the first character of a text.	نقطهٔ کد یونیکد نخستین نویسهٔ متن را برمی‌گرداند.
+functionDescription	Returns the value if it is text, otherwise empty text.	اگر مقدار متن باشد خود آن، وگرنه متن خالی برمی‌گرداند.
+functionDescription	Returns the value paired with the first condition that is TRUE.	مقدار جفت‌شده با نخستین شرط TRUE را برمی‌گرداند.
+functionDescription	Returns the week number of a date within its year.	شمارهٔ هفتهٔ تاریخ در سال خودش را برمی‌گرداند.
+functionDescription	Returns the Windows-1252 code of the first character of a text.	کد Windows-1252 نخستین نویسهٔ متن را برمی‌گرداند.
+functionDescription	Returns the year of a date.	سال تاریخ را برمی‌گرداند.
+functionDescription	Reverses a logical value.	مقدار منطقی را وارونه می‌کند.
+	Right Border	حاشیهٔ راست
+	Right Margin	حاشیهٔ راست
+	Right margin (in):	حاشیهٔ راست (اینچ):
+functionDescription	Right-tailed chi-squared probability.	احتمال دُم راست کای‌دو.
+functionDescription	Right-tailed F probability.	احتمال دُم راست F.
+functionDescription	Right-tailed Student's t probability.	احتمال دُم راست t استیودنت.
+	Rotate Text Down	چرخش متن به پایین
+	Rotate Text Up	چرخش متن به بالا
+functionDescription	Rounds a number and formats it as text with fixed decimals and optional thousands separators.	عدد را گرد و با اعشار ثابت و جداکننده‌های اختیاری هزارگان به متن قالب‌بندی می‌کند.
+functionDescription	Rounds a number away from zero to a given number of digits.	عدد را دور از صفر تا تعداد رقم مشخص گرد می‌کند.
+functionDescription	Rounds a number down to a multiple of significance.	عدد را رو به پایین به مضرب معناداری گرد می‌کند.
+functionDescription	Rounds a number down to the nearest integer or multiple.	عدد را رو به پایین به نزدیک‌ترین صحیح یا مضرب گرد می‌کند.
+functionDescription	Rounds a number down to the nearest integer.	عدد را رو به پایین به نزدیک‌ترین صحیح گرد می‌کند.
+functionDescription	Rounds a number to a given number of digits, halves away from zero.	عدد را تا تعداد رقم مشخص گرد می‌کند و نیم‌ها را دور از صفر می‌برد.
+functionDescription	Rounds a number to the nearest multiple.	عدد را به نزدیک‌ترین مضرب گرد می‌کند.
+functionDescription	Rounds a number toward negative infinity to a multiple.	عدد را به‌سوی منفی بی‌نهایت به مضرب گرد می‌کند.
+functionDescription	Rounds a number toward positive infinity to a multiple.	عدد را به‌سوی مثبت بی‌نهایت به مضرب گرد می‌کند.
+functionDescription	Rounds a number toward zero to a given number of digits.	عدد را به‌سوی صفر تا تعداد رقم مشخص گرد می‌کند.
+functionDescription	Rounds a number up to a multiple of significance.	عدد را رو به بالا به مضرب معناداری گرد می‌کند.
+functionDescription	Rounds a number up to the nearest integer or multiple.	عدد را رو به بالا به نزدیک‌ترین صحیح یا مضرب گرد می‌کند.
+functionDescription	Rounds away from zero to the nearest even integer.	دور از صفر به نزدیک‌ترین عدد صحیح زوج گرد می‌کند.
+functionDescription	Rounds away from zero to the nearest odd integer.	دور از صفر به نزدیک‌ترین عدد صحیح فرد گرد می‌کند.
+	Row Height	ارتفاع سطر
+	Row height (pixels):	ارتفاع سطر (پیکسل):
+	Row Height…	ارتفاع سطر…
+functionDescription	Row number of a reference.	شمارهٔ سطر یک ارجاع.
+functionArgument	row_delimiter	جداکنندهٔ_سطر
+functionArgument	row_fields	فیلدهای_سطر
+functionArgument	row_index_num	شمارهٔ_اندیس_سطر
+functionArgument	row_num	شمارهٔ_سطر
+functionArgument	row_sort_order	ترتیب_مرتب‌سازی_سطر
+functionArgument	row_total_depth	عمق_جمع_سطر
+functionArgument	rows	سطرها
+	Run\nMacro	اجرای\nماکرو
+functionDescription	Running accumulation of an array.	تجمیع انباشتهٔ آرایه.
+	Running Total	جمع انباشته
+functionArgument	salvage	ارزش_اسقاط
+	Sample	نمونه
+functionDescription	Sample covariance of paired values.	کوواریانس نمونهٔ مقدارهای زوجی.
+functionDescription	Sample skewness.	چولگی نمونه.
+functionDescription	Sample standard deviation counting text as 0 and logicals as 1/0.	انحراف معیار نمونه با درنظرگرفتن متن به‌عنوان ۰ و مقدار منطقی به‌عنوان ۱/۰.
+functionDescription	Sample standard deviation of a field over the matching records.	انحراف معیار نمونهٔ فیلد در رکوردهای مطابق.
+functionDescription	Sample standard deviation.	انحراف معیار نمونه.
+functionDescription	Sample variance counting text as 0 and logicals as 1/0.	واریانس نمونه با درنظرگرفتن متن به‌عنوان ۰ و مقدار منطقی به‌عنوان ۱/۰.
+functionDescription	Sample variance of a field over the matching records.	واریانس نمونهٔ فیلد در رکوردهای مطابق.
+functionDescription	Sample variance.	واریانس نمونه.
+functionArgument	sample_s	موفقیت‌های_نمونه
+Options	Save	ذخیره
+	Save (⌘S)	ذخیره (⌘S)
+	Save .xlsx workbooks automatically after every change	ذخیرهٔ خودکار کارپوشه‌های ‎.xlsx پس از هر تغییر
+	Save a copy as .{format}	ذخیرهٔ نسخه به‌صورت ‎.{format}
+	Save a Copy as Excel Workbook (.xlsx)…	ذخیرهٔ نسخه به‌صورت کارپوشهٔ Excel (.xlsx)…
+	Save as type	نوع ذخیره
+	Save Changes?	تغییرها ذخیره شوند؟
+	Save the active sheet as comma-separated text.	ذخیرهٔ برگهٔ فعال به‌صورت متن جداشده با ویرگول.
+	Save the sheet as a PDF document that keeps its page layout.	ذخیرهٔ برگه به‌صورت سند PDF با حفظ چیدمان صفحه.
+	Save the workbook as a web page.	ذخیرهٔ کارپوشه به‌صورت صفحهٔ وب.
+	Save the workbook under another name or in another folder.	ذخیرهٔ کارپوشه با نام دیگر یا در پوشهٔ دیگر.
+	Saved macro “{name}” ({steps} step)	ماکروی «{name}» ذخیره شد ({steps} گام)
+	Saved macro “{name}” ({steps} steps)	ماکروی «{name}» ذخیره شد ({steps} گام)
+	Scale with Document	تغییر مقیاس همراه سند
+functionArgument	scan_by_column	پیمایش_ستونی
+	Scatter	پراکندگی
+	Scatter or Bubble	پراکندگی یا حبابی
+	Scatter with Lines	پراکندگی با خط‌ها
+	Scenario Manager…	مدیر سناریو…
+functionArgument	schedule	برنامه
+	Scientific	علمی
+	Scope	محدوده
+	Scope (Workbook or sheet name):	محدوده (کارپوشه یا نام برگه):
+	ScreenTip:	نکتهٔ صفحه:
+	Search and run any command	جست‌وجو و اجرای هر فرمان
+	Search Commands	جست‌وجوی فرمان‌ها
+	Search commands	جست‌وجوی فرمان‌ها
+	Search commands (⌘⇧Space)	جست‌وجوی فرمان‌ها (⌘⇧Space)
+	Search:	جستجو:
+functionArgument	search_mode	حالت_جست‌وجو
+functionDescription	Searches a row or column and returns the matching item, row or column from another array.	سطر یا ستون را می‌جوید و مورد، سطر یا ستون مطابق از آرایهٔ دیگر برمی‌گرداند.
+functionArgument	seasonality	فصلی‌بودن
+	Seasonality (auto, 0 for none, or a season length):	فصلی‌بودن (auto، ۰ برای هیچ، یا طول فصل):
+functionDescription	Secant of a complex number.	سکانت عدد مختلط.
+functionDescription	Secant of an angle in radians.	سکانت زاویه بر حسب رادیان.
+functionArgument	second	ثانیه
+	Select a chart first.	ابتدا نموداری انتخاب کنید.
+	Select a printer	یک چاپگر انتخاب کنید
+	Select a Rule Type	انتخاب نوع قاعده
+	Select a Solving Method:	انتخاب روش حل:
+	Select All Sheets	انتخاب همهٔ برگه‌ها
+	Select and move ink and shapes	انتخاب و جابه‌جایی جوهر و شکل‌ها
+	Select Data	انتخاب داده
+	Select Data Source	انتخاب منبع داده
+	Select Data…	انتخاب داده…
+	Select destination and press Enter or choose Paste	مقصد را انتخاب و Enter بزنید یا «چسباندن» را انتخاب کنید
+	Select\nData	انتخاب\nداده
+	Select\nObjects	انتخاب\nاشیا
+	Semicolon	نقطه‌ویرگول
+functionArgument	serial_number	شمارهٔ_سریال
+	Series	سری
+	Series in	سری‌ها در
+	Series{n}	سری{n}
+	Series…	سری…
+functionArgument	set	مجموعه
+	Set cell:	تعیین خانه:
+	Set Objective:	تعیین هدف:
+	Set Print Area	تعیین ناحیهٔ چاپ
+functionArgument	set_expression	عبارت_مجموعه
+functionArgument	settlement	تسویه
+	Share: export or save a copy	اشتراک: صدور یا ذخیرهٔ نسخه
+	Sheet Name	نام برگه
+functionDescription	Sheet number.	شمارهٔ برگه.
+	Sheet Right-to-Left	برگهٔ راست به چپ
+	Sheet structure is locked: sheets can't be added, moved, renamed or deleted.	ساختار برگه قفل است: افزودن، جابه‌جایی، تغییر نام یا حذف برگه‌ها ممکن نیست.
+	Sheet\nName	نام\nبرگه
+	Sheet\nRight-to-Left	برگهٔ\nراست به چپ
+functionArgument	sheet_text	متن_برگه
+	Sheets	برگ‌ها
+	Sheets: {sheets}	برگه‌ها: {sheets}
+	Shift cells down	انتقال خانه‌ها به پایین
+	Shift cells left	انتقال خانه‌ها به چپ
+	Shift cells right	انتقال خانه‌ها به راست
+	Shift cells up	انتقال خانه‌ها به بالا
+functionArgument	shift_amount	میزان_انتقال
+functionDescription	Shifts the bits of a number left (right for negative shifts).	بیت‌های عدد را به چپ جابه‌جا می‌کند (برای انتقال منفی به راست).
+functionDescription	Shifts the bits of a number right (left for negative shifts).	بیت‌های عدد را به راست جابه‌جا می‌کند (برای انتقال منفی به چپ).
+	Short Date	تاریخ کوتاه
+	Show All Notes	نمایش همهٔ یادداشت‌ها
+	Show as % of Grand Total	نمایش به‌صورت درصد جمع کل
+	Show as No Calculation	نمایش بدون محاسبه
+	Show as Rank	نمایش به‌صورت رتبه
+	Show as Running Total	نمایش به‌صورت جمع انباشته
+	Show Detail	نمایش جزئیات
+	Show formula bar	نمایش نوار فرمول
+	Show Formulas	نمایش فرمول‌ها
+	Show Formulas (⌃`)	نمایش فرمول‌ها (⌃`)
+	Show horizontal scroll bar	نمایش نوار پیمایش افقی
+	Show password	نمایش گذرواژه
+	Show sheet tabs	نمایش زبانه‌های برگه
+	Show vertical scroll bar	نمایش نوار پیمایش عمودی
+	Show/Hide Note	نمایش/پنهان‌کردن یادداشت
+	Show\nComments	نمایش\nنظرها
+	Shrink to fit	کوچک‌کردن برای برازش
+functionArgument	sigma	سیگما
+functionArgument	significance	معناداری
+	Simplex LP: for linear models; integer and binary constraints by branch and bound.	Simplex LP: برای مدل‌های خطی؛ محدودیت‌های صحیح و دودویی با روش شاخه و کران.
+functionDescription	Sine of a complex number.	سینوس عدد مختلط.
+functionDescription	Sine of an angle in radians.	سینوس زاویه بر حسب رادیان.
+	Single	یک‌خط
+	Single Accounting	حسابداری تکی
+functionArgument	size	اندازه
+	Skip blanks	ردکردن خانه‌های خالی
+	Slicer	برش‌دهنده
+	Slider	لغزنده
+functionDescription	Slope of the least-squares regression line.	شیب خط رگرسیون کمترین مربعات.
+functionDescription	Smallest number (0 when there are none).	کوچک‌ترین عدد (در نبود عدد، ۰).
+functionDescription	Smallest number in a field of the matching records.	کوچک‌ترین عدد در فیلد رکوردهای مطابق.
+functionDescription	Smallest success count whose cumulative binomial probability reaches alpha.	کوچک‌ترین تعداد موفقیت که احتمال دوجمله‌ای انباشته‌اش به آلفا می‌رسد.
+	Smallest to Largest	از کوچک به بزرگ
+functionDescription	Smallest value among cells that meet every condition.	کوچک‌ترین مقدار میان خانه‌های مطابق همهٔ شرط‌ها.
+functionDescription	Smallest value counting text as 0 and logicals as 1/0.	کوچک‌ترین مقدار با درنظرگرفتن متن به‌عنوان ۰ و مقدار منطقی به‌عنوان ۱/۰.
+	Solve	حل
+	Solver	حل‌کننده
+	Solver Parameters	پارامترهای حل‌کننده
+	Solver Results	نتایج حل‌کننده
+	Sort & Filter	مرتب‌سازی و پالایش
+	Sort &\nFilter	مرتب‌سازی و\nپالایش
+	Sort A to Z	مرتب‌سازی از A تا Z
+	Sort Ascending	مرتب‌سازی صعودی
+	Sort Descending	مرتب‌سازی نزولی
+	Sort On	مرتب‌سازی بر اساس
+	Sort Z to A	مرتب‌سازی از Z تا A
+functionArgument	sort_by	مرتب‌سازی_با
+functionArgument	sort_index	اندیس_مرتب‌سازی
+functionArgument	sort_order	ترتیب_مرتب‌سازی
+functionDescription	Sorts an array by the values of other arrays of matching size.	آرایه را بر اساس مقدارهای آرایه‌های هم‌اندازهٔ دیگر مرتب می‌کند.
+functionDescription	Sorts the rows (or columns) of an array by one or more of its columns.	سطرها (یا ستون‌ها)ی آرایه را بر اساس یک یا چند ستون مرتب می‌کند.
+functionArgument	source	منبع
+	Source:	منبع:
+	Space	فاصله
+	Sparklines	ریزنمودارها
+	Special…	ویژه…
+	Spelling (F7)	املا (F7)
+functionDescription	Spells out a number in Thai words with Baht.	عدد را با واژه‌های تایلندی و بات می‌نویسد.
+	Spin Button	دکمهٔ چرخشی
+functionDescription	Splits text into a grid of columns and rows at the given delimiters.	متن را در جداکننده‌های مشخص به شبکهٔ ستون و سطر تقسیم می‌کند.
+functionDescription	Square of the correlation coefficient.	مربع ضریب همبستگی.
+functionDescription	Square root of a complex number.	ریشهٔ دوم عدد مختلط.
+functionDescription	Square root of the number times pi.	ریشهٔ دوم حاصل‌ضرب عدد و پی.
+	Stacked Area	ناحیه‌ای انباشته
+	Stacked Bar	میله‌ای انباشته
+	Stacked Column	ستونی انباشته
+	Stacked Line	خطی انباشته
+functionDescription	Stacks arrays on top of each other.	آرایه‌ها را روی هم می‌چیند.
+	Standard Colors	رنگ‌های استاندارد
+	Standard column width (pixels):	عرض استاندارد ستون (پیکسل):
+functionDescription	Standard error of predicted y values in a regression.	خطای استاندارد مقدارهای پیش‌بینی‌شدهٔ y در رگرسیون.
+	Standard Errors	خطاهای استاندارد
+functionDescription	Standard normal cumulative probability.	احتمال انباشتهٔ نرمال استاندارد.
+functionDescription	Standard normal density or cumulative probability.	چگالی یا احتمال انباشتهٔ نرمال استاندارد.
+functionDescription	Standard normal density.	چگالی نرمال استاندارد.
+	Standard Width	عرض استاندارد
+functionArgument	standard_dev	انحراف_معیار
+	Standardized Residuals	باقی‌مانده‌های استانداردشده
+functionArgument	start	آغاز
+	Start a conversation:	آغاز گفتگو:
+	Start a new workbook	آغاز کارپوشهٔ جدید
+functionArgument	start_date	تاریخ_آغاز
+functionArgument	start_num	شمارهٔ_آغاز
+functionArgument	start_period	دورهٔ_آغاز
+	Statistic	آماره
+functionArgument	statistic_type	نوع_آماره
+	Statistical	آماری
+functionArgument	stats	آمار
+functionArgument	step	گام
+	Step value:	مقدار گام:
+	Stock	سهام
+	Stop Recording	توقف ضبط
+	Stop value:	مقدار توقف:
+functionDescription	Straight-line depreciation for one period.	استهلاک خط مستقیم برای یک دوره.
+functionDescription	Student's t density or left-tailed probability.	چگالی یا احتمال دُم چپ t استیودنت.
+	Subject to the Constraints:	با رعایت محدودیت‌ها:
+	Submitting print job…	ارسال کار چاپ…
+	Subtotal	جمع جزء
+functionArgument	suffix	پسوند
+	Suggestions:	پیشنهادها:
+	Sum	مجموع
+functionDescription	Sum of a power series.	جمع سری توانی.
+functionDescription	Sum of complex numbers.	جمع عددهای مختلط.
+functionDescription	Sum of squared deviations from the mean.	جمع مربع انحراف‌ها از میانگین.
+functionDescription	Sum-of-years'-digits depreciation for a period.	استهلاک مجموع ارقام سال‌ها برای یک دوره.
+functionArgument	sum_range	بازهٔ_جمع
+	Summarize by Average	خلاصه‌سازی با میانگین
+	Summarize by Count	خلاصه‌سازی با شمارش
+	Summarize by Distinct Count	خلاصه‌سازی با شمارش یکتا
+	Summarize by Max	خلاصه‌سازی با بیشینه
+	Summarize by Min	خلاصه‌سازی با کمینه
+	Summarize by Sum	خلاصه‌سازی با جمع
+	Summary statistics	آمار خلاصه
+functionDescription	Sums the differences of squares of matching elements.	تفاضل مربع عناصر هم‌مکان را جمع می‌کند.
+functionDescription	Sums the squared differences of matching elements.	مربع تفاضل عناصر هم‌مکان را جمع می‌کند.
+functionDescription	Sums the sums of squares of matching elements.	مجموع مربع عناصر هم‌مکان را جمع می‌کند.
+	Sunburst	پرتو خورشیدی
+functionDescription	Swaps the rows and columns of an array.	سطرها و ستون‌های آرایه را جابه‌جا می‌کند.
+	Switch Row/Column	تعویض سطر/ستون
+	Switch\nRow/Column	تعویض\nسطر/ستون
+	t-Test: Paired Two Sample for Means	آزمون t: دو نمونهٔ زوجی برای میانگین‌ها
+	t-Test: Two-Sample Assuming Equal Variances	آزمون t: دو نمونه با فرض واریانس برابر
+	t-Test: Two-Sample Assuming Unequal Variances	آزمون t: دو نمونه با فرض واریانس نابرابر
+	Tab Color	رنگ زبانه
+	Table (⌘T)	جدول (⌘T)
+	Table Design	طراحی جدول
+	Table Styles	سبک‌های جدول
+	Table\nStyles	سبک‌های\nجدول
+functionArgument	table_array	آرایهٔ_جدول
+	Tabular	جدولی
+functionArgument	tails	دُم‌ها
+functionDescription	Tangent of a complex number.	تانژانت عدد مختلط.
+functionDescription	Tangent of an angle in radians.	تانژانت زاویه بر حسب رادیان.
+functionArgument	target	هدف
+functionArgument	target_date	تاریخ_هدف
+functionArgument	text	متن
+	Text Box	جعبهٔ متن
+	Text length	طول متن
+	Text that Contains…	متن شامل…
+	Text to Columns	متن به ستون‌ها
+	Text to\nColumns	متن به\nستون‌ها
+	Text\nBox	جعبهٔ\nمتن
+	The cells tested against the criteria.	خانه‌هایی که با معیار آزموده می‌شوند.
+	The cells to add.	خانه‌های مورد جمع.
+	The cells to add. Left out, the cells of the range are added.	خانه‌های مورد جمع. در صورت حذف، خانه‌های بازه جمع می‌شوند.
+	The cells to average.	خانه‌های مورد میانگین‌گیری.
+	The cells to average. Left out, the cells of the range are averaged.	خانه‌های مورد میانگین‌گیری. در صورت حذف، خانه‌های بازه میانگین‌گیری می‌شوند.
+	The cells to count in.	خانه‌هایی که در آن‌ها شمارش انجام می‌شود.
+	The condition a cell must meet: a number, an expression or text, such as 32, ">32", B4 or "apples".	شرط لازم برای خانه: عدد، عبارت یا متن، مانند 32، ">32"، B4 یا "apples".
+	The condition to check: any value or expression that is TRUE or FALSE.	شرط مورد بررسی: هر مقدار یا عبارتی با نتیجهٔ TRUE یا FALSE.
+functionDescription	The constant pi to 15 digits.	ثابت پی با ۱۵ رقم.
+	The day of the month. Days beyond the month carry into the months after or before.	روز ماه. روزهای خارج از ماه به ماه‌های بعد یا قبل منتقل می‌شوند.
+functionDescription	The formula of a cell as text.	فرمول خانه به‌صورت متن.
+functionDescription	The gamma function.	تابع گاما.
+functionDescription	The k-th largest number in a data set.	عدد بزرگ kام در مجموعهٔ داده.
+functionDescription	The k-th smallest number in a data set.	عدد کوچک kام در مجموعهٔ داده.
+	The month, 1 to 12. Months beyond that carry into the years after or before.	ماه، از ۱ تا ۱۲. ماه‌های بیرون این بازه به سال‌های بعد یا قبل منتقل می‌شوند.
+	The number to round away from zero.	عددی برای گردکردن دور از صفر.
+	The number to round toward zero.	عددی برای گردکردن به‌سوی صفر.
+	The number to round.	عدد مورد گردکردن.
+	The number, date or time to format.	عدد، تاریخ یا زمان مورد قالب‌بندی.
+	The output range already holds data. Replace it with the report?	بازهٔ خروجی از قبل داده دارد. با گزارش جایگزین شود؟
+	The position of the first character to take; the text starts at 1.	موقعیت نخستین نویسه برای برداشتن؛ متن از ۱ آغاز می‌شود.
+	The range or array to return a value from, as long as the lookup array.	بازه یا آرایهٔ بازگرداندن مقدار، هم‌طول آرایهٔ جست‌وجو.
+	The range or array to take a value from.	بازه یا آرایه‌ای برای برداشتن مقدار.
+functionDescription	The reference named by a text string.	ارجاع نام‌برده در رشتهٔ متن.
+	The result when the condition before it is the first that is TRUE.	نتیجه هنگامی که شرط پیش از آن نخستین TRUE باشد.
+	The result when the condition is FALSE. Left out, IF returns FALSE.	نتیجه وقتی شرط FALSE است. در صورت حذف، IF مقدار FALSE برمی‌گرداند.
+	The result when the condition is TRUE.	نتیجه وقتی شرط TRUE است.
+	The result when the value is #N/A.	نتیجه وقتی مقدار #N/A است.
+	The result when the value is an error, such as #N/A, #VALUE! or #DIV/0!.	نتیجه وقتی مقدار خطاست، مانند #N/A، #VALUE! یا #DIV/0!.
+	The row, column or array to search.	سطر، ستون یا آرایهٔ مورد جست‌وجو.
+	The single row or column to search.	تک‌سطر یا تک‌ستون مورد جست‌وجو.
+	The spelling check is complete for the entire sheet.	بررسی املای کل برگه کامل شد.
+functionDescription	The sum of a subset as a fraction of the sum of all the values.	جمع زیرمجموعه به‌صورت کسری از جمع همهٔ مقدارها.
+	The table to search, with the values looked up in its first column.	جدول مورد جست‌وجو با مقدارهای جست‌وجوشونده در ستون نخست.
+	The table to search, with the values looked up in its first row.	جدول مورد جست‌وجو با مقدارهای جست‌وجوشونده در سطر نخست.
+	The text put between the joined values; it may be empty.	متن میان مقدارهای پیوندخورده؛ می‌تواند خالی باشد.
+	The text to remove extra spaces from.	متنی برای حذف فاصله‌های اضافی.
+	The text to take characters from.	متنی برای برداشتن نویسه‌ها.
+	The text whose characters are counted.	متنی که نویسه‌هایش شمرده می‌شوند.
+	The value to find in the first column of the table.	مقدار مورد جست‌وجو در ستون نخست جدول.
+	The value to find in the first row of the table.	مقدار مورد جست‌وجو در سطر نخست جدول.
+	The value to find.	مقدار مورد یافتن.
+	The value to search for.	مقدار مورد جست‌وجو.
+	The value, reference or expression to check for #N/A.	مقدار، ارجاع یا عبارت مورد بررسی برای #N/A.
+	The value, reference or expression to check for an error.	مقدار، ارجاع یا عبارت مورد بررسی برای خطا.
+	The year. A year from 0 to 1899 is counted from 1900.	سال. سال از ۰ تا ۱۸۹۹ از ۱۹۰۰ شمرده می‌شود.
+	Theme Colors	رنگ‌های پوسته
+	Themed Cell Styles	سبک‌های خانه با پوسته
+	Themes	پوسته‌ها
+	Then by	سپس بر پایهٔ
+	There are no conditional formatting rules on this sheet.	در این برگه قاعدهٔ قالب‌بندی شرطی وجود ندارد.
+	There's a problem with this formula: “{formula}”. At character {position}, use “{separator}” between function arguments.	این فرمول مشکلی دارد: «{formula}». در نویسهٔ {position}، میان آرگومان‌های تابع از «{separator}» استفاده کنید.
+	There's a problem with this formula: “{formula}”. Check the formula near character {position}.	این فرمول مشکلی دارد: «{formula}». فرمول را نزدیک نویسهٔ {position} بررسی کنید.
+	thick	ضخیم
+	Thick Bottom Border	حاشیهٔ ضخیم پایین
+	Thick Outside Borders	حاشیه‌های بیرونی ضخیم
+	thin	نازک
+	This equation could not be laid out.	چیدمان این معادله ممکن نشد.
+	This equation is too large to draw.	این معادله برای ترسیم بیش از حد بزرگ است.
+	This month	این ماه
+	This rule type isn't available yet.	این نوع قاعده هنوز موجود نیست.
+	This week	این هفته
+	This workbook	این کارپوشه
+	this workbook	این کارپوشه
+	This workbook has a PivotTable with a Distinct Count value field. In the .xlsx file it is stored as a plain Count plus a marker that only GridCraft reads, so Excel's Refresh turns it into a plain count.	این کارپوشه جدول محوری با فیلد مقدار شمارش یکتا دارد. در فایل ‎.xlsx به‌صورت شمارش ساده همراه علامتی که فقط GridCraft می‌خواند ذخیره می‌شود، پس بازخوانی Excel آن را به شمارش ساده تبدیل می‌کند.
+	This workbook has no scripts or macros.	این کارپوشه اسکریپت یا ماکرو ندارد.
+	Threaded Comments	نظرهای رشته‌ای
+functionArgument	time_text	متن_زمان
+functionArgument	timeline	خط_زمان
+	Timeline range (blank: first column of the selection):	بازهٔ خط زمان (خالی: ستون نخست انتخاب):
+	Title:	عنوان:
+	Titles and Headings	عنوان‌ها و سرفصل‌ها
+	To value:	به مقدار:
+	To:	به:
+functionArgument	to_unit	به_واحد
+	Today	امروز
+	Tomorrow	فردا
+	Too many expansions: infinite loop or need to increase maxExpand setting	تعداد بسط‌ها زیاد است: حلقهٔ بی‌پایان یا نیاز به افزایش تنظیم maxExpand
+	Too many math in a row: expected {expected}, but got {got}	تعداد موارد ریاضی در سطر زیاد است: انتظار {expected} می‌رفت، اما {got} دریافت شد
+	Too many tab characters: &	تعداد نویسهٔ تب زیاد است: &
+functionArgument	top	بالا
+	Top 10 Items	۱۰ مورد بالا
+	Top 10%	۱۰٪ بالا
+	Top Align	تراز بالا
+	Top and Bottom Border	حاشیهٔ بالا و پایین
+	Top and Double Bottom Border	حاشیهٔ بالا و پایین دوتایی
+	Top and Thick Bottom Border	حاشیهٔ بالا و پایین ضخیم
+	Top Border	حاشیهٔ بالا
+	Top Margin	حاشیهٔ بالا
+	Top margin (in):	حاشیهٔ بالا (اینچ):
+	Top/Bottom Rules	قواعد بالا/پایین
+	Top\nAlign	تراز\nبالا
+functionDescription	Total interest paid between two periods.	کل بهرهٔ پرداختی میان دو دوره.
+functionDescription	Total principal repaid between two periods.	کل اصل سرمایهٔ بازپرداخت‌شده میان دو دوره.
+functionArgument	total_depth	عمق_کل
+	Totals	جمع‌ها
+	Trace Dependents	ردگیری وابسته‌ها
+	Trace Error	ردگیری خطا
+	Trace Precedents	ردگیری پیش‌نیازها
+	Transpose	ترانهاده‌کردن
+	Transpose (E)	ترانهاده (E)
+	Treat consecutive delimiters as one	درنظرگرفتن جداکننده‌های پی‌درپی به‌عنوان یکی
+	Treemap	نقشهٔ درختی
+functionArgument	trials	آزمایش‌ها
+functionArgument	triangulation_precision	دقت_مثلث‌بندی
+functionArgument	trim_cols	حذف_ستون‌ها
+functionArgument	trim_rows	حذف_سطرها
+functionDescription	TRUE for references.	برای ارجاع‌ها TRUE است.
+	TRUE leaves empty cells out; FALSE joins them too.	TRUE خانه‌های خالی را کنار می‌گذارد؛ FALSE آن‌ها را نیز پیوند می‌دهد.
+functionDescription	TRUE when a LAMBDA argument was left out.	اگر آرگومان LAMBDA حذف شده باشد TRUE است.
+functionDescription	TRUE when a regular expression matches somewhere in the text.	اگر عبارت منظم در جایی از متن مطابق باشد TRUE است.
+functionDescription	TRUE when an odd number of arguments are TRUE.	اگر تعداد فردی از آرگومان‌ها TRUE باشند TRUE است.
+functionDescription	TRUE when at least one argument is TRUE.	اگر دست‌کم یک آرگومان TRUE باشد TRUE است.
+functionDescription	TRUE when every argument is TRUE.	اگر همهٔ آرگومان‌ها TRUE باشند TRUE است.
+functionDescription	TRUE when the cell has a formula.	اگر خانه فرمول داشته باشد TRUE است.
+functionDescription	TRUE when the integer part of a number is even.	اگر بخش صحیح عدد زوج باشد TRUE است.
+functionDescription	TRUE when the integer part of a number is odd.	اگر بخش صحیح عدد فرد باشد TRUE است.
+functionDescription	TRUE when the value is a number.	اگر مقدار عدد باشد TRUE است.
+functionDescription	TRUE when the value is any error other than #N/A.	اگر مقدار هر خطایی جز #N/A باشد TRUE است.
+functionDescription	TRUE when the value is any error.	اگر مقدار هر خطایی باشد TRUE است.
+functionDescription	TRUE when the value is anything other than text.	اگر مقدار هر چیزی جز متن باشد TRUE است.
+functionDescription	TRUE when the value is text.	اگر مقدار متن باشد TRUE است.
+functionDescription	TRUE when the value is the #N/A error.	اگر مقدار خطای #N/A باشد TRUE است.
+functionDescription	TRUE when the value is TRUE or FALSE.	اگر مقدار TRUE یا FALSE باشد TRUE است.
+functionDescription	TRUE when the value refers to an empty cell.	اگر مقدار به خانهٔ خالی ارجاع دهد TRUE است.
+functionDescription	TRUE when two texts are identical, including case.	اگر دو متن دقیقاً یکسان، حتی از نظر بزرگی حروف، باشند TRUE است.
+	Two-sided printing	چاپ دورو
+	Two-sided: long edge	دورو: لبهٔ بلند
+	Two-sided: short edge	دورو: لبهٔ کوتاه
+functionDescription	Two-tailed inverse of Student's t distribution.	وارون دودمی توزیع t استیودنت.
+functionDescription	Two-tailed probability that two variances do not differ.	احتمال دودمی برابر بودن دو واریانس.
+functionDescription	Two-tailed Student's t probability.	احتمال دودمی t استیودنت.
+functionArgument	type	نوع
+	Type (custom format code):	نوع (کد قالب سفارشی):
+	Type a command, e.g. freeze, chart, bold…	فرمانی بنویسید، مثلاً ثابت‌کردن، نمودار، پررنگ…
+	Type to filter…	برای پالایش تایپ کنید…
+functionArgument	type_text	متن_نوع
+	Undefined control sequence: {name}	دنبالهٔ کنترلی تعریف‌نشده: {name}
+	Underline (⌘U)	زیرخط (⌘U)
+	Undo (⌘Z)	واگرد (⌘Z)
+	Undo list	فهرست واگرد
+	Unexpected end of CD row after @	پایان غیرمنتظرهٔ سطر CD پس از @
+	Unexpected end of input in a macro argument	پایان غیرمنتظرهٔ ورودی در آرگومان ماکرو
+	Unfreeze Panes	لغو ثابت‌کردن پنل‌ها
+	Unhide	آشکارکردن
+	Unhide Columns	آشکارکردن ستون‌ها
+	Unhide Rows	آشکارکردن سطرها
+	Unhide sheet:	آشکارکردن برگه:
+	Unhide Sheet…	آشکارکردن برگه…
+	Unhide…	آشکارکردن…
+functionArgument	unit	واحد
+	Unknown CD directive: @{directive}	دستور CD ناشناخته: @{directive}
+	Unknown column alignment: {alignment}	ترازبندی ستون ناشناخته: {alignment}
+	Unlock with password	بازکردن قفل با گذرواژه
+	Unmerge Cells	لغو ادغام خانه‌ها
+	Unprotect Sheet	لغو محافظت برگه
+	Unprotect Sheet…	لغو محافظت برگه…
+	Unprotect Workbook	لغو محافظت کارپوشه
+	Unprotect\nSheet	لغو محافظت\nبرگه
+functionArgument	upper_limit	حد_بالا
+functionArgument	url	نشانی
+	Use a field's menu to move it between areas:	برای جابه‌جایی فیلد میان ناحیه‌ها از منوی آن استفاده کنید:
+	Use a formula to determine which cells to format	استفاده از فرمول برای تعیین خانه‌های مورد قالب‌بندی
+	Use AutoFilter	استفاده از پالایهٔ خودکار
+	Use function	استفاده از تابع
+	Use in Formula	استفاده در فرمول
+	Use Relative References	استفاده از ارجاع‌های نسبی
+	Validation	اعتبارسنجی
+functionArgument	value	مقدار
+	Value Of:	مقدار:
+functionArgument	value_if_error	مقدار_در_خطا
+functionArgument	value_if_false	مقدار_در_نادرست
+functionArgument	value_if_na	مقدار_در_ناموجود
+functionArgument	value_if_true	مقدار_در_درست
+	Values	مقدارها
+functionArgument	values	مقدارها
+	Values (V)	مقدارها (V)
+functionDescription	Values along a fitted exponential growth curve.	مقدارها روی منحنی رشد نمایی برازش‌شده.
+functionDescription	Values along a least-squares linear fit.	مقدارها روی برازش خطی کمترین مربعات.
+	Values and number formats	مقدارها و قالب‌های عدد
+	Values range (blank: second column of the selection):	بازهٔ مقدارها (خالی: ستون دوم انتخاب):
+	Variable 1 Range:	بازهٔ متغیر ۱:
+	Variable 2 Range:	بازهٔ متغیر ۲:
+functionArgument	vector	بردار
+	Version, contributors and the AI models that helped	نسخه، مشارکت‌کنندگان و مدل‌های هوش مصنوعی کمک‌کننده
+functionDescription	Vertical array of all the most frequent numbers.	آرایهٔ عمودی همهٔ عددهای با بیشترین فراوانی.
+	Vertical axis title:	عنوان محور عمودی:
+	Vertical Text	متن عمودی
+Sheet Options	View	نما
+	Visible cells only	فقط خانه‌های دیدنی
+	Warning Text	متن هشدار
+	Watch Window	پنجرهٔ پایش
+	Watch\nWindow	پنجرهٔ\nپایش
+	Waterfall	آبشاری
+	Web Page (*.html)	صفحهٔ وب (*.html)
+	Web Page (.html)	صفحهٔ وب (.html)
+	Weekday	روز هفته
+functionArgument	weekend	آخر_هفته
+functionDescription	Weibull density or probability.	چگالی یا احتمال وایبول.
+	What to return when nothing matches. Left out, the result is #N/A.	نتیجه وقتی مطابقتی نیست. در صورت حذف، نتیجه #N/A است.
+	What-If Analysis	تحلیل فرضی
+	What-If\nAnalysis	تحلیل\nفرضی
+	Which column of the table to return a value from; its first column is 1.	ستون جدول برای بازگرداندن مقدار؛ ستون نخست ۱ است.
+	Which column to return, counting from 1; 0 returns the whole row.	شمارهٔ ستون خروجی از ۱؛ مقدار ۰ کل سطر را برمی‌گرداند.
+	Which row of the table to return a value from; its first row is 1.	سطر جدول برای بازگرداندن مقدار؛ سطر نخست ۱ است.
+	Which row to return, counting from 1; 0 returns the whole column.	شمارهٔ سطر خروجی از ۱؛ مقدار ۰ کل ستون را برمی‌گرداند.
+	Which value to return, counting from 1.	شمارهٔ مقدار خروجی از ۱.
+	White - Green	سفید، سبز
+	White - Red	سفید، قرمز
+	White-Green Scale	طیف سفید، سبز
+	Whole number	عدد صحیح
+functionArgument	whole_number	عدد_صحیح
+	Wide	پهن
+functionArgument	width	عرض
+	Width: {chars} ({pixels} pixels)	عرض: {chars} ({pixels} پیکسل)
+	Win/Loss	برد/باخت
+	with	با
+	Within workbook	درون کارپوشه
+functionArgument	within_text	درون_متن
+	without {key}: another macro took it while recording	بدون {key}: ماکروی دیگری هنگام ضبط آن را گرفت
+	Workbook	کارپوشه
+	Workbook calculation	محاسبهٔ کارپوشه
+	Workbook Statistics	آمار کارپوشه
+	Workbook\nStatistics	آمار\nکارپوشه
+	Wrap Text	شکستن متن
+	Wrap text	شکستن متن
+functionArgument	wrap_count	تعداد_شکست
+functionDescription	Writes a number in another base, padded with zeros.	عدد را در مبنای دیگر با افزودن صفر می‌نویسد.
+functionArgument	x	x
+functionArgument	x_num	عدد_x
+functionArgument	x_range	بازهٔ_x
+functionArgument	xml	xml
+functionArgument	xpath	xpath
+functionArgument	y	y
+functionDescription	Y-intercept of the least-squares regression line.	عرض از مبدأ خط رگرسیون کمترین مربعات.
+functionArgument	y_num	عدد_y
+	Year	سال
+functionArgument	year	سال
+	Yellow Fill with Dark Yellow Text	پُرکردن زرد با متن زرد تیره
+	Yesterday	دیروز
+functionDescription	Yield of a security paying periodic interest.	بازده اوراق بهادار با بهرهٔ دوره‌ای.
+functionDescription	Yield of a security with an odd first period.	بازده اوراق بهادار با دورهٔ نخست نامنظم.
+functionDescription	Yield of a security with an odd last period.	بازده اوراق بهادار با دورهٔ آخر نامنظم.
+functionDescription	Yield of a Treasury bill.	بازده اسناد خزانه.
+functionArgument	yld	بازده
+functionArgument	z	z
+	Z to A	از Z تا A
+functionDescription	Z-score of a value.	امتیاز z مقدار.
+	Zeros	صفرها
+	Zoom to 100%	بزرگ‌نمایی به ۱۰۰٪
+	Zoom to Selection	بزرگ‌نمایی روی انتخاب
+	Zoom to\nSelection	بزرگ‌نمایی به\nانتخاب
+	Zoom…	بزرگ‌نمایی…
+	{command} needs {count} premise(s), but only {available} available	{command} به {count} مقدمه نیاز دارد، اما فقط {available} موجود است
+	{command} valid only as a supported bussproofs command within prooftree	{command} فقط به‌عنوان فرمان پشتیبانی‌شدهٔ bussproofs در prooftree معتبر است
+	{command} valid only within array environment	{command} فقط در محیط array معتبر است
+	{count} cell(s) found	{count} خانه یافت شد
+	{count} engine commands are available. See docs/mcp.md and docs/control-protocol.md.	{count} فرمان موتور در دسترس است. docs/mcp.md و docs/control-protocol.md را ببینید.
+	{n} days ago	{n} روز پیش
+	{n} months ago	{n} ماه پیش
+	{n} weeks ago	{n} هفته پیش
+	{n} years ago	{n} سال پیش
+	{subarray} can contain only one column	{subarray} فقط یک ستون می‌پذیرد
+	£ English (United Kingdom)	£ انگلیسی (بریتانیا)
+	¥ Japanese	¥ ژاپنی
+	— 1 step	، ۱ گام
+	— VBA project (preserved, not run)	، پروژهٔ VBA (حفظ‌شده، اجرا نمی‌شود)
+	— {steps} steps	، {steps} گام
+	€ Euro	€ یورو
