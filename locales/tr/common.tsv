@@ -19,6 +19,12 @@
 	24 bits/pixel	24 bit/piksel
 	32 bits/pixel	32 bit/piksel
 	8 bit	8 bitlik
+	A font from {installed} is being removed. Try again when that finishes.	{installed} kaynağından yüklenmiş bir yazı tipi kaldırılıyor. İşlem tamamlandığında yeniden deneyin.
+	A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools.	Yazı tipi deposunun dışında yüklenmiş bir yazı tipi, {family} ailesinin veya stillerinden birinin adını zaten taşıyor ve yazı tipi deposu onu değiştiremez. {source} sürümünü yüklemek için önce o yazı tipini sisteminizin yazı tipi araçlarıyla kaldırın.
+	A font installed outside the font store has this name. Remove it with your system's font tools to install this one.	Yazı tipi deposunun dışında yüklenmiş bir yazı tipi bu adı taşıyor. Bunu yüklemek için onu sisteminizin yazı tipi araçlarıyla kaldırın.
+	A newer font list couldn't be used in full, so the list in use stays.	Daha yeni bir yazı tipi listesi tam olarak kullanılamadı, bu yüzden kullanımdaki liste korunuyor.
+	A newer font list failed its check, so it wasn't used.	Daha yeni bir yazı tipi listesi denetimden geçemedi, bu yüzden kullanılmadı.
+	A newer font list needs an app update.	Daha yeni bir yazı tipi listesi için uygulamanın güncellenmesi gerekiyor.
 	About	Hakkında
 	Absolute	Mutlak
 	Absolute Colorimetric	Mutlak Kolorimetrik
@@ -52,6 +58,8 @@
 	All Layers	Tüm Katmanlar
 	All pages	Tüm sayfalar
 	All Slices	Tüm Dilimler
+	Allow Downloads	İndirmelere İzin Ver
+	Allow font downloads?	Yazı tipi indirmelerine izin verilsin mi?
 	Alpha	Alfa
 	Alt	Alternatif
 	Always	Her zaman
@@ -61,6 +69,7 @@
 	Angle:	Açı:
 	Animation	Animasyon
 	Animation effects	Animasyon efektleri
+	Answer the question about downloads first.	Önce indirmelerle ilgili soruyu yanıtlayın.
 	Anti-Alias	Kenar Yumuşatma
 	Anti-alias	Kenar yumuşatma
 	Any	Herhangi biri
@@ -71,6 +80,8 @@
 	Apply Character Style	Karakter Stili Uygula
 	Apply Data Set	Veri Kümesini Uygula
 	Apply to:	Uygula:
+	Apply {family}	{family} yazı tipini uygula
+	Apply {style}	{style} stilini uygula
 	Arc	Yay
 	Area	Alan
 	Arrange	Sırala
@@ -148,7 +159,11 @@
 	Bullet	Madde İşareti
 	Burlap	Çuval bezi
 	Calculate	Hesapla
+	Can't open the font list	Yazı tipi listesi açılamıyor
 	Cancel	İptal
+	Cancel the download	İndirmeyi iptal et
+	Cancel the download of {family}	{family} yazı tipinin indirilmesini iptal et
+	Cancel the download of {style}	{style} stilinin indirilmesini iptal et
 	Canvas	Kanvas
 	Caption	Başlık
 	Cascade	Çağlayan
@@ -243,11 +258,16 @@
 	Corner	Köşe
 	Corners	Köşeler
 	Correction	Düzeltme
+	Couldn't check for a newer font list. Showing the built-in list.	Daha yeni bir yazı tipi listesi olup olmadığı denetlenemedi. Yerleşik liste gösteriliyor.
+	Couldn't check for a newer font list. Showing the list from {date}.	Daha yeni bir yazı tipi listesi olup olmadığı denetlenemedi. {date} tarihli liste gösteriliyor.
 	Couldn't open {name}: {e}	{name} açılamadı: {e}
+	Couldn't remove copies from your system's fonts folder: {error}	Kopyalar sisteminizin yazı tipleri klasöründen kaldırılamadı: {error}
+	Couldn't save where this family should be available: {error}	Bu ailenin nerede kullanılabileceği kaydedilemedi: {error}
 	Country	Ülke
 	Crack Brightness	Çatlak Parlaklığı
 	Crack Depth	Çatlak Derinliği
 	Crack Spacing	Çatlak Aralığı
+	Craft apps stop using this font. Documents that use it show another font in its place.	Craft uygulamaları bu yazı tipini artık kullanmaz. Onu kullanan belgelerde yerine başka bir yazı tipi gösterilir.
 	Create	Oluştur
 	Create Clipping Mask	Kırpma Maskesi Oluştur
 	Crop	Kırp
@@ -336,6 +356,7 @@
 	Double-click	Çift tıklama
 	Down	Aşağı
 	Download	İndir
+	Download canceled.	İndirme iptal edildi.
 	Draft	Taslak
 	Draw	Çiz
 	Drop Shadow	Alt Gölge
@@ -417,6 +438,8 @@
 	Fill	Doldur
 	Fill:	Doldurun:
 	Filter	Filtre
+	Filters are narrowing the list. Clear them to search every font.	Filtreler listeyi daraltıyor. Tüm yazı tiplerinde aramak için filtreleri temizleyin.
+@plural	Filters: {n} on|Filters: {n} on	Filtreler: {n} açık|Filtreler: {n} açık
 	Find	Bul
 	Find and Replace	Bul ve Değiştir
 	Find Next	Sonrakini Bul
@@ -437,6 +460,7 @@
 	Focus	Odaklanma
 	Folder	Klasör
 	Font	Yazı Tipi
+	Font list from {date}	Yazı tipi listesinin tarihi: {date}
 	Font Size	Yazı Tipi Boyutu
 	Font size	Yazı tipi boyutu
 	Font Size:	Yazı Tipi Boyutu:
@@ -511,6 +535,7 @@
 	Hide	Gizle
 	Hide All	Tümünü Gizle
 	Hide Grid	Izgarayı Gizle
+	Hide installed fonts	Yüklü yazı tiplerini gizle
 	Hide Others	Diğerlerini Gizle
 	High	Yüksek
 	High Pass	Yüksek Geçiş
@@ -547,6 +572,7 @@
 	Insert	Ekle
 	Inside	İçeride
 	Inspect Document	Belgeyi İncele
+	Install All	Tümünü Yükle
 	Install Plug-in	Eklentiyi Yükle
 	Install Plug-in…	Eklentiyi Yükle…
 	Intensity	Yoğunluk
@@ -593,6 +619,7 @@
 	Leading	Lider
 	Left	Sol
 	Left Diagonal	Sol Çapraz
+	Left in your system's fonts folder because the copies changed: {files}	Kopyalar değiştiği için sisteminizin yazı tipleri klasöründe bırakıldı: {files}
 	Left:	Sol:
 	Legal	Yasal
 	Length	Uzunluk
@@ -609,6 +636,7 @@
 	Levels…	Düzeyler…
 	Libraries	Kütüphaneler
 	Library	Kütüphane
+	License text	Lisans metni
 	Light	Açık
 	Light Blue	Açık Mavi
 	Light Direction	Işık Yönü
@@ -691,6 +719,8 @@
 	Monitor RGB	RGB'yi izleyin
 	Monochrome	Tek renkli
 	More	Daha Fazla
+	More Install All options	Tümünü Yükle için diğer seçenekler
+	More options for {family}	{family} için diğer seçenekler
 	Mosaic	Mozaik
 	Mosaic Tiles	Mozaik Fayans
 	Motion	Hareket
@@ -731,6 +761,7 @@
 	No Document	Belge Yok
 	No document	Belge yok
 	No document open	Hiçbir belge açık değil
+	No fonts match “{text}”	“{text}” ile eşleşen yazı tipi yok
 	No limit	Sınır yok
 	No matches.	Eşleşme yok.
 	No matching commands	Eşleşen komut yok
@@ -753,6 +784,7 @@
 	Omit	Atla
 	On	Açık
 	Only Web Colors	Yalnızca Web Renkleri
+	Only you can make this change, with your own click or key press. An automation client can't.	Bu değişikliği yalnızca siz, kendi tıklamanızla veya tuşa basarak yapabilirsiniz. Bir otomasyon istemcisi yapamaz.
 	Opacity	Opaklık
 	Opacity:	Opaklık:
 	Open	Aç
@@ -847,6 +879,7 @@
 	Press keys…	Tuşlara basın…
 	Pressure	Basınç
 	Preview	Önizleme
+	Preview of {family} unavailable	{family} önizlemesi kullanılamıyor
 	Previous	Önceki
 	Previous Change	Önceki Değişiklik
 	Previous Page	Önceki sayfa
@@ -903,12 +936,14 @@
 	Remove	Kaldır
 	Remove Background	Arka Planı Kaldır
 	Remove from favorites	Favorilerden kaldır
+	Remove {family}?	{family} kaldırılsın mı?
 	Rename	Yeniden adlandır
 	Rename Group…	Grubu Yeniden Adlandır…
 	Rename Style	Stili Yeniden Adlandır
 	Rename…	Yeniden adlandır…
 	Repeat	Tekrarla
 	Replace	Değiştir
+	Replace {family}?	{family} değiştirilsin mi?
 	Replace:	Değiştirilecek:
 	Reply	Yanıtla
 	Report	Rapor
@@ -947,7 +982,9 @@
 	Rulers	Cetveller
 	Rulers & Grids	Cetveller ve Izgaralar
 	Russian	Rusça
+	Same name installed	Aynı adlı yazı tipi yüklü
 	Sample Size	Örnek Boyutu
+	Samples load when you reconnect.	Yeniden bağlandığınızda örnekler yüklenir.
 	Sandstone	Kumtaşı
 	Saturation	Doygunluk
 	Save	Kaydet
@@ -973,6 +1010,7 @@
 	Search	Ara
 	Security	Güvenlik
 	Select	Seç
+	Select a font to see its styles.	Stillerini görmek için bir yazı tipi seçin.
 	Select All	Tümünü Seç
 	Select Objects	Nesneleri Seç
 	Select:	Seçin:
@@ -1009,8 +1047,11 @@
 	Show Grid	Izgarayı Göster
 	Show Guides	Kılavuzları Göster
 	Show in Folder	Klasörde Göster
+	Show Installed	Yüklü Olanları Göster
+	Show License Text	Lisans Metnini Göster
 	Show Mask	Maskeyi Göster
 	Show Mesh	Mesh'i Göster
+	Show Notice	Yasal Bildirimi Göster
 	Show Rulers	Cetvelleri Göster
 	Show rulers	Cetvelleri göster
 	Show:	Göster:
@@ -1036,6 +1077,7 @@
 	Soften	Yumuşat
 	Softness	Yumuşaklık
 	Solarize	Solarizasyon
+	Some styles haven't been copied to your system's fonts folder yet	Bazı stiller henüz sisteminizin yazı tipleri klasörüne kopyalanmadı
 	Sort	Sırala
 	Sort by	Sıralama ölçütü
 	Source	Kaynak
@@ -1108,10 +1150,16 @@
 	Text color	Metin rengi
 	Text:	Metin:
 	Texture	Doku
+	The font list offered is older than the one in use, so it wasn't used.	Sunulan yazı tipi listesi kullanımdakinden daha eski, bu yüzden kullanılmadı.
+	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	Şu ailelerin yazı tipleri sisteminizin yazı tipleri klasöründe güncellenemedi: {families}. Nedenini görmek için bir aileyi açın.
+	The list on this computer is damaged. Your installed fonts still work.	Bu bilgisayardaki liste hasarlı. Yüklü yazı tipleriniz çalışmaya devam eder.
 	The passwords don't match.	Parolalar eşleşmiyor.
+	The {source} family of this name is installed. Install offers to replace it.	Aynı adlı aile {source} kaynağından yüklü. Yükle, onu değiştirmeyi önerir.
 	Theme	Tema
+	There are no font files to remove.	Kaldırılacak yazı tipi dosyası yok.
 	Thickness	Kalınlık
 	This document has no bookmarks.	Bu belgede yer işareti yok.
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	Bu aile, eklediğiniz bir kaynaktan geliyor ({url}). Craft, bu kaynağın yazı tiplerini veya lisanslarını incelemez.
 	Threshold	Eşik
 	Thumbnails	Küçük Resimler
 	Tile	Fayans
@@ -1141,6 +1189,7 @@
 	Transparent	Şeffaf
 	Trap…	Tuzak…
 	Triangle	Üçgen
+	Try {family} again	{family} için yeniden dene
 	Turbulent	Çalkantılı
 	Twirl	Burgu
 	Twist	Büküm
@@ -1213,6 +1262,7 @@
 	Yellow	Sarı
 	Yes	Evet
 	yesterday	dün
+	You're offline	Çevrimdışısınız
 	Your changes will be lost if you don't save them.	Kaydetmezseniz değişiklikleriniz kaybolur.
 	Zoom	Yakınlaştırma
 	Zoom In	Yakınlaştır
@@ -1220,6 +1270,13 @@
 	Zoom Out	Uzaklaştır
 	Zoom out	Uzaklaştır
 	Zoom Tool	Yakınlaştırma Aracı
+	{family} can't be installed	{family} yüklenemiyor
+	{family} couldn't be removed: {error}	{family} kaldırılamadı: {error}
+	{family} from {installed} is being installed. When that is done, you can replace it with the {source} version.	{family}, {installed} kaynağından yükleniyor. İşlem tamamlandığında onu {source} sürümüyle değiştirebilirsiniz.
+	{family} is already installed from {installed}. Replace it with the {source} version?	{family}, {installed} kaynağından zaten yüklü. {source} sürümüyle değiştirilsin mi?
+	{family} is installed.	{family} yüklendi.
+	{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app.	{family} yazı tipinin boyutu {size}. Yazı tipi, eklediğiniz {source} kaynağının sunucusu olan {host} üzerinden indirilir. Yanıtınız tüm ArtCraft uygulamaları için geçerlidir.
+	{family} is {size} from {source}. Your answer applies to every ArtCraft app.	{family} yazı tipinin boyutu {size}, kaynağı {source}. Yanıtınız tüm ArtCraft uygulamaları için geçerlidir.
 @plural	{n} byte|{n} bytes	{n} bayt|{n} bayt
 	{n} files	{n} dosya
 	{n} h ago	{n} sa önce
@@ -1227,4 +1284,8 @@
 @plural	{n} Layer|{n} Layers	{n} Katman|{n} Katman
 	{n} min ago	{n} dk önce
 @plural	{n} step|{n} steps	{n} adım|{n} adım
+	{shown} of {total} families	{shown} / {total} aile
+	{styles}, {size}	{styles}, {size}
+	{what}, {percent}% of {size}	{what}, %{percent} (toplam {size})
+	{what}: {error}	{what}: {error}
 	−Bin	−Bin
