@@ -181,6 +181,7 @@
 @msg	a preset named `{_1}` exists	esiste già un preset denominato `{_1}`
 	A saved copy of the selected preset	Una copia salvata del preset selezionato
 @msg	a slice size must be a positive number of points	la dimensione di una sezione deve essere un numero positivo di punti
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Le sorgenti che aggiungi non sono verificate: aggiungi solo indici di cui ti fidi. Ogni font viene comunque controllato in base al suo indice prima di essere usato.
 @msg	a spine keeps at least two points	una dorsale mantiene almeno due punti
 @msg	a stream runs past the end	uno stream prosegue oltre la fine
 @msg	a stream's length is wrong	la lunghezza di uno stream è errata
@@ -198,6 +199,7 @@
 	Activate Document	Attiva documento
 	Active Perspective Plane	Piano prospettico attivo
 @msg	add a format to export	aggiungi un formato di esportazione
+	Add a source	Aggiungi una sorgente
 	Add Anchor (Pen)	Aggiungi ancoraggio (Penna)
 	Add Anchor Point	Aggiungi punto di ancoraggio
 	Add Anchor Point Tool	Strumento Aggiungi punto di ancoraggio
@@ -230,6 +232,7 @@
 	Add to Selection	Aggiungi alla selezione
 	Add to the Current Shortcuts	Aggiungi alle scelte rapide attuali
 	Add Used Colors	Aggiungi colori usati
+	Added. It downloads once downloads are allowed.	Sorgente aggiunta. Verrà scaricata quando i download saranno consentiti.
 	Additional Fonts Folder	Cartella font aggiuntivi
 	Additional Plug-ins Folder	Cartella plug-in aggiuntivi
 	Adjust Adjoining Width Points	Regola punti di larghezza adiacenti
@@ -256,6 +259,7 @@
 	Alignment Guides	Guide di allineamento
 	All	Tutto
 	All Artwork Above	Tutta la grafica soprastante
+	All categories	Tutte le categorie
 	All colours are within the CMYK gamut	Tutti i colori rientrano nella gamma CMYK
 	All in One Folder	Tutto in una cartella
 	All on Active Artboard	Tutto nella tavola da disegno attiva
@@ -264,9 +268,13 @@ file-filter	All placeable files	Tutti i file inseribili
 	All printer's marks	Tutti i segni di stampa
 file-filter	All readable files	Tutti i file leggibili
 	All Scripts	Tutti i sistemi di scrittura
+	All sources	Tutte le sorgenti
 	All Text Objects	Tutti gli oggetti di testo
 	All the art	Tutta la grafica
 	All Tools	Tutti gli strumenti
+	Allow downloads to update	Consenti i download per aggiornare
+	Allow font downloads	Consenti download dei font
+	Alphabet	Alfabeto
 @msg	already editing a pattern	è già in corso la modifica di un motivo
 	Alt:	Alt:
 	Alter Paths for Appearance	Modifica tracciati in base all'aspetto
@@ -295,6 +303,8 @@ file-filter	All readable files	Tutti i file leggibili
 	Anti-aliasing:	Anti-aliasing:
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art o type
 	Any Kind	Qualsiasi tipo
+	Any language	Qualsiasi lingua
+	Any script	Qualsiasi scrittura
 	Appearance Attribute	Attributo aspetto
 	Appearance Item	Elemento aspetto
 	Appearance of Black	Aspetto del nero
@@ -377,6 +387,7 @@ file-filter	All readable files	Tutti i file leggibili
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	percorso di automazione rifiutato: risale (..) da una cartella che non esiste: {path}
 @msg	automation path rejected: path is empty	percorso di automazione rifiutato: il percorso è vuoto
 @msg	automation path rejected: reserved device names are not allowed: {path}	percorso di automazione rifiutato: i nomi di dispositivo riservati non sono consentiti: {path}
+	Available to all apps	Disponibile per tutte le app
 	Average…	Media…
 	Away from the Line	Lontano dalla linea
 	Axis	Asse
@@ -491,6 +502,7 @@ axis	Both	Entrambi
 @msg	can't parse shortcut `{c}`	impossibile interpretare la scelta rapida `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	impossibile interpretare la scelta rapida `{s}` per `{k}`
 	Can't print these settings: see the Summary	Impossibile stampare con queste impostazioni: vedi il Riepilogo
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Impossibile raggiungere il server delle anteprime {server}: {error}. Controlla l’indirizzo in Impostazioni → Avanzate.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	impossibile salvare la versione {0}: VectorCraft scrive le versioni da {MIN_VERSION} a {VERSION}
 	Can't save “{name}”.	Impossibile salvare «{name}».
 @msg	can't write .{ext} images	impossibile scrivere immagini .{ext}
@@ -514,6 +526,7 @@ axis	Both	Entrambi
 	Change to Global Rulers	Passa a righelli globali
 	Change to Left-to-Right Layout	Passa al layout da sinistra a destra
 	Change to Right-to-Left Layout	Passa al layout da destra a sinistra
+	Changed since added	Modificata dopo l’aggiunta
 	Changed since the last Refresh.	Modificato dall'ultimo aggiornamento.
 	Changes allowed:	Modifiche consentite:
 	Changes made since it was last saved will be lost.	Le modifiche apportate dall'ultimo salvataggio andranno perse.
@@ -560,7 +573,9 @@ axis	Both	Entrambi
 	Clear Amount	Quantità di chiarezza
 	Clear Appearance	Cancella aspetto
 	Clear Events	Cancella eventi
+	Clear Filters	Cancella filtri
 	Clear Overrides	Cancella sostituzioni
+	Clear Search	Cancella ricerca
 	Click	Clic
 	Click an anchor point	Fai clic su un punto di ancoraggio
 	Click or drag	Fai clic o trascina
@@ -740,15 +755,22 @@ axis	Both	Entrambi
 @msg	could not decode image: {0}	impossibile decodificare l'immagine: {0}
 	Couldn't copy to the system clipboard: {e}	Impossibile copiare negli appunti di sistema: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Impossibile copiare negli appunti di sistema: {e}
+	Couldn't copy to your system's fonts folder: {error}	Impossibile copiare nella cartella dei font di sistema: {error}
+	Couldn't download	Impossibile scaricare
+	Couldn't install	Impossibile installare
 	Couldn't paste from the clipboard: {e}	Impossibile incollare dagli appunti: {e}
 @msg	Couldn't paste from the clipboard: {e}	Impossibile incollare dagli appunti: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Impossibile inserire {name}: il documento su cui è stato rilasciato è stato chiuso
 @msg	Couldn't place {name}: {e}	Impossibile inserire {name}: {e}
 @msg	Couldn't read {name}: {e}	Impossibile leggere {name}: {e}
+	Couldn't remove	Impossibile rimuovere
 	Couldn't save recovery data: {e}	Impossibile salvare i dati di recupero: {e}
 @msg	Couldn't save recovery data: {e}	Impossibile salvare i dati di recupero: {e}
+	Couldn't update system fonts	Impossibile aggiornare i font di sistema
 	Couldn't {} {name}: {e}	Impossibile {} {name}: {e}
 	Cove	Guscio
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager scarica {family} ({size}) da {host}, il server di {source}, una sorgente che hai aggiunto, e controlla ogni file prima di usarlo.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager scarica {family} ({size}) da {source} e controlla ogni file prima di usarlo.
 	Craquelure	Craquelé
 	Craquelure…	Craquelé…
 	Create Compound Path From Ellipses	Crea tracciato composto dalle ellissi
@@ -891,6 +913,7 @@ axis	Both	Entrambi
 	Delete “{name}”?	Eliminare “{name}”?
 	Depth:	Profondità:
 	Descender	Discendente
+	Designed by {designer}	Disegnato da {designer}
 	Design…	Design…
 	Desired	Desiderato
 	Destination Folder:	Cartella di destinazione:
@@ -973,11 +996,16 @@ axis	Both	Entrambi
 	Double-click to insert	Fai doppio clic per inserire
 	Double-click to rename	Fai doppio clic per rinominare
 	Double-click to target the contents	Fai doppio clic per impostare il contenuto come destinazione
+	Download from {source}?	Scaricare da {source}?
 	Download:	Download:
 @msg	Downloaded {_1} file(s)	File scaricati: {_1}
 	Downloaded {what}	Download completato: {what}
 @msg	Downloaded {what}	Scaricato {what}
 	Downloaded {} file(s)	File scaricati: {}
+	Downloading	Download in corso
+	Downloading the sources…	Download delle sorgenti in corso…
+	Downloads are off	I download sono disattivati
+	Downloads stay allowed until you turn them off.	I download restano consentiti finché non li disattivi.
 	Drag	Trascina
 	Drag a handle	Trascina una maniglia
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Trascina qui la grafica oppure selezionala e fai clic su +. Tieni premuto Alt per creare una sola risorsa da più oggetti.
@@ -1129,6 +1157,7 @@ axis	Both	Entrambi
 	Even	Uguale
 	Event:	Evento:
 	Every (minutes)	Ogni (minuti)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Tutte le app Craft usano i font dell’archivio dei font. I font di sistema si aggiungono e si rimuovono con gli strumenti per i font del sistema stesso.
 @msg	every numbered name for it is taken in the Fonts folder	tutti i nomi numerati per il file sono già usati nella cartella Fonts
 @msg	every numbered name for {name} is taken in the document's folder	tutti i nomi numerati per {name} sono già usati nella cartella del documento
 	Every option is at its default.	Tutte le opzioni hanno il valore predefinito.
@@ -1215,6 +1244,7 @@ axis	Both	Entrambi
 	Eyedropper Options	Opzioni contagocce
 	Eyedropper Picks Up:	Il contagocce preleva:
 	Eyedropper: click the art to sample the stop's colour	Contagocce: fai clic sulla grafica per campionare il colore del cursore
+	Families	Famiglie
 	Farsi	Farsi
 	Feather	Feather
 	Feather…	Sfuma bordi…
@@ -1316,13 +1346,21 @@ file-filter	Flattener presets	Preset di appiattimento
 	Font Family:	Famiglia di font:
 	Font List	Elenco font
 	Font Preview Size	Dimensione anteprima font
+	Font previews are unavailable	Le anteprime dei font non sono disponibili
+	Font sources	Sorgenti dei font
+	Font store	Archivio dei font
 	Font Style:	Stile font:
 	Font:	Font:
+@id	fontPicker.classScript	Corsivo calligrafico
 	Fonts	Font
 	Fonts in Document	Font nel documento
 	Fonts in Document: {count}	Font nel documento: {count}
 	fonts not copied: {fonts}	font non copiati: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	I font non installati mostrano un campione dopo che ne apri l’anteprima. Non viene scaricato nulla finché non lo consenti.
 	Fonts whose licence doesn't allow embedding are not copied.	I font la cui licenza non consente l'incorporamento non vengono copiati.
+	Fonts you install from Browse go here, for every Craft app.	I font che installi da Sfoglia compaiono qui, per tutte le app Craft.
+@id	fontsBrowse.tabInstalled	Installati
+@id	fontsPanel.display	Per titoli
 	For Fractions:	Per le frazioni:
 	Force	Forza
 	Forced Line Break	Interruzione di riga forzata
@@ -1338,6 +1376,7 @@ file-filter	Flattener presets	Preset di appiattimento
 @msg	freeform line {i} must be an array of point indices	la linea a forma libera {i} deve essere un array di indici di punti
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	il punto a forma libera {i} richiede `at` [x, y] e un `color` valido
 	Frequencies and angles are the output device's to apply.	Frequenze e angoli vengono applicati dal dispositivo di output.
+	From each font's source, only when you install or preview a font.	Dalla sorgente di ogni font, solo quando installi un font o ne apri l’anteprima.
 	from the format's public description	dalla descrizione pubblica del formato
 	from your earlier imports	dalle tue importazioni precedenti
 	Front	Fronte
@@ -1434,6 +1473,7 @@ file-filter	Flattener presets	Preset di appiattimento
 	Hand-Drawn	Disegnato a mano
 @msg	handle must be in or out	handle deve essere in o out
 	Handles	Maniglie
+	Handwriting	Scrittura a mano
 	Hard	Forte
 	Harmony Rules:	Regole di armonia:
 	Harmony Sets	Gruppi di armonia
@@ -1558,6 +1598,7 @@ axis	Horizontal	Orizzontale
 	Includes	File inclusi
 	Includes itself	Include se stesso
 	Increase Font Size by Five Steps	Aumenta dimensione font di cinque incrementi
+	Index address	Indirizzo dell’indice
 @msg	index must be a number or first, previous, next or last	index deve essere un numero oppure first, previous, next o last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index deve essere un numero oppure first, previous, next o last, non `{other}`
 @msg	index must be ≥ 0	index non può essere negativo
@@ -1576,8 +1617,17 @@ axis	Horizontal	Orizzontale
 	Insert Whitespace Character	Inserisci carattere spazio
 	Inside	Interno
 	Inspect Object	Ispeziona oggetto
+	Install	Installa
+	Install for All Apps	Installa per tutte le app
+	Install for Craft Apps Only	Installa solo per le app Craft
+	Install {family}	Installa {family}
+	Install {style}	Installa {style}
+	Installed	Installato
+	Installed from {source}	Installata da {source}
+	Installed on this system	Installato in questo sistema
 @msg	Installed plug-in {_1}	Plug-in installato: {_1}
 	Installed plug-in {}	Plug-in {} installato
+	Installing	Installazione in corso
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	l'installazione da un percorso non è disponibile sul web; passa il modulo come `dataBase64`
 	Intensity:	Intensità:
 	Intent:	Intento:
@@ -1659,14 +1709,17 @@ mark-style	Japanese	Giapponese
 	Justify with last line aligned right	Giustifica con l'ultima riga allineata a destra
 	Keep a link to an image file instead of only embedding it	Mantieni un collegamento al file immagine invece di incorporarlo soltanto
 	Keep both sides the same width	Mantieni la stessa larghezza su entrambi i lati
+	Keep fonts in Craft apps only	Mantieni i font solo nelle app Craft
 	Keep Formatting	Mantieni formattazione
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Conserva qui grafiche, colori e stili di testo per usarli in qualsiasi documento. Le librerie restano su questo computer: non serve un account.
+	Keep in Craft apps only	Mantieni solo nelle app Craft
 	Keep Original	Mantieni originale
 	Keep Plain Text	Mantieni solo testo
 	Keep selected	Mantieni selezionato
 	Keep the pasted color as a new swatch with a numbered name.	Mantieni il colore incollato come nuovo campione con un nome numerato.
 	Keep this row's colors (exclude)	Mantieni i colori di questa riga (escludi)
 	Keep visible surfaces only when expanding	Mantieni solo le superfici visibili durante l’espansione
+	Kept in Craft apps only	Disponibile solo nelle app Craft
 	Kerning (0 = Auto)	Crenatura (0 = auto)
 	Key Color:	Colore chiave:
 	Keyboard Increment	Incremento da tastiera
@@ -1681,6 +1734,7 @@ mark-style	Japanese	Giapponese
 	Lab Spot Colors:	Colori spot Lab:
 	Lab Values	Valori Lab
 @msg	lang must be one of {_1}	lang deve essere uno dei seguenti: {_1}
+	Languages · {n}	Lingue · {n}
 	Large Gaps	Spazi vuoti grandi
 	Large List View	Vista elenco grande
 	Large Tabs	Schede grandi
@@ -1721,6 +1775,7 @@ mark-style	Japanese	Giapponese
 @msg	library panel `{given}` isn't open	il pannello libreria `{given}` non è aperto
 	Library Panel Options	Opzioni pannello libreria
 	Library:	Libreria:
+	License	Licenza
 	Ligatures are off while the text is tracked.	Le legature sono disattivate quando al testo è applicata una spaziatura caratteri.
 3d	Light	Luce
 lighting	Light	Luce
@@ -1794,7 +1849,9 @@ lighting	Light	Luce
 	Load Text into Clipboard	Carica testo negli appunti
 	Load Texture…	Carica texture…
 	Loaded Texture	Texture caricata
+	Loading fonts…	Caricamento font…
 @msg	Loading VectorCraft…	Caricamento di VectorCraft…
+	Loading…	Caricamento…
 	Loads native code	Carica codice nativo
 	Local Libraries	Librerie locali
 	Locate Object	Individua oggetto
@@ -1805,6 +1862,7 @@ lighting	Light	Luce
 	Lock Variables	Blocca variabili
 	Locked	Bloccati
 	Longest:	Più lungo:
+	Looking for installed fonts…	Ricerca dei font installati…
 	Lossless (lossy WebP isn't available yet)	Senza perdita (WebP con perdita non è ancora disponibile)
 	Lossy:	Con perdita:
 	Luminosity	Luminanza
@@ -1818,6 +1876,7 @@ lighting	Light	Luce
 	Make a theme on Create and save it.	Crea un tema nella scheda Crea e salvalo.
 	Make all bleed settings the same	Usa lo stesso valore per tutte le abbondanze
 	Make and Expand	Crea ed espandi
+	Make available to all apps	Rendi disponibile per tutte le app
 	Make Blend	Crea fusione
 	Make Clipping Mask	Crea maschera di ritaglio
 	Make Compound Path	Crea tracciato composto
@@ -1919,6 +1978,7 @@ lighting	Light	Luce
 	Mojikumi	Mojikumi
 	Mojikumi Set	Set mojikumi
 	Monochrome images	Immagini monocromatiche
+	Monospace	Monospaziato
 	Monospaced	Monospaziato
 	More Align options	Altre opzioni di allineamento
 	More Options	Altre opzioni
@@ -2079,6 +2139,7 @@ lighting	Light	Luce
 	No filter plug-ins installed	Nessun plug-in filtro installato
 	No fonts are available.	Nessun font disponibile.
 @msg	No fonts are missing in this document	In questo documento non mancano font
+	No fonts match	Nessun font corrisponde
 @msg	no format to export to	nessun formato di esportazione
 @msg	no free recovery area	nessuna area di recupero libera
 @msg	no gradient stop or freeform point is selected	nessun cursore colore o punto a forma libera selezionato
@@ -2089,6 +2150,7 @@ lighting	Light	Luce
 	No Group	Nessun gruppo
 @msg	no history to clear	nessuna cronologia da cancellare
 	No images	Nessuna immagine
+	No installed fonts match	Nessun font installato corrisponde
 @msg	no interaction in progress	nessuna interazione in corso
 	No items in this library match “{query}”.	Nessun elemento di questa libreria corrisponde a “{query}”.
 @msg	no key object	nessun oggetto chiave
@@ -2131,6 +2193,7 @@ lighting	Light	Luce
 @msg	no selected slice in the image: select slices, or save all of them	nessuna sezione selezionata nell'immagine: seleziona delle sezioni o salvale tutte
 @msg	no selection bounds	nessun limite della selezione
 @msg	no slice selected	nessuna sezione selezionata
+	No styles	Nessuno stile
 @msg	no such action	azione inesistente
 @msg	no such anchor	punto di ancoraggio inesistente
 @msg	no such artboard	tavola da disegno inesistente
@@ -2180,16 +2243,21 @@ lighting	Light	Luce
 @msg	not a VectorCraft file: {0}	non è un file VectorCraft: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	non è un set di scelte rapide VectorCraft (manca `overrides`)
 @msg	not an EMF or WMF file	non è un file EMF o WMF
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Copia nella cartella dei font di sistema non eseguita: {file} ha già il nome di font {name}
+	Not copied to your system's fonts folder: {file} is in the way	Copia nella cartella dei font di sistema non eseguita: esiste già un file {file}
+	Not curated	Non verificata
 	Not followed: outside the script's folder	Ignorato: fuori dalla cartella dello script
 	Not found	Non trovato
 @msg	not found	non trovato
 @msg	not in pattern editing mode	non sei in modalità modifica motivo
 	not known yet	ancora sconosciuto
+	Not Now	Non ora
 	Not read	Non letto
 	Not read: a limit was reached	Non letto: è stato raggiunto un limite
 	Not valid UTF-8: unreadable bytes were replaced	UTF-8 non valido: i byte illeggibili sono stati sostituiti
 	Note:	Nota:
 @msg	nothing encoded	nessun dato codificato
+	Nothing is installed until you allow downloads.	Non viene installato nulla finché non consenti i download.
 	Nothing is selected. Select the art to export, then open this tab again.	Nessuna selezione. Seleziona la grafica da esportare, poi riapri questa scheda.
 	Nothing matches the Show filter.	Nessun elemento corrisponde al filtro Mostra.
 @msg	nothing selected	nessuna selezione
@@ -2204,6 +2272,7 @@ lighting	Light	Luce
 @msg	nothing to undo	niente da annullare
 @msg	nothing to warp	niente da alterare
 @msg	nothing to wrap	niente da avvolgere
+	Notice	Note legali
 	Nudge	Sposta leggermente
 	Nudge in Perspective	Sposta leggermente in prospettiva
 	Number (####)	Numero (####)
@@ -2240,6 +2309,7 @@ lighting	Light	Luce
 	Off-Axis Right	Fuori asse destra
 	Off-Axis Top	Fuori asse sopra
 	Off: an editable copy of its art, embedded in this document.	Disattivato: una copia modificabile della sua grafica, incorporata in questo documento.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Se disattivato, Installa copia i font anche nella cartella dei font di sistema, per tutte le app. I font già installati mantengono la propria impostazione.
 	Offset	Spostamento
 	Offset Path	Sposta tracciato
 @msg	Offset Path: select paths	Sposta tracciato: seleziona tracciati
@@ -2265,6 +2335,7 @@ lighting	Light	Luce
 	One Point Perspective Preset 4	Preset prospettiva a un punto 4
 	One Point Perspective Preset 5	Preset prospettiva a un punto 5
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	nel browser si aprono solo URL http, https e mailto, non “{url}”
+	Only in Craft apps: {reason}	Solo nelle app Craft: {reason}
 @msg	onto must name a floating panel	onto deve indicare un pannello mobile
 @msg	onto must name a panel floating in another group	onto deve indicare un pannello mobile in un altro gruppo
 	Opacity & Mask Define Knockout Shape	Opacità e maschera definiscono la forma di foratura
@@ -2536,6 +2607,7 @@ file-filter	PDF-compatible .ai	.ai compatibile con PDF
 	Press a key…	Premi un tasto…
 	Preview (1 inch on the page)	Anteprima (1 pollice sulla pagina)
 	Preview All Layers	Anteprima di tutti i livelli
+	Preview downloads this font ({size}) for this session without installing it.	L’anteprima scarica questo font ({size}) per questa sessione senza installarlo.
 	Preview in Browser	Anteprima nel browser
 	Preview in Browser needs the desktop app (the web downloads files instead)	Anteprima nel browser richiede l'app desktop (la versione web scarica invece i file)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Anteprima nel browser richiede l'app desktop (sul web i file vengono invece scaricati)
@@ -2720,6 +2792,7 @@ effect	Regular	Normale
 @msg	Reload the page to go on (changes not saved yet may be lost).	Ricarica la pagina per continuare (le modifiche non ancora salvate potrebbero andare perse).
 	Remember Import Matches	Ricorda abbinamenti di importazione
 	Remember My Choices	Ricorda le mie scelte
+	Remove All	Rimuovi tutto
 	Remove Anchor Points	Rimuovi punti di ancoraggio
 	Remove Asset	Rimuovi risorsa
 	Remove blank lines between paragraphs	Rimuovi righe vuote tra i paragrafi
@@ -2727,13 +2800,18 @@ effect	Regular	Normale
 	Remove Color Profile…	Rimuovi profilo colore…
 	Remove Effect	Rimuovi effetto
 	Remove Guide	Rimuovi guida
+	Remove it with your system's font tools	Rimuovilo con gli strumenti per i font del sistema
 	Remove Item	Rimuovi elemento
 	Remove JavaScript File	Rimuovi file JavaScript
 	Remove Plug-in	Rimuovi plug-in
 	Remove Selected Assets	Rimuovi risorse selezionate
 	Remove Selected Entry	Rimuovi voce selezionata
 	Remove Threading	Rimuovi concatenamento
+	Remove {source}	Rimuovi {source}
+	Remove {style}	Rimuovi {style}
 	Remove “{keyword}”	Rimuovi “{keyword}”
+	Remove…	Rimuovi…
+	Removing	Rimozione in corso
 	Rename Asset	Rinomina risorsa
 	Rename Character Style	Rinomina stile carattere
 	Rename Data Set	Rinomina set di dati
@@ -2817,6 +2895,7 @@ diagnostics	render	rendering
 	Restored {} recovered document(s): save them to keep them	Documenti recuperati ripristinati: {}. Salvali per conservarli
 	Restrict printing, editing and other tasks	Limita la stampa, la modifica e altre operazioni
 @msg	result would exceed the canvas (coordinates out of range)	il risultato supererebbe l'area di disegno (coordinate fuori intervallo)
+	Retry	Riprova
 	Reverse Front to Back	Inverti davanti/dietro
 	Reverse Gradient	Inverti sfumatura
 	Reverse Order	Inverti ordine
@@ -2878,8 +2957,11 @@ diagnostics	render	rendering
 	Same file	Stesso file
 	Same item as a later row	Stessa voce di una riga successiva
 	Same size	Stesse dimensioni
+	Sample	Campione
 	Sample Color	Campiona colore
 	Sample Color from Screen	Campiona colore dallo schermo
+	Sample Text	Testo di esempio
+	Sans serif	Senza grazie
 	Sans Serif / Gothic	Sans serif / Gotico
 	Saturate	Satura
 	Saturate…	Satura…
@@ -3015,13 +3097,16 @@ diagnostics	render	rendering
 	Screen Mode Controls	Controlli modalità schermo
 	Screens	Schermi
 	Scribble…	Scarabocchio…
+	Script	Scrittura
 	Script / Brush	Corsivo / Pennello
 	Scrub Numeric Fields by Dragging	Regola i campi numerici trascinando
 	Search All	Cerca ovunque
 	Search commands and tools	Cerca comandi e strumenti
 	Search commands and tools…	Cerca comandi e strumenti…
 	Search Commands…	Cerca comandi…
+	Search fonts	Cerca font
 	Search Fonts Folder	Cerca nella cartella Fonts
+	Search installed fonts	Cerca tra i font installati
 @msg	searching a folder isn't available on the web	la ricerca in una cartella non è disponibile sul web
 	Searching…	Ricerca in corso…
 @msg	Second measured segment no longer exists	Il secondo segmento misurato non esiste più
@@ -3099,18 +3184,21 @@ diagnostics	render	rendering
 	Selected Styles Only	Solo stili selezionati
 	Selected Swatches	Campioni selezionati
 	Selected Swatches Only	Solo campioni selezionati
+	Selected text	Testo selezionato
 	Selection & Anchor Display	Visualizzazione selezione e punti di ancoraggio
 @msg	selection has no bounds	la selezione non ha limiti
 	Selection Only	Solo selezione
 	Send to Current Layer	Sposta sul livello corrente
 	Sends messages to other apps	Invia messaggi ad altre app
 @msg	Sent to {_1}	Inviato a {_1}
+	Sentence	Frase
 	Sentence case	Maiuscola a inizio frase
 	Separate colors into rows	Separa i colori in righe
 	Separate several keywords with commas.	Separa più parole chiave con virgole.
 	Separations list the document's inks here: one page per ink that prints.	Qui le separazioni elencano gli inchiostri del documento: una pagina per ogni inchiostro stampato.
 	Separations Preview	Anteprima separazioni
 	Serialize Document	Serializza documento
+	Serif	Con grazie
 	Serif / Mincho	Serif / Mincho
 	Server-side (.map)	Lato server (.map)
 	Set 1	Set 1
@@ -3173,6 +3261,7 @@ diagnostics	render	rendering
 	Show Color Groups	Mostra gruppi colori
 	Show Color Swatches	Mostra campioni colore
 	Show Corner Widget	Mostra widget angolo
+	Show Details	Mostra dettagli
 	Show East Asian Options	Mostra opzioni Asia orientale
 	Show Edges	Mostra bordi
 	Show Embedded	Mostra incorporati
@@ -3413,6 +3502,7 @@ file-filter	Swatch libraries	Librerie campioni
 	Symbolism Tool	Strumento Simbolismo
 	Symbolism Tools Options	Opzioni strumenti simboli
 	Syntax newer than ES3	Sintassi più recente di ES3
+	System fonts are removed with your system's own font tools.	I font di sistema si rimuovono con gli strumenti per i font del sistema stesso.
 	System Layout	Layout di sistema
 	System Title Bar	Barra del titolo di sistema
 @msg	t, dx and dy must be finite	t, dx e dy devono essere finiti
@@ -3459,6 +3549,7 @@ file-filter	Templates	Modelli
 @msg	the Color Picker is not open	il Selettore colore non è aperto
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	il file compresso, una volta decompresso, supera ciò che VectorCraft legge ({_1} MB di documento, {_2} MB per immagine)
 @msg	the compressed file unpacks to more than {_1} MB	il file compresso, una volta decompresso, supera {_1} MB
+	The Craft apps only setting couldn't be applied: {error}	Impossibile applicare l’impostazione “solo nelle app Craft”: {error}
 	The dialog was closed before its file dialog answered	La finestra di dialogo è stata chiusa prima che rispondesse la sua finestra di dialogo dei file
 @msg	the document has never been saved	il documento non è mai stato salvato
 @msg	the document has no artboard	il documento non ha una tavola da disegno
@@ -3469,6 +3560,7 @@ file-filter	Templates	Modelli
 @msg	the document has no symbols	il documento non ha simboli
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	il documento è troppo grande per essere salvato compresso ({0}): salvalo con Usa compressione disattivato
 	The document was closed while its file dialog was open	Il documento è stato chiuso mentre la sua finestra di dialogo dei file era aperta
+	The download setting couldn't be saved: {error}	Impossibile salvare l’impostazione dei download: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	il disegno non ha il layout `{_1}` (ha {_2})
 @msg	the drawing is no longer loaded	il disegno non è più caricato
 @msg	the drawing is too large to open	il disegno è troppo grande per essere aperto
@@ -3487,6 +3579,7 @@ file-filter	Templates	Modelli
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	i livelli del file non sono stati letti dai suoi dati di modifica ({_1}): provengono dalla sua parte PDF
 @msg	the file's preview header points outside the file	l'intestazione di anteprima del file punta all'esterno del file
 @msg	the files come to more than 1 GB: add fewer at a time	i file superano 1 GB: aggiungine meno alla volta
+	The font indexes can't be read: {error}	Impossibile leggere gli indici dei font: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	Il processore grafico provato per primo non è riuscito a mostrare la finestra, quindi VectorCraft è stato riavviato con {summary}
 @msg	The graphics were lost and couldn't be restarted.	Il contesto grafico è stato perso e non è stato possibile riavviarlo.
 @msg	The graphics were lost and have been restarted	Il contesto grafico è stato perso ed è stato riavviato
@@ -3498,6 +3591,7 @@ file-filter	Templates	Modelli
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	L’immagine è stata vettorializzata a {_1} × {_2} pixel, ridotta da {_3} × {_4} (al massimo {_5} megapixel).
 @msg	the image's pixels can't be read	impossibile leggere i pixel dell’immagine
 @msg	the image's pixels don't match its size	i pixel dell'immagine non corrispondono alle sue dimensioni
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	L’indice a questo indirizzo non è quello scaricato la prima volta. Controlla la sorgente prima di installare font da lì.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	L'ultimo avvio di VectorCraft si è interrotto su {name} prima che comparisse la finestra, quindi VectorCraft è stato avviato con {summary}. Per riprovare quel processore grafico, cambia Preferenze › Prestazioni › Processore grafico o avvia con la variabile WGPU_BACKEND impostata
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	L'ultimo avvio di VectorCraft si è interrotto mentre elencava i processori grafici, quindi VectorCraft è stato avviato con {summary} usando solo OpenGL. Per riprovare le altre interfacce grafiche, cambia Preferenze › Prestazioni › Processore grafico o avvia con la variabile WGPU_BACKEND impostata
 @msg	the layer has no objects to clip by	il livello non ha oggetti con cui ritagliare
@@ -3540,6 +3634,8 @@ file-filter	Templates	Modelli
 @msg	the selection has no URL (or they differ)	la selezione non ha un URL (oppure gli URL sono diversi)
 @msg	the selection isn't in perspective	la selezione non è in prospettiva
 @msg	The shape is too complex for a 3D effect	La forma è troppo complessa per un effetto 3D
+	The source couldn't be added: {error}	Impossibile aggiungere la sorgente: {error}
+	The source couldn't be removed: {error}	Impossibile rimuovere la sorgente: {error}
 @msg	the spine has no segments	la dorsale non ha segmenti
 @msg	the stroke has no weight	la traccia non ha spessore
 @msg	the SVG's elements are nested more than {0} deep	gli elementi dell'SVG sono nidificati oltre {0} livelli
@@ -3556,6 +3652,7 @@ file-filter	Templates	Modelli
 	Third Space	Spazio da un terzo
 	Third Vanishing Point:	Terzo punto di fuga:
 	This document already has a swatch named “{name}” with another color.	Questo documento ha già un campione denominato “{name}” con un altro colore.
+	This family comes from a source you added. Craft doesn't review it.	Questa famiglia proviene da una sorgente che hai aggiunto. Craft non la verifica.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	questo file è stato salvato senza compatibilità PDF e i suoi dati di modifica non si possono leggere ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	impossibile leggere il PostScript di questo file ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	questo formato contiene una sola tavola da disegno: esportane più di una come PDF o con document.exportForScreens
@@ -3663,6 +3760,8 @@ file-filter	Templates	Modelli
 	Trim View	Vista rifilata
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	Il colore reale richiede la versione 2004 o successiva: viene scritto il più vicino tra 256 colori.
 @msg	truncated	troncato
+	Try Again	Riprova
+	Try another name.	Prova con un altro nome.
 	Turn off Data Recovery for complex documents	Disattiva il recupero dati per i documenti complessi
 	Tweak…	Ritocca…
 	Twirl Rate:	Velocità vortice:
@@ -3687,6 +3786,7 @@ file-filter	Templates	Modelli
 diagnostics	ui	interfaccia
 	UI Brightness	Luminosità interfaccia
 	UI Scaling	Scala interfaccia
+	Unavailable	Non disponibile
 	Unbind Variable	Scollega variabile
 	Undo {name}	Annulla {name}
 	Undo {}	Annulla {}
@@ -3754,9 +3854,12 @@ diagnostics	ui	interfaccia
 	Update Links	Aggiorna collegamenti
 	Update Modified Links	Aggiorna collegamenti modificati
 	Update Selection	Aggiorna selezione
+	Update sources	Aggiorna sorgenti
 @msg	Updated {_1} image(s)	Immagini aggiornate: {_1}
 @msg	Updated {_1} linked file(s) changed on disk	File collegati modificati su disco aggiornati: {_1}
 	Updated {} image(s)	Immagini aggiornate: {}
+	Updating system fonts	Aggiornamento dei font di sistema in corso
+	Upstream: {url}	Progetto originale: {url}
 	URL:	URL:
 	Use 	Usa 
 	Use Artboards	Usa tavole da disegno
@@ -3897,6 +4000,8 @@ axis	Vertical	Verticale
 	Y:	Y:
 	Yards	Iarde
 	Your browser downloads the files (several as one .zip).	Il browser scarica i file (se sono più di uno, in un unico .zip).
+	Your system's fonts folder couldn't be updated: {error}	Impossibile aggiornare la cartella dei font di sistema: {error}
+	Your text	Il tuo testo
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Le modifiche non salvate sono conservate in questo browser: ricarica la pagina per recuperarle.
 	Zig Zag…	Zig-zag…
 @msg	zipped 32-bit PSD image data with prediction can't be read	i dati immagine PSD a 32 bit compressi ZIP con previsione non possono essere letti
@@ -3945,15 +4050,18 @@ axis	Vertical	Verticale
 @msg	{label}: select paths	{label}: seleziona tracciati
 @msg	{label}: select paths, compound paths, groups or text	{label}: seleziona tracciati, tracciati composti, gruppi o testo
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} (+{n})
 	{name} (spot)	{name} (spot)
 @msg	{name}: CRC mismatch	{name}: CRC non corrispondente
 @msg	{name}: no local header	{name}: nessuna intestazione locale
 @msg	{name}: no such recovery entry	{name}: voce di recupero inesistente
 @plural	{n} area highlighted|{n} areas highlighted	{n} area evidenziata|{n} aree evidenziate
 @plural	{n} color|{n} colors	{n} colore|{n} colori
+@plural	{n} family|{n} families	{n} famiglia|{n} famiglie
 @plural	{n} fill|{n} fills	{n} riempimento|{n} riempimenti
 @msg	{n} font file(s) are now in {folder}	File di font ora in {folder}: {n}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	File di font ora in {folder}: {n}; impossibile aggiungerne {failed}: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	Impossibile caricare {n} sorgente di font|Impossibile caricare {n} sorgenti di font
 @msg	{n} font(s) aren't available here: their text shows in another font	font non disponibili qui: {n}; il loro testo viene mostrato con un altro font
 @plural	{n} glyph|{n} glyphs	{n} glifo|{n} glifi
 @plural	{n} more export waiting|{n} more exports waiting	{n} altra esportazione in attesa|{n} altre esportazioni in attesa
@@ -3964,6 +4072,8 @@ axis	Vertical	Verticale
 @plural	{n} PR|{n} PRs	{n} PR|{n} PR
 @plural	{n} star|{n} stars	{n} stella|{n} stelle
 @plural	{n} stroke|{n} strokes	{n} traccia|{n} tracce
+@plural	{n} style installed|{n} styles installed	{n} stile installato|{n} stili installati
+@plural	{n} style|{n} styles	{n} stile|{n} stili
 	{pages} in all, {count} per copy	{pages} in totale, {count} per copia
 	{page} of {count}	{page} di {count}
 @msg	{path} can't be found: relink it first	impossibile trovare {path}: ricollegalo prima
@@ -3976,12 +4086,16 @@ axis	Vertical	Verticale
 	{ready} of {total} ready	{ready} su {total} pronti
 	{secs} sec	{secs} s
 	{shortcut} with the tool sizes the brush	{shortcut} con lo strumento ridimensiona il pennello
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (selezione)
 @msg	{tool} isn't in a toolbar group of several tools	{tool} non fa parte di un gruppo di più strumenti nella barra degli strumenti
 	{tool} Options	Opzioni {tool}
 	{tool} Tool Options	Opzioni strumento {tool}
 	{warning}: click to correct to the closest color ({hex})	{warning}: fai clic per correggere con il colore più vicino ({hex})
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
+	{what}…	{what}…
 	“{file}” is protected by a password.	“{file}” è protetto da password.
 	“{name}” already exists. Replace it?	“{name}” esiste già. Sostituirlo?
 @msg	“{name}” is not a file	“{name}” non è un file

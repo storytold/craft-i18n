@@ -225,6 +225,7 @@ swatch	[Registration]	[Passers]
 @msg	a preset named `{_1}` exists	er bestaat een voorinstelling met de naam `{_1}`
 	A saved copy of the selected preset	Een opgeslagen kopie van de geselecteerde voorinstelling
 @msg	a slice size must be a positive number of points	een slicegrootte moet een positief aantal punten zijn
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Een bron die je toevoegt, wordt niet beoordeeld: voeg alleen indexen toe die je vertrouwt. Elk lettertype wordt vóór gebruik nog wel met zijn index vergeleken.
 @msg	a spine keeps at least two points	een as houdt minstens twee punten
 @msg	a stream runs past the end	een stream loopt voorbij het einde
 @msg	a stream's length is wrong	de lengte van een stream is onjuist
@@ -246,6 +247,7 @@ swatch	[Registration]	[Passers]
 	Activate Document	Document activeren
 	Active Perspective Plane	Actief perspectiefvlak
 @msg	add a format to export	voeg een indeling toe om te exporteren
+	Add a source	Een bron toevoegen
 	Add Anchor (Pen)	Anker toevoegen (Pen)
 	Add Anchor Point	Ankerpunt toevoegen
 	Add Anchor Point Tool	Ankerpunt toevoegen
@@ -278,6 +280,7 @@ swatch	[Registration]	[Passers]
 	Add to Selection	Aan selectie toevoegen
 	Add to the Current Shortcuts	Toevoegen aan de huidige sneltoetsen
 	Add Used Colors	Gebruikte kleuren toevoegen
+	Added. It downloads once downloads are allowed.	Toegevoegd. De bron wordt gedownload zodra downloads zijn toegestaan.
 	Additional Fonts Folder	Extra map met lettertypen
 	Additional Plug-ins Folder	Extra map met plug-ins
 	Adjust Adjoining Width Points	Aangrenzende breedtepunten aanpassen
@@ -303,6 +306,7 @@ swatch	[Registration]	[Passers]
 	Alignment Guides	Uitlijnhulplijnen
 	All Affected Objects	Alle beïnvloede objecten
 	All Artwork Above	Alle artwork erboven
+	All categories	Alle categorieën
 	All colours are within the CMYK gamut	Alle kleuren vallen binnen het CMYK-gamut
 	All in One Folder	Alles in één map
 	All on Active Artboard	Alles op actieve tekengebied
@@ -311,11 +315,15 @@ file-filter	All placeable files	Alle plaatsbare bestanden
 	All printer's marks	Alle drukkerstekens
 	All Rasterized Regions	Alle gerasterde gebieden
 file-filter	All readable files	Alle leesbare bestanden
-	All Scripts	Alle scripts
+	All Scripts	Alle schriften
 	All shortcuts reset to defaults.	Alle sneltoetsen zijn teruggezet op de standaardwaarden.
+	All sources	Alle bronnen
 	All Text Objects	Alle tekstobjecten
 	All the art	Alle artwork
 	All Tools	Alle gereedschappen
+	Allow downloads to update	Sta downloads toe om bij te werken
+	Allow font downloads	Downloaden van lettertypen toestaan
+	Alphabet	Alfabet
 @msg	already editing a pattern	er wordt al een patroon bewerkt
 	Alt+Click	Alt+klik
 	Alt+Drag	Alt+sleep
@@ -351,6 +359,8 @@ swatch	Amber	Amber
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art of type
 	Any except extracting pages	Alles behalve pagina's extraheren
 	Any Kind	Elke soort
+	Any language	Elke taal
+	Any script	Elk schrift
 	Appearance Attribute	Uiterlijkkenmerk
 	Appearance Item	Vormgeving-item
 	Appearance of Black	Weergave van zwart
@@ -441,6 +451,7 @@ swatch	Aqua	Aqua
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	automatiseringspad afgewezen: bovenliggende map doorlopen onder een map die niet bestaat: {path}
 @msg	automation path rejected: path is empty	automatiseringspad afgewezen: het pad is leeg
 @msg	automation path rejected: reserved device names are not allowed: {path}	automatiseringspad afgewezen: gereserveerde apparaatnamen zijn niet toegestaan: {path}
+	Available to all apps	Beschikbaar voor alle apps
 	Average…	Gemiddelde…
 	Away from the Line	Van de lijn af
 	Axis	As
@@ -575,6 +586,7 @@ swatch	Brown	Bruin
 @msg	can't parse shortcut `{c}`	kan sneltoets `{c}` niet parseren
 @msg	can't parse shortcut `{s}` for `{k}`	kan sneltoets `{s}` voor `{k}` niet parseren
 	Can't print these settings: see the Summary	Deze instellingen kunnen niet worden afgedrukt: zie het overzicht
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Kan de voorbeeldserver {server} niet bereiken: {error}. Controleer het adres in Instellingen → Geavanceerd.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	kan versie {0} niet opslaan: VectorCraft schrijft versies {MIN_VERSION} tot {VERSION}
 	Can't save “{name}”.	Kan „{name}” niet opslaan.
 @msg	can't write .{ext} images	kan geen .{ext}-afbeeldingen schrijven
@@ -599,6 +611,7 @@ swatch	Brown	Bruin
 	Change to Global Rulers	Omschakelen naar globale linialen
 	Change to Left-to-Right Layout	Omschakelen naar lay-out van links naar rechts
 	Change to Right-to-Left Layout	Omschakelen naar lay-out van rechts naar links
+	Changed since added	Gewijzigd sinds toevoegen
 	Changed since the last Refresh.	Gewijzigd sinds de laatste vernieuwing.
 	Changes allowed:	Toegestane wijzigingen:
 	Changes made since it was last saved will be lost.	Wijzigingen die zijn aangebracht sinds de laatste keer opslaan, gaan verloren.
@@ -647,7 +660,9 @@ swatch	Chocolate	Chocoladebruin
 	Clear Amount	Mate van helderheid
 	Clear Appearance	Vormgeving wissen
 	Clear Events	Gebeurtenissen wissen
+	Clear Filters	Filters wissen
 	Clear Overrides	Onderdrukkingen wissen
+	Clear Search	Zoekopdracht wissen
 	Click	Klik
 	Click an anchor point	Klik op een ankerpunt
 	Click or drag	Klik of sleep
@@ -845,15 +860,22 @@ swatch	Copper	Koper
 @msg	could not decode image: {0}	afbeelding kon niet worden gedecodeerd: {0}
 	Couldn't copy to the system clipboard: {e}	Kon niet naar het systeemklembord kopiëren: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Kon niet naar het systeemklembord kopiëren: {e}
+	Couldn't copy to your system's fonts folder: {error}	Kon niet naar de lettertypemap van je systeem kopiëren: {error}
+	Couldn't download	Downloaden mislukt
+	Couldn't install	Installeren mislukt
 	Couldn't paste from the clipboard: {e}	Kon niet vanaf het klembord plakken: {e}
 @msg	Couldn't paste from the clipboard: {e}	Kon niet van het klembord plakken: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Kon {name} niet plaatsen: het document waarop het werd neergezet, is gesloten
 @msg	Couldn't place {name}: {e}	Kon {name} niet plaatsen: {e}
 @msg	Couldn't read {name}: {e}	Kon {name} niet lezen: {e}
+	Couldn't remove	Verwijderen mislukt
 	Couldn't save recovery data: {e}	Kon herstelgegevens niet opslaan: {e}
 @msg	Couldn't save recovery data: {e}	Kon herstelgegevens niet opslaan: {e}
+	Couldn't update system fonts	Bijwerken van systeemlettertypen mislukt
 	Couldn't {} {name}: {e}	Kon {name} niet {}: {e}
 	Cove	Cove
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager downloadt {family} ({size}) van {host}, de server van {source}, een bron die je zelf hebt toegevoegd, en controleert elk bestand vóór gebruik.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager downloadt {family} ({size}) van {source} en controleert elk bestand vóór gebruik.
 	Craquelure	Craquelure
 	Craquelure…	Craquelure…
 	Create Compound Path From Ellipses	Samengesteld pad van ellipsen maken
@@ -1003,6 +1025,7 @@ swatch	Cyan Green	Cyaangroen
 	Delete “{name}”?	„{name}” verwijderen?
 	Depth:	Diepte:
 	Descender	Daler
+	Designed by {designer}	Ontworpen door {designer}
 	Design…	Ontwerp…
 	Desired	Gewenst
 	Destination Folder:	Doelmap:
@@ -1095,11 +1118,16 @@ swatch	Cyan Green	Cyaangroen
 	Double-click to rename	Dubbelklik om te hernoemen
 	Double-click to target the contents	Dubbelklik om de inhoud als doel te selecteren
 	Down (right reading)	Onder (correct leesbaar)
+	Download from {source}?	Downloaden van {source}?
 	Download:	Downloaden:
 @msg	Downloaded {_1} file(s)	{_1} bestand(en) gedownload
 	Downloaded {what}	{what} gedownload
 @msg	Downloaded {what}	{what} gedownload
 	Downloaded {} file(s)	{} bestand(en) gedownload
+	Downloading	Downloaden
+	Downloading the sources…	Bronnen downloaden…
+	Downloads are off	Downloads staan uit
+	Downloads stay allowed until you turn them off.	Downloads blijven toegestaan totdat je ze uitschakelt.
 	Drag	Sleep
 	Drag a handle	Sleep een handgreep
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Sleep illustraties hierheen, of selecteer ze en klik op +. Houd Alt ingedrukt voor één asset van meerdere objecten.
@@ -1259,6 +1287,7 @@ swatch	Espresso	Espresso
 	Even	Gelijkmatig
 	Event:	Gebeurtenis:
 	Every (minutes)	Elke (minuten)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Elke Craft-app gebruikt de lettertypen in de lettertypeopslag. Systeemlettertypen voeg je toe en verwijder je met de lettertypehulpmiddelen van je systeem zelf.
 @msg	every numbered name for it is taken in the Fonts folder	elke genummerde naam ervoor is al vergeven in de map Lettertypen
 @msg	every numbered name for {name} is taken in the document's folder	elke genummerde naam voor {name} is al vergeven in de map van het document
 	Every option is at its default.	Elke optie staat op de standaardwaarde.
@@ -1347,6 +1376,7 @@ swatch	Espresso	Espresso
 	Eyedropper Options	Opties voor pipet
 	Eyedropper Picks Up:	Pipet neemt op:
 	Eyedropper: click the art to sample the stop's colour	Pipet: klik op de illustratie om de kleur van het stoppunt over te nemen
+	Families	Lettertypefamilies
 	Farsi	Farsi
 	Feather…	Doezelen…
 	Feet	Voet
@@ -1449,11 +1479,18 @@ file-filter	Flattener presets	Afvlakvoorinstellingen
 	Font Family:	Lettertypefamilie:
 	Font List	Lettertypelijst
 	Font Preview Size	Grootte van lettertypevoorbeelden
+	Font previews are unavailable	Voorbeelden van lettertypen zijn niet beschikbaar
+	Font sources	Lettertypebronnen
+	Font store	Lettertypeopslag
 	Font Style:	Letterstijl:
+@id	fontPicker.classScript	Schrijfletter
 	Fonts in Document	Lettertypen in document
 	Fonts in Document: {count}	Lettertypen in document: {count}
 	fonts not copied: {fonts}	niet gekopieerde lettertypen: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Lettertypen die niet geïnstalleerd zijn, tonen een voorbeeldtekst zodra je er een voorbeeld van bekijkt. Er wordt niets gedownload totdat je dat toestaat.
 	Fonts whose licence doesn't allow embedding are not copied.	Lettertypen waarvan de licentie insluiten niet toestaat, worden niet gekopieerd.
+	Fonts you install from Browse go here, for every Craft app.	Lettertypen die je via „Bladeren” installeert, komen hier te staan, voor elke Craft-app.
+@id	fontsPanel.display	Voor koppen
 	For Fractions:	Voor breuken:
 	Force	Forceren
 	Forced Line Break	Gedwongen regeleinde
@@ -1471,6 +1508,7 @@ file-filter	Flattener presets	Afvlakvoorinstellingen
 @msg	freeform line {i} must be an array of point indices	vrijvormlijn {i} moet een array van puntindexen zijn
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	vrijvormpunt {i} heeft `at` [x, y] en een geldige `color` nodig
 	Frequencies and angles are the output device's to apply.	Frequenties en hoeken worden door het uitvoerapparaat toegepast.
+	From each font's source, only when you install or preview a font.	Van de bron van elk lettertype, en alleen als je een lettertype installeert of er een voorbeeld van bekijkt.
 	from the format's public description	uit de openbare beschrijving van het formaat
 	from your earlier imports	uit je eerdere imports
 	Front	Voorkant
@@ -1581,6 +1619,7 @@ swatch	Green	Groen
 	Hand-Drawn	Handgetekend
 @msg	handle must be in or out	handle moet in of out zijn
 	Handles	Grepen
+	Handwriting	Handschrift
 	Harmony Rules	Harmonieregels
 	Harmony Rules:	Harmonieregels:
 	Harmony Sets	Harmoniesets
@@ -1720,6 +1759,7 @@ effect	Horizontal	Horizontaal
 	Includes	Includes
 	Includes itself	Includes zichzelf
 	Increase Font Size by Five Steps	Tekengrootte met vijf stappen vergroten
+	Index address	Adres van index
 @msg	index must be a number or first, previous, next or last	index moet een getal zijn of first, previous, next of last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index moet een getal zijn of first, previous, next of last, niet `{other}`
 @msg	index must be ≥ 0	index moet ≥ 0 zijn
@@ -1738,8 +1778,17 @@ swatch	Indigo	Indigo
 	Insert Whitespace Character	Witruimteteken invoegen
 	Inserting, deleting and rotating pages	Pagina's invoegen, verwijderen en roteren
 	Inspect Object	Object inspecteren
+	Install	Installeren
+	Install for All Apps	Installeren voor alle apps
+	Install for Craft Apps Only	Alleen voor Craft-apps installeren
+	Install {family}	{family} installeren
+	Install {style}	{style} installeren
+	Installed	Geïnstalleerd
+	Installed from {source}	Geïnstalleerd uit {source}
+	Installed on this system	Op dit systeem geïnstalleerd
 @msg	Installed plug-in {_1}	Plug-in {_1} geïnstalleerd
 	Installed plug-in {}	Plug-in {} geïnstalleerd
+	Installing	Installeren
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	installeren vanaf een pad is niet beschikbaar op het web; geef de module door als `dataBase64`
 	Intensity:	Intensiteit:
 	Intent:	Intentie:
@@ -1816,8 +1865,10 @@ mark-style	Japanese	Japans
 	Justify with last line aligned right	Uitvullen met laatste regel rechts uitgelijnd
 	Keep a link to an image file instead of only embedding it	Een koppeling met een afbeeldingsbestand behouden in plaats van het alleen in te sluiten
 	Keep both sides the same width	Beide zijden dezelfde breedte houden
+	Keep fonts in Craft apps only	Lettertypen alleen in Craft-apps houden
 	Keep Formatting	Opmaak behouden
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Bewaar illustraties, kleuren en tekststijlen hier om ze in elk document te gebruiken. Bibliotheken worden op deze computer opgeslagen — geen account vereist.
+	Keep in Craft apps only	Alleen in Craft-apps houden
 	Keep Original	Origineel behouden
 	Keep Plain Text	Platte tekst behouden
 	Keep selected	Geselecteerd houden
@@ -1825,6 +1876,7 @@ mark-style	Japanese	Japans
 	Keep this row's colors (exclude)	De kleuren van deze rij behouden (uitsluiten)
 	Keep visible surfaces only when expanding	Alleen zichtbare oppervlakken behouden bij het uitbreiden
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Behoudt de bewerkbaarheid van het document: VectorCraft opent de PDF opnieuw zonder dat er iets verloren gaat. Voor bestanden die je opnieuw gaat bewerken.
+	Kept in Craft apps only	Alleen in Craft-apps beschikbaar
 	Kerning (0 = Auto)	Kerning (0 = Auto)
 	Key Color:	Sleutelkleur:
 	Keyboard Increment	Toetsenbordincrement
@@ -1843,6 +1895,7 @@ mark-style	Japanese	Japans
 @msg	lang must be one of {_1}	lang moet een van {_1} zijn
 	Language Level 2	Taalniveau 2
 	Language Level 3	Taalniveau 3
+	Languages · {n}	Talen · {n}
 	Large Gaps	Grote openingen
 	Large List View	Grote lijstweergave
 	Large Tabs	Grote tabbladen
@@ -1887,6 +1940,7 @@ mark-style	Japanese	Japans
 @msg	library panel `{given}` isn't open	bibliotheekpaneel `{given}` is niet geopend
 	Library Panel Options	Opties voor bibliotheekpaneel
 	Library:	Bibliotheek:
+	License	Licentie
 	Ligatures are off while the text is tracked.	Ligaturen staan uit terwijl de tekst wordt gespatieerd.
 3d	Light	Lichtbron
 lighting	Light	Licht
@@ -1961,7 +2015,9 @@ swatch	Lime	Limoen
 	Load Text into Clipboard	Tekst in klembord laden
 	Load Texture…	Textuur laden…
 	Loaded Texture	Geladen textuur
+	Loading fonts…	Lettertypen laden…
 @msg	Loading VectorCraft…	VectorCraft laden…
+	Loading…	Laden…
 	Loads native code	Laadt native code
 	Local Libraries	Lokale bibliotheken
 	Locate Object	Object lokaliseren
@@ -1972,6 +2028,7 @@ swatch	Lime	Limoen
 	Lock Variables	Variabelen vergrendelen
 	Logo 1000×1000	Logo 1000×1000
 	Longest:	Langste:
+	Looking for installed fonts…	Geïnstalleerde lettertypen zoeken…
 	Lossless (lossy WebP isn't available yet)	Verliesvrij (WebP met verlies is nog niet beschikbaar)
 	Lossy:	Met verlies:
 	Low Fidelity Photo	Foto met lage getrouwheid
@@ -1988,6 +2045,7 @@ swatch	Magenta	Magenta
 	Make a theme on Create and save it.	Maak een thema op Create en sla het op.
 	Make all bleed settings the same	Alle afrullingsinstellingen gelijk maken
 	Make and Expand	Maken en uitbreiden
+	Make available to all apps	Beschikbaar maken voor alle apps
 	Make Blend	Vermenging maken
 	Make Clipping Mask	Knipmasker maken
 	Make Compound Path	Samengesteld pad maken
@@ -2090,6 +2148,7 @@ swatch	Magenta	Magenta
 	Mojikumi Set	Mojikumi-set
 	Monochromatic	Monochroom
 	Monochrome images	Monochrome afbeeldingen
+	Monospace	Monospace
 	Monospaced	Monospace
 	More Align options	Meer uitlijnopties
 	More Options	Meer opties
@@ -2254,6 +2313,7 @@ swatch	Magenta	Magenta
 	No filter plug-ins installed	Geen filterplug-ins geïnstalleerd
 	No fonts are available.	Er zijn geen lettertypen beschikbaar.
 @msg	No fonts are missing in this document	Er ontbreken geen lettertypen in dit document
+	No fonts match	Geen overeenkomende lettertypen
 @msg	no format to export to	geen indeling om naar te exporteren
 @msg	no free recovery area	geen vrij herstelgebied
 @msg	no gradient stop or freeform point is selected	geen verloopstop of vrijvormpunt geselecteerd
@@ -2264,6 +2324,7 @@ swatch	Magenta	Magenta
 	No Group	Geen groep
 @msg	no history to clear	geen historie om te wissen
 	No images	Geen afbeeldingen
+	No installed fonts match	Geen overeenkomende geïnstalleerde lettertypen
 @msg	no interaction in progress	geen interactie gaande
 	No items in this library match “{query}”.	Geen items in deze bibliotheek komen overeen met „{query}”.
 @msg	no key object	geen sleutelobject
@@ -2307,6 +2368,7 @@ swatch	Magenta	Magenta
 @msg	no selection bounds	geen begrenzing van de selectie
 @msg	no slice selected	geen slice geselecteerd
 	No Slices	Geen slices
+	No styles	Geen stijlen
 @msg	no such action	actie bestaat niet
 @msg	no such anchor	anker bestaat niet
 @msg	no such artboard	tekengebied bestaat niet
@@ -2357,16 +2419,21 @@ swatch	Magenta	Magenta
 @msg	not a VectorCraft file: {0}	geen VectorCraft-bestand: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	geen VectorCraft-sneltoetsenset (`overrides` ontbreekt)
 @msg	not an EMF or WMF file	geen EMF- of WMF-bestand
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Niet naar de lettertypemap van je systeem gekopieerd: {file} heeft al de lettertypenaam {name}
+	Not copied to your system's fonts folder: {file} is in the way	Niet naar de lettertypemap van je systeem gekopieerd: {file} staat er al
+	Not curated	Niet beoordeeld
 	Not followed: outside the script's folder	Niet gevolgd: buiten de map van het script
 	Not found	Niet gevonden
 @msg	not found	niet gevonden
 @msg	not in pattern editing mode	niet in patroonbewerkingsmodus
 	not known yet	nog niet bekend
+	Not Now	Niet nu
 	Not read	Niet gelezen
 	Not read: a limit was reached	Niet gelezen: een limiet is bereikt
 	Not valid UTF-8: unreadable bytes were replaced	Geen geldige UTF-8: onleesbare bytes zijn vervangen
 	Note:	Notitie:
 @msg	nothing encoded	niets gecodeerd
+	Nothing is installed until you allow downloads.	Er wordt niets geïnstalleerd totdat je downloads toestaat.
 	Nothing is selected. Select the art to export, then open this tab again.	Er is niets geselecteerd. Selecteer de illustratie die je wilt exporteren en open dit tabblad opnieuw.
 	Nothing matches the Show filter.	Niets komt overeen met het weergavefilter.
 @msg	nothing selected	niets geselecteerd
@@ -2381,6 +2448,7 @@ swatch	Magenta	Magenta
 @msg	nothing to undo	niets om ongedaan te maken
 @msg	nothing to warp	niets om te buigen
 @msg	nothing to wrap	niets om te laten omlopen
+	Notice	Juridische vermelding
 	Nudge	Duwen
 	Nudge in Perspective	In perspectief duwen
 	Number (####)	Nummer (####)
@@ -2419,6 +2487,7 @@ swatch	Ocean	Oceaan
 	Off-Axis Right	Niet-axiaal rechts
 	Off-Axis Top	Niet-axiaal boven
 	Off: an editable copy of its art, embedded in this document.	Uit: een bewerkbare kopie van de artwork, ingesloten in dit document.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Uit: „Installeren” kopieert lettertypen ook naar de lettertypemap van je systeem, voor alle apps. Lettertypen die al geïnstalleerd zijn, houden hun eigen instelling.
 	Offset Path	Pad offsetten
 @msg	Offset Path: select paths	Pad verschuiven: selecteer paden
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	Pad verschuiven: de verschuiving laat van de geselecteerde paden niets over (een insprong groter dan de vormen)
@@ -2442,6 +2511,7 @@ swatch	Ocean	Oceaan
 	One Point Perspective Preset 3	Voorinstelling perspectief met één vluchtpunt 3
 	One Point Perspective Preset 4	Voorinstelling perspectief met één vluchtpunt 4
 	One Point Perspective Preset 5	Voorinstelling perspectief met één vluchtpunt 5
+	Only in Craft apps: {reason}	Alleen in Craft-apps: {reason}
 @msg	onto must name a floating panel	onto moet een zwevend paneel benoemen
 @msg	onto must name a panel floating in another group	onto moet een zwevend paneel in een andere groep benoemen
 	Opacity & Mask Define Knockout Shape	Dekking & masker bepalen de knockoutvorm
@@ -2749,6 +2819,7 @@ effect	Points	Punten
 	Press Quality	Perskwaliteit
 	Preview (1 inch on the page)	Voorbeeld (1 inch op de pagina)
 	Preview All Layers	Alle lagen in voorbeeldweergave
+	Preview downloads this font ({size}) for this session without installing it.	„Voorbeeld” downloadt dit lettertype ({size}) voor deze sessie, zonder het te installeren.
 	Preview in Browser	Voorbeeld in browser
 	Preview in Browser needs the desktop app (the web downloads files instead)	Voorbeeld in browser vereist de desktop-app (op het web worden bestanden gedownload)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Voorvertoning in browser heeft de desktop-app nodig (het web downloadt in plaats daarvan bestanden)
@@ -2942,6 +3013,7 @@ effect	Regular	Regelmatig
 @msg	Reload the page to go on (changes not saved yet may be lost).	Laad de pagina opnieuw om door te gaan (nog niet opgeslagen wijzigingen kunnen verloren gaan).
 	Remember Import Matches	Importovereenkomsten onthouden
 	Remember My Choices	Mijn keuzes onthouden
+	Remove All	Alles verwijderen
 	Remove Anchor Points	Ankerpunten verwijderen
 	Remove Asset	Asset verwijderen
 	Remove blank lines between paragraphs	Lege regels tussen alinea's verwijderen
@@ -2949,6 +3021,7 @@ effect	Regular	Regelmatig
 	Remove Color Profile…	Kleurprofiel verwijderen…
 	Remove Effect	Effect verwijderen
 	Remove Guide	Hulplijn verwijderen
+	Remove it with your system's font tools	Verwijder het met de lettertypehulpmiddelen van je systeem
 	Remove Item	Item verwijderen
 	Remove JavaScript File	JavaScript-bestand verwijderen
 	Remove Plug-in	Plug-in verwijderen
@@ -2956,7 +3029,11 @@ effect	Regular	Regelmatig
 	Remove Selected Entry	Geselecteerd item verwijderen
 	Remove the shortcut	Sneltoets verwijderen
 	Remove Threading	Koppeling opheffen
+	Remove {source}	{source} verwijderen
+	Remove {style}	{style} verwijderen
 	Remove “{keyword}”	„{keyword}” verwijderen
+	Remove…	Verwijderen…
+	Removing	Verwijderen
 	Rename Asset	Asset hernoemen
 	Rename Character Style	Tekenstijl hernoemen
 	Rename Data Set	Gegevensset hernoemen
@@ -3049,6 +3126,7 @@ diagnostics	render	render
 	Restrict printing, editing and other tasks	Afdrukken, bewerken en andere taken beperken
 	Restricted Colors	Beperkte kleuren
 @msg	result would exceed the canvas (coordinates out of range)	het resultaat zou het canvas overschrijden (coördinaten buiten bereik)
+	Retry	Opnieuw proberen
 	Reverse Front to Back	Van voor naar achter omkeren
 	Reverse Gradient	Verloop omkeren
 	Reverse Order	Volgorde omkeren
@@ -3115,9 +3193,12 @@ swatch	Rust	Roest
 	Same file	Zelfde bestand
 	Same item as a later row	Zelfde item als een latere rij
 	Same size	Zelfde grootte
+	Sample	Voorbeeldtekst
 	Sample Color	Kleur bemonsteren
 	Sample Color from Screen	Kleur van het scherm opnemen
+	Sample Text	Voorbeeldtekst
 swatch	Sand	Zand
+	Sans serif	Schreefloos
 	Sans Serif / Gothic	Sans serif / Gothic
 	Saturate	Verzadigen
 	Saturate…	Verzadigen…
@@ -3259,13 +3340,16 @@ swatch	Sand	Zand
 	Screen Mode Controls	Besturingselementen voor schermmodus
 	Screens	Rasters
 	Scribble…	Gekrabbel…
+	Script	Schrift
 	Script / Brush	Script / penseel
 	Scrub Numeric Fields by Dragging	Numerieke velden aanpassen door te slepen
 	Search All	Alles doorzoeken
 	Search commands and tools	Opdrachten en gereedschappen zoeken
 	Search commands and tools…	Opdrachten en gereedschappen zoeken…
 	Search Commands…	Opdrachten zoeken…
+	Search fonts	Lettertypen zoeken
 	Search Fonts Folder	Lettertypenmap zoeken
+	Search installed fonts	Geïnstalleerde lettertypen zoeken
 @msg	searching a folder isn't available on the web	een map doorzoeken is niet beschikbaar op het web
 	Searching…	Zoeken…
 @msg	Second measured segment no longer exists	Tweede gemeten segment bestaat niet meer
@@ -3345,12 +3429,14 @@ swatch	Sand	Zand
 	Selected Swatches	Geselecteerde stalen
 	Selected Swatches Only	Alleen geselecteerde stalen
 	Selected Swatches Only (0)	Alleen geselecteerde stalen (0)
+	Selected text	Geselecteerde tekst
 	Selection & Anchor Display	Selectie- en ankerweergave
 @msg	selection has no bounds	selectie heeft geen begrenzing
 	Selection Only	Alleen selectie
 	Send to Current Layer	Naar de huidige laag brengen
 	Sends messages to other apps	Stuurt berichten naar andere apps
 @msg	Sent to {_1}	Verzonden naar {_1}
+	Sentence	Zin
 	Sentence case	Zinsvorm
 	Separate colors into rows	Kleuren over rijen verdelen
 	Separate several keywords with commas.	Scheid meerdere trefwoorden met komma's.
@@ -3358,6 +3444,7 @@ swatch	Sand	Zand
 	Separations list the document's inks here: one page per ink that prints.	Separaties geven hier de inkten van het document weer: één pagina per inkt die wordt afgedrukt.
 	Separations Preview	Scheidingsvoorbeeld
 	Serialize Document	Document serialiseren
+	Serif	Schreef
 	Serif / Mincho	Serif / Mincho
 	Server-side (.map)	Server-side (.map)
 	Set 1	Set 1
@@ -3424,6 +3511,7 @@ swatch	Sand	Zand
 	Show Color Groups	Kleurgroepen weergeven
 	Show Color Swatches	Kleurstalen weergeven
 	Show Corner Widget	Hoekwidget tonen
+	Show Details	Details tonen
 	Show East Asian Options	Oost-Aziatische opties weergeven
 	Show Edges	Randen tonen
 	Show Embedded	Ingesloten tonen
@@ -3688,6 +3776,7 @@ file-filter	Swatch libraries	Stalenbibliotheken
 	Symbolism Tool	Symbolisatiegereedschap
 	Symbolism Tools Options	Opties symbolisatiegereedschappen
 	Syntax newer than ES3	Syntax nieuwer dan ES3
+	System fonts are removed with your system's own font tools.	Systeemlettertypen verwijder je met de lettertypehulpmiddelen van je systeem zelf.
 	System Layout	Systeemlayout
 	System Title Bar	Systeemtitelbalk
 @msg	t, dx and dy must be finite	t, dx en dy moeten eindig zijn
@@ -3749,6 +3838,7 @@ file-filter	Templates	Sjablonen
 @msg	the Color Picker is not open	de kleurenkiezer is niet open
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	het gecomprimeerde bestand pakt uit tot meer dan VectorCraft leest ({_1} MB document, {_2} MB per afbeelding)
 @msg	the compressed file unpacks to more than {_1} MB	het gecomprimeerde bestand pakt uit tot meer dan {_1} MB
+	The Craft apps only setting couldn't be applied: {error}	Kon de instelling „Alleen in Craft-apps” niet toepassen: {error}
 	The dialog was closed before its file dialog answered	Het dialoogvenster is gesloten voordat het bestandsdialoogvenster antwoordde
 @msg	the document has never been saved	het document is nog nooit opgeslagen
 @msg	the document has no artboard	het document heeft geen tekengebied
@@ -3759,6 +3849,7 @@ file-filter	Templates	Sjablonen
 @msg	the document has no symbols	het document heeft geen symbolen
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	het document is te groot om gecomprimeerd op te slaan ({0}): sla het op met Compressie gebruiken uit
 	The document was closed while its file dialog was open	Het document is gesloten terwijl het bestandsdialoogvenster open was
+	The download setting couldn't be saved: {error}	Kon de downloadinstelling niet opslaan: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	de tekening heeft geen layout `{_1}` (hij heeft {_2})
 @msg	the drawing is no longer loaded	de tekening is niet langer geladen
 @msg	the drawing is too large to open	de tekening is te groot om te openen
@@ -3777,6 +3868,7 @@ file-filter	Templates	Sjablonen
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	de lagen van het bestand zijn niet ingelezen uit de bewerkingsgegevens ({_1}): ze komen uit het PDF-gedeelte
 @msg	the file's preview header points outside the file	de voorbeeldheader van het bestand wijst buiten het bestand
 @msg	the files come to more than 1 GB: add fewer at a time	de bestanden lopen op tot meer dan 1 GB: voeg er minder tegelijk toe
+	The font indexes can't be read: {error}	De lettertype-indexen kunnen niet worden gelezen: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	De grafische processor die eerst werd geprobeerd, kon het venster niet weergeven, dus VectorCraft is opnieuw gestart met {summary}
 @msg	The graphics were lost and couldn't be restarted.	De grafische weergave is verloren gegaan en kon niet opnieuw worden gestart.
 @msg	The graphics were lost and have been restarted	De grafische weergave is verloren gegaan en opnieuw gestart
@@ -3788,6 +3880,7 @@ file-filter	Templates	Sjablonen
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	De afbeelding is getraceerd op {_1} × {_2} pixels, verkleind van {_3} × {_4} (maximaal {_5} megapixels).
 @msg	the image's pixels can't be read	de pixels van de afbeelding kunnen niet worden gelezen
 @msg	the image's pixels don't match its size	de pixels van de afbeelding komen niet overeen met de grootte ervan
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	De index op dit adres is niet meer de index die er het eerst is gedownload. Controleer de bron voordat je er iets uit installeert.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	De laatste start van VectorCraft eindigde op {name} voordat het venster verscheen, dus het is gestart op {summary}. Om die grafische processor opnieuw te proberen, wijzig Voorkeuren › Prestaties › Grafische processor of start met WGPU_BACKEND ingesteld
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	De laatste start van VectorCraft eindigde tijdens het weergeven van de grafische processors, dus het is gestart op {summary} met alleen OpenGL. Om de andere grafische backends opnieuw te proberen, wijzig Voorkeuren › Prestaties › Grafische processor of start met WGPU_BACKEND ingesteld
 @msg	the layer has no objects to clip by	de laag heeft geen objecten om mee te knippen
@@ -3830,6 +3923,8 @@ file-filter	Templates	Sjablonen
 @msg	the selection has no URL (or they differ)	de selectie heeft geen URL (of ze verschillen)
 @msg	the selection isn't in perspective	de selectie is niet in perspectief
 @msg	The shape is too complex for a 3D effect	De vorm is te complex voor een 3D-effect
+	The source couldn't be added: {error}	Kon de bron niet toevoegen: {error}
+	The source couldn't be removed: {error}	Kon de bron niet verwijderen: {error}
 @msg	the spine has no segments	de as heeft geen segmenten
 @msg	the stroke has no weight	de lijn heeft geen dikte
 @msg	the SVG's elements are nested more than {0} deep	de elementen van de SVG zijn dieper dan {0} niveaus genest
@@ -3846,6 +3941,7 @@ file-filter	Templates	Sjablonen
 	Third Space	Derde spatie
 	Third Vanishing Point:	Derde vluchtpunt:
 	This document already has a swatch named “{name}” with another color.	Dit document heeft al een staal met de naam „{name}” in een andere kleur.
+	This family comes from a source you added. Craft doesn't review it.	Deze familie komt uit een bron die je zelf hebt toegevoegd. Craft beoordeelt deze familie niet.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	dit bestand is opgeslagen zonder PDF-compatibiliteit en de bewerkingsgegevens kunnen niet worden gelezen ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	de PostScript van dit bestand kon niet worden gelezen ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	deze indeling bevat één tekengebied: exporteer er meerdere als PDF of met document.exportForScreens
@@ -3966,6 +4062,8 @@ file-filter	Templates	Sjablonen
 	True Colors	Truecolor
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	Echte kleur vereist versie 2004 of later: de dichtstbijzijnde van 256 kleuren wordt weggeschreven.
 @msg	truncated	afgekapt
+	Try Again	Opnieuw proberen
+	Try another name.	Probeer een andere naam.
 	Turn off Data Recovery for complex documents	Schakel gegevensherstel uit voor complexe documenten
 	Tweak…	Fijnstellen…
 	Twirl Rate:	Wervelsnelheid:
@@ -3991,6 +4089,7 @@ file-filter	Templates	Sjablonen
 diagnostics	ui	ui
 	UI Brightness	UI-helderheid
 	UI Scaling	UI-schaling
+	Unavailable	Niet beschikbaar
 	Unbind Variable	Variabele loskoppelen
 	Undo {name}	Ongedaan maken: {name}
 	Undo {}	Ongedaan maken: {}
@@ -4060,9 +4159,12 @@ diagnostics	ui	ui
 	Update Links	Koppelingen bijwerken
 	Update Modified Links	Gewijzigde koppelingen bijwerken
 	Update Selection	Selectie bijwerken
+	Update sources	Bronnen bijwerken
 @msg	Updated {_1} image(s)	{_1} afbeelding(en) bijgewerkt
 @msg	Updated {_1} linked file(s) changed on disk	Bijgewerkt: {_1} gekoppelde bestand(en) gewijzigd op de schijf
 	Updated {} image(s)	{} afbeelding(en) bijgewerkt
+	Updating system fonts	Systeemlettertypen bijwerken
+	Upstream: {url}	Oorspronkelijk project: {url}
 	URL:	URL:
 	Use 	Gebruik 
 	Use Artboards	Tekenborden gebruiken
@@ -4240,6 +4342,8 @@ swatch	White, Black	Wit, zwart
 swatch	Yellow	Geel
 swatch	Yellow Green	Geelgroen
 	Your browser downloads the files (several as one .zip).	Je browser downloadt de bestanden (meerdere als één .zip).
+	Your system's fonts folder couldn't be updated: {error}	Kon de lettertypemap van je systeem niet bijwerken: {error}
+	Your text	Je eigen tekst
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Je niet-opgeslagen wijzigingen worden in deze browser bewaard: laad de pagina opnieuw om ze terug te krijgen.
 	Zig Zag…	Zigzag…
 @msg	zipped 32-bit PSD image data with prediction can't be read	gezipte 32-bits PSD-afbeeldingsgegevens met voorspelling kunnen niet worden gelezen
@@ -4286,15 +4390,18 @@ swatch	Yellow Green	Geelgroen
 @msg	{label}: select paths	{label}: selecteer paden
 @msg	{label}: select paths, compound paths, groups or text	{label}: selecteer paden, samengestelde paden, groepen of tekst
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} en nog {n}
 	{name} (spot)	{name} (spotkleur)
 @msg	{name}: CRC mismatch	{name}: CRC komt niet overeen
 @msg	{name}: no local header	{name}: geen lokale header
 @msg	{name}: no such recovery entry	{name}: herstelitem bestaat niet
 @plural	{n} area highlighted|{n} areas highlighted	{n} gebied gemarkeerd|{n} gebieden gemarkeerd
 @plural	{n} color|{n} colors	{n} kleur|{n} kleuren
+@plural	{n} family|{n} families	{n} familie|{n} families
 @plural	{n} fill|{n} fills	{n} vulling|{n} vullingen
 @msg	{n} font file(s) are now in {folder}	er staan nu {n} lettertypebestand(en) in {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	er staan nu {n} lettertypebestand(en) in {folder}; {failed} konden niet worden toegevoegd: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} lettertypebron kon niet worden geladen|{n} lettertypebronnen konden niet worden geladen
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} lettertype(n) hier niet beschikbaar: de tekst verschijnt in een ander lettertype
 @plural	{n} glyph|{n} glyphs	{n} glyph|{n} glyphs
 @plural	{n} more export waiting|{n} more exports waiting	Nog {n} export in de wachtrij|Nog {n} exports in de wachtrij
@@ -4306,6 +4413,8 @@ swatch	Yellow Green	Geelgroen
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} sneltoets is meer dan één keer toegewezen|{n} sneltoetsen zijn meer dan één keer toegewezen
 @plural	{n} star|{n} stars	{n} ster|{n} sterren
 @plural	{n} stroke|{n} strokes	{n} lijn|{n} lijnen
+@plural	{n} style installed|{n} styles installed	{n} stijl geïnstalleerd|{n} stijlen geïnstalleerd
+@plural	{n} style|{n} styles	{n} stijl|{n} stijlen
 	{pages} in all, {count} per copy	{pages} in totaal, {count} per exemplaar
 	{page} of {count}	{page} van {count}
 @msg	{path} can't be found: relink it first	{path} kan niet worden gevonden: koppel het eerst opnieuw
@@ -4318,12 +4427,16 @@ swatch	Yellow Green	Geelgroen
 	{ready} of {total} ready	{ready} van {total} klaar
 	{secs} sec	{secs} sec
 	{shortcut} with the tool sizes the brush	{shortcut} samen met het gereedschap wijzigt de penseelgrootte
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (selectie)
 @msg	{tool} isn't in a toolbar group of several tools	{tool} zit niet in een werkbalkgroep met meerdere gereedschappen
 	{tool} Options	Opties voor {tool}
 	{tool} Tool Options	Opties voor {tool}gereedschap
 	{warning}: click to correct to the closest color ({hex})	{warning}: klik om te corrigeren naar de dichtstbijzijnde kleur ({hex})
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
+	{what}…	{what}…
 	“{file}” is protected by a password.	„{file}” is beveiligd met een wachtwoord.
 	“{name}” already exists. Replace it?	„{name}” bestaat al. Vervangen?
 	▾ Default Actions	▾ Standaardacties
