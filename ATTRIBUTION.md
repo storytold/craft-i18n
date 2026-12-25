@@ -1062,6 +1062,15 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
 
+## CADCraft: `Plot...` (cadcraft#676)
+
+21 rows by @rangoDJ (AI-assisted), one `Plot...` row in each `cadcraft.tsv` that translates `Plot`: `ar`,
+`bn`, `bs`, `cs`, `de`, `el`, `es`, `fr`, `he`, `hu`, `it`, `ka`, `ko`, `pt-br`, `ru`, `sk`, `sv`, `tr`,
+`uk`, `vi` and `zh-hans`. 18 moved from `cadcraft#676`; `bn`, `he` and `sk` were added here. Each is that
+catalog's existing `Plot` translation, by the translators credited above, plus `...`. No wording is new,
+so the rows are not listed as Drafts, except `sk`, whose `Plot` row is itself a Draft. Not separately
+reviewed by native speakers.
+
 ## VectorCraft: French EPS layer warning from vectorcraft#12599 (2026-12-18)
 
 One `@msg` row of `locales/fr/vectorcraft.tsv`, the warning shown when an EPS file's layers were not read
