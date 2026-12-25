@@ -104,6 +104,7 @@
 @msg	(fonts not copied: {fonts})	(未複製的字體：{fonts})
 @msg	({note}) ({more})	({note}) ({more})
 	+ Add Scale	+ 新增縮放比例
+	0 picks a free port; AI apps find it by themselves	填 0 會選擇可用連接埠；AI 應用程式會自行找到它
 	0.2 (quality) to 100 (speed)	0.2 (品質) 至 100 (速度)
 @msg	1 adjustment layer was not applied	未套用 1 個調整圖層
 	1 Color Job…	1 色印刷作業…
@@ -857,6 +858,7 @@ swatch	[Registration]	[拼版標示色]
 @msg	A browser with WebGPU or WebGL2 is required.	需要支援 WebGPU 或 WebGL2 的瀏覽器。
 @msg	a brush named `{nn}` exists	已有名為 `{nn}` 的筆刷
 @msg	a calculation has no result, as in a division by zero	計算沒有結果，例如除以零
+	A click inside a closed shape with no fill selects the shape when nothing else is there, unless Object Selection by Path Only is on or the view is Outline; off, a click that hits nothing else starts a selection box.	當按一下沒有填充的閉合形狀內部且該處沒有其他物件時，會選取該形狀；如果開啟了「僅依路徑選取物件」或檢視為外框，則不會這樣。關閉此項後，按一下未命中其他物件的位置會開始框選。
 	A click selects a filled object only on its path, not inside its fill.	按一下只在填色物件的路徑上選取它，而不是在填色內部。
 @msg	a clipping path can't be attached to a path	剪裁路徑無法附加到路徑
 @msg	a clipping path can't take objects	剪裁路徑無法附加物件
@@ -1066,6 +1068,7 @@ swatch	[Registration]	[拼版標示色]
 @msg	a slice size must be a positive number of points	切片尺寸必須是正數 (以點為單位)
 @msg	a slice's bounds in the slices' descriptor aren't numbers	切片描述元中一個切片的邊界不是數字
 @msg	a slice's text has more than the {MAX_SLICE_TEXT} characters a PSD file holds	切片的文字超過了 PSD 檔案可容納的 {MAX_SLICE_TEXT} 個字元
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	您新增的來源未經審核，請只新增您信任的索引。每個字型在使用前仍會依其索引進行檢查。
 @msg	a spine keeps at least two points	脊線至少要保留兩個點
 @msg	a start must be an anchor index ≥ 0 or null	起點必須是 ≥ 0 的錨點索引或 null
 @msg	a stream in it would decode to more than 256 MB, or its decode parameters can't be applied	其中有一個資料流解碼後會超過 256 MB，或無法套用其解碼參數
@@ -1130,6 +1133,7 @@ file-filter	Action sets	動作組
 	Activate Document	啟用文件
 	Active Perspective Plane	作用中的透視平面
 @msg	add a format to export	請新增要匯出的格式
+	Add a source	新增來源
 	Add Anchor (Pen)	增加錨點 (鋼筆)
 	Add Anchor Point	增加錨點
 	Add Anchor Point Tool	增加錨點工具
@@ -1138,6 +1142,8 @@ file-filter	Action sets	動作組
 	Add Anchors…	增加錨點…
 	Add Around	繞物件新增
 	Add art with Add as Single Graphic, or drop art here.	使用「新增為單一圖形」新增圖稿，或將圖稿拖放至此處。
+	Add Artboard Guides	新增工作區域參考線
+	Add Artboard Guides…	新增工作區域參考線…
 	Add as Effect	加入為效果
 	Add as Single Graphic	新增為單一圖形
 	Add Bounding Circle	新增外接圓形
@@ -1155,6 +1161,7 @@ file-filter	Action sets	動作組
 	Add Freeform Line	新增任意線條
 	Add Freeform Point	新增任意形狀錨點
 	Add Guides	增加參考線
+	Add Inscribed Circle	新增內切圓
 	Add JavaScript File	新增 JavaScript 檔案
 	Add Labels	加入標籤
 	Add Legend Across Top	在頂端加入圖例
@@ -1170,6 +1177,7 @@ file-filter	Action sets	動作組
 @msg	Add Points at Crossings: a path went missing	在交叉處增加錨點：有一條路徑不見了
 	Add Points to Segments	在線段中增加錨點
 	Add Points to Segments…	在線段中增加錨點…
+	Add Registration Marks	新增對位標記
 	Add Selected Artwork (Alt: as one asset)	新增所選圖稿 (Alt：合為一個資產)
 	Add Selected Artwork as Multiple Assets	將所選圖稿新增為多個資產
 	Add Selected Artwork as One Asset	將所選圖稿新增為一個資產
@@ -1190,6 +1198,7 @@ file-filter	Action sets	動作組
 	Add to the Current Shortcuts	加入目前的快速鍵
 	Add Tool…	新增工具…
 	Add Used Colors	新增使用中的顏色
+	Added. It downloads once downloads are allowed.	已新增。允許下載後，就會下載此來源。
 	Additional Fonts Folder	額外的字體資料夾
 	Additional Plug-ins Folder	額外的增效模組資料夾
 	Adds curved details along the outlines of paths.	沿路徑的輪廓加入弧形細節。
@@ -1206,13 +1215,22 @@ file-filter	Action sets	動作組
 	Advanced Character Formats	進階字元格式
 	Advanced Options	進階選項
 	After First:	斷開前至少：
+	Agents can connect on 127.0.0.1:{port}.	代理可透過 127.0.0.1:{port} 連線。
+	Agents can't change the agent settings: the person sets them in Preferences › AI Integrations.	代理無法變更代理設定：這些設定由使用者在偏好設定 › AI 整合中設定。
+	Agents can't connect: Allow Agent Control is off in the preferences file.	代理無法連線：偏好設定檔案中的「允許代理控制」已關閉。
+	Agents can't connect: the control port {port} is outside 0 to 65535.	代理無法連線：控制連接埠 {port} 超出 0 到 65535 的範圍。
+	Agents can't connect: the token file could not be written: {error}	代理無法連線：無法寫入權杖檔案：{error}
+	Agents can't connect: {app} has no settings folder (no home folder).	代理無法連線：{app} 沒有設定資料夾（沒有主資料夾）。
 @plural	agrees with {n} default shortcut|agrees with {n} default shortcuts	與 {n} 個預設快速鍵一致
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	開啟 ArtCraft Launcher › 設定 › AI 代理 › 允許 AI 代理使用 Craft 應用程式後，Claude 等 AI 應用程式可以在此視窗中開啟、編輯和儲存文件。只有本機上的程式才能連線。
+	AI Integrations	AI 整合
 @msg	aiVersion 7 writes legacy .ai files, not .ait templates	aiVersion 7 會寫入舊版 .ai 檔案，不會寫入 .ait 範本
 @msg	aiVersion {v}: "pdf" (PDF-compatible, the default) or "7" (legacy .ai, version 7)	aiVersion {v}："pdf" (PDF 相容，預設值) 或 "7" (舊版 .ai，第 7 版)
 	Align and Distribute	對齊與均分
 	Align and Distribute measure area type by the ink of its glyphs instead of its frame.	對齊和均分會依字符的墨跡而非外框測量區域文字。
 	Align and Distribute measure point type by the ink of its glyphs instead of its em box.	對齊和均分會依字符的墨跡而非全形框測量點狀文字。
 	Align Bottom	靠下對齊
+	Align by Optical Center	按視覺中心對齊
 	Align Center	垂直置中對齊
 	Align New Objects to Pixel Grid	將新物件對齊像素格點
 	Align Objects:	對齊物件：
@@ -1234,6 +1252,7 @@ file-filter	Action sets	動作組
 	Align To:	對齊至：
 	Align Top	靠上對齊
 	Align:	對齊：
+	Alignment buttons and shortcuts leave the longest line of point type where it is; off, the lines move about the point the type was placed at.	對齊按鈕和快速鍵會讓最長的一行點文字保持原位；關閉後，各行會圍繞文字的放置點移動。
 	Alignment Guides	對齊參考線
 @msg	Alignment must be one of the choices	對齊方式必須是選項之一
 	Alignment:	對齊方式：
@@ -1241,6 +1260,7 @@ file-filter	Action sets	動作組
 	All Anchors	所有錨點
 	All Artboards	所有工作區域
 	All Artwork Above	上方所有圖稿
+	All categories	所有類別
 @msg	All colors are within the CMYK gamut	所有顏色皆在 CMYK 色域內
 	All in One Folder	全部放在一個資料夾
 	All Instances	所有實例
@@ -1250,17 +1270,24 @@ file-filter	All placeable files	所有可置入的檔案
 	All printer's marks	所有印表機標記
 file-filter	All readable files	所有可讀取的檔案
 	All Scripts	所有文字
+	All sources	所有來源
 	All Text Objects	所有文字物件
 	All the art	所有圖稿
 	All Tools	所有工具
+	Allow Agent Control	允許代理控制
 	Allow Continue	允許繼續
+	Allow downloads to update	若要更新，請先允許下載
+	Allow font downloads	允許下載字型
 	Allow Once	允許一次
 @msg	allowContinue must be true or false	allowContinue 必須是 true 或 false
+	Alphabet	字母表
 @msg	already editing a pattern	已在編輯圖樣
 @msg	already editing an opacity mask	已在編輯不透明度遮色片
 @msg	already editing another object's opacity mask	已在編輯另一個物件的不透明度遮色片
 @msg	already in pattern editing mode	已在圖樣編輯模式中
+	Alt Key Selects the Menu Bar	Alt 鍵選取選單列
 	Alt key toggles to Smooth Tool	Alt 鍵切換為平滑工具
+	Alt pressed alone gives the menu bar the keyboard, and Alt with a letter opens a menu; off, F10 and clicks still do, and Alt shortcuts still run.	單獨按下 Alt 會把鍵盤焦點交給選單列，按 Alt 加字母會開啟選單；關閉後，F10 和按一下仍可操作，Alt 快速鍵也仍會執行。
 	Alt-click: reset the horizontal scale too	Alt+點擊：一併重設水平縮放
 	Alt:	Alt：
 	Alter Paths for Appearance	依外觀調整路徑
@@ -1358,12 +1385,16 @@ swatch	Amber	琥珀色
 	Anchor Point Tool	錨點工具
 	Anchor Points	錨點
 	Anchor Points, Handle, and Bounding Box Display	錨點、控制把手與邊框顯示
+	Anchor Points, Handles, and Bounding Box Display	錨點、控制把手與邊框顯示
+	Anchor Size	錨點大小
 	Anchor/Path Labels	錨點/路徑標籤
 @msg	anchorPoint must be true or false	anchorPoint 必須是 true 或 false
 	Anchors	錨點
 	Anchors at Standard Positions	錨點位於標準位置
 	Anchors selected: {count}	已選取錨點：{count}
 	Anchors:	錨點：
+	Angle Ticks for Type on a Path	路徑文字的角度刻度
+	Angle Ticks While Rotating	旋轉時的角度刻度
 	Angled Flat	斜平筆
 	Angled Round	斜圓筆
 	Angled Strokes	傾斜筆觸
@@ -1376,11 +1407,14 @@ swatch	Amber	琥珀色
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	只有開啟此選項時，動畫縮放才會起作用；關閉此選項時，動畫縮放會顯示為灰色，縮放不帶動畫。
 	Anti Alias	消除鋸齒
 	Anti-alias Rasters	點陣影像消除鋸齒
+	Anti-Aliased Artwork	消除鋸齒的圖稿
 	Anti-aliased Artwork	消除鋸齒的圖稿
 	Anti-aliasing Method	消除鋸齒方法
 	Anti-aliasing:	消除鋸齒：
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`：none、art 或 type
 	Any Kind	所有類型
+	Any language	任何語言
+	Any script	任何書寫系統
 	Appearance Attribute	外觀屬性
 	Appearance Item	外觀項目
 @msg	appearance must be flat|center|edge	appearance 必須是 flat|center|edge
@@ -1391,6 +1425,7 @@ swatch	Amber	琥珀色
 	Append adds the default set after the current sets instead.	「附加」會改為將預設動作組加到目前動作組之後。
 file-filter	Applications	應用程式
 	Applied Filters	已套用的濾鏡
+	Applies at next launch.	將在下次啟動時生效。
 	Applies the next time VectorCraft starts.	下次啟動 VectorCraft 時生效。
 	Applies when the linked file is relinked or updated.	重新連結或更新連結檔案時套用。
 	Apply as Filter	套用為濾鏡
@@ -1404,6 +1439,7 @@ file-filter	Applications	應用程式
 @msg	apply is "fill" or "stroke", not `{other}`	apply 是 "fill" 或 "stroke"，而非 `{other}`
 	Apply Last Color	套用上次的顏色
 	Apply Last Effect	套用上次的效果
+	Apply Last Filter	套用上次使用的濾鏡
 	Apply Last Gradient	套用上次的漸層
 	Apply Nearest Swatch	套用最接近的色票
 	Apply Numbers	套用編號
@@ -1456,12 +1492,14 @@ swatch	Aqua	水綠色
 	Arrange: Bring to Front	排列順序：移至最前
 @msg	array literal too long	陣列常值過長
 	Arrow (open)	箭頭 (空心)
+	Arrow Marks	箭頭標記
 @msg	arrowAlign must be extend|tip, got {o}	arrowAlign 必須是 extend|tip，收到 {o}
 	Arrowheads	箭頭
 	Arrowheads:	箭頭：
 	Arrows	箭頭筆刷
 @msg	arrowScale must be [start, end]	arrowScale 必須是 [start, end]
 	Art	圖稿
+	Art & Illustration	藝術與插畫
 	Art Brush	藝術筆刷
 	Art Brush Options	藝術筆刷選項
 	Art Optimized	圖稿最佳化
@@ -1469,6 +1507,8 @@ swatch	Aqua	水綠色
 	Art Ribbons	藝術緞帶
 	Art using a deleted global swatch keeps its colour.	使用已刪除整體色票的圖稿會保留其顏色。
 	Artboard Guides with Cmd/Ctrl + Ruler Drag	按住 Cmd/Ctrl 從尺標拖曳建立工作區域參考線
+	Artboard Guides with Command + Ruler Drag	按住 Command 從尺標拖曳建立工作區域參考線
+	Artboard Guides with Ctrl + Ruler Drag	按住 Ctrl 從尺標拖曳建立工作區域參考線
 @msg	artboard is a 0-based index	artboard 是從 0 起算的索引
 @msg	artboard must be a 0-based index	artboard 必須是從 0 起算的索引
 	Artboard Name	工作區域名稱
@@ -1500,6 +1540,7 @@ swatch	Aqua	水綠色
 	Ascent	上緣
 	Ask For Circle Radius	詢問圓半徑
 	Ask for each PDF, DXF or text file's import options before placing it; off, use the options chosen last	置入前詢問每個 PDF、DXF 或文字檔案的讀入選項；關閉時使用上次選擇的選項
+	Ask to open {app}	詢問是否開啟 {app}
 	Ask When Modified	修改時詢問
 	Ask When Opening	開啟時詢問
 	Ask When Pasting	貼上時詢問
@@ -1559,6 +1600,7 @@ swatch	Aqua	水綠色
 	Automatic flatness	自動平滑度
 	Automatic Plane Positioning	自動平面定位
 @msg	Automatic Plane Positioning is off: turn on anchorPoint or gridlineIntersection (perspective.widget.options)	「自動平面定位」已關閉：請開啟 anchorPoint 或 gridlineIntersection (perspective.widget.options)
+	Automatic Render Threads	自動算圖執行緒
 	Automatically Save Recovery Data	自動儲存復原資料
 	Automation	自動化
 	Automation asked to install this plug-in. To install it, choose Object › Plug-ins › Install Plug-in… yourself.	自動化要求安裝此增效模組。若要安裝，請自行選擇「物件 › 增效模組 › 安裝增效模組…」。
@@ -1577,6 +1619,7 @@ swatch	Aqua	水綠色
 @msg	automation path rejected: the folder's name isn't valid text	已拒絕自動化路徑：資料夾名稱不是有效的文字
 @msg	automation path rejected: {_1} isn't valid text	已拒絕自動化路徑：{_1} 不是有效的文字
 @msg	automation path rejected: {why}: {path}	已拒絕自動化路徑：{why}：{path}
+	Available to all apps	所有應用程式皆可使用
 	Average & Join	平均並連接
 	Average & Join…	平均並連接…
 	Average…	平均…
@@ -1661,6 +1704,7 @@ swatch	Azure	天藍色
 @msg	batches cannot nest	批次不能巢狀
 	Beads	珠串
 	Bearing	方位
+	Before Global Edit starts, with the Selection tool active and one object selected, the other objects Start Global Edit would take are outlined, except while a drag edits the document; off, they are outlined only while Global Edit is on.	開始整體編輯前，若使用選取工具且選中了一個物件，則會為「開始整體編輯」將納入的其他物件顯示輪廓，但拖曳編輯文件期間除外；關閉後，僅在整體編輯開啟時顯示這些輪廓。
 	Before Last:	斷開後至少：
 @msg	before must name a panel	before 必須指定面板
 	Begin Recording	開始錄製
@@ -1748,6 +1792,7 @@ axis	Both	兩者
 	Box View	方塊檢視
 	Bracket	括號
 	Bracket never closed	括號未關閉
+	Branding	品牌
 	Brass	黃銅
 	Break Link to Graphic Style	中斷繪圖樣式連結
 	Break Link to Symbol	中斷符號連結
@@ -1786,7 +1831,9 @@ swatch	Brights	亮色
 	Broken Hatching	斷續排線
 	Bronze	青銅
 swatch	Brown	棕色
+	Browse	瀏覽
 	Browser	瀏覽器
+	Browser storage	瀏覽器儲存空間
 	Brush Affects:	筆刷影響：
 	Brush Art	筆刷圖稿
 	Brush Definition	筆刷定義
@@ -1836,6 +1883,7 @@ swatch	Brown	棕色
 	By Object	依物件
 	By Rows	依列
 	By Size or Row	依尺寸或列
+	By Stacking Order	依堆疊順序
 @msg	byColor can't regroup a trace with a live Pathfinder effect: expand without byColor	byColor 無法重新編組帶有即時 Pathfinder 效果的描圖：請不使用 byColor 進行擴充
 @msg	byColor can't split Auto Grouping groups: trace without Auto Grouping	byColor 無法拆分自動群組產生的群組：請不使用自動群組來描圖
 @msg	byColor must be true or false	byColor 必須是 true 或 false
@@ -1864,6 +1912,7 @@ swatch	Brown	棕色
 @msg	can't parse shortcut `{s}` for `{k}`	無法剖析 `{k}` 的快速鍵 `{s}`
 @msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)	無法置入 `{name}`：不是 VectorCraft 可讀取的格式 (請參閱 document.formats)
 	Can't print these settings: see the Summary	無法列印這些設定：請見摘要
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	無法連線到預覽伺服器 {server}：{error}。請檢查「設定 → 進階」中的位址。
 @msg	can't read back the written PDF: {e}	無法讀回已寫入的 PDF：{e}
 @msg	can't read this Word document: {why}	無法讀取此 Word 文件：{why}
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	無法儲存版本 {0}：VectorCraft 寫入的版本為 {MIN_VERSION} 到 {VERSION}
@@ -1919,6 +1968,7 @@ swatch	Brown	棕色
 	Case Sensitive	區分大小寫
 	Catalan	加泰隆尼亞文
 	Categories	類別
+	Category	類別
 @msg	category `{c}`: one of {_1}	類別 `{c}`：應為 {_1} 其中之一
 	Category Axis	類別軸
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	未套用 CDR 封套，其中的形狀保留原有外框
@@ -1936,6 +1986,7 @@ swatch	Brown	棕色
 	Center on Top	在頂端置中
 	Center-Justified Tab	置中對齊定位點
 	Centerline	中心線
+	Centerline…	中心線…
 	Central European	中歐文
 	Chalk & Charcoal	粉筆和炭筆
 	Chalk & Charcoal…	粉筆和炭筆…
@@ -1948,6 +1999,7 @@ swatch	Brown	棕色
 	Change to Left-to-Right Layout	變更為由左至右版面配置
 	Change to Right-to-Left Layout	變更為由右至左版面配置
 	Change, add and delete objects in the document	變更、新增和刪除文件中的物件
+	Changed since added	新增後已變更
 	Changed since the last check.	自上次檢查後已變更。
 	Changed since the last Refresh.	自上次重新整理後已變更。
 	Changes allowed:	允許的變更：
@@ -2049,11 +2101,14 @@ swatch	Chocolate	巧克力色
 	Clear Appearance	清除外觀
 	Clear Events	清除事件
 	Clear existing fields and use the template's	清除現有欄位並使用範本的欄位
+	Clear Filters	清除篩選
 	Clear Hold	清除按住
 	Clear Overrides	清除覆寫
 	Clear Plug-in Cache	清除增效模組快取
 	Clear Recent Commands	清除最近使用的指令
 	Clear Script Console	清除指令碼主控台
+	Clear search	清除搜尋
+	Clear Search	清除搜尋
 	Clear Selection	清除選取
 	Clear Similar Fonts	清除相似字體
 	Click	按一下
@@ -2079,6 +2134,7 @@ swatch	Chocolate	巧克力色
 	Click to zoom in, Alt-click to zoom out, drag to pan, double-click to fit	按一下放大顯示，Alt 加按一下縮小顯示，拖曳以平移，按兩下以符合視窗
 	Click, then press a key to hold for this (Esc cancels). Holding the key runs this; a quick press runs the key's own shortcut.	按一下後按下要為此按住的按鍵 (Esc 取消)。按住該按鍵會執行此項；短按會執行該按鍵本身的快速鍵。
 	Click, then press the key this code stands for (Esc cancels)	按一下，然後按下此代碼代表的按鍵 (Esc 取消)
+	Clicking with the Paintbrush tool without dragging draws a dot with the current stroke, when no named brush is applied. When off, a click draws nothing.	使用繪圖筆刷工具按一下而不拖曳時，如果沒有套用命名繪圖筆刷，會以目前筆畫繪製一個點。關閉後，按一下不會繪製任何內容。
 	Client-side (.html)	用戶端 (.html)
 	Clip	剪裁
 	Clip Complex Regions	剪裁複雜區域
@@ -2100,10 +2156,13 @@ swatch	Chocolate	巧克力色
 	Close Gaps With Paths	以路徑封閉間隙
 	Close Library	關閉資料庫
 	Close or Join	封閉或連接
+	Close Other Panels in Group	關閉群組內其他面板
+	Close Panel Group	關閉面板群組
 	Close Path	封閉路徑
 	Close Path:	封閉路徑：
 	Close paths when ends are within:	端點相距在以下範圍內時封閉路徑：
 	Close Path…	封閉路徑…
+	Close Tab Group	關閉分頁群組
 	Close the circular ends of open profiles. Partial sweeps also close their cut sides.	封閉開放輪廓的圓形端部。部分旋轉的切割側面也會封閉。
 	Closed	封閉
 @msg	closed must be a boolean	closed 必須是布林值
@@ -2112,6 +2171,7 @@ swatch	Chocolate	巧克力色
 	Cloud	雲
 	Clumped	結塊
 	Cluster Width	群組寬度
+	Cmd/Ctrl-Click to Select Objects Behind	按住 Cmd/Ctrl 按一下選取後方物件
 @msg	CMX fills other than uniform colors were left out	已略過 CMX 中均勻色彩以外的填色
 @msg	CMX lenses were not applied	未套用 CMX 透鏡
 @msg	CMX library colors that the file stores only by number were opened as black spot colors	檔案僅以編號儲存的 CMX 色彩庫顏色已以黑色特別色開啟
@@ -2119,7 +2179,8 @@ swatch	Chocolate	巧克力色
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	長度超過 163,830 pt 的 CMX 頁面已以該長度開啟，其邊緣附近的圖稿位於工作區域之外
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	已略過 VectorCraft 尚無法讀取的 CMX 文字、影像、矩形、橢圓、剪裁路徑和其他物件
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK 顏色以其本身的數值列印；關閉時，也會經過色彩設定處理。
+	CMYK and Gray percent fields show and take whole numbers, and a color the Color panel's CMYK sliders convert to CMYK (such as a spectrum pick or a hex value) stores whole percents. When off, they show up to two decimals.	CMYK 和灰階百分比欄位會以整數顯示並接受整數輸入；由「顏色」面板的 CMYK 滑桿轉換為 CMYK 的顏色（如光譜選取值或十六進位值）也會以整數百分比儲存。關閉後，最多顯示兩位小數。
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK 顏色以其本身的數值列印；關閉時，也會經過色彩設定處理。
 	CMYK Images	CMYK 影像
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	無法以 CMYK 讀取取樣的 CMYK 影像已以 RGB 匯入
 @msg	CMYK JPEG XL images can't be read	無法讀取 CMYK 模式的 JPEG XL 影像
@@ -2234,11 +2295,14 @@ swatch	Coffee	咖啡色
 @msg	command {name}: `label` must be 1-64 printable characters	指令 {name}：`label` 必須是 1-64 個可列印字元
 @msg	command {name}: use an id of 1-{MAX_COMMAND_ID} characters from a-z 0-9 _ that starts with a letter	指令 {name}：請使用由 a-z 0-9 _ 組成、以字母開頭的 1-{MAX_COMMAND_ID} 個字元的 ID
 @msg	command {name}: {e}	指令 {name}：{e}
+	Command-Click to Select Objects Behind	按住 Command 按一下選取後方物件
+	Commands	指令
 @msg	commands[{i}]: missing `command`	commands[{i}]：未提供 `command`
 	Comment not closed	註解未結束
 	Commits	提交
 	Common Tangents	公切線
 	Common Tangents…	公切線…
+	Compact Tools	精簡工具
 	Compare with Image	與影像比較
 @msg	comparing with an image file isn't available in the browser	瀏覽器中無法與影像檔案進行比較
 	Compass Rose	羅盤玫瑰
@@ -2251,7 +2315,7 @@ swatch	Coffee	咖啡色
 	Complementary Teal	藍綠，互補色
 	Complexity:	複雜度：
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer 必須是 "singleLine"、"everyLine"、"standardSingleLine" 或 "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	複合顏色會轉換為此描述檔；其為 CMYK 描述檔時，分色也會使用它。
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	複合顏色會轉換為此描述檔；其為 CMYK 描述檔時，分色也會使用它。
 	Composite Fonts	複合字體
 file-filter	Composite fonts	複合字體
 	Composite Fonts…	複合字體…
@@ -2272,6 +2336,8 @@ file-filter	Composite fonts	複合字體
 	Compression:	壓縮：
 	Concave	凹
 	Concentric Dividers:	同心分隔線：
+	Concept to Vector	概念轉向量
+	Concept to Vector…	概念轉向量…
 	Condition identifier:	條件識別碼：
 	Configure Shape	設定形狀
 	Conflict {n} of {count}	衝突 {n}／{count}
@@ -2293,6 +2359,7 @@ file-filter	Composite fonts	複合字體
 	Constrain Pie Angle	強制扇形角度
 	Constrain Ratio:	限制比例：
 	Constrain Width and Height Proportions	強制寬度與高度比例
+	Construction Guide Angles	建構參考線角度
 	Construction Guides	建構參考線
 	Contextual Alternates	前後關聯替代字
 	Contextual Task Bar	快捷工作列
@@ -2312,6 +2379,7 @@ file-filter	Composite fonts	複合字體
 	Control	控制
 	Control Bar Options	控制列選項
 @msg	control must be fillStroke, coloring, drawMode or screenMode	control 必須是 fillStroke、coloring、drawMode 或 screenMode
+	Control Port	控制連接埠
 	Conté Crayon	孔特蠟筆
 	Conté Crayon…	孔特蠟筆…
 	Convert All Spot Colors to Process	將所有特別色轉換為印刷色
@@ -2344,6 +2412,7 @@ file-filter	Composite fonts	複合字體
 	Convert to Straight Lines	轉換為直線
 	Convert to Text	轉換為文字
 	Convert to Working Space	轉換為工作空間
+@msg	Converting {name}	正在轉換 {name}
 	Convert {name} to process	將 {name} 轉換為印刷色
 	Convert:	轉換：
 	Converts the artwork and artboards on the canvas to the display's color profile where the system does not already do so; off, the canvas is drawn in sRGB.	在系統尚未進行轉換時，將畫布上的圖稿和工作區域轉換為顯示器的色彩描述檔；關閉此選項時，畫布以 sRGB 繪製。
@@ -2409,6 +2478,12 @@ swatch	Copper	銅色
 @msg	could not decode image: {_1}	無法解碼影像：{_1}
 	Couldn't copy to the system clipboard: {e}	無法複製到系統剪貼簿：{e}
 @msg	Couldn't copy to the system clipboard: {e}	無法複製到系統剪貼簿：{e}
+	Couldn't copy to your system's fonts folder: {error}	無法複製到系統的字型資料夾：{error}
+	Couldn't download	無法下載
+	Couldn't get the list of Language packs: {error}	無法取得語言套件清單：{error}
+	Couldn't install	無法安裝
+	Couldn't install the {language} Language pack: {error}	無法安裝 {language} 語言套件：{error}
+	Couldn't listen on 127.0.0.1:{port}: {error}	無法在 127.0.0.1:{port} 上接聽：{error}
 @msg	Couldn't open {name}: {e}	無法開啟 {name}：{e}
 	Couldn't paste from the clipboard: {e}	無法從剪貼簿貼上：{e}
 @msg	Couldn't paste from the clipboard: {e}	無法從剪貼簿貼上：{e}
@@ -2419,7 +2494,10 @@ swatch	Copper	銅色
 @msg	Couldn't place {name}: the document it was placed in was closed	無法置入 {name}：要置入的文件已關閉
 @msg	Couldn't place {name}: the document it was placed in was reverted	無法置入 {name}：要置入的文件已回復
 @msg	Couldn't place {name}: {e}	無法置入 {name}：{e}
+	Couldn't publish the agent connection: {error}	無法發佈代理連線：{error}
 @msg	Couldn't read {name}: {e}	無法讀取 {name}：{e}
+	Couldn't remove	無法移除
+	Couldn't remove the {language} Language pack: {error}	無法移除 {language} 語言套件：{error}
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	無法儲存 {title} 的復原資料：{e}。拷貝存放在 {folder}（預設的復原資料夾）；若要使用其他資料夾，請設定「偏好設定 → 檔案處理 → 資料復原 → 資料夾」 (recoveryFolder)
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	無法儲存 {title} 的復原資料：{e}。拷貝存放在 {folder}（在「偏好設定」中設定的資料夾）；若要使用其他資料夾，請設定「偏好設定 → 檔案處理 → 資料復原 → 資料夾」 (recoveryFolder)
 	Couldn't save recovery data: {e}	無法儲存復原資料：{e}
@@ -2427,17 +2505,24 @@ swatch	Copper	銅色
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	無法儲存復原資料：{e}。拷貝存放在 {folder}（預設的復原資料夾）；若要使用其他資料夾，請設定「偏好設定 → 檔案處理 → 資料復原 → 資料夾」 (recoveryFolder)
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	無法儲存復原資料：{e}。拷貝存放在 {folder}（在「偏好設定」中設定的資料夾）；若要使用其他資料夾，請設定「偏好設定 → 檔案處理 → 資料復原 → 資料夾」 (recoveryFolder)
 @msg	Couldn't save the disabled plug-ins for the next launch	無法為下次啟動儲存已停用的增效模組
+	Couldn't update system fonts	無法更新系統字型
 	Couldn't {} {name}: {e}	無法{} {name}：{e}
 	Count	數量
 	Count:	數量：
 @msg	counterPer `{c}`: item or file	counterPer `{c}`：應為 item 或 file
 	Cove	凹圓
 	Cracked Glaze	裂紋釉
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager 會從 {host}（您新增的來源 {source} 的伺服器）下載 {family}（{size}），並在使用前檢查每個檔案。
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager 會從 {source} 下載 {family}（{size}），並在使用前檢查每個檔案。
+	Crafting Stations	製作站
 	Craquelure	龜裂紋
 	Craquelure…	龜裂紋…
 	Crease Line	壓痕線
 	Create Compound Path From Ellipses	從橢圓形建立複合路徑
 	Create Dimension	建立尺寸標註
+	Create Font Sheet	建立字體樣張
+	Create Font Sheet…	建立字體樣張…
+	Create Font…	建立字體…
 	Create from Guides	從參考線建立
 @msg	Create from Guides: the document has no artboard	從參考線建立：文件沒有工作區域
 @msg	Create from Guides: the guides make more than {MAX_PIECES} slices	從參考線建立：參考線會產生超過 {MAX_PIECES} 個切片
@@ -2464,6 +2549,8 @@ swatch	Copper	銅色
 	Create PDF layers from layers and sublayers	從圖層和子圖層建立 PDF 圖層
 	Create PDF-Compatible File	建立與 PDF 相容的檔案
 	Create Report	建立報告
+	Create Screen Print Marks	建立網版印刷標記
+	Create Screen Print Marks…	建立網版印刷標記…
 	Create Slice	建立切片
 	Create Slice from Selection	從選取範圍建立切片
 	Create Slices from Guides	從參考線建立切片
@@ -2502,7 +2589,9 @@ liquify-tool	Crystallize	結晶化
 @msg	CSV is not UTF-16	CSV 不是 UTF-16
 @msg	CSV is not UTF-8	CSV 不是 UTF-8
 @msg	CSV would be larger than {MAX_CSV_BYTES} bytes	CSV 會大於 {MAX_CSV_BYTES} 位元組
+	Ctrl-Click to Select Objects Behind	按住 Ctrl 按一下選取後方物件
 	Currency & Symbols	貨幣與符號
+	Currency Tokens	貨幣代幣
 	Current Brush	目前的筆刷
 	Current Color	目前顏色
 	Current Colors ({total})	目前顏色 ({total})
@@ -2525,7 +2614,9 @@ liquify-tool	Crystallize	結晶化
 	Cut Path at Selected Anchor Points	在所選錨點處切斷路徑
 	Cutout	剪紙
 	Cutout…	剪紙…
+	Cutting	切割
 	Cutting Tools	切割工具
+	Cut…	切割…
 swatch	Cyan	青色
 	Cyan Glow	青色光暈
 swatch	Cyan Green	青綠色
@@ -2725,6 +2816,7 @@ swatch	Cyan Green	青綠色
 	Depth:	深度：
 	Descender	下緣
 	Description:	說明：
+	Designed by {designer}	設計者：{designer}
 	Design…	設計…
 	Desired	所需
 	Desired File Size:	所需檔案大小：
@@ -2741,6 +2833,7 @@ digits	Devanagari	天城數字
 	Dew	露珠
 	Diagonal Stripes	斜條紋
 	Dialog	對話方塊
+	Dialogue UI	對話介面
 	Diameter	直徑
 	Diamond (open)	菱形 (空心)
 	Diamond Gradient	菱形漸層
@@ -2750,6 +2843,7 @@ digits	Devanagari	天城數字
 	Differences from {preset}:	與{preset}的差異：
 	Diffuse	漫射
 	Diffuse Glow…	擴散光暈…
+	Digits:	位數：
 	Dim Copies to:	將拷貝調暗至：
 	Dim Images to:	影像變暗至：
 	Dimension	尺寸
@@ -2781,6 +2875,8 @@ digits	Devanagari	天城數字
 	Display All Blacks Accurately	精確顯示所有黑色
 	Display All Blacks as Rich Black	將所有黑色顯示為濃黑
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	「將所有黑色顯示為濃黑」在畫布上將純 CMYK 黑色（僅 100% 黑色油墨）顯示為 RGB 黑色；「精確顯示所有黑色」則透過工作 CMYK 色彩空間轉換。
+	Display Bitmaps as Anti-Aliased Images	將點陣圖顯示為消除鋸齒的影像
+	Display Bitmaps as Anti-Aliased Images in Pixel Preview	在像素預視中將點陣圖顯示為消除鋸齒的影像
 	Display Bitmaps as Anti-aliased Images in Pixel Preview	在像素預視中將點陣圖顯示為消除鋸齒的影像
 	Display Options	顯示選項
 	Display Print Size at 100% Zoom	以 100% 縮放顯示列印尺寸
@@ -2839,11 +2935,13 @@ digits	Devanagari	天城數字
 	Document Setup	文件設定
 	Document Setup…	文件設定…
 	Document Swatches	文件色票
+	Document Tabs	文件分頁
 	Document Title:	文件標題：
 	Document Tools	文件工具
 	Documents you create appear here.	您建立的文件會顯示在這裡。
 	Don't Color Manage This Document	不對此文件進行色彩管理
 	Don't Relink	不重新連結
+	Don't show again	不再顯示
 	Don't Show Center	不顯示中心點
 	Done Editing Pattern	完成圖樣編輯
 	Dot	網點
@@ -2860,17 +2958,26 @@ digits	Devanagari	天城數字
 	Double Right Quotation Marks	右雙引號
 	Double Rule	雙線
 	Double Slash	雙斜線
+	Double-Click Adds Anchor Points	按兩下新增錨點
 	Double-click to edit	按兩下以編輯
 	Double-click to edit the characters' paint	按兩下以編輯字元的上色
 	Double-click to insert	按兩下以插入
 	Double-click to insert {base} (U+{code}) instead: a presentation form does not join, the letter does.	按兩下以改為插入 {base}（U+{code}）：表現形式不會連接，字母會連接。
+	Double-Click to Isolate	按兩下進入隔離模式
 	Double-click to rename	按兩下以重新命名
 	Double-click to replace	按兩下以取代
 	Double-click to target the contents	按兩下以指定內容
 	Double-clicking a group, path or image with the Selection tool opens it in isolation mode.	用選取工具按兩下群組、路徑或影像時，會在隔離模式中開啟它。
+	Double-clicking a path segment with the Direct Selection tool adds an anchor point there.	使用直接選取工具按兩下路徑段時，會在該處新增錨點。
+	Download from {source}?	要從 {source} 下載嗎？
 	Download:	下載：
 	Downloaded {what}	已下載 {what}
 @msg	Downloaded {what}	已下載 {what}
+	Downloading	正在下載
+	Downloading is off. Install or Refresh List turns it on, for every Craft app.	下載已關閉。安裝或重新整理清單會為所有 Craft 應用程式開啟下載。
+	Downloading the sources…	正在下載來源…
+	Downloads are off	下載已關閉
+	Downloads stay allowed until you turn them off.	在您關閉之前，下載會一直保持允許。
 	Drag	拖曳
 	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.	拖曳面、邊或圓環進行旋轉。按住 Shift 繞一個螢幕軸旋轉。
 	Drag a handle	拖曳控制把手
@@ -2907,8 +3014,10 @@ digits	Devanagari	天城數字
 	Draw Tick Marks Between Labels	在標籤之間繪製刻度記號
 	Draw:	繪製：
 	Drawer menu	抽屜選單
+	Drawing	繪圖
 	Drawing : real size — 1:10 labels 1 unit on the page as 10.	圖紙 : 實際尺寸 — 1:10 會將頁面上的 1 個單位標示為 10。
 	Drawing a rectangle, ellipse, polygon, star or line opens the Transform panel if it is closed.	繪製矩形、橢圓形、多邊形、星形或直線時，如果變形面板已關閉，就會開啟它。
+	Drawing and Editing Paths	繪製與編輯路徑
 	Drawing Mode	繪圖模式
 	Drawing tools show a crosshair pointer instead of their icon; Caps Lock does the same while it is on.	繪圖工具顯示十字指標而不是工具圖示；Caps Lock 開啟時效果相同。
 	Draws ellipses and circles.	繪製橢圓形和圓形。
@@ -3010,6 +3119,7 @@ digits	Devanagari	天城數字
 @msg	each subpath needs an anchors array	每條子路徑都需要 anchors 陣列
 @msg	each weight must be a number of 0 or more (got {v})	每個權重必須是大於或等於 0 的數字 (收到 {v})
 	Earth Tones	大地色系
+	Ease Arc Ends Toward the Chord	圓弧端點向弦線平滑過渡
 	Ease In	緩入
 	Ease In Out	緩入緩出
 	Ease Out	緩出
@@ -3037,6 +3147,7 @@ digits	Devanagari	天城數字
 	Edit Envelope	編輯封套
 	Edit Flare	編輯光暈
 	Edit Freeform Point	編輯任意形狀錨點
+	Edit Generated Art…	編輯產生的圖稿…
 	Edit Gradient	編輯漸層
 	Edit Opacity Mask	編輯不透明度遮色片
 	Edit or Apply Color Group	編輯或套用顏色群組
@@ -3051,6 +3162,8 @@ digits	Devanagari	天城數字
 	Edit Pattern	編輯圖樣
 	Edit PDF Preset	編輯 PDF 預設集
 	Edit Perspective Grid	編輯透視格點
+	Edit Points Only	僅編輯錨點
+	Edit Points Only…	僅編輯錨點…
 	Edit Print Preset	編輯列印預設集
 	Edit Profile	編輯描述檔
 	Edit selected paths within:	在以下範圍內編輯選取的路徑：
@@ -3119,11 +3232,13 @@ swatch	Emerald	翡翠綠
 	Enable Contextual Task Bar	啟用快捷工作列
 	Enable copying of text, images and other content	啟用複製文字、影像與其他內容
 	Enable Guides for 9-Slice Scaling	啟用 9-slice 縮放參考線
+	Enable In-Menu Font Previews	啟用選單內字體預覽
 	Enable in-menu font previews	啟用選單內字體預覽
 	Enable Missing Glyph Protection	啟用遺失字符保護
 	Enable on Re-launch	下次啟動時啟用
 	Enable Opacity Mask	啟用不透明度遮色片
 	Enable plaintext metadata	啟用純文字中繼資料
+	Enable Rubber Band For	為下列項目啟用橡皮筋
 	Enable Rubber Band for	啟用橡皮筋預覽，適用於
 	Enable text access for screen readers	啟用螢幕閱讀器的文字存取
 	Enable Touch Gestures	啟用觸控手勢
@@ -3175,6 +3290,8 @@ liquify-kind	envelopes	封套
 @msg	Error.prototype.toString was called on a value that is not an object	在不是物件的值上呼叫了 Error.prototype.toString
 @msg	Error: {e}	Error: {e}
 	Esc	Esc
+	Escape Deselects	Esc 取消選取
+	Escape without modifier keys deselects everything when no tool, drag, mode, rotated view or full screen mode is using it.	沒有工具、拖曳、模式、旋轉檢視或全螢幕模式正在使用 Esc 時，無修飾鍵的 Esc 會取消選取所有內容。
 swatch	Espresso	濃縮咖啡色
 	Essentials	基本功能
 	Essentials Classic	基本功能 經典
@@ -3184,6 +3301,7 @@ swatch	Espresso	濃縮咖啡色
 	Even-Numbered Anchors	偶數錨點
 	Event:	事件：
 	Every (minutes)	每隔 (分鐘)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	每個 Craft 應用程式都使用字型存放區中的字型。系統字型須以系統本身的字型工具新增與移除。
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	每隔幾分鐘，為自上次副本以來有未儲存變更的每份文件保留一份復原副本；關閉此選項時，不再定時製作副本。
 @msg	every numbered name for it is taken in the Fonts folder	字體資料夾中所有編號名稱都已被使用
 @msg	every numbered name for the copy is taken	拷貝的所有編號名稱均已被佔用
@@ -3196,6 +3314,7 @@ swatch	Espresso	濃縮咖啡色
 @msg	every search thread stopped on an internal error (please report this bug)	所有搜尋執行緒都因內部錯誤而停止 (請回報此錯誤)
 	Exact dash lengths	精確虛線長度
 	Example: {name}	範例：{name}
+	Exceptions	例外
 	Exceptions (comma separated)	例外 (以逗號分隔)
 	Exclude	差集
 	Exclude from playback	從播放中排除
@@ -3259,8 +3378,10 @@ swatch	Espresso	濃縮咖啡色
 	Export EPS	匯出 EPS
 	Export Export Presets	匯出轉存預設集
 	Export for Screens	匯出為螢幕適用
+	Export for Screens also shows Export Preset with Save and Delete buttons, Folders in place of Create Sub-folders, Insert for filename tokens, Start at, an example file name and a Preset list for the format rows; off, it shows the standard controls only.	「匯出為螢幕適用」還會顯示帶「儲存」和「刪除」按鈕的「轉存預設集」、取代「建立子資料夾」的「資料夾」、用於檔名標記的「插入」、「起始編號」、範例檔名，以及格式列的「預設集」清單；關閉後，僅顯示標準控制項。
 	Export for Screens Settings	匯出為螢幕適用設定
 @msg	Export for Screens writes png, png8, jpg, webp, gif, tiff, bmp, tga, psd, svg, svgz, pdf, eps, ai or vectorcraft	「匯出為螢幕適用」可寫入 png、png8、jpg、webp、gif、tiff、bmp、tga、psd、svg、svgz、pdf、eps、ai 或 vectorcraft
+	Export for Screens: Show Extended Options	匯出為螢幕適用：顯示擴充選項
 	Export for Screens…	匯出為螢幕適用…
 	Export Image Trace Presets	匯出影像描圖預設集
 	Export Keyboard Shortcuts as Text…	將鍵盤快速鍵匯出為文字…
@@ -3316,6 +3437,7 @@ file-filter	Export presets	轉存預設集
 	Extrude & Bevel…	突出與斜角…
 	Eyedropper Applies:	滴管套用：
 	Eyedropper Options	滴管選項
+	Eyedropper Options…	滴管選項…
 	Eyedropper Picks Up:	滴管擷取：
 	Eyedropper: click the art to sample the key color	滴管：點擊圖稿以取樣主要顏色
 	Eyedropper: click the art to sample the stop's colour	滴管：點擊圖稿以取樣色標的顏色
@@ -3325,6 +3447,7 @@ file-filter	Export presets	轉存預設集
 	Fade Region Outside Artboard	調暗工作區域外的區域
 	Fade to Transparent	漸隱到透明
 	Fail	未通過
+	Families	字型家族
 	Fan Blender	混色扇形筆
 	Fan Sweep	扇形筆觸
 	Farsi	波斯數字
@@ -3400,6 +3523,7 @@ arrowhead	Feather	羽毛
 	Filled Open Paths	有填色的開放路徑
 	Filled Square	實心方塊
 	Fills	填色
+	Film & Video	影片與視訊
 	Film Grain…	底片顆粒…
 	Filter Layers Panel Rows	篩選圖層面板列
 	Filters	濾鏡
@@ -3461,6 +3585,7 @@ arrowhead	Feather	羽毛
 	Fix All Issues	修正所有問題
 	Fix Issues	修正問題
 	Fix Selected	修正選取項目
+	Fixed Number of Digits	固定位數
 	Flag	旗幟
 	Flag Wave	飄揚的旗幟
 @msg	flags cannot be given with a RegExp object	提供 RegExp 物件時不能再提供旗標
@@ -3505,11 +3630,15 @@ file-filter	Flattener presets	平面化預設集
 	Flip:	翻轉：
 @msg	flipProfile must be along|across, got {o}	flipProfile 必須是 along|across，收到 {o}
 	Flips objects across an axis through a reference point.	沿通過參考點的軸鏡射物件。
+	Float	浮動
 	Float All in Windows	全部在視窗中浮動
 	Float in Window	在視窗中浮動
 	Float Panel	浮動面板
+	Float Tab Group	浮動分頁群組
 	Float Tool Group	浮動工具組
 	Float Toolbar	浮動工具列
+	Flood Fill Artboards	填滿工作區域
+	Flood Fill Artboards…	填滿工作區域…
 	Flower	花朵
 	Focal Fill	焦點填色
 	Focal Stroke	焦點筆畫
@@ -3517,7 +3646,10 @@ file-filter	Flattener presets	平面化預設集
 	Fold Angle	摺疊角度
 	Fold Lines	摺線
 	Fold Preview	摺疊預覽
+	Folder agents can open from	代理可開啟的資料夾
+	Folder agents can save to	代理可儲存到的資料夾
 	Folder Name:	資料夾名稱：
+	Folders	資料夾
 @msg	folders `{f}`: none, rows, format, item or itemFormat	folders `{f}`：應為 none、rows、format、item 或 itemFormat
 @msg	folders deeper than {MAX_BATCH_DEPTH} levels	資料夾深度超過 {MAX_BATCH_DEPTH} 層
 @msg	folders deeper than {MAX_DEPTH} levels	資料夾深度超過 {MAX_DEPTH} 層
@@ -3534,10 +3666,16 @@ file-filter	Flattener presets	平面化預設集
 	Font lists and the Type › Font menu show a sample of each font beside its name.	字體清單和字體選單會在每種字體的名稱旁顯示該字體的樣本。
 	Font menus list each font by its English name; off, a font that also has a name in its own language shows that name.	字體選單以英文名稱列出每種字體；關閉時，也有本國語言名稱的字體會顯示該名稱。
 	Font Preview Size	字體預覽大小
+	Font previews are unavailable	無法使用字型預覽
 	Font samples are drawn in dark type on white, whatever the interface's brightness; it applies only while in-menu font previews are on.	無論介面亮度如何，字體樣本都以深色文字繪製在白色上；僅在選單內字體預覽開啟時生效。
+	Font Size and Baseline Shift in the Character controls use this unit when the workspace follows Preferences. Bare numbers use the displayed unit unless Numbers Without Units Are Points is on for picas.	當工作區跟隨偏好設定時，「字元」控制項中的字體大小和基線位移使用此單位。除非針對派卡開啟了「無單位的數字視為 pt」，否則直接輸入的數字使用所顯示的單位。
+	Font sources	字型來源
+	Font store	字型存放區
 	Font Style:	字體樣式：
 	Font Technology	字體技術
 	Font:	字體：
+@id	fontPicker.classScript	手寫花體
+@id	fontPicker.formatVariable	可變
 	Fonts	字體
 	Fonts added in the last 30 days	最近 30 天內新增的字體
 	Fonts in Document	文件中的字體
@@ -3546,11 +3684,17 @@ file-filter	Flattener presets	平面化預設集
 @msg	fonts must be a list of composite fonts	fonts 必須是複合字體清單
 	fonts not copied: {fonts}	未複製的字體：{fonts}
 @msg	fonts not copied: {fonts}	未複製的字體：{fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	尚未安裝的字型在預覽後會顯示範例。在您允許之前，不會下載任何內容。
 	Fonts used in this document	此文件中使用的字體
 	Fonts whose licence doesn't allow embedding are not copied.	授權不允許嵌入的字體不會複製。
+	Fonts you install from Browse go here, for every Craft app.	從「瀏覽」安裝的字型會顯示在這裡，供每個 Craft 應用程式使用。
+@id	fontsBrowse.filters	篩選條件
+@id	fontsBrowse.variable	可變
+@id	fontsPanel.display	展示
 	For Fractions:	小數部分：
 	For you	為你推薦
 	Force	強制
+	Force Snap to Grid	強制對齊格點
 	Forced Line Break	強制換行
 	Foreground Level	前景層級
 	Forest and Rose	森林與玫瑰
@@ -3582,6 +3726,7 @@ file-filter	Flattener presets	平面化預設集
 	Fresco	壁畫
 	Fresco…	壁畫…
 @msg	from and to must be finite	from 和 to 必須是有限值
+	From each font's source, only when you install or preview a font.	僅在您安裝或預覽字型時，從各字型的來源下載。
 @msg	from must be [x0, y0, x1, y1]	from 必須是 [x0, y0, x1, y1]
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	從現在起，開啟或新增的文件會以分頁開啟；關閉此選項時，每份文件會在浮動視窗中開啟。已開啟的文件保持原位。
 	From Selection	從選取範圍
@@ -3638,6 +3783,7 @@ file-filter	Flattener presets	平面化預設集
 	Get Preferences	取得偏好設定
 	Get started	入門
 	Get Text Range	取得文字範圍
+	Getting the list of languages…	正在取得語言清單…
 	Ghosted	半透明
 @msg	GIF encoding failed: the palette image is malformed	GIF 編碼失敗：調色盤影像格式錯誤
 @msg	GIF encoding failed: {e}	GIF 編碼失敗：{e}
@@ -3804,6 +3950,7 @@ variable-kind	Graph Data	圖表資料
 	Graphic Style Options…	繪圖樣式選項…
 	Graphic Styles	繪圖樣式
 	Graphic Styles Options	繪圖樣式選項
+	Graphic Styles Override Character Color	繪圖樣式覆寫字元顏色
 @msg	Graphics map onto the Plane, Extrude, Revolve and Inflate object types	圖形會對應到「平面」、「突出」、「迴轉」與「膨脹」物件類型
 	Graphics map onto the Plane, Extrude, Revolve and Inflate object types.	圖形會對應到「平面」、「突出」、「迴轉」與「膨脹」物件類型。
 	Graphics Processor	圖形處理器
@@ -3830,26 +3977,36 @@ swatch	Green	綠色
 	Greige	灰米色
 	Grid by Column	依欄格狀排列
 	Grid by Row	依列格狀排列
+	Grid Color	格點顏色
 	Grid Color & Opacity	格點顏色與不透明度
+	Grid Color 1	格點顏色 1
+	Grid Color 2	格點顏色 2
 	Grid Colors	格點顏色
 	Grid Colors:	格點顏色：
 	Grid Repeat	格點重複
 	Grid Size	格點大小
+	Grid Style	格點樣式
 	Grid View	格點檢視
 @msg	gridColors must be a preset name or two colours	gridColors 必須是預設集名稱或兩種顏色
+	Gridline Every	格線間隔
 	Gridline every:	格線間隔：
 @msg	gridlineIntersection must be true or false	gridlineIntersection 必須是 true 或 false
 	Grids In Back	格點置於後方
+	Grids in Back	格點置於後方
 @msg	gridSize must be small, medium or large	gridSize 必須是 small、medium 或 large
 	Grit Textures	顆粒紋理
 	Grommet Inset	扣眼邊距
 	Grommets	扣眼
+	Group by Row	依列群組
+	Group by Row…	依列群組…
 @msg	group must be the id of a Shaper Group	group 必須是 Shaper 群組的 ID
 @msg	group must be true or false	group 必須是 true 或 false
 	Group Overlapping Objects	群組重疊物件
 	Group Selection Tool	群組選取工具
 	Growth:	增大：
+	Guide Color	參考線顏色
 	Guide Label:	參考線標籤：
+	Guide Style	參考線樣式
 @msg	guide {g} is not selected	參考線 {g} 未選取
 	Guides & Grid	參考線與格點
 @msg	guides are locked	參考線已鎖定
@@ -3865,6 +4022,7 @@ digits	Gurmukhi	古木基數字
 	H:	高：
 	Ha	Ha
 	Hair Space	極細空格
+	Hairline Slivers…	細線碎片…
 	Half Arrow (left)	半箭頭 (左)
 	Half Arrow (right)	半箭頭 (右)
 	Half Circle	半圓
@@ -3874,10 +4032,12 @@ digits	Gurmukhi	古木基數字
 	Hand-Drawn	手繪
 @msg	handle must be 0..3	handle 必須是 0..3
 @msg	handle must be in or out	handle 必須是 in 或 out
+	Handle Style	控制把手樣式
 @msg	handler at {_1} expects {_2} values but its range starts with {d}	位於 {_1} 的處理常式預期有 {_2} 個值，但其範圍的起始深度為 {d}
 @msg	handler depth too large	處理常式深度過大
 @msg	handler range {_1}..{_2} out of range	處理常式範圍 {_1}..{_2} 超出範圍
 	Handles	控制把手
+	Handwriting	手寫
 	Hanging Punctuation	懸掛標點
 	Hard Mix	實色混合
 	Hard Shadow	硬陰影
@@ -3887,6 +4047,7 @@ digits	Gurmukhi	古木基數字
 	Harmony Rules:	色彩調和規則：
 	Harmony Sets	色彩調和組
 @msg	has a step {i} that is not a valid click, change or close	的第 {i} 步不是有效的點按、變更或關閉
+	Hazard Signs	危險標誌
 	Haze	霧靄
 	Head:	箭頭頭部：
 	Heal	治療
@@ -3904,6 +4065,7 @@ digits	Gurmukhi	古木基數字
 	HEX	HEX
 	Hex by Column	六角形 (依欄)
 	Hex by Row	六角形 (依列)
+	Hex color	十六進位色彩
 	Hex or CSS color	十六進位或 CSS 顏色
 	Hexagon	六邊形
 	Hexagon (open)	六邊形 (空心)
@@ -3917,13 +4079,16 @@ digits	Gurmukhi	古木基數字
 	Hide Bounding Box	隱藏邊框
 	Hide Code	隱藏程式碼
 	Hide Corner Widget	隱藏轉角 Widget
+	Hide Corner Widget for Angles Greater Than	角度大於以下數值時隱藏轉角 Widget
 	Hide Corner Widget for angles greater than	角度大於以下數值時隱藏轉角 Widget
+	Hide Curvature Comb	隱藏曲率梳
 	Hide Edges	隱藏邊緣
 	Hide Font Height Options	隱藏字體高度選項
 	Hide Gradient Annotator	隱藏漸層註解者
 	Hide Guides	隱藏參考線
 	Hide Hidden Characters	隱藏隱藏字元
 	Hide Live Paint Gaps	隱藏即時上色間隙
+	Hide Missing Links	隱藏遺失的連結
 	Hide Note	隱藏註解
 	Hide Options	隱藏選項
 	Hide Presets	隱藏預設集
@@ -3947,12 +4112,14 @@ digits	Gurmukhi	古木基數字
 	Highlight	強調顯示
 @msg	highlight a layer to merge into	請反白標示要合併到的圖層
 	Highlight Alternate Glyphs	醒目提示替代字符
+	Highlight Anchors on Mouse Over	滑鼠移過時醒目提示錨點
 	Highlight anchors on mouse over	滑鼠移過時醒目提示錨點
 	Highlight Font Name	反白顯示字體名稱
 	Highlight Font Size	反白顯示字體大小
 	Highlight Intensity	亮部強度
 	Highlight Kerning	反白顯示字距微調
 	Highlight Rows	反白顯示列
+	Highlight Similar Objects	醒目提示相似物件
 	Highlight Size	亮部大小
 	Highlight Substituted Fonts	醒目提示被取代的字體
 	Highlight Substituted Glyphs	醒目提示被取代的字符
@@ -3962,6 +4129,7 @@ digits	Gurmukhi	古木基數字
 	Highlight Variable	突出顯示變數
 	Highlight:	強調顯示：
 	Highlighter	螢光筆
+	Highlights and Labels	醒目提示與標籤
 	Hindi	印地文
 digits	Hindi	印地數字
 	History Options…	步驟記錄選項…
@@ -3996,17 +4164,19 @@ axis	Horizontal	水平
 	Horizontal Scale %	水平縮放 %
 	Horizontal Stripes	橫條紋
 	Horizontal:	水平：
-	How colours outside the press's gamut are separated.	印刷機色域以外的顏色如何分色。
+	How colors outside the press's gamut are separated.	印刷機色域以外的顏色如何分色。
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	按一次方向鍵移動選取範圍的距離；按住 Shift 時移動十倍距離。
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	未指定位置時（例如從指令碼貼上），貼上將拷貝向右和向下移動的距離；在應用程式中貼上會把拷貝放在檢視中央。
 	How hold shortcuts work	按住快速鍵的運作方式
 	How light or dark the interface is.	介面的明暗程度。
 	How long, in seconds, a key must be held before its hold shortcut runs instead of its usual shortcut.	按住某個鍵多少秒後，執行其按住快速鍵而不是一般快速鍵。
 	How many instructions each run of a plug-in object filter may use; Large allows more than Normal with the same 60-second limit. Heavy filters keep their own budget.	增效模組的物件濾鏡每次執行可使用的指令數；「大」比「正常」允許更多，60 秒的時間限制不變。重型濾鏡保留自己的預算。
+	How many minutes pass between automatic saves while Save Changes to File Automatically is on.	開啟「自動將變更儲存至檔案」後，兩次自動儲存之間間隔的分鐘數。
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	開啟「自動儲存復原資料」時，兩份復原副本之間相隔的分鐘數。
 	How many of the fonts used last, from 1 to 15, Type › Recent Fonts and the font lists show, newest first.	最近使用的字體和字體清單顯示多少個最近使用的字體（1 到 15），最新的在前。
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	每個主要格點方格分成幾份；即使縮放使這些線條不顯示，「靠齊格點」仍會靠齊這些分格。
 	How many worker threads draw the artwork; -1 uses one fewer than the cores VectorCraft may use, at most 8, and 0 uses none. The web version always uses none.	繪製圖稿的工作執行緒數；-1 使用比 VectorCraft 可用核心數少一個的執行緒，最多 8 個，0 則不使用。網頁版始終不使用。
+	How many worker threads draw the artwork; with Automatic Render Threads on, the count VECTORCRAFT_RENDER_THREADS gives when it is set, otherwise one for each processor thread VectorCraft may use, at most 64 (none when it may use only one), and with 0, none. The web version always uses none.	繪製圖稿的工作執行緒數；開啟「自動算圖執行緒」時，若設定了 VECTORCRAFT_RENDER_THREADS，則採用該值，否則為 VectorCraft 可使用的每個處理器執行緒指派一個，最多 64 個（只能使用一個處理器執行緒時則不使用工作執行緒），設為 0 時不使用。Web 版本一律不使用工作執行緒。
 	How near on screen the pointer or a dragged point must come to art for Smart Guides to snap to it; the distance is the same at every zoom.	指標或拖曳的點在螢幕上需離圖稿多近，智慧型參考線才會靠齊；此距離在任何縮放比例下都相同。
 	How near, in pixels, a point must come to an anchor or ruler guide for Snap to Point to snap it; with Smart Guides on, Smart Guides' Snapping Tolerance applies instead.	點需距離錨點或尺標參考線多少像素以內，靠齊控制點才會讓它靠齊；開啟智慧型參考線時改用智慧型參考線的靠齊容許度。
 	How near, in pixels, the pointer must be to an object, anchor or handle for a click to select it.	按一下時，指標需距離物件、錨點或控制把手多少像素以內才能選取它。
@@ -4080,6 +4250,7 @@ liquify-kind	images	影像
 @msg	images too large to read were left out	過大而無法讀取的影像已略過
 	Images:	影像：
 	Images: link to the file instead of only embedding it.	影像：連結至檔案，而不只是嵌入。
+	Impact Bursts	衝擊爆裂
 	Import Composite Fonts	匯入複合字體
 	Import Data Sets…	匯入資料集…
 	Import Data…	匯入資料…
@@ -4095,6 +4266,7 @@ liquify-kind	images	影像
 	Import PDF	匯入 PDF
 	Import PDF pages as links	將 PDF 頁面匯入為連結
 	Import PDF Presets	匯入 PDF 預設集
+	Import PDF Text As	匯入 PDF 文字為
 	Import Perspective Grid Presets	匯入透視格點預設集
 	Import Preferences	匯入偏好設定
 	Import Preferences…	匯入偏好設定…
@@ -4144,6 +4316,7 @@ liquify-kind	images	影像
 	Include Metadata	包含中繼資料
 	Include non-printing layers	包含不列印的圖層
 	Include Objects On Canvas	包含畫布上的物件
+	Include PDF	包含 PDF
 	Include Placed Images	包含置入的影像
 	Include SVG Code	包含 SVG 程式碼
 	Include Swatches for Tints	包含色調的色票
@@ -4153,6 +4326,8 @@ liquify-kind	images	影像
 	Includes itself	引入自身
 	Incoming	入側
 	Increase Font Size by Five Steps	按五個增量放大字體大小
+	Increments	增量
+	Index address	索引位址
 @msg	index must be a number or first, previous, next or last	index 必須是數字，或 first、previous、next 或 last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index 必須是數字，或 first、previous、next 或 last，而非 `{other}`
 @msg	index must be ≥ 0	index 必須 ≥ 0
@@ -4198,12 +4373,22 @@ swatch	Indigo	靛藍色
 	Inset Keyline	內縮輪廓線
 	Inspect Object	檢查物件
 	Inspect Plug-in	檢查增效模組
+	Install	安裝
+	Install for All Apps	安裝供所有應用程式使用
+	Install for Craft Apps Only	安裝僅供 Craft 應用程式使用
+	Install {family}	安裝 {family}
+	Install {style}	安裝 {style}
 	Install “{name}” in place of the plug-in with the same ID?	要安裝「{name}」來取代具有相同 ID 的增效模組嗎？
 	Install “{name}”, which asks for a heavy budget?	要安裝需要大量運算預算的「{name}」嗎？
 	Install “{name}”, which asks for these permissions?	要安裝需要這些權限的「{name}」嗎？
+	Installed	已安裝
+	Installed from {source}	已從 {source} 安裝
+	Installed on this system	已安裝在此系統
 @msg	Installed plug-in {_1}	已安裝增效模組 {_1}
 	Installed plug-in {}	已安裝增效模組 {}
+	Installing	正在安裝
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	網頁版無法從路徑安裝；請以 `dataBase64` 傳入模組
+	Installing… {percent}%	正在安裝… {percent}%
 @msg	instances must be 1..1000	instances 必須是 1..1000
 @msg	instruction budget	指令預算
 @msg	instruction out of range	指令超出範圍
@@ -4384,13 +4569,17 @@ digits	Kannada	坎那達數字
 	Keep data of its own with the document	在文件中保存自己的資料
 	Keep existing fields, but append those the template has	保留現有欄位，但附加範本中包含的欄位
 	Keep existing fields, but replace those the template has	保留現有欄位，但取代範本中包含的欄位
+	Keep fonts in Craft apps only	字型僅限 Craft 應用程式使用
 	Keep Formatting	保留格式
 	Keep Formatting keeps the styles of text copied from VectorCraft type when it is pasted into type; Keep Plain Text gives it the style where it lands.	將從 VectorCraft 文字物件複製的文字貼到文字物件時，「保留格式」保留其樣式，「保留純文字」則使用貼上位置的樣式。
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	在此保存圖形、顏色和文字樣式，即可在任何文件中使用。資料庫儲存在此電腦上，無需帳號。
+	Keep Handle Angles When Reshaping Segments	重塑線段時保持控制把手角度
 	Keep Handles	保留控制把手
+	Keep in Craft apps only	設為僅限 Craft 應用程式使用
 	Keep Original	保留原稿
 	Keep Originals	保留原始物件
 	Keep Plain Text	保留純文字
+	Keep Point Type in Place When Changing Alignment	變更對齊方式時保持點文字位置
 	Keep selected	保持選取狀態
 	Keep settings of its own	保存自己的設定
 	Keep Shared Points Together	保持共用點在一起
@@ -4400,6 +4589,7 @@ digits	Kannada	坎那達數字
 	Keep visible surfaces only when expanding	展開時僅保留可見表面
 	Keep {name} as spot	將 {name} 保留為特別色
 @msg	keepColors: none of the colors the trace found matches {c}, so nothing of it is traced.	keepColors：描圖找到的顏色中沒有一種與 {c} 相符，因此該顏色未被描圖。
+	Kept in Craft apps only	僅限 Craft 應用程式使用
 @msg	kerning must be a number, "auto", or "optical"	kerning 必須是數字、「auto」或「optical」
 	Key	鑰匙
 	Key Color:	主要顏色：
@@ -4433,6 +4623,12 @@ digits	Kannada	坎那達數字
 @msg	lang must be one of {_1}	lang 必須是 {_1} 其中之一
 	Language Level 2	語言層級 2
 	Language Level 3	語言層級 3
+	Language Packs	語言套件
+	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	語言套件為英文以外的語言新增拼字與連字號支援。它們與其他 Craft 應用程式共用。
+	Language packs aren't available: there is no font store folder for this user.	語言套件無法使用：此使用者沒有字體存放區資料夾。
+	Language packs can't be installed in the browser yet: only English is spell-checked here.	瀏覽器中尚無法安裝語言套件：此處僅提供英文拼字檢查。
+	Language unavailable	語言無法使用
+	Languages · {n}	語言 · {n}
 	Lantern String	燈籠串
 	Large Gaps	大間隙
 	Large gives each filter or command plug-in run at least 250 million instructions, with the same time limit; Normal keeps the plug-in's own budget. Live effects, exporters and importers keep theirs.	「大」為濾鏡或指令增效模組的每次執行提供至少 2.5 億個指令，時間限制不變；「正常」保留增效模組自己的預算。即時效果、轉存器和匯入器保留各自的預算。
@@ -4451,6 +4647,7 @@ digits	Kannada	坎那達數字
 	Last Effect: {name}	最後一次效果：{name}
 	Last Effect: {}	上次效果：{}
 	Last Effect…	最後一次效果…
+	Last Filter…	上次使用的濾鏡…
 	Last Page	最後一頁
 	Last Surface	最後一個表面
 	Latin	拉丁文
@@ -4474,7 +4671,9 @@ digits	Kannada	坎那達數字
 	Layout Order:	版面配置順序：
 	Leaded Glass	鉛條玻璃
 	Leader:	前導字元：
+	Leading in the Character controls shows in this unit. Bare numbers use it unless Numbers Without Units Are Points is on for picas.	「字元」控制項中的行距使用此單位顯示。除非針對派卡開啟了「無單位的數字視為 pt」，否則直接輸入的數字將使用此單位。
 @msg	leading must be a number or "auto"	leading 必須是數字或 "auto"
+	Leading Zeros	前導零
 	Leaf	葉形
 	Leaf Vine	葉藤
 	Learn	學習
@@ -4494,7 +4693,9 @@ digits	Kannada	坎那達數字
 	Legacy (version 7)	舊版 (版本 7)
 	Legacy .ai Options	舊版 .ai 選項
 	Legacy Macintosh RGB (Gamma 1.8)	舊版 Macintosh RGB (Gamma 1.8)
+	Legacy Vector Clipboard	舊版向量剪貼簿
 	Legacy vector clipboard	舊版向量剪貼簿
+	Legacy Vector Clipboard (No Transparency)	舊版向量剪貼簿 (無透明度)
 	Legacy vector clipboard (no transparency)	舊版向量剪貼簿 (無透明度)
 @msg	legacyNameEncoding must be one of {_1}	legacyNameEncoding 必須是 {_1} 其中之一
 	Legend	圖例
@@ -4502,6 +4703,7 @@ digits	Kannada	坎那達數字
 	Length	長度
 	Length X-Axis:	X 軸長度:
 	Length Y-Axis:	Y 軸長度:
+	Let AI agents use this window	允許 AI 代理使用此視窗
 	Letter Spacing:	字母間距：
 	letters	個字母
 @msg	level `{t}`: 2 or 3	level `{t}`：應為 2 或 3
@@ -4510,6 +4712,7 @@ digits	Kannada	坎那達數字
 @msg	library panel `{given}` isn't open	資料庫面板 `{given}` 未開啟
 	Library Panel Options	資料庫面板選項
 	Library:	資料庫：
+	License	授權
 	Lichen	地衣
 	Lifted Card	浮起卡片
 	Ligatures	連字
@@ -4649,9 +4852,11 @@ variable-kind	Linked File	連結檔案
 	Load Variable Library…	載入變數資料庫…
 	Loaded Stroke	厚塗筆觸
 	Loaded Texture	已載入的紋理
+	Loading fonts…	正在載入字型…
 @msg	loading profiles from disk isn't available in the browser	瀏覽器中無法從磁碟載入描述檔
 	Loading scripts…	正在載入指令碼…
 @msg	Loading VectorCraft…	正在載入 VectorCraft…
+	Loading…	正在載入…
 	Loads native code	載入原生程式碼
 	Load…	載入…
 	Local Libraries	本機資料庫
@@ -4674,6 +4879,8 @@ variable-kind	Linked File	連結檔案
 	Locked and hidden artwork inside an artboard moves, scales and is copied with the artboard, as the other artwork does.	工作區域內鎖定和隱藏的圖稿會像其他圖稿一樣隨工作區域移動、縮放和複製。
 	Long	長
 	Longest:	最長：
+	Looking for installed fonts…	正在尋找已安裝的字型…
+	Loot Chests	戰利品寶箱
 	Lossless	無失真
 	Lossy	有失真
 	Lossy:	失真度：
@@ -4695,6 +4902,7 @@ swatch	Magenta	洋紅色
 	Make a theme on Create and save it.	按一下「建立」即可製作主題並儲存。
 	Make all bleed settings the same	將所有出血設定設為相同
 	Make and Expand	製作並展開
+	Make available to all apps	讓所有應用程式皆可使用
 	Make Blend	製作漸變
 	Make Clipping Mask	製作剪裁遮色片
 	Make Compound Path	製作複合路徑
@@ -4712,6 +4920,8 @@ swatch	Magenta	洋紅色
 	Make Intertwine	製作交織
 	Make Live Paint	製作即時上色
 	Make Mask	製作遮色片
+	Make Numbers Sequence	建立編號序列
+	Make Numbers Sequence…	建立編號序列…
 	Make Opacity Mask	製作不透明度遮色片
 	Make Partial Cut Line	設為半切線
 	Make Pattern	製作圖樣
@@ -4732,6 +4942,7 @@ swatch	Magenta	洋紅色
 	Makes a series of steps between two or more objects.	在兩個或多個物件之間產生一系列步驟。
 	Makes the document tabs taller and their names larger.	讓文件頁籤更高，頁籤上的名稱更大。
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	放大或縮小介面；在相同縮放比例下，畫布上的圖稿保持原有大小。
+	Make…	製作…
 	Malayalam	馬來亞拉姆文
 digits	Malayalam	馬來亞拉姆數字
 	Mana Glow	魔力
@@ -4741,6 +4952,7 @@ digits	Malayalam	馬來亞拉姆數字
 	Manage Toolbars…	管理工具列…
 	Manage Workspaces	管理工作區
 	Manage Workspaces…	管理工作區…
+	Managed by the launch options (--control).	由啟動選項 (--control) 管理。
 @msg	manifest is not UTF-8	資訊清單不是 UTF-8 編碼
 @msg	manifest is too long (limit {MAX_MANIFEST_BYTES} bytes)	資訊清單太長（上限 {MAX_MANIFEST_BYTES} 位元組）
 @msg	manifest is {_1} bytes (limit {MAX_MANIFEST_BYTES})	資訊清單為 {_1} 位元組（上限 {MAX_MANIFEST_BYTES}）
@@ -4757,6 +4969,8 @@ digits	Malayalam	馬來亞拉姆數字
 	Margin	邊距
 @msg	margin: a {m} pt margin leaves no imageable area on the paper	margin：{m} pt 的邊界使紙張上沒有可列印區域
 	Mark as trapped	標示為已陷印
+	Mark Bounds of Each	標記各物件的邊界
+	Mark Bounds of Each…	標記各物件的邊界…
 	Mark Data Points	標示資料點
 	Mark Older Files as [Converted] When Opened	開啟舊檔時標示為 [已轉換]
 	Mark Tutorial Step	標記教學課程步驟
@@ -4770,6 +4984,8 @@ digits	Malayalam	馬來亞拉姆數字
 @msg	match applies only with scope {scopes}	match 僅在 scope 為 {scopes} 時適用
 	Match Case	大小寫須相符
 @msg	match must be a paint as the document stores it	match 必須是文件中儲存的上色值
+	Match Objects	符合物件
+	Match Objects…	符合物件…
 	Match User Interface Brightness	符合使用者介面亮度
 @msg	Matches replaced: {n}	已取代的相符項目：{n}
 	Materials	材質
@@ -4781,6 +4997,7 @@ digits	Malayalam	馬來亞拉姆數字
 	Max Ascent/Descent	最大上升/下降
 	Max Count	最大數量
 	Max. Radius	最大半徑
+	Maximize Frame	最大化框架
 	Maximum angle	最大角度
 	Maximum Editability	最高可編輯性
 	Maximum must be more than Minimum.	最大值必須大於最小值。
@@ -4805,11 +5022,14 @@ digits	Malayalam	馬來亞拉姆數字
 	Medium Thumbnail View	中縮圖檢視
 	Medium Thumbnails	中縮圖
 @msg	member is for order front, forward, backward or back	member 用於 order 為 front、forward、backward 或 back 的情況
+	Memory	記憶體
 @msg	memory budget	記憶體預算
 @msg	memory budget (object {_1} needs {size} bytes of input, {left} left)	記憶體預算（物件 {_1} 需要 {size} 位元組的輸入，剩餘 {left}）
 @msg	memory budget (the module's initial memory is {initial} bytes, limit {max_memory_bytes})	記憶體預算（模組的初始記憶體為 {initial} 位元組，上限 {max_memory_bytes}）
 @msg	memory budget (the selection is too large to hand over)	記憶體預算（所選內容太大，無法傳遞）
 	memory unavailable	記憶體無法使用
+	Menu	選單
+	Menu bar	選單列
 	Menu commands	選單指令
 	Menu Dialog	選單對話框
 	Menu Item:	選單項目：
@@ -4967,6 +5187,7 @@ liquify-kind	meshes	網格
 	Mojikumi Set	標點間距
 	Monochrome images	單色影像
 	Monochrome Stack	單色疊層
+	Monospace	等寬
 	Monospaced	等寬
 	Moon	月亮
 	Moonstone Shift	月光石流光
@@ -4992,6 +5213,7 @@ liquify-kind	meshes	網格
 	Mosaic Tiles…	馬賽克拼貼…
 	Moss	苔蘚
 	Mountain	山脈
+	Mouse, Trackpad and Keyboard	滑鼠、觸控板和鍵盤
 	Move Action Step	移動動作步驟
 	Move All Objects	移動所有物件
 	Move Anchor Point	移動錨點
@@ -5007,6 +5229,9 @@ liquify-kind	meshes	網格
 	Move Envelope Mesh Point	移動封套網格點
 	Move Envelope Point	移動封套點
 	Move Graphic Style	移動繪圖樣式
+	Move Group Down	下移面板群組
+	Move Group To…	將面板群組移至…
+	Move Group Up	上移面板群組
 	Move Guide	移動參考線
 	Move Guide to Layer	將參考線移至圖層
 	Move in Perspective	在透視中移動
@@ -5018,7 +5243,9 @@ liquify-kind	meshes	網格
 	Move Mesh Point	移動網格點
 	Move Mesh Points	移動網格點
 	Move Object on Path	沿路徑移動物件
+	Move Panel To	將面板移至
 @msg	Move Panel to New Window is not available: floating panels stay in the main window	無法使用「將面板移至新視窗」：浮動面板會留在主視窗中
+	Move Panel To…	將面板移至…
 	Move Plane	移動平面
 	Move Plane and Copy Objects	移動平面並複製物件
 	Move Plane and Objects	移動平面和物件
@@ -5030,6 +5257,7 @@ liquify-kind	meshes	網格
 	Move Slices	移動切片
 	Move Spine Point	移動脊線點
 	Move Swatch	移動色票
+	Move the pointer to pan while holding Space. When off, hold Space and drag with the primary button.	按住空白鍵並移動指標即可平移。關閉後，需按住空白鍵並使用主要按鈕拖曳。
 	Move Tile with Art	拼貼隨圖稿移動
 	Move to Group	移至群組
 	Move Type on a Path	移動路徑文字
@@ -5293,6 +5521,7 @@ liquify-kind	meshes	網格
 	No fonts are available.	沒有可用的字體。
 @msg	No fonts are missing	沒有遺失的字體
 @msg	No fonts are missing in this document	此文件中沒有遺失的字體
+	No fonts match	沒有符合的字型
 @msg	no fonts to look for: they are all available	沒有需要尋找的字體：所有字體都可使用
 @msg	no format takes it (see document.formats)	沒有格式接受它 (請參閱 document.formats)
 @msg	no format to export to	沒有可匯出的格式
@@ -5319,6 +5548,7 @@ liquify-kind	meshes	網格
 @msg	no images in the folder	資料夾中沒有影像
 	No images match.	沒有符合的影像。
 	No importer plug-ins installed	未安裝匯入增效模組
+	No installed fonts match	沒有符合的已安裝字型
 @msg	no instructions	沒有指令
 @msg	no interaction in progress	沒有進行中的互動
 	No issues found.	未發現問題。
@@ -5327,6 +5557,7 @@ liquify-kind	meshes	網格
 @msg	no item at one of the indices {idx}	索引 {idx} 中有一個沒有對應的項目
 	No items in this library match “{query}”.	此資料庫中沒有符合「{query}」的項目。
 @msg	no key object	沒有關鍵物件
+	No Language packs are installed.	未安裝任何語言套件。
 @msg	no layer	沒有圖層
 @msg	no layer to rename	沒有可重新命名的圖層
 @msg	no layer {id} (see layer.list)	沒有圖層 {id} (請參閱 layer.list)
@@ -5342,6 +5573,7 @@ liquify-kind	meshes	網格
 @msg	no match of `find` at bytes {_1}..{_2} of object {_3}	物件 {_3} 的位元組 {_1}..{_2} 處沒有 `find` 的相符項目
 @msg	No matches found	找不到相符項目
 	No matching fonts	沒有相符的字體
+	No matching settings	沒有符合的設定
 	No menu item	無選單項目
 	No menu item matches.	沒有相符的選單項目。
 @msg	no menu item that can be inserted runs this command	沒有可插入的選單項目執行此指令
@@ -5394,7 +5626,9 @@ liquify-kind	meshes	網格
 @msg	no random numbers ({e})	沒有亂數 ({e})
 @msg	no readable files in the folder	資料夾中沒有可讀取的檔案
 	No recent commands	沒有最近使用的指令
+	No Recent Fonts	沒有最近使用的字體
 @msg	no recovery copy `{f}` (see file.recovery.list)	沒有復原副本 `{f}` (請參閱 file.recovery.list)
+	No results found for "{text}"	找不到「{text}」的結果
 @msg	no revert command	沒有回復指令
 @msg	no rows	沒有列
 @msg	no save format takes it (see file.formatOptions)	沒有儲存格式接受它 (請參閱 file.formatOptions)
@@ -5440,6 +5674,7 @@ liquify-kind	meshes	網格
 @msg	no source art	沒有來源圖稿
 @msg	no stop {i} (the gradient has {n})	沒有色標 {i} (漸層有 {n} 個)
 @msg	no style `{name}`	沒有樣式 `{name}`
+	No styles	沒有樣式
 @msg	no such action	沒有這個動作
 @msg	no such action set	沒有這個動作組
 @msg	no such action step	沒有這個動作步驟
@@ -5581,12 +5816,16 @@ liquify-kind	meshes	網格
 @msg	not an action set file	不是動作組檔案
 @msg	not an action set file ({e})	不是動作組檔案 ({e})
 @msg	not an action set: the text doesn't start with /version and a number	不是動作組：文字的開頭不是 /version 和一個數字
+	not an application	不是應用程式
 @msg	not an EMF or WMF file	不是 EMF 或 WMF 檔案
 @msg	not an export presets file (format `{_1}`)	不是轉存預設集檔案 (格式為 `{_1}`)
 @msg	not an export presets file: {e}	不是轉存預設集檔案：{e}
 @msg	not an HP-GL file	不是 HP-GL 檔案
 @msg	not an image VectorCraft reads (see document.formats)	不是 VectorCraft 可讀取的影像 (請參閱 document.formats)
 @msg	not area type (text in a frame) outside perspective	不是透視以外的區域文字 (文字框中的文字)
+	Not copied to your system's fonts folder: {file} already has the font name {name}	未複製到系統的字型資料夾：{file} 已使用字型名稱 {name}
+	Not copied to your system's fonts folder: {file} is in the way	未複製到系統的字型資料夾：已有同名檔案 {file}
+	Not curated	未經審核
 @msg	not editing an opacity mask	目前不在編輯不透明度遮色片
 	Not followed: outside the script's folder	已略過：在指令碼資料夾以外
 	Not found	找不到
@@ -5594,6 +5833,7 @@ liquify-kind	meshes	網格
 @msg	not in pattern editing mode	不在圖樣編輯模式中
 @msg	not JSON: {e}	不是 JSON：{e}
 	not known yet	尚未得知
+	Not Now	暫時不要
 	Not read	未讀取
 	Not read: a limit was reached	未讀取：已達上限
 @msg	not type on a path outside perspective	不是透視以外的路徑文字
@@ -5604,6 +5844,7 @@ liquify-kind	meshes	網格
 	Note:	註解：
 @msg	nothing encoded	沒有編碼任何內容
 @msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for	資料集 {name} 未套用任何內容：沒有物件綁定到該資料集中有值的變數
+	Nothing is installed until you allow downloads.	在您允許下載之前，不會安裝任何內容。
 	Nothing is selected. Select the art to export, then open this tab again.	未選取任何內容。請選取要轉存的圖稿，然後重新開啟此標籤。
 	Nothing matches the Show filter.	沒有項目符合「顯示」篩選條件。
 @msg	nothing prints	沒有可列印的內容
@@ -5635,6 +5876,7 @@ liquify-kind	meshes	網格
 @msg	Nothing was traced: Ignore Color leaves out every area of the colors keepColors lists.	未描圖任何內容：「忽略顏色」排除了 keepColors 所列顏色的所有區域。
 @msg	Nothing was traced: none of the colors the trace found matches keepColors ({_1}).	未描圖任何內容：描圖找到的顏色中沒有一種與 keepColors ({_1}) 相符。
 @msg	Nothing was traced: the colors that match keepColors produce no paths.	未描圖任何內容：與 keepColors 相符的顏色未產生任何路徑。
+	Notice	聲明
 	Nudge	微移
 	Nudge in Perspective	在透視中微移
 	Number (####)	編號（####）
@@ -5647,10 +5889,12 @@ liquify-kind	meshes	網格
 	Number of Tiles:	拼貼數量：
 	Number of Undos	復原次數
 	Number Style:	編號樣式：
+	Number to Last Text	編號至最後文字
 @msg	Number.prototype.{name} was called on a value that is not a number	在不是數字的值上呼叫了 Number.prototype.{name}
 	Number:	數量：
 	Numbered List	編號清單
 	Numbers	編號
+	Numbers in Text	文字中的數字
 @msg	numbers out of order in {{}} quantifier	{{}} 量詞中的數字順序錯誤
 	Numbers Without Units Are Points	無單位的數字視為 pt
 	Numerals	數字
@@ -5659,6 +5903,7 @@ liquify-kind	meshes	網格
 @msg	object budget (more than {MAX_OBJECTS} read-only objects)	物件預算（超過 {MAX_OBJECTS} 個唯讀物件）
 @msg	object has no weighted stroke	物件沒有具寬度的筆畫
 	Object Highlighting	物件醒目提示
+	Object Identification	物件識別
 @msg	object ids are non-negative integers, not {v}	物件 id 是非負整數，而非 {v}
 	Object IDs:	物件 ID：
 @msg	object is not a path	物件不是路徑
@@ -5699,6 +5944,7 @@ liquify-kind	meshes	網格
 @msg	Object.create's prototype must be an object or null	Object.create 的原型必須是物件或 null
 @msg	Object.{function} was given a value that is not an object	Object.{function} 收到了不是物件的值
 	Objects	物件
+	Objects and Transform	物件與變形
 @msg	objects can't be nested more than 32 deep	物件的巢狀層級不能超過 32 層
 @msg	objects inside a blend, envelope, repeat or Intertwine group can't be attached to a path	漸變物件、封套、重複物件或交織群組中的物件無法附加到路徑
 @msg	objects must be none, move or copy	objects 必須是 none、move 或 copy
@@ -5729,7 +5975,12 @@ digits	Odia	歐利亞數字
 	Off-Axis Right	離軸右側
 	Off-Axis Top	離軸頂部
 	Off: an editable copy of its art, embedded in this document.	關閉：將其圖稿的可編輯副本內嵌在此文件中。
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	關閉時：安裝字型也會將其複製到系統的字型資料夾，供所有應用程式使用。已安裝的字型維持各自的設定。
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	已關閉：請在 ArtCraft Launcher › 設定 › AI 代理中開啟 AI 代理。
+	Offers a gradient type that follows the outline of the painted shape.	提供一種沿所繪製形狀輪廓延伸的漸層類型。
 	Offset Keyline	位移輪廓線
+	Offset Objects	位移物件
+	Offset Objects…	位移物件…
 @msg	offset out of range	偏移超出範圍
 	Offset Path	位移複製
 @msg	Offset Path: select paths	位移複製：請選取路徑
@@ -5754,6 +6005,8 @@ digits	Odia	歐利亞數字
 	On Right Side	右側
 	On Screen	螢幕上
 	On the desktop, a save to a file is written in the background while you keep editing; off, you wait until it is written.	在桌面版中，儲存到檔案時會在背景寫入，您可以繼續編輯；關閉此選項時，需等到寫入完成。
+	On the desktop, Copy and Cut also give other apps a PDF of the art.	在桌面版中，「複製」和「剪下」還會向其他應用程式提供圖稿的 PDF。
+	On the desktop, every few minutes saves the document in front to its own .vectorcraft file when it has unsaved changes; documents never saved, in another format, converted from an older version (marked [Converted]) or recovered still need File › Save. A document whose changed-on-disk question was canceled waits until its file changes again.	在桌面版中，目前文件有未儲存的變更時，每隔幾分鐘會自動將其儲存到自己的 .vectorcraft 檔案；從未儲存過的文件、其他格式的文件、從舊版本轉換而來（標記為 [Converted]）的文件或復原的文件仍需要使用「檔案 › 儲存」。如果在「檔案已在磁碟上變更」的詢問中選取了取消，則該文件會等到檔案再次變更後再自動儲存。
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	在桌面版中，匯出到檔案和封裝會在背景寫入，您可以繼續編輯（3D 匯出除外）；關閉此選項時，需等它們完成。
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	在桌面版中，此資料夾中的 .wasm 增效模組會在啟動時以及在此指定新資料夾並按一下「確定」時載入，安全模式除外；網頁版不會載入它們。
 	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	在桌面版中，「從範本新增…」和「另存範本…」開啟時所在的資料夾；留空則使用文件資料夾中的 VectorCraft Templates。
@@ -5788,6 +6041,7 @@ digits	Odia	歐利亞數字
 @msg	only an object of the Global Edit other than the one it started from can be left out	只能從整體編輯中排除起始物件以外的物件
 @msg	only groups, layers, type and images have a Contents (Characters) row	只有群組、圖層、文字和影像有「內容 (字元)」列
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	只有 http、https 和 mailto URL 會在瀏覽器中開啟，「{url}」不會
+	Only in Craft apps: {reason}	僅限 Craft 應用程式：{reason}
 @msg	only interior mesh lines can be deleted	只能刪除內部的網格線
 @msg	Only linear dimensions are horizontal or vertical	只有線性尺寸可以是水平或垂直的
 @msg	only paths and compound paths can be aligned to the pixel grid	只有路徑和複合路徑可以對齊像素格點
@@ -5798,6 +6052,7 @@ digits	Odia	歐利亞數字
 @msg	Only the person at the keyboard can approve installing a plug-in	只有鍵盤前的人才能核准安裝外掛
 @msg	only this Affinity file's embedded preview could be read: use File › Open to see it with its warning, or export SVG or PDF from Affinity first	只能讀取此 Affinity 檔案的內嵌預視：請使用「檔案 › 開啟」查看它及其警告，或先從 Affinity 匯出 SVG 或 PDF
 @msg	only this Affinity file's embedded preview could be read; use File › Open to see it with its warning	只能讀取此 Affinity 檔案的內嵌預視；請使用「檔案 › 開啟」查看它及其警告
+	Only {%n} Placeholder	僅 {%n} 預留位置
 @msg	onto must name a floating panel	onto 必須指定浮動面板
 @msg	onto must name a panel floating in another group	onto 必須指定浮動在另一個群組中的面板
 @msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock	onto、above、below、icon 和欄位置屬於 window.panel.float 和 window.panel.dock
@@ -5830,6 +6085,7 @@ digits	Odia	歐利亞數字
 	Open a document to see its history.	開啟文件以檢視其步驟記錄。
 	Open a document to see its swatches.	開啟文件以檢視其色票。
 @msg	open a document with data sets	請開啟含有資料集的文件
+	Open arcs with a slope between 0 and 100, or 0 and −100, leave their ends partly along the line between the ends, so they turn less sharply there and a thick stroke shows less of a hook. When off, each end leaves along its base axis.	斜率在 0 到 100 之間或 0 到 −100 之間的開放圓弧，其兩端離開端點的方向會部分偏向兩端點的連線，因此該處轉彎不那麼急，粗筆畫也不會出現明顯的鉤狀。關閉後，每個端點都會沿其基礎軸離開。
 	Open Arrow	空心箭頭
 	Open Brush Library	開啟筆刷資料庫
 	Open Document	開啟文件
@@ -5878,7 +6134,10 @@ digits	Odia	歐利亞數字
 	Open this setting's help page	開啟此設定的說明頁面
 	Open Tutorial Sample	開啟教學課程範例
 	Open With	開啟方式
+	Open {app}	開啟 {app}
 @msg	Opened {url}	已開啟 {url}
+	Opening Files	開啟檔案
+@msg	Opening {name}	正在開啟 {name}
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	開啟時略過了 VectorCraft 尚無法讀取的內容（{what}），取代該檔案會永久遺失這些內容。若要保留，請以其他名稱儲存。
 	Opens files in other apps	在其他應用程式中開啟檔案
 	Opens network connections	開啟網路連線
@@ -5979,6 +6238,7 @@ imageTrace	Outline	輪廓
 	Overprints:	疊印：
 	Override Calculated Values	覆寫計算值
 	Override Character Color	覆寫字元顏色
+	Override Per-Document Transparency Grid Settings	覆寫各文件的透明度格點設定
 	Overrides	覆寫
 	Package	封裝
 	Package collects a saved document with its linked files and fonts.	封裝會將已儲存的文件連同其連結檔案與字體一併收集。
@@ -5989,6 +6249,7 @@ imageTrace	Outline	輪廓
 @plural	Packaged {n} file|Packaged {n} files	已封裝 {n} 個檔案
 	Packaging Tools	包裝工具
 @msg	Packaging {_1}	正在封裝 {_1}
+	Packs come from a test list: {source}	語言套件來自測試清單：{source}
 	Pad	延伸
 @msg	page art conflicts with image data for {key}	頁面圖稿與 {key} 的影像資料衝突
 @msg	page art conflicts with pattern {name}	頁面圖稿與圖樣 {name} 衝突
@@ -5996,6 +6257,7 @@ imageTrace	Outline	輪廓
 @msg	page art is missing image data for {key}	頁面圖稿沒有 {key} 的影像資料
 @msg	page art is missing pattern {name}	頁面圖稿沒有圖樣 {name}
 @msg	page art is missing swatch {name}	頁面圖稿沒有色票 {name}
+	Page {n} of {total}	頁面 {n} / {total}
 	Page information	頁面資訊
 	Page Isolated Blending	頁面隔離混合
 	Page Knockout Group	頁面挖空群組
@@ -6016,16 +6278,19 @@ imageTrace	Outline	輪廓
 	Paint Stops At:	上色停止於：
 	Paint Strokes	為筆畫上色
 	Paintbrush	繪圖筆刷
+	Paintbrush Click Draws a Dot	繪圖筆刷按一下繪製圓點
 	Paintbrush Tool	繪圖筆刷工具
 	Painted and Sketched	繪畫與素描
 	Palette Knife	調色刀
 	Palette Knife…	調色刀…
 	Palette:	調色盤：
+	Pan Without Clicking While Holding Space	按住空白鍵時無需按一下即可平移
 	Panel	面板
 @msg	panel group is empty	面板群組是空的
 @msg	panel is not in a dock group	panel 不在停駐群組中
 @msg	panel must name a registered panel	panel 必須指定已註冊的面板
 @msg	panel position must be finite	面板位置必須是有限值
+	Panels and Tools	面板和工具
 @msg	panels can't be shown in Presentation Mode	簡報模式下無法顯示面板
 	Panels Except Tools and Control	除工具與控制以外的面板
 @msg	Panels: {panels}, hinges: {hinges}	面板：{panels}，鉸鏈：{hinges}
@@ -6049,6 +6314,7 @@ imageTrace	Outline	輪廓
 @msg	part of the program isn't valid PostScript text	程式的一部分不是有效的 PostScript 文字
 	Partial Cut Line	半切線
 @msg	parts of the drawing nested too deeply, or past the import limits, were left out	已略過繪圖中巢狀過深或超出讀入限制的部分
+	Party Roles	隊伍角色
 	Pass	通過
 @msg	pass newName, registration, exportType, nineSlice, type and/or alignToPixelGrid	請提供 newName、registration、exportType、nineSlice、type 和/或 alignToPixelGrid
 @msg	passwords can have up to {MAX_PASSWORD} bytes	密碼最多 {MAX_PASSWORD} 位元組
@@ -6169,6 +6435,7 @@ file-filter	PDF-compatible .ai	PDF 相容 .ai
 	Perspective Distort	透視扭曲
 	Perspective Grid	透視格點
 	Perspective Grid Options	透視格點選項
+	Perspective Grid Options…	透視格點選項…
 	Perspective Grid Preset	透視格點預設集
 	Perspective Grid Presets	透視格點預設集
 	Perspective grid presets	透視格點預設集
@@ -6258,6 +6525,7 @@ liquify-kind	placed documents	已置入的文件
 @msg	Plug-in “{name}”: {notice}	增效模組「{name}」：{notice}
 	Plug-ins & Scratch Disks	增效模組 & 暫存磁碟
 @msg	Plug-ins can't be loaded from {path}: {e}	無法從 {path} 載入增效模組：{e}
+	Plug-ins That Didn't Load…	未載入的增效模組…
 	Plug-in…	增效模組…
 @msg	plugin.remove: {_1}: {e}: nothing was removed	plugin.remove：{_1}：{e}：未移除任何內容
 	Plum and Lime	梅紫與萊姆
@@ -6318,6 +6586,7 @@ anchor	Points:	點：
 @msg	precision must be from 0.001 to 10 pt	precision 必須介於 0.001 到 10 pt 之間
 	Precision:	精確度：
 file-filter	Preferences	偏好設定
+	Preferences File	偏好設定檔案
 @msg	Preferences imported.	已匯入偏好設定。
 	Prefix:	前綴：
 	Presentation Attributes	呈現屬性
@@ -6360,13 +6629,16 @@ file-filter	Preferences	偏好設定
 	Press Play Current Selection in the Actions panel to go on.	若要繼續，請按「動作」面板中的「播放目前選取項目」。
 	Pressure Pen	壓感筆
 	Pressure Sensitive	壓感筆刷
+	Prev	上一個
 	Preview (1 inch on the page)	預覽（頁面上 1 英寸）
 	Preview All Layers	預覽所有圖層
+	Preview downloads this font ({size}) for this session without installing it.	預覽會在此工作階段中下載此字型（{size}），但不會安裝。
 	Preview in Browser	在瀏覽器中預覽
 	Preview in Browser needs the desktop app (the web downloads files instead)	在瀏覽器中預覽需要桌面版應用程式 (網頁版會改為下載檔案)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	「在瀏覽器中預覽」需要桌面應用程式 (網頁版會改為下載檔案)
 	Preview Mode	預覽模式
 	Preview the document as it is now	以目前狀態預覽文件
+	Preview Warichu Settings as Values Change	數值變更時預覽割註設定
 	Preview:	預覽：
 @msg	previewMode must be default, pixel or overprint	previewMode 必須是 default、pixel 或 overprint
 	Previous Artboard	上一個工作區域
@@ -6406,6 +6678,7 @@ file-filter	Print presets	列印預設集
 @msg	procedures nest too deeply	程序的巢狀層次過深
 @msg	procedures nested too deeply	程序的巢狀層次過深
 	Process Color	印刷色
+	Production Preflight	印前檢查
 @msg	profile colour space {other} is not RGB, CMYK or Gray	描述檔的色彩空間 {other} 不是 RGB、CMYK 或灰階
 	Profile inclusion:	描述檔內嵌：
 	Profile Mismatches:	描述檔不符：
@@ -6449,6 +6722,7 @@ swatch	Purple	紫色
 	Quality {quality}	品質 {quality}
 	Quality:	品質：
 	Quarter Space	四分之一空格
+	Quest Marks	任務標記
 	Quest Outline	任務
 	Quick Pen	快速筆型
 	Quick Pen Tool	快速筆型工具
@@ -6478,6 +6752,8 @@ swatch	Radial White, Black	放射狀 白色、黑色
 	Ramp:	強度：
 @msg	Ran {name}	已執行 {name}
 	Randomize Colors	隨機排列顏色
+	Randomize Fill Colors	隨機排列填色
+	Randomize Fill Colors…	隨機排列填色…
 	Randomize Opacity	隨機不透明度
 	Randomize Opacity…	隨機不透明度…
 	Randomly change color order	隨機變更顏色順序
@@ -6508,9 +6784,11 @@ swatch	Radial White, Black	放射狀 白色、黑色
 	Read Shortcut Set File	讀取快速鍵組檔案
 	Read the objects it is given	讀取交給它的物件
 	Read the objects it is given, and the document's settings, artboards, layers and swatches	讀取交給它的物件，以及文件的設定、工作區域、圖層和色票
+	Reading the file…	正在讀取檔案…
 @msg	read-only field '{field}' changed	唯讀欄位 '{field}' 已變更
 	Reads or sets environment variables	讀取或設定環境變數
 	Real World:	真實世界：
+	Real-Time Drawing and Editing	即時繪圖與編輯
 	Real-time Drawing and Editing	即時繪圖與編輯
 	Rearrange	重新排列
 	Rearrange All	全部重新排列
@@ -6553,9 +6831,11 @@ swatch	Radial White, Black	放射狀 白色、黑色
 	Recolor with Preset	以預設集重新上色
 	Record	錄製
 	Record Stop	記錄停止
+	Recording	正在錄製
 	Recover Documents	找回文件
 @msg	recovery copy `{file}`: {e}	復原拷貝 `{file}`：{e}
 	Recovery Data	救援資料
+	Recovery Folder	復原資料夾
 @msg	rect and {k} contradict each other: give the area or the artboards	rect 和 {k} 互相矛盾：請提供區域或工作區域
 @msg	rect applies to raster formats, not {_1}	rect 適用於點陣格式，不適用於 {_1}
 @msg	rect is [x, y, width, height] in points	rect 是以點為單位的 [x, y, width, height]
@@ -6601,6 +6881,7 @@ swatch	Red	紅色
 	Reflect…	鏡射…
 	Refresh Deferred Effects	重新整理延後的效果
 	Refresh Font List	重新整理字體清單
+	Refresh List	重新整理清單
 	Refresh Monitor Profile	重新整理顯示器描述檔
 @msg	RegExp.prototype.{name} was called on a value that is not a RegExp object	在不是 RegExp 物件的值上呼叫了 RegExp.prototype.{name}
 	Registered Trademark Symbol	註冊商標符號
@@ -6611,11 +6892,13 @@ swatch	Red	紅色
 @msg	regular expression flag '{_1}' given twice	正規表示式旗標 '{_1}' 提供了兩次
 	Regular expression not closed	規則運算式未結束
 @msg	regular expression too large	規則運算式過大
+	Regular-Width Tab Titles	一般寬度分頁標題
 	Rejoin Path Pieces	重新連接路徑片段
 @msg	Rejoin Path Pieces: too many paths to rejoin at once	重新連接路徑片段：路徑太多，無法一次連接
 	Rejoin Path Pieces…	重新連接路徑片段…
 	Release	釋放
 @msg	release a layer or a group	請釋放圖層或群組
+	Release All Containers…	釋放所有容器…
 	Release Blend	釋放漸變
 	Release Clipping Mask	釋放剪裁遮色片
 	Release Compound Path	釋放複合路徑
@@ -6650,6 +6933,7 @@ swatch	Red	紅色
 	Remember Import Matches	記住匯入對應
 	Remember My Choices	記住我的選擇
 	Remove	移除
+	Remove All	全部移除
 	Remove Anchor Points	移除錨點
 	Remove Asset	移除資產
 	Remove Background…	移除背景…
@@ -6668,6 +6952,7 @@ swatch	Red	紅色
 	Remove Gaps	移除間隙
 	Remove Graphic	移除圖形
 	Remove Guide	移除參考線
+	Remove it with your system's font tools	請使用系統的字型工具移除
 	Remove Item	移除項目
 	Remove JavaScript File	移除 JavaScript 檔案
 	Remove Line Breaks	移除強制換行
@@ -6680,8 +6965,13 @@ swatch	Red	紅色
 	Remove Strokes	移除筆畫
 	Remove Threading	移除串連
 	Remove Tool	移除工具
+	Remove Unused Texts	移除未使用的文字
 	Remove White Overprint	移除白色疊印
+	Remove {source}	移除 {source}
+	Remove {style}	移除 {style}
 	Remove “{keyword}”	移除「{keyword}」
+	Remove…	移除…
+	Removing	正在移除
 	Rename Action	重新命名動作
 	Rename Artboards	重新命名工作區域
 	Rename Asset	重新命名資產
@@ -6702,6 +6992,7 @@ swatch	Red	紅色
 	Rename Workspace	重新命名工作區
 diagnostics	render	繪製
 	Render Settings	演算設定
+	Render Threads	算圖執行緒
 	Render Threads (-1 = Automatic)	算圖執行緒 (-1 = 自動)
 	Rendering intent:	演算目的：
 	Reorder	重新排序
@@ -6713,6 +7004,7 @@ diagnostics	render	繪製
 	Repeat Pathfinder	重複路徑管理員
 	Repeat Tab	重複定位點
 	Repeat {name}	重複 {name}
+	Repeater	重複器
 	Repeating	重複
 	Repeats	重複次數
 liquify-kind	repeats	重複
@@ -6751,7 +7043,9 @@ liquify-kind	repeats	重複
 	Reset all	全部重設
 	Reset all 3D settings to their defaults.	將所有 3D 設定重設為預設值。
 	Reset all preferences to their defaults?	要將所有偏好設定重設為預設值嗎？
+	Reset All Preferences…	重設所有偏好設定…
 	Reset all Revolve settings to their defaults.	將所有旋轉成形設定重設為預設值。
+	Reset All Warning Dialogs	重設所有警告對話方塊
 	Reset Bar Actions	重設工作列動作
 	Reset Bar Position	重設工作列位置
 	Reset Bounding Box	重設邊框
@@ -6770,12 +7064,14 @@ liquify-kind	repeats	重複
 	Reset Retype Panel	重設重新鍵入面板
 	Reset Rotate View	重設旋轉檢視
 	Reset Ruler Origin	重設尺標原點
+	Reset Section	重設區段
 	Reset Symbol Instance	重設符號實體
 	Reset Text Transform	重設文字變形
 	Reset Text Transform and Scale	重設文字變形與縮放
 	Reset the rows to the artwork's colors	將各列重設為圖稿的顏色
 	Reset to Default	重設為預設值
 	Reset to default	重設為預設值
+	Reset to default: {value}	重設為預設值：{value}
 	Reset to Inverse	重設為反轉
 	Reset to Linear	重設為線性
 	Reset to White, Black	重設為白色、黑色
@@ -6808,8 +7104,10 @@ liquify-kind	repeats	重複
 @msg	resolution must be between 1 and 2400 ppi	resolution 必須介於 1 到 2400 ppi 之間
 	resolution unavailable	解析度無法使用
 @msg	resolutions must be between 1 and 2400 ppi	解析度必須介於 1 到 2400 ppi 之間
+	Resource Nodes	資源節點
 	Responsive	回應式
 	Restore every preference to its default (applied on OK)	將所有偏好設定還原為預設值 (按下確定後套用)
+	Restore Frame	還原框架
 	Restore Generated Table	還原產生的色彩表
 	Restore Recovered Documents	還原找回的文件
 	Restored documents open unsaved: save them to keep them.	還原的文件會以未儲存狀態開啟：請儲存以保留。
@@ -6821,6 +7119,7 @@ liquify-kind	repeats	重複
 	Reticulation…	網狀…
 	Retract Handles	收回控制把手
 	Retract Handles…	收回控制把手…
+	Retry	重試
 	Retype	重新鍵入
 	Retype Preview	重新鍵入面板預覽
 @msg	Retype: select outlined text (paths or compound paths)	重新鍵入：選取已轉為外框的文字（路徑或複合路徑）
@@ -6946,11 +7245,13 @@ swatch	Rose	玫瑰色
 	Run	執行
 	Run Plug-in	執行增效模組
 	Run Script	執行指令碼
+	Run Startup Scripts	執行啟動指令碼
 	Run these commands on the document: {ids}	在文件上執行這些指令：{ids}
 @msg	run(input, params) returned no output object	run(input, params) 未傳回輸出物件
 @msg	Running a script	正在執行指令碼
 @msg	Running “{name}”…	正在執行「{name}」…
 	Runs code the checker can't read	執行檢查無法讀取的程式碼
+	Runs the scripts in the Startup Scripts folder when VectorCraft starts and before each script from File › Scripts; not in Safe Mode.	在 VectorCraft 啟動時以及執行「檔案 › 指令碼」中的每個指令碼之前，執行「啟動指令碼」資料夾中的指令碼；安全模式下不執行。
 swatch	Rust	鐵鏽色
 	Safe Mode	安全模式
 @msg	Safe Mode is on: plug-ins don't load or run until VectorCraft starts normally	安全模式已開啟：在 VectorCraft 正常啟動之前，增效模組不會載入或執行
@@ -6960,11 +7261,14 @@ swatch	Rust	鐵鏽色
 	Same file	相同檔案
 	Same item as a later row	與後面某一列的項目相同
 	Same size	相同大小
+	Sample	範例
 	Sample Color	取樣顏色
 	Sample Color from Screen	從螢幕取樣顏色
+	Sample Text	範例文字
 @msg	sampled text would exceed the canvas (coordinates out of range)	取樣的文字會超出畫布 (座標超出範圍)
 	Sand	沙色
 swatch	Sand	沙色
+	Sans serif	無襯線
 	Sans Serif / Gothic	無襯線 / 黑體
 	Sanskrit	梵文
 	Saturate	飽和
@@ -6982,6 +7286,7 @@ swatch	Sand	沙色
 	Save Brushes…	儲存筆刷…
 @msg	Save canceled	已取消儲存
 	Save Changes	儲存變更
+	Save Changes to File Automatically	自動將變更儲存至檔案
 	Save changes to {name}	儲存對 {name} 的變更
 	Save color group to Swatch panel	將顏色群組儲存至色票面板
 	Save Colors as Swatches	將顏色儲存為色票
@@ -6989,7 +7294,9 @@ swatch	Sand	沙色
 	Save Document Info…	儲存文件資訊…
 	Save Document Preset	儲存文件預設集
 	Save each artboard to a separate file	將每個工作區域儲存為個別檔案
+	Save Every	儲存間隔
 	Save Export Preset	儲存轉存預設集
+	Save Files Opened by the Host Page Back Under Their Name	將託管頁面開啟的檔案依原檔名存回
 	Save for Office Documents	儲存為 Office 文件用
 	Save for Office Documents…	儲存為 Office 文件用…
 	Save for Web	儲存為網頁用
@@ -7017,6 +7324,7 @@ swatch	Sand	沙色
 	Save Recovery Data	儲存救援資料
 	Save Save for Web Preset	儲存「儲存為網頁用」預設集
 	Save selected colors as swatches	將所選顏色儲存為色票
+	Save sends a document the hosting page opened back to the page under the file's name and in its format; a file VectorCraft can't save back still asks. Off, the first Save asks for a name and a format.	「儲存」會將宿主頁面開啟的文件以原檔名和原格式傳送回該頁面；無法儲存回去的檔案仍會詢問。關閉後，首次「儲存」會詢問名稱和格式。
 	Save Summary…	儲存摘要…
 	Save Swatch Library	儲存色票資料庫
 	Save Swatch Library…	儲存色票資料庫…
@@ -7035,6 +7343,7 @@ swatch	Sand	沙色
 	Save theme to My Themes	將主題儲存至「我的主題」
 	Save these settings as a preset	將這些設定儲存為預設集
 	Save these settings as a print preset	將這些設定儲存為列印預設集
+	Save to File Every	儲存到檔案間隔
 	Save to Swatches	儲存至色票
 	Save To:	儲存至：
 	Save Transparency Flattener Preset	儲存透明度平面化預設集
@@ -7047,6 +7356,7 @@ swatch	Sand	沙色
 @msg	saved panel layout is invalid; reset the workspace first	已儲存的面板配置無效；請先重設工作區
 	Saved recovery data for {title}	已儲存 {title} 的復原資料
 @msg	Saved recovery data for {title}	已儲存 {title} 的復原資料
+	Saved Selection	已儲存的選取範圍
 	Saved Selection 1	已儲存的選取範圍 1
 	Saved Selection 10	已儲存的選取範圍 10
 	Saved Selection 11	已儲存的選取範圍 11
@@ -7075,6 +7385,7 @@ swatch	Sand	沙色
 	Saved Selections	已儲存的選取範圍
 @msg	Saved to User Defined: {_1}	已儲存至「使用者定義」：{_1}
 	Saved to User Defined: {}	已儲存至使用者自訂：{}
+	Saved View	已儲存的檢視
 	Saved View 1	已儲存的檢視 1
 	Saved View 10	已儲存的檢視 10
 	Saved View 11	已儲存的檢視 11
@@ -7166,6 +7477,7 @@ liquify-tool	Scallop	扇形化
 	Scribble Fill	塗鴉填色
 @msg	scribble is too long	塗抹筆跡過長
 	Scribble…	塗抹…
+	Script	書寫系統
 	Script / Brush	手寫 / 書法
 	Script Alert	指令碼提示
 	Script Console	指令碼主控台
@@ -7201,6 +7513,8 @@ liquify-tool	Scallop	扇形化
 @msg	Script folder mask takes too many steps to match	指令碼資料夾遮罩比對所需步驟過多
 @msg	Script has 256 files open	指令碼已開啟 256 個檔案
 	Scroll Sideways with Cmd/Ctrl + Wheel	使用 Cmd/Ctrl + 滾輪水平捲動
+	Scroll Sideways with Command + Wheel	使用 Command + 滾輪水平捲動
+	Scroll Sideways with Ctrl + Wheel	使用 Ctrl + 滾輪水平捲動
 	Scrollwork	卷飾
 	Scrub Numeric Fields by Dragging	拖曳以調整數值欄位
 	Scrunch:	緊縮：
@@ -7213,9 +7527,13 @@ liquify-tool	Scallop	扇形化
 	Search commands, tools, panels and effects	搜尋指令、工具、面板與效果
 	Search commands, tools, panels and effects…	搜尋指令、工具、面板與效果…
 	Search Commands…	搜尋指令…
+	Search fonts	搜尋字型
 	Search Fonts Folder	搜尋 Fonts 資料夾
 	Search images	搜尋影像
+	Search installed fonts	搜尋已安裝的字型
+	Search menus	搜尋選單
 	Search Preferences	搜尋偏好設定
+	Search settings	搜尋設定
 @msg	searching a folder isn't available on the web	網頁版無法搜尋資料夾
 	Searching…	搜尋中…
 @msg	Second measured segment no longer exists	第二條測量線段已不存在
@@ -7279,6 +7597,7 @@ liquify-tool	Scallop	扇形化
 @msg	select an object with an opacity mask	請選取具有不透明度遮色片的物件
 @msg	select an Objects on Path group	請選取路徑上的物件群組
 @msg	select an SVG filter	請選取 SVG 濾鏡
+	Select an unselected path when the Width tool or its Width Point Edit dialog changes its variable-width stroke. Turn this off to keep the previous selection instead.	當寬度工具或其「寬度點編輯」對話方塊變更未選中路徑的可變寬度筆畫時，選取該路徑。關閉後，則保留之前的選取。
 	Select Anchors	選取錨點
 @msg	select another anchor point to align to the key anchor	請選取另一個錨點以對齊至關鍵錨點
 	Select Appearance Item	選取外觀項目
@@ -7317,12 +7636,14 @@ liquify-tool	Scallop	扇形化
 	Select Gradient Stop	選取漸層色標
 	Select Guides	選取參考線
 @msg	Select horizontal point or area type whose text fits	請選取文字能完整容納的橫排點文字或區域文字
+	Select Inside Unfilled Shapes	按一下未填色形狀內部時選取該形狀
 @msg	select instances of one symbol	請選取同一符號的實體
 	Select Last Selection Tool	切換到上次使用的選取工具
 	Select Linked	選取已連結
 @msg	select members of a compound shape	請選取複合形狀的成員
 	Select Missing	選取遺失
 	Select Modified	選取已修改
+	Select Newly Drawn Objects	選取新繪製的物件
 	Select Object	選取物件
 	Select Object on Path	選取路徑上的物件
 	Select Object: {note}	選取物件：{note}
@@ -7348,6 +7669,7 @@ liquify-tool	Scallop	扇形化
 	Select outlined text, then Find Matching Fonts.	選取已轉為外框的文字，然後尋找相符字體。
 	Select Path	選取路徑
 @msg	select paths	請選取路徑
+	Select Paths Edited with Width Tool	選取用寬度工具編輯過的路徑
 @msg	select paths or anchor points	請選取路徑或錨點
 @msg	select paths or compound paths	請選取路徑或複合路徑
 @msg	select paths to join	請選取要連接的路徑
@@ -7415,6 +7737,7 @@ liquify-tool	Scallop	扇形化
 @msg	select type on a path	請選取路徑文字
 @msg	select type on a path or area type	請選取路徑文字或區域文字
 	Select Unused	選取未使用項目
+	Select what the drawing and type tools make: shapes, arcs, spirals, flares, Pencil, Paintbrush and Blob Brush strokes, Smart Connector lines, Pen and Curvature paths once you finish them, and type once you stop typing, including from a size dialog. Turn this off to keep the previous selection instead.	選取繪圖和文字工具建立的物件（包括透過大小對話方塊建立的物件）：形狀、圓弧、螺旋線、光暈，鉛筆、繪圖筆刷和點滴筆刷的筆畫，智慧型連接線，以筆型工具和曲線工具完成的路徑，以及停止輸入後的文字。關閉後，則保留之前的選取。
 	Select › Same › Fill Color, Stroke Color and Fill & Stroke match only the same tint of a global or spot swatch, not any tint of it.	選取 › 相同 › 填色顏色、筆畫顏色和填色與筆畫只符合全域色票或特別色色票的相同色調，而不是其任意色調。
 	Selected Artboards: {n}	選取的工作區域：{n}
 	Selected Artwork	選取的圖稿
@@ -7424,6 +7747,7 @@ liquify-tool	Scallop	扇形化
 	Selected Swatches	選取的色票
 	Selected Swatches Only	僅限選取的色票
 	Selected Symbols Only	僅限選取的符號
+	Selected text	選取的文字
 	Selected Text Only	僅限選取的文字
 	Selected: {n}, Total number of files to export: {m}	已選取：{n}，要轉存的檔案總數：{m}
 	Selection	選取範圍
@@ -7441,15 +7765,18 @@ liquify-tool	Scallop	扇形化
 @msg	Sent to {_1}	已傳送至 {_1}
 @msg	Sent “{title}” to {to}	已將 “{title}” 傳送至 {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	已將 “{title}” 傳送至 {to}。列印佇列的回覆：{note}
+	Sentence	句子
 	Sentence case	句首大寫
 	Separate colors into rows	將顏色分成多列
 	Separate Scales	分開刻度
 	Separate several keywords with commas.	多個關鍵字請以逗號分隔。
+	Separate the words with commas.	請用逗號分隔各個詞語。
 	Separations list the document's inks here: one page per ink that prints.	分色會在此列出文件的油墨：每種會列印的油墨各一頁。
 	Separations Preview	分色預視
 	Serbian: Cyrillic	塞爾維亞文：西里爾字母
 	Serbian: Latin	塞爾維亞文：拉丁字母
 	Serialize Document	序列化文件
+	Serif	襯線
 	Serif / Mincho	襯線 / 明體
 	Server-side (.map)	伺服器端 (.map)
 	Set 1	組 1
@@ -7486,6 +7813,7 @@ liquify-tool	Scallop	扇形化
 	Set Zoom	設定縮放
 	Set {n}	風格集 {n}
 	Sets the direction and length of a gradient.	設定漸層的方向和長度。
+	Setting description	設定說明
 @msg	settings is an object of document.exportForScreens params	settings 是 document.exportForScreens 參數的物件
 @msg	settings must be an object	settings 必須是物件
 	Setup…	設定…
@@ -7540,17 +7868,20 @@ antiAlias	Sharp	銳利
 	Shorter Than Length	短於長度
 	Shortest Crossing	最短跨越
 @msg	show `{show}`: all, missing, modified or embedded	show `{show}`：應為 all、missing、modified 或 embedded
+	Show a Center Handle on Radial Repeats	在放射狀重複上顯示中心控制把手
 	Show Active Plane Widget	顯示作用中平面 Widget
 	Show all alternates in the Glyphs panel	在「字符」面板中顯示所有替代字
 	Show All Hidden Attributes	顯示所有隱藏屬性
 @msg	Show All Hidden Attributes: nothing is hidden	顯示所有隱藏屬性：沒有隱藏的項目
 	Show All Layers	顯示所有圖層
+	Show All Menu Items	顯示所有選單項目
 	Show all open documents	顯示所有開啟的文件
 	Show All Plates	顯示所有色版
 	Show all plates	顯示所有色版
 	Show All Swatches	顯示所有色票
 	Show and print from the Lab definition; PDF files carry it as the ink's alternate color.	依 Lab 定義顯示與列印；PDF 檔案會將其作為油墨的替代色。
 	Show and separate through the working CMYK space, as in older documents.	如同舊文件，透過工作 CMYK 色彩空間顯示與分色。
+	Show Artboard Shadows	顯示工作區域陰影
 	Show Artboards	顯示工作區域
 	Show axis	顯示軸
 	Show Bounding Box	顯示邊框
@@ -7560,16 +7891,21 @@ antiAlias	Sharp	銳利
 	Show Brush Size and Intensity	顯示筆刷大小和強度
 	Show Center	顯示中心點
 	Show Center Mark	顯示中心標記
+	Show Centerline Command	顯示中心線指令
 	Show Character Alternates	顯示字元的替代字
+	Show CMYK and Gray Percents as Whole Numbers	以整數顯示 CMYK 和灰階百分比
 	Show Code	顯示程式碼
 	Show color bars	顯示顏色條
 	Show Color Groups	顯示顏色群組
 	Show Color Swatches	顯示顏色色票
 	Show Color Vision Preview	顯示色覺預覽
+	Show Contour Gradient Type	顯示輪廓漸層類型
 	Show Contrast	顯示對比度
 	Show Corner Widget	顯示轉角 Widget
 	Show Cross Hairs	顯示十字線
+	Show Curvature Comb	顯示曲率梳
 	Show DCS Transparency Interactions	顯示 DCS 透明度互動
+	Show Details	顯示詳細資訊
 	Show Diameter	顯示直徑
 	Show Document Colors	顯示文件顏色
 	Show East Asian Options	顯示東亞選項
@@ -7583,6 +7919,7 @@ antiAlias	Sharp	銳利
 	Show Gradient Annotator	顯示漸層註解者
 	Show Gradient Swatches	顯示漸層色票
 	Show Grid (⌘')	顯示格點 (⌘')
+	Show Handles When Multiple Anchors Are Selected	選取多個錨點時顯示控制把手
 	Show handles when multiple anchors are selected	選取多個錨點時顯示控制把手
 	Show Harmony	顯示色彩調和
 	Show Hex Field	顯示十六進位欄位
@@ -7601,6 +7938,7 @@ antiAlias	Sharp	銳利
 	Show List View	顯示清單檢視
 	Show Live Paint Gaps	顯示即時上色間隙
 	Show Missing	顯示遺失
+	Show Missing Links	顯示遺失的連結
 	Show Modified	顯示已修改
 @msg	show must be true or false	show 必須是 true 或 false
 	Show Note	顯示註解
@@ -7614,6 +7952,7 @@ antiAlias	Sharp	銳利
 	Show Pattern Swatches	顯示圖樣色票
 	Show Perspective Grid	顯示透視格點
 	Show Pixel Grid (Above 600% Zoom)	顯示像素格點 (縮放超過 600% 時)
+	Show Pixel Grid Above 600% Zoom	縮放超過 600% 時顯示像素格點
 	Show Presets	顯示預設集
 	Show Print Tiling	顯示列印分頁
 	Show Properties Panel	顯示內容面板
@@ -7621,6 +7960,7 @@ antiAlias	Sharp	銳利
 	Show Recent Colors	顯示最近使用的顏色
 	Show Rulers (⌘R)	顯示尺標 (⌘R)
 	Show Sample	顯示樣本
+	Show Samples on White	在白色背景上顯示樣本
 	Show samples on white	在白色背景上顯示樣本
 	Show saturation and hue on wheel	在色輪上顯示飽和度和色相
 	Show segmented color wheel	顯示分段色輪
@@ -7636,6 +7976,7 @@ antiAlias	Sharp	銳利
 	Show Template	顯示範本
 	Show Text Threads	顯示文字串連
 	Show The Home Screen When No Documents Are Open	沒有開啟文件時顯示首頁
+	Show the Home Screen When No Documents Are Open	沒有開啟文件時顯示首頁
 	Show Thumbnail	顯示縮圖
 	Show Thumbnail View	顯示縮圖檢視
 	Show Thumbnails	顯示縮圖
@@ -7657,20 +7998,26 @@ antiAlias	Sharp	銳利
 	Shown with the optimised preview.	於最佳化預覽時顯示。
 	Shows a bar of commands for the selection or tool on the canvas; it hides while you drag and in Presentation Mode.	在畫布上顯示適用於選取範圍或工具的指令列；拖曳時和簡報模式下會隱藏。
 	Shows a card with what a toolbar tool does and what its keys do instead of its tip; it needs Show Tool Tips.	以卡片取代提示，顯示工具列工具及其按鍵的作用；需要開啟顯示工具提示。
+	Shows a handle at the center of a radial repeat that is the only selected object; drag it to move the circle the instances sit on.	當放射狀重複物件是唯一選取的物件時，在其中心顯示一個控制把手；拖曳該把手可移動實例所在的圓形。
 	Shows a line along the edge or center that art lines up with; off, art still lines up without the line, and Snap to Glyph does not apply.	沿著圖稿對齊的邊緣或中心顯示一條線；關閉時圖稿仍會對齊，只是不顯示線條，且靠齊字符不會作用。
 	Shows a tip when the pointer rests on a button or field that has one.	指標停在有提示的按鈕或欄位上時顯示提示。
 	Shows a warning before a script you choose runs.	在你選擇的指令碼執行前顯示警告。
+	Shows Centerline in the Path Precision Tools menu; automation can still use the command while it is hidden.	在「路徑精確工具」選單中顯示「中心線」；即使隱藏，自動化仍可使用此指令。
 	Shows direction handles when more than one anchor is selected; off, they show only while a single anchor is selected.	選取多個錨點時顯示方向控制把手；關閉時，僅在只選取一個錨點時顯示。
 	Shows distances, angles and how far art has moved next to the pointer while you draw or move it.	繪製或移動時，在指標旁顯示距離、角度和圖稿移動的距離。
+	Shows document tab names in the regular semibold interface face instead of the narrower condensed face. Large Tabs are not affected.	以一般半粗體介面字體顯示文件分頁名稱，而不是較窄的壓縮字體。「大型頁籤」不受影響。
 	Shows each slice's number in a box at its top left on the canvas; off, the slice outlines still show.	在畫布上於每個切片左上角的方框中顯示其編號；關閉時，切片輪廓仍會顯示。
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	在工具列中將每個工具組的名稱顯示在其工具上方；關閉此選項時，各組依序排列，中間沒有任何內容。
+	Shows lines where art lines up with an edge or center, and dotted guides where art meets a gridline. With this off, Snap to Glyph does not apply.	在圖稿與邊緣或中心對齊的位置顯示線條，並在圖稿與格線相交的位置顯示虛線參考線。關閉此項後，「靠齊字符」不適用。
 	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	拖曳時顯示圖稿的變化；關閉此選項時，由外框跟隨拖曳，放開後圖稿才改變。尺標參考線在拖曳時總是跟著移動。
 	Shows the bounding box while you move the selection or draw a shape.	移動選取範圍或繪製形狀時顯示邊框。
 	Shows the Home screen when no document is open; off, the window stays empty until you click Home.	沒有開啟文件時顯示首頁畫面；關閉時，視窗保持空白，直到你按下首頁。
 	Shows the options for Arabic, Hebrew and Indic type in the Character and Paragraph panels, such as paragraph direction, kashidas and digits.	在字元和段落面板中顯示阿拉伯文、希伯來文和印度系文字的選項，例如段落方向、卡希達和數字。
 	Shows the options for Japanese and other East Asian type in the Character, Paragraph, OpenType and Glyphs panels, and Type › Composite Fonts.	在字元、段落、OpenType 和字符面板中顯示日文及其他東亞文字的選項，並顯示複合字體指令。
+	Shows the shadows around artboards in normal Preview.	在正常預視中顯示工作區域周圍的陰影。
 	Shows the size or angle next to the pointer while you scale, rotate, shear or reflect art.	縮放、旋轉、傾斜或鏡射圖稿時，在指標旁顯示尺寸或角度。
 	Shuffle	隨機播放
+	Shuffle Numbers	隨機排列編號
 	Side	側面
 	Side 1:	側面 1：
 	Side 2:	側面 2：
@@ -7724,6 +8071,7 @@ antiAlias	Sharp	銳利
 	Slants objects from a reference point.	從參考點傾斜物件。
 	Slash	斜線
 	Slate	石板灰
+	Slice Line Color	切片線顏色
 	Slice Selection Tool	切片選取工具
 	Slice Type:	切片類型：
 @msg	slice {number} has no finite bounds and can't be written to PSD	切片 {number} 沒有有限的邊界，無法寫入 PSD
@@ -7743,6 +8091,8 @@ antiAlias	Sharp	銳利
 	Small to Large	從小到大
 @msg	smallCaps must be true or false	smallCaps 必須是 true 或 false
 	Smaller ↔ Larger	較小 ↔ 較大
+	Smart Connector	智慧型連接線
+	Smart Guide Color	智慧型參考線顏色
 	Smart Guides (View → Smart Guides)	智慧型參考線 (檢視 → 智慧型參考線)
 	Smart Guides (⌘U)	智慧型參考線 (⌘U)
 	Smart Pen	智慧筆型
@@ -7760,6 +8110,8 @@ antiAlias	Sharp	銳利
 	Smooth Bridge…	平滑橋接…
 	Smooth Color	平滑顏色
 	Smooth Tool	平滑工具
+	Smooths images unless Pixel Preview draws its own pixel raster and uses the setting below. When off, image pixels have hard edges.	平滑影像，除非「像素預視」自行繪製像素點陣並使用下面的設定。關閉後，影像像素具有硬邊緣。
+	Smooths images while Pixel Preview draws its own pixel raster; otherwise the setting above applies. When off, image pixels have hard edges.	當「像素預視」自行繪製像素點陣時平滑影像；否則適用上面的設定。關閉後，影像像素具有硬邊緣。
 	Smooths the edges of artwork on the canvas.	使畫布上圖稿的邊緣平滑。
 	Smooth…	平滑…
 	Smudge Stick	塗抹棒
@@ -7768,6 +8120,7 @@ antiAlias	Sharp	銳利
 	Snap Options	靠齊選項
 	Snap to Glyph	靠齊字符
 	Snap to Glyph Options	靠齊字符選項
+	Snap to Glyph Options…	靠齊字符選項…
 	Snap to Last Location	靠齊上一個位置
 	Snap to Perpendicular	靠齊垂線
 	Snap to Pixel	靠齊像素
@@ -7785,6 +8138,7 @@ antiAlias	Sharp	銳利
 	Snaps the end of a line segment so that it meets a nearby straight segment at a right angle.	靠齊線段的端點，使其與附近的直線段成直角相交。
 	Snaps the end of a line segment, or a circle drawn from its center, so that it touches a nearby curve.	靠齊線段的端點或從中心繪製的圓，使其與附近的曲線相切。
 	Snow	雪
+	Social	社群
 	Social Square Post 1080×1080	社群正方形貼文 1080×1080
 effect	Soft	柔和
 	Soft Amber	柔和琥珀
@@ -7856,6 +8210,8 @@ effect	Soft	柔和
 	Speech Bubble	對話氣泡
 	Speed Line	速度線
 @msg	speed must be accelerated, step or pause	speed 必須為 accelerated、step 或 pause
+	Spelling and hyphenation	拼字與連字號
+	spelling dictionary hyphenation language download install remove	拼字 詞典 連字號 語言 下載 安裝 移除
 	Spelling Suggestions	拼字建議
 	Spike	尖峰
 	Spin	旋轉
@@ -7925,17 +8281,20 @@ effect	Soft	柔和
 @msg	status `{s}`: linked, embedded, missing or modified	status `{s}`：應為 linked、embedded、missing 或 modified
 	Status Bar Show	狀態列顯示
 	Status Effects	狀態效果
+	Status Pips	狀態指示點
 	Stealth Fade	隱身
 	Stencil Bridges	鏤空版連接橋
 @msg	Stencil Bridges: the selected art is too large or too detailed to bridge	鏤空版連接橋：所選圖稿過大或過於細緻，無法建立連接橋
 	Stencil Bridges…	鏤空版連接橋…
 	Step	階梯
+	Step and Repeat…	步進與重複…
 	Step Backward	後退一步
 	Step by Step	逐步
 	Step Forward	前進一步
 	Step Type	依增量調整文字
 	Step up or down	逐級增減
 @msg	step {step} of “{action}” runs the unknown command `{command}`	「{action}」的步驟 {step} 執行未知的指令 `{command}`
+	Step:	增量：
 @msg	steps must be 1..1000	steps 必須是 1..1000
 @msg	steps must be 1..{MAX_STEPS}	steps 必須是 1..{MAX_STEPS}
 	Steps:	步驟：
@@ -8013,6 +8372,7 @@ effect	Soft	柔和
 	Subset fonts below:	字體子集化門檻：
 	substituted: shown in {family} {style} ({detail})	已替代：以 {family} {style} 顯示 ({detail})
 	Suffix	後綴
+	Suggested settings	建議的設定
 	Sumi-e…	水墨畫…
 	Sun	太陽
 	Sunflower Sheet	向日葵紙片
@@ -8031,6 +8391,7 @@ file-filter	SVG Compressed	壓縮 SVG
 @msg	SVG options: {e}	SVG 選項：{e}
 @msg	SVG parse error: {0}	SVG 剖析錯誤：{0}
 	SVG Profile:	SVG 描述檔：
+	SVG Source	SVG 原始碼
 	Swallowtail	燕尾
 	Swap Fill and Stroke	對調填色和筆畫
 	Swap Fill and Stroke (Shift+X)	對調填色與筆畫 (Shift+X)
@@ -8051,11 +8412,15 @@ file-filter	Swatch libraries	色票資料庫
 	Swatch Name:	色票名稱：
 	Swatch Options	色票選項
 	Swatch Options…	色票選項…
+	Swatch Strip	色票列
 	Swatch Tiles	色票拼貼
 @msg	swatchConflict must be "merge" or "add", not {v}	swatchConflict 必須是 "merge" 或 "add"，而非 {v}
 	Swedish	瑞典文
 	Switch Orientation	切換方向
 	Switch Selection and Drawing Modes	切換選取與繪圖模式
+	Switch Selection Tools Keeps the Drawing Tool During a Cmd/Ctrl Hold	按住 Cmd/Ctrl 時切換選取工具保留繪圖工具
+	Switch Selection Tools Keeps the Drawing Tool During a Command Hold	按住 Command 時切換選取工具保留繪圖工具
+	Switch Selection Tools Keeps the Drawing Tool During a Ctrl Hold	按住 Ctrl 時切換選取工具保留繪圖工具
 	Switch Units	切換單位
 	Switch workspace	切換工作區
 	Switch x/y	切換 x/y
@@ -8095,10 +8460,12 @@ file-filter	Swatch libraries	色票資料庫
 liquify-kind	symbols	符號
 	Syntax newer than ES3	比 ES3 更新的語法
 @msg	SyntaxError: {e}	SyntaxError: {e}
+	System fonts are removed with your system's own font tools.	系統字型須以系統本身的字型工具移除。
 	System Layout	系統配置
 	System Title Bar	系統標題列
 	System Title Bar takes precedence over this option while it is on.	開啟系統標題列時，它優先於此選項。
 @msg	t, dx and dy must be finite	t、dx 和 dy 必須是有限值
+	Tab Group	分頁群組
 @msg	Tab has hidden the toolbars: press Tab to show them	Tab 已隱藏工具列：請按 Tab 以顯示工具列
 	Tab Stops	定位點
 @msg	table budget (the module defines {count} tables, the largest with {largest} elements; limit {MAX_TABLES} tables of {MAX_TABLE_ELEMENTS} elements)	表格預算（模組定義了 {count} 個表格，最大的有 {largest} 個元素；上限為 {MAX_TABLES} 個表格，每個 {MAX_TABLE_ELEMENTS} 個元素）
@@ -8117,6 +8484,8 @@ swatch	Tan	棕褐色
 	Tangent Circle…	相切圓…
 	Tangents	切線
 	Tap	短按
+	Tap a key to run its usual shortcut. Hold it past the delay to run the action assigned in Edit › Keyboard Shortcuts once. A Hold assignment takes priority over temporarily switching tools.	輕按按鍵可執行其一般快速鍵。按住超過延遲時間後，會執行一次「編輯 › 鍵盤快速鍵」中指派的操作。「按住」指派優先於暫時切換工具。
+	Tap a tool shortcut to choose the tool. Hold it to use the tool until release, then return to the previous tool. Timed Hold assignments in Edit › Keyboard Shortcuts take priority.	輕按工具快速鍵可選取工具。按住它可在釋放前一直使用該工具，釋放後返回上一個工具。「編輯 › 鍵盤快速鍵」中的定時「按住」指派具有更高優先順序。
 	Tapered Hatching	漸細排線
 	Tapered Ink	漸細墨線
 @msg	Targa depth {_1}: 16, 24 or 32 bits per pixel	Targa 色彩深度 {_1}：須為每像素 16、24 或 32 位元
@@ -8154,6 +8523,7 @@ file-filter	Templates	範本
 	Text Fill & Stroke Color	文字填色與筆畫顏色
 	Text Fill Color	文字填色
 	Text Flow	文字流向
+	Text Highlights	文字醒目提示
 	Text Import Options	文字匯入選項
 @msg	text must be {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}	text 必須是 {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}
 @msg	text must be {{characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}}	text 必須是 {{characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}}
@@ -8213,6 +8583,7 @@ file-filter	Templates	範本
 @msg	the active fill or stroke is hidden: give `color`	作用中的填色或筆畫已隱藏：請提供 `color`
 @msg	the active paint is not a gradient	作用中的上色不是漸層
 @msg	the Affinity document has no page with a size	Affinity 文件中沒有具有大小的頁面
+	The agent settings were changed while automation used this window, so they were put back: only the person at the keyboard can change them. Close Preferences and open it again to change them.	自動化使用此視窗期間，代理設定發生了變更，因此已還原：只有坐在鍵盤前的人才能變更這些設定。請關閉偏好設定並重新開啟後再變更。
 	The angle of the axes that arrow keys move along and that Shift holds drawing and moving to.	方向鍵沿其移動、Shift 將繪製和移動限制在其上的座標軸角度。
 @msg	the argument list is not an object	引數清單不是物件
 @msg	the array's length is read-only	陣列的長度是唯讀的
@@ -8270,6 +8641,7 @@ file-filter	Templates	範本
 @msg	the copy `{user_id}` can't be read as a library	複本 `{user_id}` 無法讀取為資料庫
 @msg	the copy would leave the canvas	複本會超出畫布
 	The corner radius the Rounded Rectangle tool draws with; changing the radius while drawing changes this value too.	圓角矩形工具繪製時使用的圓角半徑；在繪製時變更半徑也會變更此值。
+	The Craft apps only setting couldn't be applied: {error}	無法套用「僅限 Craft 應用程式使用」設定：{error}
 	The Curvature tool previews the curve to the pointer before you place the next point.	放置下一個點之前，曲線工具會預覽到指標的曲線。
 @msg	the curve tolerance must be from 0.01 to 10 points	曲線容許度必須介於 0.01 到 10 點之間
 @msg	the custom dictionary couldn't be saved to {_1}: {e}	自訂字典無法儲存到 {_1}：{e}
@@ -8315,6 +8687,7 @@ file-filter	Templates	範本
 @msg	the document sets a bleed that this PDF/X file leaves out: turn on Use document bleed settings	文件設定了出血，但此 PDF/X 檔案未包含：請開啟「使用文件的出血設定」
 	The document was closed while its file dialog was open	檔案對話方塊開啟期間，文件已關閉
 @msg	the document's swatches hold {_1} colors; the document reduction takes at most 255	文件的色票包含 {_1} 種顏色；文件縮減最多接受 255 種
+	The download setting couldn't be saved: {error}	無法儲存下載設定：{error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	圖面中沒有配置 `{_1}` (它有 {_2})
 @msg	the drawing is no longer loaded	圖面已不再載入
 @msg	the drawing is too large to open	圖面過大，無法開啟
@@ -8359,7 +8732,9 @@ file-filter	Templates	範本
 @msg	the files come to more than 1 GB: add fewer at a time	檔案總計超過 1 GB：請每次少加入一些
 @msg	the first character of a line has no character before it to kern: it moves only up and down (dy)	一行的第一個字元前面沒有可調整字距的字元：它只能上下移動 (dy)
 	The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	第一個暫存磁碟選擇：Startup、None 或資料夾路徑；VectorCraft 會儲存它，但尚未使用暫存磁碟。
+	The first transparency grid color. Set both colors the same for a solid background.	第一個透明度格點顏色。將兩種顏色設為相同可得到純色背景。
 @msg	The fold lines are too complex to check.	摺線過於複雜，無法檢查。
+	The font indexes can't be read: {error}	無法讀取字型索引：{error}
 @msg	the font {_1} is not available	無法使用字體 {_1}
 @msg	the format has no file extension	此格式沒有副檔名
 @msg	the function's prototype is not an object	函式的原型不是物件
@@ -8404,6 +8779,7 @@ file-filter	Templates	範本
 @msg	the image's transparency doesn't fit it	影像的透明度資料與影像不相符
 @msg	the images hold more than {MAX_PIXEL_BYTES} bytes of pixels	影像的像素超過 {MAX_PIXEL_BYTES} 位元組
 @msg	the importer returned no objects	匯入增效模組未傳回任何物件
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	此位址的索引與最初下載的索引不同。從這裡安裝之前，請先檢查此來源。
 @msg	the Japanese layout rules of legacy type were left out	已略過舊格式文字的日文排版規則
 @msg	the job would print more than {_1} pages	此工作會列印超過 {_1} 頁
 @msg	the job would print more than {MAX_PAGES} pages	此工作會列印超過 {MAX_PAGES} 頁
@@ -8448,6 +8824,7 @@ file-filter	Templates	範本
 @msg	the lines and labels in graph group {_1} have different appearance rows: pass `aligned: true` or their ids	圖表群組 {_1} 中的線條和標籤具有不同的外觀列：請傳入 `aligned: true` 或它們的 id
 @msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas	此連結位於符號、圖表設計、圖樣或不透明度遮色片中，在畫布上沒有位置
 @msg	the linked image shows its preview: embed or relink it first	連結影像顯示的是預覽：請先嵌入或重新連結
+	The list of Language packs hasn't been fetched yet: Refresh List gets it.	尚未取得語言套件清單：按一下「重新整理清單」即可取得。
 @msg	the main script engine is new for each run and is never kept, so it cannot be dropped	主指令碼引擎在每次執行時都是新的，從不保留，因此無法捨棄
 @msg	the manifest in the `{MANIFEST_SECTION}` custom section must give `abi` as {ABI_VERSION}, the ABI version this host implements	`{MANIFEST_SECTION}` 自訂區段中的資訊清單必須將 `abi` 設為 {ABI_VERSION}，即此主機實作的 ABI 版本
 @msg	the margin leaves no room on the sheet	邊界使紙張上沒有剩餘空間
@@ -8546,6 +8923,7 @@ file-filter	Templates	範本
 	The Pen tool previews the next segment from the last anchor to the pointer before you click.	按一下之前，筆型工具會預覽從最後一個錨點到指標的下一個區段。
 @msg	the perspective grid is hidden	透視格點已隱藏
 @msg	the picture has no objects	圖片中沒有物件
+	The pictures the tools are shown with: Classic, the tool icons of version 0.24, or Current.	工具圖示所使用的影像：經典（0.24 版的工具圖示）或目前。
 @msg	The pieces of a hinge are not on one straight line.	鉸鏈的各段不在一條直線上。
 @msg	the Pixar file is cut short	Pixar 檔案不完整
 @msg	the Pixar file's header is damaged	Pixar 檔案標頭已損毀
@@ -8630,6 +9008,7 @@ file-filter	Templates	範本
 @msg	the search couldn't start: try again in a moment	無法開始搜尋：請稍後再試
 	The search stopped at its limit: search a smaller folder.	搜尋已達上限而停止：請搜尋較小的資料夾。
 	The second scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	第二個暫存磁碟選擇：Startup、None 或資料夾路徑；VectorCraft 會儲存它，但尚未使用暫存磁碟。
+	The second transparency grid color. Set both colors the same for a solid background.	第二個透明度格點顏色。將兩種顏色設為相同可得到純色背景。
 @msg	the segment can't be bent that far	線段無法彎曲到這個程度
 @msg	The selected art has no islands to bridge	所選圖稿沒有需要連接的孤島
 @msg	the selected art has no width	所選圖稿沒有寬度
@@ -8669,6 +9048,7 @@ file-filter	Templates	範本
 @msg	the shapes cross themselves and each other too often to combine	形狀自身及彼此之間交叉過多，無法合併
 @msg	the Simplify slider is not open	「簡化」滑桿未開啟
 	The size of anchor points and direction handle ends on the canvas; larger anchors can also be picked from farther away.	畫布上錨點和方向控制把手端點的大小；錨點越大，也能從越遠處抓取。
+	The size of each transparency grid square on screen.	螢幕上每個透明度格點方格的大小。
 @msg	the slice would leave the canvas	切片會超出畫布
 @msg	the slices are stored in version {v}, which isn't read	切片以不讀取的版本 {v} 儲存
 @msg	the slices are too large for PSD (at most 4 GB)	切片對 PSD 而言太大 (最多 4 GB)
@@ -8681,6 +9061,8 @@ file-filter	Templates	範本
 @msg	the slices' descriptor lists something other than a slice	切片的描述元列出了切片以外的內容
 @msg	the slices' descriptor nests too deep	切片的描述元巢狀過深
 @msg	the Smooth slider is not open	「平滑」滑桿未開啟
+	The source couldn't be added: {error}	無法新增來源：{error}
+	The source couldn't be removed: {error}	無法移除來源：{error}
 @msg	the spacing makes more than {MAX_GROMMETS} grommets	此間距會產生超過 {MAX_GROMMETS} 個扣眼
 @msg	the spine has no segments	脊線沒有線段
 @msg	the spot colour couldn't be added	無法加入特別色
@@ -8788,6 +9170,8 @@ file-filter	Templates	範本
 @msg	the {_1} header is damaged	{_1} 檔頭已損毀
 @msg	the {_1} plate can't be read: {e}	無法讀取 {_1} 色版：{e}
 @msg	the {_1} plate lies outside the file	{_1} 色版位於檔案之外
+	The {language} Language pack is installed.	已安裝 {language} 語言套件。
+	The {language} Language pack is removed.	{language} 語言套件已移除。
 @msg	The {name} profile could not be read, so the new document has the default settings: {reason}	無法讀取 {name} 描述檔，因此新文件使用預設設定：{reason}
 @msg	the {tool} tool has no options	{tool} 工具沒有選項
 @msg	there are no colour swatches to draw	沒有可繪製的顏色色票
@@ -8802,11 +9186,15 @@ file-filter	Templates	範本
 @msg	there is no banner to mark	沒有可標記的橫幅
 @msg	there is no clock here	此處沒有時鐘
 @msg	there is no clock here: give `time` (Unix seconds)	此處沒有時鐘：請提供 `time`（Unix 秒）
+	There is no Language pack for {language} yet.	尚無適用於 {language} 的語言套件。
 @msg	there is no library: create one first	沒有資料庫：請先建立一個
 @msg	there is no script engine named {name}	沒有名為 {name} 的指令碼引擎
 	These fonts aren't available. Their text shows in another font.	這些字體無法使用。其文字以其他字體顯示。
 	These options take effect when View › Snap to Pixel is on.	這些選項會在「檢視 › 靠齊像素」開啟時生效。
 @msg	these paths are too degenerate for Shaper	這些路徑過於退化，Shaper 無法處理
+	These settings aren't available yet.	這些設定尚無法使用。
+	These settings can't be applied yet.	這些設定尚無法套用。
+	These settings can't be applied: {error}	無法套用這些設定：{error}
 @msg	these shapes are too small to measure	這些形狀太小，無法測量
 @msg	these shapes take too long to search	這些形狀的搜尋耗時過長
 	Thicken	加粗
@@ -8826,6 +9214,7 @@ file-filter	Templates	範本
 	This document already has a swatch named “{name}” with another color.	此文件已有名為「{name}」但顏色不同的色票。
 	This document uses no available fonts	此文件未使用任何可用字體
 @msg	This effect	此效果
+	This family comes from a source you added. Craft doesn't review it.	此字型家族來自您新增的來源。Craft 不會審核它。
 	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.	此檔案不是先前以此 ID 安裝的增效模組。它會取得為該 ID 保存的設定和快取。
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	此檔案儲存時未啟用 PDF 相容性，且無法讀取其編輯資料 ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	無法讀取此檔案的 PostScript ({why})：{what}
@@ -8954,6 +9343,7 @@ file-filter	Templates	範本
 @msg	too many swatch exchange blocks	色票交換區塊過多
 @msg	Too many type objects to change at once	一次要變更的文字物件過多
 @msg	tool (a tool id) is required	需要 tool (工具 id)
+	Tool Icons	工具圖示
 	Tool Option	工具選項
 	Tool Options	工具選項
 	Tool Options…	工具選項…
@@ -9004,6 +9394,7 @@ file-filter	Tracing presets	描圖預設集
 	Track cube	旋轉立方體
 	Trackpad Gesture to Rotate View	使用觸控式軌跡板手勢旋轉檢視
 	Trademark Symbol	商標符號
+	Trailing Zeros	尾隨零
 	Transform Again	再次變形
 	Transform Both	兩者皆變形
 	Transform Each	個別變形
@@ -9022,6 +9413,7 @@ file-filter	Tracing presets	描圖預設集
 	Transparency Flattener Presets	透明度平面化預設集
 	Transparency Flattener Presets…	透明度平面化預設集…
 	Transparency Grid	透明度格點
+	Transparency Grid Preview	透明度格點預覽
 	Transparency Info	透明度資訊
 	Transparency is flattened with the preset. Type is written as outlines; gradients as bands of colour.	透明度會依預設集平面化。文字以外框寫出；漸層以色帶寫出。
 	Transparency is flattened with the preset. Type is written as outlines; gradients stay smooth.	透明度會依預設集平面化。文字以外框寫出；漸層維持平滑。
@@ -9049,6 +9441,7 @@ file-filter	Tracing presets	描圖預設集
 	Trim at Crossings	在交叉處修剪
 	Trim at Crossings Tool	在交叉處修剪工具
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	展開外觀時裁剪被遮擋的幾何區域。即時預覽保留完整表面。透明繪製或超出可見性處理限制的表面保留所有面。
+	Trim Inner Stroke Lobes on Tight Curves	修剪急彎處筆畫的內側凸起
 @msg	trim keeps the image's pixels as they are: leave out ppi	trim 會保持影像像素不變：請勿指定 ppi
 	Trim mark weight:	剪裁標記寬度：
 	Trim marks	剪裁標記
@@ -9058,8 +9451,11 @@ file-filter	Tracing presets	描圖預設集
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	全彩需要 2004 或更新的版本：會寫入 256 色中最接近的顏色。
 @msg	true or false	true 或 false
 @msg	truncated	已截斷
+	Try Again	重試
+	Try another name.	請試試其他名稱。
 	Tsume	比例間距
 	Turkish	土耳其文
+	Turn Off Data Recovery for Complex Documents	對複雜文件關閉資料復原
 	Turn off Data Recovery for complex documents	對複雜文件關閉資料復原
 @msg	turn on at least one side	請至少開啟一側
 @msg	turn on Use Monitor Profile for Canvas first	請先開啟「畫布使用顯示器描述檔」
@@ -9097,6 +9493,7 @@ liquify-kind	type	文字
 @msg	type must be static or dynamic, not {v}	type 必須是 static 或 dynamic,而不是 {v}
 @msg	type needs at least one run	文字至少需要一個文字段
 	Type Object Selection by Path Only	僅以路徑選取文字物件
+	Type Objects	文字物件
 @msg	type objects can't be isolated	無法隔離文字物件
 	Type on a Path	路徑文字
 @msg	type on a path in a thread cannot be centered on its top or bottom: {frames}	串連文字中的路徑文字無法在頂端或底端置中：{frames}
@@ -9119,17 +9516,21 @@ liquify-kind	type	文字
 	Typing a list marker such as 1. or * and then a space at the start of a paragraph makes the paragraph a list.	在段落開頭輸入 1. 或 * 等清單標記再輸入空格，該段落會變成清單。
 	Typography	字體排印
 diagnostics	ui	介面
+	UI Badges	UI 徽章
 	UI Brightness	介面亮度
 	UI Frames	UI 框架
 	UI Scaling	介面縮放
 	Ult	必殺
 	Umber	棕土
+	Unavailable	無法使用
 	Unbind Variable	解除變數綁定
 	Underpainting	底紋效果
 	Underpainting…	底紋效果…
 	Undo Changes	復原變更
 	Undo {name}	復原{name}
 	Undo {}	復原 {}
+	Undock Panel	取消停駐面板
+	Undock Panel Group	取消停駐面板群組
 	Undos	復原
 	Unembed	取消嵌入
 @msg	Unembedded to {_1}	已取消內嵌至 {_1}
@@ -9138,6 +9539,8 @@ diagnostics	ui	介面
 @msg	unexpected host trap	主機發生非預期的 trap
 @msg	unexpected resources	非預期的資源
 	Ungroup Color Group	解散顏色群組
+	Ungroup Keeps Clipping Masks	取消群組時保留剪裁遮色片
+	Ungroup leaves clipping masks whole. Object › Clipping Mask › Release still removes the mask.	取消群組時，剪裁遮色片會保持完整。「物件 › 剪裁遮色片 › 釋放」仍會移除遮色片。
 	Unicode	Unicode
 	Unicode (UTF-16)	Unicode (UTF-16)
 	Unicode (UTF-8)	Unicode (UTF-8)
@@ -9311,7 +9714,10 @@ variable-kind	Unknown	未知
 	Update Links	更新連結
 	Update Modified Links	更新已修改的連結
 	Update Selection	更新選取範圍
+	Update sources	更新來源
 	Update While Dragging	拖曳時更新
+	Updating system fonts	正在更新系統字型
+	Upstream: {url}	上游專案：{url}
 	Urdu	烏都文
 @msg	URIError: {e}	URIError: {e}
 	URL:	URL：
@@ -9322,6 +9728,7 @@ variable-kind	Unknown	未知
 	Use document bleed settings	使用文件的出血設定
 	Use Document Raster Effects Resolution	使用文件點陣效果設定的解析度
 	Use Even-Odd Fill Rule	使用奇偶填色規則
+	Use Fonts Embedded in Imported PDFs	使用匯入 PDF 內嵌的字體
 	Use Japanese Crop Marks	使用日式裁切標記
 	Use Library Item	使用資料庫項目
 	Use Low Resolution Proxy for Linked EPS	連結的 EPS 使用低解析度代理
@@ -9332,14 +9739,17 @@ variable-kind	Unknown	未知
 	Use Precise Cursors	使用精確游標
 	Use Pressure Pen	使用壓感筆
 	Use Preview Bounds	使用預覽邊界
+	Use Profile Defaults	使用描述檔預設值
 	Use Ratio	使用比例
 	Use Registration Point for Symbol	符號使用參考點
 	Use Square for Previews	預覽使用方形
+	Use Standard Sizing When Opening SVG Files	開啟 SVG 檔案時使用標準尺寸
 	Use System Defaults for Edit Original	「編輯原稿」使用系統預設值
 	Use Text for Previews	預覽使用文字
 	Use the document's swatch: pasted colors take its color.	使用文件的色票：貼上的顏色會採用其顏色。
 	Use the embedded profile	使用內嵌描述檔
 	Use the Selected Text's Font	使用選取文字的字體
+	Use these colors and size in every document that shows the transparency grid.	在顯示透明度格點的每個文件中使用這些顏色和大小。
 	Use Typographer's Quotes	使用印刷體引號
 	Use:	使用：
 @msg	useArtboards must be true or false, not {v}	useArtboards 必須是 true 或 false，而非 {v}
@@ -9389,7 +9799,11 @@ variable-kind	Unknown	未知
 	User Symbol Library 7	使用者符號資料庫 7
 	User Symbol Library 8	使用者符號資料庫 8
 	User Symbol Library 9	使用者符號資料庫 9
+	Uses 96 SVG pixels per inch. Pixel-sized and unitless artwork opens at 75% of its legacy size when neither root dimension is physical.	每英吋使用 96 個 SVG 像素。當兩個根尺寸都不是物理單位時，以像素為單位及無單位的圖稿會按舊版大小的 75% 開啟。
+	Uses a PDF's embedded glyphs for imported text when its font is missing; off, it uses the fallback font.	字體遺失時，為匯入的文字使用 PDF 內嵌的字符；關閉後，使用後備字體。
+	Uses enclosed shapes and glyph outlines to find visual centers for Align and Distribute.	使用封閉形狀和字符外框為「對齊」和「均分」尋找視覺中心。
 	Uses every data set of the open document.	使用開啟文件的每個資料集。
+	Uses higher contrast for interface text, keyboard focus indicators, and outlines of selected controls.	為介面文字、鍵盤焦點指示符和所選控制項的輪廓使用更高對比度。
 	V Spacing:	垂直間距：
 	V:	V：
 	Value Axis	數值軸
@@ -9454,6 +9868,7 @@ file-filter	VectorCraft Template	VectorCraft 範本
 	VectorCraft {release} and later (version {n})	VectorCraft {release} 及更新版本 (版本 {n})
 @msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	此處未設定 VectorCraft 的字體資料夾：桌面應用程式和 vectorcraft-cli 會設定它
 	Vectors	向量
+	Vehicle Icons	載具圖示
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	版本 {0} 的檔案無法壓縮：只有版本 {COMPRESSED_SINCE} 及更新版本才能開啟壓縮檔
 	Version {version} — open-source vector illustration in pure Rust.	版本 {version} — 以純 Rust 打造的開放原始碼向量插畫軟體。
 	Version:	版本：
@@ -9512,6 +9927,7 @@ variable-kind	Visibility	可見性
 swatch	Walnut	胡桃色
 	Warichu	割註
 	Warichu Settings	割註設定
+	Warichu Settings opens with Preview on, so the text shows each change as you make it. When the dialog closes, its Preview box is saved to this setting.	「割註設定」開啟時會開啟「預覽」，以便在變更時顯示文字效果。關閉對話方塊時，其「預覽」核取方塊會儲存到此設定。
 	Warichu Settings…	割註設定…
 	Warm Gray	暖灰
 	Warm Grays	暖灰系
@@ -9550,15 +9966,26 @@ liquify-tool	Warp	彎曲
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	開啟文件時，顯示已儲存預視的連結 EPS 影像會保留該預視，而不重新讀取 EPS 檔案；已變更的檔案仍依「更新連結」處理。
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	連結的檔案變更時，「自動」會重新讀取，「修改時詢問」會先詢問您，「手動」則保持不變並在狀態列顯示提示。
 	When on, a number typed without a unit into a field in picas is read in points.	開啟後，在以派卡為單位的欄位中輸入的不含單位數字以點讀取。
+	When Pasting Text	貼上文字時
 	When pasting text	貼上文字時
+	When Snap to Grid is on, always use the nearest grid line. Turn this off to snap only within two pixels on screen.	開啟「靠齊格點」時，一律使用最近的格線。關閉此項後，僅在螢幕上兩個像素範圍內靠齊。
 	When you change the font or font style of text, characters the new font has no glyph for keep the font they had.	變更文字的字體或字體樣式時，新字體中沒有字符的字元會保留原來的字體。
+	When you drag a curved segment, both of its handles keep their directions and only change length; a handle pushed through its anchor makes that anchor a corner. Shift-drag overrides this and bends perpendicular to the chord, which can change both handle directions.	拖曳曲線段時，其兩個控制把手都保持方向不變，只變更長度；將控制把手推過錨點會使該錨點變為尖角。按住 Shift 拖曳會覆寫此行為，並沿垂直於弦線的方向彎曲，這可能會變更兩個控制把手的方向。
 	When you move anchor points, each curve with one moved end keeps its shape relative to its ends.	移動錨點時，只有一端移動的每條曲線都會保持其相對於兩端的形狀。
+	When {app} is closed	當 {app} 關閉時
+	Where a stroke is wider than a curve is tight, the inside of the stroke stops at the center of the curve, on the canvas, in Outline Stroke and in PDF, EPS and SVG exports.	當筆畫寬度超過曲線的緊繃程度時，筆畫內側會在曲線的中心處停止；此行為適用於畫布、「外框筆畫」以及 PDF、EPS 和 SVG 匯出。
 	Whether the Selection tool's box selects objects it touches or only those fully inside; Drag Direction selects those inside on a drag to the right. E reverses it mid-drag.	選取工具的框選取它接觸到的物件，還是只選取完全在框內的物件；拖曳方向在向右拖曳時選取框內的物件。拖曳時按 E 可反轉規則。
+	Which way the interface is laid out: Language follows the interface language, right to left for Arabic, Hebrew and Persian; Left to Right and Right to Left keep one direction for every language.	介面的排版方向：「跟隨語言」會隨介面語言調整，阿拉伯語、希伯來語和波斯語由右至左排列；「由左至右」和「由右至左」會為所有語言固定一種方向。
+	While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/VectorCraft.	開啟「允許 AI 代理使用此視窗」和「允許代理控制」後，此電腦上的 AI 應用程式可以透過 vectorcraft-cli mcp 使用此視窗。代理只能在其代理資料夾中開啟和儲存檔案，預設位置為 Documents/ArtCraft/Agents/VectorCraft。
+	While you drag a bracket of type on a circle or an ellipse, shows a tick every 5 degrees around it and snaps the bracket to a nearby tick.	在圓或橢圓上拖曳路徑文字的控點時，會在其周圍每隔 5 度顯示一個刻度，並將控點靠齊附近的刻度。
 	While you draw, points snap to lines at the chosen Angles through the point the segment or shape starts from.	繪製時，點會靠齊到通過線段或形狀起點、依所選角度延伸的線上。
+	While you hold Cmd/Ctrl with a drawing tool, Switch Selection Tools changes the temporary selection tool. Release Cmd/Ctrl to reset the choice.	使用繪圖工具時按住 Cmd/Ctrl，「切換選取工具」會變更暫時選取工具。釋放 Cmd/Ctrl 即可重設該選取。
+	While you rotate art or guides by dragging, shows a tick every 5° around the pivot and snaps the turn to a tick the pointer comes near.	拖曳旋轉圖稿或參考線時，會在旋轉中心周圍每隔 5° 顯示一個刻度，並在指標接近刻度時將旋轉靠齊該刻度。
 swatch	White	白色
 	White Fade	白色漸隱
 	White to Black	白到黑
 swatch	White, Black	白色、黑色
+	Whole Text	整個文字
 	Whole Word	全字拼寫須相符
 	Wide Blurry	寬模糊
 	Wide Sharp	寬銳
@@ -9597,12 +10024,15 @@ swatch	White, Black	白色、黑色
 breakText	Words	單字
 	Words Longer Than:	單字長度超過：
 @msg	words of {_1} overlap at byte {a}	{_1} 的字詞在位元組 {a} 處重疊
+	Work without a window	無視窗執行
 	Working CMYK (don't tag)	工作 CMYK (不加標記)
 	Working CMYK: {name}	工作 CMYK：{name}
 	Working RGB (don't tag)	工作 RGB (不加標記)
 	Working RGB: {name}	工作 RGB：{name}
 @msg	workspace name can't be empty	工作區名稱不能是空的
+	Workspace Options…	工作區選項…
 	Workspace {i}	工作區 {i}
+	World Props	世界場景道具
 	Wrinkle	皺摺
 liquify-tool	Wrinkle	皺摺
 	Wrinkle Tool	皺摺工具
@@ -9642,8 +10072,11 @@ swatch	Yellow Green	黃綠色
 	You finished the last tutorial in this skill.	你已完成此技能的最後一個教學課程。
 @msg	You must choose a side pattern.	必須選擇側邊圖樣。
 	Your browser downloads the files (several as one .zip).	瀏覽器會下載這些檔案 (多個檔案會合為一個 .zip)。
+	Your system's fonts folder couldn't be updated: {error}	無法更新系統的字型資料夾：{error}
+	Your text	您的文字
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	您未儲存的變更保留在此瀏覽器中：重新載入頁面即可取回。
 	Zero-Opacity Objects	不透明度為零的物件
+	Zeros	補零
 	Zig Zag Edge	鋸齒邊
 	Zig Zag…	鋸齒化…
 	Zigzag	鋸齒
@@ -9847,6 +10280,8 @@ variable-list-two	{0}, {1}	{0}和{1}
 @msg	{label}: select paths, compound paths, groups or text	{label}：請選取路徑、複合路徑、群組或文字
 @msg	{label}: the clipping masks hide the selected art	{label}：剪裁遮色片隱藏了選取的圖稿
 @msg	{label}…	{label}…
+	{language} spelling and hyphenation need a Language pack.	{language} 的拼字和連字號需要語言套件。
+	{list} and {n} more	{list} 和另外 {n} 種
 @msg	{mode_key} is one of {ERASER_MODES}, not `{id}`	{mode_key} 為 {ERASER_MODES} 其中之一，而不是 `{id}`
 @msg	{mode_key} is one of {ERASER_MODES}, not {other}	{mode_key} 為 {ERASER_MODES} 其中之一，而不是 {other}
 	{ms} ms	{ms} 毫秒
@@ -9897,6 +10332,7 @@ variable-list-two	{0}, {1}	{0}和{1}
 @plural	{n} color|{n} colors	{n} 色
 @plural	{n} column|{n} columns	{n} 欄
 @plural	{n} earlier line dropped|{n} earlier lines dropped	已捨棄 {n} 行較早內容
+@plural	{n} family|{n} families	{n} 個字型家族
 @plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?	{folder} 中有 {n} 個檔案{note}。要顯示封裝資料夾嗎？
 @plural	{n} file in {folder}. Show the package folder?|{n} files in {folder}. Show the package folder?	{folder} 中有 {n} 個檔案。要顯示封裝資料夾嗎？
 @plural	{n} file|{n} files	{n} 個檔案
@@ -9905,6 +10341,7 @@ variable-list-two	{0}, {1}	{0}和{1}
 @plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read	有 {n} 個資料夾或檔案無法讀取
 @plural	{n} folder skipped, such as another app's or the system's folder or a hidden one|{n} folders skipped, such as other apps' and the system's folders and hidden ones	已略過 {n} 個資料夾，例如其他應用程式和系統的資料夾，以及隱藏的資料夾
 @plural	{n} folder|{n} folders	{n} 個資料夾
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	無法載入 {n} 個字型來源
 @plural	{n} glyph|{n} glyphs	{n} 個字符
 @msg	{n} hidden objects	{n} 個隱藏的物件
 @plural	{n} host call|{n} host calls	主機呼叫 {n} 次
@@ -9918,7 +10355,10 @@ variable-list-two	{0}, {1}	{0}和{1}
 @plural	{n} linked image changed on disk. Show the new version?|{n} linked images changed on disk. Show the new versions?	有 {n} 個連結影像已在磁碟上變更。要顯示新版本嗎？
 @plural	{n} linked image changed since this document was saved. Show the new version?|{n} linked images changed since this document was saved. Show the new versions?	自儲存此文件後，有 {n} 個連結影像已變更。要顯示新版本嗎？
 @msg	{n} locked objects	{n} 個鎖定的物件
+	{n} match	{n} 個相符項目
+	{n} matches	{n} 個相符項目
 @plural	{n} more export waiting|{n} more exports waiting	另有 {n} 個匯出等待中
+@plural	{n} more file waiting|{n} more files waiting	另有 {n} 個檔案等待中
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	另有 {n} 條規則：匯出時會全部寫出。
 @plural	{n} more save waiting|{n} more saves waiting	另有 {n} 個儲存等待中
 @plural	{n} object highlighted|{n} objects highlighted	已標示 {n} 個物件
@@ -9933,6 +10373,8 @@ variable-list-two	{0}, {1}	{0}和{1}
 @msg	{n} slices would lie outside the canvas and were left out	{n} 個切片會位於畫布之外，已略過
 @plural	{n} star|{n} stars	{n} 個星芒
 @plural	{n} stroke|{n} strokes	{n} 個筆畫
+@plural	{n} style installed|{n} styles installed	已安裝 {n} 個樣式
+@plural	{n} style|{n} styles	{n} 個樣式
 @msg	{n} type layers came in as pixels: the text isn't editable	{n} 個文字圖層以像素形式匯入：文字無法編輯
 @plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	已略過 {n} 個未命名物件：請為它們命名，或在面板選單中開啟「未命名物件」。
 @plural	{n} use|{n} uses	使用 {n} 次
@@ -9957,16 +10399,19 @@ variable-list-two	{0}, {1}	{0}和{1}
 @msg	{reason} ({id}, {script})	{reason}（{id}，{script}）
 @msg	{saving} failed: {e}	{saving} 失敗：{e}
 	{secs} sec	{secs} 秒
+	{setting}: {page} page	{setting}：{page} 頁面
 	{shortcut} with the tool sizes the brush	以工具搭配 {shortcut} 調整筆刷大小
 @msg	{shown} can't be a hold shortcut: use a letter, a digit or a punctuation key	{shown} 不能作為按住快速鍵：請使用字母、數字或標點符號按鍵
 @msg	{shown} is not an XPath 1.0 function	{shown} 不是 XPath 1.0 函式
 @plural	{shown} of {n} result. Keep typing to narrow them.|{shown} of {n} results. Keep typing to narrow them.	共 {n} 個結果，顯示 {shown} 個。繼續輸入以縮小範圍。
 	{size} — {file}	{size} — {file}
 	{size}, within {target}	{size}，不超過 {target}
+	{source}: {error}	{source}：{error}
 @msg	{status} ({e})	{status} ({e})
 @msg	{std} files are CMYK, and the file would have colours in {_1}	{std} 檔案為 CMYK，而檔案中會有 {_1} 的顏色
 @msg	{std} files embed their fonts, and the file would have one that isn't	{std} 檔案會內嵌字體，而檔案中會有一個未內嵌的字體
 @msg	{target} is the file this document was read from, and reading it left things out ({what}): writing over it would lose them for good. Write another file instead, or pass acknowledgeLoss: true to replace it anyway	{target} 是讀取此文件的來源檔案，而讀取時略過了部分內容 ({what})：覆寫它會永久失去這些內容。請改為寫入另一個檔案，或傳入 acknowledgeLoss: true 以強制取代
+	{text} - see all results	{text} - 查看所有結果
 	{time}, {calls}	{time}，{calls}
 	{title} (selection)	{title} (選取範圍)
 	{toolbar}, in the {tool} group	{toolbar}，位於 {tool} 群組中
@@ -9990,8 +10435,11 @@ variable-list-two	{0}, {1}	{0}和{1}
 @msg	{what} would print more than {MAX_COPIES_PER_SHEET} copies on a sheet: scale it up	{what} 會在一張紙上列印超過 {MAX_COPIES_PER_SHEET} 份：請放大
 @msg	{what} would print on more than {MAX_TILES} tiles: scale it down	{what} 會列印在超過 {MAX_TILES} 個拼貼上：請縮小
 @msg	{what} {i} out of range	{what} {i} 超出範圍
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
 @msg	{what}: the count must be a finite number, 0 or more	{what}：數量必須是 0 或更大的有限數
 @msg	{what}: the object is not a File or a Folder	{what}：此物件既不是 File 也不是 Folder
+	{what}…	{what}…
 @msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)	{why} ({_1} 角色的色票；可用 addon.packaging.setRoleSwatch 選擇其他色票)
 @msg	{width} × {height} pixels is too large for JPEG (at most 65535 pixels a side): lower the resolution	{width} × {height} 像素對 JPEG 來說過大 (每邊最多 65535 像素)：請降低解析度
 @msg	{width} × {height} pixels is too large for Targa (at most 65535 pixels a side): lower the resolution	{width} × {height} 像素對 Targa 來說過大 (每邊最多 65535 像素)：請降低解析度
