@@ -221,6 +221,7 @@ swatch	[Registration]	[Registrasi]
 @msg	a preset named `{_1}` exists	preset bernama `{_1}` sudah ada
 	A saved copy of the selected preset	Salinan tersimpan dari preset terpilih
 @msg	a slice size must be a positive number of points	ukuran irisan harus berupa bilangan positif dalam titik
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Sumber yang Anda tambahkan tidak ditinjau: tambahkan hanya indeks yang Anda percayai. Setiap font tetap diperiksa terhadap indeksnya sebelum digunakan.
 @msg	a stream runs past the end	aliran melewati akhir
 @msg	a stream's length is wrong	panjang aliran salah
 @msg	a stream's length isn't a number	panjang aliran bukan angka
@@ -241,6 +242,7 @@ swatch	[Registration]	[Registrasi]
 	Activate Document	Aktifkan dokumen
 	Active Perspective Plane	Bidang perspektif aktif
 @msg	add a format to export	tambahkan format untuk diekspor
+	Add a source	Tambahkan sumber
 	Add Anchor (Pen)	Tambah jangkar (pena)
 	Add Anchor Point	Tambahkan titik jangkar
 	Add Anchor Point Tool	Alat tambah titik jangkar
@@ -273,6 +275,7 @@ swatch	[Registration]	[Registrasi]
 	Add to Selection	Tambahkan ke seleksi
 	Add to the Current Shortcuts	Tambahkan ke pintasan saat ini
 	Add Used Colors	Tambahkan warna yang digunakan
+	Added. It downloads once downloads are allowed.	Ditambahkan. Sumber ini akan diunduh setelah unduhan diizinkan.
 	Additional Fonts Folder	Folder font tambahan
 	Additional Plug-ins Folder	Folder plug-in tambahan
 	Adjust Adjoining Width Points	Sesuaikan titik lebar bersebelahan
@@ -298,6 +301,7 @@ swatch	[Registration]	[Registrasi]
 	Alignment Guides	Panduan perataan
 	All Affected Objects	Semua objek yang terpengaruh
 	All Artwork Above	Semua karya seni di atas
+	All categories	Semua kategori
 	All colours are within the CMYK gamut	Semua warna berada dalam gamut CMYK
 	All in One Folder	Semua dalam satu folder
 	All on Active Artboard	Semua di artboard aktif
@@ -306,11 +310,15 @@ file-filter	All placeable files	Semua berkas yang dapat ditempatkan
 	All printer's marks	Semua marka cetak
 	All Rasterized Regions	Semua area yang dirasterisasi
 file-filter	All readable files	Semua berkas yang dapat dibaca
-	All Scripts	Semua skrip
+	All Scripts	Semua aksara
 	All shortcuts reset to defaults.	Semua pintasan diatur ulang ke default.
+	All sources	Semua sumber
 	All Text Objects	Semua objek teks
 	All the art	Semua karya seni
 	All Tools	Semua alat
+	Allow downloads to update	Izinkan unduhan untuk memperbarui
+	Allow font downloads	Izinkan unduhan font
+	Alphabet	Alfabet
 @msg	already editing a pattern	sedang menyunting pola
 	Alt+Click	Alt+klik
 	Alt+Drag	Alt+seret
@@ -346,6 +354,8 @@ swatch	Amber	Amber
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art, atau type
 	Any except extracting pages	Semua kecuali mengekstrak halaman
 	Any Kind	Jenis apa pun
+	Any language	Bahasa apa pun
+	Any script	Aksara apa pun
 	Appearance Attribute	Atribut tampilan
 	Appearance Item	Item tampilan
 	Appearance of Black	Tampilan hitam
@@ -437,6 +447,7 @@ swatch	Aqua	Aqua
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	jalur otomatisasi ditolak: penelusuran induk di bawah folder yang tidak ada: {path}
 @msg	automation path rejected: path is empty	jalur otomatisasi ditolak: jalur kosong
 @msg	automation path rejected: reserved device names are not allowed: {path}	jalur otomatisasi ditolak: nama perangkat tercadang tidak diizinkan: {path}
+	Available to all apps	Tersedia untuk semua aplikasi
 	Average…	Rata-rata…
 	Away from the Line	Menjauhi garis
 	Axis	Sumbu
@@ -574,6 +585,7 @@ swatch	Brown	Cokelat
 @msg	can't parse shortcut `{c}`	tidak dapat mengurai pintasan `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	tidak dapat mengurai pintasan `{s}` untuk `{k}`
 	Can't print these settings: see the Summary	Tidak dapat mencetak dengan pengaturan ini: lihat Ringkasan
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Tidak dapat menjangkau server pratinjau {server}: {error}. Periksa alamatnya di Pengaturan → Lanjutan.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	tidak dapat menyimpan versi {0}: VectorCraft menulis versi {MIN_VERSION} hingga {VERSION}
 	Can't save “{name}”.	Tidak dapat menyimpan “{name}”.
 @msg	can't write .{ext} images	tidak dapat menulis gambar .{ext}
@@ -597,6 +609,7 @@ swatch	Brown	Cokelat
 	Change to Global Rulers	Ubah ke penggaris global
 	Change to Left-to-Right Layout	Ubah ke tata letak kiri ke kanan
 	Change to Right-to-Left Layout	Ubah ke tata letak kanan ke kiri
+	Changed since added	Berubah sejak ditambahkan
 	Changed since the last Refresh.	Berubah sejak terakhir disegarkan.
 	Changes allowed:	Perubahan yang diizinkan:
 	Changes made since it was last saved will be lost.	Perubahan yang dibuat sejak terakhir kali disimpan akan hilang.
@@ -646,8 +659,10 @@ swatch	Chocolate	Cokelat pekat
 	Clear Amount	Jumlah pembersihan
 	Clear Appearance	Hapus tampilan
 	Clear Events	Hapus peristiwa
+	Clear Filters	Bersihkan Filter
 	Clear Overrides	Hapus penimpaan
 	Clear Recent Files	Kosongkan berkas terbaru
+	Clear Search	Bersihkan Pencarian
 	Click	Klik
 	Click an anchor point	Klik titik jangkar
 	Click or drag	Klik atau seret
@@ -850,15 +865,22 @@ swatch	Copper	Tembaga
 @msg	could not decode image: {0}	tidak dapat mendekode gambar: {0}
 	Couldn't copy to the system clipboard: {e}	Tidak dapat menyalin ke papan klip sistem: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Tidak dapat menyalin ke papan klip sistem: {e}
+	Couldn't copy to your system's fonts folder: {error}	Tidak dapat menyalin ke folder font sistem: {error}
+	Couldn't download	Tidak dapat mengunduh
+	Couldn't install	Tidak dapat memasang
 	Couldn't paste from the clipboard: {e}	Tidak dapat menempel dari papan klip: {e}
 @msg	Couldn't paste from the clipboard: {e}	Tidak dapat menempel dari papan klip: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Tidak dapat menempatkan {name}: dokumen tempatnya dijatuhkan sudah ditutup
 @msg	Couldn't place {name}: {e}	Tidak dapat menempatkan {name}: {e}
 @msg	Couldn't read {name}: {e}	Tidak dapat membaca {name}: {e}
+	Couldn't remove	Tidak dapat menghapus
 	Couldn't save recovery data: {e}	Tidak dapat menyimpan data pemulihan: {e}
 @msg	Couldn't save recovery data: {e}	Tidak dapat menyimpan data pemulihan: {e}
+	Couldn't update system fonts	Tidak dapat memperbarui font sistem
 	Couldn't {} {name}: {e}	Tidak dapat {} {name}: {e}
 	Cove	Cove
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager mengunduh {family} ({size}) dari {host}, server milik {source}, sumber yang Anda tambahkan, dan memeriksa setiap file sebelum menggunakannya.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager mengunduh {family} ({size}) dari {source} dan memeriksa setiap file sebelum menggunakannya.
 	Craquelure	Craquelure
 	Craquelure…	Craquelure…
 	Create Compound Path From Ellipses	Buat jalur majemuk dari elips
@@ -1009,6 +1031,7 @@ swatch	Cyan Green	Hijau sian
 	Delete “{name}”?	Hapus “{name}”?
 	Depth:	Kedalaman:
 	Descender	Descender
+	Designed by {designer}	Dirancang oleh {designer}
 	Design…	Desain…
 	Desired	Diinginkan
 	Destination Folder:	Folder tujuan:
@@ -1102,11 +1125,16 @@ swatch	Cyan Green	Hijau sian
 	Double-click to rename	Klik ganda untuk mengganti nama
 	Double-click to target the contents	Klik ganda untuk menargetkan konten
 	Down (right reading)	Bawah (terbaca benar)
+	Download from {source}?	Unduh dari {source}?
 	Download:	Unduh:
 @msg	Downloaded {_1} file(s)	Berhasil mengunduh {_1} file
 	Downloaded {what}	Berhasil mengunduh {what}
 @msg	Downloaded {what}	Berhasil mengunduh {what}
 	Downloaded {} file(s)	{} file diunduh
+	Downloading	Mengunduh
+	Downloading the sources…	Mengunduh sumber…
+	Downloads are off	Unduhan nonaktif
+	Downloads stay allowed until you turn them off.	Unduhan tetap diizinkan sampai Anda menonaktifkannya.
 	Drag	Seret
 	Drag a handle	Seret pegangan
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Seret karya seni ke sini, atau pilih dan klik +. Tahan Alt untuk satu aset dari beberapa objek.
@@ -1268,6 +1296,7 @@ swatch	Espresso	Espresso
 	Even	Merata
 	Event:	Peristiwa:
 	Every (minutes)	Setiap (menit)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Semua aplikasi Craft menggunakan font di penyimpanan font. Font sistem ditambahkan dan dihapus dengan alat font milik sistem Anda sendiri.
 @msg	every numbered name for it is taken in the Fonts folder	semua nama bernomor untuk font tersebut sudah dipakai di folder Fonts
 @msg	every numbered name for {name} is taken in the document's folder	semua nama bernomor untuk {name} sudah dipakai di folder dokumen
 	Every option is at its default.	Setiap opsi berada pada nilai defaultnya.
@@ -1356,6 +1385,7 @@ swatch	Espresso	Espresso
 	Eyedropper Options	Opsi pipet
 	Eyedropper Picks Up:	Pipet mengambil:
 	Eyedropper: click the art to sample the stop's colour	Pipet: klik karya seni untuk mengambil sampel warna stop
+	Families	Keluarga font
 	Farsi	Farsi
 	Feather	Bulu
 	Feather…	Feather…
@@ -1460,11 +1490,18 @@ file-filter	Flattener presets	Preset perata
 	Font Family:	Keluarga font:
 	Font List	Daftar font
 	Font Preview Size	Ukuran pratinjau font
+	Font previews are unavailable	Pratinjau font tidak tersedia
+	Font sources	Sumber font
+	Font store	Penyimpanan font
 	Font Style:	Gaya font:
+@id	fontPicker.classScript	Kaligrafis
 	Fonts in Document	Font dalam dokumen
 	Fonts in Document: {count}	Font dalam dokumen: {count}
 	fonts not copied: {fonts}	font tidak disalin: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Font yang belum terpasang menampilkan contoh setelah Anda melihat pratinjaunya. Tidak ada yang diunduh sampai Anda mengizinkannya.
 	Fonts whose licence doesn't allow embedding are not copied.	Font yang lisensinya tidak mengizinkan penyematan tidak disalin.
+	Fonts you install from Browse go here, for every Craft app.	Font yang Anda pasang dari Telusuri muncul di sini, untuk semua aplikasi Craft.
+@id	fontsPanel.display	Untuk judul
 	For Fractions:	Untuk pecahan:
 	Force	Paksa
 	Forced Line Break	Putus baris paksa
@@ -1482,6 +1519,7 @@ file-filter	Flattener presets	Preset perata
 @msg	freeform line {i} must be an array of point indices	garis bentuk bebas {i} harus berupa larik indeks titik
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	titik bentuk bebas {i} memerlukan `at` [x, y] dan `color` yang valid
 	Frequencies and angles are the output device's to apply.	Frekuensi dan sudut diterapkan oleh perangkat keluaran.
+	From each font's source, only when you install or preview a font.	Dari sumber setiap font, hanya saat Anda memasang atau melihat pratinjau font.
 	from the format's public description	dari deskripsi publik format tersebut
 	from your earlier imports	dari impor Anda sebelumnya
 	Front	Depan
@@ -1593,6 +1631,7 @@ swatch	Green	Hijau
 	Halo	Halo
 	Hand-Drawn	Gambar tangan
 	Handles	Pegangan
+	Handwriting	Tulisan tangan
 	Harmony Rules	Aturan harmoni
 	Harmony Rules:	Aturan harmoni:
 	Harmony Sets	Set harmoni
@@ -1733,6 +1772,7 @@ effect	Horizontal	Horizontal
 	Includes	Penyertaan
 	Includes itself	Menyertakan dirinya sendiri
 	Increase Font Size by Five Steps	Perbesar ukuran font lima langkah
+	Index address	Alamat indeks
 @msg	index must be a number or first, previous, next or last	index harus berupa angka atau first, previous, next, atau last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index harus berupa angka atau first, previous, next, atau last, bukan `{other}`
 swatch	Indigo	Indigo
@@ -1751,8 +1791,17 @@ swatch	Indigo	Indigo
 	Inserting, deleting and rotating pages	Menyisipkan, menghapus, dan memutar halaman
 	Inside	Di dalam
 	Inspect Object	Periksa objek
+	Install	Pasang
+	Install for All Apps	Pasang untuk Semua Aplikasi
+	Install for Craft Apps Only	Pasang Hanya untuk Aplikasi Craft
+	Install {family}	Pasang {family}
+	Install {style}	Pasang {style}
+	Installed	Terpasang
+	Installed from {source}	Terpasang dari {source}
+	Installed on this system	Terpasang di sistem ini
 @msg	Installed plug-in {_1}	Berhasil memasang plug-in {_1}
 	Installed plug-in {}	Berhasil memasang plug-in {}
+	Installing	Memasang
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	pemasangan dari jalur tidak tersedia di web; berikan modul sebagai `dataBase64`
 	Intensity:	Intensitas:
 	Intent:	Tujuan:
@@ -1829,8 +1878,10 @@ mark-style	Japanese	Jepang
 	Justify with last line aligned right	Ratakan dengan baris terakhir rata kanan
 	Keep a link to an image file instead of only embedding it	Pertahankan tautan ke file gambar alih-alih hanya menyematkannya
 	Keep both sides the same width	Pertahankan kedua sisi tetap sama lebar
+	Keep fonts in Craft apps only	Simpan font hanya di aplikasi Craft
 	Keep Formatting	Pertahankan pemformatan
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Simpan grafis, warna, dan gaya teks di sini untuk menggunakannya di dokumen mana pun. Pustaka disimpan di komputer ini — tanpa perlu akun.
+	Keep in Craft apps only	Simpan hanya di aplikasi Craft
 	Keep Original	Pertahankan asli
 	Keep Plain Text	Pertahankan teks polos
 	Keep selected	Tetap terseleksi
@@ -1838,6 +1889,7 @@ mark-style	Japanese	Jepang
 	Keep this row's colors (exclude)	Pertahankan warna baris ini (kecualikan)
 	Keep visible surfaces only when expanding	Pertahankan hanya permukaan yang terlihat saat memperluas
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Menjaga dokumen tetap dapat diedit: VectorCraft membuka kembali PDF tanpa kehilangan apa pun. Untuk file yang akan Anda edit lagi.
+	Kept in Craft apps only	Hanya tersimpan di aplikasi Craft
 	Kerning (0 = Auto)	Kerning (0 = Otomatis)
 	Key Color:	Warna kunci:
 	Keyboard Increment	Inkremen papan ketik
@@ -1858,6 +1910,7 @@ mark-style	Japanese	Jepang
 @msg	lang must be one of {_1}	lang harus salah satu dari {_1}
 	Language Level 2	Language Level 2
 	Language Level 3	Language Level 3
+	Languages · {n}	Bahasa · {n}
 	Large List View	Tampilan daftar besar
 	Large Tabs	Tab besar
 	Large Thumbnail View	Tampilan miniatur besar
@@ -1901,6 +1954,7 @@ mark-style	Japanese	Jepang
 	LF (macOS, Linux)	LF (macOS, Linux)
 	Library Panel Options	Opsi panel pustaka
 	Library:	Pustaka:
+	License	Lisensi
 	Ligatures are off while the text is tracked.	Ligatur nonaktif saat teks diberi tracking.
 3d	Light	Lampu
 lighting	Light	Cahaya
@@ -1975,7 +2029,9 @@ swatch	Lime	Lime
 	Load Text into Clipboard	Muat teks ke clipboard
 	Load Texture…	Muat tekstur…
 	Loaded Texture	Tekstur yang dimuat
+	Loading fonts…	Memuat font…
 @msg	Loading VectorCraft…	Memuat VectorCraft…
+	Loading…	Memuat…
 	Loads native code	Memuat kode native
 	Local Libraries	Pustaka lokal
 	Locate Object	Temukan objek
@@ -1986,6 +2042,7 @@ swatch	Lime	Lime
 	Lock Variables	Kunci variabel
 	Logo 1000×1000	Logo 1000×1000
 	Longest:	Terpanjang:
+	Looking for installed fonts…	Mencari font terpasang…
 	Lossless (lossy WebP isn't available yet)	Tanpa kehilangan (WebP lossy belum tersedia)
 	Lossy:	Lossy:
 	Low Fidelity Photo	Foto fidelitas rendah
@@ -2002,6 +2059,7 @@ swatch	Magenta	Magenta
 	Make a theme on Create and save it.	Buat tema di Create lalu simpan.
 	Make all bleed settings the same	Samakan semua pengaturan bleed
 	Make and Expand	Buat dan perluas
+	Make available to all apps	Sediakan untuk semua aplikasi
 	Make Blend	Buat blend
 	Make Clipping Mask	Buat masker kliping
 	Make Compound Path	Buat jalur majemuk
@@ -2102,6 +2160,7 @@ swatch	Magenta	Magenta
 	Mojikumi Set	Set Mojikumi
 	Monochromatic	Monokromatik
 	Monochrome images	Gambar monokrom
+	Monospace	Monospasi
 	Monospaced	Monospace
 	More Align options	Opsi perataan lainnya
 	More Options	Opsi lainnya
@@ -2268,6 +2327,7 @@ swatch	Magenta	Magenta
 	No filter plug-ins installed	Tidak ada plug-in filter yang terinstal
 	No fonts are available.	Tidak ada font yang tersedia.
 @msg	No fonts are missing in this document	Tidak ada font yang hilang dalam dokumen ini
+	No fonts match	Tidak ada font yang cocok
 @msg	no format to export to	tidak ada format tujuan ekspor
 @msg	no free recovery area	tidak ada area pemulihan yang kosong
 @msg	no gradient stop or freeform point is selected	tidak ada perhentian gradien atau titik bentuk bebas yang dipilih
@@ -2278,6 +2338,7 @@ swatch	Magenta	Magenta
 	No Group	Tanpa grup
 @msg	no history to clear	tidak ada riwayat yang dapat dihapus
 	No images	Tidak ada gambar
+	No installed fonts match	Tidak ada font terpasang yang cocok
 @msg	no interaction in progress	tidak ada interaksi yang berlangsung
 	No items in this library match “{query}”.	Tidak ada item di pustaka ini yang cocok dengan “{query}”.
 @msg	no key object	tidak ada objek kunci
@@ -2321,6 +2382,7 @@ swatch	Magenta	Magenta
 @msg	no selection bounds	tidak ada batas seleksi
 @msg	no slice selected	tidak ada slice yang dipilih
 	No Slices	Tanpa slice
+	No styles	Tidak ada gaya
 @msg	no such action	tidak ada aksi seperti itu
 @msg	no such anchor	tidak ada jangkar seperti itu
 @msg	no such artboard	tidak ada artboard seperti itu
@@ -2369,16 +2431,21 @@ swatch	Magenta	Magenta
 @msg	not a VectorCraft file: {0}	bukan berkas VectorCraft: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	bukan set pintasan VectorCraft (tidak ada `overrides`)
 @msg	not an EMF or WMF file	bukan berkas EMF atau WMF
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Tidak disalin ke folder font sistem: {file} sudah memakai nama font {name}
+	Not copied to your system's fonts folder: {file} is in the way	Tidak disalin ke folder font sistem karena sudah ada file dengan nama yang sama: {file}
+	Not curated	Belum ditinjau
 	Not followed: outside the script's folder	Tidak diikuti: di luar folder skrip
 	Not found	Tidak ditemukan
 @msg	not found	tidak ditemukan
 @msg	not in pattern editing mode	tidak dalam mode pengeditan pola
 	not known yet	belum diketahui
+	Not Now	Jangan Sekarang
 	Not read	Tidak dibaca
 	Not read: a limit was reached	Tidak dibaca: batas tercapai
 	Not valid UTF-8: unreadable bytes were replaced	UTF-8 tidak valid: byte yang tidak terbaca telah diganti
 	Note:	Catatan:
 @msg	nothing encoded	tidak ada yang dikodekan
+	Nothing is installed until you allow downloads.	Tidak ada yang dipasang sampai Anda mengizinkan unduhan.
 	Nothing is selected. Select the art to export, then open this tab again.	Tidak ada yang dipilih. Pilih karya yang akan diekspor, lalu buka tab ini lagi.
 	Nothing matches the Show filter.	Tidak ada yang cocok dengan filter Tampilkan.
 @msg	nothing selected	tidak ada yang dipilih
@@ -2393,6 +2460,7 @@ swatch	Magenta	Magenta
 @msg	nothing to undo	tidak ada yang dapat diurungkan
 @msg	nothing to warp	tidak ada yang dapat diubah bentuknya
 @msg	nothing to wrap	tidak ada yang dapat dibungkus
+	Notice	Pemberitahuan hukum
 	Nudge	Geser
 	Nudge in Perspective	Geser dalam perspektif
 	Number (####)	Nomor (####)
@@ -2432,6 +2500,7 @@ swatch	Ocean	Samudra
 	Off-Axis Right	Di luar sumbu kanan
 	Off-Axis Top	Di luar sumbu atas
 	Off: an editable copy of its art, embedded in this document.	Nonaktif: salinan karya seninya yang dapat diedit, tersemat dalam dokumen ini.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Jika nonaktif, Pasang juga menyalin font ke folder font sistem untuk semua aplikasi. Font yang sudah terpasang mempertahankan pengaturannya sendiri.
 	Offset	Ofset
 	Offset Path	Offset jalur
 @msg	Offset Path: select paths	Jalur offset: pilih jalur
@@ -2456,6 +2525,7 @@ swatch	Ocean	Samudra
 	One Point Perspective Preset 3	Preset perspektif satu titik 3
 	One Point Perspective Preset 4	Preset perspektif satu titik 4
 	One Point Perspective Preset 5	Preset perspektif satu titik 5
+	Only in Craft apps: {reason}	Hanya di aplikasi Craft: {reason}
 @msg	onto must name a floating panel	onto harus menyebutkan panel mengambang
 @msg	onto must name a panel floating in another group	onto harus menyebutkan panel yang mengambang di grup lain
 	Opacity & Mask Define Knockout Shape	Opasitas & masker menentukan bentuk knockout
@@ -2764,6 +2834,7 @@ effect	Points	Titik
 	Press Quality	Kualitas cetak
 	Preview (1 inch on the page)	Pratinjau (1 inci di halaman)
 	Preview All Layers	Pratinjau semua lapisan
+	Preview downloads this font ({size}) for this session without installing it.	Pratinjau mengunduh font ini ({size}) untuk sesi ini tanpa memasangnya.
 	Preview in Browser	Pratinjau di browser
 	Preview in Browser needs the desktop app (the web downloads files instead)	Pratinjau di Browser memerlukan aplikasi desktop (versi web mengunduh file sebagai gantinya)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Pratinjau di Peramban memerlukan aplikasi desktop (versi web mengunduh file sebagai gantinya)
@@ -2959,6 +3030,7 @@ effect	Regular	Reguler
 @msg	Reload the page to go on (changes not saved yet may be lost).	Muat ulang halaman untuk melanjutkan (perubahan yang belum disimpan mungkin hilang).
 	Remember Import Matches	Ingat kecocokan impor
 	Remember My Choices	Ingat pilihan saya
+	Remove All	Hapus Semua
 	Remove Anchor Points	Hapus titik jangkar
 	Remove Asset	Hapus aset
 	Remove blank lines between paragraphs	Hapus baris kosong antarparagraf
@@ -2966,6 +3038,7 @@ effect	Regular	Reguler
 	Remove Color Profile…	Hapus profil warna…
 	Remove Effect	Hapus efek
 	Remove Guide	Hapus panduan
+	Remove it with your system's font tools	Hapus dengan alat font sistem Anda
 	Remove Item	Hapus item
 	Remove JavaScript File	Hapus file JavaScript
 	Remove Plug-in	Hapus plug-in
@@ -2973,7 +3046,11 @@ effect	Regular	Reguler
 	Remove Selected Entry	Hapus entri terpilih
 	Remove the shortcut	Hapus pintasan
 	Remove Threading	Hapus rangkaian
+	Remove {source}	Hapus {source}
+	Remove {style}	Hapus {style}
 	Remove “{keyword}”	Hapus “{keyword}”
+	Remove…	Hapus…
+	Removing	Menghapus
 	Rename	Ganti nama
 	Rename Asset	Ganti nama aset
 	Rename Character Style	Ganti nama gaya karakter
@@ -3067,6 +3144,7 @@ diagnostics	render	Render
 	Restrict printing, editing and other tasks	Batasi pencetakan, pengeditan, dan tugas lainnya
 	Restricted Colors	Warna terbatas
 @msg	result would exceed the canvas (coordinates out of range)	hasil akan melampaui kanvas (koordinat di luar rentang)
+	Retry	Coba lagi
 	Reverse Front to Back	Balikkan depan ke belakang
 	Reverse Gradient	Balikkan gradien
 	Reverse Order	Balik urutan
@@ -3134,9 +3212,12 @@ swatch	Rust	Karat
 	Same file	File yang sama
 	Same item as a later row	Item yang sama dengan baris selanjutnya
 	Same size	Ukuran yang sama
+	Sample	Contoh
 	Sample Color	Sampel warna
 	Sample Color from Screen	Ambil warna dari layar
+	Sample Text	Teks Contoh
 swatch	Sand	Pasir
+	Sans serif	Sans serif
 	Sans Serif / Gothic	Sans Serif / Gothic
 	Saturate	Saturasi
 	Saturate…	Saturasi…
@@ -3280,13 +3361,16 @@ swatch	Sand	Pasir
 	Screen Mode Controls	Kontrol mode layar
 	Screens	Layar
 	Scribble…	Coretan…
+	Script	Aksara
 	Script / Brush	Script / Brush
 	Scrub Numeric Fields by Dragging	Atur nilai kolom numerik dengan menyeret
 	Search All	Cari semua
 	Search commands and tools	Cari perintah dan alat
 	Search commands and tools…	Cari perintah dan alat…
 	Search Commands…	Cari perintah…
+	Search fonts	Cari font
 	Search Fonts Folder	Cari folder font
+	Search installed fonts	Cari font terpasang
 @msg	searching a folder isn't available on the web	mencari di folder tidak tersedia di web
 	Searching…	Mencari…
 @msg	Second measured segment no longer exists	Segmen yang diukur kedua sudah tidak ada
@@ -3366,6 +3450,7 @@ swatch	Sand	Pasir
 	Selected Swatches	Swatch terpilih
 	Selected Swatches Only	Hanya swatch terpilih
 	Selected Swatches Only (0)	Hanya swatch terpilih (0)
+	Selected text	Teks terpilih
 	Selection & Anchor Display	Seleksi & tampilan jangkar
 @msg	selection has no bounds	seleksi tidak memiliki batas
 	Selection Only	Hanya seleksi
@@ -3373,6 +3458,7 @@ swatch	Sand	Pasir
 	Send to Current Layer	Kirim ke lapisan saat ini
 	Sends messages to other apps	Mengirim pesan ke aplikasi lain
 @msg	Sent to {_1}	Dikirim ke {_1}
+	Sentence	Kalimat
 	Sentence case	Huruf besar di awal kalimat
 	Separate colors into rows	Pisahkan warna ke dalam baris
 	Separate several keywords with commas.	Pisahkan beberapa kata kunci dengan koma.
@@ -3380,6 +3466,7 @@ swatch	Sand	Pasir
 	Separations list the document's inks here: one page per ink that prints.	Separasi mencantumkan tinta dokumen di sini: satu halaman untuk setiap tinta yang dicetak.
 	Separations Preview	Pratinjau separasi
 	Serialize Document	Serialisasi dokumen
+	Serif	Serif
 	Serif / Mincho	Serif / Mincho
 	Server-side (.map)	Sisi server (.map)
 	Set 1	Set 1
@@ -3446,6 +3533,7 @@ swatch	Sand	Pasir
 	Show Color Groups	Tampilkan grup warna
 	Show Color Swatches	Tampilkan swatch warna
 	Show Corner Widget	Tampilkan widget sudut
+	Show Details	Tampilkan Detail
 	Show East Asian Options	Tampilkan opsi Asia Timur
 	Show Edges	Tampilkan tepi
 	Show Embedded	Tampilkan yang tersemat
@@ -3710,6 +3798,7 @@ file-filter	Swatch libraries	Pustaka swatch
 	Symbolism Tool	Alat simbolisme
 	Symbolism Tools Options	Opsi alat simbolisme
 	Syntax newer than ES3	Sintaks lebih baru dari ES3
+	System fonts are removed with your system's own font tools.	Font sistem dihapus dengan alat font milik sistem Anda sendiri.
 	System Layout	Tata letak sistem
 	System Title Bar	Bilah judul sistem
 	Tab Stops	Hentian tab
@@ -3769,6 +3858,7 @@ file-filter	Templates	Templat
 @msg	the Color Picker is not open	Pemilih Warna tidak terbuka
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	berkas terkompresi ini hasil ekstraksinya melebihi yang dibaca VectorCraft ({_1} MB dokumen, {_2} MB per gambar)
 @msg	the compressed file unpacks to more than {_1} MB	berkas terkompresi ini terekstrak menjadi lebih dari {_1} MB
+	The Craft apps only setting couldn't be applied: {error}	Pengaturan hanya untuk aplikasi Craft tidak dapat diterapkan: {error}
 	The dialog was closed before its file dialog answered	Dialog ditutup sebelum dialog berkasnya memberi jawaban
 @msg	the document has never been saved	dokumen belum pernah disimpan
 @msg	the document has no artboard	dokumen tidak memiliki artboard
@@ -3779,6 +3869,7 @@ file-filter	Templates	Templat
 @msg	the document has no symbols	dokumen tidak memiliki simbol
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	dokumen terlalu besar untuk disimpan terkompresi ({0}): simpan dengan Gunakan Kompresi nonaktif
 	The document was closed while its file dialog was open	Dokumen ditutup saat dialog berkasnya masih terbuka
+	The download setting couldn't be saved: {error}	Pengaturan unduhan tidak dapat disimpan: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	gambar tidak memiliki tata letak `{_1}` (yang ada: {_2})
 @msg	the drawing is no longer loaded	gambar tidak lagi dimuat
 @msg	the drawing is too large to open	gambar terlalu besar untuk dibuka
@@ -3797,6 +3888,7 @@ file-filter	Templates	Templat
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	lapisan file tidak terbaca dari data pengeditannya ({_1}): lapisannya berasal dari bagian PDF file
 @msg	the file's preview header points outside the file	header pratinjau berkas menunjuk ke luar berkas
 @msg	the files come to more than 1 GB: add fewer at a time	total berkas melebihi 1 GB: tambahkan lebih sedikit sekaligus
+	The font indexes can't be read: {error}	Indeks font tidak dapat dibaca: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	Prosesor grafis yang dicoba pertama kali tidak dapat menampilkan jendela, jadi VectorCraft memulai ulang dengan {summary}
 @msg	The graphics were lost and couldn't be restarted.	Grafis hilang dan tidak dapat dimulai ulang.
 @msg	The graphics were lost and have been restarted	Grafis hilang dan telah dimulai ulang
@@ -3804,6 +3896,7 @@ file-filter	Templates	Templat
 @msg	the image can't be read as a texture	gambar tidak dapat dibaca sebagai tekstur
 @msg	the image is {width} × {height} pixels, more than Image Trace takes ({max} megapixels)	gambarnya {width} × {height} piksel, lebih besar dari yang diterima Image Trace ({max} megapiksel)
 @msg	the image's pixels don't match its size	piksel gambar tidak cocok dengan ukurannya
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	Indeks di alamat ini bukan indeks yang pertama kali diunduh dari sana. Periksa sumber ini sebelum memasang font darinya.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Peluncuran terakhir VectorCraft berakhir pada {name} sebelum jendelanya muncul, sehingga dimulai pada {summary}. Untuk mencoba prosesor grafis itu lagi, ubah Preferences › Performance › Graphics Processor atau mulai dengan WGPU_BACKEND diatur
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Peluncuran terakhir VectorCraft berakhir saat mencantumkan prosesor grafis, sehingga dimulai pada {summary} dengan OpenGL saja. Untuk mencoba backend grafis lainnya lagi, ubah Preferences › Performance › Graphics Processor atau mulai dengan WGPU_BACKEND diatur
 @msg	the layer has no objects to clip by	lapisan tidak memiliki objek untuk dijadikan pemotong
@@ -3846,6 +3939,8 @@ file-filter	Templates	Templat
 @msg	the selection has no URL (or they differ)	seleksi tidak memiliki URL (atau URL-nya berbeda)
 @msg	the selection isn't in perspective	seleksi tidak dalam perspektif
 @msg	The shape is too complex for a 3D effect	Bentuknya terlalu kompleks untuk efek 3D
+	The source couldn't be added: {error}	Sumber tidak dapat ditambahkan: {error}
+	The source couldn't be removed: {error}	Sumber tidak dapat dihapus: {error}
 @msg	the stroke has no weight	goresan tidak memiliki ketebalan
 @msg	the SVG's elements are nested more than {0} deep	elemen SVG bersarang lebih dari {0} tingkat
 	The system's settings of this printer	Pengaturan sistem untuk printer ini
@@ -3861,6 +3956,7 @@ file-filter	Templates	Templat
 	Third Space	Spasi sepertiga
 	Third Vanishing Point:	Titik hilang ketiga:
 	This document already has a swatch named “{name}” with another color.	Dokumen ini sudah memiliki swatch bernama “{name}” dengan warna lain.
+	This family comes from a source you added. Craft doesn't review it.	Keluarga font ini berasal dari sumber yang Anda tambahkan. Craft tidak meninjaunya.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	berkas ini disimpan tanpa kompatibilitas PDF, dan data pengeditannya tidak dapat dibaca ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	PostScript berkas ini tidak dapat dibaca ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	format ini hanya memuat satu artboard: ekspor beberapa sekaligus sebagai PDF atau dengan document.exportForScreens
@@ -3980,6 +4076,8 @@ file-filter	Templates	Templat
 	True Colors	Warna sejati
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	Warna sejati memerlukan versi 2004 atau lebih baru: yang ditulis adalah warna terdekat dari 256 warna.
 @msg	truncated	terpotong
+	Try Again	Coba Lagi
+	Try another name.	Coba nama lain.
 	Turn off Data Recovery for complex documents	Matikan Pemulihan Data untuk dokumen kompleks
 	Tweak…	Tweak…
 	Twirl Rate:	Laju puntir:
@@ -4006,6 +4104,7 @@ file-filter	Templates	Templat
 diagnostics	ui	UI
 	UI Brightness	Kecerahan UI
 	UI Scaling	Penskalaan UI
+	Unavailable	Tidak tersedia
 	Unbind Variable	Lepaskan ikatan variabel
 	Underline	Garis bawah
 	Undo {name}	Urungkan {name}
@@ -4077,9 +4176,12 @@ diagnostics	ui	UI
 	Update Links	Perbarui tautan
 	Update Modified Links	Perbarui tautan yang diubah
 	Update Selection	Perbarui seleksi
+	Update sources	Perbarui sumber
 @msg	Updated {_1} image(s)	{_1} gambar diperbarui
 @msg	Updated {_1} linked file(s) changed on disk	Telah memperbarui {_1} berkas tertaut yang berubah di disk
 	Updated {} image(s)	{} gambar diperbarui
+	Updating system fonts	Memperbarui font sistem
+	Upstream: {url}	Proyek asal: {url}
 	URL:	URL:
 	Use 	Gunakan 
 	Use Artboards	Gunakan artboard
@@ -4255,6 +4357,8 @@ swatch	White, Black	Putih, Hitam
 swatch	Yellow	Kuning
 swatch	Yellow Green	Kuning hijau
 	Your browser downloads the files (several as one .zip).	Browser Anda mengunduh file tersebut (beberapa dijadikan satu .zip).
+	Your system's fonts folder couldn't be updated: {error}	Folder font sistem tidak dapat diperbarui: {error}
+	Your text	Teks Anda
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Perubahan Anda yang belum disimpan tetap ada di browser ini: muat ulang halaman untuk mengambilnya kembali.
 	Zig Zag…	Zig Zag…
 @msg	zipped 32-bit PSD image data with prediction can't be read	data gambar PSD 32-bit terkompresi zip dengan prediksi tidak dapat dibaca
@@ -4303,15 +4407,18 @@ swatch	Yellow Green	Kuning hijau
 @msg	{label}: select paths	{label}: pilih jalur
 @msg	{label}: select paths, compound paths, groups or text	{label}: pilih jalur, jalur majemuk, grup, atau teks
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} dan {n} lainnya
 	{name} (spot)	{name} (spot)
 @msg	{name}: CRC mismatch	{name}: ketidakcocokan CRC
 @msg	{name}: no local header	{name}: tidak ada header lokal
 @msg	{name}: no such recovery entry	{name}: tidak ada entri pemulihan seperti itu
 @plural	{n} area highlighted|{n} areas highlighted	{n} area disorot
 @plural	{n} color|{n} colors	{n} warna
+@plural	{n} family|{n} families	{n} keluarga font
 @plural	{n} fill|{n} fills	{n} isi
 @msg	{n} font file(s) are now in {folder}	{n} berkas font kini berada di {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} berkas font kini berada di {folder}; {failed} tidak dapat ditambahkan: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} sumber font tidak dapat dimuat
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} font tidak tersedia di sini: teksnya ditampilkan dalam font lain
 @plural	{n} glyph|{n} glyphs	{n} glif
 @plural	{n} more export waiting|{n} more exports waiting	{n} ekspor lagi menunggu
@@ -4323,6 +4430,8 @@ swatch	Yellow Green	Kuning hijau
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} pintasan ditetapkan lebih dari satu kali
 @plural	{n} star|{n} stars	{n} bintang
 @plural	{n} stroke|{n} strokes	{n} goresan
+@plural	{n} style installed|{n} styles installed	{n} gaya terpasang
+@plural	{n} style|{n} styles	{n} gaya
 	{pages} in all, {count} per copy	{pages} total, {count} per salinan
 	{page} of {count}	{page} dari {count}
 @msg	{path} can't be found: relink it first	{path} tidak dapat ditemukan: tautkan ulang dulu
@@ -4335,12 +4444,16 @@ swatch	Yellow Green	Kuning hijau
 	{ready} of {total} ready	{ready} dari {total} siap
 	{secs} sec	{secs} dtk
 	{shortcut} with the tool sizes the brush	Gunakan {shortcut} bersama alat untuk mengatur ukuran kuas
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (seleksi)
 @msg	{tool} isn't in a toolbar group of several tools	{tool} tidak berada dalam grup bilah alat berisi beberapa alat
 	{tool} Options	Opsi {tool}
 	{tool} Tool Options	Opsi alat {tool}
 	{warning}: click to correct to the closest color ({hex})	{warning}: klik untuk mengoreksi ke warna terdekat ({hex})
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
+	{what}…	{what}…
 	“{file}” is protected by a password.	“{file}” dilindungi kata sandi.
 	“{name}” already exists. Replace it?	“{name}” sudah ada. Ganti?
 	▾ Default Actions	▾ Aksi default
