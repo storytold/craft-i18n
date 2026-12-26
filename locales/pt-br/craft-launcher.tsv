@@ -45,6 +45,7 @@ month	Apr	abr.
 	ArtCraft on {name}	ArtCraft no {name}
 month	Aug	ago.
 	Automatically download and install updates	Baixar e instalar atualizações automaticamente
+soundcraft	Automation	Automação
 	Available to install	Disponível para instalar
 	Cancel download	Cancelar download
 	Cancel update	Cancelar atualização
@@ -57,6 +58,8 @@ month	Aug	ago.
 	Click to reverse the order	Clique para inverter a ordem
 	Click to sort by this column	Clique para ordenar por esta coluna
 	Coming soon	Em breve
+gridcraft	Compatible	Compatível
+figcraft	Components	Componentes
 cadcraft	Computer-aided design and drafting	Desenho técnico e projeto assistido por computador (CAD)
 	Couldn't change the login item: {e}	Não foi possível alterar o item de inicialização no login: {e}
 	Couldn't check for updates: {f}	Não foi possível verificar atualizações: {f}
@@ -80,10 +83,17 @@ month	Dec	dez.
 	Downloading…	Baixando…
 	Downloads for {platform}	Downloads para {platform}
 	Downloads the new version, replaces this one and opens it again	Baixa a nova versão, substitui a atual e abre novamente
+deckcraft	Draw	Desenhar
+soundcraft	Editing	Edição
 	Enlarge picture	Ampliar imagem
 	Every Craft app	Todos os aplicativos Craft
+designcraft	Fast	Rápido
+gridcraft	Fast	Rápido
+wordcraft	Fast	Rápido
 	Features	Recursos
+solidcraft	Features	Recursos
 month	Feb	fev.
+solidcraft	Files	Arquivos
 @id	filter.all	Todos
 @id	filter.installed	Instalados
 @id	filter.notinstalled	Não instalados
@@ -121,6 +131,7 @@ filter	Installed	Instalados
 	Installing on Windows	Instalação no Windows
 	Installing, then restarting…	Instalando e reiniciando…
 	Installing…	Instalando…
+artcraft-launcher	Installs and updates the Craft App Suite	Instala e atualiza o Craft App Suite
 figcraft	Interface design and prototyping	Design de interfaces e prototipagem
 	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	Ele está na bandeja do sistema: abra-o ou feche-o a partir do ícone da bandeja, ou desative isso nas configurações.
 month	Jan	jan.
@@ -172,6 +183,7 @@ month	Oct	out.
 	On Linux, custom folders use AppImage format.	No Linux, pastas personalizadas usam o formato AppImage.
 	Only when I ask	Apenas quando eu pedir
 	Open ArtCraft Launcher to update.	Abra o ArtCraft Launcher para atualizar.
+cadcraft	Open files	Arquivos abertos
 	Open on GitHub	Abrir no GitHub
 	Open Source Tools for Creatives, Makers, and Builders	Ferramentas de código aberto para criadores, artistas e desenvolvedores
 designcraft	Page layout and publishing	Diagramação de páginas e publicação
@@ -179,10 +191,12 @@ designcraft	Page layout and publishing	Diagramação de páginas e publicação
 lightcraft	Photo library and raw development	Biblioteca de fotos e revelação RAW
 	Pictures couldn't be loaded. Reopen this page to try again.	Não foi possível carregar as imagens. Abra a página novamente para tentar de novo.
 	Platforms	Plataformas
+soundcraft	Plugins	Plug-ins
 	Portable (.zip)	Portátil (.zip)
 deckcraft	Presentations and slide shows	Apresentações e slides
 	Previous app	Aplicativo anterior
 	Previous picture (←)	Imagem anterior (←)
+wordcraft	Private	Privado
 	Questions, ideas and news from the ArtCraft team	Dúvidas, ideias e novidades da equipe ArtCraft
 	Quit ArtCraft Launcher	Sair do ArtCraft Launcher
 pdfcraft	Reading, organizing and protecting PDFs	Leitura, organização e proteção de PDFs
@@ -273,6 +287,7 @@ filmcraft	Video editing, color and sound	Edição de vídeo, cor e som
 	What's new	Novidades
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Quando ativado, abrir o launcher pela barra de menus traz a janela para a área de trabalho atual. Quando desativado, o macOS alterna para a área de trabalho onde a janela estava.
 	Windows will remove it like any installed program. Your documents and settings stay.	O Windows o removerá como qualquer programa instalado. Seus documentos e configurações serão mantidos.
+deckcraft	Write	Escrever
 wordcraft	Writing and document design	Escrita e design de documentos
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	O gerenciador de pacotes do sistema o removerá e poderá pedir sua senha. Seus documentos e configurações serão mantidos.
 	{a} and {b}	{a} e {b}
@@ -290,8 +305,10 @@ wordcraft	Writing and document design	Escrita e design de documentos
 @msg	{name} updated to {version}	{name} atualizado para {version}
 @msg	{name} updated to {version} (this release publishes no checksum, so only its size was checked)	{name} atualizado para {version} (este lançamento não publica soma de verificação, então apenas o tamanho foi verificado)
 @msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	{name} foi instalado a partir do AUR ({pkg}). Atualize-o com seu auxiliar do AUR (por exemplo: yay -S {pkg})
+	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} foi instalado a partir do AUR ({pkg}). Atualize-o com {cmd}
 @msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}	{name} foi instalado a partir do AUR ({pkg}). Atualize-o com {cmd}
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg}) or sudo pacman -Syu	{name} foi instalado a partir do repositório {repo} ou do AUR ({pkg}). Atualize-o com seu auxiliar do AUR (por exemplo: yay -S {pkg}) ou sudo pacman -Syu
+	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} foi instalado a partir do repositório {repo} ou do AUR ({pkg}). Atualize-o com {cmd} ou sudo pacman -Syu
 @msg	{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with {cmd} or sudo pacman -Syu	{name} foi instalado a partir do repositório {repo} ou do AUR ({pkg}). Atualize-o com {cmd} ou sudo pacman -Syu
 @msg	{name} was removed	{name} foi removido
 	{name} {version}	{name} {version}

@@ -18,6 +18,12 @@
 	32 bit	32 bittiä
 	32 bits/pixel	32 bittiä/pikseli
 	8 bit	8 bittiä
+	A font from {installed} is being removed. Try again when that finishes.	Lähteestä {installed} asennettua fonttia poistetaan. Yritä uudelleen, kun poisto on valmis.
+	A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools.	Fonttivaraston ulkopuolelle asennetulla fontilla on jo sama nimi kuin fonttiperheellä {family} tai jollakin sen tyyleistä, eikä fonttivarasto voi korvata sitä. Jos haluat asentaa lähteen {source} version, poista ensin kyseinen fontti järjestelmän fonttityökaluilla.
+	A font installed outside the font store has this name. Remove it with your system's font tools to install this one.	Fonttivaraston ulkopuolelle asennetulla fontilla on tämä nimi. Jos haluat asentaa tämän fontin, poista se ensin järjestelmän fonttityökaluilla.
+	A newer font list couldn't be used in full, so the list in use stays.	Uudempaa fonttiluetteloa ei voitu käyttää kokonaan, joten nykyinen luettelo jää käyttöön.
+	A newer font list failed its check, so it wasn't used.	Uudempi fonttiluettelo ei läpäissyt tarkistusta, joten sitä ei otettu käyttöön.
+	A newer font list needs an app update.	Uudempi fonttiluettelo edellyttää sovelluksen päivittämistä.
 	About	Tietoja
 	Absolute	Absoluuttinen
 	Absolute Colorimetric	Absoluuttinen kolorimetrinen
@@ -42,11 +48,14 @@
 	All Categories	Kaikki luokat
 	All Layers	Kaikki tasot
 	All Slices	Kaikki viipaleet
+	Allow Downloads	Salli lataukset
+	Allow font downloads?	Sallitaanko fonttien lataaminen?
 	Alt	Alt
 	Amount	Määrä
 	Amount:	Määrä:
 	Angle	Kulma
 	Angle:	Kulma:
+	Answer the question about downloads first.	Vastaa ensin latauksia koskevaan kysymykseen.
 	Anti-Alias	Reunanpehmennys
 	Anti-alias	Reunanpehmennys
 	Appearance	Ulkoasu
@@ -54,6 +63,8 @@ theme	Appearance	Ulkoasu
 	Apply	Käytä
 	Apply Character Style	Käytä merkkityyliä
 	Apply Data Set	Käytä tietojoukkoa
+	Apply {family}	Käytä fonttia {family}
+	Apply {style}	Käytä tyyliä {style}
 	Arc	Kaari
 	Arrange	Järjestä
 	Arrow	Nuoli
@@ -110,7 +121,11 @@ theme	Appearance	Ulkoasu
 	Brushes	Siveltimet
 	Bullet	Luettelomerkki
 	Burlap	Juuttikangas
+	Can't open the font list	Fonttiluetteloa ei voi avata
 	Cancel	Peruuta
+	Cancel the download	Peruuta lataus
+	Cancel the download of {family}	Peruuta fontin {family} lataus
+	Cancel the download of {style}	Peruuta tyylin {style} lataus
 	Canvas	Kangas
 	Cascade	Porrasta
 	Cell Size	Solun koko
@@ -175,10 +190,15 @@ theme	Appearance	Ulkoasu
 	Copyrighted	Tekijänoikeuden alainen
 	Corner	Kulma
 	Corners	Kulmat
+	Couldn't check for a newer font list. Showing the built-in list.	Uudempaa fonttiluetteloa ei voitu tarkistaa. Näytetään sisäinen luettelo.
+	Couldn't check for a newer font list. Showing the list from {date}.	Uudempaa fonttiluetteloa ei voitu tarkistaa. Näytetään luettelo, jonka päiväys on {date}.
 @msg	Couldn't open {name}: {e}	Tiedostoa {name} ei voitu avata: {e}
+	Couldn't remove copies from your system's fonts folder: {error}	Kopioiden poistaminen järjestelmän fonttikansiosta epäonnistui: {error}
+	Couldn't save where this family should be available: {error}	Tietoa siitä, missä tämän fonttiperheen pitäisi olla käytettävissä, ei voitu tallentaa: {error}
 	Crack Brightness	Halkeamien kirkkaus
 	Crack Depth	Halkeamien syvyys
 	Crack Spacing	Halkeamien väli
+	Craft apps stop using this font. Documents that use it show another font in its place.	Craft-sovellukset lakkaavat käyttämästä tätä fonttia. Sitä käyttävissä asiakirjoissa näytetään sen tilalla toinen fontti.
 	Create	Luo
 	Create Clipping Mask	Luo leikkausmaski
 	Crop	Rajaa
@@ -242,6 +262,7 @@ theme	Appearance	Ulkoasu
 	Dots	Pisteet
 	Double-click	Kaksoisnapsauta
 	Download	Lataa
+	Download canceled.	Lataus peruutettu.
 	Draft	Vedos
 	Draw	Piirrä
 	Drop Shadow	Pudotusvarjo
@@ -302,6 +323,8 @@ theme	Appearance	Ulkoasu
 	Fill	Täyttö
 	Fill:	Täyttö:
 	Filter	Suodata
+	Filters are narrowing the list. Clear them to search every font.	Suodattimet rajaavat luetteloa. Tyhjennä ne, jos haluat hakea kaikista fonteista.
+@plural	Filters: {n} on|Filters: {n} on	Suodattimet: {n} käytössä|Suodattimet: {n} käytössä
 	Find	Etsi
 	Find Next	Etsi seuraava
 	Fine Dots	Hienot pisteet
@@ -316,6 +339,7 @@ theme	Appearance	Ulkoasu
 	Flip Vertical	Käännä pystysuunnassa
 	Folder	Kansio
 	Font	Fontti
+	Font list from {date}	Fonttiluettelon päiväys: {date}
 	Font Size	Fonttikoko
 	Font:	Fontti:
 	Fonts	Fontit
@@ -373,6 +397,7 @@ theme	Appearance	Ulkoasu
 	Hidden	Piilotettu
 	Hide	Piilota
 	Hide Grid	Piilota ruudukko
+	Hide installed fonts	Piilota asennetut fontit
 	Hide Others	Piilota muut
 	High	Korkea
 	High Resolution	Korkea tarkkuus
@@ -399,6 +424,7 @@ theme	Appearance	Ulkoasu
 	Insert	Lisää
 	Inside	Sisäpuoli
 	Inspect Document	Tarkastele asiakirjaa
+	Install All	Asenna kaikki
 	Install Plug-in	Asenna laajennus
 	Install Plug-in…	Asenna laajennus…
 	Intensity	Voimakkuus
@@ -437,6 +463,7 @@ theme	Appearance	Ulkoasu
 	Leading	Riviväli
 	Left	Vasen
 	Left Diagonal	Vasen vinottainen
+	Left in your system's fonts folder because the copies changed: {files}	Jätettiin järjestelmän fonttikansioon, koska kopiot olivat muuttuneet: {files}
 	Left to Right	Vasemmalta oikealle
 	Left:	Vasen:
 	Legal	Legal
@@ -448,6 +475,7 @@ theme	Appearance	Ulkoasu
 	Levels…	Tasot…
 	Libraries	Kirjastot
 	Library	Kirjasto
+	License text	Lisenssiteksti
 	Light	Vaalea
 	Light Blue	Vaaleansininen
 	Light Direction	Valon suunta
@@ -514,6 +542,8 @@ theme	Appearance	Ulkoasu
 	Mono	Mono
 	Monochrome	Yksivärinen
 	More	Lisää
+	More Install All options	Asenna kaikki: lisää vaihtoehtoja
+	More options for {family}	Lisää vaihtoehtoja: {family}
 	Mosaic Tiles	Mosaiikkilaatat
 	Move	Siirrä
 	Move Down	Siirrä alas
@@ -542,6 +572,7 @@ theme	Appearance	Ulkoasu
 	No Document	Ei asiakirjaa
 	No document	Ei asiakirjaa
 	No document open	Ei avointa asiakirjaa
+	No fonts match “{text}”	Mikään fontti ei vastaa hakua ”{text}”
 	No matches.	Ei osumia.
 	No results	Ei tuloksia
 	No Selection	Ei valintaa
@@ -560,6 +591,7 @@ theme	Appearance	Ulkoasu
 	Omit	Jätä pois
 	On	Käytössä
 	Only Web Colors	Vain verkkovärit
+	Only you can make this change, with your own click or key press. An automation client can't.	Vain sinä voit tehdä tämän muutoksen omalla napsautuksellasi tai näppäinpainalluksellasi. Automaatio-ohjelma ei voi tehdä sitä.
 	Opacity	Peittävyys
 	Opacity:	Peittävyys:
 	Open	Avaa
@@ -629,6 +661,7 @@ theme	Appearance	Ulkoasu
 	Press keys…	Paina näppäimiä…
 	Pressure	Paine
 	Preview	Esikatselu
+	Preview of {family} unavailable	Fontin {family} esikatselu ei ole saatavilla
 	Previous	Edellinen
 	Previous Page	Edellinen sivu
 	Previous page	Edellinen sivu
@@ -671,11 +704,13 @@ theme	Appearance	Ulkoasu
 	Relative Colorimetric	Suhteellinen kolorimetrinen
 	Relief	Korkokuva
 	Remove	Poista
+	Remove {family}?	Poistetaanko {family}?
 	Rename	Nimeä uudelleen
 	Rename Group…	Nimeä ryhmä uudelleen…
 	Rename Style	Nimeä tyyli uudelleen
 	Repeat	Toisto
 	Replace	Korvaa
+	Replace {family}?	Korvataanko {family}?
 	Reselect	Valitse uudelleen
 	Reset	Palauta
 	Reset Preferences	Palauta asetukset
@@ -698,6 +733,8 @@ theme	Appearance	Ulkoasu
 	Roundness:	Pyöreys:
 	Rulers	Viivaimet
 	Rulers & Grids	Viivaimet ja ruudukot
+	Same name installed	Samanniminen asennettu
+	Samples load when you reconnect.	Näytteet ladataan, kun yhteys palautuu.
 	Sandstone	Hiekkakivi
 	Saturation	Kylläisyys
 	Save	Tallenna
@@ -723,6 +760,7 @@ theme	Appearance	Ulkoasu
 	Security	Suojaus
 	Segments	Segmentit
 	Select	Valitse
+	Select a font to see its styles.	Valitse fontti, niin näet sen tyylit.
 	Select All	Valitse kaikki
 	Select Objects	Valitse objektit
 	Select:	Valitse:
@@ -752,7 +790,10 @@ theme	Appearance	Ulkoasu
 	Show Grid	Näytä ruudukko
 	Show Guides	Näytä apuviivat
 	Show in Folder	Näytä kansiossa
+	Show Installed	Näytä asennetut
+	Show License Text	Näytä lisenssiteksti
 	Show Mesh	Näytä verkko
+	Show Notice	Näytä oikeudellinen ilmoitus
 	Show Rulers	Näytä viivaimet
 	Show Tool Tips	Näytä työkaluvihjeet
 	Show:	Näytä:
@@ -777,6 +818,7 @@ theme	Appearance	Ulkoasu
 	Soft	Pehmeä
 	Soft Light	Pehmeä valo
 	Softness	Pehmeys
+	Some styles haven't been copied to your system's fonts folder yet	Joitakin tyylejä ei ole vielä kopioitu järjestelmän fonttikansioon
 	Sort	Lajittele
 	Source code on GitHub	Lähdekoodi GitHubissa
 	Spaces	Välilyönnit
@@ -831,6 +873,12 @@ theme	Appearance	Ulkoasu
 	Text	Teksti
 	Text:	Teksti:
 	Texture	Tekstuuri
+	The font list offered is older than the one in use, so it wasn't used.	Tarjottu fonttiluettelo on vanhempi kuin käytössä oleva, joten sitä ei otettu käyttöön.
+	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	Seuraavien fonttiperheiden fontteja ei voitu päivittää järjestelmän fonttikansioon: {families}. Näet syyn avaamalla fonttiperheen.
+	The list on this computer is damaged. Your installed fonts still work.	Tällä tietokoneella oleva luettelo on vioittunut. Asennetut fontit toimivat edelleen.
+	The {source} family of this name is installed. Install offers to replace it.	Samanniminen fonttiperhe on jo asennettu lähteestä {source}. Asenna tarjoutuu korvaamaan sen.
+	There are no font files to remove.	Poistettavia fonttitiedostoja ei ole.
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	Tämä fonttiperhe on peräisin lisäämästäsi lähteestä ({url}). Craft ei arvioi lähteen fontteja eikä niiden lisenssejä.
 	Threshold	Kynnys
 	Tile	Vierekkäin
 	Tile Size	Laatan koko
@@ -851,6 +899,7 @@ theme	Appearance	Ulkoasu
 	Transparent	Läpinäkyvä
 	Trap…	Ylitäyttö…
 	Triangle	Kolmio
+	Try {family} again	Yritä uudelleen: {family}
 	Twirl	Pyöritä
 	Twist	Kierre
 	Type	Teksti
@@ -894,14 +943,26 @@ theme	Appearance	Ulkoasu
 	Working CMYK	Työ-CMYK
 	Workspace	Työtila
 	Yellow	Keltainen
+	You're offline	Ei verkkoyhteyttä
 	Your changes will be lost if you don't save them.	Muutokset menetetään, jos niitä ei tallenneta.
 	Zoom	Zoomaa
 	Zoom In	Lähennä
 	Zoom Out	Loitonna
 	Zoom Tool	Zoomaustyökalu
+	{family} can't be installed	Fonttia {family} ei voi asentaa
+	{family} couldn't be removed: {error}	Fonttia {family} ei voitu poistaa: {error}
+	{family} from {installed} is being installed. When that is done, you can replace it with the {source} version.	Fonttia {family} asennetaan lähteestä {installed}. Kun asennus on valmis, voit korvata fontin lähteen {source} versiolla.
+	{family} is already installed from {installed}. Replace it with the {source} version?	{family} on jo asennettu lähteestä {installed}. Korvataanko se lähteen {source} versiolla?
+	{family} is installed.	{family} on asennettu.
+	{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app.	Fontin {family} koko on {size}, ja se ladataan palvelimelta {host}, joka kuuluu lisäämällesi lähteelle {source}. Vastauksesi koskee kaikkia ArtCraft-sovelluksia.
+	{family} is {size} from {source}. Your answer applies to every ArtCraft app.	Fontin {family} koko on {size}, ja se ladataan lähteestä {source}. Vastauksesi koskee kaikkia ArtCraft-sovelluksia.
 @plural	{n} byte|{n} bytes	{n} tavu|{n} tavua
 @plural	{n} commit|{n} commits	{n} commit|{n} commitia
 @plural	{n} item|{n} items	{n} kohde|{n} kohdetta
 @plural	{n} Layer|{n} Layers	{n} taso|{n} tasoa
 @plural	{n} step|{n} steps	{n} vaihe|{n} vaihetta
+	{shown} of {total} families	Fonttiperheitä: {shown}/{total}
+	{styles}, {size}	{styles}, {size}
+	{what}, {percent}% of {size}	{what}, {percent} % / {size}
+	{what}: {error}	{what}: {error}
 	● Recording	● Tallennetaan
