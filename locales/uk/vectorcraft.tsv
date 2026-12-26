@@ -182,6 +182,7 @@
 @msg	a preset named `{_1}` exists	набір з іменем `{_1}` вже існує
 	A saved copy of the selected preset	Збережена копія вибраного набору
 @msg	a slice size must be a positive number of points	розмір фрагмента має бути позитивним числом пунктів
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Джерела, які ви додаєте, ніхто не перевіряє: додавайте лише ті індекси, яким довіряєте. Кожен шрифт усе одно звіряється зі своїм індексом перед використанням.
 @msg	a spine keeps at least two points	вісь зберігає як мінімум дві точки
 @msg	a stream runs past the end	потік виходить за кінець
 @msg	a stream's length is wrong	довжина потоку неправильна
@@ -200,6 +201,7 @@
 	Activate Document	Активувати документ
 	Active Perspective Plane	Активна площина перспективи
 @msg	add a format to export	додайте формат для експорту
+	Add a source	Додати джерело
 	Add Anchor (Pen)	Додати опорну точку (Перо)
 	Add Anchor Point	Додати опорну точку
 	Add Anchor Point Tool	Інструмент «Додати опорну точку»
@@ -232,6 +234,7 @@
 	Add to Selection	Додати до виділення
 	Add to the Current Shortcuts	Додати до поточних сполучень клавіш
 	Add Used Colors	Додати використані кольори
+	Added. It downloads once downloads are allowed.	Додано. Джерело завантажиться, щойно завантаження буде дозволено.
 	Additional Fonts Folder	Папка додаткових шрифтів
 	Additional Plug-ins Folder	Папка додаткових модулів
 	Adjust Adjoining Width Points	Налаштувати суміжні точки ширини
@@ -258,7 +261,8 @@
 	Align:	Вирівнювання:
 	Alignment Guides	Напрямні вирівнювання
 	All Artwork Above	Весь малюнок вище
-	All colours are within the CMYK gamut	Усі кольори входять у колірне охоплення CMYK
+	All categories	Усі категорії
+@msg	All colors are within the CMYK gamut	Усі кольори входять у колірне охоплення CMYK
 	All in One Folder	Усе в одну теку
 	All on Active Artboard	Все на активній монтажній області
 	All on Same Layers	Все на тих же шарах
@@ -266,9 +270,13 @@ file-filter	All placeable files	Усі файли, які можна розмі�
 	All printer's marks	Усі друкарські мітки
 file-filter	All readable files	Усі файли, які можна прочитати
 	All Scripts	Усі писемності
+	All sources	Усі джерела
 	All Text Objects	Усі текстові об’єкти
 	All the art	Весь малюнок
 	All Tools	Усі інструменти
+	Allow downloads to update	Щоб оновити, дозвольте завантаження
+	Allow font downloads	Дозволити завантаження шрифтів
+	Alphabet	Абетка
 @msg	already editing a pattern	вже редагується візерунок
 	Alt:	Alt:
 	Alter Paths for Appearance	Змінювати контури для оформлення
@@ -297,6 +305,8 @@ file-filter	All readable files	Усі файли, які можна прочит
 	Anti-aliasing:	Згладжування:
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art або type
 	Any Kind	Будь-який тип
+	Any language	Будь-яка мова
+	Any script	Будь-яка писемність
 	Appearance	Оформлення
 	Appearance Attribute	Атрибут оформлення
 	Appearance Item	Елемент оформлення
@@ -382,6 +392,7 @@ file-filter	All readable files	Усі файли, які можна прочит
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	шлях автоматизації відхилено: перехід угору (..) з папки, якої не існує: {path}
 @msg	automation path rejected: path is empty	шлях автоматизації відхилено: шлях порожній
 @msg	automation path rejected: reserved device names are not allowed: {path}	шлях автоматизації відхилено: зарезервовані імена пристроїв не дозволені: {path}
+	Available to all apps	Доступно всім програмам
 	Average…	Усереднити…
 	Away from the Line	Далі від лінії
 	Axis	Вісь
@@ -499,6 +510,7 @@ axis	Both	Обидві
 @msg	can't parse shortcut `{c}`	не вдалося розібрати поєднання `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	не вдалося розібрати поєднання `{s}` для `{k}`
 	Can't print these settings: see the Summary	Неможливо надрукувати такі параметри: див.
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Немає зв’язку із сервером перегляду {server}: {error}. Перевірте адресу в розділі «Налаштування → Додатково».
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	не вдалося зберегти версію {0}: VectorCraft записує версії від {MIN_VERSION} до {VERSION}
 	Can't save “{name}”.	Не вдається зберегти «{name}».
 @msg	can't write .{ext} images	не вдалося записати зображення .{ext}
@@ -523,6 +535,7 @@ axis	Both	Обидві
 	Change to Global Rulers	Переключити на глобальні лінійки
 	Change to Left-to-Right Layout	Переключити на макет зліва направо
 	Change to Right-to-Left Layout	Переключити на макет праворуч наліво
+	Changed since added	Змінено після додавання
 	Changed since the last Refresh.	Змінено з моменту останнього оновлення.
 	Changes allowed:	Дозволені зміни:
 	Changes made since it was last saved will be lost.	Зміни, зроблені після останнього збереження, будуть втрачені.
@@ -568,8 +581,10 @@ axis	Both	Обидві
 	Clear Amount	Чисті ділянки
 	Clear Appearance	Очистити оформлення
 	Clear Events	Очистити події
+	Clear Filters	Очистити фільтри
 	Clear Overrides	Очистити перевизначення
 	Clear Recent Files	Очистити список останніх файлів
+	Clear Search	Очистити пошук
 	Click	Клацніть
 	Click an anchor point	Клацніть опорну точку
 	Click or drag	Клацніть або перетягніть
@@ -609,7 +624,7 @@ axis	Both	Обидві
 @msg	closing needs three anchors	для замикання потрібні три опорні точки
 	Clumped	Грудки
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Кольори CMYK друкуються зі своїми значеннями; якщо вимкнено, вони також проходять через налаштування кольору.
+	CMYK colors print with their own values; off, they go through the color settings too.	Кольори CMYK друкуються зі своїми значеннями; якщо вимкнено, вони також проходять через налаштування кольору.
 	Collapse Panels to Icons	Згорнути панелі до піктограм
 	Collapse to Icons	Згорнути до піктограм
 	Collect for Export	Зібрати для експорту
@@ -670,7 +685,7 @@ axis	Both	Обидві
 	Compiled script: ask its author for the .jsx file	Скомпільований сценарій: попросіть в автора файл .jsx
 	Complement	Додатковий
 	Complexity:	Складність:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Складові кольори перетворюються за цим профілем; кольороподіл також виконується за ним, якщо це профіль CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Складові кольори перетворюються за цим профілем; кольороподіл також виконується за ним, якщо це профіль CMYK.
 	Compound Path	Складений контур
 @msg	compound paths can only contain paths	складені контури можуть містити лише контури
 	Compress (RLE)	Стиснути (RLE)
@@ -750,15 +765,22 @@ axis	Both	Обидві
 @msg	could not decode image: {0}	не вдалося декодувати зображення: {0}
 	Couldn't copy to the system clipboard: {e}	Не вдалося скопіювати до системного буфера обміну: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Не вдалося скопіювати до системного буфера обміну: {e}
+	Couldn't copy to your system's fonts folder: {error}	Не вдалося скопіювати до системної папки шрифтів: {error}
+	Couldn't download	Не вдалося завантажити
+	Couldn't install	Не вдалося встановити
 	Couldn't paste from the clipboard: {e}	Не вдалося вставити з буфера обміну: {e}
 @msg	Couldn't paste from the clipboard: {e}	Не вдалося вставити з буфера обміну: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Не вдалося помістити {name}: документ, у який його перетягли, було закрито
 @msg	Couldn't place {name}: {e}	Не вдалося помістити {name}: {e}
 @msg	Couldn't read {name}: {e}	Неможливо прочитати {name}: {e}
+	Couldn't remove	Не вдалося видалити
 	Couldn't save recovery data: {e}	Не вдалося зберегти дані відновлення: {e}
 @msg	Couldn't save recovery data: {e}	Не вдалося зберегти дані відновлення: {e}
+	Couldn't update system fonts	Не вдалося оновити системні шрифти
 	Couldn't {} {name}: {e}	Не вдалося {} {name}: {e}
 	Cove	Викружка
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager завантажує сімейство {family} ({size}) з {host}, сервера джерела {source}, яке додали ви, і перевіряє кожен файл перед використанням.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager завантажує сімейство {family} ({size}) з джерела {source} і перевіряє кожен файл перед використанням.
 	Craquelure	Кракелюри
 	Craquelure…	Кракелюри…
 	Create Compound Path From Ellipses	Створити складений контур з еліпсів
@@ -903,6 +925,7 @@ axis	Both	Обидві
 	Delete “{name}”?	Видалити "{name}"?
 	Depth:	Глибина:
 	Descender	Виносний елемент вниз
+	Designed by {designer}	Дизайн: {designer}
 	Design…	Дизайн…
 	Desired	Бажане
 	Destination Folder:	Папка призначення:
@@ -983,11 +1006,16 @@ axis	Both	Обидві
 	Double-click to insert	Двічі клацніть для вставки
 	Double-click to rename	Двічі клацніть для перейменування
 	Double-click to target the contents	Двічі клацніть, щоб вибрати вміст як об’єкт
+	Download from {source}?	Завантажити з джерела {source}?
 	Download:	Завантаження:
 @msg	Downloaded {_1} file(s)	Завантажено файли: {_1}
 	Downloaded {what}	Завантажено: {what}
 @msg	Downloaded {what}	Завантажено: {what}
 	Downloaded {} file(s)	Завантажено файлів: {}
+	Downloading	Завантаження
+	Downloading the sources…	Завантаження джерел…
+	Downloads are off	Завантаження вимкнено
+	Downloads stay allowed until you turn them off.	Завантаження залишатиметься дозволеним, доки ви його не вимкнете.
 	Draft	Чорнове
 	Drag	Перетягніть
 	Drag a handle	Перетягніть маркер
@@ -1142,6 +1170,7 @@ axis	Both	Обидві
 	Even	Однаково
 	Event:	Подія:
 	Every (minutes)	Кожен (хвилин)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Усі програми Craft використовують шрифти зі сховища шрифтів. Системні шрифти додають і видаляють засобами самої системи.
 @msg	every numbered name for it is taken in the Fonts folder	усі нумеровані імена для нього вже зайняті в папці Fonts
 @msg	every numbered name for {name} is taken in the document's folder	усі нумеровані імена для {name} уже зайняті в папці документа
 	Every option is at its default.	Усі параметри мають значення за промовчанням.
@@ -1230,6 +1259,7 @@ axis	Both	Обидві
 	Eyedropper Options	Параметри піпетки
 	Eyedropper Picks Up:	Піпетка бере:
 	Eyedropper: click the art to sample the stop's colour	Піпетка: натисніть на малюнок, щоб взяти колір точки переходу
+	Families	Сімейства шрифтів
 	Farsi	Фарсі
 	Feather	Feather
 	Feather…	Розтушування…
@@ -1333,11 +1363,21 @@ file-filter	Flattener presets	Набори зведення
 	Font Family:	Сімейство шрифтів:
 	Font List	Список шрифтів
 	Font Preview Size	Розмір попереднього перегляду шрифту
+	Font previews are unavailable	Перегляд шрифтів недоступний
+	Font sources	Джерела шрифтів
+	Font store	Сховище шрифтів
 	Font Style:	Накреслення:
+@id	fontPicker.classScript	Каліграфічні
+@id	fontPicker.formatVariable	Варіативний
 	Fonts in Document	Шрифти у документі
 	Fonts in Document: {count}	Шрифти у документі: {count}
 	fonts not copied: {fonts}	шрифти не скопійовано: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Зразок невстановленого шрифту з’явиться, коли ви відкриєте його перегляд. Доки ви не дасте дозволу, нічого не завантажується.
 	Fonts whose licence doesn't allow embedding are not copied.	Шрифти, ліцензія яких не допускає використання, не копіюються.
+	Fonts you install from Browse go here, for every Craft app.	Тут з’являються шрифти, які ви встановлюєте на вкладці «Огляд», для всіх програм Craft.
+@id	fontsBrowse.tabInstalled	Встановлені
+@id	fontsBrowse.variable	Варіативний
+@id	fontsPanel.display	Акцидентні
 	For Fractions:	Для дробових частин:
 	Force	Примусово
 	Forced Line Break	Примусовий розрив рядка
@@ -1353,6 +1393,7 @@ file-filter	Flattener presets	Набори зведення
 @msg	freeform line {i} must be an array of point indices	довільна лінія {i} має бути масивом індексів точок
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	довільній точці {i} потрібні `at` [x, y] та допустимий `color`
 	Frequencies and angles are the output device's to apply.	Частоти та кути застосовуються пристроєм виведення.
+	From each font's source, only when you install or preview a font.	Із джерела кожного шрифту й лише тоді, коли ви встановлюєте або переглядаєте шрифт.
 	from the format's public description	за загальнодоступним описом формату
 	from your earlier imports	з ваших попередніх імпортів
 	Front	Спереду
@@ -1448,6 +1489,7 @@ file-filter	Flattener presets	Набори зведення
 	Hand-Drawn	Намальований від руки
 @msg	handle must be in or out	handle має бути in або out
 	Handles	Маркери
+	Handwriting	Рукописні
 	Harmony Rules:	Правила гармонії:
 	Harmony Sets	Набори гармонії
 	Help › Search Commands…	Довідка › Пошук команд…
@@ -1507,7 +1549,7 @@ axis	Horizontal	Горизонтальна
 	Horizontal Plane	Горизонтальна площина
 	Horizontal Scale %	Масштаб по горизонталі, %
 	Horizontal:	По горизонталі:
-	How colours outside the press's gamut are separated.	Як розділяються кольори поза кольорового охоплення друкарської машини.
+	How colors outside the press's gamut are separated.	Як розділяються кольори поза кольорового охоплення друкарської машини.
 	Hyphen Limit:	Межа переносів:
 	Hyphenate	Розставляти переноси
 	Hyphenate Capitalized Words	Переносити слова з великої літери
@@ -1573,6 +1615,7 @@ axis	Horizontal	Горизонтальна
 	Includes	Підключені файли
 	Includes itself	Підключає сам себе
 	Increase Font Size by Five Steps	Збільшити розмір шрифту на п’ять кроків
+	Index address	Адреса індексу
 @msg	index must be a number or first, previous, next or last	index має бути числом або first, previous, next, last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index повинен бути числом або first, previous, next, last, а не `{other}`
 @msg	index must be ≥ 0	index не може бути від’ємним
@@ -1589,8 +1632,17 @@ axis	Horizontal	Горизонтальна
 	Insert Special Character	Вставити спеціальний символ
 	Insert Whitespace Character	Вставити символ пропуску
 	Inspect Object	Перевірити об’єкт
+	Install	Встановити
+	Install for All Apps	Встановити для всіх програм
+	Install for Craft Apps Only	Встановити лише для програм Craft
+	Install {family}	Встановити {family}
+	Install {style}	Встановити {style}
+	Installed	Встановлено
+	Installed from {source}	Встановлено з джерела {source}
+	Installed on this system	Встановлено в цій системі
 @msg	Installed plug-in {_1}	Встановлено модуль {_1}
 	Installed plug-in {}	Встановлено модуль {}
+	Installing	Встановлення
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	встановлення з файлу недоступне у вебверсії; передайте модуль як `dataBase64`
 	Intensity:	Інтенсивність:
 	Intent:	Призначення:
@@ -1671,14 +1723,17 @@ mark-style	Japanese	Японський
 	Justify with last line aligned right	Вирівняти за шириною, останній рядок — праворуч
 	Keep a link to an image file instead of only embedding it	Зберігати зв’язок із файлом зображення замість простого впровадження
 	Keep both sides the same width	Зберігати однакову ширину обох сторін
+	Keep fonts in Craft apps only	Зберігати шрифти лише в програмах Craft
 	Keep Formatting	Зберігати форматування
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Зберігайте тут графіку, кольори й стилі тексту, щоб використовувати їх у будь-якому документі. Бібліотеки зберігаються на цьому комп’ютері — обліковий запис не потрібен.
+	Keep in Craft apps only	Залишити лише в програмах Craft
 	Keep Original	Зберегти оригінал
 	Keep Plain Text	Зберігати простий текст
 	Keep selected	Залишати вибраним
 	Keep the pasted color as a new swatch with a numbered name.	Зберігати вставлений колір як новий зразок із номерним ім’ям.
 	Keep this row's colors (exclude)	Зберегти кольори цього рядка (виключити)
 	Keep visible surfaces only when expanding	Під час розгортання зберігати лише видимі поверхні
+	Kept in Craft apps only	Лише в програмах Craft
 	Kerning (0 = Auto)	Кернінг (0 = авто)
 	Key Color:	Ключовий колір:
 	Keyboard Increment	Крок клавіатури
@@ -1693,6 +1748,7 @@ mark-style	Japanese	Японський
 	Lab Spot Colors:	Плашкові кольори Lab:
 	Lab Values	Значення Lab
 @msg	lang must be one of {_1}	lang має бути одним з: {_1}
+	Languages · {n}	Мови · {n}
 	Large Gaps	Великі проміжки
 	Large List View	Великий список
 	Large Tabs	Великі вкладки
@@ -1732,6 +1788,7 @@ mark-style	Japanese	Японський
 @msg	library panel `{given}` isn't open	панель бібліотеки `{given}` не відкрита
 	Library Panel Options	Параметри панелі бібліотеки
 	Library:	Бібліотека:
+	License	Ліцензія
 	Ligatures are off while the text is tracked.	Лігатури вимкнено, поки для тексту заданий трекінг.
 3d	Light	Світло
 lighting	Light	Світло
@@ -1808,7 +1865,9 @@ lighting	Light	Світло
 	Load Text into Clipboard	Завантажити текст у буфер обміну
 	Load Texture…	Завантажити текстуру…
 	Loaded Texture	Завантажена текстура
+	Loading fonts…	Завантаження шрифтів…
 @msg	Loading VectorCraft…	Завантаження VectorCraft…
+	Loading…	Завантаження…
 	Loads native code	Завантажує нативний код
 	Local Libraries	Локальні бібліотеки
 	Locate Object	Знайти об’єкт
@@ -1818,6 +1877,7 @@ lighting	Light	Світло
 	Lock Station Point	Заблокувати точку стояння
 	Lock Variables	Заблокувати змінні
 	Longest:	Найдовший:
+	Looking for installed fonts…	Пошук встановлених шрифтів…
 	Lossless (lossy WebP isn't available yet)	Без втрат (WebP із втратами поки недоступний)
 	Lossy:	Із втратами:
 	LZW Compression	Стиснення LZW
@@ -1831,6 +1891,7 @@ lighting	Light	Світло
 	Make a theme on Create and save it.	Створіть тему в розділі «Створити» та збережіть її.
 	Make all bleed settings the same	Зробити всі параметри вильоту однаковими
 	Make and Expand	Створити та розібрати
+	Make available to all apps	Зробити доступним усім програмам
 	Make Blend	Створити перехід
 	Make Clipping Mask	Створити відсічну маску
 	Make Compound Path	Створити складений контур
@@ -1931,6 +1992,7 @@ lighting	Light	Світло
 	Mojikumi	Mojikumi
 	Mojikumi Set	Набір mojikumi
 	Monochrome images	Монохромні зображення
+	Monospace	Моноширинні
 	Monospaced	Моноширинний
 	More Align options	Додаткові параметри вирівнювання
 	More Options	Додаткові параметри
@@ -2093,6 +2155,7 @@ lighting	Light	Світло
 	No filter plug-ins installed	Модулі фільтрів не встановлено
 	No fonts are available.	Шрифти недоступні.
 @msg	No fonts are missing in this document	У цьому документі немає відсутніх шрифтів
+	No fonts match	Немає відповідних шрифтів
 @msg	no format to export to	немає формату для експорту
 @msg	no free recovery area	немає вільної області відновлення
 @msg	no gradient stop or freeform point is selected	не виділено ні точку переходу градієнта, ні довільну точку
@@ -2103,6 +2166,7 @@ lighting	Light	Світло
 	No Group	Без групи
 @msg	no history to clear	немає історії для очищення
 	No images	Немає зображень
+	No installed fonts match	Немає відповідних встановлених шрифтів
 @msg	no interaction in progress	немає взаємодії у процесі
 	No items in this library match “{query}”.	У цій бібліотеці немає елементів, що відповідають «{query}».
 @msg	no key object	немає ключового об’єкта
@@ -2145,6 +2209,7 @@ lighting	Light	Світло
 @msg	no selected slice in the image: select slices, or save all of them	у зображенні не виділено фрагмент: виділіть фрагменти або збережіть все
 @msg	no selection bounds	у виділення немає кордонів
 @msg	no slice selected	фрагмент не виділено
+	No styles	Немає стилів
 @msg	no such action	такої дії немає
 @msg	no such anchor	такої опорної точки немає
 @msg	no such artboard	такої монтажної області немає
@@ -2194,16 +2259,21 @@ lighting	Light	Світло
 @msg	not a VectorCraft file: {0}	не є файлом VectorCraft: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	не є набором поєднань клавіш VectorCraft (відсутнє `overrides`)
 @msg	not an EMF or WMF file	не є файлом EMF або WMF
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Не скопійовано до системної папки шрифтів: файл {file} уже містить шрифт з іменем {name}
+	Not copied to your system's fonts folder: {file} is in the way	Не скопійовано до системної папки шрифтів: заважає файл {file}
+	Not curated	Не перевірено
 	Not followed: outside the script's folder	Пропущено: поза папкою сценарію
 	Not found	Не знайдено
 @msg	not found	не знайдено
 @msg	not in pattern editing mode	не в режимі редагування візерунка
 	not known yet	ще невідомо
+	Not Now	Не зараз
 	Not read	Не прочитано
 	Not read: a limit was reached	Не прочитано: досягнуто межі
 	Not valid UTF-8: unreadable bytes were replaced	Недійсний UTF-8: нечитабельні байти замінено
 	Note:	Примітка:
 @msg	nothing encoded	нічого не закодовано
+	Nothing is installed until you allow downloads.	Доки ви не дозволите завантаження, нічого не встановлюється.
 	Nothing is selected. Select the art to export, then open this tab again.	Нічого не виділено. Виділіть об’єкти для експорту й знову відкрийте цю вкладку.
 	Nothing matches the Show filter.	Нічого не відповідає фільтру "Показати".
 @msg	nothing selected	нічого не виділено
@@ -2218,6 +2288,7 @@ lighting	Light	Світло
 @msg	nothing to undo	нічого скасовувати
 @msg	nothing to warp	нічого деформувати
 @msg	nothing to wrap	нічого обтікати
+	Notice	Правове повідомлення
 	Nudge	Зрушити
 	Nudge in Perspective	Зрушити у перспективі
 	Number (####)	Номер (####)
@@ -2256,6 +2327,7 @@ lighting	Light	Світло
 	Off-Axis Right	Під кутом праворуч
 	Off-Axis Top	Під кутом згори
 	Off: an editable copy of its art, embedded in this document.	Вимк.: редагована копія графіки, вбудована в цей документ.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Вимкнено: кнопка «Встановити» також копіює шрифти до системної папки шрифтів, для всіх програм. Уже встановлені шрифти зберігають власне налаштування.
 	Offset Path	Зміщення контуру
 @msg	Offset Path: select paths	Зміщення контуру: виділіть контури
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	Зміщення контуру: після зміщення від виділених контурів нічого не лишається (зміщення всередину більше за самі фігури)
@@ -2282,6 +2354,7 @@ lighting	Light	Світло
 	One Point Perspective Preset 4	Набір одноточкової перспективи 4
 	One Point Perspective Preset 5	Набір одноточкової перспективи 5
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	у браузері відкриваються лише URL з http, https і mailto, а не «{url}»
+	Only in Craft apps: {reason}	Лише в програмах Craft: {reason}
 @msg	onto must name a floating panel	onto має вказувати плаваючу панель
 @msg	onto must name a panel floating in another group	onto має називати панель, що плаває в іншій групі
 	Opacity & Mask Define Knockout Shape	Непрозорість та маска визначають форму вирізування
@@ -2556,6 +2629,7 @@ effect	Points	Точки
 	Preview	Перегляд
 	Preview (1 inch on the page)	Попередній перегляд (1 дюйм на сторінці)
 	Preview All Layers	Переглянути всі шари
+	Preview downloads this font ({size}) for this session without installing it.	Кнопка «Перегляд» завантажує цей шрифт ({size}) на час сеансу, не встановлюючи його.
 	Preview in Browser	Переглянути у браузері
 	Preview in Browser needs the desktop app (the web downloads files instead)	Перегляд у браузері вимагає настільної програми (web-версія завантажує файли)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Перегляд у браузері вимагає настільної програми (web-версія завантажує файли)
@@ -2741,6 +2815,7 @@ gradient-kind	Radial	Радіальний
 	Remember Import Matches	Запам’ятати зіставлення імпорту
 	Remember My Choices	Запам’ятати мій вибір
 	Remove	Прибрати
+	Remove All	Видалити всі
 	Remove Anchor Points	Забрати опорні точки
 	Remove Asset	Прибрати ресурс
 	Remove blank lines between paragraphs	Прибрати порожні рядки між абзацами
@@ -2748,13 +2823,18 @@ gradient-kind	Radial	Радіальний
 	Remove Color Profile…	Видалити профіль кольору…
 	Remove Effect	Прибрати ефект
 	Remove Guide	Прибрати напрямну
+	Remove it with your system's font tools	Видаліть його засобами системи
 	Remove Item	Прибрати елемент
 	Remove JavaScript File	Прибрати файл JavaScript
 	Remove Plug-in	Забрати модуль
 	Remove Selected Assets	Забрати вибрані ресурси
 	Remove Selected Entry	Прибрати вибраний запис
 	Remove Threading	Прибрати зв’язування
+	Remove {source}	Видалити {source}
+	Remove {style}	Видалити {style}
 	Remove “{keyword}”	Прибрати "{keyword}"
+	Remove…	Видалити…
+	Removing	Видалення
 	Rename Asset	Перейменувати ресурс
 	Rename Character Style	Перейменувати стиль символу
 	Rename Data Set	Перейменувати набір даних
@@ -2838,6 +2918,7 @@ diagnostics	render	відмальовування
 	Restored {} recovered document(s): save them to keep them	Відновлено документів: {}: збережіть їх, щоб залишити
 	Restrict printing, editing and other tasks	Обмежити друк, редагування та інші завдання
 @msg	result would exceed the canvas (coordinates out of range)	результат перевищив би полотно (координати поза діапазоном)
+	Retry	Повторити
 	Reverse Front to Back	Зворотний порядок спереду назад
 	Reverse Gradient	Змінити напрям градієнта
 	Reverse Order	Зворотний порядок
@@ -2900,8 +2981,11 @@ diagnostics	render	відмальовування
 	Same file	Той самий файл
 	Same item as a later row	Той самий елемент, що й у рядку нижче
 	Same size	Той самий розмір
+	Sample	Зразок
 	Sample Color	Взяти зразок кольору
 	Sample Color from Screen	Взяти колір з екрана
+	Sample Text	Зразок тексту
+	Sans serif	Без засічок
 	Sans Serif / Gothic	Sans Serif / Готичний
 	Saturate	Наситити
 	Saturate…	Наситити…
@@ -3037,13 +3121,16 @@ diagnostics	render	відмальовування
 	Screen Mode Controls	Елементи керування режимом екрана
 	Screens	Екрани
 	Scribble…	Каракулі…
+	Script	Писемність
 	Script / Brush	Рукописний / Пензлик
 	Scrub Numeric Fields by Dragging	Змінювати числові поля перетягуванням
 	Search All	Шукати скрізь
 	Search commands and tools	Пошук команд та інструментів
 	Search commands and tools…	Пошук команд та інструментів…
 	Search Commands…	Пошук команд…
+	Search fonts	Пошук шрифтів
 	Search Fonts Folder	Шукати в папці Fonts
+	Search installed fonts	Пошук встановлених шрифтів
 @msg	searching a folder isn't available on the web	пошук у папці недоступний у веб-версії
 	Searching…	Пошук…
 @msg	Second measured segment no longer exists	Другий виміряний сегмент більше не існує
@@ -3121,6 +3208,7 @@ diagnostics	render	відмальовування
 	Selected Styles Only	Тільки вибрані стилі
 	Selected Swatches	Вибрані зразки
 	Selected Swatches Only	Тільки вибрані зразки
+	Selected text	Виділений текст
 	Selection	Виділення
 	Selection & Anchor Display	Відображення виділення та опорних точок
 @msg	selection has no bounds	у виділення немає кордонів
@@ -3129,12 +3217,14 @@ diagnostics	render	відмальовування
 	Send to Current Layer	Надіслати на поточний шар
 	Sends messages to other apps	Надсилає повідомлення іншим програмам
 @msg	Sent to {_1}	Відправлено до {_1}
+	Sentence	Речення
 	Sentence case	Як у реченні
 	Separate colors into rows	Розділити кольори по рядках
 	Separate several keywords with commas.	Розділяйте ключові слова комами.
 	Separations list the document's inks here: one page per ink that prints.	Тут перелічено фарби документа для кольороподілу: одна сторінка на кожну фарбу, що друкується.
 	Separations Preview	Перегляд кольороподілу
 	Serialize Document	Серіалізувати документ
+	Serif	Із засічками
 	Serif / Mincho	Serif / Mincho
 	Server-side (.map)	Серверна частина (.map)
 	Set 1	Набір 1
@@ -3198,6 +3288,7 @@ diagnostics	render	відмальовування
 	Show Color Groups	Показати групи кольорів
 	Show Color Swatches	Показати колірні зразки
 	Show Corner Widget	Показати кутовий віджет
+	Show Details	Показати подробиці
 	Show East Asian Options	Показати параметри східноазійських мов
 	Show Edges	Показати краї
 	Show Embedded	Показати впроваджені
@@ -3434,6 +3525,7 @@ file-filter	Swatch libraries	Бібліотеки зразків
 	Symbolism Tool	Інструмент «Символізм»
 	Symbolism Tools Options	Параметри інструментів символів
 	Syntax newer than ES3	Синтаксис, новіший за ES3
+	System fonts are removed with your system's own font tools.	Системні шрифти видаляють засобами самої системи.
 	System Layout	Системний макет
 	System Title Bar	Системний рядок заголовка
 @msg	t, dx and dy must be finite	t, dx і dy мають бути скінченними
@@ -3480,6 +3572,7 @@ file-filter	Templates	Шаблони
 @msg	the Color Picker is not open	палітра кольорів не відкрита
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	стислий файл розпаковується в обсяг більший, ніж читає VectorCraft ({_1} МБ документа, {_2} МБ на зображення)
 @msg	the compressed file unpacks to more than {_1} MB	стислий файл розпаковується більш ніж {_1} МБ
+	The Craft apps only setting couldn't be applied: {error}	Не вдалося застосувати налаштування «лише в програмах Craft»: {error}
 	The dialog was closed before its file dialog answered	Діалогове вікно було закрито раніше, ніж відповіло його вікно вибору файлу
 @msg	the document has never been saved	документ ніколи не зберігався
 @msg	the document has no artboard	у документі немає монтажної області
@@ -3490,6 +3583,7 @@ file-filter	Templates	Шаблони
 @msg	the document has no symbols	у документі немає символів
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	документ завеликий для збереження зі стиском ({0}): збережіть його з вимкненим параметром «Використовувати стиск»
 	The document was closed while its file dialog was open	Документ було закрито, поки було відкрито його вікно вибору файлу
+	The download setting couldn't be saved: {error}	Не вдалося зберегти налаштування завантаження: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	в кресленні немає компонування `{_1}` (є {_2})
 @msg	the drawing is no longer loaded	креслення більше не завантажено
 @msg	the drawing is too large to open	креслення занадто великі для відкриття
@@ -3508,6 +3602,7 @@ file-filter	Templates	Шаблони
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	шари файлу не прочитано з його даних для редагування ({_1}): їх взято з його PDF-частини
 @msg	the file's preview header points outside the file	заголовок попереднього перегляду файлу вказує за межі файлу
 @msg	the files come to more than 1 GB: add fewer at a time	файли займають понад 1 ГБ: додавайте менше за раз
+	The font indexes can't be read: {error}	Не вдається прочитати індекси шрифтів: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	Графічний процесор, обраний першим, не зміг показати вікно, тому VectorCraft запустився знову на {summary}
 @msg	The graphics were lost and couldn't be restarted.	Графіку було втрачено, і її не вдалося перезапустити.
 @msg	The graphics were lost and have been restarted	Графіка була втрачена та перезапущена
@@ -3519,6 +3614,7 @@ file-filter	Templates	Шаблони
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	Зображення трасовано в розмірі {_1} × {_2} пікселів, зменшене з {_3} × {_4} (щонайбільше {_5} мегапікселів).
 @msg	the image's pixels can't be read	не вдається прочитати пікселі зображення
 @msg	the image's pixels don't match its size	пікселі зображення не відповідають його розміру
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	Індекс за цією адресою відрізняється від того, який було завантажено звідси вперше. Перевірте джерело, перш ніж встановлювати з нього шрифти.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Попередній запуск VectorCraft завершився на {name} до появи вікна, тому VectorCraft запустився на {summary}. Щоб знову спробувати цей графічний процесор, змініть Налаштування › Продуктивність › Графічний процесор або запустіть застосунок із заданою змінною WGPU_BACKEND
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Попередній запуск VectorCraft завершився під час переліку графічних процесорів, тому VectorCraft запустився на {summary} лише з OpenGL. Щоб знову спробувати інші графічні інтерфейси, змініть Налаштування › Продуктивність › Графічний процесор або запустіть застосунок із заданою змінною WGPU_BACKEND
 @msg	the layer has no objects to clip by	у шарі немає об’єктів для обрізки
@@ -3561,6 +3657,8 @@ file-filter	Templates	Шаблони
 @msg	the selection has no URL (or they differ)	виділення немає URL (або вони різняться)
 @msg	the selection isn't in perspective	виділення не в перспективі
 @msg	The shape is too complex for a 3D effect	Фігура надто складна для 3D-ефекту
+	The source couldn't be added: {error}	Не вдалося додати джерело: {error}
+	The source couldn't be removed: {error}	Не вдалося видалити джерело: {error}
 @msg	the spine has no segments	в осі немає сегментів
 @msg	the stroke has no weight	у обведення немає товщини
 @msg	the SVG's elements are nested more than {0} deep	елементи SVG вкладено глибше ніж на {0} рівнів
@@ -3577,6 +3675,7 @@ file-filter	Templates	Шаблони
 	Third Space	Третя шпація
 	Third Vanishing Point:	Третя точка сходу:
 	This document already has a swatch named “{name}” with another color.	У цьому документі вже є зразок «{name}» з іншим кольором.
+	This family comes from a source you added. Craft doesn't review it.	Це сімейство походить із джерела, яке додали ви. Craft його не перевіряє.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	цей файл збережений без сумісності з PDF, і його дані редагування не вдається прочитати ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	PostScript цього файлу неможливо прочитати ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	цей формат містить одну монтажну область: експортуйте кілька як PDF або за допомогою document.exportForScreens
@@ -3687,6 +3786,8 @@ file-filter	Templates	Шаблони
 	Trim View	Перегляд з підрізуванням
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	Справжній колір вимагає версії 2004 або новіше: записується найближчий із 256 кольорів.
 @msg	truncated	усічено
+	Try Again	Повторити
+	Try another name.	Спробуйте іншу назву.
 	Turn off Data Recovery for complex documents	Вимкнути відновлення даних для складних документів
 	Tweak…	Налаштування…
 	Twirl Rate:	Швидкість закручування:
@@ -3711,6 +3812,7 @@ file-filter	Templates	Шаблони
 diagnostics	ui	інтерфейс
 	UI Brightness	Яскравість інтерфейсу
 	UI Scaling	Масштаб інтерфейсу
+	Unavailable	Недоступно
 	Unbind Variable	Відв'язати змінну
 	Undo {name}	Скасувати {name}
 	Undo {}	Скасувати {}
@@ -3778,9 +3880,12 @@ diagnostics	ui	інтерфейс
 	Update Links	Оновити зв’язки
 	Update Modified Links	Оновити змінені зв’язки
 	Update Selection	Оновити виділення
+	Update sources	Оновити джерела
 @msg	Updated {_1} image(s)	Оновлено зображень: {_1}
 @msg	Updated {_1} linked file(s) changed on disk	Оновлено пов’язаних файлів, змінених на диску: {_1}
 	Updated {} image(s)	Оновлено зображень: {}
+	Updating system fonts	Оновлення системних шрифтів
+	Upstream: {url}	Початковий проєкт: {url}
 	URL:	URL:
 	Use 	Використати 
 	Use Artboards	Використовувати монтажні області
@@ -3922,6 +4027,8 @@ axis	Vertical	Вертикальна
 	Yards	Ярди
 	Your browser downloads the files (several as one .zip).	Ваш браузер завантажує файли (кілька — одним архівом .zip).
 	Your changes will be lost if you don't save them.	Якщо не зберегти, зміни будуть втрачені.
+	Your system's fonts folder couldn't be updated: {error}	Не вдалося оновити системну папку шрифтів: {error}
+	Your text	Ваш текст
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Ваші незбережені зміни зберігаються у цьому браузері: перезавантажте сторінку, щоб повернути їх.
 	Zig Zag…	Зигзаг…
 @msg	zipped 32-bit PSD image data with prediction can't be read	32-бітні дані зображення PSD зі стисненням ZIP із передбаченням не читаються
@@ -3969,15 +4076,18 @@ axis	Vertical	Вертикальна
 @msg	{label}: select paths	{label}: виділіть контури
 @msg	{label}: select paths, compound paths, groups or text	{label}: виділіть контури, складені контури, групи або текст
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} і ще {n}
 	{name} (spot)	{name} (плашковий)
 @msg	{name}: CRC mismatch	{name}: розбіжність CRC
 @msg	{name}: no local header	{name}: немає локального заголовка
 @msg	{name}: no such recovery entry	{name}: такого запису відновлення немає
 @plural	{n} area highlighted|{n} areas highlighted	Підсвічено {n} область|Підсвічено {n} області|Підсвічено {n} областей
 @plural	{n} color|{n} colors	{n} колір|{n} кольори|{n} кольорів
+@plural	{n} family|{n} families	{n} сімейство|{n} сімейства|{n} сімейств
 @plural	{n} fill|{n} fills	{n} заливка|{n} заливки|{n} заливок
 @msg	{n} font file(s) are now in {folder}	Файлів шрифтів тепер у {folder}: {n}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	Файлів шрифтів тепер у {folder}: {n}; не вдалося додати {failed}: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	Не вдалося завантажити {n} джерело шрифтів|Не вдалося завантажити {n} джерела шрифтів|Не вдалося завантажити {n} джерел шрифтів
 @msg	{n} font(s) aren't available here: their text shows in another font	тут недоступно шрифтів: {n}; їхній текст показано іншим шрифтом
 @plural	{n} glyph|{n} glyphs	{n} гліф|{n} гліфи|{n} гліфів
 @plural	{n} more export waiting|{n} more exports waiting	Ще {n} експорт в очікуванні|Ще {n} експорти в очікуванні|Ще {n} експортів в очікуванні
@@ -3988,6 +4098,8 @@ axis	Vertical	Вертикальна
 @plural	{n} PR|{n} PRs	{n} PR|{n} PR|{n} PR
 @plural	{n} star|{n} stars	{n} зірка|{n} зірки|{n} зірок
 @plural	{n} stroke|{n} strokes	{n} обведення|{n} обведення|{n} обведень
+@plural	{n} style installed|{n} styles installed	Встановлено {n} стиль|Встановлено {n} стилі|Встановлено {n} стилів
+@plural	{n} style|{n} styles	{n} стиль|{n} стилі|{n} стилів
 	{pages} in all, {count} per copy	усього {pages}, за {count} на копію
 	{page} of {count}	{page} з {count}
 @msg	{path} can't be found: relink it first	{path} не знайдено: спочатку відновіть зв’язок
@@ -4000,12 +4112,16 @@ axis	Vertical	Вертикальна
 	{ready} of {total} ready	Готово: {ready} з {total}
 	{secs} sec	{secs} с
 	{shortcut} with the tool sizes the brush	{shortcut} з інструментом змінює розмір пензля
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (виділення)
 @msg	{tool} isn't in a toolbar group of several tools	{tool} не входить до групи панелі інструментів з кількох інструментів
 	{tool} Options	параметри {tool}
 	{tool} Tool Options	параметри інструменту {tool}
 	{warning}: click to correct to the closest color ({hex})	{warning}: натисніть , щоб виправити найближчий колір ({hex})
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent} %
+	{what}…	{what}…
 	“{file}” is protected by a password.	"{file}" захищений паролем.
 	“{name}” already exists. Replace it?	«{name}» уже існує. Замінити?
 @msg	“{name}” is not a file	«{name}» не є файлом
