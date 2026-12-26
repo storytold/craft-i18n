@@ -1,6 +1,8 @@
 # Drafts of locales/pt-br/cadcraft.tsv: rows not yet accepted by a Reviewer.
 	 ({} times)
 	(1, 2, 4, 8, 16, 32, 64, 128, or 256)
+	0 asks for the height each time text is placed; a fixed height is used for all text in the style.
+	3 Point
 	<Offset>
 	<style overrides>
 	>> Expression
@@ -8,6 +10,7 @@
 	A recovery copy of the drawing with unsaved changes was autosaved.
 	A recovery copy of the open drawing with unsaved changes was autosaved.
 	A segment is too small for the tile capture precision.
+	A text style with this name already exists.
 	Above
 	Above text
 	Add a drawing file as a block library
@@ -56,6 +59,7 @@
 	Before text
 	Below
 	Best fit
+	Big Font
 	Block Libraries
 	Block Library
 	Block name:
@@ -105,6 +109,8 @@
 	Ctrl+Enter to apply
 	Current dimension style: {style}
 	Current Drawing
+	Current text style
+	Current text style: {style}
 	Dash
 	Dashes
 	Datum triangle
@@ -186,6 +192,7 @@
 	Enter clipping option
 	Enter color name or number (1-255)
 	Enter column type
+	Enter decimal places of accuracy (0 to 16)
 	Enter distance between rows or specify unit cell (---)
 	Enter file name
 	Enter first angle constraint
@@ -229,10 +236,12 @@
 	Enter name of block to sync
 	Enter name of breakline symbol block (. for the built-in symbol)
 	Enter name of drawing file to recover
+	Enter name of existing block
 	Enter name of layout to copy
 	Enter name of layout to delete
 	Enter name of linetype file
 	Enter name of new layout
+	Enter name of output file
 	Enter name of scale to delete
 	Enter name of script file
 	Enter name of viewport configuration to restore
@@ -346,6 +355,8 @@
 	Fix any errors detected?
 	folder
 	Folder or file
+	Font Name
+	Font Style
 	Fraction format
 	Fractional stacked
 	Front
@@ -389,6 +400,7 @@
 	Keep the files and ask again next time
 	Kept in this drawing only.
 	Kept in this drawing, which plots with it. The plot styles folder has a file of the same name, listed apart.
+	Keyboard Shortcuts...
 	Large Icons
 	Leader arrow
 	Leave the default template empty to start from a blank drawing.
@@ -404,6 +416,7 @@
 	Match case
 	Lower tolerance
 	Match object
+	Match text orientation to layout
 	Measure angles clockwise?
 	Measurement
 	Medium Icons
@@ -429,6 +442,8 @@
 	New name
 	New plot style table
 	New style name
+	New Text Style
+	New UCS
 	New...
 	Next Drawing
 	Next point (Press ENTER to end tracking)
@@ -439,6 +454,7 @@
 	No file picker available for import.
 	No mark: undo everything?
 	No objects selected and no command running:
+	Not available yet: CADCraft doesn't keep this setting.
 	Nothing found
 	No table: object properties
 	Not stacked
@@ -446,6 +462,7 @@
 	Number of objects to move
 	Object selected is not a polyline. Do you want to turn it into one?
 	Objects selected and no command running:
+	Oblique Angle
 	Obliquing
 	Only the file is renamed: drawings that keep a copy of the table keep its old name.
 	Only the first {n} are shown.
@@ -466,6 +483,7 @@
 	Override...
 	Overrides the dimension style. Right-click to use the style's value.
 	Page number
+	Paper Text Height
 	Paper units
 	Part of CADCraft failed, and the app kept running.
 	Part of CADCraft keeps failing, so it can't continue.
@@ -672,7 +690,9 @@
 	Specify the angle to fill (+=ccw, -=cw)
 	Specify the distance between columns (|||)
 	Specify the incrementing elevation between rows
+	Specify the new angle
 	Specify the pattern origin
+	Specify the reference angle
 	Specify third point
 	Specify tolerance
 	Specify total width
@@ -682,6 +702,7 @@
 	Specify zoom scale factor
 	Start from
 	Start with
+	Style Name
 	Styles in use
 	Suppress arrows
 	Symbols and Arrows
@@ -708,7 +729,12 @@
 	The file is removed from the plot styles folder. Undo doesn't bring it back. Drawings that keep a copy of the table still plot with it.
 	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.
 	The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly.
+	The height must be a number, 0 or more.
+	The oblique angle must be between -85 and 85 degrees.
+	The style was not renamed: {reason}
+	The style {style} has been modified. Do you want to save your changes?
 	The table is removed from this drawing. Undo brings it back.
+	The width factor must be above 0 and at most 100.
 	There is no plot styles folder here: tables are kept in the drawing.
 	Thicken
 	This block is already in the drawing, so its definition is used.
@@ -736,6 +762,7 @@
 	Unnamed
 	Upper tolerance
 	Upside down
+	Use Big Font
 	Use for Model
 	Use landing
 	Use spaces between dashes: positive draws, negative skips, zero marks a dot.
@@ -745,12 +772,14 @@
 	Values typed at the command line work too
 	Variable
 	Verify each name to be purged?
+	Vertical text isn't available yet.
 	What one paper-space unit is on this layout
 	Where should the data go?
 	While a command runs, a quick click is Enter and a longer click opens the shortcut menu.
 	While a command runs:
 	Whole words
 	Who Has
+	Width Factor
 	Windows desktop
 	With
 	With no command running, a quick click repeats the last command or runs what was typed.
@@ -764,3 +793,4 @@
 @plural	{n} object selected|{n} objects selected
 @plural	{n} object|{n} objects
 	{objects} written to "{path}".
+	{style} (annotative)
