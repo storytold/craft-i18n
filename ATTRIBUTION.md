@@ -2382,3 +2382,7 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## Brazilian Portuguese GridCraft missing strings (2026-12-26)
+
+Added 423 active Brazilian Portuguese rows to `locales/pt-br/gridcraft.tsv` (413 consolidated from open PRs #604 by danilo-aguiar-br and #909 by alosslessdev, plus 10 newly authored clean-room translations), all verified against `storytold/gridcraft@e21e9d49` and `storytold/craft-libs@fdb4b222`. No native-speaker review is recorded for the newly authored and draft entries; 422 eligible rows are listed in `drafts/pt-br/gridcraft.tsv`.
