@@ -184,6 +184,7 @@ swatch	[Registration]	[レジストレーション]
 @msg	a preset named `{_1}` exists	`{_1}` という名前のプリセットはすでに存在します
 	A saved copy of the selected preset	選択したプリセットの保存済みの複製
 @msg	a slice size must be a positive number of points	スライスのサイズはポイント単位の正の数にしてください
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	追加するソースは審査されていません。信頼できるインデックスだけを追加してください。その場合も、すべてのフォントは使用前にインデックスと照合されます。
 @msg	a spine keeps at least two points	スパインには少なくとも 2 つのポイントが必要です
 @msg	a stream runs past the end	ストリームがファイルの末尾を超えています
 @msg	a stream's length is wrong	ストリームの長さが正しくありません
@@ -202,6 +203,7 @@ swatch	[Registration]	[レジストレーション]
 	Activate Document	ドキュメントをアクティブにする
 	Active Perspective Plane	アクティブな遠近面
 @msg	add a format to export	書き出す形式を追加してください
+	Add a source	ソースを追加
 	Add Anchor (Pen)	アンカーポイントを追加 (ペン)
 	Add Anchor Point	アンカーポイントを追加
 	Add Anchor Point Tool	アンカーポイントの追加ツール
@@ -234,6 +236,7 @@ swatch	[Registration]	[レジストレーション]
 	Add to Selection	選択範囲に追加
 	Add to the Current Shortcuts	現在のショートカットに追加
 	Add Used Colors	使用中のカラーを追加
+	Added. It downloads once downloads are allowed.	追加しました。このソースは、ダウンロードを許可すると取得されます。
 	Additional Fonts Folder	追加フォントフォルダー
 	Additional Plug-ins Folder	追加プラグインフォルダー
 	Adjust Adjoining Width Points	隣接する幅ポイントを調整
@@ -262,7 +265,8 @@ swatch	[Registration]	[レジストレーション]
 	Alignment:	整列:
 	All	すべてを選択
 	All Artwork Above	前面のすべてのアートワーク
-	All colours are within the CMYK gamut	すべてのカラーが CMYK の色域内です
+	All categories	すべてのカテゴリー
+@msg	All colors are within the CMYK gamut	すべてのカラーが CMYK の色域内です
 	All in One Folder	すべて 1 つのフォルダーに
 	All on Active Artboard	作業アートボードのすべてを選択
 	All on Same Layers	同じレイヤー上のすべて
@@ -270,9 +274,13 @@ file-filter	All placeable files	配置できるすべてのファイル
 	All printer's marks	すべてのトンボと情報
 file-filter	All readable files	読み込めるすべてのファイル
 	All Scripts	すべての文字
+	All sources	すべてのソース
 	All Text Objects	すべてのテキストオブジェクト
 	All the art	すべてのアート
 	All Tools	すべてのツール
+	Allow downloads to update	更新するにはダウンロードを許可してください
+	Allow font downloads	フォントのダウンロードを許可
+	Alphabet	アルファベット
 @msg	already editing a pattern	すでにパターンを編集中です
 	Alt:	代替テキスト:
 	Alter Paths for Appearance	外観を保つためにパスを変更
@@ -302,6 +310,8 @@ swatch	Amber	アンバー
 	Anti-aliasing:	アンチエイリアス:
 @msg	antiAlias `{id}`: none, art or type	antiAlias に `{id}` は指定できません: none、art、type のいずれかを指定してください
 	Any Kind	すべての種類
+	Any language	すべての言語
+	Any script	すべての文字体系
 	Appearance	アピアランス
 	Appearance Attribute	アピアランス属性
 	Appearance Item	アピアランス項目
@@ -386,6 +396,7 @@ swatch	Aqua	アクア
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	自動化のパスを拒否しました: 存在しないフォルダーから上の階層 (..) へ移動しています: {path}
 @msg	automation path rejected: path is empty	自動化のパスを拒否しました: パスが空です
 @msg	automation path rejected: reserved device names are not allowed: {path}	自動化のパスを拒否しました: 予約済みのデバイス名は使用できません: {path}
+	Available to all apps	すべてのアプリで利用可能
 	Average…	平均…
 	Away from the Line	寸法線から離す
 	Axis	軸
@@ -511,6 +522,7 @@ swatch	Brown	ブラウン
 @msg	can't parse shortcut `{c}`	ショートカット `{c}` を解釈できません
 @msg	can't parse shortcut `{s}` for `{k}`	`{k}` のショートカット `{s}` を解釈できません
 	Can't print these settings: see the Summary	この設定ではプリントできません。「サマリー」を確認してください
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	プレビューサーバー {server} に接続できません: {error}。「環境設定 → 詳細」でアドレスを確認してください。
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	バージョン {0} では保存できません: VectorCraft で保存できるのはバージョン {MIN_VERSION} から {VERSION} までです
 	Can't save “{name}”.	「{name}」を保存できません。
 @msg	can't write .{ext} images	.{ext} 画像は書き出せません
@@ -534,6 +546,7 @@ swatch	Brown	ブラウン
 	Change to Global Rulers	グローバル定規に変更
 	Change to Left-to-Right Layout	左から右のレイアウトに変更
 	Change to Right-to-Left Layout	右から左のレイアウトに変更
+	Changed since added	追加後に変更あり
 	Changed since the last Refresh.	前回の更新以降に変更されています。
 	Changes allowed:	許可する変更:
 	Changes made since it was last saved will be lost.	最後に保存した後の変更は失われます。
@@ -582,8 +595,10 @@ swatch	Chocolate	チョコレート
 	Clear Amount	クリア量
 	Clear Appearance	アピアランスを消去
 	Clear Events	イベントを消去
+	Clear Filters	フィルターを解除
 	Clear Overrides	オーバーライドを消去
 	Clear Recent Files	最近使用したファイルを消去
+	Clear Search	検索をクリア
 	Click	クリック
 	Click an anchor point	アンカーポイントをクリック
 	Click or drag	クリックまたはドラッグ
@@ -623,7 +638,7 @@ swatch	Chocolate	チョコレート
 @msg	closing needs three anchors	閉じるには 3 つのアンカーポイントが必要です
 	Clumped	集合
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK カラーは元の値のままプリントされます。オフにすると、カラー設定も経由します。
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK カラーは元の値のままプリントされます。オフにすると、カラー設定も経由します。
 swatch	Coffee	コーヒー
 	Collapse Panels to Icons	パネルをアイコンに折りたたむ
 	Collapse to Icons	アイコンに折りたたむ
@@ -687,7 +702,7 @@ swatch	Coffee	コーヒー
 	Compiled script: ask its author for the .jsx file	コンパイル済みスクリプト：作成者に .jsx ファイルを依頼してください
 	Complement	補色
 	Complexity:	複雑さ:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	コンポジットカラーはこのプロファイルに変換されます。CMYK プロファイルの場合は、分版にも使用されます。
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	コンポジットカラーはこのプロファイルに変換されます。CMYK プロファイルの場合は、分版にも使用されます。
 	Compound Path	複合パス
 @msg	compound paths can only contain paths	複合パスに含められるのはパスだけです
 	Compress (RLE)	圧縮 (RLE)
@@ -768,15 +783,22 @@ swatch	Copper	カッパー
 @msg	could not decode image: {0}	画像をデコードできませんでした: {0}
 	Couldn't copy to the system clipboard: {e}	システムのクリップボードにコピーできませんでした：{e}
 @msg	Couldn't copy to the system clipboard: {e}	システムのクリップボードにコピーできませんでした: {e}
+	Couldn't copy to your system's fonts folder: {error}	システムのフォントフォルダーにコピーできませんでした: {error}
+	Couldn't download	ダウンロードできませんでした
+	Couldn't install	インストールできませんでした
 	Couldn't paste from the clipboard: {e}	クリップボードからペーストできませんでした：{e}
 @msg	Couldn't paste from the clipboard: {e}	クリップボードから貼り付けられませんでした: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	{name} を配置できませんでした: ドロップ先のドキュメントは閉じられています
 @msg	Couldn't place {name}: {e}	{name} を配置できませんでした: {e}
 @msg	Couldn't read {name}: {e}	{name} を読み込めませんでした: {e}
+	Couldn't remove	削除できませんでした
 	Couldn't save recovery data: {e}	復帰用データを保存できませんでした：{e}
 @msg	Couldn't save recovery data: {e}	復帰用データを保存できませんでした: {e}
+	Couldn't update system fonts	システムフォントを更新できませんでした
 	Couldn't {} {name}: {e}	{name} を{}できませんでした：{e}
 	Cove	凹面
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager は、追加したソース {source} のサーバー {host} から {family} ({size}) をダウンロードし、使う前にすべてのファイルを確認します。
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager は {source} から {family} ({size}) をダウンロードし、使う前にすべてのファイルを確認します。
 	Craquelure	クラッキング
 	Craquelure…	クラッキング…
 	Create Compound Path From Ellipses	楕円形から複合パスを作成
@@ -923,6 +945,7 @@ swatch	Cyan Green	シアングリーン
 	Depth	奥行き
 	Depth:	深さ:
 	Descender	ディセンダ
+	Designed by {designer}	デザイン: {designer}
 	Design…	デザイン…
 	Desired	最適
 	Destination Folder:	出力先フォルダー:
@@ -1006,11 +1029,16 @@ swatch	Cyan Green	シアングリーン
 	Double-click to insert	ダブルクリックで挿入
 	Double-click to rename	ダブルクリックで名前を変更
 	Double-click to target the contents	ダブルクリックで内容をターゲット
+	Download from {source}?	{source} からダウンロードしますか？
 	Download:	ダウンロード:
 @msg	Downloaded {_1} file(s)	{_1} 個のファイルをダウンロードしました
 	Downloaded {what}	{what} をダウンロードしました
 @msg	Downloaded {what}	{what} をダウンロードしました
 	Downloaded {} file(s)	{} 個のファイルをダウンロードしました
+	Downloading	ダウンロード中
+	Downloading the sources…	ソースをダウンロード中…
+	Downloads are off	ダウンロードはオフです
+	Downloads stay allowed until you turn them off.	ダウンロードは、オフにするまで許可されたままです。
 	Drag	ドラッグ
 	Drag a handle	ハンドルをドラッグ
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	アートをここにドラッグするか、選択して＋をクリックします。Alt を押すと、複数のオブジェクトを 1 つのアセットにします。
@@ -1164,6 +1192,7 @@ swatch	Espresso	エスプレッソ
 	Even	均等
 	Event:	イベント:
 	Every (minutes)	間隔 (分)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	フォントストアのフォントはすべての Craft アプリで使えます。システムフォントの追加と削除は、システムのフォント管理ツールで行います。
 @msg	every numbered name for it is taken in the Fonts folder	Fonts フォルダーでは、このファイルの番号付きの名前がすべて使われています
 @msg	every numbered name for {name} is taken in the document's folder	ドキュメントのフォルダーでは、{name} の番号付きの名前がすべて使われています
 	Every option is at its default.	すべてのオプションが初期値です。
@@ -1250,6 +1279,7 @@ swatch	Espresso	エスプレッソ
 	Eyedropper Options	スポイトオプション
 	Eyedropper Picks Up:	スポイトの抽出:
 	Eyedropper: click the art to sample the stop's colour	スポイト: アートをクリックして分岐点のカラーをサンプル
+	Families	ファミリー
 	Farsi	ペルシャ数字
 	Feather	Feather
 	Feather…	ぼかし…
@@ -1350,11 +1380,21 @@ file-filter	Flattener presets	分割・統合プリセット
 	Font Family:	フォントファミリー:
 	Font List	フォントリスト
 	Font Preview Size	フォントプレビューのサイズ
+	Font previews are unavailable	フォントのプレビューを利用できません
+	Font sources	フォントソース
+	Font store	フォントストア
 	Font Style:	フォントスタイル:
+@id	fontPicker.classScript	スクリプト
+@id	fontPicker.formatVariable	バリアブル
 	Fonts in Document	ドキュメント内のフォント
 	Fonts in Document: {count}	ドキュメントのフォント：{count}
 	fonts not copied: {fonts}	コピーされなかったフォント：{fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	インストールしていないフォントは、プレビューするとサンプルが表示されます。許可するまで何もダウンロードされません。
 	Fonts whose licence doesn't allow embedding are not copied.	埋め込みが許可されていないライセンスのフォントはコピーされません。
+	Fonts you install from Browse go here, for every Craft app.	「探す」からインストールしたフォントがここに表示され、すべての Craft アプリで使えます。
+@id	fontsBrowse.tabBrowse	探す
+@id	fontsBrowse.variable	バリアブル
+@id	fontsPanel.display	ディスプレイ
 	For Fractions:	端数の処理:
 	Force	強制
 	Forced Line Break	強制改行
@@ -1371,6 +1411,7 @@ file-filter	Flattener presets	分割・統合プリセット
 @msg	freeform line {i} must be an array of point indices	フリーフォームのライン {i} にはポイントのインデックスの配列を指定してください
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	フリーフォームのポイント {i} には `at` [x, y] と有効な `color` が必要です
 	Frequencies and angles are the output device's to apply.	線数と角度は出力デバイス側で適用されます。
+	From each font's source, only when you install or preview a font.	各フォントのソースから、フォントをインストールまたはプレビューするときにだけダウンロードします。
 	from the format's public description	形式の公開されている説明より
 	from your earlier imports	以前の読み込みより
 	Front	正面
@@ -1468,6 +1509,7 @@ swatch	Green	グリーン
 	Hand-Drawn	手描き風
 @msg	handle must be in or out	handle には in または out を指定してください
 	Handles	ハンドル
+	Handwriting	手書き
 	Hard	強い禁則
 	Harmony Rules:	ハーモニールール:
 	Harmony Sets	ハーモニーセット
@@ -1528,7 +1570,7 @@ effect	Horizontal	水平
 	Horizontal Plane	水平面
 	Horizontal Scale %	水平比率 %
 	Horizontal:	水平方向:
-	How colours outside the press's gamut are separated.	印刷機の色域外のカラーの分版方法です。
+	How colors outside the press's gamut are separated.	印刷機の色域外のカラーの分版方法です。
 	Hyphen Limit:	連続ハイフンの上限:
 	Hyphenate	ハイフネーション
 	Hyphenate Capitalized Words	大文字で始まる単語をハイフネーション
@@ -1593,6 +1635,7 @@ effect	Horizontal	水平
 	Includes	インクルード
 	Includes itself	自身をインクルードしています
 	Increase Font Size by Five Steps	フォントサイズを5段階大きく
+	Index address	インデックスのアドレス
 @msg	index must be a number or first, previous, next or last	index には数値、または first、previous、next、last のいずれかを指定してください
 @msg	index must be a number or first, previous, next or last, not `{other}`	index には数値、または first、previous、next、last のいずれかを指定してください (`{other}` は指定できません)
 @msg	index must be ≥ 0	index には 0 以上の数値を指定してください
@@ -1610,8 +1653,17 @@ swatch	Indigo	インディゴ
 	Insert Special Character	特殊文字を挿入
 	Insert Whitespace Character	空白文字を挿入
 	Inspect Object	オブジェクトを調査
+	Install	インストール
+	Install for All Apps	すべてのアプリ用にインストール
+	Install for Craft Apps Only	Craft アプリ専用にインストール
+	Install {family}	{family} をインストール
+	Install {style}	{style} をインストール
+	Installed	インストール済み
+	Installed from {source}	{source} からインストール済み
+	Installed on this system	このシステムにインストール済み
 @msg	Installed plug-in {_1}	プラグイン {_1} をインストールしました
 	Installed plug-in {}	プラグイン {} をインストールしました
+	Installing	インストール中
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	Web 版ではファイルパスからはインストールできないため、モジュールは `dataBase64` で渡してください
 	Intensity:	強度:
 	Intent:	インテント:
@@ -1690,14 +1742,17 @@ mark-style	Japanese	日本式
 	Justify with last line aligned right	両端揃え (最終行右揃え)
 	Keep a link to an image file instead of only embedding it	画像ファイルを埋め込むだけでなくリンクも保持
 	Keep both sides the same width	両側を同じ幅に保つ
+	Keep fonts in Craft apps only	フォントを Craft アプリ内のみに保つ
 	Keep Formatting	書式を保持
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	グラフィック、カラー、テキストスタイルをここに保存すると、どのドキュメントでも使えます。ライブラリはこのコンピューターに保存され、アカウントは不要です。
+	Keep in Craft apps only	Craft アプリ内のみに保つ
 	Keep Original	オリジナルを保持
 	Keep Plain Text	テキストのみを保持
 	Keep selected	選択を保持
 	Keep the pasted color as a new swatch with a numbered name.	ペーストしたカラーを、番号付きの名前で新規スウォッチとして残します。
 	Keep this row's colors (exclude)	この行のカラーを保持 (除外)
 	Keep visible surfaces only when expanding	アピアランス分割時に見える面だけを保持
+	Kept in Craft apps only	Craft アプリ内のみに保持
 	Kerning (0 = Auto)	カーニング (0 = 自動)
 	Key Color:	キーカラー:
 	Keyboard Increment	キー入力
@@ -1713,6 +1768,7 @@ mark-style	Japanese	日本式
 	Landscape	横置き
 @msg	lang must be one of {_1}	lang には {_1} のいずれかを指定してください
 	Language	表示言語
+	Languages · {n}	言語 · {n}
 	Large Gaps	大きい間隔
 	Large List View	大きいリスト表示
 	Large Tabs	大きいタブ
@@ -1752,6 +1808,7 @@ mark-style	Japanese	日本式
 @msg	library panel `{given}` isn't open	ライブラリパネル `{given}` は開いていません
 	Library Panel Options	ライブラリパネルオプション
 	Library:	ライブラリ:
+	License	ライセンス
 	Ligatures are off while the text is tracked.	テキストにトラッキングが設定されている間、合字は無効です。
 	Light	明るい
 3d	Light	ライト
@@ -1826,7 +1883,9 @@ swatch	Lime	ライム
 	Load Text into Clipboard	テキストをクリップボードに読み込む
 	Load Texture…	テクスチャを読み込み…
 	Loaded Texture	読み込んだテクスチャ
+	Loading fonts…	フォントを読み込み中…
 @msg	Loading VectorCraft…	VectorCraft を読み込んでいます…
+	Loading…	読み込み中…
 	Loads native code	ネイティブコードを読み込む
 	Local Libraries	ローカルライブラリ
 	Locate Object	オブジェクトを検索
@@ -1836,6 +1895,7 @@ swatch	Lime	ライム
 	Lock Station Point	視点をロック
 	Lock Variables	変数をロック
 	Longest:	最長:
+	Looking for installed fonts…	インストール済みのフォントを探しています…
 	Lossless (lossy WebP isn't available yet)	ロスレス (非可逆 WebP は未対応)
 	Lossy:	圧縮率:
 	LZW Compression	LZW 圧縮
@@ -1849,6 +1909,7 @@ swatch	Magenta	マゼンタ
 	Make a theme on Create and save it.	「作成」でテーマを作成して保存します。
 	Make all bleed settings the same	すべての裁ち落とし設定を同じにする
 	Make and Expand	作成して拡張
+	Make available to all apps	すべてのアプリで使えるようにする
 	Make Blend	ブレンドを作成
 	Make Clipping Mask	クリッピングマスクを作成
 	Make Compound Path	複合パスを作成
@@ -1948,6 +2009,7 @@ swatch	Magenta	マゼンタ
 	Modified:	更新日:
 	Mojikumi Set	文字組み
 	Monochrome images	モノクロイメージ
+	Monospace	等幅
 	Monospaced	等幅
 	More Align options	その他の整列オプション
 	More Options	その他のオプション
@@ -2106,6 +2168,7 @@ swatch	Magenta	マゼンタ
 	No filter plug-ins installed	フィルタープラグインはインストールされていません
 	No fonts are available.	使用できるフォントがありません。
 @msg	No fonts are missing in this document	このドキュメントには見つからないフォントはありません
+	No fonts match	一致するフォントはありません
 @msg	no format to export to	書き出し形式が指定されていません
 @msg	no free recovery area	空いている復帰用領域がありません
 @msg	no gradient stop or freeform point is selected	グラデーションの分岐点またはフリーフォームポイントが選択されていません
@@ -2116,6 +2179,7 @@ swatch	Magenta	マゼンタ
 	No Group	グループなし
 @msg	no history to clear	消去するヒストリーがありません
 	No images	画像がありません
+	No installed fonts match	一致するインストール済みフォントはありません
 @msg	no interaction in progress	進行中の操作がありません
 	No items in this library match “{query}”.	このライブラリには「{query}」に一致する項目がありません。
 @msg	no key object	キーオブジェクトが設定されていません
@@ -2158,6 +2222,7 @@ swatch	Magenta	マゼンタ
 @msg	no selected slice in the image: select slices, or save all of them	画像内に選択されたスライスがありません: スライスを選択するか、すべてのスライスを保存してください
 @msg	no selection bounds	選択範囲に境界がありません
 @msg	no slice selected	スライスが選択されていません
+	No styles	スタイルなし
 @msg	no such action	指定されたアクションが見つかりません
 @msg	no such anchor	指定されたアンカーポイントが見つかりません
 @msg	no such artboard	指定されたアートボードが見つかりません
@@ -2207,16 +2272,21 @@ swatch	Magenta	マゼンタ
 @msg	not a VectorCraft file: {0}	VectorCraft ファイルではありません: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	VectorCraft のショートカットセットではありません (`overrides` がありません)
 @msg	not an EMF or WMF file	EMF ファイルでも WMF ファイルでもありません
+	Not copied to your system's fonts folder: {file} already has the font name {name}	システムのフォントフォルダーにコピーしませんでした: {file} が既にフォント名 {name} を使用しています
+	Not copied to your system's fonts folder: {file} is in the way	システムのフォントフォルダーにコピーしませんでした: 同じ名前のファイル {file} が既にあります
+	Not curated	未審査
 	Not followed: outside the script's folder	読み込み対象外：スクリプトのフォルダーの外
 	Not found	見つかりません
 @msg	not found	見つかりません
 @msg	not in pattern editing mode	パターン編集モードではありません
 	not known yet	未確定
+	Not Now	後で
 	Not read	読み込んでいません
 	Not read: a limit was reached	読み込んでいません：上限に達しました
 	Not valid UTF-8: unreadable bytes were replaced	有効な UTF-8 ではありません：読み取れないバイトを置き換えました
 	Note:	メモ:
 @msg	nothing encoded	何もエンコードされませんでした
+	Nothing is installed until you allow downloads.	ダウンロードを許可するまで、何もインストールされません。
 	Nothing is selected. Select the art to export, then open this tab again.	何も選択されていません。書き出すアートを選択してから、このタブを開き直してください。
 	Nothing matches the Show filter.	表示フィルターに一致する項目がありません。
 @msg	nothing selected	何も選択されていません
@@ -2231,6 +2301,7 @@ swatch	Magenta	マゼンタ
 @msg	nothing to undo	取り消す操作がありません
 @msg	nothing to warp	ワープするものがありません
 @msg	nothing to wrap	まとめるものがありません
+	Notice	帰属情報
 	Nudge	微調整
 	Nudge in Perspective	遠近で微調整
 	Number (####)	番号（####）
@@ -2268,6 +2339,7 @@ swatch	Ocean	オーシャン
 	Off-Axis Right	斜め（右）
 	Off-Axis Top	斜め（上面）
 	Off: an editable copy of its art, embedded in this document.	オフ：アートの編集可能なコピーをこのドキュメントに埋め込みます。
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	オフ: インストールすると、フォントをシステムのフォントフォルダーにもコピーし、すべてのアプリで使えるようにします。インストール済みのフォントは、それぞれの設定のままです。
 	Offset Path	パスのオフセット
 @msg	Offset Path: select paths	パスのオフセット: パスを選択してください
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	パスのオフセット: オフセットすると選択したパスが何も残りません (内側へのオフセットがシェイプより大きい)
@@ -2292,6 +2364,7 @@ swatch	Ocean	オーシャン
 	One Point Perspective Preset 4	1 点遠近法プリセット 4
 	One Point Perspective Preset 5	1 点遠近法プリセット 5
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	ブラウザーで開けるのは http、https、mailto の URL だけです: 「{url}」は開けません
+	Only in Craft apps: {reason}	Craft アプリ内のみ: {reason}
 @msg	onto must name a floating panel	onto にフローティングパネルを指定してください
 @msg	onto must name a panel floating in another group	onto には、別のグループでフローティングしているパネルを指定してください
 	Opacity & Mask Define Knockout Shape	不透明度とマスクで抜き形状を定義
@@ -2564,6 +2637,7 @@ swatch	Pink	ピンク
 	Press a key…	キーを押してください…
 	Preview (1 inch on the page)	プレビュー（ページ上の 1 インチ）
 	Preview All Layers	すべてのレイヤーをプレビュー
+	Preview downloads this font ({size}) for this session without installing it.	プレビューでは、このフォント ({size}) をこのセッションの間だけダウンロードし、インストールはしません。
 	Preview in Browser	ブラウザーでプレビュー
 	Preview in Browser needs the desktop app (the web downloads files instead)	ブラウザーでプレビューにはデスクトップアプリが必要です (Web アプリではファイルがダウンロードされます)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	「ブラウザーでプレビュー」にはデスクトップアプリが必要です (Web 版では代わりにファイルをダウンロードします)
@@ -2753,6 +2827,7 @@ swatch	Red	レッド
 @msg	Reload the page to go on (changes not saved yet may be lost).	続けるにはページを再読み込みしてください (未保存の変更は失われる場合があります)。
 	Remember Import Matches	読み込み時の対応付けを記憶
 	Remember My Choices	選択内容を記憶
+	Remove All	すべて削除
 	Remove Anchor Points	アンカーポイントの削除
 	Remove Asset	アセットを削除
 	Remove blank lines between paragraphs	段落間の空白行を削除
@@ -2760,13 +2835,18 @@ swatch	Red	レッド
 	Remove Color Profile…	カラープロファイルを削除…
 	Remove Effect	効果を削除
 	Remove Guide	ガイドを削除
+	Remove it with your system's font tools	システムのフォント管理ツールで削除してください
 	Remove Item	項目を削除
 	Remove JavaScript File	JavaScript ファイルを削除
 	Remove Plug-in	プラグインを削除
 	Remove Selected Assets	選択したアセットを削除
 	Remove Selected Entry	選択した項目を削除
 	Remove Threading	スレッドを解除
+	Remove {source}	{source} を削除
+	Remove {style}	{style} を削除
 	Remove “{keyword}”	「{keyword}」を削除
+	Remove…	削除…
+	Removing	削除中
 	Rename Asset	アセット名を変更
 	Rename Character Style	文字スタイル名を変更
 	Rename Data Set	データセットの名前を変更
@@ -2850,6 +2930,7 @@ diagnostics	render	描画
 	Restored {} recovered document(s): save them to keep them	復元したドキュメント {} 個を開きました：残すには保存してください
 	Restrict printing, editing and other tasks	印刷、編集などの操作を制限
 @msg	result would exceed the canvas (coordinates out of range)	結果がカンバスの範囲を超えます (座標が範囲外です)
+	Retry	再試行
 	Reverse Front to Back	前後を反転
 	Reverse Gradient	グラデーションを反転
 	Reverse Order	逆順
@@ -2913,9 +2994,12 @@ swatch	Rust	ラスト
 	Same file	同じファイル
 	Same item as a later row	後の行と同じ項目
 	Same size	同じサイズ
+	Sample	サンプル
 	Sample Color	カラーをサンプリング
 	Sample Color from Screen	画面からカラーをサンプル
+	Sample Text	サンプルテキスト
 swatch	Sand	サンド
+	Sans serif	サンセリフ
 	Sans Serif / Gothic	ゴシック・サンセリフ
 	Saturate	彩度を調整
 	Saturate…	彩度調整…
@@ -3052,13 +3136,16 @@ swatch	Sand	サンド
 	Screen Mode Controls	スクリーンモードのコントロール
 	Screens	スクリーン
 	Scribble…	落書き…
+	Script	文字体系
 	Script / Brush	筆書体・スクリプト
 	Scrub Numeric Fields by Dragging	ドラッグで数値フィールドを調整
 	Search All	すべてを検索
 	Search commands and tools	コマンドとツールを検索
 	Search commands and tools…	コマンドとツールを検索…
 	Search Commands…	コマンドを検索…
+	Search fonts	フォントを検索
 	Search Fonts Folder	「Fonts」フォルダーを検索
+	Search installed fonts	インストール済みのフォントを検索
 @msg	searching a folder isn't available on the web	Web 版ではフォルダーを検索できません
 	Searching…	検索中…
 @msg	Second measured segment no longer exists	2 番目の測定セグメントはもう存在しません
@@ -3136,6 +3223,7 @@ swatch	Sand	サンド
 	Selected Styles Only	選択したスタイルのみ
 	Selected Swatches	選択したスウォッチ
 	Selected Swatches Only	選択したスウォッチのみ
+	Selected text	選択したテキスト
 	Selection	選択
 	Selection & Anchor Display	選択範囲とアンカーの表示
 @msg	selection has no bounds	選択範囲に境界がありません
@@ -3143,12 +3231,14 @@ swatch	Sand	サンド
 	Send to Current Layer	現在のレイヤーへ送る
 	Sends messages to other apps	ほかのアプリにメッセージを送る
 @msg	Sent to {_1}	{_1} に送信しました
+	Sentence	文
 	Sentence case	文頭のみ大文字
 	Separate colors into rows	カラーを行ごとに分割
 	Separate several keywords with commas.	複数のキーワードはカンマで区切ります。
 	Separations list the document's inks here: one page per ink that prints.	分版では、ドキュメントのインキがここに一覧表示されます。プリントするインキごとに 1 ページになります。
 	Separations Preview	分版プレビュー
 	Serialize Document	ドキュメントをシリアライズ
+	Serif	セリフ
 	Serif / Mincho	明朝・セリフ
 	Server-side (.map)	サーバーサイド (.map)
 	Set 1	セット 1
@@ -3212,6 +3302,7 @@ swatch	Sand	サンド
 	Show Color Groups	カラーグループを表示
 	Show Color Swatches	カラースウォッチを表示
 	Show Corner Widget	コーナーウィジェットを表示
+	Show Details	詳細を表示
 	Show East Asian Options	東アジアのオプションを表示
 	Show Edges	エッジを表示
 	Show Embedded	埋め込みを表示
@@ -3458,6 +3549,7 @@ file-filter	Swatch libraries	スウォッチライブラリ
 	Symbolism Tool	シンボルツール
 	Symbolism Tools Options	シンボルツールオプション
 	Syntax newer than ES3	ES3 より新しい構文
+	System fonts are removed with your system's own font tools.	システムフォントは、システムのフォント管理ツールで削除します。
 	System Layout	システムレイアウト
 	System Title Bar	システムのタイトルバー
 @msg	t, dx and dy must be finite	t、dx、dy には有限の数値を指定してください
@@ -3506,6 +3598,7 @@ file-filter	Templates	テンプレート
 @msg	the Color Picker is not open	カラーピッカーが開いていません
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	圧縮ファイルを展開すると VectorCraft が読み込める量を超えます (ドキュメント {_1} MB、画像 1 枚あたり {_2} MB)
 @msg	the compressed file unpacks to more than {_1} MB	圧縮ファイルを展開すると {_1} MB を超えます
+	The Craft apps only setting couldn't be applied: {error}	「Craft アプリ内のみ」の設定を適用できませんでした: {error}
 	The dialog was closed before its file dialog answered	ファイルダイアログが応答する前にダイアログが閉じられました
 @msg	the document has never been saved	ドキュメントはまだ一度も保存されていません
 @msg	the document has no artboard	ドキュメントにアートボードがありません
@@ -3516,6 +3609,7 @@ file-filter	Templates	テンプレート
 @msg	the document has no symbols	ドキュメントにシンボルがありません
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	ドキュメントが大きすぎて圧縮保存できません ({0}): 「圧縮を使用」をオフにして保存してください
 	The document was closed while its file dialog was open	ファイルダイアログが開いている間にドキュメントが閉じられました
+	The download setting couldn't be saved: {error}	ダウンロードの設定を保存できませんでした: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	図面にレイアウト `{_1}` はありません (含まれるレイアウト: {_2})
 @msg	the drawing is no longer loaded	図面はもう読み込まれていません
 @msg	the drawing is too large to open	図面が大きすぎて開けません
@@ -3534,6 +3628,7 @@ file-filter	Templates	テンプレート
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	編集データからファイルのレイヤーを読み込めませんでした ({_1})。PDF 部分から読み込みます
 @msg	the file's preview header points outside the file	ファイルのプレビューヘッダーがファイルの範囲外を指しています
 @msg	the files come to more than 1 GB: add fewer at a time	ファイルの合計が 1 GB を超えています: 一度に追加するファイルを減らしてください
+	The font indexes can't be read: {error}	フォントのインデックスを読み込めません: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	最初に試したグラフィックスプロセッサーではウィンドウを表示できなかったため、{summary} で VectorCraft を再起動しました
 @msg	The graphics were lost and couldn't be restarted.	グラフィックス機能が利用できなくなり、再起動できませんでした。
 @msg	The graphics were lost and have been restarted	グラフィックス機能が利用できなくなったため、再起動しました
@@ -3545,6 +3640,7 @@ file-filter	Templates	テンプレート
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	画像は {_3} × {_4} から縮小した {_1} × {_2} ピクセルでトレースされました (最大 {_5} メガピクセル)。
 @msg	the image's pixels can't be read	画像のピクセルを読み取れません
 @msg	the image's pixels don't match its size	画像のピクセル数がサイズと一致しません
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	このアドレスのインデックスは、最初にダウンロードしたものと異なります。ここからインストールする前にソースを確認してください。
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	前回の VectorCraft の起動はウィンドウが表示される前に {name} で終了したため、{summary} で起動しました。このグラフィックプロセッサーをもう一度試すには、「環境設定 › パフォーマンス › グラフィックプロセッサー」を変更するか、WGPU_BACKEND を設定して起動してください
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	前回の VectorCraft の起動はグラフィックプロセッサーの一覧を取得している間に終了したため、OpenGL のみを使って {summary} で起動しました。ほかのグラフィックバックエンドをもう一度試すには、「環境設定 › パフォーマンス › グラフィックプロセッサー」を変更するか、WGPU_BACKEND を設定して起動してください
 @msg	the layer has no objects to clip by	レイヤーにクリッピングマスクとして使えるオブジェクトがありません
@@ -3587,6 +3683,8 @@ file-filter	Templates	テンプレート
 @msg	the selection has no URL (or they differ)	選択したオブジェクトに URL がありません (または URL がそれぞれ異なります)
 @msg	the selection isn't in perspective	選択範囲が遠近グリッド上にありません
 @msg	The shape is too complex for a 3D effect	シェイプが複雑すぎるため 3D 効果を適用できません
+	The source couldn't be added: {error}	ソースを追加できませんでした: {error}
+	The source couldn't be removed: {error}	ソースを削除できませんでした: {error}
 @msg	the spine has no segments	スパインにセグメントがありません
 @msg	the stroke has no weight	線に線幅がありません
 @msg	the SVG's elements are nested more than {0} deep	SVG の要素が {0} 階層より深く入れ子になっています
@@ -3603,6 +3701,7 @@ file-filter	Templates	テンプレート
 	Third Space	1/3 スペース
 	Third Vanishing Point:	第 3 消失点:
 	This document already has a swatch named “{name}” with another color.	このドキュメントには、別のカラーの「{name}」という名前のスウォッチがすでにあります。
+	This family comes from a source you added. Craft doesn't review it.	このファミリーは追加したソースのものです。Craft は審査していません。
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	このファイルは PDF 互換性なしで保存されており、編集データを読み込めません ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	このファイルの PostScript を読み込めませんでした ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	この形式で書き出せるアートボードは 1 つだけです: 複数のアートボードは PDF として書き出すか、document.exportForScreens を使用してください
@@ -3710,6 +3809,8 @@ file-filter	Templates	テンプレート
 	Trim View	トリミング表示
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	True Color にはバージョン 2004 以降が必要です。256 色のうち最も近い色で書き出します。
 @msg	truncated	データが途中で切れています
+	Try Again	再試行
+	Try another name.	別の名前を試してください。
 	Turn off Data Recovery for complex documents	複雑なドキュメントではデータ復帰をオフにする
 	Tweak…	ランダム・ひねり…
 	Twirl	旋回
@@ -3736,6 +3837,7 @@ file-filter	Templates	テンプレート
 diagnostics	ui	UI
 	UI Brightness	UI の明るさ
 	UI Scaling	UI のスケーリング
+	Unavailable	利用不可
 	Unbind Variable	変数のバインドを解除
 	Undo {name}	{name}を取り消す
 	Undo {}	{}を取り消す
@@ -3803,9 +3905,12 @@ diagnostics	ui	UI
 	Update Links	リンクを更新
 	Update Modified Links	変更されたリンクを更新
 	Update Selection	選択範囲を更新
+	Update sources	ソースを更新
 @msg	Updated {_1} image(s)	画像を {_1} 枚更新しました
 @msg	Updated {_1} linked file(s) changed on disk	ディスク上で変更された {_1} 個のリンクファイルを更新しました
 	Updated {} image(s)	{} 個の画像を更新しました
+	Updating system fonts	システムフォントを更新中
+	Upstream: {url}	元のプロジェクト: {url}
 	URL:	URL:
 	Use 	メニュー 
 	Use Artboards	アートボードを使用
@@ -3954,6 +4059,8 @@ swatch	White, Black	ホワイト、ブラック
 swatch	Yellow	イエロー
 swatch	Yellow Green	イエローグリーン
 	Your browser downloads the files (several as one .zip).	ブラウザーがファイルをダウンロードします (複数の場合は 1 つの.zip にまとめられます)。
+	Your system's fonts folder couldn't be updated: {error}	システムのフォントフォルダーを更新できませんでした: {error}
+	Your text	任意のテキスト
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	未保存の変更はこのブラウザーに残っています: 復元するにはページを再読み込みしてください。
 	Zig Zag…	ジグザグ…
 @msg	zipped 32-bit PSD image data with prediction can't be read	予測付き ZIP 圧縮の 32 bit PSD 画像データは読み込めません
@@ -4002,15 +4109,18 @@ swatch	Yellow Green	イエローグリーン
 @msg	{label}: select paths	{label}: パスを選択してください
 @msg	{label}: select paths, compound paths, groups or text	{label}: パス、複合パス、グループ、テキストのいずれかを選択してください
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} ほか {n} 件
 	{name} (spot)	{name} (特色)
 @msg	{name}: CRC mismatch	{name}: CRC が一致しません
 @msg	{name}: no local header	{name}: ローカルヘッダーがありません
 @msg	{name}: no such recovery entry	{name}: 復帰用エントリが見つかりません
 @plural	{n} area highlighted|{n} areas highlighted	{n} 個の範囲を強調表示
 @plural	{n} color|{n} colors	{n} 色
+@plural	{n} family|{n} families	{n} ファミリー
 @plural	{n} fill|{n} fills	{n} 個の塗り
 @msg	{n} font file(s) are now in {folder}	{n} 個のフォントファイルが {folder} に入りました
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} 個のフォントファイルが {folder} に入りましたが、{failed} 個は追加できませんでした: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} 件のフォントソースを読み込めませんでした
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} 個のフォントはこの環境では使用できません: テキストは別のフォントで表示されます
 @plural	{n} glyph|{n} glyphs	{n} 個の字形
 @plural	{n} more export waiting|{n} more exports waiting	待機中の書き出し: あと {n} 件
@@ -4582,3 +4692,9 @@ axis	Y Axis	Y 軸
 @msg	{key} must be an array of non-negative integer object ids	{key} は 0 以上の整数のオブジェクト ID の配列である必要があります
 @msg	{key} must be Unix seconds (an integer) or null	{key} は Unix 秒 (整数)または null である必要があります
 @msg	{label} keeps 1 of the document's {n} artboards: the file reopens with one. Turn on Preserve Editing Capabilities to keep them all.	{label} はドキュメントの {n} 個のアートボードのうち 1 個のみを保持します。ファイルを開き直すと、アートボードは 1 つになります。すべて保持するには「編集機能を保持」をオンにしてください。
+@plural	{n} style installed|{n} styles installed	インストール済み {n} スタイル
+@plural	{n} style|{n} styles	{n} スタイル
+	{source}: {error}	{source}: {error}
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
+	{what}…	{what}…
