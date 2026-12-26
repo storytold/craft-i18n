@@ -22,10 +22,12 @@
 	+  |  Top  |  2D Wireframe	+  |  Superior  |  Wireframe 2D
 	+Bin	+bin
 	+LOC	+linhas
+	0 asks for the height each time text is placed; a fixed height is used for all text in the style.	0 solicita a altura toda vez que o texto é inserido; uma altura fixa é usada para todo o texto no estilo.
 	1 Viewport	1 viewport
 	2 Points	2 pontos
 	2 Viewports	2 viewports
 	2D Solid	Sólido 2D
+	3 Point	3 pontos
 	3 Points	3 pontos
 	3 Viewports	3 viewports
 	3D Face	Face 3D
@@ -54,6 +56,7 @@
 	A recovery copy of the drawing with unsaved changes was autosaved.	Uma cópia de recuperação do desenho com alterações não salvas foi salva automaticamente.
 	A recovery copy of the open drawing with unsaved changes was autosaved.	Uma cópia de recuperação do desenho aberto com alterações não salvas foi salva automaticamente.
 	A segment is too small for the tile capture precision.	Um segmento é pequeno demais para a precisão de captura do ladrilho.
+	A text style with this name already exists.	Já existe um estilo de texto com este nome.
 	A variable name starts with a letter and has only letters, digits and _	Um nome de variável começa com uma letra e contém apenas letras, dígitos e _
 	About CADCraft	Sobre o CADCraft
 	Above	Acima
@@ -162,6 +165,7 @@
 	Before text	Antes do texto
 	Below	Abaixo
 	Best fit	Melhor ajuste
+	Big Font	Fonte grande
 	Binary assets added	Recursos binários adicionados
 	Binary assets removed	Recursos binários removidos
 	Bind	Integrar
@@ -329,6 +333,8 @@
 	Current layer	Camada atual
 	Current Scale Only	Somente escala atual
 	Current selection	Seleção atual
+	Current text style	Estilo de texto atual
+	Current text style: {style}	Estilo de texto atual: {style}
 	Current: {color}	Atual: {color}
 	Curved	Curvo
 	Customize	Personalizar
@@ -528,6 +534,7 @@ menu	Draw	Desenho
 	Enter column type	Digite o tipo de coluna
 	Enter constraint type	Digite o tipo de restrição
 	Enter continuity	Digite a continuidade
+	Enter decimal places of accuracy (0 to 16)	Informe as casas decimais de precisão (0 a 16)
 	Enter default attribute value	Digite o valor padrão do atributo
 	Enter degree of spline	Digite o grau da spline
 	Enter delta angle	Digite o ângulo delta
@@ -586,11 +593,13 @@ menu	Draw	Desenho
 	Enter name of block to sync	Digite o nome do bloco a sincronizar
 	Enter name of breakline symbol block (. for the built-in symbol)	Digite o nome do bloco do símbolo de linha de quebra (. para o símbolo integrado)
 	Enter name of drawing file to recover	Digite o nome do arquivo de desenho a recuperar
+	Enter name of existing block	Informe o nome do bloco existente
 	Enter name of layout to copy	Digite o nome do layout a copiar
 	Enter name of layout to delete	Digite o nome do layout a excluir
 	Enter name of linetype file	Digite o nome do arquivo de tipos de linha
 	Enter name of LISP file to load	Insira o nome do arquivo LISP a carregar
 	Enter name of new layout	Digite o nome do novo layout
+	Enter name of output file	Informe o nome do arquivo de saída
 	Enter name of scale to delete	Digite o nome da escala a excluir
 	Enter name of script file	Digite o nome do arquivo de script
 	Enter name of viewport configuration to restore	Digite o nome da configuração de viewport a restaurar
@@ -752,6 +761,8 @@ menu	Draw	Desenho
 	Flatten Objects	Achatar objetos
 	folder	pasta
 	Folder or file	Pasta ou arquivo
+	Font Name	Nome da fonte
+	Font Style	Estilo da fonte
 	Fraction format	Formato de fração
 	Fractional	Fracionário
 	Fractional stacked	Fracionário empilhado
@@ -902,6 +913,7 @@ menu	Draw	Desenho
 	Keep the system cursor visible over the drawing area	Manter o cursor do sistema visível sobre a área de desenho
 	Kept in this drawing only.	Mantida somente neste desenho.
 	Kept in this drawing, which plots with it. The plot styles folder has a file of the same name, listed apart.	Mantida neste desenho, que é plotado com ela. A pasta de estilos de plotagem tem um arquivo com o mesmo nome, listado à parte.
+	Keyboard Shortcuts...	Atalhos de teclado...
 	Kilometers	Quilômetros
 	Large Icons	Ícones grandes
 	Largest array	Maior matriz
@@ -980,6 +992,7 @@ menu	Draw	Desenho
 	Match Layer	Igualar camada
 	Match object	Igualar a um objeto
 	Match Properties	Copiar propriedades
+	Match text orientation to layout	Igualar orientação do texto ao layout
 	Measure angles clockwise?	Medir ângulos no sentido horário?
 	Measure Distance	Medir distância
 	Measure Geometry	Medir geometria
@@ -1059,6 +1072,8 @@ menu	Modify	Modificar
 	New STB	Novo STB
 	New style	Novo estilo
 	New style name	Nome do novo estilo
+	New Text Style	Novo estilo de texto
+	New UCS	Novo UCS
 	New Viewports...	Novos viewports...
 	New VP Freeze	Congelar em novo VP
 	New...	Novo...
@@ -1084,6 +1099,7 @@ menu	Modify	Modificar
 	Node	Nó
 	Not a number or distance: {text}	Não é um número nem uma distância: {text}
 	Not available yet	Ainda não disponível
+	Not available yet: CADCraft doesn't keep this setting.	Ainda não disponível: o CADCraft não mantém esta configuração.
 	Not Found	Não encontrado
 	Not loaded	Não carregada
 	Nothing found	Nada encontrado
@@ -1108,6 +1124,7 @@ menu	Modify	Modificar
 	Objects on locked layers	Objetos em camadas bloqueadas
 	Objects selected and no command running:	Objetos selecionados e nenhum comando em execução:
 	Oblique	Oblíqua
+	Oblique Angle	Ângulo oblíquo
 	Obliquing	Inclinação
 	Offset	Offset
 	On/Off	Ativar/desativar
@@ -1170,6 +1187,7 @@ menu	Modify	Modificar
 	PAPER	PAPEL
 	Paper size	Tamanho do papel
 	Paper Space	Espaço do papel
+	Paper Text Height	Altura do texto no papel
 	Paper units	Unidades do papel
 	Parallel	Paralelo
 	Parameters Manager	Gerenciador de parâmetros
@@ -1766,7 +1784,9 @@ menu	Modify	Modificar
 	Specify the distance between columns (|||)	Especifique a distância entre as colunas (|||)
 	Specify the elevation for rectangles	Especifique a elevação para retângulos
 	Specify the incrementing elevation between rows	Especifique a elevação incremental entre as linhas
+	Specify the new angle	Especifique o novo ângulo
 	Specify the pattern origin	Especifique a origem do padrão
+	Specify the reference angle	Especifique o ângulo de referência
 	Specify thickness for rectangles	Especifique a espessura para retângulos
 	Specify third point	Especifique o terceiro ponto
 	Specify third point on circle	Especifique o terceiro ponto no círculo
@@ -1805,6 +1825,7 @@ menu	Modify	Modificar
 	Start, End, Direction	Início, fim, direção
 	Start, End, Radius	Início, fim, raio
 	Stretch Vertex	Esticar vértice
+	Style Name	Nome do estilo
 	Style: Standard	Estilo: Standard
 	Styles in use	Estilos em uso
 	Suppress arrows	Suprimir setas
@@ -1861,7 +1882,12 @@ menu	Modify	Modificar
 	The file is removed from the plot styles folder. Undo doesn't bring it back. Drawings that keep a copy of the table still plot with it.	O arquivo é removido da pasta de estilos de plotagem. Desfazer não o traz de volta. Os desenhos que mantêm uma cópia da tabela continuam sendo plotados com ela.
 	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.	O dispositivo gráfico parou de funcionar (uma redefinição do driver ou uma GPU que parou de responder). O CADCraft não consegue desenhar novamente até ser reiniciado.
 	The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly.	O driver gráfico relatou um erro{times}. O CADCraft continuou em execução, mas o desenho pode não ser exibido corretamente.
+	The height must be a number, 0 or more.	A altura deve ser um número igual ou maior que 0.
+	The oblique angle must be between -85 and 85 degrees.	O ângulo oblíquo deve estar entre -85 e 85 graus.
+	The style was not renamed: {reason}	O estilo não foi renomeado: {reason}
+	The style {style} has been modified. Do you want to save your changes?	O estilo {style} foi modificado. Deseja salvar as alterações?
 	The table is removed from this drawing. Undo brings it back.	A tabela é removida deste desenho. Desfazer a traz de volta.
+	The width factor must be above 0 and at most 100.	O fator de largura deve ser maior que 0 e no máximo 100.
 	There is no plot styles folder here: tables are kept in the drawing.	Não há pasta de estilos de plotagem aqui: as tabelas são mantidas no desenho.
 	There is nothing here yet.	Ainda não há nada aqui.
 	Thicken	Engrossar
@@ -1938,6 +1964,7 @@ menu	Modify	Modificar
 	US Survey Inch	Polegada topográfica norte-americana
 	US Survey Mile	Milha topográfica norte-americana
 	US Survey Yard	Jarda topográfica norte-americana
+	Use Big Font	Usar fonte grande
 	Use current origin	Usar origem atual
 	Use for Model	Usar no modelo
 	Use for this layout	Usar neste layout
@@ -1960,6 +1987,7 @@ menu	Modify	Modificar
 	Version 2010	Versão 2010
 	Version 2013	Versão 2013
 	Version 2018	Versão 2018
+	Vertical text isn't available yet.	O texto vertical ainda não está disponível.
 	VerticalDistance	Distância vertical
 menu	View	Exibir
 	ViewCube	ViewCube
@@ -1986,6 +2014,7 @@ menu	View	Exibir
 	While a command runs:	Durante um comando:
 	Whole words	Palavras inteiras
 	Who Has	Quem está usando
+	Width Factor	Fator de largura
 	Width factor	Fator de largura
 	Window <	Janela <
 	Window selection color:	Cor da seleção por janela:
@@ -2035,6 +2064,7 @@ menu	View	Exibir
 @plural	{n} object selected|{n} objects selected	{n} objeto selecionado|{n} objetos selecionados
 @plural	{n} object|{n} objects	{n} objeto|{n} objetos
 	{objects} written to "{path}".	{objects} gravados em "{path}".
+	{style} (annotative)	{style} (anotativo)
 	ƒx  New User Parameter	ƒx  Novo parâmetro do usuário
 	ΔLOC	Δlinhas
 	−Bin	−bin
