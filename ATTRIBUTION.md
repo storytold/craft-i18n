@@ -2382,3 +2382,7 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## Brazilian Portuguese ArtCraft Launcher & EffectCraft missing strings (2026-12-26)
+
+Added 598 active Brazilian Portuguese rows across `locales/pt-br/craft-launcher.tsv` (358 rows, consolidated from open PR #687 by Atreus171 with `Developer Build`/`Developer Builds` translated) and `locales/pt-br/effectcraft.tsv` (240 rows, consolidated from open PR #560 by batistalucasv). Every English key was verified against `storytold/craft-launcher@1bd3896b`, `storytold/effectcraft@4d57c38a`, and `storytold/craft-libs@fdb4b222`. Rows identical to English were omitted. 598 eligible rows are listed in `drafts/pt-br/` awaiting native-speaker review.
