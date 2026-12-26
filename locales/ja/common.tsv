@@ -21,6 +21,12 @@
 	32 bit	32 ビット
 	32 bits/pixel	32 ビット/ピクセル
 	8 bit	8 ビット
+	A font from {installed} is being removed. Try again when that finishes.	{installed} のフォントを削除しています。完了してからもう一度お試しください。
+	A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools.	フォントストアの外でインストールされたフォントが、{family} またはそのスタイルのいずれかの名前を既に使用しており、フォントストアでは置き換えられません。{source} のバージョンをインストールするには、先にシステムのフォント管理ツールでそのフォントを削除してください。
+	A font installed outside the font store has this name. Remove it with your system's font tools to install this one.	この名前のフォントが、フォントストアの外でインストールされています。このフォントをインストールするには、システムのフォント管理ツールでそのフォントを削除してください。
+	A newer font list couldn't be used in full, so the list in use stays.	新しいフォントリストの一部を使用できなかったため、現在のリストを引き続き使用します。
+	A newer font list failed its check, so it wasn't used.	新しいフォントリストは検証に失敗したため、使用されませんでした。
+	A newer font list needs an app update.	新しいフォントリストを使うには、アプリの更新が必要です。
 	About	概要
 	Absolute	絶対
 	Absolute Colorimetric	絶対的な色域を維持
@@ -58,6 +64,8 @@
 	All Layers	すべてのレイヤー
 	All pages	すべてのページ
 	All Slices	すべてのスライス
+	Allow Downloads	ダウンロードを許可
+	Allow font downloads?	フォントのダウンロードを許可しますか？
 	Alpha	アルファ
 	Alt	Alt
 	Always	常に
@@ -68,6 +76,7 @@
 	Angular	角度
 	Animation	アニメーション
 	Animation effects	アニメーション効果
+	Answer the question about downloads first.	先にダウンロードに関する質問に答えてください。
 	Anti-Alias	アンチエイリアス
 	Anti-alias	アンチエイリアス
 	Any	いずれか
@@ -79,6 +88,8 @@ theme	Appearance	外観
 	Apply Character Style	文字スタイルを適用
 	Apply Data Set	データセットを適用
 	Apply to:	適用先:
+	Apply {family}	{family} を適用
+	Apply {style}	{style} を適用
 	Arc	円弧
 	Area	面積
 	Arrange	重ね順
@@ -159,7 +170,11 @@ theme	Appearance	外観
 	Bullet	箇条書き記号
 	Burlap	麻布
 	Calculate	計算
+	Can't open the font list	フォントリストを開けません
 	Cancel	キャンセル
+	Cancel the download	ダウンロードをキャンセル
+	Cancel the download of {family}	{family} のダウンロードをキャンセル
+	Cancel the download of {style}	{style} のダウンロードをキャンセル
 	Canvas	カンバス
 	Caption	キャプション
 	Cascade	重ねて表示
@@ -260,12 +275,17 @@ theme	Appearance	外観
 	Corner	コーナー
 	Corners	コーナー
 	Correction	補正
+	Couldn't check for a newer font list. Showing the built-in list.	新しいフォントリストを確認できませんでした。内蔵のリストを表示しています。
+	Couldn't check for a newer font list. Showing the list from {date}.	新しいフォントリストを確認できませんでした。{date} のリストを表示しています。
 	Couldn't open {name}: {e}	{name} を開けませんでした: {e}
 @msg	Couldn't open {name}: {e}	{name} を開けませんでした: {e}
+	Couldn't remove copies from your system's fonts folder: {error}	システムのフォントフォルダーからコピーを削除できませんでした: {error}
+	Couldn't save where this family should be available: {error}	このファミリーを利用できる範囲を保存できませんでした: {error}
 	Country	国
 	Crack Brightness	溝の明るさ
 	Crack Depth	溝の深さ
 	Crack Spacing	溝の間隔
+	Craft apps stop using this font. Documents that use it show another font in its place.	Craft アプリでこのフォントが使われなくなります。このフォントを使用しているドキュメントは、代わりに別のフォントで表示されます。
 	Create	作成
 	Create Clipping Mask	クリッピングマスクを作成
 	Crop	切り抜き
@@ -366,8 +386,9 @@ theme	Appearance	外観
 	Dots	点線
 	Dotted	点線
 	Double-click	ダブルクリック
-	Down	下
+	Down	下へ
 	Download	ダウンロード
+	Download canceled.	ダウンロードをキャンセルしました。
 	Draft	ドラフト
 	Draw	描画
 	Drop Shadow	ドロップシャドウ
@@ -455,6 +476,8 @@ theme	Appearance	外観
 	Fill	塗り
 	Fill:	塗り:
 	Filter	フィルター
+	Filters are narrowing the list. Clear them to search every font.	フィルターで一覧が絞り込まれています。すべてのフォントを検索するには、フィルターを解除してください。
+@plural	Filters: {n} on|Filters: {n} on	フィルター: {n} 件オン
 	Find	検索
 	Find and Replace	検索と置換
 	Find Next	次を検索
@@ -475,6 +498,7 @@ theme	Appearance	外観
 	Focus	フォーカス
 	Folder	フォルダー
 	Font	フォント
+	Font list from {date}	{date} のフォントリスト
 	Font Size	フォントサイズ
 	Font size	フォントサイズ
 	Font Size:	フォントサイズ:
@@ -550,6 +574,7 @@ theme	Appearance	外観
 	Hide	隠す
 	Hide All	すべて非表示
 	Hide Grid	グリッドを隠す
+	Hide installed fonts	インストール済みのフォントを隠す
 	Hide Others	その他を隠す
 	High	高
 	High Pass	ハイパス
@@ -587,6 +612,7 @@ theme	Appearance	外観
 	Insert	挿入
 	Inside	内側
 	Inspect Document	ドキュメントを調査
+	Install All	すべてインストール
 	Install Plug-in	プラグインをインストール
 	Install Plug-in…	プラグインをインストール…
 	Intensity	強さ
@@ -612,6 +638,8 @@ theme	Appearance	外観
 	just now	たった今
 	Justification	文字組み
 	Justify	両端揃え
+@id	kbd.down	下
+@id	kbd.up	上
 	Keep:	保持:
 	Kerning	カーニング
 	Keyboard Shortcuts	キーボードショートカット
@@ -640,6 +668,7 @@ theme	Appearance	外観
 	Leading	行送り
 	Left	左
 	Left Diagonal	左斜め
+	Left in your system's fonts folder because the copies changed: {files}	コピーが変更されていたため、システムのフォントフォルダーに残しました: {files}
 	Left to Right	左から右
 	Left:	左:
 	Legal	リーガル
@@ -657,6 +686,7 @@ theme	Appearance	外観
 	Levels…	レベル補正…
 	Libraries	ライブラリ
 	Library	ライブラリ
+	License text	ライセンスの本文
 	Light	ライト
 	Light Blue	ライトブルー
 	Light Direction	光源の方向
@@ -747,6 +777,8 @@ theme	Appearance	外観
 	Mono	モノクロ
 	Monochrome	モノクロ
 	More	多く
+	More Install All options	「すべてインストール」のその他のオプション
+	More options for {family}	{family} のその他のオプション
 	Mosaic	モザイク
 	Mosaic Tiles	モザイクタイル
 	Motion	モーション
@@ -787,6 +819,7 @@ theme	Appearance	外観
 	No Document	ドキュメントなし
 	No document	ドキュメントがありません
 	No document open	ドキュメントが開かれていません
+	No fonts match “{text}”	「{text}」に一致するフォントはありません
 	No limit	制限なし
 	No matches.	一致する項目がありません。
 	No matching commands	一致するコマンドがありません
@@ -813,6 +846,7 @@ theme	Appearance	外観
 	Omit	省略
 	On	オン
 	Only Web Colors	Web カラーのみ
+	Only you can make this change, with your own click or key press. An automation client can't.	この変更は、ご自身のクリックまたはキー操作でのみ行えます。自動化クライアントからは行えません。
 	Opacity	不透明度
 	Opacity:	不透明度:
 	Open	開く
@@ -908,6 +942,7 @@ theme	Appearance	外観
 	Press keys…	キーを押してください…
 	Pressure	筆圧
 	Preview	プレビュー
+	Preview of {family} unavailable	{family} のプレビューは利用できません
 	Previous	前へ
 	Previous Change	前の変更箇所
 	Previous Page	前のページ
@@ -965,12 +1000,14 @@ theme	Appearance	外観
 	Remove	削除
 	Remove Background	背景を削除
 	Remove from favorites	お気に入りから削除
+	Remove {family}?	{family} を削除しますか？
 	Rename	名前を変更
 	Rename Group…	グループ名を変更…
 	Rename Style	スタイルの名前を変更
 	Rename…	名前を変更…
 	Repeat	繰り返し
 	Replace	置換
+	Replace {family}?	{family} を置き換えますか？
 	Replace:	置換前:
 	Reply	返信
 	Report	レポート
@@ -1009,7 +1046,9 @@ theme	Appearance	外観
 	Rulers	定規
 	Rulers & Grids	定規とグリッド
 	Russian	ロシア語
+	Same name installed	同名のフォントがインストール済み
 	Sample Size	サンプルサイズ
+	Samples load when you reconnect.	サンプルは、インターネットに再接続すると読み込まれます。
 	Sandstone	砂岩
 	Saturation	彩度
 	Save	保存
@@ -1037,6 +1076,7 @@ theme	Appearance	外観
 	Security	セキュリティ
 	Segments	分割数
 	Select	選択
+	Select a font to see its styles.	フォントを選択するとスタイルが表示されます。
 	Select All	すべて選択
 	Select Objects	オブジェクトを選択
 	Select:	選択:
@@ -1074,8 +1114,11 @@ theme	Appearance	外観
 	Show Grid	グリッドを表示
 	Show Guides	ガイドを表示
 	Show in Folder	フォルダーに表示
+	Show Installed	インストール済みを表示
+	Show License Text	ライセンスの本文を表示
 	Show Mask	マスクを表示
 	Show Mesh	メッシュを表示
+	Show Notice	帰属情報を表示
 	Show Rulers	定規を表示
 	Show rulers	定規を表示
 	Show Tool Tips	ツールヒントを表示
@@ -1104,6 +1147,7 @@ theme	Appearance	外観
 	Soften	ぼかし
 	Softness	柔らかさ
 	Solarize	ソラリゼーション
+	Some styles haven't been copied to your system's fonts folder yet	一部のスタイルは、まだシステムのフォントフォルダーにコピーされていません
 	Sort	並べ替え
 	Sort by	並べ替え
 	Source	ソース
@@ -1178,10 +1222,16 @@ theme	Appearance	外観
 	Text color	文字色
 	Text:	テキスト:
 	Texture	テクスチャ
+	The font list offered is older than the one in use, so it wasn't used.	提供されたフォントリストは現在のものより古いため、使用されませんでした。
+	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	システムのフォントフォルダーにある {families} のフォントを更新できませんでした。ファミリーを開くと理由を確認できます。
+	The list on this computer is damaged. Your installed fonts still work.	このコンピューターにあるリストが破損しています。インストール済みのフォントは引き続き使えます。
 	The passwords don't match.	パスワードが一致しません。
+	The {source} family of this name is installed. Install offers to replace it.	{source} の同名のファミリーがインストールされています。「インストール」を選ぶと、置き換えるかどうかを確認します。
 	Theme	テーマ
+	There are no font files to remove.	削除するフォントファイルはありません。
 	Thickness	太さ
 	This document has no bookmarks.	この文書にしおりはありません。
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	このファミリーは、追加したソース ({url}) のものです。Craft はそのフォントやライセンスを審査していません。
 	Threshold	しきい値
 	Thumbnails	サムネイル
 	Tile	並べて表示
@@ -1212,6 +1262,7 @@ theme	Appearance	外観
 	Transparent	透明
 	Trap…	トラップ…
 	Triangle	三角形
+	Try {family} again	{family} を再試行
 	Turbulent	乱流
 	Twirl	渦巻き
 	Twist	ねじり
@@ -1285,6 +1336,7 @@ theme	Appearance	外観
 	Yellow	イエロー
 	Yes	はい
 	yesterday	昨日
+	You're offline	オフラインです
 	Your changes will be lost if you don't save them.	保存しないと変更は失われます。
 	Zoom	ズーム
 	Zoom In	ズームイン
@@ -1292,6 +1344,13 @@ theme	Appearance	外観
 	Zoom Out	ズームアウト
 	Zoom out	縮小
 	Zoom Tool	ズームツール
+	{family} can't be installed	{family} をインストールできません
+	{family} couldn't be removed: {error}	{family} を削除できませんでした: {error}
+	{family} from {installed} is being installed. When that is done, you can replace it with the {source} version.	{installed} の {family} をインストールしています。完了すると、{source} のバージョンに置き換えられます。
+	{family} is already installed from {installed}. Replace it with the {source} version?	{family} は既に {installed} からインストールされています。{source} のバージョンに置き換えますか？
+	{family} is installed.	{family} をインストールしました。
+	{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app.	{family} ({size}) を、追加したソース {source} のサーバー {host} からダウンロードします。選択した内容は、すべての ArtCraft アプリに適用されます。
+	{family} is {size} from {source}. Your answer applies to every ArtCraft app.	{family} ({size}) を {source} からダウンロードします。選択した内容は、すべての ArtCraft アプリに適用されます。
 @plural	{n} commit|{n} commits	コミット {n} 件
 	{n} files	{n} 個のファイル
 	{n} h ago	{n} 時間前
@@ -1301,3 +1360,17 @@ theme	Appearance	外観
 @plural	{n} step|{n} steps	{n} ステップ
 	−Bin	−Bin
 	● Recording	● 記録中
+@plural	{n} byte|{n} bytes	{n} バイト
+unit	{n} B	{n} B
+unit	{n} GB	{n} GB
+unit	{n} GiB	{n} GiB
+unit	{n} KB	{n} KB
+unit	{n} KiB	{n} KiB
+unit	{n} MB	{n} MB
+unit	{n} MiB	{n} MiB
+unit	{n} TB	{n} TB
+unit	{n} TiB	{n} TiB
+	{shown} of {total} families	全 {total} ファミリー中 {shown} 件
+	{styles}, {size}	{styles}、{size}
+	{what}, {percent}% of {size}	{what}、{size} の {percent}%
+	{what}: {error}	{what}: {error}
