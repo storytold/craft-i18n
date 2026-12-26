@@ -216,6 +216,7 @@
 @msg	a preset named `{_1}` exists	υπάρχει ήδη προεπιλογή με όνομα `{_1}`
 	A saved copy of the selected preset	Αποθηκευμένο αντίγραφο της επιλεγμένης προεπιλογής
 @msg	a slice size must be a positive number of points	το μέγεθος τομής πρέπει να είναι θετικός αριθμός στιγμών
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Οι πηγές που προσθέτετε δεν αξιολογούνται: προσθέστε μόνο ευρετήρια που εμπιστεύεστε. Κάθε γραμματοσειρά εξακολουθεί να ελέγχεται με βάση το ευρετήριό της πριν χρησιμοποιηθεί.
 @msg	a spine keeps at least two points	απαιτούνται τουλάχιστον δύο σημεία κεντρικής καμπύλης
 @msg	a stream runs past the end	η ροή υπερβαίνει το τέλος
 @msg	a stream's length is wrong	το μήκος ροής είναι λανθασμένο
@@ -237,6 +238,7 @@
 	Activate Document	Ενεργοποίηση εγγράφου
 	Active Perspective Plane	Ενεργό επίπεδο προοπτικής
 @msg	add a format to export	προσθέστε μορφή εξαγωγής
+	Add a source	Προσθήκη πηγής
 	Add Anchor (Pen)	Προσθήκη αγκύρωσης (πένα)
 	Add Anchor Point	Προσθήκη σημείου αγκύρωσης
 	Add Anchor Point Tool	Εργαλείο προσθήκης σημείου αγκύρωσης (Add Anchor Point Tool)
@@ -269,6 +271,7 @@
 	Add to Selection	Προσθήκη στην επιλογή
 	Add to the Current Shortcuts	Προσθήκη στις τρέχουσες συντομεύσεις
 	Add Used Colors	Προσθήκη των χρησιμοποιημένων χρωμάτων
+	Added. It downloads once downloads are allowed.	Προστέθηκε. Η λήψη της θα γίνει μόλις επιτραπούν οι λήψεις.
 	Additional Fonts Folder	Πρόσθετος φάκελος γραμματοσειρών
 	Additional Plug-ins Folder	Πρόσθετος φάκελος επεκτάσεων
 	Adjust Adjoining Width Points	Ρύθμιση γειτονικών σημείων πλάτους
@@ -296,7 +299,8 @@
 	All	Όλα
 	All Affected Objects	Όλα τα επηρεαζόμενα αντικείμενα
 	All Artwork Above	Όλα τα γραφικά στοιχεία παραπάνω
-	All colours are within the CMYK gamut	Όλα τα χρώματα βρίσκονται εντός της χρωματικής γκάμας CMYK
+	All categories	Όλες οι κατηγορίες
+@msg	All colors are within the CMYK gamut	Όλα τα χρώματα βρίσκονται εντός της χρωματικής γκάμας CMYK
 	All in One Folder	Όλα σε έναν φάκελο
 	All on Active Artboard	Όλα στον ενεργό πίνακα σχεδίασης
 	All on Same Layers	Όλα στα ίδια επίπεδα
@@ -306,9 +310,13 @@ file-filter	All placeable files	Όλα τα αρχεία που μπορούν �
 file-filter	All readable files	Όλα τα αναγνώσιμα αρχεία
 	All Scripts	Όλα τα συστήματα γραφής
 	All shortcuts reset to defaults.	Όλες οι συντομεύσεις επανήλθαν στις προεπιλογές.
+	All sources	Όλες οι πηγές
 	All Text Objects	Όλα τα αντικείμενα κειμένου
 	All the art	Όλα τα γραφικά στοιχεία
 	All Tools	Όλα τα εργαλεία
+	Allow downloads to update	Επιτρέψτε τις λήψεις για ενημέρωση
+	Allow font downloads	Να επιτρέπονται οι λήψεις γραμματοσειρών
+	Alphabet	Αλφάβητο
 @msg	already editing a pattern	βρίσκεστε ήδη σε επεξεργασία μοτίβου
 	Alt+Click	Alt+κλικ
 	Alt+Drag	Alt+σύρσιμο
@@ -343,6 +351,8 @@ file-filter	All readable files	Όλα τα αναγνώσιμα αρχεία
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art ή type
 	Any except extracting pages	Όλα εκτός από εξαγωγή σελίδων
 	Any Kind	Οποιοσδήποτε τύπος
+	Any language	Οποιαδήποτε γλώσσα
+	Any script	Οποιοδήποτε σύστημα γραφής
 	Appearance Attribute	Χαρακτηριστικό εμφάνισης
 	Appearance Item	Στοιχείο εμφάνισης
 	Appearance of Black	Απεικόνιση του μαύρου
@@ -431,6 +441,7 @@ file-filter	All readable files	Όλα τα αναγνώσιμα αρχεία
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	απορρίφθηκε η διαδρομή αυτοματισμού: αναφορά γονικού καταλόγου κάτω από ανύπαρκτο φάκελο: {path}
 @msg	automation path rejected: path is empty	απορρίφθηκε η διαδρομή αυτοματισμού: η διαδρομή είναι κενή
 @msg	automation path rejected: reserved device names are not allowed: {path}	απορρίφθηκε η διαδρομή αυτοματισμού: δεν επιτρέπονται δεσμευμένα ονόματα συσκευών: {path}
+	Available to all apps	Διαθέσιμη σε όλες τις εφαρμογές
 	Average…	Μέσος όρος…
 	Axis	Άξονας
 @msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{v}`	ο άξονας πρέπει να είναι "vertical", "horizontal" ή γωνία σε μοίρες, όχι `{v}`
@@ -553,6 +564,7 @@ axis	Both	Και τα δύο
 @msg	can't parse shortcut `{c}`	δεν είναι δυνατή η ανάλυση της συντόμευσης `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	δεν είναι δυνατή η ανάλυση της συντόμευσης `{s}` για `{k}`
 	Can't print these settings: see the Summary	Δεν είναι δυνατή η εκτύπωση με αυτές τις ρυθμίσεις: δείτε τη σύνοψη
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Δεν είναι δυνατή η σύνδεση με τον διακομιστή προεπισκόπησης {server}: {error}. Ελέγξτε τη διεύθυνση στις Ρυθμίσεις → Για προχωρημένους.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	δεν είναι δυνατή η αποθήκευση της έκδοσης {0}: το VectorCraft γράφει εκδόσεις από {MIN_VERSION} έως {VERSION}
 	Can't save “{name}”.	Δεν είναι δυνατή η αποθήκευση του «{name}».
 @msg	can't write .{ext} images	δεν είναι δυνατή η εγγραφή εικόνων .{ext}
@@ -577,6 +589,7 @@ axis	Both	Και τα δύο
 	Change to Global Rulers	Χρήση καθολικών χαράκων
 	Change to Left-to-Right Layout	Αλλαγή σε διάταξη από αριστερά προς τα δεξιά
 	Change to Right-to-Left Layout	Μετάβαση σε διάταξη από δεξιά προς τα αριστερά
+	Changed since added	Άλλαξε μετά την προσθήκη
 	Changed since the last Refresh.	Τροποποιήθηκε μετά την τελευταία ανανέωση.
 	Changes allowed:	Επιτρεπόμενες αλλαγές:
 	Changes made since it was last saved will be lost.	Οι αλλαγές μετά την τελευταία αποθήκευση θα χαθούν.
@@ -624,7 +637,9 @@ axis	Both	Και τα δύο
 	Clear Amount	Ποσότητα διαύγειας
 	Clear Appearance	Απαλοιφή εμφάνισης
 	Clear Events	Αφαίρεση όλων των συμβάντων
+	Clear Filters	Εκκαθάριση φίλτρων
 	Clear Overrides	Εκκαθάριση παρακάμψεων
+	Clear Search	Εκκαθάριση αναζήτησης
 	Click	Κλικ
 	Click an anchor point	Κάντε κλικ σε σημείο αγκύρωσης
 	Click or drag	Κάντε κλικ ή σύρετε
@@ -665,7 +680,7 @@ axis	Both	Και τα δύο
 @msg	closing needs three anchors	το κλείσιμο απαιτεί τρία σημεία αγκύρωσης
 	Clumped	Συσσωματωμένο
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Τα χρώματα CMYK εκτυπώνονται με τις τιμές τους· όταν απενεργοποιηθεί, περνούν και αυτά από τις ρυθμίσεις χρώματος.
+	CMYK colors print with their own values; off, they go through the color settings too.	Τα χρώματα CMYK εκτυπώνονται με τις τιμές τους· όταν απενεργοποιηθεί, περνούν και αυτά από τις ρυθμίσεις χρώματος.
 	CMYK Equivalents	Ισοδύναμα CMYK
 	CMYK profile in effect	Ενεργό προφίλ CMYK
 	Collapse Panels to Icons	Σύμπτυξη πινάκων σε εικονίδια
@@ -734,7 +749,7 @@ axis	Both	Και τα δύο
 	Complementary 2	Συμπληρωματικά χρώματα 2
 	Complete	Ολοκληρωμένο
 	Complexity:	Πολυπλοκότητα:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Τα σύνθετα χρώματα μετατρέπονται σε αυτό· οι διαχωρισμοί χρωμάτων το χρησιμοποιούν όταν πρόκειται για προφίλ CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Τα σύνθετα χρώματα μετατρέπονται σε αυτό· οι διαχωρισμοί χρωμάτων το χρησιμοποιούν όταν πρόκειται για προφίλ CMYK.
 	Compound	Σύνθετο
 	Compound 2	Σύνθετο 2
 	Compound Path	Σύνθετη διαδρομή
@@ -821,15 +836,22 @@ axis	Both	Και τα δύο
 @msg	could not decode image: {0}	δεν ήταν δυνατή η αποκωδικοποίηση εικόνας: {0}
 	Couldn't copy to the system clipboard: {e}	Δεν ήταν δυνατή η αντιγραφή στο πρόχειρο συστήματος: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Δεν ήταν δυνατή η αντιγραφή στο πρόχειρο συστήματος: {e}
+	Couldn't copy to your system's fonts folder: {error}	Δεν ήταν δυνατή η αντιγραφή στον φάκελο γραμματοσειρών του συστήματος: {error}
+	Couldn't download	Δεν ήταν δυνατή η λήψη
+	Couldn't install	Δεν ήταν δυνατή η εγκατάσταση
 	Couldn't paste from the clipboard: {e}	Δεν ήταν δυνατή η επικόλληση από το πρόχειρο: {e}
 @msg	Couldn't paste from the clipboard: {e}	Δεν ήταν δυνατή η επικόλληση από το πρόχειρο: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Δεν ήταν δυνατή η τοποθέτηση του {name}: το έγγραφο στο οποίο αποθέσατε το αρχείο έκλεισε
 @msg	Couldn't place {name}: {e}	Δεν ήταν δυνατή η τοποθέτηση του {name}: {e}
 @msg	Couldn't read {name}: {e}	Δεν ήταν δυνατή η ανάγνωση του {name}: {e}
+	Couldn't remove	Δεν ήταν δυνατή η αφαίρεση
 	Couldn't save recovery data: {e}	Δεν ήταν δυνατή η αποθήκευση δεδομένων ανάκτησης: {e}
 @msg	Couldn't save recovery data: {e}	Δεν ήταν δυνατή η αποθήκευση δεδομένων ανάκτησης: {e}
+	Couldn't update system fonts	Δεν ήταν δυνατή η ενημέρωση των γραμματοσειρών συστήματος
 	Couldn't {} {name}: {e}	Δεν ήταν δυνατή η {} του {name}: {e}
 	Cove	Κοίλη ακμή
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Το Craft Font Manager κατεβάζει την {family} ({size}) από τον διακομιστή {host} της πηγής {source}, την οποία προσθέσατε εσείς, και ελέγχει κάθε αρχείο πριν το χρησιμοποιήσει.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Το Craft Font Manager κατεβάζει την {family} ({size}) από την πηγή {source} και ελέγχει κάθε αρχείο πριν το χρησιμοποιήσει.
 	Craquelure	Κρακελέ
 	Craquelure…	Κρακελέ…
 	Create Compound Path From Ellipses	Δημιουργία σύνθετης διαδρομής από ελλείψεις
@@ -978,6 +1000,7 @@ axis	Both	Και τα δύο
 	Delete “{name}”?	Να διαγραφεί το «{name}»;
 	Depth:	Βάθος:
 	Descender	Κάτω επέκταση χαρακτήρα
+	Designed by {designer}	Σχεδίαση: {designer}
 	Design…	Σχεδιασμός…
 	Desired	Επιθυμητό
 	Destination Folder:	Φάκελος προορισμού:
@@ -1072,11 +1095,16 @@ axis	Both	Και τα δύο
 	Double-click to rename	Διπλό κλικ για μετονομασία
 	Double-click to target the contents	Διπλό κλικ για επιλογή του περιεχομένου ως στόχου
 	Down (right reading)	Κάτω (ανάγνωση από δεξιά)
+	Download from {source}?	Λήψη από {source};
 	Download:	Λήψη:
 @msg	Downloaded {_1} file(s)	Έγινε λήψη {_1} αρχείων
 	Downloaded {what}	Έγινε λήψη του {what}
 @msg	Downloaded {what}	Έγινε λήψη του {what}
 	Downloaded {} file(s)	Έγινε λήψη {} αρχείων
+	Downloading	Λήψη
+	Downloading the sources…	Λήψη των πηγών…
+	Downloads are off	Οι λήψεις είναι ανενεργές
+	Downloads stay allowed until you turn them off.	Οι λήψεις επιτρέπονται μέχρι να τις απενεργοποιήσετε.
 	Drag	Σύρσιμο
 	Drag a handle	Σύρετε μια λαβή
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Σύρετε ένα σχέδιο εδώ ή επιλέξτε το και πατήστε +. Κρατήστε το Alt για ένα στοιχείο από πολλά αντικείμενα.
@@ -1230,6 +1258,7 @@ axis	Both	Και τα δύο
 	Even	Ομοιόμορφο
 	Event:	Συμβάν:
 	Every (minutes)	Κάθε (λεπτά)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Όλες οι εφαρμογές Craft χρησιμοποιούν τις γραμματοσειρές της αποθήκης γραμματοσειρών. Οι γραμματοσειρές συστήματος προστίθενται και αφαιρούνται με τα εργαλεία γραμματοσειρών του ίδιου του συστήματος.
 @msg	every numbered name for it is taken in the Fonts folder	όλα τα αριθμημένα ονόματά του χρησιμοποιούνται ήδη στον φάκελο γραμματοσειρών
 @msg	every numbered name for {name} is taken in the document's folder	όλα τα αριθμημένα ονόματα για το {name} χρησιμοποιούνται ήδη στον φάκελο εγγράφου
 	Every option is at its default.	Όλες οι επιλογές έχουν τις προεπιλεγμένες τιμές τους.
@@ -1318,6 +1347,7 @@ axis	Both	Και τα δύο
 	Eyedropper Options	Επιλογές σταγονόμετρου
 	Eyedropper Picks Up:	Το σταγονόμετρο λαμβάνει:
 	Eyedropper: click the art to sample the stop's colour	Σταγονόμετρο: κλικ στα γραφικά για δειγματοληψία χρώματος σημείου διακοπής
+	Families	Οικογένειες γραμματοσειρών
 	Farsi	Περσικά
 	Feather…	Απαλό περίγραμμα…
 	Feet	Πόδια
@@ -1421,11 +1451,19 @@ file-filter	Flattener presets	Προεπιλογές ισοπέδωσης
 	Font Family:	Οικογένεια γραμματοσειράς:
 	Font List	Λίστα γραμματοσειρών
 	Font Preview Size	Μέγεθος προεπισκόπησης γραμματοσειράς
+	Font previews are unavailable	Οι προεπισκοπήσεις γραμματοσειρών δεν είναι διαθέσιμες
+	Font sources	Πηγές γραμματοσειρών
+	Font store	Αποθήκη γραμματοσειρών
 	Font Style:	Στυλ γραμματοσειράς:
+@id	fontPicker.classScript	Καλλιγραφικές
 	Fonts in Document	Γραμματοσειρές στο έγγραφο
 	Fonts in Document: {count}	Γραμματοσειρές στο έγγραφο: {count}
 	fonts not copied: {fonts}	γραμματοσειρές που δεν αντιγράφηκαν: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Οι γραμματοσειρές που δεν είναι εγκατεστημένες εμφανίζουν δείγμα αφού δείτε την προεπισκόπησή τους. Δεν γίνεται καμία λήψη μέχρι να την επιτρέψετε.
 	Fonts whose licence doesn't allow embedding are not copied.	Δεν αντιγράφονται γραμματοσειρές των οποίων η άδεια δεν επιτρέπει ενσωμάτωση.
+	Fonts you install from Browse go here, for every Craft app.	Οι γραμματοσειρές που εγκαθιστάτε από την Περιήγηση εμφανίζονται εδώ, για όλες τις εφαρμογές Craft.
+@id	fontsBrowse.tabInstalled	Εγκατεστημένες
+@id	fontsPanel.display	Για τίτλους
 	For Fractions:	Για κλάσματα:
 	Force	Επιβολή
 	Forced Line Break	Υποχρεωτική αλλαγή γραμμής
@@ -1443,6 +1481,7 @@ file-filter	Flattener presets	Προεπιλογές ισοπέδωσης
 @msg	freeform line {i} must be an array of point indices	η γραμμή ελεύθερης μορφής {i} πρέπει να είναι πίνακας δεικτών σημείων
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	το σημείο ελεύθερης μορφής {i} χρειάζεται `at` [x, y] και έγκυρο `color`
 	Frequencies and angles are the output device's to apply.	Οι συχνότητες και οι γωνίες εφαρμόζονται από τη συσκευή εξόδου.
+	From each font's source, only when you install or preview a font.	Από την πηγή κάθε γραμματοσειράς, και μόνο όταν εγκαθιστάτε μια γραμματοσειρά ή βλέπετε την προεπισκόπησή της.
 	from the format's public description	από τη δημόσια περιγραφή της μορφής
 	from your earlier imports	από προηγούμενες εισαγωγές σας
 	Front	Μπροστά
@@ -1551,6 +1590,7 @@ file-filter	Flattener presets	Προεπιλογές ισοπέδωσης
 	Hand-Drawn	Σχεδιασμένο στο χέρι
 @msg	handle must be in or out	το handle πρέπει να είναι in ή out
 	Handles	Λαβές
+	Handwriting	Χειρόγραφες
 	Harmony Rules	Κανόνες χρωματικής αρμονίας
 	Harmony Rules:	Κανόνες χρωματικής αρμονίας:
 	Harmony Sets	Σύνολα χρωματικής αρμονίας
@@ -1620,7 +1660,7 @@ effect	Horizontal	Οριζόντιο
 	Horizontal Plane	Οριζόντιο επίπεδο
 	Horizontal Scale %	Οριζόντια κλίμακα %
 	Horizontal:	Οριζόντια:
-	How colours outside the press's gamut are separated.	Πώς διαχωρίζονται τα χρώματα εκτός της χρωματικής γκάμας του τυπογραφικού πιεστηρίου.
+	How colors outside the press's gamut are separated.	Πώς διαχωρίζονται τα χρώματα εκτός της χρωματικής γκάμας του τυπογραφικού πιεστηρίου.
 	HTML and Images	HTML και εικόνες
 	Hyphen Limit:	Όριο ενωτικών:
 	Hyphenate	Συλλαβισμός
@@ -1690,6 +1730,7 @@ effect	Horizontal	Οριζόντιο
 	Includes	Συμπεριλήψεις
 	Includes itself	Συμπεριλαμβάνει τον εαυτό του
 	Increase Font Size by Five Steps	Αύξηση μεγέθους γραμματοσειράς κατά πέντε βήματα
+	Index address	Διεύθυνση ευρετηρίου
 @msg	index must be a number or first, previous, next or last	ο δείκτης πρέπει να είναι αριθμός ή first, previous, next ή last
 @msg	index must be a number or first, previous, next or last, not `{other}`	ο δείκτης πρέπει να είναι αριθμός ή first, previous, next ή last, όχι `{other}`
 @msg	index must be ≥ 0	ο δείκτης δεν μπορεί να είναι αρνητικός
@@ -1707,8 +1748,17 @@ effect	Horizontal	Οριζόντιο
 	Insert Whitespace Character	Εισαγωγή χαρακτήρα κενού
 	Inserting, deleting and rotating pages	Εισαγωγή, διαγραφή και περιστροφή σελίδων
 	Inspect Object	Επιθεώρηση αντικειμένου
+	Install	Εγκατάσταση
+	Install for All Apps	Εγκατάσταση για όλες τις εφαρμογές
+	Install for Craft Apps Only	Εγκατάσταση μόνο για εφαρμογές Craft
+	Install {family}	Εγκατάσταση της {family}
+	Install {style}	Εγκατάσταση του στυλ {style}
+	Installed	Εγκατεστημένη
+	Installed from {source}	Εγκατεστημένη από {source}
+	Installed on this system	Εγκατεστημένη σε αυτό το σύστημα
 @msg	Installed plug-in {_1}	Εγκαταστάθηκε η επέκταση {_1}
 	Installed plug-in {}	Εγκαταστάθηκε επέκταση {}
+	Installing	Εγκατάσταση
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	η εγκατάσταση από διαδρομή δεν υποστηρίζεται στο web· περάστε το πρόσθετο ως `dataBase64`
 	Intensity:	Ένταση:
 	Intent:	Σκοπός μετατροπής:
@@ -1789,8 +1839,10 @@ mark-style	Japanese	Ιαπωνικά
 	Justify with last line aligned right	Πλήρης στοίχιση με τελευταία γραμμή δεξιά
 	Keep a link to an image file instead of only embedding it	Διατήρηση συνδέσμου προς το αρχείο εικόνας αντί μόνο της ενσωμάτωσής του
 	Keep both sides the same width	Διατήρηση ίδιου πλάτους και στις δύο πλευρές
+	Keep fonts in Craft apps only	Διατήρηση γραμματοσειρών μόνο στις εφαρμογές Craft
 	Keep Formatting	Διατήρηση μορφοποίησης
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Αποθηκεύστε εδώ γραφικά, χρώματα και στυλ κειμένου για χρήση σε κάθε έγγραφο. Οι βιβλιοθήκες αποθηκεύονται σε αυτόν τον υπολογιστή — χωρίς λογαριασμό.
+	Keep in Craft apps only	Διατήρηση μόνο στις εφαρμογές Craft
 	Keep Original	Διατήρηση πρωτοτύπου
 	Keep Plain Text	Διατήρηση απλού κειμένου
 	Keep selected	Διατήρηση επιλογής
@@ -1798,6 +1850,7 @@ mark-style	Japanese	Ιαπωνικά
 	Keep this row's colors (exclude)	Διατήρηση των χρωμάτων αυτής της γραμμής (εξαίρεση)
 	Keep visible surfaces only when expanding	Διατήρηση μόνο ορατών επιφανειών κατά την ανάπτυξη
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Διατηρεί το έγγραφο επεξεργάσιμο: το VectorCraft ανοίγει ξανά το PDF χωρίς απώλειες. Για αρχεία που θα επεξεργαστείτε ξανά.
+	Kept in Craft apps only	Διατηρείται μόνο στις εφαρμογές Craft
 	Kerning (0 = Auto)	Διαγραμμάτωση (0 = Αυτόματο)
 	Key Color:	Βασικό χρώμα:
 	Keyboard Increment	Βήμα πληκτρολογίου
@@ -1817,6 +1870,7 @@ mark-style	Japanese	Ιαπωνικά
 @msg	lang must be one of {_1}	η γλώσσα πρέπει να είναι μία από τις {_1}
 	Language Level 2	Επίπεδο γλώσσας 2
 	Language Level 3	Επίπεδο γλώσσας 3
+	Languages · {n}	Γλώσσες · {n}
 	Large Gaps	Μεγάλα διάκενα
 	Large List View	Προβολή μεγάλης λίστας
 	Large Tabs	Μεγάλες καρτέλες
@@ -1862,6 +1916,7 @@ mark-style	Japanese	Ιαπωνικά
 @msg	library panel `{given}` isn't open	ο πίνακας βιβλιοθήκης `{given}` δεν είναι ανοιχτός
 	Library Panel Options	Επιλογές πίνακα βιβλιοθήκης
 	Library:	Βιβλιοθήκη:
+	License	Άδεια χρήσης
 	Ligatures are off while the text is tracked.	Οι συμπλέκτες απενεργοποιούνται όταν εφαρμόζεται αραίωση χαρακτήρων.
 3d	Light	Φως
 lighting	Light	Φως
@@ -1935,7 +1990,9 @@ lighting	Light	Φως
 	Load Text into Clipboard	Φόρτωση κειμένου στο πρόχειρο
 	Load Texture…	Φόρτωση υφής…
 	Loaded Texture	Φορτωμένη υφή
+	Loading fonts…	Φόρτωση γραμματοσειρών…
 @msg	Loading VectorCraft…	Φόρτωση VectorCraft…
+	Loading…	Φόρτωση…
 	Loads native code	Φορτώνει εγγενή κώδικα
 	Local Libraries	Τοπικές βιβλιοθήκες
 	Locate Object	Εντοπισμός αντικειμένου
@@ -1946,6 +2003,7 @@ lighting	Light	Φως
 	Lock Variables	Κλείδωμα μεταβλητών
 	Logo 1000×1000	Λογότυπο 1000×1000
 	Longest:	Μεγαλύτερο μήκος:
+	Looking for installed fonts…	Αναζήτηση εγκατεστημένων γραμματοσειρών…
 	Lossless (lossy WebP isn't available yet)	Χωρίς απώλειες (το WebP με απώλειες δεν υποστηρίζεται ακόμη)
 	Lossy:	Με απώλειες:
 	Low Fidelity Photo	Φωτογραφία χαμηλής πιστότητας
@@ -1961,6 +2019,7 @@ lighting	Light	Φως
 	Make a theme on Create and save it.	Δημιουργήστε ένα θέμα με το Δημιουργία και αποθηκεύστε το.
 	Make all bleed settings the same	Εξίσωση όλων των ρυθμίσεων ξακρίσματος
 	Make and Expand	Δημιουργία και ανάπτυξη
+	Make available to all apps	Διάθεση σε όλες τις εφαρμογές
 	Make Blend	Δημιουργία ανάμειξης
 	Make Clipping Mask	Δημιουργία μάσκας αποκοπής
 	Make Compound Path	Δημιουργία σύνθετης διαδρομής
@@ -2065,6 +2124,7 @@ lighting	Light	Φως
 	Mojikumi Set	Σύνολο Mojikumi
 	Monochromatic	Μονόχρωμο
 	Monochrome images	Μονόχρωμες εικόνες
+	Monospace	Σταθερού πλάτους
 	Monospaced	Σταθερού πλάτους
 	More Align options	Περισσότερες επιλογές στοίχισης
 	More Options	Περισσότερες επιλογές
@@ -2229,6 +2289,7 @@ lighting	Light	Φως
 	No filter plug-ins installed	Δεν έχουν εγκατασταθεί πρόσθετα φίλτρων
 	No fonts are available.	Δεν υπάρχουν διαθέσιμες γραμματοσειρές.
 @msg	No fonts are missing in this document	Δεν λείπουν γραμματοσειρές από αυτό το έγγραφο
+	No fonts match	Δεν βρέθηκαν γραμματοσειρές που να ταιριάζουν
 @msg	no format to export to	δεν υπάρχει μορφή εξαγωγής
 @msg	no free recovery area	δεν υπάρχει ελεύθερη περιοχή ανάκτησης
 @msg	no gradient stop or freeform point is selected	δεν έχει επιλεγεί σημείο χρώματος ντεγκραντέ ή σημείο ελεύθερης μορφής
@@ -2239,6 +2300,7 @@ lighting	Light	Φως
 	No Group	Χωρίς ομάδα
 @msg	no history to clear	δεν υπάρχει ιστορικό για εκκαθάριση
 	No images	Δεν υπάρχουν εικόνες
+	No installed fonts match	Δεν βρέθηκαν εγκατεστημένες γραμματοσειρές που να ταιριάζουν
 @msg	no interaction in progress	δεν υπάρχει αλληλεπίδραση σε εξέλιξη
 	No items in this library match “{query}”.	Κανένα στοιχείο αυτής της βιβλιοθήκης δεν αντιστοιχεί στο «{query}».
 @msg	no key object	δεν υπάρχει βασικό αντικείμενο
@@ -2282,6 +2344,7 @@ lighting	Light	Φως
 @msg	no selection bounds	δεν υπάρχουν όρια επιλογής
 @msg	no slice selected	δεν έχει επιλεγεί τομή
 	No Slices	Χωρίς τομές
+	No styles	Δεν υπάρχουν στυλ
 @msg	no such action	δεν υπάρχει τέτοια ενέργεια
 @msg	no such anchor	δεν υπάρχει τέτοιο σημείο αγκύρωσης
 @msg	no such artboard	δεν υπάρχει τέτοιος πίνακας σχεδίασης
@@ -2332,16 +2395,21 @@ lighting	Light	Φως
 @msg	not a VectorCraft file: {0}	δεν είναι αρχείο VectorCraft: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	δεν είναι σύνολο συντομεύσεων VectorCraft (λείπει το `overrides`)
 @msg	not an EMF or WMF file	δεν είναι αρχείο EMF ή WMF
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Δεν αντιγράφηκε στον φάκελο γραμματοσειρών του συστήματος: το αρχείο {file} έχει ήδη το όνομα γραμματοσειράς {name}
+	Not copied to your system's fonts folder: {file} is in the way	Δεν αντιγράφηκε στον φάκελο γραμματοσειρών του συστήματος, επειδή υπάρχει ήδη εκεί αρχείο με το ίδιο όνομα: {file}
+	Not curated	Δεν έχει αξιολογηθεί
 	Not followed: outside the script's folder	Δεν ακολουθήθηκε: εκτός του φακέλου του σεναρίου
 	Not found	Δεν βρέθηκε
 @msg	not found	δεν βρέθηκε
 @msg	not in pattern editing mode	δεν βρίσκεστε σε λειτουργία επεξεργασίας μοτίβου
 	not known yet	δεν είναι ακόμη γνωστό
+	Not Now	Όχι τώρα
 	Not read	Δεν αναγνώστηκε
 	Not read: a limit was reached	Δεν αναγνώστηκε: επιτεύχθηκε το όριο
 	Not valid UTF-8: unreadable bytes were replaced	Μη έγκυρο UTF-8: αντικαταστάθηκαν μη αναγνώσιμα byte
 	Note:	Σημείωση:
 @msg	nothing encoded	δεν κωδικοποιήθηκε τίποτα
+	Nothing is installed until you allow downloads.	Δεν γίνεται καμία εγκατάσταση μέχρι να επιτρέψετε τις λήψεις.
 	Nothing is selected. Select the art to export, then open this tab again.	Δεν υπάρχει επιλογή. Επιλέξτε το γραφικό για εξαγωγή και ανοίξτε ξανά αυτή την καρτέλα.
 	Nothing matches the Show filter.	Κανένα στοιχείο δεν αντιστοιχεί στο φίλτρο Εμφάνιση.
 @msg	nothing selected	δεν έχει επιλεγεί τίποτα
@@ -2356,6 +2424,7 @@ lighting	Light	Φως
 @msg	nothing to undo	δεν υπάρχει τίποτα για αναίρεση
 @msg	nothing to warp	δεν υπάρχει τίποτα για στρέβλωση
 @msg	nothing to wrap	δεν υπάρχει τίποτα για αναδίπλωση
+	Notice	Νομική σημείωση
 	Nudge	Μετακίνηση κατά βήμα
 	Nudge in Perspective	Μετακίνηση κατά βήμα σε προοπτική
 	Number (####)	Αριθμός (####)
@@ -2393,6 +2462,7 @@ lighting	Light	Φως
 	Off-Axis Right	Δεξιά εκτός άξονα
 	Off-Axis Top	Επάνω εκτός άξονα
 	Off: an editable copy of its art, embedded in this document.	Ανενεργό: επεξεργάσιμο αντίγραφο του σχεδίου ενσωματωμένο σε αυτό το έγγραφο.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Όταν είναι ανενεργό, η Εγκατάσταση αντιγράφει τις γραμματοσειρές και στον φάκελο γραμματοσειρών του συστήματος, για όλες τις εφαρμογές. Οι ήδη εγκατεστημένες γραμματοσειρές διατηρούν τη δική τους ρύθμιση.
 	Offset Path	Παράλληλη μετατόπιση διαδρομής
 @msg	Offset Path: select paths	Παράλληλη μετατόπιση διαδρομής: επιλέξτε διαδρομές
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	Παράλληλη μετατόπιση διαδρομής: η μετατόπιση εξαφανίζει τις επιλεγμένες διαδρομές (η εσωτερική μετατόπιση ξεπερνά το μέγεθος των σχημάτων)
@@ -2417,6 +2487,7 @@ lighting	Light	Φως
 	One Point Perspective Preset 4	Προεπιλογή προοπτικής ενός σημείου 4
 	One Point Perspective Preset 5	Προεπιλογή προοπτικής ενός σημείου 5
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	στο πρόγραμμα περιήγησης ανοίγουν μόνο URL http, https και mailto, όχι το «{url}»
+	Only in Craft apps: {reason}	Μόνο στις εφαρμογές Craft: {reason}
 @msg	onto must name a floating panel	το onto πρέπει να ορίζει αιωρούμενο πίνακα
 @msg	onto must name a panel floating in another group	το onto πρέπει να ορίζει πίνακα που αιωρείται σε άλλη ομάδα
 	Opacity & Mask Define Knockout Shape	Η αδιαφάνεια και η μάσκα καθορίζουν το σχήμα αποκοπής
@@ -2717,6 +2788,7 @@ effect	Points	Σημεία
 	Press Quality	Ποιότητα τυπογραφείου
 	Preview (1 inch on the page)	Προεπισκόπηση (1 ίντσα στη σελίδα)
 	Preview All Layers	Προεπισκόπηση όλων των επιπέδων
+	Preview downloads this font ({size}) for this session without installing it.	Η Προεπισκόπηση κατεβάζει αυτή τη γραμματοσειρά ({size}) για αυτή την περίοδο λειτουργίας, χωρίς να την εγκαθιστά.
 	Preview in Browser	Προεπισκόπηση στο πρόγραμμα περιήγησης
 	Preview in Browser needs the desktop app (the web downloads files instead)	Η προεπισκόπηση στο πρόγραμμα περιήγησης απαιτεί την εφαρμογή υπολογιστή (στο web πραγματοποιείται λήψη αρχείων)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Η προεπισκόπηση σε πρόγραμμα περιήγησης απαιτεί την εφαρμογή υπολογιστή (η έκδοση ιστού πραγματοποιεί λήψη αρχείων)
@@ -2907,6 +2979,7 @@ effect	Regular	Κανονικό
 @msg	Reload the page to go on (changes not saved yet may be lost).	Ανανεώστε τη σελίδα για να συνεχίσετε (οι μη αποθηκευμένες αλλαγές ενδέχεται να χαθούν).
 	Remember Import Matches	Απομνημόνευση αντιστοιχίσεων εισαγωγής
 	Remember My Choices	Απομνημόνευση των επιλογών μου
+	Remove All	Αφαίρεση όλων
 	Remove Anchor Points	Αφαίρεση σημείων αγκύρωσης
 	Remove Asset	Αφαίρεση στοιχείου
 	Remove blank lines between paragraphs	Αφαίρεση κενών γραμμών μεταξύ παραγράφων
@@ -2914,6 +2987,7 @@ effect	Regular	Κανονικό
 	Remove Color Profile…	Αφαίρεση προφίλ χρώματος…
 	Remove Effect	Αφαίρεση εφέ
 	Remove Guide	Αφαίρεση οδηγού
+	Remove it with your system's font tools	Αφαιρέστε την με τα εργαλεία γραμματοσειρών του συστήματος
 	Remove Item	Αφαίρεση στοιχείου
 	Remove JavaScript File	Αφαίρεση αρχείου JavaScript
 	Remove Plug-in	Αφαίρεση προσθέτου
@@ -2921,7 +2995,11 @@ effect	Regular	Κανονικό
 	Remove Selected Entry	Αφαίρεση επιλεγμένης καταχώρισης
 	Remove the shortcut	Αφαίρεση συντόμευσης
 	Remove Threading	Αφαίρεση σύνδεσης κειμένου
+	Remove {source}	Αφαίρεση της πηγής {source}
+	Remove {style}	Αφαίρεση του στυλ {style}
 	Remove “{keyword}”	Αφαίρεση «{keyword}»
+	Remove…	Αφαίρεση…
+	Removing	Αφαίρεση
 	Rename Asset	Μετονομασία στοιχείου
 	Rename Character Style	Μετονομασία στυλ χαρακτήρων
 	Rename Data Set	Μετονομασία συνόλου δεδομένων
@@ -3014,6 +3092,7 @@ diagnostics	render	απόδοση
 	Restrict printing, editing and other tasks	Περιορισμός εκτύπωσης, επεξεργασίας και άλλων ενεργειών
 	Restricted Colors	Περιορισμένα χρώματα
 @msg	result would exceed the canvas (coordinates out of range)	το αποτέλεσμα θα υπερέβαινε τον καμβά (συντεταγμένες εκτός εύρους)
+	Retry	Επανάληψη
 	Reverse Front to Back	Αντιστροφή από εμπρός προς τα πίσω
 	Reverse Gradient	Αντιστροφή ντεγκραντέ
 	Reverse Order	Αντιστροφή σειράς
@@ -3078,8 +3157,11 @@ diagnostics	render	απόδοση
 	Same file	Ίδιο αρχείο
 	Same item as a later row	Ίδιο στοιχείο με επόμενη γραμμή
 	Same size	Ίδιο μέγεθος
+	Sample	Δείγμα
 	Sample Color	Δειγματοληψία χρώματος
 	Sample Color from Screen	Δειγματοληψία χρώματος από την οθόνη
+	Sample Text	Δείγμα κειμένου
+	Sans serif	Χωρίς πατούρες
 	Sans Serif / Gothic	Χωρίς πατούρες / Γοτθική
 	Saturate	Αύξηση κορεσμού
 	Saturate…	Αύξηση κορεσμού…
@@ -3220,13 +3302,16 @@ diagnostics	render	απόδοση
 	Screen Mode Controls	Στοιχεία ελέγχου λειτουργίας οθόνης
 	Screens	Οθόνες
 	Scribble…	Μουτζούρωμα…
+	Script	Σύστημα γραφής
 	Script / Brush	Σενάριο / Πινέλο
 	Scrub Numeric Fields by Dragging	Ρύθμιση αριθμητικών πεδίων με σύρσιμο
 	Search All	Αναζήτηση όλων
 	Search commands and tools	Αναζήτηση εντολών και εργαλείων
 	Search commands and tools…	Αναζήτηση εντολών και εργαλείων…
 	Search Commands…	Αναζήτηση εντολών…
+	Search fonts	Αναζήτηση γραμματοσειρών
 	Search Fonts Folder	Αναζήτηση στον φάκελο γραμματοσειρών
+	Search installed fonts	Αναζήτηση εγκατεστημένων γραμματοσειρών
 @msg	searching a folder isn't available on the web	η αναζήτηση σε φάκελο δεν υποστηρίζεται στο web
 	Searching…	Αναζήτηση…
 @msg	Second measured segment no longer exists	Το δεύτερο μετρημένο τμήμα δεν υπάρχει πλέον
@@ -3306,12 +3391,14 @@ diagnostics	render	απόδοση
 	Selected Swatches	Επιλεγμένα δείγματα χρωμάτων
 	Selected Swatches Only	Μόνο επιλεγμένα δείγματα χρωμάτων
 	Selected Swatches Only (0)	Μόνο επιλεγμένα δείγματα χρωμάτων (0)
+	Selected text	Επιλεγμένο κείμενο
 	Selection & Anchor Display	Εμφάνιση επιλογής και σημείων αγκύρωσης
 @msg	selection has no bounds	η επιλογή δεν έχει όρια
 	Selection Only	Μόνο επιλογή
 	Send to Current Layer	Αποστολή στο τρέχον επίπεδο
 	Sends messages to other apps	Στέλνει μηνύματα σε άλλες εφαρμογές
 @msg	Sent to {_1}	Στάλθηκε στο {_1}
+	Sentence	Πρόταση
 	Sentence case	Κεφαλαίο στην αρχή πρότασης
 	Separate colors into rows	Διαχωρισμός χρωμάτων σε γραμμές
 	Separate several keywords with commas.	Διαχωρίστε τις λέξεις-κλειδιά με κόμματα.
@@ -3319,6 +3406,7 @@ diagnostics	render	απόδοση
 	Separations list the document's inks here: one page per ink that prints.	Οι διαχωρισμοί εμφανίζουν εδώ τα μελάνια του εγγράφου: μία σελίδα ανά μελάνι που εκτυπώνεται.
 	Separations Preview	Προεπισκόπηση διαχωρισμών
 	Serialize Document	Σειριοποίηση εγγράφου
+	Serif	Με πατούρες
 	Serif / Mincho	Με πατούρες / Mincho
 	Server-side (.map)	Στον διακομιστή (.map)
 	Set 1	Σύνολο 1
@@ -3385,6 +3473,7 @@ diagnostics	render	απόδοση
 	Show Color Groups	Εμφάνιση ομάδων χρωμάτων
 	Show Color Swatches	Εμφάνιση δειγμάτων χρωμάτων
 	Show Corner Widget	Εμφάνιση στοιχείου γωνιών
+	Show Details	Εμφάνιση λεπτομερειών
 	Show East Asian Options	Εμφάνιση ανατολικοασιατικών επιλογών
 	Show Edges	Εμφάνιση ακμών
 	Show Embedded	Εμφάνιση ενσωματωμένων
@@ -3506,6 +3595,7 @@ effect	Soft	Απαλό
 	Sort by Popularity	Ταξινόμηση κατά δημοτικότητα
 	Sort by Status	Ταξινόμηση κατά κατάσταση
 	Sort Swatches	Ταξινόμηση δειγμάτων χρωμάτων
+	Source	Πηγή
 	Source Folder:	Φάκελος προέλευσης:
 	Source Image	Εικόνα πηγής
 	Source Sans 3	Source Sans 3
@@ -3647,6 +3737,7 @@ file-filter	Swatch libraries	Βιβλιοθήκες δειγμάτων χρωμ�
 	Symbolism Tool	Εργαλείο συμβόλων (Symbolism Tool)
 	Symbolism Tools Options	Επιλογές εργαλείων συμβόλων
 	Syntax newer than ES3	Σύνταξη νεότερη της ES3
+	System fonts are removed with your system's own font tools.	Οι γραμματοσειρές συστήματος αφαιρούνται με τα εργαλεία γραμματοσειρών του ίδιου του συστήματος.
 	System Layout	Διάταξη συστήματος
 	System Title Bar	Γραμμή τίτλου συστήματος
 @msg	t, dx and dy must be finite	τα t, dx και dy πρέπει να είναι πεπερασμένα
@@ -3706,6 +3797,7 @@ file-filter	Templates	Πρότυπα
 @msg	the Color Picker is not open	ο επιλογέας χρώματος δεν είναι ανοιχτός
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	το αποσυμπιεσμένο αρχείο υπερβαίνει τα όρια ανάγνωσης του VectorCraft ({_1} MB ανά έγγραφο, {_2} MB ανά εικόνα)
 @msg	the compressed file unpacks to more than {_1} MB	το αποσυμπιεσμένο αρχείο υπερβαίνει τα {_1} MB
+	The Craft apps only setting couldn't be applied: {error}	Δεν ήταν δυνατή η εφαρμογή της ρύθμισης «μόνο στις εφαρμογές Craft»: {error}
 	The dialog was closed before its file dialog answered	Το παράθυρο διαλόγου έκλεισε πριν ολοκληρωθεί το παράθυρο επιλογής αρχείου
 @msg	the document has never been saved	το έγγραφο δεν έχει αποθηκευτεί ποτέ
 @msg	the document has no artboard	το έγγραφο δεν έχει πίνακα σχεδίασης
@@ -3716,6 +3808,7 @@ file-filter	Templates	Πρότυπα
 @msg	the document has no symbols	το έγγραφο δεν έχει σύμβολα
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	το έγγραφο είναι πολύ μεγάλο για συμπιεσμένη αποθήκευση ({0}): αποθηκεύστε το με απενεργοποιημένη τη Χρήση συμπίεσης
 	The document was closed while its file dialog was open	Το έγγραφο έκλεισε ενώ ήταν ανοιχτό το παράθυρο αρχείων του
+	The download setting couldn't be saved: {error}	Δεν ήταν δυνατή η αποθήκευση της ρύθμισης λήψεων: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	το σχέδιο δεν περιέχει διάταξη `{_1}` (διαθέτει {_2})
 @msg	the drawing is no longer loaded	το σχέδιο δεν είναι πλέον φορτωμένο
 @msg	the drawing is too large to open	το σχέδιο είναι πολύ μεγάλο για άνοιγμα
@@ -3734,6 +3827,7 @@ file-filter	Templates	Πρότυπα
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	τα επίπεδα του αρχείου δεν διαβάστηκαν από τα δεδομένα επεξεργασίας του ({_1}): προέρχονται από το τμήμα PDF του
 @msg	the file's preview header points outside the file	η κεφαλίδα προεπισκόπησης παραπέμπει εκτός αρχείου
 @msg	the files come to more than 1 GB: add fewer at a time	τα αρχεία ξεπερνούν το 1 GB: προσθέστε λιγότερα κάθε φορά
+	The font indexes can't be read: {error}	Δεν είναι δυνατή η ανάγνωση των ευρετηρίων γραμματοσειρών: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	Ο αρχικός επεξεργαστής γραφικών δεν μπόρεσε να εμφανίσει το παράθυρο και το VectorCraft επανεκκίνησε στον {summary}
 @msg	The graphics were lost and couldn't be restarted.	Η λειτουργία γραφικών διακόπηκε και δεν ήταν δυνατή η επανεκκίνησή της.
 @msg	The graphics were lost and have been restarted	Η λειτουργία γραφικών διακόπηκε και επανεκκινήθηκε
@@ -3745,6 +3839,7 @@ file-filter	Templates	Πρότυπα
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	Η εικόνα ανιχνεύτηκε σε {_1} × {_2} εικονοστοιχεία, σμικρυμένη από {_3} × {_4} (το πολύ {_5} megapixel).
 @msg	the image's pixels can't be read	τα εικονοστοιχεία της εικόνας δεν μπορούν να διαβαστούν
 @msg	the image's pixels don't match its size	τα εικονοστοιχεία της εικόνας δεν αντιστοιχούν στο μέγεθός της
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	Το ευρετήριο σε αυτή τη διεύθυνση δεν είναι εκείνο που λήφθηκε αρχικά από αυτήν. Ελέγξτε την πηγή πριν κάνετε εγκατάσταση από αυτήν.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Η τελευταία εκκίνηση του VectorCraft τερματίστηκε στον {name} πριν εμφανιστεί το παράθυρο, οπότε ξεκίνησε στον {summary}. Για να δοκιμάσετε ξανά αυτόν τον επεξεργαστή γραφικών, αλλάξτε Προτιμήσεις › Επιδόσεις › Επεξεργαστής γραφικών ή ξεκινήστε με ορισμένη τη μεταβλητή WGPU_BACKEND
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Η τελευταία εκκίνηση του VectorCraft τερματίστηκε κατά την απαρίθμηση των επεξεργαστών γραφικών, οπότε ξεκίνησε στον {summary} μόνο με OpenGL. Για να δοκιμάσετε ξανά τα άλλα συστήματα γραφικών, αλλάξτε Προτιμήσεις › Επιδόσεις › Επεξεργαστής γραφικών ή ξεκινήστε με ορισμένη τη μεταβλητή WGPU_BACKEND
 @msg	the layer has no objects to clip by	το επίπεδο δεν έχει αντικείμενα για αποκοπή
@@ -3787,6 +3882,8 @@ file-filter	Templates	Πρότυπα
 @msg	the selection has no URL (or they differ)	η επιλογή δεν έχει URL (ή τα URL διαφέρουν)
 @msg	the selection isn't in perspective	η επιλογή δεν βρίσκεται σε προοπτική
 @msg	The shape is too complex for a 3D effect	Το σχήμα είναι πολύ σύνθετο για εφέ 3D
+	The source couldn't be added: {error}	Δεν ήταν δυνατή η προσθήκη της πηγής: {error}
+	The source couldn't be removed: {error}	Δεν ήταν δυνατή η αφαίρεση της πηγής: {error}
 @msg	the spine has no segments	δεν υπάρχουν τμήματα κεντρικής καμπύλης
 @msg	the stroke has no weight	το περίγραμμα δεν έχει πάχος
 @msg	the SVG's elements are nested more than {0} deep	τα στοιχεία SVG έχουν ένθεση μεγαλύτερη των {0} επιπέδων
@@ -3803,6 +3900,7 @@ file-filter	Templates	Πρότυπα
 	Third Space	Διάστημα ενός τρίτου
 	Third Vanishing Point:	Τρίτο σημείο φυγής:
 	This document already has a swatch named “{name}” with another color.	Το έγγραφο περιέχει ήδη δείγμα με όνομα «{name}» αλλά με άλλο χρώμα.
+	This family comes from a source you added. Craft doesn't review it.	Αυτή η οικογένεια προέρχεται από μια πηγή που προσθέσατε. Το Craft δεν την αξιολογεί.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	το αρχείο αποθηκεύτηκε χωρίς συμβατότητα PDF και τα δεδομένα επεξεργασίας του δεν μπορούν να διαβαστούν ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	δεν ήταν δυνατή η ανάγνωση του PostScript του αρχείου ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	αυτή η μορφή υποστηρίζει έναν πίνακα σχεδίασης: εξαγάγετε πολλούς ως PDF ή με document.exportForScreens
@@ -3922,6 +4020,8 @@ file-filter	Templates	Πρότυπα
 	True Colors	Πραγματικά χρώματα
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	Το αληθινό χρώμα απαιτεί έκδοση 2004 ή νεότερη: καταγράφεται το πλησιέστερο από 256 χρώματα.
 @msg	truncated	περικομμένο
+	Try Again	Επανάληψη
+	Try another name.	Δοκιμάστε άλλο όνομα.
 	Turn off Data Recovery for complex documents	Απενεργοποίηση ανάκτησης δεδομένων για σύνθετα έγγραφα
 	Tweak…	Μικρορύθμιση…
 	Twirl Rate:	Ρυθμός συστροφής:
@@ -3947,6 +4047,7 @@ file-filter	Templates	Πρότυπα
 diagnostics	ui	διεπαφή
 	UI Brightness	Φωτεινότητα περιβάλλοντος χρήστη
 	UI Scaling	Κλιμάκωση περιβάλλοντος χρήστη
+	Unavailable	Μη διαθέσιμη
 	Unbind Variable	Αποσύνδεση μεταβλητής
 	Undo {name}	Αναίρεση {name}
 	Undo {}	Αναίρεση {}
@@ -4014,9 +4115,12 @@ diagnostics	ui	διεπαφή
 	Update Links	Ενημέρωση συνδέσμων
 	Update Modified Links	Ενημέρωση τροποποιημένων συνδέσμων
 	Update Selection	Ενημέρωση επιλογής
+	Update sources	Ενημέρωση πηγών
 @msg	Updated {_1} image(s)	Ενημερώθηκαν {_1} εικόνες
 @msg	Updated {_1} linked file(s) changed on disk	Ενημερώθηκαν {_1} συνδεδεμένα αρχεία που άλλαξαν στον δίσκο
 	Updated {} image(s)	Ενημερώθηκαν {} εικόνες
+	Updating system fonts	Ενημέρωση γραμματοσειρών συστήματος
+	Upstream: {url}	Αρχικό έργο: {url}
 	URL:	Διεύθυνση URL:
 	Use 	Χρησιμοποιήστε 
 	Use Artboards	Χρήση πινάκων σχεδίασης
@@ -4187,6 +4291,8 @@ effect	Vertical	Κατακόρυφο
 	Y:	Y:
 	Yards	Γιάρδες
 	Your browser downloads the files (several as one .zip).	Το πρόγραμμα περιήγησης κατεβάζει τα αρχεία (πολλά μαζί ως ένα .zip).
+	Your system's fonts folder couldn't be updated: {error}	Δεν ήταν δυνατή η ενημέρωση του φακέλου γραμματοσειρών του συστήματος: {error}
+	Your text	Το κείμενό σας
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Οι μη αποθηκευμένες αλλαγές διατηρούνται σε αυτό το πρόγραμμα περιήγησης: ανανεώστε τη σελίδα για ανάκτησή τους.
 	Zig Zag…	Ζιγκ-ζαγκ…
 @msg	zipped 32-bit PSD image data with prediction can't be read	τα συμπιεσμένα δεδομένα εικόνας PSD 32 bit με πρόβλεψη δεν διαβάζονται
@@ -4234,15 +4340,18 @@ effect	Vertical	Κατακόρυφο
 @msg	{label}: select paths	{label}: επιλέξτε διαδρομές
 @msg	{label}: select paths, compound paths, groups or text	{label}: επιλέξτε διαδρομές, σύνθετες διαδρομές, ομάδες ή κείμενο
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} και {n} ακόμη
 	{name} (spot)	{name} (πλακάτο)
 @msg	{name}: CRC mismatch	{name}: ασυμφωνία CRC
 @msg	{name}: no local header	{name}: δεν υπάρχει τοπική κεφαλίδα
 @msg	{name}: no such recovery entry	{name}: δεν υπάρχει τέτοια καταχώριση ανάκτησης
 @plural	{n} area highlighted|{n} areas highlighted	{n} περιοχή επισημάνθηκε|{n} περιοχές επισημάνθηκαν
 @plural	{n} color|{n} colors	{n} χρώμα|{n} χρώματα
+@plural	{n} family|{n} families	{n} οικογένεια|{n} οικογένειες
 @plural	{n} fill|{n} fills	{n} γέμισμα|{n} γεμίσματα
 @msg	{n} font file(s) are now in {folder}	{n} αρχεία γραμματοσειρών βρίσκονται πλέον στον φάκελο {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} αρχεία γραμματοσειρών βρίσκονται πλέον στον φάκελο {folder}· δεν ήταν δυνατή η προσθήκη {failed}: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	Δεν ήταν δυνατή η φόρτωση {n} πηγής γραμματοσειρών|Δεν ήταν δυνατή η φόρτωση {n} πηγών γραμματοσειρών
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} γραμματοσειρές δεν είναι διαθέσιμες εδώ: το κείμενό τους εμφανίζεται με άλλη γραμματοσειρά
 @plural	{n} glyph|{n} glyphs	{n} γλύφος|{n} γλύφοι
 @plural	{n} more export waiting|{n} more exports waiting	{n} ακόμη εξαγωγή σε αναμονή|{n} ακόμη εξαγωγές σε αναμονή
@@ -4254,6 +4363,8 @@ effect	Vertical	Κατακόρυφο
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} συντόμευση έχει ανατεθεί περισσότερες από μία φορές|{n} συντομεύσεις έχουν ανατεθεί περισσότερες από μία φορές
 @plural	{n} star|{n} stars	{n} αστέρι|{n} αστέρια
 @plural	{n} stroke|{n} strokes	{n} περίγραμμα|{n} περιγράμματα
+@plural	{n} style installed|{n} styles installed	{n} στυλ εγκατεστημένο|{n} στυλ εγκατεστημένα
+@plural	{n} style|{n} styles	{n} στυλ|{n} στυλ
 	{pages} in all, {count} per copy	{pages} συνολικά, {count} ανά αντίγραφο
 	{page} of {count}	{page} από {count}
 @msg	{path} can't be found: relink it first	το {path} δεν βρέθηκε: επανασυνδέστε το πρώτα
@@ -4266,12 +4377,16 @@ effect	Vertical	Κατακόρυφο
 	{ready} of {total} ready	{ready} από {total} έτοιμα
 	{secs} sec	{secs} δευτ.
 	{shortcut} with the tool sizes the brush	Το {shortcut} με το εργαλείο αλλάζει το μέγεθος πινέλου
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (επιλογή)
 @msg	{tool} isn't in a toolbar group of several tools	το {tool} δεν ανήκει σε ομάδα πολλών εργαλείων της γραμμής εργαλείων
 	{tool} Options	Επιλογές {tool}
 	{tool} Tool Options	Επιλογές εργαλείου {tool}
 	{warning}: click to correct to the closest color ({hex})	{warning}: κλικ για διόρθωση στο πλησιέστερο χρώμα ({hex})
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
+	{what}…	{what}…
 	“{file}” is protected by a password.	Το «{file}» προστατεύεται με κωδικό.
 	“{name}” already exists. Replace it?	Το «{name}» υπάρχει ήδη. Να αντικατασταθεί;
 @msg	“{name}” is not a file	το «{name}» δεν είναι αρχείο
