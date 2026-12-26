@@ -2382,3 +2382,7 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## PDFCraft: Swedish rows kept up to date
+
+@kler adds and updates PDFCraft's `sv` rows as PDFCraft gains strings, written from the English meaning with craft-sv-translate. Terms follow the existing Swedish rows. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
