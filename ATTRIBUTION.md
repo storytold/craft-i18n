@@ -2382,3 +2382,7 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## WordCraft: Arabic interface additions
+
+@eg-program-01 added 104 Arabic interface rows to `locales/ar/wordcraft.tsv` with Claude (AI) assistance, written from the plain meaning of the English source strings in `storytold/wordcraft@9c811271f7a47a7bc1e164beb18f8eac429add2e`. The rows come from the sentence-like literals passed to `tl!`, `tr`, `tc` and `trc` in that tree, keeping only the ones absent from the English column of `locales/ar/wordcraft.tsv` and `locales/ar/common.tsv` here. Single words, identifier-like keys and every row that carries a plural or an `@`-context were left out. Placeholders and trailing ellipses match their English source. All 104 rows are listed in `drafts/ar/wordcraft.tsv` for review. No native speaker has reviewed these additions.
