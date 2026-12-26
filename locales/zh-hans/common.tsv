@@ -21,6 +21,12 @@
 	32 bit	32 位
 	32 bits/pixel	32 位/像素
 	8 bit	8 位
+	A font from {installed} is being removed. Try again when that finishes.	正在移除来自 {installed} 的字体。请在移除完成后重试。
+	A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools.	在字体存储区之外安装的一个字体已使用 {family} 或其某个样式的名称，字体存储区无法替换它。要安装 {source} 的版本，请先使用系统的字体工具移除那个字体。
+	A font installed outside the font store has this name. Remove it with your system's font tools to install this one.	在字体存储区之外安装的一个字体已使用此名称。要安装此字体，请先使用系统的字体工具移除那个字体。
+	A newer font list couldn't be used in full, so the list in use stays.	较新的字体列表无法完整使用，因此继续使用当前列表。
+	A newer font list failed its check, so it wasn't used.	较新的字体列表未通过检查，因此未使用。
+	A newer font list needs an app update.	需要更新应用才能使用较新的字体列表。
 	About	关于
 	Absolute	绝对
 	Absolute Colorimetric	绝对比色
@@ -58,6 +64,8 @@
 	All Layers	所有图层
 	All pages	所有页面
 	All Slices	所有切片
+	Allow Downloads	允许下载
+	Allow font downloads?	允许下载字体吗？
 	Alpha	Alpha
 	Alt	Alt
 	Always	始终
@@ -68,6 +76,7 @@
 	Angular	角度
 	Animation	动画
 	Animation effects	动画效果
+	Answer the question about downloads first.	请先回答有关下载的问题。
 	Anti-Alias	消除锯齿
 	Anti-alias	消除锯齿
 	Any	任意
@@ -78,6 +87,8 @@
 	Apply Character Style	应用字符样式
 	Apply Data Set	应用数据集
 	Apply to:	应用于：
+	Apply {family}	应用 {family}
+	Apply {style}	应用 {style}
 	Arc	弧形
 	Area	面积
 	Arrange	排列
@@ -158,7 +169,11 @@
 	Bullet	项目符号
 	Burlap	粗麻布
 	Calculate	计算
+	Can't open the font list	无法打开字体列表
 	Cancel	取消
+	Cancel the download	取消下载
+	Cancel the download of {family}	取消下载 {family}
+	Cancel the download of {style}	取消下载 {style}
 	Canvas	画布
 	Caption	题注
 	Cascade	层叠
@@ -257,12 +272,17 @@
 	Corner	尖角
 	Corners	转角
 	Correction	校正
+	Couldn't check for a newer font list. Showing the built-in list.	无法检查是否有较新的字体列表。当前显示内置列表。
+	Couldn't check for a newer font list. Showing the list from {date}.	无法检查是否有较新的字体列表。当前显示 {date} 的列表。
 	Couldn't open {name}: {e}	无法打开{name}：{e}
 @msg	Couldn't open {name}: {e}	无法打开 {name}：{e}
+	Couldn't remove copies from your system's fonts folder: {error}	无法从系统的字体文件夹中移除副本：{error}
+	Couldn't save where this family should be available: {error}	无法保存此字体系列的可用范围：{error}
 	Country	国家/地区
 	Crack Brightness	裂缝亮度
 	Crack Depth	裂缝深度
 	Crack Spacing	裂缝间距
+	Craft apps stop using this font. Documents that use it show another font in its place.	Craft 应用将不再使用此字体。使用此字体的文档会改用其他字体显示。
 	Create	创建
 	Create Clipping Mask	创建剪切蒙版
 	Crop	裁剪
@@ -355,6 +375,7 @@
 	Double-click	双击
 	Down	向下
 	Download	下载
+	Download canceled.	已取消下载。
 	Draft	草稿
 	Draw	绘制
 	Drop Shadow	投影
@@ -442,6 +463,8 @@
 	Fill	填充
 	Fill:	填色：
 	Filter	滤镜
+	Filters are narrowing the list. Clear them to search every font.	筛选条件缩小了列表范围。清除筛选条件即可搜索所有字体。
+@plural	Filters: {n} on|Filters: {n} on	筛选条件：已启用 {n} 个
 	Find	查找
 	Find and Replace	查找和替换
 	Find Next	查找下一个
@@ -462,6 +485,7 @@
 	Focus	焦点
 	Folder	文件夹
 	Font	字体
+	Font list from {date}	{date} 的字体列表
 	Font Size	字号
 	Font size	字号
 	Font Size:	字号：
@@ -538,6 +562,7 @@
 	Hide	隐藏
 	Hide All	隐藏全部
 	Hide Grid	隐藏网格
+	Hide installed fonts	隐藏已安装的字体
 	Hide Others	隐藏其他
 	High	高
 	High Pass	高通
@@ -575,6 +600,7 @@
 	Insert	插入
 	Inside	内部
 	Inspect Document	检查文档
+	Install All	全部安装
 	Install Plug-in	安装插件
 	Install Plug-in…	安装增效工具…
 	Intensity	强度
@@ -628,6 +654,7 @@
 	Leading	行距
 	Left	左
 	Left Diagonal	左对角线
+	Left in your system's fonts folder because the copies changed: {files}	副本已被更改，因此保留在系统的字体文件夹中：{files}
 	Left to Right	从左到右
 	Left:	左：
 	Legal	法律用纸
@@ -645,6 +672,7 @@
 	Levels…	色阶…
 	Libraries	库
 	Library	库
+	License text	许可证全文
 	Light	浅色
 	Light Blue	浅蓝色
 	Light Direction	光照方向
@@ -732,6 +760,8 @@
 	Mono	单色
 	Monochrome	单色
 	More	较多
+	More Install All options	“全部安装”的更多选项
+	More options for {family}	{family} 的更多选项
 	Mosaic	马赛克
 	Mosaic Tiles	马赛克拼贴
 	Motion	运动
@@ -772,6 +802,7 @@
 	No Document	未打开文档
 	No document	未打开文档
 	No document open	未打开文档
+	No fonts match “{text}”	没有与“{text}”匹配的字体
 	No limit	无限制
 	No matches.	没有匹配项。
 	No matching commands	无匹配命令
@@ -798,6 +829,7 @@
 	Omit	省略
 	On	开
 	Only Web Colors	仅 Web 颜色
+	Only you can make this change, with your own click or key press. An automation client can't.	只有你本人通过点击或按键才能进行此更改，自动化客户端无法执行。
 	Opacity	不透明度
 	Opacity:	不透明度：
 	Open	打开
@@ -893,6 +925,7 @@
 	Press keys…	请按快捷键…
 	Pressure	压力
 	Preview	预览
+	Preview of {family} unavailable	{family} 的预览不可用
 	Previous	上一个
 	Previous Change	上一处修订
 	Previous Page	上一页
@@ -949,12 +982,14 @@
 	Remove	删除
 	Remove Background	移除背景
 	Remove from favorites	从收藏中移除
+	Remove {family}?	要移除 {family} 吗？
 	Rename	重命名
 	Rename Group…	重命名组…
 	Rename Style	重命名样式
 	Rename…	重命名…
 	Repeat	重复
 	Replace	替换
+	Replace {family}?	要替换 {family} 吗？
 	Replace:	替换：
 	Reply	回复
 	Report	报告
@@ -993,7 +1028,9 @@
 	Rulers	标尺
 	Rulers & Grids	标尺和网格
 	Russian	俄语
+	Same name installed	已安装同名字体
 	Sample Size	采样大小
+	Samples load when you reconnect.	重新连接网络后将加载示例。
 	Sandstone	砂岩
 	Saturation	饱和度
 	Save	保存
@@ -1021,6 +1058,7 @@
 	Security	安全性
 	Segments	分段数
 	Select	选择
+	Select a font to see its styles.	选择一种字体以查看其样式。
 	Select All	全选
 	Select Objects	选择对象
 	Select:	选择：
@@ -1058,8 +1096,11 @@
 	Show Grid	显示网格
 	Show Guides	显示参考线
 	Show in Folder	在文件夹中显示
+	Show Installed	显示已安装的字体
+	Show License Text	显示许可证全文
 	Show Mask	显示蒙版
 	Show Mesh	显示网格
+	Show Notice	显示声明
 	Show Rulers	显示标尺
 	Show rulers	显示标尺
 	Show Tool Tips	显示工具提示
@@ -1088,6 +1129,7 @@
 	Soften	柔化
 	Softness	柔和度
 	Solarize	日晒
+	Some styles haven't been copied to your system's fonts folder yet	部分样式尚未复制到系统的字体文件夹
 	Sort	排序
 	Sort by	排序方式
 	Source	源
@@ -1162,10 +1204,16 @@
 	Text color	文字颜色
 	Text:	文本：
 	Texture	纹理
+	The font list offered is older than the one in use, so it wasn't used.	所提供的字体列表比当前使用的列表更旧，因此未使用。
+	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	无法在系统的字体文件夹中更新以下字体系列：{families}。打开相应的字体系列可查看原因。
+	The list on this computer is damaged. Your installed fonts still work.	此计算机上的列表已损坏。已安装的字体仍可使用。
 	The passwords don't match.	两次输入的密码不一致。
+	The {source} family of this name is installed. Install offers to replace it.	已安装来自 {source} 的同名字体系列。点击“安装”时会询问是否替换。
 	Theme	主题
+	There are no font files to remove.	没有可移除的字体文件。
 	Thickness	粗细
 	This document has no bookmarks.	本文档没有书签。
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	此字体系列来自你添加的来源（{url}）。Craft 不会审核其中的字体或许可证。
 	Threshold	阈值
 	Thumbnails	缩略图
 	Tile	平铺
@@ -1196,6 +1244,7 @@
 	Transparent	透明
 	Trap…	陷印…
 	Triangle	三角形
+	Try {family} again	重试 {family}
 	Turbulent	湍流
 	Twirl	旋转扭曲
 	Twist	扭转
@@ -1268,6 +1317,7 @@
 	Yellow	黄色
 	Yes	是
 	yesterday	昨天
+	You're offline	你处于脱机状态
 	Your changes will be lost if you don't save them.	如果不存储，你的更改将会丢失。
 	Zoom	缩放
 	Zoom In	放大
@@ -1275,6 +1325,13 @@
 	Zoom Out	缩小
 	Zoom out	缩小
 	Zoom Tool	缩放工具
+	{family} can't be installed	无法安装 {family}
+	{family} couldn't be removed: {error}	无法移除 {family}：{error}
+	{family} from {installed} is being installed. When that is done, you can replace it with the {source} version.	正在安装来自 {installed} 的 {family}。安装完成后，你可以将其替换为 {source} 的版本。
+	{family} is already installed from {installed}. Replace it with the {source} version?	已从 {installed} 安装 {family}。要替换为 {source} 的版本吗？
+	{family} is installed.	已安装 {family}。
+	{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app.	将从 {host}（你添加的来源 {source} 的服务器）下载 {family}（{size}）。你的选择适用于所有 ArtCraft 应用。
+	{family} is {size} from {source}. Your answer applies to every ArtCraft app.	将从 {source} 下载 {family}（{size}）。你的选择适用于所有 ArtCraft 应用。
 @plural	{n} commit|{n} commits	{n} 次提交
 	{n} files	{n} 个文件
 	{n} h ago	{n} 小时前
@@ -1282,5 +1339,9 @@
 @plural	{n} Layer|{n} Layers	{n} 个图层
 	{n} min ago	{n} 分钟前
 @plural	{n} step|{n} steps	{n} 个步骤
+	{shown} of {total} families	显示 {shown} 个字体系列，共 {total} 个
+	{styles}, {size}	{styles}，{size}
+	{what}, {percent}% of {size}	{what}，已完成 {percent}%（共 {size}）
+	{what}: {error}	{what}：{error}
 	−Bin	删除资源
 	● Recording	● 录制中

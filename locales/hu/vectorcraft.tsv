@@ -215,6 +215,7 @@
 @msg	a preset named `{_1}` exists	már van ilyen nevű előbeállítás: `{_1}`
 	A saved copy of the selected preset	A kijelölt előbeállítás mentett másolata
 @msg	a slice size must be a positive number of points	a szelet mérete pozitív pontérték kell legyen
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Az Ön által hozzáadott források nincsenek felülvizsgálva: csak olyan indexet adjon hozzá, amelyben megbízik. A program használat előtt így is minden betűtípust összevet a hozzá tartozó indexszel.
 @msg	a spine keeps at least two points	a gerincen legalább két pont marad
 @msg	a stream runs past the end	egy adatfolyam túlnyúlik a végén
 @msg	a stream's length is wrong	egy adatfolyam hossza hibás
@@ -237,6 +238,7 @@
 	Active Perspective Plane	Aktív perspektivikus sík
 	Add	Hozzáad
 @msg	add a format to export	adj meg egy exportálási formátumot
+	Add a source	Forrás hozzáadása
 	Add Anchor (Pen)	Horgonypont hozzáadása (Toll)
 	Add Anchor Point	Horgonypont hozzáadása
 	Add Anchor Point Tool	Horgonypont hozzáadása
@@ -269,6 +271,7 @@
 	Add to Selection	Hozzáadás a kijelöléshez
 	Add to the Current Shortcuts	Hozzáadás a jelenlegi billentyűparancsokhoz
 	Add Used Colors	Használt színek hozzáadása
+	Added. It downloads once downloads are allowed.	Hozzáadva. A letöltése akkor indul el, amikor a letöltések engedélyezve vannak.
 	Additional Fonts Folder	További betűtípusok mappája
 	Additional Plug-ins Folder	További bővítmények mappája
 	Adjust Adjoining Width Points	Szomszédos szélességi pontok igazítása
@@ -296,7 +299,8 @@
 	All	Összes
 	All Affected Objects	Az összes érintett objektum
 	All Artwork Above	Az összes fölötte lévő grafika
-	All colours are within the CMYK gamut	Minden szín a CMYK-színtartományon belül van
+	All categories	Összes kategória
+@msg	All colors are within the CMYK gamut	Minden szín a CMYK-színtartományon belül van
 	All in One Folder	Mind egy mappába
 	All on Active Artboard	Az összes az aktív rajztáblán
 	All on Same Layers	Az összes ugyanazokon a rétegeken
@@ -306,9 +310,13 @@ file-filter	All placeable files	Minden elhelyezhető fájl
 file-filter	All readable files	Minden olvasható fájl
 	All Scripts	Összes írásrendszer
 	All shortcuts reset to defaults.	Az összes billentyűparancs visszaállt az alapértékre.
+	All sources	Összes forrás
 	All Text Objects	Az összes szövegobjektum
 	All the art	Az összes grafika
 	All Tools	Összes eszköz
+	Allow downloads to update	A frissítéshez engedélyezze a letöltéseket
+	Allow font downloads	Betűtípusok letöltésének engedélyezése
+	Alphabet	Ábécé
 @msg	already editing a pattern	már folyik egy mintázat szerkesztése
 	Alt+Click	Alt+kattintás
 	Alt+Drag	Alt+húzás
@@ -343,6 +351,8 @@ file-filter	All readable files	Minden olvasható fájl
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art vagy type
 	Any except extracting pages	Bármi, kivéve az oldalak kinyerését
 	Any Kind	Bármilyen típus
+	Any language	Bármely nyelv
+	Any script	Bármely írásrendszer
 	Appearance Attribute	Megjelenési attribútum
 	Appearance Item	Megjelenési elem
 	Appearance of Black	A fekete megjelenése
@@ -430,6 +440,7 @@ file-filter	All readable files	Minden olvasható fájl
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	az automatizálás útvonala elutasítva: szülőmappára lépés egy nem létező mappa alatt: {path}
 @msg	automation path rejected: path is empty	az automatizálás útvonala elutasítva: az útvonal üres
 @msg	automation path rejected: reserved device names are not allowed: {path}	az automatizálás útvonala elutasítva: fenntartott eszköznév nem használható: {path}
+	Available to all apps	Minden alkalmazásban elérhető
 	Average…	Átlagolás…
 	Away from the Line	A vonaltól távol
 	Axis	Tengely
@@ -558,6 +569,7 @@ axis	Both	Mindkettő
 @msg	can't parse shortcut `{c}`	a billentyűparancs nem értelmezhető: `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	a billentyűparancs nem értelmezhető: `{s}` (ehhez: `{k}`)
 	Can't print these settings: see the Summary	Ezekkel a beállításokkal nem lehet nyomtatni: lásd az Összegzést
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Az előnézeti kiszolgáló nem érhető el ({server}): {error}. Ellenőrizze a címet itt: Beállítások → Speciális.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	ez a verzió nem menthető: {0}; a VectorCraft ezeket a verziókat írja: {MIN_VERSION}–{VERSION}
 	Can't save “{name}”.	Nem menthető: „{name}”.
 @msg	can't write .{ext} images	ilyen kép nem írható: .{ext}
@@ -582,6 +594,7 @@ axis	Both	Mindkettő
 	Change to Global Rulers	Váltás globális vonalzókra
 	Change to Left-to-Right Layout	Váltás balról jobbra elrendezésre
 	Change to Right-to-Left Layout	Váltás jobbról balra elrendezésre
+	Changed since added	Megváltozott a hozzáadás óta
 	Changed since the last Refresh.	A legutóbbi frissítés óta módosult.
 	Changes allowed:	Engedélyezett módosítások:
 	Changes made since it was last saved will be lost.	A legutóbbi mentés óta végzett módosítások elvesznek.
@@ -630,7 +643,9 @@ axis	Both	Mindkettő
 	Clear Amount	Tisztaság mértéke
 	Clear Appearance	Megjelenés törlése
 	Clear Events	Események törlése
+	Clear Filters	Szűrők törlése
 	Clear Overrides	Felülbírálások törlése
+	Clear Search	Keresés törlése
 	Click	Kattintás
 	Click an anchor point	Kattintás horgonypontra
 	Click or drag	Kattintás vagy húzás
@@ -672,7 +687,7 @@ axis	Both	Mindkettő
 @msg	closing needs three anchors	a lezáráshoz három horgonypont kell
 	Clumped	Csomós
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	A CMYK-színek a saját értékükkel nyomtatódnak; kikapcsolva ezek is átmennek a színbeállításokon.
+	CMYK colors print with their own values; off, they go through the color settings too.	A CMYK-színek a saját értékükkel nyomtatódnak; kikapcsolva ezek is átmennek a színbeállításokon.
 	CMYK Equivalents	CMYK-megfelelők
 	CMYK profile in effect	Érvényes CMYK-profil
 	Collapse Panels to Icons	Panelek ikonná csukása
@@ -740,7 +755,7 @@ axis	Both	Mindkettő
 	Complementary 2	Kiegészítő 2
 	Complete	Teljes
 	Complexity:	Összetettség:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	A kompozit színek erre alakulnak át; ha CMYK-profil, a színkivonatok is ezzel készülnek.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	A kompozit színek erre alakulnak át; ha CMYK-profil, a színkivonatok is ezzel készülnek.
 	Compound	Összetett
 	Compound 2	Összetett 2
 	Compound Path	Összetett útvonal
@@ -827,15 +842,22 @@ axis	Both	Mindkettő
 @msg	could not decode image: {0}	a kép nem dekódolható: {0}
 	Couldn't copy to the system clipboard: {e}	Nem sikerült a rendszer vágólapjára másolni: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Nem sikerült a rendszer vágólapjára másolni: {e}
+	Couldn't copy to your system's fonts folder: {error}	Nem sikerült a rendszer betűtípusmappájába másolni: {error}
+	Couldn't download	A letöltés nem sikerült
+	Couldn't install	A telepítés nem sikerült
 	Couldn't paste from the clipboard: {e}	Nem sikerült beilleszteni a vágólapról: {e}
 @msg	Couldn't paste from the clipboard: {e}	Nem sikerült beilleszteni a vágólapról: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Nem sikerült elhelyezni: {name}; a céldokumentumot bezárták
 @msg	Couldn't place {name}: {e}	Nem sikerült elhelyezni: {name}: {e}
 @msg	Couldn't read {name}: {e}	Nem sikerült beolvasni: {name}: {e}
+	Couldn't remove	Az eltávolítás nem sikerült
 	Couldn't save recovery data: {e}	Nem sikerült menteni a helyreállítási adatokat: {e}
 @msg	Couldn't save recovery data: {e}	Nem sikerült menteni a helyreállítási adatokat: {e}
+	Couldn't update system fonts	A rendszer betűtípusainak frissítése nem sikerült
 	Couldn't {} {name}: {e}	Sikertelen művelet ({}): {name}: {e}
 	Cove	Homorú
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	A Craft Font Manager letölti a következőt: {family} ({size}), innen: {host}. Ez egy Ön által hozzáadott forrás ({source}) kiszolgálója. Használat előtt minden fájlt ellenőriz.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	A Craft Font Manager letölti a következőt: {family} ({size}), forrás: {source}. Használat előtt minden fájlt ellenőriz.
 	Craquelure	Repedezettség
 	Craquelure…	Repedezettség…
 	Create Compound Path From Ellipses	Összetett útvonal létrehozása az ellipszisekből
@@ -983,6 +1005,7 @@ axis	Both	Mindkettő
 	Delete “{name}”?	Törlöd ezt: „{name}”?
 	Depth:	Színmélység:
 	Descender	Lenyúló szár
+	Designed by {designer}	Tervezte: {designer}
 	Design…	Minta…
 	Desired	Kívánt
 	Destination Folder:	Célmappa:
@@ -1075,11 +1098,16 @@ axis	Both	Mindkettő
 	Double-click to rename	Dupla kattintással átnevezhető
 	Double-click to target the contents	Dupla kattintással a tartalom lesz a cél
 	Down (right reading)	Lefelé (olvasható oldal)
+	Download from {source}?	Letölti innen: {source}?
 	Download:	Letöltés:
 @msg	Downloaded {_1} file(s)	Letöltött fájlok: {_1}
 	Downloaded {what}	Letöltve: {what}
 @msg	Downloaded {what}	Letöltve: {what}
 	Downloaded {} file(s)	Letöltött fájlok: {}
+	Downloading	Letöltés
+	Downloading the sources…	Források letöltése…
+	Downloads are off	A letöltések ki vannak kapcsolva
+	Downloads stay allowed until you turn them off.	A letöltések engedélyezve maradnak, amíg ki nem kapcsolja őket.
 	Drag	Húzás
 	Drag a handle	Fogantyú húzása
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Húzz ide grafikát, vagy jelöld ki, és kattints a + gombra. Több objektumból az Alt nyomva tartásával lesz egy elem.
@@ -1236,6 +1264,7 @@ axis	Both	Mindkettő
 	Even	Egyenlő
 	Event:	Esemény:
 	Every (minutes)	Gyakoriság (perc)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Minden Craft-alkalmazás a betűtípustár betűtípusait használja. A rendszer betűtípusai a rendszer saját betűtípuskezelőjével adhatók hozzá és távolíthatók el.
 @msg	every numbered name for it is taken in the Fonts folder	a Fonts mappában minden sorszámozott név foglalt hozzá
 @msg	every numbered name for {name} is taken in the document's folder	a dokumentum mappájában minden sorszámozott név foglalt: {name}
 	Every option is at its default.	Minden beállítás az alapértéken áll.
@@ -1324,6 +1353,7 @@ axis	Both	Mindkettő
 	Eyedropper Options	Pipetta beállításai
 	Eyedropper Picks Up:	A pipetta felveszi:
 	Eyedropper: click the art to sample the stop's colour	Pipetta: kattints a grafikára a pont színének mintavételéhez
+	Families	Betűcsaládok
 	Farsi	Perzsa
 	Feather…	Elmosott szél…
 	Feet	Láb
@@ -1426,11 +1456,18 @@ file-filter	Flattener presets	Lapítási előbeállítások
 	Font Family:	Betűcsalád:
 	Font List	Betűtípuslista
 	Font Preview Size	Betűtípus-előnézet mérete
+	Font previews are unavailable	A betűtípus-előnézetek nem érhetők el
+	Font sources	Betűtípusforrások
+	Font store	Betűtípustár
 	Font Style:	Betűstílus:
+@id	fontPicker.classScript	Írott
 	Fonts in Document	A dokumentum betűtípusai
 	Fonts in Document: {count}	A dokumentum betűtípusai: {count}
 	fonts not copied: {fonts}	nem másolt betűtípusok: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	A nem telepített betűtípusokhoz akkor jelenik meg minta, ha megnyitja az előnézetüket. Amíg nem engedélyezi, semmi sem töltődik le.
 	Fonts whose licence doesn't allow embedding are not copied.	Azokat a betűtípusokat, amelyek licence nem engedi a beágyazást, a program nem másolja.
+	Fonts you install from Browse go here, for every Craft app.	A Tallózás lapról telepített betűtípusok ide kerülnek, minden Craft-alkalmazás számára.
+@id	fontsPanel.display	Címbetű
 	For Fractions:	Törtrészeknél:
 	Force	Kényszerített
 	Forced Line Break	Kényszerített sortörés
@@ -1448,6 +1485,7 @@ file-filter	Flattener presets	Lapítási előbeállítások
 @msg	freeform line {i} must be an array of point indices	a szabad formájú vonal pontindexek tömbje kell legyen: {i}
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	a szabad formájú pontnak kell `at` [x, y] és érvényes `color`: {i}
 	Frequencies and angles are the output device's to apply.	A rácsfrekvenciát és a szögeket a kimeneti eszköz alkalmazza.
+	From each font's source, only when you install or preview a font.	Az egyes betűtípusok forrásából, és csak akkor, amikor betűtípust telepít vagy előnézetet kér.
 	from the format's public description	a formátum nyilvános leírásából
 	from your earlier imports	a korábbi importálásaidból
 	Front	Elölről
@@ -1555,6 +1593,7 @@ file-filter	Flattener presets	Lapítási előbeállítások
 	Hand-Drawn	Kézzel rajzolt
 @msg	handle must be in or out	handle: in vagy out kell
 	Handles	Fogantyúk
+	Handwriting	Kézírásos
 	Harmony Rules	Harmóniaszabályok
 	Harmony Rules:	Harmóniaszabályok:
 	Harmony Sets	Harmóniakészletek
@@ -1623,7 +1662,7 @@ effect	Horizontal	Vízszintes
 	Horizontal Plane	Vízszintes sík
 	Horizontal Scale %	Vízszintes méretezés %
 	Horizontal:	Vízszintes:
-	How colours outside the press's gamut are separated.	A nyomdagép színtartományán kívüli színek szétválasztásának módja.
+	How colors outside the press's gamut are separated.	A nyomdagép színtartományán kívüli színek szétválasztásának módja.
 	HTML and Images	HTML és képek
 	Hyphen Limit:	Kötőjelek korlátja:
 	Hyphenate	Elválasztás
@@ -1693,6 +1732,7 @@ effect	Horizontal	Vízszintes
 	Includes	Beillesztett fájlok
 	Includes itself	Önmagát illeszti be
 	Increase Font Size by Five Steps	Betűméret növelése öt lépéssel
+	Index address	Index címe
 @msg	index must be a number or first, previous, next or last	az index szám vagy first, previous, next, last lehet
 @msg	index must be a number or first, previous, next or last, not `{other}`	az index szám vagy first, previous, next, last lehet, ez nem az: `{other}`
 @msg	index must be ≥ 0	az index nem lehet negatív
@@ -1711,8 +1751,17 @@ effect	Horizontal	Vízszintes
 	Insert Whitespace Character	Térközkarakter beszúrása
 	Inserting, deleting and rotating pages	Oldalak beszúrása, törlése és elforgatása
 	Inspect Object	Objektum vizsgálata
+	Install	Telepítés
+	Install for All Apps	Telepítés minden alkalmazáshoz
+	Install for Craft Apps Only	Telepítés csak a Craft-alkalmazásokhoz
+	Install {family}	{family} telepítése
+	Install {style}	{style} telepítése
+	Installed	Telepítve
+	Installed from {source}	Telepítve innen: {source}
+	Installed on this system	Telepítve ezen a rendszeren
 @msg	Installed plug-in {_1}	Telepített bővítmény: {_1}
 	Installed plug-in {}	Telepített bővítmény: {}
+	Installing	Telepítés
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	a webes változatban útvonalról nem lehet telepíteni; add át a modult `dataBase64`-ként
 	Intensity:	Erősség:
 	Intent:	Megjelenítési cél:
@@ -1794,8 +1843,10 @@ mark-style	Japanese	Japán
 	Justify with last line aligned right	Sorkizárás, utolsó sor jobbra
 	Keep a link to an image file instead of only embedding it	Csatolás megtartása a képfájlhoz a puszta beágyazás helyett
 	Keep both sides the same width	Két oldal azonos szélességű
+	Keep fonts in Craft apps only	Betűtípusok megtartása csak a Craft-alkalmazásokban
 	Keep Formatting	Formázás megtartása
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Az itt tárolt grafikák, színek és szövegstílusok bármelyik dokumentumban használhatók. A könyvtárak ezen a gépen tárolódnak, fiók nem kell hozzájuk.
+	Keep in Craft apps only	Megtartás csak a Craft-alkalmazásokban
 	Keep Original	Eredeti megtartása
 	Keep Plain Text	Csak a szöveg megtartása
 	Keep selected	Kijelölés megtartása
@@ -1803,6 +1854,7 @@ mark-style	Japanese	Japán
 	Keep this row's colors (exclude)	A sor színeinek megtartása (kizárás)
 	Keep visible surfaces only when expanding	Kibontáskor csak a látható felületek megtartása
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Szerkeszthető marad a dokumentum: a VectorCraft veszteség nélkül nyitja meg újra a PDF-et. Azokhoz a fájlokhoz, amelyeket még szerkesztesz.
+	Kept in Craft apps only	Csak a Craft-alkalmazásokban érhető el
 	Kerning (0 = Auto)	Alávágás (0 = automatikus)
 	Key Color:	Kulcsszín:
 	Keyboard Increment	Billentyűzetes lépésköz
@@ -1821,6 +1873,7 @@ mark-style	Japanese	Japán
 @msg	lang must be one of {_1}	a lang értéke ezek egyike lehet: {_1}
 	Language Level 2	2. nyelvi szint
 	Language Level 3	3. nyelvi szint
+	Languages · {n}	Nyelvek · {n}
 	Large Gaps	Nagy hézagok
 	Large List View	Nagy listanézet
 	Large Tabs	Nagy lapfülek
@@ -1865,6 +1918,7 @@ mark-style	Japanese	Japán
 @msg	library panel `{given}` isn't open	a(z) `{given}` könyvtárpanel nincs megnyitva
 	Library Panel Options	Könyvtárpanel beállításai
 	Library:	Könyvtár:
+	License	Licenc
 	Ligatures are off while the text is tracked.	Ha a szövegnek betűköze van, a ligatúrák ki vannak kapcsolva.
 	Light	Fény
 3d	Light	Fény
@@ -1940,7 +1994,9 @@ lighting	Light	Fény
 	Load Text into Clipboard	Szöveg betöltése a vágólapra
 	Load Texture…	Textúra betöltése…
 	Loaded Texture	Betöltött textúra
+	Loading fonts…	Betűtípusok betöltése…
 @msg	Loading VectorCraft…	A VectorCraft betöltése…
+	Loading…	Betöltés…
 	Loads native code	Natív kódot tölt be
 	Local Libraries	Helyi könyvtárak
 	Locate Object	Objektum megkeresése
@@ -1952,6 +2008,7 @@ lighting	Light	Fény
 	Locked	Zárolt
 	Logo 1000×1000	Logó 1000×1000
 	Longest:	Leghosszabb:
+	Looking for installed fonts…	Telepített betűtípusok keresése…
 	Lossless (lossy WebP isn't available yet)	Veszteségmentes (a veszteséges WebP még nem érhető el)
 	Lossy:	Veszteség:
 	Low Fidelity Photo	Kis pontosságú fotó
@@ -1967,6 +2024,7 @@ lighting	Light	Fény
 	Make a theme on Create and save it.	Hozz létre egy témát a Létrehozás lapon, és mentsd el.
 	Make all bleed settings the same	Minden kifutóérték legyen azonos
 	Make and Expand	Létrehozás és kibontás
+	Make available to all apps	Elérhetővé tétel minden alkalmazásban
 	Make Blend	Összemosás létrehozása
 	Make Clipping Mask	Vágómaszk létrehozása
 	Make Compound Path	Összetett útvonal létrehozása
@@ -2069,6 +2127,7 @@ lighting	Light	Fény
 	Mojikumi Set	Mojikumi-készlet
 	Monochromatic	Egyszínű
 	Monochrome images	Egyszínű képek
+	Monospace	Fix szélességű
 	Monospaced	Rögzített szélességű
 	More Align options	További igazítási beállítások
 	More Options	További beállítások
@@ -2233,6 +2292,7 @@ lighting	Light	Fény
 	No filter plug-ins installed	Nincs telepített szűrőbővítmény
 	No fonts are available.	Nincs elérhető betűtípus.
 @msg	No fonts are missing in this document	Ebből a dokumentumból nem hiányzik betűtípus
+	No fonts match	Nincs egyező betűtípus
 @msg	no format to export to	nincs exportálási formátum
 @msg	no free recovery area	nincs szabad helyreállítási terület
 @msg	no gradient stop or freeform point is selected	nincs kijelölt színátmenet-pont vagy szabad formájú pont
@@ -2243,6 +2303,7 @@ lighting	Light	Fény
 	No Group	Nincs csoport
 @msg	no history to clear	nincs törölhető előzmény
 	No images	Nincs kép
+	No installed fonts match	Nincs egyező telepített betűtípus
 @msg	no interaction in progress	nincs folyamatban lévő művelet
 	No items in this library match “{query}”.	A könyvtárban nincs találat erre: „{query}”.
 @msg	no key object	nincs kulcsobjektum
@@ -2286,6 +2347,7 @@ lighting	Light	Fény
 @msg	no selection bounds	a kijelölésnek nincsenek határai
 @msg	no slice selected	nincs kijelölt szelet
 	No Slices	Szeletek nélkül
+	No styles	Nincsenek stílusok
 @msg	no such action	nincs ilyen művelet
 @msg	no such anchor	nincs ilyen horgonypont
 @msg	no such artboard	nincs ilyen rajztábla
@@ -2336,16 +2398,21 @@ lighting	Light	Fény
 @msg	not a VectorCraft file: {0}	nem VectorCraft-fájl: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	nem VectorCraft-billentyűparancskészlet (hiányzik: `overrides`)
 @msg	not an EMF or WMF file	nem EMF- vagy WMF-fájl
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Nem lett a rendszer betűtípusmappájába másolva: a(z) {file} fájl betűtípusneve már {name}
+	Not copied to your system's fonts folder: {file} is in the way	Nem lett a rendszer betűtípusmappájába másolva, mert már van ott ilyen nevű fájl: {file}
+	Not curated	Nem felülvizsgált
 	Not followed: outside the script's folder	Kihagyva: a szkript mappáján kívül esik
 	Not found	Nem található
 @msg	not found	nem található
 @msg	not in pattern editing mode	nem mintázatszerkesztő módban vagy
 	not known yet	még ismeretlen
+	Not Now	Most nem
 	Not read	Nincs beolvasva
 	Not read: a limit was reached	Nincs beolvasva: korlát elérve
 	Not valid UTF-8: unreadable bytes were replaced	Érvénytelen UTF-8: az olvashatatlan bájtok lecserélve
 	Note:	Megjegyzés:
 @msg	nothing encoded	nincs kódolt adat
+	Nothing is installed until you allow downloads.	Amíg nem engedélyezi a letöltéseket, semmi sem települ.
 	Nothing is selected. Select the art to export, then open this tab again.	Nincs kijelölés. Jelölje ki az exportálandó grafikát, majd nyissa meg újra ezt a lapot.
 	Nothing matches the Show filter.	A Megjelenítés szűrőnek semmi sem felel meg.
 @msg	nothing selected	nincs kijelölés
@@ -2360,6 +2427,7 @@ lighting	Light	Fény
 @msg	nothing to undo	nincs mit visszavonni
 @msg	nothing to warp	nincs mit torzítani
 @msg	nothing to wrap	nincs mit körbefuttatni
+	Notice	Jogi közlemény
 	Nudge	Léptetés
 	Nudge in Perspective	Léptetés perspektívában
 	Number (####)	Szám (####)
@@ -2397,6 +2465,7 @@ lighting	Light	Fény
 	Off-Axis Right	Ferdén jobbról
 	Off-Axis Top	Ferdén felülről
 	Off: an editable copy of its art, embedded in this document.	Ki: a grafika szerkeszthető másolata, ebbe a dokumentumba ágyazva.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Kikapcsolva a Telepítés a rendszer betűtípusmappájába is bemásolja a betűtípusokat, minden alkalmazás számára. A már telepített betűtípusok megtartják saját beállításukat.
 	Offset Path	Útvonal eltolása
 @msg	Offset Path: select paths	Útvonal eltolása: jelölj ki útvonalakat
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	Útvonal eltolása: az eltolás után semmi sem marad a kijelölt útvonalakból (a befelé eltolás nagyobb az alakzatoknál)
@@ -2421,6 +2490,7 @@ lighting	Light	Fény
 	One Point Perspective Preset 4	Egypontos perspektíva, 4. előbeállítás
 	One Point Perspective Preset 5	Egypontos perspektíva, 5. előbeállítás
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	a böngészőben csak a http-, https- és mailto-URL-ek nyílnak meg; ez nem ilyen: „{url}”
+	Only in Craft apps: {reason}	Csak a Craft-alkalmazásokban: {reason}
 @msg	onto must name a floating panel	az onto egy lebegő panelt kell megnevezzen
 @msg	onto must name a panel floating in another group	az onto egy másik csoportban lebegő panelt kell megnevezzen
 	Opacity & Mask Define Knockout Shape	Az átlátszatlanság és a maszk adja a kiütés alakját
@@ -2719,6 +2789,7 @@ effect	Points	Pontok
 	Press a key…	Nyomj le egy billentyűt…
 	Preview (1 inch on the page)	Előnézet (1 hüvelyk az oldalon)
 	Preview All Layers	Összes réteg előnézetben
+	Preview downloads this font ({size}) for this session without installing it.	Az Előnézet erre a munkamenetre letölti ezt a betűtípust ({size}), de nem telepíti.
 	Preview in Browser	Előnézet böngészőben
 	Preview in Browser needs the desktop app (the web downloads files instead)	Az Előnézet böngészőben az asztali alkalmazásban érhető el (a webes változat helyette letölti a fájlokat)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Az Előnézet böngészőben az asztali alkalmazásban érhető el (a webes változat helyette letölti a fájlokat)
@@ -2910,6 +2981,7 @@ effect	Regular	Normál
 	Remember Import Matches	Importálási megfeleltetések megjegyzése
 	Remember My Choices	Választásaim megjegyzése
 	Remove	Eltávolít
+	Remove All	Összes eltávolítása
 	Remove Anchor Points	Horgonypontok eltávolítása
 	Remove Asset	Elem eltávolítása
 	Remove blank lines between paragraphs	Üres sorok eltávolítása a bekezdések között
@@ -2917,6 +2989,7 @@ effect	Regular	Normál
 	Remove Color Profile…	Színprofil eltávolítása…
 	Remove Effect	Effektus eltávolítása
 	Remove Guide	Segédvonal eltávolítása
+	Remove it with your system's font tools	A rendszer betűtípuskezelőjével távolítható el
 	Remove Item	Elem eltávolítása
 	Remove JavaScript File	JavaScript-fájl eltávolítása
 	Remove Plug-in	Bővítmény eltávolítása
@@ -2924,7 +2997,11 @@ effect	Regular	Normál
 	Remove Selected Entry	Kijelölt bejegyzés eltávolítása
 	Remove the shortcut	Billentyűparancs eltávolítása
 	Remove Threading	Szövegláncolás megszüntetése
+	Remove {source}	{source} eltávolítása
+	Remove {style}	{style} eltávolítása
 	Remove “{keyword}”	Eltávolítás: „{keyword}”
+	Remove…	Eltávolítás…
+	Removing	Eltávolítás
 	Rename Asset	Elem átnevezése
 	Rename Character Style	Karakterstílus átnevezése
 	Rename Data Set	Adatkészlet átnevezése
@@ -3018,6 +3095,7 @@ diagnostics	render	renderelés
 	Restrict printing, editing and other tasks	Nyomtatás, szerkesztés és más műveletek korlátozása
 	Restricted Colors	Korlátozott színek
 @msg	result would exceed the canvas (coordinates out of range)	az eredmény túllépné a vásznat (a koordináták tartományon kívül esnek)
+	Retry	Újra
 	Reverse Front to Back	Sorrend megfordítása
 	Reverse Gradient	Színátmenet megfordítása
 	Reverse Order	Sorrend megfordítása
@@ -3084,8 +3162,11 @@ diagnostics	render	renderelés
 	Same file	Azonos fájl
 	Same item as a later row	Ugyanaz az elem, mint egy későbbi sorban
 	Same size	Azonos méret
+	Sample	Minta
 	Sample Color	Szín mintavétele
 	Sample Color from Screen	Szín mintavétele a képernyőről
+	Sample Text	Mintaszöveg
+	Sans serif	Talpatlan
 	Sans Serif / Gothic	Talpatlan / Gothic
 	Saturate	Telítés
 	Saturate…	Telítés…
@@ -3225,13 +3306,16 @@ diagnostics	render	renderelés
 	Screen Mode Controls	Képernyőmód vezérlői
 	Screens	Raszterek
 	Scribble…	Firka…
+	Script	Írásrendszer
 	Script / Brush	Kézírásos / ecsetes
 	Scrub Numeric Fields by Dragging	Számmezők állítása húzással
 	Search All	Keresés mindenben
 	Search commands and tools	Parancsok és eszközök keresése
 	Search commands and tools…	Parancsok és eszközök keresése…
 	Search Commands…	Parancsok keresése…
+	Search fonts	Betűtípusok keresése
 	Search Fonts Folder	Keresés betűtípusmappában
+	Search installed fonts	Telepített betűtípusok keresése
 @msg	searching a folder isn't available on the web	a webes változatban nem lehet mappában keresni
 	Searching…	Keresés…
 @msg	Second measured segment no longer exists	A második mért szakasz már nem létezik
@@ -3312,6 +3396,7 @@ diagnostics	render	renderelés
 	Selected Swatches	Kijelölt színminták
 	Selected Swatches Only	Csak a kijelölt színminták
 	Selected Swatches Only (0)	Csak a kijelölt színminták (0)
+	Selected text	Kijelölt szöveg
 	Selection & Anchor Display	Kijelölés és horgonypontok megjelenítése
 @msg	selection has no bounds	a kijelölésnek nincsenek határai
 	Selection Only	Csak a kijelölés
@@ -3319,6 +3404,7 @@ diagnostics	render	renderelés
 	Send to Current Layer	Áthelyezés az aktuális rétegre
 	Sends messages to other apps	Üzeneteket küld más alkalmazásoknak
 @msg	Sent to {_1}	Elküldve ide: {_1}
+	Sentence	Mondat
 	Sentence case	Mondatkezdő nagybetű
 	Separate colors into rows	Színek szétválasztása külön sorokba
 	Separate several keywords with commas.	Több kulcsszót vesszővel válassz el.
@@ -3326,6 +3412,7 @@ diagnostics	render	renderelés
 	Separations list the document's inks here: one page per ink that prints.	Színkivonatoknál itt a dokumentum festékei szerepelnek: minden nyomtatott festék egy oldal.
 	Separations Preview	Színkivonatok előnézete
 	Serialize Document	Dokumentum szerializálása
+	Serif	Talpas
 	Serif / Mincho	Talpas / Mincho
 	Server-side (.map)	Kiszolgálóoldali (.map)
 	Set 1	1. készlet
@@ -3392,6 +3479,7 @@ diagnostics	render	renderelés
 	Show Color Groups	Színcsoportok megjelenítése
 	Show Color Swatches	Színes színminták megjelenítése
 	Show Corner Widget	Sarokfogantyú megjelenítése
+	Show Details	Részletek megjelenítése
 	Show East Asian Options	Kelet-ázsiai beállítások megjelenítése
 	Show Edges	Élek megjelenítése
 	Show Embedded	Beágyazottak megjelenítése
@@ -3656,6 +3744,7 @@ file-filter	Swatch libraries	Színminta-könyvtárak
 	Symbolism Tool	Szimbólumeszköz
 	Symbolism Tools Options	Szimbólumeszközök beállításai
 	Syntax newer than ES3	Az ES3-nál újabb szintaxis
+	System fonts are removed with your system's own font tools.	A rendszer betűtípusai a rendszer saját betűtípuskezelőjével távolíthatók el.
 	System Layout	Rendszerszintű elrendezés
 	System Title Bar	Rendszer címsora
 @msg	t, dx and dy must be finite	t, dx és dy: véges szám kell
@@ -3715,6 +3804,7 @@ file-filter	Templates	Sablonok
 @msg	the Color Picker is not open	a Színválasztó nincs megnyitva
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	a tömörített fájl kicsomagolva nagyobb lenne, mint amennyit a VectorCraft beolvas ({_1} MB dokumentum, képenként {_2} MB)
 @msg	the compressed file unpacks to more than {_1} MB	a tömörített fájl kicsomagolva nagyobb lenne, mint {_1} MB
+	The Craft apps only setting couldn't be applied: {error}	A „csak a Craft-alkalmazásokban” beállítást nem sikerült alkalmazni: {error}
 	The dialog was closed before its file dialog answered	A párbeszédablak bezárult, mielőtt a fájlválasztó válaszolt volna
 @msg	the document has never been saved	a dokumentumot még nem mentették
 @msg	the document has no artboard	a dokumentumban nincs rajztábla
@@ -3725,6 +3815,7 @@ file-filter	Templates	Sablonok
 @msg	the document has no symbols	a dokumentumban nincs szimbólum
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	a dokumentum túl nagy a tömörített mentéshez ({0}): mentsd a Tömörítés használata beállítás kikapcsolásával
 	The document was closed while its file dialog was open	A dokumentum bezárult, amíg a fájlválasztója nyitva volt
+	The download setting couldn't be saved: {error}	A letöltési beállítást nem sikerült menteni: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	a rajzban nincs ilyen elrendezés: `{_1}` (ezek vannak: {_2})
 @msg	the drawing is no longer loaded	a rajz már nincs betöltve
 @msg	the drawing is too large to open	a rajz túl nagy a megnyitáshoz
@@ -3743,6 +3834,7 @@ file-filter	Templates	Sablonok
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	a fájl rétegei nem olvashatók a szerkesztési adataiból ({_1}): a PDF-részéből származnak
 @msg	the file's preview header points outside the file	a fájl előnézeti fejléce a fájlon kívülre mutat
 @msg	the files come to more than 1 GB: add fewer at a time	a fájlok együtt nagyobbak 1 GB-nál: egyszerre kevesebbet adj hozzá
+	The font indexes can't be read: {error}	A betűtípusindexek nem olvashatók: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	Az először kipróbált grafikus processzor nem tudta megjeleníteni az ablakot, ezért a VectorCraft újraindult ezen: {summary}
 @msg	The graphics were lost and couldn't be restarted.	A grafikus megjelenítés megszakadt, és nem sikerült újraindítani.
 @msg	The graphics were lost and have been restarted	A grafikus megjelenítés megszakadt, és újraindult
@@ -3754,6 +3846,7 @@ file-filter	Templates	Sablonok
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	A kép vektorizálása {_1} × {_2} képponton történt, {_3} × {_4} méretről kicsinyítve (legfeljebb {_5} megapixel).
 @msg	the image's pixels can't be read	a kép képpontjai nem olvashatók
 @msg	the image's pixels don't match its size	a kép pixelei nem felelnek meg a méretének
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	Az ezen a címen található index nem az, amelyet a program először letöltött innen. Ellenőrizze a forrást, mielőtt telepít belőle.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A VectorCraft legutóbbi indítása még az ablak megjelenése előtt véget ért ezen: {name}, ezért most ezen indult el: {summary}. Ha újra ki szeretnéd próbálni ezt a grafikus processzort, módosítsd a Beállítások › Teljesítmény › Grafikus processzor értékét, vagy indítsd a WGPU_BACKEND változó beállításával
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A VectorCraft legutóbbi indítása a grafikus processzorok listázása közben ért véget, ezért most csak OpenGL-lel indult el ezen: {summary}. Ha újra ki szeretnéd próbálni a többi grafikus felületet, módosítsd a Beállítások › Teljesítmény › Grafikus processzor értékét, vagy indítsd a WGPU_BACKEND változó beállításával
 @msg	the layer has no objects to clip by	a rétegben nincs objektum, amellyel vágni lehetne
@@ -3796,6 +3889,8 @@ file-filter	Templates	Sablonok
 @msg	the selection has no URL (or they differ)	a kijelölésnek nincs URL-je (vagy az URL-ek eltérnek)
 @msg	the selection isn't in perspective	a kijelölés nincs perspektívában
 @msg	The shape is too complex for a 3D effect	Az alakzat túl összetett a 3D effektushoz
+	The source couldn't be added: {error}	A forrást nem sikerült hozzáadni: {error}
+	The source couldn't be removed: {error}	A forrást nem sikerült eltávolítani: {error}
 @msg	the spine has no segments	a gerincnek nincsenek szakaszai
 @msg	the stroke has no weight	a körvonalnak nincs vastagsága
 @msg	the SVG's elements are nested more than {0} deep	az SVG elemei több mint {0} szint mélyen vannak egymásba ágyazva
@@ -3812,6 +3907,7 @@ file-filter	Templates	Sablonok
 	Third Space	Harmadkvirt-szóköz
 	Third Vanishing Point:	Harmadik enyészpont:
 	This document already has a swatch named “{name}” with another color.	A dokumentumban már van „{name}” nevű színminta, más színnel.
+	This family comes from a source you added. Craft doesn't review it.	Ez a betűcsalád egy Ön által hozzáadott forrásból származik. A Craft nem vizsgálja felül.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	ezt a fájlt PDF-kompatibilitás nélkül mentették, a szerkesztési adatai nem olvashatók ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	a fájl PostScript-tartalma nem olvasható ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	ez a formátum egy rajztáblát tárol: többet PDF-ként vagy a document.exportForScreens paranccsal exportálj
@@ -3931,6 +4027,8 @@ file-filter	Templates	Sablonok
 	True Colors	Valódi színek
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	A valódi színekhez 2004-es vagy újabb verzió kell: a 256 szín közül a legközelebbi kerül a fájlba.
 @msg	truncated	csonka
+	Try Again	Újra
+	Try another name.	Próbálkozzon másik névvel.
 	Turn off Data Recovery for complex documents	Adat-helyreállítás kikapcsolása összetett dokumentumoknál
 	Tweak…	Finom torzítás…
 	Twirl Rate:	Örvénylés sebessége:
@@ -3956,6 +4054,7 @@ file-filter	Templates	Sablonok
 diagnostics	ui	felület
 	UI Brightness	Felület fényessége
 	UI Scaling	Felület méretezése
+	Unavailable	Nem érhető el
 	Unbind Variable	Változó kötésének bontása
 	Underline	Aláhúzás
 	Undo {name}	Visszavonás: {name}
@@ -4027,9 +4126,12 @@ diagnostics	ui	felület
 	Update Links	Csatolások frissítése
 	Update Modified Links	Módosult csatolások frissítése
 	Update Selection	Kijelölés frissítése
+	Update sources	Források frissítése
 @msg	Updated {_1} image(s)	Frissített képek: {_1}
 @msg	Updated {_1} linked file(s) changed on disk	Frissített, a lemezen módosult csatolt fájlok: {_1}
 	Updated {} image(s)	Frissített képek: {}
+	Updating system fonts	A rendszer betűtípusainak frissítése
+	Upstream: {url}	Eredeti projekt: {url}
 	URL:	URL:
 	Use 	Menü: 
 	Use Artboards	Rajztáblák használata
@@ -4200,6 +4302,8 @@ effect	Vertical	Függőleges
 	Y:	Y:
 	Yards	Yard
 	Your browser downloads the files (several as one .zip).	A böngésző letölti a fájlokat (többet egy .zip fájlban).
+	Your system's fonts folder couldn't be updated: {error}	A rendszer betűtípusmappáját nem sikerült frissíteni: {error}
+	Your text	Saját szöveg
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	A nem mentett módosításaidat ez a böngésző megőrizte: töltsd újra az oldalt a visszakapásukhoz.
 	Zig Zag…	Cikcakk…
 @msg	zipped 32-bit PSD image data with prediction can't be read	a predikcióval tömörített 32 bites PSD-képadatok nem olvashatók
@@ -4248,15 +4352,18 @@ effect	Vertical	Függőleges
 @msg	{label}: select paths	{label}: jelölj ki útvonalakat
 @msg	{label}: select paths, compound paths, groups or text	{label}: jelölj ki útvonalakat, összetett útvonalakat, csoportokat vagy szöveget
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} és még {n}
 	{name} (spot)	{name} (direkt)
 @msg	{name}: CRC mismatch	{name}: CRC-eltérés
 @msg	{name}: no local header	{name}: nincs helyi fejléc
 @msg	{name}: no such recovery entry	{name}: nincs ilyen helyreállítási bejegyzés
 @plural	{n} area highlighted|{n} areas highlighted	Kiemelt terület: {n}|Kiemelt terület: {n}
 @plural	{n} color|{n} colors	{n} szín|{n} szín
+@plural	{n} family|{n} families	{n} betűcsalád|{n} betűcsalád
 @plural	{n} fill|{n} fills	{n} kitöltés|{n} kitöltés
 @msg	{n} font file(s) are now in {folder}	Betűtípusfájlok száma: {n}, mappa: {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	Betűtípusfájlok száma: {n}, mappa: {folder}; nem sikerült hozzáadni: {failed} ({reason})
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} betűtípusforrást nem sikerült betölteni|{n} betűtípusforrást nem sikerült betölteni
 @msg	{n} font(s) aren't available here: their text shows in another font	Nem elérhető betűtípusok: {n}; a szövegük más betűtípussal jelenik meg
 @plural	{n} glyph|{n} glyphs	{n} glifa|{n} glifa
 @plural	{n} more export waiting|{n} more exports waiting	Még {n} exportálás várakozik|Még {n} exportálás várakozik
@@ -4268,6 +4375,8 @@ effect	Vertical	Függőleges
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	Többször hozzárendelt billentyűparancs: {n}|Többször hozzárendelt billentyűparancs: {n}
 @plural	{n} star|{n} stars	{n} csillag|{n} csillag
 @plural	{n} stroke|{n} strokes	{n} körvonal|{n} körvonal
+@plural	{n} style installed|{n} styles installed	{n} stílus telepítve|{n} stílus telepítve
+@plural	{n} style|{n} styles	{n} stílus|{n} stílus
 	{pages} in all, {count} per copy	Összesen: {pages}, példányonként: {count}
 	{page} of {count}	{page}/{count}
 @msg	{path} can't be found: relink it first	nem található: {path}; előbb csatold újra
@@ -4280,12 +4389,16 @@ effect	Vertical	Függőleges
 	{ready} of {total} ready	Kész: {ready}/{total}
 	{secs} sec	{secs} mp
 	{shortcut} with the tool sizes the brush	{shortcut} az eszközzel: az ecset méretezése
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (kijelölés)
 @msg	{tool} isn't in a toolbar group of several tools	az eszköz nincs többeszközös eszköztár-csoportban: {tool}
 	{tool} Options	Eszközbeállítások: {tool}
 	{tool} Tool Options	Eszközbeállítások: {tool}
 	{warning}: click to correct to the closest color ({hex})	{warning}: kattintással a legközelebbi színre javít ({hex})
+	{what} {percent}	{what}: {percent}
+	{what} {percent} %	{what}: {percent}%
+	{what}…	{what}…
 	“{file}” is protected by a password.	„{file}” jelszóval védett.
 	“{name}” already exists. Replace it?	„{name}” már létezik. Felülírod?
 @msg	“{name}” is not a file	nem fájl: „{name}”
