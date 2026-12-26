@@ -2382,3 +2382,7 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## BoxCraft catalogs
+
+OpenAI Codex (Luna) drafted the German, Spanish, French, Dutch, Hindi and Simplified Chinese BoxCraft catalogs with AI assistance, from the English UI text. No independent native-speaker review has been recorded. The source inventory is BoxCraft at 05384a8ce43d0313f5131c0c960ff237a2019c10 plus the UI integration's selected labels. Shared catalog entries are reused where available. The new entries are listed as Drafts where Weblate can review them.

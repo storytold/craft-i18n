@@ -1,0 +1,590 @@
+# Nederlands (nl) interface catalog for BoxCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	0 is off. Otherwise QEMU holds this adapter's packets in both directions and releases them together every so many milliseconds, up to 1000. A reply from another computer takes between one and two intervals longer, and transfers slow down sharply. This is not a fixed latency, a bandwidth limit or packet loss.	0 schakelt dit uit. Anders houdt QEMU de pakketten van deze adapter in beide richtingen vast en geeft ze elke zoveel milliseconden samen vrij, tot 1000. Een antwoord van een andere computer duurt één tot twee intervallen langer en overdrachten worden veel trager. Dit is geen vaste latentie, bandbreedtelimiet of pakketverlies.
+	3D acceleration	3D-versnelling
+	3D gives the guest close access to this computer's GPU: use it only for guests you trust. A Linux guest needs Mesa's virgl driver for OpenGL and its Venus driver for Vulkan, which current desktop distributions include. Windows has no driver for it, so Windows guests are refused. Saving a 3D guest's state to disk is not expected to work.	3D geeft de gast nauwe toegang tot de GPU van deze computer: gebruik dit alleen voor vertrouwde gasten. Een Linux-gast heeft Mesa’s virgl-driver voor OpenGL en Venus-driver voor Vulkan nodig, die huidige desktopdistributies bevatten. Windows heeft hiervoor geen driver, dus Windows-gasten worden geweigerd. Het opslaan van de toestand van een 3D-gast op schijf zal naar verwachting niet werken.
+	A 32-bit machine always has its disk and CD on IDE ports, so it has no disk controller choice.	Een 32-bits machine heeft schijf en cd altijd op IDE-poorten en heeft daarom geen keuze voor een schijfcontroller.
+	A guest watchdog is available only for x86 QEMU disk guests.	Een gastbewaker is alleen beschikbaar voor x86 QEMU-schijfgasten.
+	A second monitor needs a 64-bit guest on the VirtIO adapter with a VirtIO display driver, such as a Linux desktop. It applies at the next start from disk. The console shows one monitor at a time: choose View → Monitor 2. The pointer lands correctly while the guest keeps monitor 2 to the right of monitor 1, which is where a Linux desktop puts it. Guided installs, starts from the installer disc and live ISO sessions have one monitor.	Een tweede monitor vereist een 64-bits gast op de VirtIO-adapter met een VirtIO-weergavedriver, zoals een Linux-desktop. Dit geldt bij de volgende start vanaf schijf. De console toont één monitor tegelijk: kies Beeld → Monitor 2. De aanwijzer klopt zolang de gast monitor 2 rechts van monitor 1 houdt, zoals een Linux-desktop doet. Begeleide installaties, starts vanaf de installatieschijf en live-ISO-sessies hebben één monitor.
+	AI models	AI-modellen
+	About BoxCraft	Over BoxCraft
+	About BoxCraft Nightly	Over BoxCraft Nightly
+	Activity overview	Activiteitenoverzicht
+	Actual size	Werkelijke grootte
+	Add Existing Machine or Disk…	Bestaande machine of schijf toevoegen…
+	Add a TPM 2.0 device	TPM 2.0-apparaat toevoegen
+	Add a folder…	Map toevoegen…
+	Add a guest watchdog	Gastbewaker toevoegen
+	Add a memory balloon	Geheugenballon toevoegen
+	Add a random number generator	Willekeurige-getallengenerator toevoegen
+	Add an existing machine or disk	Bestaande machine of schijf toevoegen
+	Add data disk	Gegevensschijf toevoegen
+	Add existing	Bestaande toevoegen
+	Add folder…	Map toevoegen…
+	Add rule	Regel toevoegen
+	Add the guest agent channel	Gastagentkanaal toevoegen
+	All files	Alle bestanden
+	All off by default. The two directions allow the console's Devices commands, and without the automatic box text moves only when you choose one of them. With it ticked, while the console is shown, text you copy on this computer can be pasted in the guest and text copied in the guest replaces this computer's clipboard, in each direction allowed above. The guest must run spice-vdagent, otherwise nothing is shared. Text only, up to 64 KiB. The automatic box needs a direction allowed; on its own it is not kept. The choices apply after the next disk boot.	Alles staat standaard uit. De twee richtingen staan de betreffende consoleopdrachten onder Apparaten toe en zonder het automatische vakje wordt tekst alleen verplaatst wanneer u een opdracht kiest. Is het aangevinkt, dan kan tekst die u op deze computer kopieert in de gast worden geplakt en vervangt in de gast gekopieerde tekst het klembord van deze computer, in elke toegestane richting zolang de console zichtbaar is. De gast moet spice-vdagent draaien, anders wordt niets gedeeld. Alleen tekst, tot 64 KiB. Automatisch vereist een toegestane richting en wordt alleen niet bewaard. De keuzes gelden na de volgende start vanaf schijf.
+	Allow copying guest clipboard text to the host	Klembordtekst van gast naar host kopiëren toestaan
+	Allow power controls for this host	Energiebediening voor deze host toestaan
+	Allow sending host clipboard text to the guest	Klembordtekst van host naar gast sturen toestaan
+	Allow starting without enough free host memory	Starten zonder voldoende vrij hostgeheugen toestaan
+	Also not carried over	Ook niet overgenomen
+	Also used for a machine made with no installer. A recognised installer suggests its own hardware, and you can change all of it before the machine is created.	Ook gebruikt voor een machine zonder installatieprogramma. Een herkend installatieprogramma stelt eigen hardware voor en u kunt die volledig wijzigen voordat de machine wordt gemaakt.
+	Always is the default. When the display is not fitted, it shows at actual size. The console's View menu can override the preference for that machine until BoxCraft closes or you change the preference.	Altijd is de standaard. Als het scherm niet wordt aangepast, wordt het op ware grootte getoond. Het menu Weergave van de console kan de voorkeur voor die machine overschrijven tot BoxCraft sluit of u de voorkeur wijzigt.
+	An Arm64 machine has its disks on VirtIO block, or on NVMe for Windows, so it has no disk controller choice.	Een Arm64-machine gebruikt VirtIO block voor schijven, of NVMe voor Windows, en heeft daarom geen keuze voor een schijfcontroller.
+	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	Een eerdere schijfaanmaak is onderbroken. Herstel de bestaande schijf om deze opnieuw te koppelen zonder de machine te starten.
+	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	Een lege schijf die de gast zelf partitioneert en formatteert. Toevoegen of verwijderen gebeurt meteen terwijl de machine uit staat. Verwijderen wist het bestand voorgoed en vereist dat u eerst snapshots met die schijf verwijdert. Een 64-bits machine ondersteunt 3 gegevensschijven, een 32-bits machine of een machine met IDE-controller 1. Offlinesnapshots en klonen omvatten gekoppelde gegevensschijven, appliance-exporten niet.
+	Answer the question above first.	Beantwoord eerst de bovenstaande vraag.
+	App bundle ID (for example com.apple.TextEdit)	App-bundle-ID (bijvoorbeeld com.apple.TextEdit)
+	App client closed.	Toepassingsclient gesloten.
+	App client exited ({status}). Check the guest address, sign-in and application name.	Toepassingsclient gestopt ({status}). Controleer het gastadres, de aanmelding en de toepassingsnaam.
+	App windows	Toepassingsvensters
+	Apple's installer reads this file. BoxCraft cannot check its digest: use a file you got from Apple.	Apples installatieprogramma leest dit bestand. BoxCraft kan de hash niet controleren: gebruik een bestand dat u van Apple hebt gekregen.
+	Apple's paravirtualized GPU: macOS in the guest draws with Metal, accelerated by this Mac's GPU. One display of 1920 × 1200.	Apples paravirtualiseerde GPU: macOS in de gast tekent met Metal, versneld door de GPU van deze Mac. Eén scherm van 1920 × 1200.
+	Appliance descriptor and disk (.ovf)	Appliancebeschrijving en schijf (.ovf)
+	Appliance in one file (.ova)	Appliance in één bestand (.ova)
+	Appliance preview	Voorbeeld van appliance
+	Application (for example xterm)	Toepassing (bijvoorbeeld xterm)
+	Applies to the selected running machine's overview. Three seconds is the default; a longer interval asks the guest less often.	Geldt voor het overzicht van de geselecteerde draaiende machine. Standaard drie seconden. Bij een langer interval wordt de gast minder vaak bevraagd.
+	Architecture	Architectuur
+	Architecture and firmware are fixed for the attached virtual disk.	Architectuur en firmware staan vast voor de gekoppelde virtuele schijf.
+	Ask before cutting a guest's power	Vragen voor het uitschakelen van een gast
+	Ask before resetting a guest	Vragen voor het resetten van een gast
+	Ask by default: closing the window asks whether to keep such a guest running or cut its power. Keep running leaves it running in the background without the question. A machine set to keep running in its own Settings always does. A guest that lives in this window still asks, because closing it cuts its power.	Standaard vraagt het sluiten of de gast moet blijven draaien of uitgeschakeld moet worden. Blijven draaien houdt hem zonder vraag op de achtergrond actief. Een machine met die eigen instelling blijft altijd draaien. Voor een gast in dit venster wordt nog gevraagd, want sluiten schakelt hem uit.
+	Asking Apple's framework about the restore image…	Apple-framework raadplegen over herstelimage…
+	Attach to session	Met sessie verbinden
+	Attached machines:	Gekoppelde machines:
+	Automatic snapshots	Automatische momentopnamen
+	Back	Terug
+	Back to console	Terug naar console
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	Terug naar console verbergt de appweergave. Kies Toepassingsvensters om deze weer te tonen. Het afzonderlijke venster sluiten verbreekt de verbinding met het hulpprogramma.
+	Back to this computer	Terug naar deze computer
+	Before updates	Vóór updates
+	Boot installer uses the attached ISO and writable disk.	Het installatieprogramma gebruikt de gekoppelde ISO en beschrijfbare schijf.
+	BoxCraft library	BoxCraft-bibliotheek
+	BoxCraft on a Linux computer uses these settings. For this machine, this computer keeps them as saved and does not read them. They can be changed under Advanced.	BoxCraft op een Linux-computer gebruikt deze instellingen. Voor deze machine bewaart deze computer ze zoals opgeslagen en leest ze niet. U kunt ze wijzigen onder Geavanceerd.
+	BoxCraft portable archive (.boxcraft)	Draagbaar BoxCraft-archief (.boxcraft)
+	BoxCraft sets these once. They cannot be changed.	BoxCraft stelt deze eenmalig in. Ze kunnen niet worden gewijzigd.
+	CPU, memory and network changes apply at the next disk boot.	CPU-, geheugen- en netwerkwijzigingen gelden bij de volgende schijfstart.
+	Cancel download	Download annuleren
+	Cancel edit	Bewerking annuleren
+	Cancellation requested. Waiting for the current step.	Annulering aangevraagd. Wachten op de huidige stap.
+	Center display	Scherm centreren
+	Change passphrase	Wachtzin wijzigen
+	Check again	Opnieuw controleren
+	Check for Updates…	Naar updates zoeken…
+	Check for updates when BoxCraft starts	Bij start van BoxCraft op updates controleren
+	Check status	Status controleren
+	Check the destination before connecting. Use the guest address or a forwarded port on this computer.	Controleer de bestemming voor het verbinden. Gebruik het gastadres of een doorgestuurde poort op deze computer.
+	Choose ISO	ISO kiezen
+	Choose ISO…	ISO kiezen…
+	Choose a BoxCraft library file	BoxCraft-bibliotheekbestand kiezen
+	Choose a host folder to share	Hostmap kiezen om te delen
+	Choose a name that isn’t already in your library.	Kies een naam die nog niet in uw bibliotheek staat.
+	Choose a named virtual network. A guest set to Named network without one does not start.	Kies een benoemd virtueel netwerk. Een gast met Benoemd netwerk start zonder selectie niet.
+	Choose a trusted floppy image	Vertrouwd diskette-image kiezen
+	Choose a trusted installer image	Vertrouwd installatie-image kiezen
+	Choose an ISO first.	Kies eerst een ISO-bestand.
+	Choose an ISO to install a guest or start a live session.	Kies een ISO om een gast te installeren of een livesessie te starten.
+	Choose an operating system	Besturingssysteem kiezen
+	Choose file…	Bestand kiezen…
+	Choose floppy image…	Diskette-image kiezen…
+	Choose for a machine	Voor een machine kiezen
+	Choose parent folder for guest folder	Bovenliggende map voor gastmap kiezen
+	Choose the firmware the disk was installed with. The other will not find its boot loader.	Kies de firmware waarmee de schijf is geïnstalleerd. De andere vindt de bootloader niet.
+	Choose the hardware and an installer yourself.	Kies zelf de hardware en een installatieprogramma.
+	Choose this disc for a machine	Deze schijf voor een machine kiezen
+	Choose what the guest joins. A Bridged guest without one does not start.	Kies waarbij de gast aansluit. Een gast in bridgemodus start zonder die keuze niet.
+	Choose where the new library file goes	Locatie van nieuw bibliotheekbestand kiezen
+	Clear ISO	ISO-selectie wissen
+	Click the guest display to send it input	Klik op het gastscherm om invoer te sturen
+	Clock	Klok
+	Clone…	Klonen…
+	Close preview	Voorbeeld sluiten
+	Closing the window	Venster sluiten
+	Components	Onderdelen
+	Configuration…	Configuratie…
+	Configure SSH and verify the host key before connecting.	Configureer SSH en controleer de hostsleutel voor het verbinden.
+	Connecting to the display…	Verbinden met het scherm…
+	Connecting to the serial port…	Verbinden met de seriële poort…
+	Console	Console
+	Continue without it	Zonder doorgaan
+	Contributor names	Namen van bijdragers
+	Copy GPU driver to guest	GPU-stuurprogramma naar gast kopiëren
+	Copy command	Opdracht kopiëren
+	Copy commands	Opdrachten kopiëren
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.	Kopieer een VirtualBox- of VMware-machine of een VDI-, VHD- of VMDK-schijf. Het origineel blijft ongewijzigd.
+	Copy install command	Installatieopdracht kopiëren
+	Copy log	Logboek kopiëren
+	Copy the remaining commands	Resterende opdrachten kopiëren
+	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	Kopieert virtuele schijven en machine-instellingen naar een onafhankelijke machine. Poortdoorstuurregels, gedeelde mappen en TPM-toestand blijven bij het origineel.
+	Copying the virtual disk…	Virtuele schijf kopiëren…
+	Could not open the guest app window.	Het gasttoepassingsvenster kon niet worden geopend.
+	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	Maak een machine, download een besturingssysteem of neem een machine over uit VirtualBox of VMware.
+	Create an empty disk now and attach an installer later. The machine will stay powered off.	Maak nu een lege schijf en koppel later een installatieprogramma. De machine blijft uitgeschakeld.
+	Create an encrypted disk	Een versleutelde schijf maken
+	Create and Install…	Maken en installeren…
+	Create and Preview	Maken en bekijken
+	Create encrypted disk	Versleutelde schijf maken
+	Create full clone	Volledige kloon maken
+	Create pre-change checkpoint	Controlepunt vóór wijziging maken
+	Current state	Huidige toestand
+	Customize hardware	Hardware aanpassen
+	DHCP start (optional)	DHCP-begin (optioneel)
+	DNS domain (optional)	DNS-domein (optioneel)
+	Data disk	Gegevensschijf
+	Data disks	Gegevensschijven
+	Data disks and the floppy drive are offered once this machine has a disk.	Gegevensschijven en het diskettestation zijn beschikbaar zodra de machine een schijf heeft.
+	Data disks are offered once this machine has a disk.	Gegevensschijven zijn beschikbaar zodra deze machine een schijf heeft.
+	Declared resources	Opgegeven bronnen
+	Default keeps the menu available. This does not change the boot device order.	Standaard houdt het menu beschikbaar. De opstartvolgorde verandert niet.
+	Delete disk	Schijf verwijderen
+	Delete for good	Definitief verwijderen
+	Delete network	Netwerk verwijderen
+	Delete this disk and everything on it?	Deze schijf en alle inhoud verwijderen?
+	Devices	Apparaten
+	Discard JSON changes	JSON-wijzigingen verwerpen
+	Discard saved state	Opgeslagen toestand verwerpen
+	Discard saved state…	Opgeslagen toestand verwerpen…
+	Disconnect	Verbinding verbreken
+	Disconnected	Verbroken
+	Disk activity	Schijfactiviteit
+	Disk encryption	Schijfversleuteling
+	Disk encryption…	Schijfversleuteling…
+	Disk engine	Schijfengine
+	Disk snapshots to preserve	Te behouden schijfmomentopnamen
+	Disks and Media…	Schijven en media…
+	Disks and media	Schijven en media
+	Download ISO	ISO downloaden
+	Download ISO…	ISO downloaden…
+	Download an OS	Besturingssysteem downloaden
+	Download an operating system	Besturingssysteem downloaden
+	Downloaded only	Alleen gedownloade
+	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.	Station A: voor installatie- en opstartdiskettes. Een onbewerkt image van standaardformaat, 160 KB tot 2,88 MB. Schrijfbeveiligd tenzij u schrijven toestaat. Geldt bij opslaan en wordt op deze computer onthouden. Een diskette start vóór de schijf, verwijder haar na de installatie. Wissel of verwijder de diskette tijdens het draaien via het menu Apparaten van de console.
+	Driver and guest-tools rollback	Stuurprogramma en gastgereedschap terugdraaien
+	Each protocol needs a unique host port. For example, forward TCP port 2222 to guest port 22 for SSH.	Elk protocol heeft een unieke hostpoort nodig. Stuur bijvoorbeeld TCP-poort 2222 door naar gastpoort 22 voor SSH.
+	Each snapshot sits below the one it was taken from, and “Current state” below the snapshot it is based on. Restoring a snapshot replaces the current state: the current state is discarded unless you snapshot it first.	Elke snapshot staat onder die waarvan hij is gemaakt, en ‘Huidige toestand’ onder de snapshot waarop die berust. Herstellen vervangt de huidige toestand: die gaat verloren tenzij u er eerst een snapshot van maakt.
+	Edit description	Beschrijving bewerken
+	Eject installer ISO	Installatie-ISO uitwerpen
+	Encrypt disk	Schijf versleutelen
+	Encrypted disks are refused. Machines with attached data disks can be exported as a .boxcraft archive (OVA/OVF holds one disk only; bare disk files write the system disk only).	Versleutelde schijven worden geweigerd. Machines met gegevensschijven kunnen als .boxcraft-archief worden geëxporteerd (OVA/OVF bevat slechts één schijf; losse schijfbestanden bevatten alleen de systeemschijf).
+	End or detach the running session before importing.	Beëindig of ontkoppel de actieve sessie voor het importeren.
+	Enter a path	Pad invoeren
+	Enter a port from 1 to 65535.	Voer een poort van 1 tot 65535 in.
+	Enter the current passphrase above as well. The disk keeps its encryption key. Someone who copied the file earlier and knows the old passphrase can still read that copy.	Voer hierboven ook de huidige wachtzin in. De schijf behoudt haar versleutelingssleutel. Wie het bestand eerder kopieerde en de oude wachtzin kent, kan die kopie nog lezen.
+	Every computer that can reach this address can watch the unencrypted traffic and try passwords for as long as the guest runs. BoxCraft does not check or change your firewall. BoxCraft asks for this agreement again each time it opens the listener.	Elke computer die dit adres kan bereiken, kan onversleuteld verkeer bekijken en wachtwoorden proberen zolang de gast draait. BoxCraft controleert of wijzigt uw firewall niet. BoxCraft vraagt bij elke opening van de luisterdienst opnieuw om deze toestemming.
+	Everything BoxCraft has saved for this machine, in plain words. Each group has a button that opens the place to change it.	Alles wat BoxCraft voor deze machine heeft opgeslagen, in gewone woorden. Elke groep heeft een knop die de plek opent waar u dit kunt wijzigen.
+	Export without the TPM and its state	Zonder TPM en zijn toestand exporteren
+	Favorite, listed first in its group	Favoriet, staat bovenaan in de groep
+	Filters	Filters
+	Find an installer for your virtual machine.	Zoek een installatieprogramma voor uw virtuele machine.
+	Firmware	Firmware
+	First boot	Eerste start
+	Fit guest display to the window	Gastscherm aan venster aanpassen
+	Fit to window	Aan venster aanpassen
+	Floppy drive	Diskettestation
+	Floppy image	Diskette-image
+	Folders are read-only unless you clear the box. A writable folder lets the guest create, change and delete files there as your host account.	Mappen zijn alleen-lezen tenzij u het vakje uitvinkt. In een beschrijfbare map kan de gast bestanden maken, wijzigen en verwijderen als uw hostaccount.
+	Follow the installer in the console. It can write to the virtual disk.	Volg het installatieprogramma in de console. Het kan naar de virtuele schijf schrijven.
+	For every machine and library you use on this computer. A machine's own choices are in its Settings. A change is saved as you make it.	Voor alle machines en bibliotheken op deze computer. Eigen opties van een machine staan in Instellingen. Wijzigingen worden direct opgeslagen.
+	Formats	Formaten
+	Found	Gevonden
+	Full clone	Volledige kloon
+	GPU partition	GPU-partitie
+	Get Started	Aan de slag
+	Get started with BoxCraft	Aan de slag met BoxCraft
+	Give the guest a partition of this computer's GPU	Gast een partitie van de GPU van deze computer geven
+	Guest CPU activity	CPU-activiteit van gast
+	Guest account	Gastaccount
+	Guest agent	Gastagent
+	Guest app	Gasttoepassing
+	Guest app windows	Gasttoepassingsvensters
+	Guest host or IPv4 address	Gastheer of IPv4-adres van gast
+	Guest label	Gastlabel
+	Guest label, such as Windows 11 or Debian	Gastlabel, zoals Windows 11 of Debian
+	Guest memory	Gastgeheugen
+	Guest path	Gastpad
+	Guest tools	Gastgereedschap
+	Guest tools commands	Opdrachten voor gastgereedschap
+	Guest user	Gastgebruiker
+	Guest watchdog	Gastbewaker
+	Guests on this host run offline. The saved configuration is unchanged.	Gasten op deze host draaien offline. De opgeslagen configuratie blijft ongewijzigd.
+	Guests that can run without the window	Gasten die zonder venster kunnen draaien
+	Guided setup is available on Linux x86-64 hosts.	Begeleide installatie is beschikbaar op Linux x86-64-hosts.
+	Hard disk	Harde schijf
+	Hardware	Hardware
+	Hardware for an installer BoxCraft does not recognise	Hardware voor een installatieprogramma dat BoxCraft niet herkent
+	Hold these keys together to take the keyboard and pointer back from the guest, or to return from the serial terminal.	Houd deze toetsen samen ingedrukt om toetsenbord en aanwijzer terug te nemen van de gast of terug te keren uit de seriële terminal.
+	Host folder and guest tag	Hostmap en gastlabel
+	Host memory	Hostgeheugen
+	Host port to guest port	Hostpoort naar gastpoort
+	I accept Apple's software licence agreement for macOS	Ik accepteer de softwarelicentieovereenkomst van Apple voor macOS
+	I accept the Microsoft Software License Terms	Ik accepteer de Microsoft-softwarelicentievoorwaarden
+	I compared this SHA-256 with the value Microsoft publishes and I trust this file	Ik heb deze SHA-256 vergeleken met de waarde van Microsoft en vertrouw dit bestand
+	I trust this appliance’s source	Ik vertrouw de bron van deze appliance
+	ISO image	ISO-image
+	Import a copy	Kopie importeren
+	Import appliance	Virtuele appliance importeren
+	Import copies the disk and creates a powered-off machine with the processor count, memory and guest label the appliance states. Network devices and other appliance settings are not applied.	Importeren kopieert de schijf en maakt een uitgeschakelde machine met het opgegeven aantal processors, geheugen en gastlabel. Netwerkapparaten en andere appliance-instellingen worden niet toegepast.
+	Import disk checkpoints with fresh firmware variables	Schijfcontrolepunten met nieuwe firmwarevariabelen importeren
+	Import requires one virtual machine and one disk.	Importeren vereist één virtuele machine en één schijf.
+	In use: no QEMU was found.	In gebruik: QEMU niet gevonden.
+	Include UEFI variables (boot entries and keys)	UEFI-variabelen opnemen (opstartvermeldingen en sleutels)
+	Include offline snapshot history	Offline momentopnamegeschiedenis opnemen
+	Include whole library	Hele bibliotheek opnemen
+	Inspect Appliance…	Virtuele appliance inspecteren…
+	Inspect a virtual appliance	Virtuele appliance inspecteren
+	Inspect appliance	Virtuele appliance inspecteren
+	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	Installeer Xpra op beide computers. Controleer eerst de SSH-hostsleutel en configureer aanmelden met een sleutel. Laat de toepassing leeg om één bestaande sessie te verbinden.
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	Installeer boxcraft-window in de gast en controleer aanmelden met een SSH-sleutel. Gebruik dezelfde gast als deze console. Het voorste venster wordt vanaf het hoofdscherm getoond, inclusief alles wat eroverheen ligt.
+	Install command	Installatieopdracht
+	Installation	Installatie
+	Installer file	Installatiebestand
+	Installer filters	Installatiefilters
+	Intel e1000 by default. AMD PCnet is for DOS and other systems from before about 2001, which have no e1000 driver. It applies at the next start from disk. Guided Ubuntu setup prepares the network for the e1000 only.	Standaard Intel e1000. AMD PCnet is voor DOS en andere systemen van vóór circa 2001 zonder e1000-driver. Geldt bij de volgende start vanaf schijf. Begeleide Ubuntu-installatie bereidt het netwerk alleen voor e1000 voor.
+	Interface language	Interfacetaal
+	It had no disk folder. External ISOs were kept.	Er was geen schijfmap. Externe ISO-bestanden zijn behouden.
+	It has no disk. External ISOs are kept.	Er is geen schijf. Externe ISO-bestanden blijven behouden.
+	Keep	Behouden
+	Keep running	Blijven draaien
+	Keep running by default. Pause pauses this running guest when boxcraft-cli host-sleep prepare runs and resumes it on host-sleep resume without touching manually paused guests. Never forces power off.	Standaard blijven draaien. Pause pauzeert deze draaiende gast bij boxcraft-cli host-sleep prepare en hervat hem bij host-sleep resume zonder handmatig gepauzeerde gasten te raken. Never forceert uitschakeling.
+	Keep running when the BoxCraft window closes	Blijven draaien als het BoxCraft-venster sluit
+	Keep the clipboards in step automatically	Klemborden automatisch synchroniseren
+	Keyboard shortcuts	Sneltoetsen
+	Keys	Toetsen
+	Kind of storage	Opslagtype
+	Large disks can take a few minutes. The source files will not be changed.	Grote schijven kunnen enkele minuten duren. De bronbestanden blijven ongewijzigd.
+	Large disks take a few minutes. The disk is replaced only after the encrypted copy is verified.	Grote schijven kosten enkele minuten. De schijf wordt pas vervangen nadat de versleutelde kopie is geverifieerd.
+	Left unticked, Setup shows the terms in the console and waits for you.	Zonder vinkje toont Setup de voorwaarden in de console en wacht op u.
+	Let other computers reach this guest's screen and keyboard at this address	Andere computers via dit adres toegang geven tot gastscherm en toetsenbord
+	Let the guest write to this image	Gast naar dit image laten schrijven
+	Lets another VNC client see this guest's screen and use its keyboard and mouse while it runs from disk. Off unless you turn it on here. Guided setup and live ISO sessions never listen.	Laat een andere VNC-client het scherm van deze gast zien en toetsenbord en muis gebruiken terwijl hij vanaf schijf draait. Uit tenzij u het hier inschakelt. Begeleide installatie en live-ISO-sessies luisteren nooit.
+	Libvirt / QEMU domain (.xml)	Libvirt / QEMU-domein (.xml)
+	Licence texts	Licentieteksten
+	Linux guest	Linux-gast
+	Listener	Listener
+	Live boot has no writable disk or network. Changes are discarded.	Live starten heeft geen beschrijfbare schijf of netwerk. Wijzigingen vervallen.
+	Live session	Livesessie
+	Local client running	Lokale client draait
+	Log in automatically	Automatisch aanmelden
+	Machine	Machine
+	Machine definition (JSON)	Machinedefinitie (JSON)
+	Machine name	Machinenaam
+	Machine removed. It had no files to delete.	Machine verwijderd. Er waren geen bestanden om te wissen.
+	Machine settings	Machine-instellingen
+	Machines	Machines
+	Machines and disks	Machines en schijven
+	Machines with the same group name are listed under one heading. Type a new name to start a group. Group, notes and favorite only organize the list and never touch the disk.	Machines met dezelfde groepsnaam staan onder één kop. Typ een nieuwe naam om een groep te maken. Groep, notities en favoriet ordenen alleen de lijst en raken de schijf nooit aan.
+	Make this disk a machine again?	Deze schijf weer een machine maken?
+	Memory management	Geheugenbeheer
+	Microphone shared	Microfoon gedeeld
+	Minimize BoxCraft	BoxCraft minimaliseren
+	More downloads	Meer downloads
+	NAT	NAT
+	NAT attaches the guest to the Hyper-V Default Switch. Port forwarding is not available on Windows: this computer reaches the guest at the guest's own address.	NAT koppelt de gast aan de Hyper-V Default Switch. Poortdoorsturing is niet beschikbaar op Windows: deze computer bereikt de gast via diens eigen adres.
+	NAT by default: the guest is online through this computer without any setup. Disconnected gives a new machine no network until you choose one in its Settings.	Standaard NAT maakt de gast online via deze computer zonder instellingen. Verbroken geeft een nieuwe machine geen netwerk totdat u er een kiest in de instellingen.
+	Name of copy	Naam van kopie
+	Named in the Co-Authored-By lines of commits.	Genoemd in de Co-Authored-By-regels van commits.
+	Network	Netwerk
+	Network install	Netwerkinstallatie
+	Network is disconnected. For a network installer, select NAT in machine settings.	Netwerk is niet verbonden. Kies NAT in de machine-instellingen voor een netwerkinstallatieprogramma.
+	Network mode	Netwerkmodus
+	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.	Wordt nooit opgeslagen. BoxCraft vraagt er na elke start opnieuw om. Gebruik er een die u nergens anders gebruikt.
+	New Machine…	Nieuwe machine…
+	New library…	Nieuwe bibliotheek…
+	New machine	Nieuwe machine
+	New machine name	Nieuwe machinenaam
+	New machines	Nieuwe machines
+	New snapshot	Nieuwe momentopname
+	New snapshot name	Naam van nieuwe momentopname
+	New virtual disk	Nieuwe virtuele schijf
+	New virtual machine	Nieuwe virtuele machine
+	No BoxCraft provider answered on this host. It answered pvesh, the command line of Proxmox VE, so BoxCraft reads its virtual machines through that command.	Geen BoxCraft-provider antwoordde op deze host. pvesh, de opdrachtregel van Proxmox VE, antwoordde wel, dus BoxCraft leest zijn virtuele machines via die opdracht.
+	No ISO is chosen.	Er is geen ISO gekozen.
+	No captures yet.	Nog geen opnamen.
+	No contributor data was built into this copy.	Deze kopie bevat geen gegevens over bijdragers.
+	No devices found.	Geen apparaten gevonden.
+	No engine on this computer can run this machine from a disk.	Geen engine op deze computer kan deze machine vanaf een schijf draaien.
+	No file chosen yet. The file name's ending chooses the format.	Nog geen bestand gekozen. De extensie bepaalt het formaat.
+	No folders shared.	Geen mappen gedeeld.
+	No guest display preview for this snapshot.	Geen gastschermvoorbeeld voor deze momentopname.
+	No guest runs in this window.	Er draait geen gast in dit venster.
+	No machines attached.	Geen machines gekoppeld.
+	No matching installers. Change the search or the filters.	Geen overeenkomende installatieprogramma’s. Wijzig de zoekopdracht of filters.
+	No matching machines	Geen overeenkomende machines
+	No model credits were built into this copy.	Deze kopie bevat geen modelvermeldingen.
+	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.	Er zijn nog geen benoemde virtuele netwerken in deze bibliotheek. Open Bestand → Virtuele netwerken… om er een te maken.
+	No ports forwarded.	Geen poorten doorgestuurd.
+	No remote machines.	Geen externe machines.
+	No screenshot was saved with this snapshot.	Bij deze momentopname is geen schermafbeelding opgeslagen.
+	No snapshots yet.	Nog geen momentopnamen.
+	Not carried over	Niet overgenomen
+	Not exported	Niet geëxporteerd
+	Not listening.	Luistert niet.
+	Not this computer only	Niet alleen deze computer
+	Notes	Notities
+	Nothing recorded yet. Entries appear after the next start.	Nog niets opgenomen. Vermeldingen verschijnen na de volgende start.
+	Off by default. A start is refused when the memory above exceeds what this computer has available, because the computer would swap or the kernel would stop programs.	Standaard uit. Een start wordt geweigerd als het hierboven opgegeven geheugen groter is dan beschikbaar op deze computer, omdat die anders zou wisselen of de kernel programma’s zou stoppen.
+	Off by default. Applies at the next start from disk. Its keys stay unencrypted in the machine folder. Removing the machine and choosing to delete its files deletes the keys for good. While it is on, snapshots and exports are refused, and a clone starts with a new, empty TPM.	Standaard uit. Geldt bij de volgende start vanaf schijf. De sleutels blijven onversleuteld in de machinemap. De machine verwijderen en haar bestanden wissen verwijdert de sleutels voorgoed. Zolang dit aanstaat, worden snapshots en exports geweigerd en start een kloon met een nieuwe, lege TPM.
+	Off by default. At the next disk boot the console's Devices menu can lower the running guest's memory to as little as a quarter, 256 MiB at least, and give it back. The guest needs the virtio balloon driver, which Linux includes; a guest without it keeps all its memory.	Standaard uit. Bij de volgende schijfstart kan het menu Apparaten het geheugen van de draaiende gast tot een kwart, minimaal 256 MiB, verlagen en teruggeven. De gast heeft de virtio balloon-driver nodig, die Linux bevat; zonder die driver houdt hij al zijn geheugen.
+	Off by default. Includes vars.fd and per-snapshot firmware variables so custom boot entries travel with the archive.	Standaard uit. Bevat vars.fd en firmwarevariabelen per snapshot zodat aangepaste opstartvermeldingen met het archief meegaan.
+	Off by default. Log file keeps what the guest writes to its first serial port in the VM's folder, up to 2 MiB, shown from the troubleshooting log page. Socket gives one program at a time a private Unix socket in the VM's folder, such as the console's serial terminal or boxcraft-cli serial-send; boxcraft-cli serial-socket prints its path for others. It keeps the same log of what the guest writes. Nothing listens on the network. Serial output can contain anything the guest prints, including passwords. Applies at the next start from disk, never during guided setup.	Standaard uit. Logbestand bewaart maximaal 2 MiB van wat de gast naar zijn eerste seriële poort schrijft in de VM-map, zichtbaar op de probleemoplossingslogpagina. Socket geeft één programma tegelijk een private Unix-socket in die map, zoals de seriële terminal van de console of boxcraft-cli serial-send; boxcraft-cli serial-socket toont het pad voor andere programma’s. Hetzelfde log blijft bewaard. Niets luistert op het netwerk. Seriële uitvoer kan alles bevatten wat de gast afdrukt, inclusief wachtwoorden. Geldt bij de volgende schijfstart, nooit tijdens begeleide installatie.
+	Off by default. Pauses this running persistent guest after the chosen console inactivity and resumes it automatically when you interact with or reopen its console. Manually paused guests stay paused. Never forces power off.	Standaard uit. Pauzeert deze draaiende persistente gast na de gekozen inactiviteit van de console en hervat hem automatisch bij interactie met of heropening van de console. Handmatig gepauzeerde gasten blijven gepauzeerd. Never forceert nooit uitschakeling.
+	Off by default. Requires Sound above. Exposes a virtual microphone to the guest at the next disk boot and opens one host capture stream. Turn off and restart the guest to revoke access. Guided installs and live ISO sessions never receive microphone input.	Standaard uit. Vereist Geluid hierboven. Biedt bij de volgende schijfstart een virtuele microfoon aan de gast en opent één hostopnamestream. Schakel dit uit en herstart de gast om toegang in te trekken. Begeleide installaties en live-ISO-sessies ontvangen nooit microfooninvoer.
+	Off by default. When the BoxCraft desktop opens, powered-off machines with this setting start from disk in the background, one after another, and the status line names them. Nothing starts before you log in or while BoxCraft is closed: there is no system service. To start them without the desktop, run boxcraft-cli autostart from your own login script.	Standaard uit. Wanneer het BoxCraft-bureaublad opent, starten uitgeschakelde machines met deze instelling vanaf schijf op de achtergrond, één voor één, en de statusregel noemt ze. Niets start vóór aanmelding of als BoxCraft gesloten is: er is geen systeemservice. Zonder bureaublad voert u boxcraft-cli autostart uit vanuit uw eigen aanmeldscript.
+	Off by default. While the guest runs in BoxCraft's console after the next disk boot, macOS keeps this Mac's clipboard and the guest's in step by itself, in both directions. Everything you copy on this Mac is offered to the guest, and what the guest copies replaces your clipboard. macOS cannot limit this to one direction or to a size. The guest must run spice-vdagent, otherwise nothing is shared.	Standaard uit. Terwijl de gast na de volgende schijfstart in de BoxCraft-console draait, houdt macOS het klembord van deze Mac en dat van de gast automatisch in beide richtingen gelijk. Alles wat u op deze Mac kopieert wordt aan de gast aangeboden en wat de gast kopieert vervangt uw klembord. macOS kan dit niet tot één richting of grootte beperken. De gast moet spice-vdagent draaien, anders wordt niets gedeeld.
+	Off by default: BoxCraft contacts no service unless you ask. With this on, every start asks GitHub for the newest release and says nothing unless there is one. Help → Check for Updates… works either way.	Standaard uit: BoxCraft benadert geen dienst tenzij u erom vraagt. Als dit aanstaat, vraagt elke start GitHub naar de nieuwste versie en meldt alleen iets als die er is. Help → Controleren op updates… werkt in beide gevallen.
+	Off by default: closing the window while this machine's console is open asks whether to keep it running or cut power. With this on, the guest keeps running in the background without the question.	Standaard uit: bij het sluiten van het venster terwijl de console van deze machine open is, wordt gevraagd of hij moet blijven draaien of uitgeschakeld. Als dit aanstaat, blijft de gast zonder vraag op de achtergrond draaien.
+	Off until you turn it on, and off again after Refresh or leaving this page. The node’s own permissions for the SSH account still apply.	Uit tot u het inschakelt, en weer uit na Vernieuwen of het verlaten van deze pagina. De eigen rechten van het knooppunt voor het SSH-account blijven gelden.
+	On a Mac, guided setup installs Windows 11 on Arm from Microsoft's English (United States) Arm64 image and the Arm64 images of Debian, Ubuntu Server and Fedora Server from Download ISO.	Op een Mac installeert begeleide installatie Windows 11 op Arm vanaf Microsofts Engelstalige (VS) Arm64-image en de Arm64-images van Debian, Ubuntu Server en Fedora Server uit ISO downloaden.
+	On by default, except for guests labelled DOS, OS/2, ReactOS or a Windows before 10: they have no agent and ask for a driver for the channel's device. Guest details, sending and fetching files, time sync and guest commands need the channel and qemu-guest-agent running in the guest. It applies at the next start from disk and moves the machine's other devices by one slot, which an installed system notices. A machine that shares its clipboard keeps the channel's controller.	Standaard aan, behalve voor gasten met label DOS, OS/2, ReactOS of Windows van vóór 10: zij hebben geen agent en vragen om een driver voor het kanaalapparaat. Gastdetails, bestanden versturen en ophalen, tijdsynchronisatie en gastopdrachten vereisen het kanaal en een draaiende qemu-guest-agent in de gast. Dit geldt bij de volgende schijfstart en verschuift andere apparaten één slot, wat een geïnstalleerd systeem merkt. Een machine die het klembord deelt behoudt de kanaalcontroller.
+	On by default. Both lose the guest's unsaved work, and a power cut can damage its disk. Removing a machine, discarding a saved state and closing the window always ask.	Standaard aan. Beide verliezen niet-opgeslagen werk van de gast en stroomonderbreking kan zijn schijf beschadigen. Een machine verwijderen, een opgeslagen toestand verwerpen en het venster sluiten vragen altijd om bevestiging.
+	On for new machines. A VirtIO device on PCI slot 4 gives the guest random numbers from this computer, so it need not wait for its own when it starts. A guest without its driver ignores it. It applies at the next start from disk, and turning it on in a machine saved without it can move devices that have no fixed slot by one, which an installed system notices.	Aan voor nieuwe machines. Een VirtIO-apparaat op PCI-slot 4 geeft de gast willekeurige getallen van deze computer zodat hij bij het starten niet op eigen getallen hoeft te wachten. Een gast zonder driver negeert het. Geldt bij de volgende schijfstart en inschakelen op een machine die zonder dit is opgeslagen kan apparaten zonder vast slot één plaats verschuiven, wat een geïnstalleerd systeem merkt.
+	On the first boot you answer Setup Assistant in BoxCraft's console: language, Apple's licence and your account.	Bij de eerste start beantwoordt u de configuratie-assistent in de BoxCraft-console: taal, Apple-licentie en uw account.
+	On this computer every guest runs inside the window, so closing it always asks before a guest loses power.	Op deze computer draait elke gast in het venster, dus bij sluiten wordt altijd gevraagd voordat een gast stroom verliest.
+	Only QEMU disks keep a troubleshooting log.	Alleen QEMU-schijven bewaren een probleemoplossingslogboek.
+	Only a guest that runs from a disk can be suspended.	Alleen een gast die vanaf een schijf draait, kan worden onderbroken.
+	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.	Alleen deze computer kan de gast via deze poorten bereiken. Live-ISO en begeleide installatie gebruiken ze nooit.
+	Open Microsoft's download page	Downloadpagina van Microsoft openen
+	Open another library…	Andere bibliotheek openen…
+	Open appliance	Appliance openen
+	Open application	Toepassing openen
+	Open the setup guide	Installatiegids openen
+	Optical drive	Optisch station
+	Optical first tries the attached ISO before the system disk. With no ISO, the disk starts as usual. Floppy and installer starts are unchanged.	Optisch eerst probeert de gekoppelde ISO vóór de systeemschijf. Zonder ISO start de schijf zoals gewoonlijk. Diskette- en installatieboots blijven gelijk.
+	Optional for this boot only. Selected devices leave the host and become accessible to the guest.	Optioneel alleen voor deze start. Geselecteerde apparaten verlaten de host en worden toegankelijk voor de gast.
+	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.	Optioneel. Op Arm64 bepaalt het label de schijfapparaten: begint het met Windows, dan krijgt het een NVMe-schijf en USB-schijfstation waarvoor Windows drivers heeft, anders VirtIO.
+	Persistent storage	Permanente opslag
+	Pick an installer from the catalog. Pinned images are verified.	Kies een installatieprogramma uit de catalogus. Vastgelegde images worden gecontroleerd.
+	Play guest sound on this computer	Gastgeluid op deze computer afspelen
+	Popular only	Alleen populaire
+	Port	Poort
+	Port forwarding	Poortdoorsturing
+	Port forwarding…	Poortdoorsturing…
+	Power is cut first: unsaved work is lost. The files are deleted once the guest has stopped and released its disk. If it still holds the disk after 30 seconds, nothing is removed and the status line says why.	Eerst wordt de stroom afgesloten: niet-opgeslagen werk gaat verloren. Bestanden worden verwijderd zodra de gast stopt en zijn schijf vrijgeeft. Houdt hij de schijf na 30 seconden nog vast, dan wordt niets verwijderd en vermeldt de statusregel waarom.
+	Power off ends a QEMU disk session when the guest resets. Installer restarts are unchanged.	Uitschakelen beëindigt een QEMU-schijfsessie wanneer de gast reset. Herstarts van de installer blijven gelijk.
+	Power off now	Nu uitschakelen
+	Power off the guest to change a snapshot description.	Schakel de gast uit om de beschrijving van een momentopname te wijzigen.
+	Power off…	Uitschakelen…
+	Preferences category	Voorkeurencategorie
+	Preferences file	Voorkeurenbestand
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.	Bekijk een uit VirtualBox of VMware geëxporteerd OVF- of OVA-bestand voordat u het importeert.
+	Preview only. Files and signatures have not been verified.	Alleen voorbeeld. Bestanden en handtekeningen zijn niet gecontroleerd.
+	Published application alias	Alias van gepubliceerde toepassing
+	Put every preference back to its default?	Alle voorkeuren op standaard zetten?
+	QEMU command (preview, read-only)	QEMU-opdracht (voorbeeld, alleen-lezen)
+	QEMU command preview	Voorbeeld van QEMU-opdracht
+	QEMU path	QEMU-pad
+	Questions	Vragen
+	Random number generator	Willekeurige-getallengenerator
+	Raw disk (.img, .raw)	Raw-schijf (.img, .raw)
+	Read from the file only: nothing was started, mounted, copied or changed. An import copies the disk into a new QEMU disk in your library and leaves the source as it is.	Alleen uit het bestand gelezen: niets is gestart, aangekoppeld, gekopieerd of gewijzigd. Importeren kopieert de schijf naar een nieuwe QEMU-schijf in uw bibliotheek en laat de bron intact.
+	Read-only	Alleen-lezen
+	Read-only ISO. No writable guest disk or network. Changes are lost at power off.	Alleen-lezen ISO. Geen beschrijfbare gastschijf of netwerk. Wijzigingen gaan verloren bij uitschakelen.
+	Reading the capture…	Opname lezen…
+	Reconnect	Opnieuw verbinden
+	Release input shortcut	Sneltoets om invoer vrij te geven
+	Reload Library	Bibliotheek herladen
+	Remote display	Extern scherm
+	Remote display…	Extern scherm…
+	Remote host	Externe host
+	Remote host…	Externe host…
+	Remote machines	Externe machines
+	Remote node	Externe node
+	Remote provider	Externe provider
+	Remove disc	Schijf uitwerpen
+	Remove encryption	Versleuteling verwijderen
+	Remove floppy	Diskette verwijderen
+	Remove…	Verwijderen…
+	Removing encryption writes the disk contents to this computer unencrypted.	Versleuteling verwijderen schrijft de schijfinhoud onversleuteld naar deze computer.
+	Rename snapshot	Momentopname hernoemen
+	Replace this machine's UEFI variables file	UEFI-variabelenbestand van deze machine vervangen
+	Requires xfreerdp3 and an app published by the guest. Use its alias without the leading bars.	Vereist xfreerdp3 en een door de gast gepubliceerde toepassing. Gebruik de alias zonder de voorloopstrepen.
+	Reset filters	Filters herstellen
+	Reset now	Nu opnieuw instellen
+	Reset…	Opnieuw instellen…
+	Resize guest to window	Gast aan venster aanpassen
+	Restarts a guest if its watchdog service stops responding. The guest needs a watchdog driver and service. Set On guest reset to Restart. This applies at the next start from disk, not during installation or a live ISO session.	Herstart de gast als zijn watchdog-service niet meer reageert. De gast heeft een watchdog-driver en -service nodig. Zet Bij gastreset op Herstarten. Dit geldt bij de volgende schijfstart, niet tijdens installatie of een live-ISO-sessie.
+	Restore as a machine…	Als machine herstellen…
+	Restore defaults	Standaardwaarden herstellen
+	Restore defaults…	Standaardwaarden herstellen…
+	Restore image	Afbeelding herstellen
+	Restore machine	Machine herstellen
+	Resume guest	Gast hervatten
+	Resume in background	Op de achtergrond hervatten
+	Resume the guest first.	Hervat de gast eerst.
+	Reveal	Tonen
+	Rules are inactive. Choose NAT, Host-only or a Named NAT/Isolated network in Settings to enable them on the next disk boot.	Regels zijn inactief. Kies NAT, Alleen host of een benoemd NAT-/geïsoleerd netwerk in Instellingen om ze bij de volgende schijfstart in te schakelen.
+	Run these yourself, then choose USB & GPU again. BoxCraft does not change host drivers.	Voer deze zelf uit en kies daarna opnieuw USB & GPU. BoxCraft wijzigt geen hoststuurprogramma’s.
+	Running from this disk. Changes are kept.	Draait vanaf deze schijf. Wijzigingen blijven behouden.
+	Running guests	Draaiende gasten
+	SATA by default. IDE gives a 64-bit guest the legacy PC that 32-bit guests always have, for systems that look for their disk and CD on IDE ports only, such as TempleOS. It leaves room for 1 data disk. VirtIO block and NVMe put the disk and data disks on PCI slots 5 to 8 of an x86-64 guest, which then needs a driver for them, and leave the CD on SATA. A choice applies at the next start. A system installed on one controller may not start on another.	Standaard SATA. IDE geeft een 64-bits gast de oude pc die 32-bits gasten altijd hebben, voor systemen die schijf en cd alleen op IDE zoeken, zoals TempleOS. Er blijft ruimte voor 1 gegevensschijf. VirtIO block en NVMe plaatsen schijf en gegevensschijven op PCI-sleuven 5 tot 8 van een x86-64-gast, die daarvoor een driver nodig heeft, en laten de cd op SATA. De keuze geldt bij de volgende start. Een systeem op de ene controller start mogelijk niet op een andere.
+	SHA-256   ·   Reading the file…	SHA-256   ·   Bestand lezen…
+	SSH host or alias	SSH-host of alias
+	Sample activity every	Activiteit meten elke
+	Save JSON	JSON opslaan
+	Save bundle…	Bundel opslaan…
+	Save description	Beschrijving opslaan
+	Save file from guest	Bestand van gast opslaan
+	Save folders	Mappen opslaan
+	Save log…	Logboek opslaan…
+	Save rules	Regels opslaan
+	Save support bundle	Ondersteuningsbundel opslaan
+	Save your work before disconnecting. Guest applications may keep running.	Sla uw werk op voordat u de verbinding verbreekt. Gasttoepassingen kunnen blijven draaien.
+	Saving will change:	Opslaan wijzigt:
+	Search machines	Machines zoeken
+	Secure Boot	Beveiligd opstarten
+	Select a machine first.	Selecteer eerst een machine.
+	Select a machine in the list to see its details and start it.	Selecteer een machine in de lijst om details te zien en haar te starten.
+	Select a machine that has a disk.	Selecteer een machine met een schijf.
+	Select a machine that is running.	Selecteer een draaiende machine.
+	Select a machine that runs in the background.	Selecteer een machine die op de achtergrond draait.
+	Select a powered-off machine first.	Selecteer eerst een uitgeschakelde machine.
+	Select a row to see where it is and what can be done with it.	Selecteer een rij om de locatie en mogelijke acties te zien.
+	Send input to guest	Invoer naar gast sturen
+	Serial log	Serieel logboek
+	Serial terminal	Seriële terminal
+	Sets per-VM display memory (`vgamem_mb` on Standard VGA; `max_hostmem` on VirtIO 2D; `max_hostmem` and blob `hostmem` on VirtIO 3D with blob support). Automatic keeps QEMU's adapter default.	Stelt weergavegeheugen per VM in (`vgamem_mb` op Standard VGA; `max_hostmem` op VirtIO 2D; `max_hostmem` en blob-`hostmem` op VirtIO 3D met blobondersteuning). Automatisch behoudt QEMU’s standaard voor de adapter.
+	Setup Assistant	Installatieassistent
+	Share host microphone with guest	Hostmicrofoon met gast delen
+	Share the clipboard with the guest	Klembord met gast delen
+	Shared folders…	Gedeelde mappen…
+	Show console	Console tonen
+	Show disk folder	Schijfmap tonen
+	Show display	Scherm tonen
+	Show folder	Map tonen
+	Show in file manager	In bestandsbeheer tonen
+	Show monitor 1	Monitor 1 tonen
+	Show monitor 2	Monitor 2 tonen
+	Showing the first 128 systems. Use the CLI to list all systems.	De eerste 128 systemen worden getoond. Gebruik de CLI voor de volledige lijst.
+	Snapshot description	Beschrijving van momentopname
+	Snapshot name	Naam van momentopname
+	Snapshot tree	Momentopnameboom
+	Snapshots	Momentopnamen
+	Snapshots…	Momentopnamen…
+	Sort machines	Machines sorteren
+	Source code	Broncode
+	Source code offer	Broncodeaanbod
+	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	Standard VGA is de compatibele keuze voor gasten zonder VirtIO-weergavedriver. Gast aan venster aanpassen vereist VirtIO. Automatisch geeft 64-bits gasten VirtIO en 32-bits gasten Standard VGA. VirtIO 3D tekent OpenGL van de gast, en Vulkan met de tweede 3D-keuze, op een GPU van deze computer. Geldt bij de volgende start.
+	Start VM boots from this disk and keeps changes.	VM starten start vanaf deze schijf en bewaart wijzigingen.
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	Start XQuartz en installeer FreeRDP 3 via Homebrew. Voer de alias van de gepubliceerde app in zonder de voorloopstrepen.
+	Start from ISO	Vanaf ISO starten
+	Start in background	Op de achtergrond starten
+	Start in background (no console)	Op de achtergrond starten (zonder console)
+	Start when BoxCraft opens	Starten wanneer BoxCraft opent
+	Start with a letter. Use up to 64 letters, numbers, spaces, dots, dashes or underscores.	Begin met een letter. Gebruik maximaal 64 letters, cijfers, spaties, punten, streepjes of underscores.
+	Starting and closing	Starten en afsluiten
+	Stop typing	Stoppen met typen
+	Support Bundle…	Ondersteuningsbundel…
+	Support bundle contents	Inhoud van ondersteuningsbundel
+	Support for this platform is planned.	Ondersteuning voor dit platform is gepland.
+	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.	Ondersteunde schijven: ongecomprimeerd raw of één zelfstandige stream-geoptimaliseerde VMDK.
+	Suspend	Onderbreken
+	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.	Onderbroken: het geheugen van de gast staat in zijn map. Hervatten gaat verder waar hij stopte. Wijzigingen aan instellingen en schijf wachten tot hij hervat en afgesloten is of zijn opgeslagen toestand is verworpen.
+	System follows the computer's preferred language. Text without a translation is shown in English.	Het systeem volgt de voorkeurstaal van de computer. Tekst zonder vertaling wordt in het Engels weergegeven.
+	TPM state is never exported, so this machine is exported only with this ticked. The copy arrives with the TPM off and its guest loses what is listed above. This machine keeps its TPM.	De TPM-toestand wordt nooit geëxporteerd, dus deze machine wordt alleen geëxporteerd als dit is aangevinkt. De kopie komt aan met TPM uit en haar gast verliest wat hierboven staat. Deze machine houdt haar TPM.
+	That page saves on its own. Changes made here are kept, unsaved, until you come back.	Die pagina slaat zelf op. Wijzigingen hier blijven onopgeslagen bewaard tot u terugkomt.
+	The adapter and the monitors are offered here for QEMU guests on Linux x86-64. Hyper-V and Virtualization.framework guests get their own display and ignore both. For a QEMU guest on this computer, set the adapter with boxcraft-cli edit --display.	De adapter en monitoren zijn hier beschikbaar voor QEMU-gasten op Linux x86-64. Hyper-V- en Virtualization.framework-gasten krijgen hun eigen weergave en negeren beide. Stel voor een QEMU-gast op deze computer de adapter in met boxcraft-cli edit --display.
+	The copy receives a new machine ID and fresh disk IDs. Guest accounts, passwords and hostnames are copied with the disk.	De kopie krijgt een nieuwe machine-ID en nieuwe schijf-ID’s. Gastaccounts, wachtwoorden en hostnamen worden met de schijf gekopieerd.
+	The disk controller choice is offered for QEMU disk guests.	De schijfcontrollerkeuze is beschikbaar voor QEMU-schijfgasten.
+	The edited JSON means the same as the saved settings.	De bewerkte JSON betekent hetzelfde als de opgeslagen instellingen.
+	The engine is fixed once the disk exists. BoxCraft never converts a disk to the other engine.	De engine staat vast zodra de schijf bestaat. BoxCraft converteert een schijf nooit naar de andere engine.
+	The guest has not drawn anything yet.	De gast heeft nog niets weergegeven.
+	The guest has written nothing to its serial port yet.	De gast heeft nog niets naar de seriële poort geschreven.
+	The guest is still starting.	De gast wordt nog opgestart.
+	The installer can overwrite this machine’s existing disk. Back up important files first.	Het installatieprogramma kan de bestaande schijf overschrijven. Maak eerst een back-up van belangrijke bestanden.
+	The library is the file that lists your machines. Their disks are kept in the folder beside it. Another library opens the next time BoxCraft starts, and boxcraft-cli uses it too unless --library names one. Nothing is moved or copied.	De bibliotheek is het bestand dat uw machines opsomt. Hun schijven staan in de map ernaast. Een andere bibliotheek opent bij de volgende BoxCraft-start en boxcraft-cli gebruikt die ook tenzij --library er een opgeeft. Niets wordt verplaatst of gekopieerd.
+	The machine is off. After the next start from disk BoxCraft asks for the password, and nothing listens before you give it.	De machine staat uit. Na de volgende schijfstart vraagt BoxCraft om het wachtwoord en luistert niets voordat u het geeft.
+	The managed disk capacity rounds up to a whole GiB.	De beheerde schijfcapaciteit wordt naar boven afgerond op hele GiB.
+	The native console opens separately. Close it to end the session.	De native console opent afzonderlijk. Sluit deze om de sessie te beëindigen.
+	The native console opens separately. Shut down the guest from its window.	De native console opent afzonderlijk. Sluit de gast af vanuit het eigen venster.
+	The previous connection is closing. You can enter a different host now.	De vorige verbinding wordt gesloten. U kunt nu een andere host invoeren.
+	The same settings as this machine's entry in the BoxCraft library. Saving applies the same checks as Settings. The ID, the disk entry, data disks, the creation time and shared folders cannot be changed here, and an attached disk fixes capacity, architecture and firmware.	Dezelfde instellingen als de vermelding van deze machine in de BoxCraft-bibliotheek. Opslaan voert dezelfde controles uit als Instellingen. ID, schijfvermelding, gegevensschijven, aanmaaktijd en gedeelde mappen zijn hier niet wijzigbaar, en een gekoppelde schijf bepaalt capaciteit, architectuur en firmware.
+	The snapshot records the current state and becomes its parent. Start with a letter. Use up to 64 letters, numbers, spaces, dots, dashes or underscores.	De snapshot legt de huidige toestand vast en wordt de ouder ervan. Begin met een letter. Gebruik maximaal 64 letters, cijfers, spaties, punten, streepjes of underscores.
+	These preferences are not saved: this window keeps them only while it is open.	Deze voorkeuren worden niet opgeslagen. Het venster bewaart ze alleen zolang het open is.
+	Third-party software	Software van derden
+	This computer	Deze computer
+	This disk is encrypted	Deze schijf is versleuteld
+	This disk is not encrypted	Deze schijf is niet versleuteld
+	This guest has one monitor.	Deze gast heeft één monitor.
+	This guest runs in this window. Use its console.	Deze gast draait in dit venster. Gebruik de console.
+	This host cannot boot a VM with a writable disk yet.	Deze host kan nog geen VM met beschrijfbare schijf starten.
+	This is weakly protected	Dit is zwak beveiligd
+	This machine already runs in the background.	Deze machine draait al op de achtergrond.
+	This machine has a TPM, which Apple Virtualization does not provide. With this disk it will not start until the TPM is turned off (boxcraft-cli edit --tpm false).	Deze machine heeft een TPM die Apple Virtualization niet biedt. Met deze schijf start ze pas als de TPM uitstaat (boxcraft-cli edit --tpm false).
+	This machine has no saved state.	Deze machine heeft geen opgeslagen toestand.
+	This machine is running in a separate native console.	Deze machine draait in een afzonderlijke native console.
+	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.	Deze machine draait. Verwijderen sluit eerst de stroom af: niet-opgeslagen werk gaat verloren en de gastschijf kan beschadigen.
+	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.	De externe weergave van deze machine is opgeslagen. Voer het wachtwoord in om haar voor deze sessie te openen, of ga zonder verder en niets luistert.
+	This platform is not supported.	Dit platform wordt niet ondersteund.
+	This provider reports definitions but not live VM state.	Deze provider meldt definities maar geen actuele VM-status.
+	This removes the network definition from this library and cannot be undone.	Dit verwijdert de netwerkdefinitie uit deze bibliotheek en kan niet ongedaan worden gemaakt.
+	This setting takes effect on the next disk boot. Live ISO sessions are offline.	Deze instelling geldt bij de volgende schijfstart. Live-ISO-sessies zijn offline.
+	This was written from the published documentation and has not been run against a real node yet.	Dit is geschreven op basis van de gepubliceerde documentatie en nog niet op een echt knooppunt uitgevoerd.
+	Traffic captures…	Verkeersopnamen…
+	Troubleshooting log…	Probleemoplossingslogboek…
+	Trusted Platform Module	Trusted Platform Module
+	Try again	Opnieuw proberen
+	Turn off	Uitschakelen
+	Turn off Hold pointer in guest to use a Mac app window.	Schakel Aanwijzer in gast houden uit om een Mac-appvenster te gebruiken.
+	Turn on Remote Login (SSH) in the guest	Extern aanmelden (SSH) in de gast inschakelen
+	Type clipboard text	Klembordtekst typen
+	Type text	Tekst typen
+	UEFI boot entries, enrolled firmware keys and TPM state are not imported. Every imported snapshot will start with fresh QEMU firmware variables. You may need to repair the boot loader or provide a recovery key.	UEFI-opstartvermeldingen, ingeschreven firmwarebeveiligingssleutels en TPM-toestand worden niet geïmporteerd. Elke geïmporteerde snapshot start met verse QEMU-firmwarevariabelen. Mogelijk moet u de bootloader repareren of een herstelsleutel opgeven.
+	UEFI variables	UEFI-variabelen
+	USB and GPU devices of this computer	USB- en GPU-apparaten van deze computer
+	Unattended setup	Onbeheerde installatie
+	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.	Updatecontroles en zelfupdates staan uit in BoxCraft Nightly, zodat het stabiele updatevastzettingen nooit leest of wijzigt.
+	Use BoxCraft on another computer over SSH.	Gebruik BoxCraft op een andere computer via SSH.
+	Use Linux guest	Linux-gast gebruiken
+	Use Windows guest	Windows-gast gebruiken
+	Use macOS guest	macOS-gast gebruiken
+	Use the default library	Standaardbibliotheek gebruiken
+	Use up to 256 characters on one line. Leave it empty to clear the description.	Gebruik maximaal 256 tekens op één regel. Laat leeg om de beschrijving te wissen.
+	VDI disk (.vdi)	VDI-schijf (.vdi)
+	VHD disk (.vhd)	VHD-schijf (.vhd)
+	VMDK disk (.vmdk)	VMDK-schijf (.vmdk)
+	VMware machine (.vmx)	VMware-machine (.vmx)
+	VNC's password check is old and weak: only 8 characters count, a recorded sign-in can be cracked offline and nothing slows down guessing. The screen, keystrokes and pointer travel unencrypted. Keep the address 127.0.0.1, which only programs on this computer can reach, and connect from another computer through an SSH tunnel, for example ssh -L 5901:127.0.0.1:5901 you@this-computer.	VNC’s wachtwoordcontrole is oud en zwak: slechts 8 tekens tellen mee, een opgenomen aanmelding kan offline worden gekraakt en niets vertraagt het raden. Scherm, toetsaanslagen en aanwijzer gaan onversleuteld over. Houd adres 127.0.0.1 aan, dat alleen programma’s op deze computer kunnen bereiken, en verbind vanaf een andere computer via een SSH-tunnel, bijvoorbeeld ssh -L 5901:127.0.0.1:5901 you@this-computer.
+	View another computer’s machines over SSH: a BoxCraft library, or a node that answers pvesh. Local machines are unchanged.	Bekijk via SSH machines van een andere computer: een BoxCraft-bibliotheek of een knooppunt dat pvesh beantwoordt. Lokale machines blijven ongewijzigd.
+	Virtual Networks…	Virtuele netwerken…
+	Virtual appliance	Virtuele appliance
+	Virtual disk (.qcow2, .vdi, .vhd, .vmdk)	Virtuele schijf (.qcow2, .vdi, .vhd, .vmdk)
+	Virtual network fields	Velden voor virtueel netwerk
+	Virtual networks	Virtuele netwerken
+	Virtual networks…	Virtuele netwerken…
+	Virtual systems	Virtuele systemen
+	VirtualBox machine (.vbox)	VirtualBox-machine (.vbox)
+	Virtualization available	Virtualisatie beschikbaar
+	Virtualization unavailable	Virtualisatie niet beschikbaar
+	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	Wacht tot de gastvensters verschijnen. U kunt BoxCraft minimaliseren of terugkeren naar de console en verder werken.
+	Waiting for a matching guest display size.	Wachten op een overeenkomende grootte van het gastscherm.
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	Wachten op de Mac-app. Controleer het hulpprogramma van de gast en breng de app in de console naar voren.
+	Waiting for the SSH host… Returning to this computer does not cancel a request.	Wachten op SSH-host… Terugkeren naar deze computer annuleert geen verzoek.
+	What an import does	Wat importeren doet
+	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	Wat de hardwareklok van de gast aangeeft bij de volgende schijfstart. UTC past bij Linux. Windows verwacht lokale hosttijd. Bij hervatten zet BoxCraft de klok van een gepauzeerde gast gelijk aan deze computer als qemu-guest-agent draait, en meldt het als dat niet zo is. Hostslaap wordt niet gedetecteerd: voer daarna boxcraft-cli sync-time uit.
+	What this machine is for	Waarvoor deze machine dient
+	When on, BoxCraft saves the powered-off disk before each start from disk, named “Auto” with the date and time in UTC, and deletes the oldest automatic snapshots beyond the number kept. Snapshots you create or rename are never deleted. If space is low or the snapshot fails, the guest still starts and the troubleshooting log says why. Nothing is saved while the guest runs. Change this while the guest is powered off.	Als dit aanstaat, bewaart BoxCraft vóór elke schijfstart de uitgeschakelde schijf als ‘Auto’ met datum en tijd in UTC en verwijdert de oudste automatische snapshots boven het bewaaraantal. Zelf gemaakte of hernoemde snapshots worden nooit verwijderd. Bij ruimtegebrek of een mislukte snapshot start de gast toch en vermeldt het probleemoplossingslog waarom. Tijdens het draaien wordt niets opgeslagen. Wijzig dit als de gast uit staat.
+	Windows from a file BoxCraft cannot verify. English (United States), one local administrator, the whole new disk.	Windows uit een bestand dat BoxCraft niet kan verifiëren. Engels (Verenigde Staten), één lokale beheerder, de hele nieuwe schijf.
+	Windows guest	Windows-gast
+	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.	Schrijft een kopie van deze uitgeschakelde machine voor een ander programma of computer. De machine en haar schijf blijven zoals ze zijn.
+	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.	U kunt deze appliance hier inspecteren. Het bureaublad importeert appliances op Linux x86-64 en Macs met Apple silicon. Waar QEMU schijven draait, importeert boxcraft-cli import-appliance deze op deze computer.
+	Your machines will appear here.	Uw machines verschijnen hier.
+	ZIP archive	ZIP-archief
+	lab-a	lab-a
+	macOS from Apple	macOS van Apple
+	macOS guest	macOS-gast
+	macOS restore image	macOS-herstelimage
+	user@host or SSH alias	user@host of SSH-alias

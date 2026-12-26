@@ -1,0 +1,587 @@
+# 简体中文 (zh-hans) interface catalog for BoxCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	0 is off. Otherwise QEMU holds this adapter's packets in both directions and releases them together every so many milliseconds, up to 1000. A reply from another computer takes between one and two intervals longer, and transfers slow down sharply. This is not a fixed latency, a bandwidth limit or packet loss.	0 表示关闭。否则 QEMU 会在两个方向上暂存此适配器的数据包，每隔指定的毫秒数一起释放，最大为 1000。来自另一台计算机的回复会多耗时一到两个间隔，传输也会显著变慢。这不是固定延迟、带宽限制或丢包。
+	3D acceleration	3D 加速
+	3D gives the guest close access to this computer's GPU: use it only for guests you trust. A Linux guest needs Mesa's virgl driver for OpenGL and its Venus driver for Vulkan, which current desktop distributions include. Windows has no driver for it, so Windows guests are refused. Saving a 3D guest's state to disk is not expected to work.	3D 让客户机紧密访问本机 GPU，请仅对可信客户机使用。Linux 客户机需要 Mesa 的 virgl 驱动支持 OpenGL，Venus 驱动支持 Vulkan，当前桌面发行版均已包含。Windows 没有相应驱动，因此 Windows 客户机会被拒绝。将 3D 客户机状态保存到磁盘预计无法正常工作。
+	A 32-bit machine always has its disk and CD on IDE ports, so it has no disk controller choice.	32 位虚拟机的磁盘和 CD 始终使用 IDE 端口，因此无法选择磁盘控制器。
+	A guest watchdog is available only for x86 QEMU disk guests.	客户机看门狗仅适用于 x86 QEMU 磁盘客户机。
+	A second monitor needs a 64-bit guest on the VirtIO adapter with a VirtIO display driver, such as a Linux desktop. It applies at the next start from disk. The console shows one monitor at a time: choose View → Monitor 2. The pointer lands correctly while the guest keeps monitor 2 to the right of monitor 1, which is where a Linux desktop puts it. Guided installs, starts from the installer disc and live ISO sessions have one monitor.	第二台显示器需要使用 VirtIO 适配器和 VirtIO 显示驱动的 64 位客户机，例如 Linux 桌面。下次从磁盘启动时生效。控制台一次显示一台显示器，请选择 View → Monitor 2。只要客户机将显示器 2 放在显示器 1 右侧，指针就会准确定位，Linux 桌面采用这种布局。引导安装、从安装光盘启动和实时 ISO 会话只有一台显示器。
+	AI models	AI 模型
+	About BoxCraft	关于 BoxCraft
+	About BoxCraft Nightly	关于 BoxCraft Nightly
+	Activity overview	活动概览
+	Actual size	实际大小
+	Add Existing Machine or Disk…	添加现有虚拟机或磁盘…
+	Add a TPM 2.0 device	添加 TPM 2.0 设备
+	Add a folder…	添加文件夹…
+	Add a guest watchdog	添加客户机看门狗
+	Add a memory balloon	添加内存气球
+	Add a random number generator	添加随机数生成器
+	Add an existing machine or disk	添加现有虚拟机或磁盘
+	Add data disk	添加数据磁盘
+	Add existing	添加现有项
+	Add folder…	添加文件夹…
+	Add rule	添加规则
+	Add the guest agent channel	添加客户机代理通道
+	All off by default. The two directions allow the console's Devices commands, and without the automatic box text moves only when you choose one of them. With it ticked, while the console is shown, text you copy on this computer can be pasted in the guest and text copied in the guest replaces this computer's clipboard, in each direction allowed above. The guest must run spice-vdagent, otherwise nothing is shared. Text only, up to 64 KiB. The automatic box needs a direction allowed; on its own it is not kept. The choices apply after the next disk boot.	默认全部关闭。两个方向允许使用控制台 Devices 中的对应命令，未勾选自动选项时，只有选择命令才会传送文本。勾选后，在控制台显示期间，本机复制的文本可粘贴到客户机，客户机复制的文本会替换本机剪贴板，限于允许的方向。客户机必须运行 spice-vdagent，否则不会共享。仅限文本，最大 64 KiB。自动选项需要允许至少一个方向，单独勾选不会保留。选项在下次从磁盘启动后生效。
+	Allow copying guest clipboard text to the host	允许将客户机剪贴板文本复制到主机
+	Allow power controls for this host	允许对此主机进行电源控制
+	Allow sending host clipboard text to the guest	允许将主机剪贴板文本发送到客户机
+	Allow starting without enough free host memory	允许在主机可用内存不足时启动
+	Also not carried over	也不会转移
+	Also used for a machine made with no installer. A recognised installer suggests its own hardware, and you can change all of it before the machine is created.	也用于不带安装程序创建的虚拟机。识别到的安装程序会建议其硬件配置，创建虚拟机前可全部修改。
+	Always is the default. When the display is not fitted, it shows at actual size. The console's View menu can override the preference for that machine until BoxCraft closes or you change the preference.	默认始终适应窗口。未适应时，显示区域按实际大小显示。控制台的“视图”菜单可覆盖该虚拟机的偏好设置，直到 BoxCraft 关闭或您更改偏好设置。
+	An Arm64 machine has its disks on VirtIO block, or on NVMe for Windows, so it has no disk controller choice.	Arm64 虚拟机的磁盘使用 VirtIO block，Windows 使用 NVMe，因此无法选择磁盘控制器。
+	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	先前的磁盘创建已中断。恢复现有磁盘即可重新挂接，无需启动虚拟机。
+	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	空磁盘由客户机自行分区和格式化。虚拟机关机时添加或移除会立即生效。移除磁盘会永久删除其文件，必须先删除包含它的快照。64 位虚拟机支持 3 块数据磁盘，32 位或使用 IDE 磁盘控制器的虚拟机支持 1 块。离线快照和克隆包含已挂接的数据磁盘，设备导出则不包含。
+	Answer the question above first.	请先回答上面的问题。
+	App bundle ID (for example com.apple.TextEdit)	应用包 ID（例如 com.apple.TextEdit）
+	App client closed.	应用客户端已关闭。
+	App client exited ({status}). Check the guest address, sign-in and application name.	应用客户端已退出（{status}）。请检查客户机地址、登录信息和应用名称。
+	App windows	应用窗口
+	Apple's installer reads this file. BoxCraft cannot check its digest: use a file you got from Apple.	Apple 安装程序读取此文件。BoxCraft 无法检查其摘要值，请使用从 Apple 获取的文件。
+	Apple's paravirtualized GPU: macOS in the guest draws with Metal, accelerated by this Mac's GPU. One display of 1920 × 1200.	Apple 的半虚拟化 GPU：客户机中的 macOS 使用 Metal 绘制，由本 Mac 的 GPU 加速。一个 1920 × 1200 显示屏。
+	Appliance descriptor and disk (.ovf)	虚拟设备描述符和磁盘 (.ovf)
+	Appliance in one file (.ova)	单文件虚拟设备 (.ova)
+	Appliance preview	虚拟设备预览
+	Application (for example xterm)	应用（例如 xterm）
+	Applies to the selected running machine's overview. Three seconds is the default; a longer interval asks the guest less often.	适用于所选运行中虚拟机的概览。默认三秒，间隔越长，查询客户机的频率越低。
+	Architecture	架构
+	Architecture and firmware are fixed for the attached virtual disk.	已连接虚拟磁盘的架构和固件不可更改。
+	Ask before cutting a guest's power	关闭客户机电源前询问
+	Ask before resetting a guest	重置客户机前询问
+	Ask by default: closing the window asks whether to keep such a guest running or cut its power. Keep running leaves it running in the background without the question. A machine set to keep running in its own Settings always does. A guest that lives in this window still asks, because closing it cuts its power.	默认情况下，关闭窗口时会询问是否让客户机继续运行或关闭电源。选择继续运行会让其在后台运行且不再询问。在自身设置中选择继续运行的虚拟机始终会继续运行。此窗口中的客户机仍会询问，因为关闭窗口会切断其电源。
+	Asking Apple's framework about the restore image…	正在向 Apple 框架查询恢复映像…
+	Attach to session	连接到会话
+	Attached machines:	关联的虚拟机：
+	Automatic snapshots	自动快照
+	Back	返回
+	Back to console	返回控制台
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	返回控制台会隐藏应用视图。选择“应用窗口”可再次显示。关闭单独的窗口会断开辅助程序。
+	Back to this computer	返回此计算机
+	Before updates	更新前
+	Boot installer uses the attached ISO and writable disk.	安装程序使用已连接的 ISO 和可写磁盘。
+	BoxCraft library	BoxCraft 库
+	BoxCraft on a Linux computer uses these settings. For this machine, this computer keeps them as saved and does not read them. They can be changed under Advanced.	Linux 计算机上的 BoxCraft 使用这些设置。对于此虚拟机，本机按原样保留已保存的设置且不读取它们。可在 Advanced 中更改。
+	BoxCraft portable archive (.boxcraft)	BoxCraft 便携归档 (.boxcraft)
+	BoxCraft sets these once. They cannot be changed.	BoxCraft 仅设置一次，之后无法更改。
+	CPU, memory and network changes apply at the next disk boot.	CPU、内存和网络更改将在下次从磁盘启动时生效。
+	Cancel download	取消下载
+	Cancel edit	取消编辑
+	Cancellation requested. Waiting for the current step.	已请求取消。正在等待当前步骤。
+	Center display	居中显示
+	Change passphrase	更改口令
+	Check again	重新检查
+	Check for Updates…	检查更新…
+	Check for updates when BoxCraft starts	BoxCraft 启动时检查更新
+	Check status	检查状态
+	Check the destination before connecting. Use the guest address or a forwarded port on this computer.	连接前请检查目标。使用客户机地址或此计算机上的转发端口。
+	Choose ISO	选择 ISO
+	Choose ISO…	选择 ISO…
+	Choose a BoxCraft library file	选择 BoxCraft 库文件
+	Choose a host folder to share	选择要共享的主机文件夹
+	Choose a name that isn’t already in your library.	请选择库中尚未使用的名称。
+	Choose a named virtual network. A guest set to Named network without one does not start.	选择一个命名虚拟网络。设置为命名网络的客户机未选择网络时无法启动。
+	Choose a trusted floppy image	选择可信的软盘映像
+	Choose a trusted installer image	选择可信的安装映像
+	Choose an ISO first.	请先选择 ISO。
+	Choose an ISO to install a guest or start a live session.	选择 ISO 以安装客户机或启动实时会话。
+	Choose an operating system	选择操作系统
+	Choose file…	选择文件…
+	Choose floppy image…	选择软盘映像…
+	Choose for a machine	为虚拟机选择
+	Choose parent folder for guest folder	选择客户机文件夹的父文件夹
+	Choose the firmware the disk was installed with. The other will not find its boot loader.	选择安装磁盘时使用的固件。另一种固件无法找到其引导加载程序。
+	Choose the hardware and an installer yourself.	自行选择硬件和安装程序。
+	Choose this disc for a machine	为虚拟机选择此光盘
+	Choose what the guest joins. A Bridged guest without one does not start.	选择客户机要加入的网络。桥接客户机未选择网络时无法启动。
+	Choose where the new library file goes	选择新库文件的位置
+	Clear ISO	清除 ISO 选择
+	Click the guest display to send it input	单击客户机显示区域以发送输入
+	Clock	时钟
+	Clone…	克隆…
+	Close preview	关闭预览
+	Closing the window	正在关闭窗口
+	Components	组件
+	Configuration…	配置…
+	Configure SSH and verify the host key before connecting.	连接前请配置 SSH 并验证主机密钥。
+	Connecting to the display…	正在连接显示器…
+	Connecting to the serial port…	正在连接串行端口…
+	Console	控制台
+	Continue without it	不使用它继续
+	Contributor names	贡献者名称
+	Copy GPU driver to guest	将 GPU 驱动程序复制到客户机
+	Copy command	复制命令
+	Copy commands	复制命令
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.	复制 VirtualBox 或 VMware 虚拟机，或 VDI、VHD、VMDK 磁盘。原件保持不变。
+	Copy install command	复制安装命令
+	Copy log	复制日志
+	Copy the remaining commands	复制剩余命令
+	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	将虚拟磁盘和虚拟机设置复制到独立虚拟机。端口转发规则、共享文件夹和 TPM 状态留在原虚拟机。
+	Copying the virtual disk…	正在复制虚拟磁盘…
+	Could not open the guest app window.	无法打开客户机应用窗口。
+	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	创建虚拟机、下载操作系统，或导入 VirtualBox 或 VMware 虚拟机。
+	Create an empty disk now and attach an installer later. The machine will stay powered off.	现在创建空磁盘，稍后连接安装程序。虚拟机将保持关机。
+	Create an encrypted disk	创建加密磁盘
+	Create and Install…	创建并安装…
+	Create and Preview	创建并预览
+	Create encrypted disk	创建加密磁盘
+	Create full clone	创建完整克隆
+	Create pre-change checkpoint	更改前创建检查点
+	Current state	当前状态
+	Customize hardware	自定义硬件
+	DHCP start (optional)	DHCP 起始地址（可选）
+	DNS domain (optional)	DNS 域（可选）
+	Data disk	数据磁盘
+	Data disks	数据磁盘
+	Data disks and the floppy drive are offered once this machine has a disk.	虚拟机具有磁盘后即可使用数据磁盘和软盘驱动器。
+	Data disks are offered once this machine has a disk.	此虚拟机具有磁盘后即可添加数据磁盘。
+	Declared resources	声明的资源
+	Default keeps the menu available. This does not change the boot device order.	默认选项保留菜单。此操作不更改启动设备顺序。
+	Delete disk	删除磁盘
+	Delete for good	永久删除
+	Delete network	删除网络
+	Delete this disk and everything on it?	删除此磁盘及其所有内容？
+	Devices	设备
+	Discard JSON changes	丢弃 JSON 更改
+	Discard saved state	丢弃已保存状态
+	Discard saved state…	丢弃已保存状态…
+	Disconnect	断开连接
+	Disconnected	已断开
+	Disk activity	磁盘活动
+	Disk encryption	磁盘加密
+	Disk encryption…	磁盘加密…
+	Disk engine	磁盘引擎
+	Disk snapshots to preserve	要保留的磁盘快照
+	Disks and Media…	磁盘和介质…
+	Disks and media	磁盘和介质
+	Download ISO	下载 ISO
+	Download ISO…	下载 ISO…
+	Download an OS	下载操作系统
+	Download an operating system	下载操作系统
+	Downloaded only	仅已下载
+	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.	驱动器 A：用于软盘上的安装程序和启动盘。支持 160 KB 至 2.88 MB 的标准大小原始映像。除非允许写入，否则写保护。保存时生效并在本机记住。软盘优先于磁盘启动，安装完成后请移除。客户机运行时可从控制台 Devices 菜单更换或弹出软盘。
+	Driver and guest-tools rollback	回退驱动程序和客户机工具
+	Each protocol needs a unique host port. For example, forward TCP port 2222 to guest port 22 for SSH.	每种协议都需要唯一的主机端口。例如，将 TCP 端口 2222 转发到客户机端口 22 以使用 SSH。
+	Each snapshot sits below the one it was taken from, and “Current state” below the snapshot it is based on. Restoring a snapshot replaces the current state: the current state is discarded unless you snapshot it first.	每个快照位于其来源快照下方，“当前状态”位于其基于的快照下方。恢复快照会替换当前状态：除非先为当前状态创建快照，否则它会被丢弃。
+	Edit description	编辑描述
+	Eject installer ISO	弹出安装 ISO
+	Encrypt disk	加密磁盘
+	Encrypted disks are refused. Machines with attached data disks can be exported as a .boxcraft archive (OVA/OVF holds one disk only; bare disk files write the system disk only).	不接受加密磁盘。挂接数据磁盘的虚拟机可导出为 .boxcraft 归档（OVA/OVF 仅容纳一块磁盘；单独的磁盘文件仅写入系统磁盘）。
+	End or detach the running session before importing.	导入前请结束或分离正在运行的会话。
+	Enter a path	输入路径
+	Enter a port from 1 to 65535.	请输入 1 到 65535 之间的端口。
+	Enter the current passphrase above as well. The disk keeps its encryption key. Someone who copied the file earlier and knows the old passphrase can still read that copy.	请同时在上方输入当前口令。磁盘保留其加密密钥。先前复制过文件且知道旧口令的人仍可读取该副本。
+	Every computer that can reach this address can watch the unencrypted traffic and try passwords for as long as the guest runs. BoxCraft does not check or change your firewall. BoxCraft asks for this agreement again each time it opens the listener.	任何能访问此地址的计算机都可在客户机运行期间查看未加密流量并尝试密码。BoxCraft 不检查或更改防火墙。每次打开监听器时 BoxCraft 都会重新请求同意。
+	Everything BoxCraft has saved for this machine, in plain words. Each group has a button that opens the place to change it.	BoxCraft 为此虚拟机保存的全部内容，均以直白的语言说明。每组都有一个按钮，可打开相应设置位置。
+	Export without the TPM and its state	导出时不包含 TPM 及其状态
+	Favorite, listed first in its group	收藏，在其组中优先显示
+	Filters	筛选器
+	Find an installer for your virtual machine.	为虚拟机查找安装程序。
+	Firmware	固件
+	First boot	首次启动
+	Fit guest display to the window	使客户机显示适应窗口
+	Fit to window	适应窗口
+	Floppy drive	软盘驱动器
+	Floppy image	软盘映像
+	Folders are read-only unless you clear the box. A writable folder lets the guest create, change and delete files there as your host account.	除非取消勾选，否则文件夹为只读。可写文件夹允许客户机以您的主机账户身份创建、更改和删除其中的文件。
+	Follow the installer in the console. It can write to the virtual disk.	请在控制台中按照安装程序操作。它可以写入虚拟磁盘。
+	For every machine and library you use on this computer. A machine's own choices are in its Settings. A change is saved as you make it.	适用于本机使用的所有虚拟机和库。虚拟机自身的选项位于其设置中。更改会立即保存。
+	Formats	格式
+	Found	已找到
+	Full clone	完整克隆
+	GPU partition	GPU 分区
+	Get Started	入门
+	Get started with BoxCraft	开始使用 BoxCraft
+	Give the guest a partition of this computer's GPU	向客户机分配此计算机的 GPU 分区
+	Guest CPU activity	客户机 CPU 活动
+	Guest account	客户机账户
+	Guest agent	客户机代理
+	Guest app	客户机应用
+	Guest app windows	客户机应用窗口
+	Guest host or IPv4 address	客户机主机名或 IPv4 地址
+	Guest label	客户机标签
+	Guest label, such as Windows 11 or Debian	客户机标签，例如 Windows 11 或 Debian
+	Guest memory	客户机内存
+	Guest path	客户机路径
+	Guest tools	客户机工具
+	Guest tools commands	客户机工具命令
+	Guest user	客户机用户
+	Guest watchdog	客户机看门狗
+	Guests on this host run offline. The saved configuration is unchanged.	此主机上的客户机离线运行。已保存的配置保持不变。
+	Guests that can run without the window	可在窗口关闭后运行的客户机
+	Guided setup is available on Linux x86-64 hosts.	引导式设置可用于 Linux x86-64 主机。
+	Hard disk	硬盘
+	Hardware	硬件
+	Hardware for an installer BoxCraft does not recognise	BoxCraft 无法识别的安装程序的硬件
+	Hold these keys together to take the keyboard and pointer back from the guest, or to return from the serial terminal.	同时按住这些键可从客户机收回键盘和指针，或从串行终端返回。
+	Host folder and guest tag	主机文件夹和客户机标签
+	Host memory	主机内存
+	Host port to guest port	主机端口到客户机端口
+	I accept Apple's software licence agreement for macOS	我接受 Apple 的 macOS 软件许可协议
+	I accept the Microsoft Software License Terms	我接受 Microsoft 软件许可条款
+	I compared this SHA-256 with the value Microsoft publishes and I trust this file	我已将此 SHA-256 与 Microsoft 发布的值比较，并信任此文件
+	I trust this appliance’s source	我信任此虚拟设备的来源
+	ISO image	ISO 映像
+	Import a copy	导入副本
+	Import appliance	导入虚拟设备
+	Import copies the disk and creates a powered-off machine with the processor count, memory and guest label the appliance states. Network devices and other appliance settings are not applied.	导入会复制磁盘，按设备声明的处理器数量、内存和客户机标签创建关机虚拟机。网络设备和其他设备设置不会应用。
+	Import disk checkpoints with fresh firmware variables	使用新的固件变量导入磁盘检查点
+	Import requires one virtual machine and one disk.	导入需要一台虚拟机和一个磁盘。
+	In use: no QEMU was found.	使用中：未找到 QEMU。
+	Include UEFI variables (boot entries and keys)	包含 UEFI 变量（启动项和密钥）
+	Include offline snapshot history	包含离线快照历史
+	Include whole library	包含整个库
+	Inspect Appliance…	检查虚拟设备…
+	Inspect a virtual appliance	检查虚拟设备
+	Inspect appliance	检查虚拟设备
+	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	请在两台计算机上安装 Xpra。先验证 SSH 主机密钥并配置密钥登录。将应用留空可连接到单个现有会话。
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	在客户机中安装 boxcraft-window 并验证 SSH 密钥登录。请使用此控制台对应的客户机。视图显示主显示器上的前台窗口，包括遮挡它的内容。
+	Install command	安装命令
+	Installation	安装
+	Installer file	安装文件
+	Installer filters	安装程序筛选器
+	Intel e1000 by default. AMD PCnet is for DOS and other systems from before about 2001, which have no e1000 driver. It applies at the next start from disk. Guided Ubuntu setup prepares the network for the e1000 only.	默认为 Intel e1000。AMD PCnet 适用于 DOS 和约 2001 年以前没有 e1000 驱动的系统。下次从磁盘启动时生效。Ubuntu 引导安装仅为 e1000 准备网络。
+	It had no disk folder. External ISOs were kept.	它没有磁盘文件夹。外部 ISO 已保留。
+	It has no disk. External ISOs are kept.	它没有磁盘。外部 ISO 将保留。
+	Keep	保留
+	Keep running	保持运行
+	Keep running by default. Pause pauses this running guest when boxcraft-cli host-sleep prepare runs and resumes it on host-sleep resume without touching manually paused guests. Never forces power off.	默认继续运行。Pause 会在运行 boxcraft-cli host-sleep prepare 时暂停此客户机，并在 host-sleep resume 时恢复，不影响手动暂停的客户机。Never 强制断电。
+	Keep running when the BoxCraft window closes	关闭 BoxCraft 窗口时继续运行
+	Keep the clipboards in step automatically	自动同步剪贴板
+	Keyboard shortcuts	键盘快捷键
+	Keys	按键
+	Kind of storage	存储类型
+	Large disks can take a few minutes. The source files will not be changed.	大型磁盘可能需要几分钟。源文件不会更改。
+	Large disks take a few minutes. The disk is replaced only after the encrypted copy is verified.	大型磁盘需要几分钟。仅在加密副本验证完成后才替换磁盘。
+	Left unticked, Setup shows the terms in the console and waits for you.	不勾选时，安装程序会在控制台显示条款并等待您操作。
+	Let other computers reach this guest's screen and keyboard at this address	允许其他计算机通过此地址访问客户机屏幕和键盘
+	Let the guest write to this image	允许客户机写入此映像
+	Lets another VNC client see this guest's screen and use its keyboard and mouse while it runs from disk. Off unless you turn it on here. Guided setup and live ISO sessions never listen.	允许其他 VNC 客户端查看从磁盘运行的客户机屏幕并使用其键盘和鼠标。除非在此启用，否则关闭。引导设置和实时 ISO 会话从不监听。
+	Libvirt / QEMU domain (.xml)	Libvirt / QEMU 域 (.xml)
+	Licence texts	许可文本
+	Linux guest	Linux 客户机
+	Listener	监听器
+	Live boot has no writable disk or network. Changes are discarded.	实时启动没有可写磁盘或网络。更改将被丢弃。
+	Live session	实时会话
+	Local client running	本地客户端正在运行
+	Log in automatically	自动登录
+	Machine	虚拟机
+	Machine definition (JSON)	虚拟机定义 (JSON)
+	Machine name	虚拟机名称
+	Machine removed. It had no files to delete.	虚拟机已移除。没有需要删除的文件。
+	Machine settings	虚拟机设置
+	Machines	虚拟机
+	Machines and disks	虚拟机和磁盘
+	Machines with the same group name are listed under one heading. Type a new name to start a group. Group, notes and favorite only organize the list and never touch the disk.	同组名的虚拟机列在一个标题下。输入新名称即可创建组。组、备注和收藏仅整理列表，绝不更改磁盘。
+	Make this disk a machine again?	将此磁盘重新变为虚拟机？
+	Memory management	内存管理
+	Microphone shared	麦克风已共享
+	Minimize BoxCraft	最小化 BoxCraft
+	More downloads	更多下载
+	NAT	NAT
+	NAT attaches the guest to the Hyper-V Default Switch. Port forwarding is not available on Windows: this computer reaches the guest at the guest's own address.	NAT 将客户机连接到 Hyper-V Default Switch。Windows 不支持端口转发，本机通过客户机自身地址访问它。
+	NAT by default: the guest is online through this computer without any setup. Disconnected gives a new machine no network until you choose one in its Settings.	默认 NAT 让客户机无需设置即可通过此计算机联网。选择断开连接后，新虚拟机在设置中选择网络前将无法联网。
+	Name of copy	副本名称
+	Named in the Co-Authored-By lines of commits.	列于提交的 Co-Authored-By 行中。
+	Network	网络
+	Network install	网络安装
+	Network is disconnected. For a network installer, select NAT in machine settings.	网络已断开。使用网络安装程序时，请在虚拟机设置中选择 NAT。
+	Network mode	网络模式
+	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.	不会保存。BoxCraft 每次启动后都会重新询问。请使用未在其他地方使用的口令。
+	New Machine…	新建虚拟机…
+	New library…	新建库…
+	New machine	新建虚拟机
+	New machine name	新虚拟机名称
+	New machines	新虚拟机
+	New snapshot	新建快照
+	New snapshot name	新快照名称
+	New virtual disk	新建虚拟磁盘
+	New virtual machine	新建虚拟机
+	No BoxCraft provider answered on this host. It answered pvesh, the command line of Proxmox VE, so BoxCraft reads its virtual machines through that command.	本主机上没有 BoxCraft 提供程序响应。Proxmox VE 的命令行工具 pvesh 已响应，因此 BoxCraft 通过该命令读取其虚拟机。
+	No ISO is chosen.	尚未选择 ISO。
+	No captures yet.	暂无捕获。
+	No contributor data was built into this copy.	此副本未内置贡献者数据。
+	No devices found.	未找到设备。
+	No engine on this computer can run this machine from a disk.	此计算机上没有能从磁盘运行此虚拟机的引擎。
+	No file chosen yet. The file name's ending chooses the format.	尚未选择文件。文件扩展名决定格式。
+	No folders shared.	未共享文件夹。
+	No guest display preview for this snapshot.	此快照没有客户机显示预览。
+	No guest runs in this window.	此窗口中没有运行客户机。
+	No machines attached.	没有关联的虚拟机。
+	No matching installers. Change the search or the filters.	没有匹配的安装程序。请更改搜索或筛选条件。
+	No matching machines	没有匹配的虚拟机
+	No model credits were built into this copy.	此副本未内置模型致谢。
+	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.	此库中尚无命名虚拟网络。打开 File → Virtual networks… 创建一个。
+	No ports forwarded.	没有转发端口。
+	No remote machines.	没有远程虚拟机。
+	No screenshot was saved with this snapshot.	此快照未保存屏幕截图。
+	No snapshots yet.	暂无快照。
+	Not carried over	未转移
+	Not exported	未导出
+	Not listening.	未在监听。
+	Not this computer only	不限于此计算机
+	Notes	备注
+	Nothing recorded yet. Entries appear after the next start.	尚未记录任何内容。下次启动后将显示条目。
+	Off by default. A start is refused when the memory above exceeds what this computer has available, because the computer would swap or the kernel would stop programs.	默认关闭。若上方设置的内存超过本机可用量，则拒绝启动，因为本机会使用交换空间或内核会终止程序。
+	Off by default. Applies at the next start from disk. Its keys stay unencrypted in the machine folder. Removing the machine and choosing to delete its files deletes the keys for good. While it is on, snapshots and exports are refused, and a clone starts with a new, empty TPM.	默认关闭。下次从磁盘启动时生效。密钥以未加密形式保存在虚拟机文件夹中。移除虚拟机并选择删除文件会永久删除密钥。启用时不允许快照和导出，克隆会使用全新空白 TPM 启动。
+	Off by default. At the next disk boot the console's Devices menu can lower the running guest's memory to as little as a quarter, 256 MiB at least, and give it back. The guest needs the virtio balloon driver, which Linux includes; a guest without it keeps all its memory.	默认关闭。下次从磁盘启动后，控制台 Devices 菜单可将运行中的客户机内存降至四分之一，最低 256 MiB，也可归还内存。客户机需要 virtio balloon 驱动，Linux 已包含；没有驱动时保留全部内存。
+	Off by default. Includes vars.fd and per-snapshot firmware variables so custom boot entries travel with the archive.	默认关闭。包含 vars.fd 和每个快照的固件变量，使自定义启动项随归档一起迁移。
+	Off by default. Log file keeps what the guest writes to its first serial port in the VM's folder, up to 2 MiB, shown from the troubleshooting log page. Socket gives one program at a time a private Unix socket in the VM's folder, such as the console's serial terminal or boxcraft-cli serial-send; boxcraft-cli serial-socket prints its path for others. It keeps the same log of what the guest writes. Nothing listens on the network. Serial output can contain anything the guest prints, including passwords. Applies at the next start from disk, never during guided setup.	默认关闭。Log file 将客户机写入第一个串口的内容保存在 VM 文件夹中，最多 2 MiB，可在故障排除日志页查看。Socket 在 VM 文件夹中提供私有 Unix 套接字，一次供一个程序使用，例如控制台串口终端或 boxcraft-cli serial-send；boxcraft-cli serial-socket 会输出其路径供其他程序使用。它保留相同日志。网络上没有监听服务。串口输出可能包含客户机打印的任何内容，包括密码。下次从磁盘启动时生效，引导设置期间不生效。
+	Off by default. Pauses this running persistent guest after the chosen console inactivity and resumes it automatically when you interact with or reopen its console. Manually paused guests stay paused. Never forces power off.	默认关闭。在所选控制台空闲时间后暂停此运行中的持久客户机，与控制台交互或重新打开时自动恢复。手动暂停的客户机保持暂停。Never 不会强制断电。
+	Off by default. Requires Sound above. Exposes a virtual microphone to the guest at the next disk boot and opens one host capture stream. Turn off and restart the guest to revoke access. Guided installs and live ISO sessions never receive microphone input.	默认关闭。需要启用上方 Sound。下次从磁盘启动时向客户机提供虚拟麦克风，并打开一条主机采集流。关闭并重启客户机可撤销访问。引导安装和实时 ISO 会话从不接收麦克风输入。
+	Off by default. When the BoxCraft desktop opens, powered-off machines with this setting start from disk in the background, one after another, and the status line names them. Nothing starts before you log in or while BoxCraft is closed: there is no system service. To start them without the desktop, run boxcraft-cli autostart from your own login script.	默认关闭。打开 BoxCraft 桌面时，启用此设置的关机虚拟机会从磁盘依次在后台启动，状态栏会显示名称。登录前或 BoxCraft 关闭时不会启动任何内容，因为没有系统服务。若要不打开桌面启动，请在自己的登录脚本中运行 boxcraft-cli autostart。
+	Off by default. While the guest runs in BoxCraft's console after the next disk boot, macOS keeps this Mac's clipboard and the guest's in step by itself, in both directions. Everything you copy on this Mac is offered to the guest, and what the guest copies replaces your clipboard. macOS cannot limit this to one direction or to a size. The guest must run spice-vdagent, otherwise nothing is shared.	默认关闭。下次从磁盘启动后，客户机在 BoxCraft 控制台运行期间，macOS 会自动双向同步本 Mac 和客户机的剪贴板。本 Mac 复制的所有内容都会提供给客户机，客户机复制的内容会替换本机剪贴板。macOS 无法将其限制为单向或特定大小。客户机必须运行 spice-vdagent，否则不会共享。
+	Off by default: BoxCraft contacts no service unless you ask. With this on, every start asks GitHub for the newest release and says nothing unless there is one. Help → Check for Updates… works either way.	默认关闭：除非您主动要求，BoxCraft 不会联系任何服务。启用后，每次启动都会向 GitHub 查询最新版本，仅在有新版本时提示。Help → Check for Updates… 在两种情况下都可用。
+	Off by default: closing the window while this machine's console is open asks whether to keep it running or cut power. With this on, the guest keeps running in the background without the question.	默认关闭：此虚拟机控制台打开时关闭窗口会询问继续运行还是断电。启用后，客户机将在后台继续运行，不再询问。
+	Off until you turn it on, and off again after Refresh or leaving this page. The node’s own permissions for the SSH account still apply.	启用前关闭，刷新或离开此页后再次关闭。节点对 SSH 账户的权限仍然适用。
+	On a Mac, guided setup installs Windows 11 on Arm from Microsoft's English (United States) Arm64 image and the Arm64 images of Debian, Ubuntu Server and Fedora Server from Download ISO.	在 Mac 上，引导设置使用 Microsoft 的英语（美国）Arm64 映像安装 Windows 11 on Arm，并从 Download ISO 安装 Debian、Ubuntu Server 和 Fedora Server 的 Arm64 映像。
+	On by default, except for guests labelled DOS, OS/2, ReactOS or a Windows before 10: they have no agent and ask for a driver for the channel's device. Guest details, sending and fetching files, time sync and guest commands need the channel and qemu-guest-agent running in the guest. It applies at the next start from disk and moves the machine's other devices by one slot, which an installed system notices. A machine that shares its clipboard keeps the channel's controller.	默认开启，标记为 DOS、OS/2、ReactOS 或 Windows 10 之前版本的客户机除外，它们没有代理且会要求安装通道设备驱动。客户机详情、收发文件、时间同步和客户机命令需要该通道及客户机中运行的 qemu-guest-agent。下次从磁盘启动时生效，并将其他设备移动一个插槽，已安装的系统会察觉。共享剪贴板的虚拟机会保留通道控制器。
+	On by default. Both lose the guest's unsaved work, and a power cut can damage its disk. Removing a machine, discarding a saved state and closing the window always ask.	默认开启。两者都会丢失客户机未保存的工作，断电还可能损坏磁盘。移除虚拟机、丢弃保存的状态和关闭窗口时始终会询问。
+	On for new machines. A VirtIO device on PCI slot 4 gives the guest random numbers from this computer, so it need not wait for its own when it starts. A guest without its driver ignores it. It applies at the next start from disk, and turning it on in a machine saved without it can move devices that have no fixed slot by one, which an installed system notices.	新虚拟机默认开启。PCI 插槽 4 上的 VirtIO 设备为客户机提供本机随机数，使其启动时无需等待自身生成。没有驱动的客户机会忽略它。下次从磁盘启动时生效，在原先未启用的虚拟机上开启可能使没有固定插槽的设备移动一位，已安装的系统会察觉。
+	On the first boot you answer Setup Assistant in BoxCraft's console: language, Apple's licence and your account.	首次启动时，在 BoxCraft 控制台的设置助理中选择语言、确认 Apple 许可并设置账户。
+	On this computer every guest runs inside the window, so closing it always asks before a guest loses power.	本机上的每个客户机都在窗口内运行，因此关闭窗口导致客户机断电前总会询问。
+	Only QEMU disks keep a troubleshooting log.	只有 QEMU 磁盘会保留故障排查日志。
+	Only a guest that runs from a disk can be suspended.	只有从磁盘运行的客户机才能挂起。
+	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.	只有本机可通过这些端口访问客户机。实时 ISO 和引导设置从不使用这些端口。
+	Open Microsoft's download page	打开 Microsoft 下载页面
+	Open another library…	打开其他库…
+	Open appliance	打开虚拟设备
+	Open application	打开应用
+	Open the setup guide	打开设置指南
+	Optical drive	光驱
+	Optical first tries the attached ISO before the system disk. With no ISO, the disk starts as usual. Floppy and installer starts are unchanged.	Optical first 会先尝试挂接的 ISO，再尝试系统磁盘。没有 ISO 时磁盘正常启动。软盘和安装程序启动方式不变。
+	Optional for this boot only. Selected devices leave the host and become accessible to the guest.	仅对本次启动可选。选中的设备会脱离主机并供客户机访问。
+	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.	可选。在 Arm64 上，标签决定磁盘设备：以 Windows 开头的标签会使用 NVMe 磁盘和 USB 光盘驱动器，Windows 有相应驱动；其他标签使用 VirtIO。
+	Persistent storage	持久存储
+	Pick an installer from the catalog. Pinned images are verified.	从目录中选择安装程序。预先指定的映像会经过验证。
+	Play guest sound on this computer	在此计算机上播放客户机声音
+	Popular only	仅热门
+	Port	端口
+	Port forwarding	端口转发
+	Port forwarding…	端口转发…
+	Power is cut first: unsaved work is lost. The files are deleted once the guest has stopped and released its disk. If it still holds the disk after 30 seconds, nothing is removed and the status line says why.	先断电，未保存的工作会丢失。客户机停止并释放磁盘后才删除文件。若 30 秒后仍占用磁盘，则不会移除任何内容，状态栏会说明原因。
+	Power off ends a QEMU disk session when the guest resets. Installer restarts are unchanged.	客户机重置时，Power off 会结束 QEMU 磁盘会话。安装程序重启不受影响。
+	Power off now	立即关机
+	Power off the guest to change a snapshot description.	请关闭客户机以更改快照描述。
+	Power off…	关机…
+	Preferences category	偏好设置类别
+	Preferences file	偏好设置文件
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.	导入前预览从 VirtualBox 或 VMware 导出的 OVF 或 OVA。
+	Preview only. Files and signatures have not been verified.	仅供预览。文件和签名尚未验证。
+	Published application alias	已发布应用的别名
+	Put every preference back to its default?	将所有偏好设置恢复为默认值？
+	QEMU command (preview, read-only)	QEMU 命令（预览，只读）
+	QEMU command preview	QEMU 命令预览
+	QEMU path	QEMU 路径
+	Questions	问题
+	Random number generator	随机数生成器
+	Raw disk (.img, .raw)	原始磁盘 (.img, .raw)
+	Read from the file only: nothing was started, mounted, copied or changed. An import copies the disk into a new QEMU disk in your library and leaves the source as it is.	仅从文件读取：没有启动、挂载、复制或更改任何内容。导入会将磁盘复制为库中的新 QEMU 磁盘，保留原始文件不变。
+	Read-only	只读
+	Read-only ISO. No writable guest disk or network. Changes are lost at power off.	只读 ISO。没有可写客户机磁盘或网络。关机时更改将丢弃。
+	Reading the capture…	正在读取捕获…
+	Reconnect	重新连接
+	Release input shortcut	释放输入快捷键
+	Reload Library	重新加载库
+	Remote display	远程显示
+	Remote display…	远程显示…
+	Remote host	远程主机
+	Remote host…	远程主机…
+	Remote machines	远程虚拟机
+	Remote node	远程节点
+	Remote provider	远程提供程序
+	Remove disc	移除光盘
+	Remove encryption	移除加密
+	Remove floppy	移除软盘
+	Remove…	移除…
+	Removing encryption writes the disk contents to this computer unencrypted.	移除加密会将磁盘内容以未加密形式写入此计算机。
+	Rename snapshot	重命名快照
+	Replace this machine's UEFI variables file	替换此虚拟机的 UEFI 变量文件
+	Requires xfreerdp3 and an app published by the guest. Use its alias without the leading bars.	需要 xfreerdp3 和客户机发布的应用。使用其别名并去掉前面的斜杠。
+	Reset filters	重置筛选器
+	Reset now	立即重置
+	Resize guest to window	调整客户机大小以适应窗口
+	Restarts a guest if its watchdog service stops responding. The guest needs a watchdog driver and service. Set On guest reset to Restart. This applies at the next start from disk, not during installation or a live ISO session.	看门狗服务停止响应时重启客户机。客户机需要看门狗驱动和服务。将 On guest reset 设为 Restart。下次从磁盘启动时生效，安装或实时 ISO 会话期间不生效。
+	Restore as a machine…	还原为虚拟机…
+	Restore defaults	恢复默认值
+	Restore defaults…	恢复默认值…
+	Restore image	还原映像
+	Restore machine	还原虚拟机
+	Resume guest	恢复客户机
+	Resume in background	在后台恢复
+	Resume the guest first.	请先恢复客户机。
+	Reveal	显示
+	Rules are inactive. Choose NAT, Host-only or a Named NAT/Isolated network in Settings to enable them on the next disk boot.	规则未启用。在设置中选择 NAT、Host-only 或命名的 NAT/Isolated 网络，可在下次从磁盘启动时启用。
+	Run these yourself, then choose USB & GPU again. BoxCraft does not change host drivers.	请自行运行这些操作，然后再次选择 USB 和 GPU。BoxCraft 不会更改主机驱动程序。
+	Running from this disk. Changes are kept.	从此磁盘运行。更改将保留。
+	Running guests	运行中的客户机
+	SATA by default. IDE gives a 64-bit guest the legacy PC that 32-bit guests always have, for systems that look for their disk and CD on IDE ports only, such as TempleOS. It leaves room for 1 data disk. VirtIO block and NVMe put the disk and data disks on PCI slots 5 to 8 of an x86-64 guest, which then needs a driver for them, and leave the CD on SATA. A choice applies at the next start. A system installed on one controller may not start on another.	默认为 SATA。IDE 为 64 位客户机提供 32 位客户机始终使用的传统 PC，适用于仅在 IDE 端口查找磁盘和 CD 的系统，例如 TempleOS。它可容纳 1 块数据磁盘。VirtIO block 和 NVMe 将系统磁盘及数据磁盘放在 x86-64 客户机的 PCI 插槽 5 至 8，需要相应驱动，CD 仍使用 SATA。选择在下次启动时生效。在一个控制器上安装的系统可能无法在另一个上启动。
+	SHA-256   ·   Reading the file…	SHA-256   ·   正在读取文件…
+	SSH host or alias	SSH 主机或别名
+	Sample activity every	活动采样间隔
+	Save JSON	保存 JSON
+	Save bundle…	保存包…
+	Save description	保存描述
+	Save file from guest	保存客户机文件
+	Save folders	保存文件夹
+	Save log…	保存日志…
+	Save rules	保存规则
+	Save support bundle	保存支持包
+	Save your work before disconnecting. Guest applications may keep running.	断开连接前请保存工作。客户机应用可能继续运行。
+	Saving will change:	保存将更改：
+	Search machines	搜索虚拟机
+	Secure Boot	安全启动
+	Select a machine first.	请先选择虚拟机。
+	Select a machine in the list to see its details and start it.	在列表中选择虚拟机以查看详情并启动。
+	Select a machine that has a disk.	请选择有磁盘的虚拟机。
+	Select a machine that is running.	请选择正在运行的虚拟机。
+	Select a machine that runs in the background.	请选择在后台运行的虚拟机。
+	Select a powered-off machine first.	请先选择已关机的虚拟机。
+	Select a row to see where it is and what can be done with it.	选择一行以查看其位置和可执行的操作。
+	Send input to guest	向客户机发送输入
+	Serial log	串行日志
+	Serial terminal	串行终端
+	Sets per-VM display memory (`vgamem_mb` on Standard VGA; `max_hostmem` on VirtIO 2D; `max_hostmem` and blob `hostmem` on VirtIO 3D with blob support). Automatic keeps QEMU's adapter default.	设置每个 VM 的显示内存（Standard VGA 使用 `vgamem_mb`，VirtIO 2D 使用 `max_hostmem`，支持 blob 的 VirtIO 3D 使用 `max_hostmem` 和 blob `hostmem`）。Automatic 保留 QEMU 适配器默认值。
+	Setup Assistant	设置助手
+	Share host microphone with guest	与客户机共享主机麦克风
+	Share the clipboard with the guest	与客户机共享剪贴板
+	Shared folders…	共享文件夹…
+	Show console	显示控制台
+	Show disk folder	显示磁盘文件夹
+	Show display	显示屏幕
+	Show folder	显示文件夹
+	Show in file manager	在文件管理器中显示
+	Show monitor 1	显示显示器 1
+	Show monitor 2	显示显示器 2
+	Showing the first 128 systems. Use the CLI to list all systems.	显示前 128 个系统。使用 CLI 列出全部系统。
+	Snapshot description	快照描述
+	Snapshot name	快照名称
+	Snapshot tree	快照树
+	Snapshots	快照
+	Snapshots…	快照…
+	Sort machines	排序虚拟机
+	Source code	源代码
+	Source code offer	源代码提供
+	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	Standard VGA 适用于没有 VirtIO 显示驱动的客户机。让客户机适应窗口需要 VirtIO。Automatic 为 64 位客户机选择 VirtIO，为 32 位选择 Standard VGA。VirtIO 3D 在本机 GPU 上绘制客户机的 OpenGL，第二个 3D 选项还支持 Vulkan。设置在下次启动时生效。
+	Start VM boots from this disk and keeps changes.	启动虚拟机将从此磁盘启动并保留更改。
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	启动 XQuartz 并安装 Homebrew FreeRDP 3。输入已发布应用的别名，去掉前面的斜杠。
+	Start from ISO	从 ISO 启动
+	Start in background	在后台启动
+	Start in background (no console)	在后台启动（无控制台）
+	Start when BoxCraft opens	打开 BoxCraft 时启动
+	Start with a letter. Use up to 64 letters, numbers, spaces, dots, dashes or underscores.	以字母开头。最多使用 64 个字母、数字、空格、点、短横线或下划线。
+	Starting and closing	启动和关闭
+	Stop typing	停止输入
+	Support Bundle…	支持包…
+	Support bundle contents	支持包内容
+	Support for this platform is planned.	计划支持此平台。
+	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.	支持的磁盘：未压缩 raw 或单个独立的流优化 VMDK。
+	Suspend	挂起
+	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.	已挂起：客户机内存保存在其文件夹中。恢复会从停止处继续。需恢复并关机或丢弃保存的状态后，才能更改设置和磁盘。
+	System follows the computer's preferred language. Text without a translation is shown in English.	系统使用计算机的首选语言。没有翻译的文本将以英语显示。
+	TPM state is never exported, so this machine is exported only with this ticked. The copy arrives with the TPM off and its guest loses what is listed above. This machine keeps its TPM.	TPM 状态从不导出，因此仅勾选此项才导出虚拟机。副本的 TPM 关闭，其客户机会丢失上面列出的内容。此虚拟机保留自己的 TPM。
+	That page saves on its own. Changes made here are kept, unsaved, until you come back.	该页面会自动保存。此处的更改将保留但不保存，直到您返回。
+	The adapter and the monitors are offered here for QEMU guests on Linux x86-64. Hyper-V and Virtualization.framework guests get their own display and ignore both. For a QEMU guest on this computer, set the adapter with boxcraft-cli edit --display.	此处的适配器和显示器供 Linux x86-64 上的 QEMU 客户机使用。Hyper-V 和 Virtualization.framework 客户机有自己的显示方式，会忽略两者。本机 QEMU 客户机可用 boxcraft-cli edit --display 设置适配器。
+	The copy receives a new machine ID and fresh disk IDs. Guest accounts, passwords and hostnames are copied with the disk.	副本获得新的虚拟机 ID 和磁盘 ID。客户机账户、密码和主机名随磁盘复制。
+	The disk controller choice is offered for QEMU disk guests.	磁盘控制器选项仅适用于 QEMU 磁盘客户机。
+	The edited JSON means the same as the saved settings.	编辑后的 JSON 与已保存设置含义相同。
+	The engine is fixed once the disk exists. BoxCraft never converts a disk to the other engine.	磁盘一旦存在，引擎即固定。BoxCraft 不会将磁盘转换到另一引擎。
+	The guest has not drawn anything yet.	客户机尚未绘制任何内容。
+	The guest has written nothing to its serial port yet.	客户机尚未向串行端口写入内容。
+	The guest is still starting.	客户机仍在启动。
+	The installer can overwrite this machine’s existing disk. Back up important files first.	安装程序可能覆盖此虚拟机现有的磁盘。请先备份重要文件。
+	The library is the file that lists your machines. Their disks are kept in the folder beside it. Another library opens the next time BoxCraft starts, and boxcraft-cli uses it too unless --library names one. Nothing is moved or copied.	库是列出虚拟机的文件，其磁盘保存在旁边的文件夹中。另一库会在下次启动 BoxCraft 时打开，boxcraft-cli 也会使用它，除非 --library 指定其他库。不会移动或复制任何内容。
+	The machine is off. After the next start from disk BoxCraft asks for the password, and nothing listens before you give it.	虚拟机已关闭。下次从磁盘启动后 BoxCraft 会询问密码，在您提供密码前不会监听。
+	The managed disk capacity rounds up to a whole GiB.	托管磁盘容量向上取整至整数 GiB。
+	The native console opens separately. Close it to end the session.	原生控制台单独打开。关闭它以结束会话。
+	The native console opens separately. Shut down the guest from its window.	原生控制台单独打开。请在其窗口中关闭客户机。
+	The previous connection is closing. You can enter a different host now.	上一个连接正在关闭。现在可以输入其他主机。
+	The same settings as this machine's entry in the BoxCraft library. Saving applies the same checks as Settings. The ID, the disk entry, data disks, the creation time and shared folders cannot be changed here, and an attached disk fixes capacity, architecture and firmware.	与 BoxCraft 库中此虚拟机条目的设置相同。保存时执行与设置相同的检查。此处无法更改 ID、磁盘条目、数据磁盘、创建时间和共享文件夹，挂接的磁盘会固定容量、架构和固件。
+	The snapshot records the current state and becomes its parent. Start with a letter. Use up to 64 letters, numbers, spaces, dots, dashes or underscores.	快照记录当前状态并成为其父项。请以字母开头。最多使用 64 个字母、数字、空格、点、短横线或下划线。
+	These preferences are not saved: this window keeps them only while it is open.	这些偏好设置不会保存，仅在此窗口打开期间保留。
+	Third-party software	第三方软件
+	This computer	此计算机
+	This disk is encrypted	此磁盘已加密
+	This disk is not encrypted	此磁盘未加密
+	This guest has one monitor.	此客户机只有一个显示器。
+	This guest runs in this window. Use its console.	此客户机在此窗口中运行。请使用其控制台。
+	This host cannot boot a VM with a writable disk yet.	此主机尚无法启动带可写磁盘的虚拟机。
+	This is weakly protected	此项保护较弱
+	This machine already runs in the background.	此虚拟机已在后台运行。
+	This machine has a TPM, which Apple Virtualization does not provide. With this disk it will not start until the TPM is turned off (boxcraft-cli edit --tpm false).	此虚拟机具有 TPM，而 Apple Virtualization 不提供 TPM。使用此磁盘时必须关闭 TPM 才能启动（boxcraft-cli edit --tpm false）。
+	This machine has no saved state.	此虚拟机没有已保存状态。
+	This machine is running in a separate native console.	此虚拟机正在单独的原生控制台中运行。
+	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.	此虚拟机正在运行。移除会先断电，未保存的工作将丢失，客户机磁盘可能损坏。
+	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.	此虚拟机的远程显示已保存。输入密码以在本次会话中打开，或不使用它继续，此时不会监听。
+	This platform is not supported.	不支持此平台。
+	This provider reports definitions but not live VM state.	此提供程序会报告定义，但不报告虚拟机实时状态。
+	This removes the network definition from this library and cannot be undone.	这会从此库中移除网络定义，且无法撤销。
+	This setting takes effect on the next disk boot. Live ISO sessions are offline.	此设置在下次从磁盘启动时生效。实时 ISO 会话离线运行。
+	This was written from the published documentation and has not been run against a real node yet.	此内容根据已发布文档编写，尚未在真实节点上运行。
+	Traffic captures…	流量捕获…
+	Troubleshooting log…	故障排查日志…
+	Trusted Platform Module	可信平台模块
+	Try again	重试
+	Turn off	关机
+	Turn off Hold pointer in guest to use a Mac app window.	请关闭“将指针保持在客户机中”以使用 Mac 应用窗口。
+	Turn on Remote Login (SSH) in the guest	在客户机中启用远程登录 (SSH)
+	Type clipboard text	输入剪贴板文本
+	Type text	输入文本
+	UEFI boot entries, enrolled firmware keys and TPM state are not imported. Every imported snapshot will start with fresh QEMU firmware variables. You may need to repair the boot loader or provide a recovery key.	不导入 UEFI 启动项、已登记的固件密钥和 TPM 状态。每个导入的快照都将使用新的 QEMU 固件变量启动。您可能需要修复引导加载程序或提供恢复密钥。
+	UEFI variables	UEFI 变量
+	USB and GPU devices of this computer	此计算机的 USB 和 GPU 设备
+	Unattended setup	无人值守设置
+	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.	BoxCraft Nightly 禁用更新检查和自更新，因此不会读取或更改稳定版更新锁定项。
+	Use BoxCraft on another computer over SSH.	通过 SSH 在另一台计算机上使用 BoxCraft。
+	Use Linux guest	使用 Linux 客户机
+	Use Windows guest	使用 Windows 客户机
+	Use macOS guest	使用 macOS 客户机
+	Use the default library	使用默认库
+	Use up to 256 characters on one line. Leave it empty to clear the description.	在一行中最多使用 256 个字符。留空可清除描述。
+	VDI disk (.vdi)	VDI 磁盘 (.vdi)
+	VHD disk (.vhd)	VHD 磁盘 (.vhd)
+	VMDK disk (.vmdk)	VMDK 磁盘 (.vmdk)
+	VMware machine (.vmx)	VMware 虚拟机 (.vmx)
+	VNC's password check is old and weak: only 8 characters count, a recorded sign-in can be cracked offline and nothing slows down guessing. The screen, keystrokes and pointer travel unencrypted. Keep the address 127.0.0.1, which only programs on this computer can reach, and connect from another computer through an SSH tunnel, for example ssh -L 5901:127.0.0.1:5901 you@this-computer.	VNC 的密码检查过时且薄弱：仅前 8 个字符有效，录制的登录可离线破解，猜测也没有限速。屏幕、按键和指针均未加密传输。请保留地址 127.0.0.1，只有本机程序可访问，并通过 SSH 隧道从另一台计算机连接，例如 ssh -L 5901:127.0.0.1:5901 you@this-computer。
+	View another computer’s machines over SSH: a BoxCraft library, or a node that answers pvesh. Local machines are unchanged.	通过 SSH 查看另一台计算机的虚拟机，可以是 BoxCraft 库或响应 pvesh 的节点。本地虚拟机保持不变。
+	Virtual Networks…	虚拟网络…
+	Virtual appliance	虚拟设备
+	Virtual disk (.qcow2, .vdi, .vhd, .vmdk)	虚拟磁盘 (.qcow2, .vdi, .vhd, .vmdk)
+	Virtual network fields	虚拟网络字段
+	Virtual networks	虚拟网络
+	Virtual networks…	虚拟网络…
+	Virtual systems	虚拟系统
+	VirtualBox machine (.vbox)	VirtualBox 虚拟机 (.vbox)
+	Virtualization available	虚拟化可用
+	Virtualization unavailable	虚拟化不可用
+	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	请等待客户机窗口出现。您可以最小化 BoxCraft 或返回控制台继续工作。
+	Waiting for a matching guest display size.	正在等待匹配的客户机显示尺寸。
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	正在等待 Mac 应用。请检查客户机辅助程序，并在控制台中将应用置于前台。
+	Waiting for the SSH host… Returning to this computer does not cancel a request.	正在等待 SSH 主机… 返回此计算机不会取消请求。
+	What an import does	导入的作用
+	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	下次从磁盘启动时客户机硬件时钟的读数。UTC 适合 Linux 客户机，Windows 客户机期望主机本地时间。恢复暂停的客户机时，若其运行 qemu-guest-agent，BoxCraft 会用本机时间设置其时钟，否则会提示。无法检测主机睡眠，请在睡眠后运行 boxcraft-cli sync-time。
+	What this machine is for	此虚拟机的用途
+	When on, BoxCraft saves the powered-off disk before each start from disk, named “Auto” with the date and time in UTC, and deletes the oldest automatic snapshots beyond the number kept. Snapshots you create or rename are never deleted. If space is low or the snapshot fails, the guest still starts and the troubleshooting log says why. Nothing is saved while the guest runs. Change this while the guest is powered off.	启用后，BoxCraft 在每次从磁盘启动前保存关机状态的磁盘，命名为“Auto”并附 UTC 日期时间，删除超出保留数量的最旧自动快照。您创建或重命名的快照永不删除。若空间不足或快照失败，客户机仍会启动，故障排除日志会说明原因。客户机运行时不会保存。请在客户机关机时更改此项。
+	Windows from a file BoxCraft cannot verify. English (United States), one local administrator, the whole new disk.	从 BoxCraft 无法验证的文件安装 Windows。英语（美国），一个本地管理员，使用整个新磁盘。
+	Windows guest	Windows 客户机
+	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.	为其他程序或计算机写出此关机虚拟机的副本。虚拟机及其磁盘保持原样。
+	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.	您可以在此检查此设备。桌面版可在 Linux x86-64 和 Apple 芯片 Mac 上导入设备。在 QEMU 运行磁盘的平台上，boxcraft-cli import-appliance 可在本机导入它。
+	Your machines will appear here.	您的虚拟机将显示在这里。
+	ZIP archive	ZIP 归档
+	lab-a	lab-a
+	macOS from Apple	Apple 的 macOS
+	macOS guest	macOS 客户机
+	macOS restore image	macOS 恢复映像
+	user@host or SSH alias	user@host 或 SSH 别名
