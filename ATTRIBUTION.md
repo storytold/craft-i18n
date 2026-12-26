@@ -59,6 +59,14 @@ catalog came from (`<app>@<sha>`). Translations are contributed under the reposi
 | `zh-hans` | WordCraft: no individual credit recorded upstream; PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PhotoCraft: no individual credit recorded upstream; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed; FilmCraft: no individual credit recorded upstream; CADCraft: @mayloglog; ArtCraft Launcher: no individual credit recorded upstream; PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `wordcraft@67a0e72`, `pdfcraft@ecdd1e6`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `filmcraft@48088e3`, `cadcraft@c4d9e6a`, `craft-launcher@ad7f24a`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699` |
 | `zh-hant` | WordCraft: no individual credit recorded upstream; PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PhotoCraft: no individual credit recorded upstream; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed (Traditional Chinese by `imachus`); PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `wordcraft@67a0e72`, `pdfcraft@ecdd1e6`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699` |
 
+## Russian translations (craft-i18n#382)
+
+Viacheslav Revin (@supersfera-online) contributed Russian (`ru`) catalogs and additions in
+`locales/ru/anicraft.tsv`, `locales/ru/cadcraft.tsv`, `locales/ru/common.tsv`,
+`locales/ru/pdfcraft.tsv`, `locales/ru/photocraft.tsv`, `locales/ru/texturecraft.tsv`, and
+`locales/ru/wordcraft.tsv`. The translations were drafted with AI assistance from the plain
+meaning of the English source strings and reviewed by a native Russian speaker (@supersfera-online).
+
 Rows added from open WordCraft pull requests (the PR branch commit the rows were read from):
 
 - storytold/Wordcraft#331 (`38253611d`, View > Window: Switch Windows, Arrange All, Side by Side, Synchronous Scrolling): written by vangel76 with Claude, AI-generated, not reviewed by a native speaker.
