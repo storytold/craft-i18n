@@ -2381,3 +2381,11 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## WordCraft: Polish interface additions
+
+@wojko6 contributed 43 missing Polish interface translations with OpenAI ChatGPT
+assistance, written from the plain meaning of the English strings verified in
+`wordcraft@18b29644`. They cover proofing, AutoCorrect, language packs, paragraph
+tools, export format labels and other interface messages. Independent native-speaker
+review is pending; the new rows are listed as Drafts.
