@@ -4,3 +4,7 @@ reviews:
     # Dependabot bumps are checked by CI; skip CodeRabbit reviews on them.
     ignore_usernames:
       - "dependabot[bot]"
+  # Remove CodeRabbit's default TSV exclusion so locale catalogs are reviewed
+  # without turning the filter into a TSV-only allowlist.
+  path_filters:
+    - "**/*.tsv"
