@@ -2382,3 +2382,10 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## DeckCraft AI Integrations: `de`, `es`, `fr`
+
+Two clean-room translations per locale, drafted with OpenAI assistance from the English text in
+`deckcraft@744a3c03a63f04cf62e6fee3e65cce2651c644fd` (`crates/ui-egui/src/agents.rs` and
+`crates/ui-egui/src/dialogs/preferences.rs`). No native-speaker review; both keys are listed in
+`drafts/<locale>/deckcraft.tsv`.
