@@ -63,6 +63,7 @@
 	50-300mm Zoom	Zoom de 50-300 mm
 	59.94 fps Drop-Frame	59,94 fps com drop-frame
 	59.94 fps Non Drop-Frame	59,94 fps sem drop-frame
+	5s	5 s
 	A boxed label with a round pointer; move the label and the pointer follows.	Um rótulo em caixa com um ponteiro redondo; ao mover o rótulo, o ponteiro o acompanha.
 	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	Um editor de vídeo não linear em Rust puro, desenvolvido em sala limpa. Parte da família ArtCraft.
 	A cut sequence with transitions, effects and music	Uma sequência editada com transições, efeitos e música
@@ -664,12 +665,14 @@
 	Continuous	Contínuas
 	Continuous Bezier	Bézier contínuo
 	Contributors	Colaboradores
+	Controls	Controles
 	Conversion Type	Tipo de conversão
 	Convert to Master Clip	Converter em clipe mestre
 	Convolution Reverb	Reverberação por convolução
 	Cool Blue	Azul frio
 	Cool, desaturated and punchy	Frio, dessaturado e marcante
 	Copy and Create Proxies	Copiar e criar proxies
+	Copy of the project saved to {path}	Cópia do projeto salva em {path}
 	Copy Paste Includes Sequence Markers	Copiar e colar inclui marcadores da sequência
 	Copy these details into your bug report.	Copie estes detalhes para o seu relatório de erro.
 	Core Width	Largura do núcleo
@@ -1179,6 +1182,7 @@
 	From East	Do leste
 	From file…	Do arquivo…
 	From North	Do norte
+	From preset file:	Do arquivo de predefinição:
 	From Source Monitor	Do monitor de origem
 	From Source Monitor, Match Frame	Do monitor de origem, quadro correspondente
 	From South	Do sul
@@ -1192,6 +1196,7 @@
 	Full	Total
 	Full screen	Tela cheia
 	Full Screen on Monitor	Tela cheia no monitor
+	Full Screen Program Monitor	Monitor de programa em tela cheia
 	Fuzz	Fuzz
 	Gain	Ganho
 	Gamut Warning	Aviso de gama de cores
@@ -1293,6 +1298,9 @@
 	H.264 3840×2160, VBR 1 pass, 60 Mbps target, AAC 320 kbps	H.264 3840×2160, VBR 1 passagem, 60 Mbps desejados, AAC 320 kbps
 	H.264 3840×2160, VBR 2 pass, 50 Mbps	H.264 3840×2160, VBR 2 passagens, 50 Mbps
 	H.264 9:16 portrait for short-form social video, scaled to fill, 12 Mbps	H.264 9:16 vertical para vídeos curtos em redes sociais, escalado para preencher, 12 Mbps
+	H.264 9:16 portrait, scaled to fill, VBR 1 pass, 10 Mbps, loudness normalized to −14 LUFS	H.264 vertical 9:16, dimensionado para preencher, VBR de 1 passagem, 10 Mbps, sonoridade normalizada para −14 LUFS
+	H.264 9:16 portrait, scaled to fill, VBR 1 pass, 12 Mbps, loudness normalized to −14 LUFS	H.264 vertical 9:16, dimensionado para preencher, VBR de 1 passagem, 12 Mbps, sonoridade normalizada para −14 LUFS
+	H.264 9:16 portrait, scaled to fill, VBR 1 pass, 8 Mbps, loudness normalized to −14 LUFS	H.264 vertical 9:16, dimensionado para preencher, VBR de 1 passagem, 8 Mbps, sonoridade normalizada para −14 LUFS
 	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	H.264 com o tamanho e a taxa de quadros da sequência; 0,05 bit por pixel
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	H.264 com o tamanho e a taxa de quadros da sequência; 0,1 bit por pixel
 	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	H.264 com o tamanho e a taxa de quadros da sequência; a taxa de bits se adapta ao tamanho do quadro (0,2 bit por pixel)
@@ -1399,6 +1407,11 @@
 	Import Text…	Importar texto…
 	Import: no file chosen (agents: export.presets.import {path})	Importar: nenhum arquivo escolhido (agentes: export.presets.import {path})
 	Import: no file chosen (agents: shortcuts.import {path})	Importar: nenhum arquivo escolhido (agentes: shortcuts.import {path})
+	Imported {n} preset(s)	{n} predefinição(ões) importada(s)
+	Imported {n} preset(s); not imported: {error}	{n} predefinição(ões) importada(s); não importado: {error}
+	Imported {n} preset(s); {skipped} skipped	{n} predefinição(ões) importada(s); {skipped} ignorada(s)
+	Imported {n} preset(s); {skipped} skipped, {warnings} with unsupported parameters	{n} predefinição(ões) importada(s); {skipped} ignorada(s), {warnings} com parâmetros não suportados
+	Imported {n} preset(s); {warnings} with unsupported parameters	{n} predefinição(ões) importada(s); {warnings} com parâmetros não suportados
 	Imported “{name}”	“{name}” importado
 	Impulse	Impulso
 	In	Entrada
@@ -1484,6 +1497,7 @@
 	Key	Chave
 	Key Color	Cor-chave
 	Key Frame Distance	Distância entre quadros-chave
+	Key Out Brights	Remover áreas claras
 	Key:	Tecla:
 	Keyboard: US	Teclado: EUA
 	Keyboard: US (macOS)	Teclado: EUA (macOS)
@@ -1910,6 +1924,7 @@
 	No Motion	Sem movimento
 	No multi-camera clip at the playhead	Nenhum clipe multicâmera no cursor de reprodução
 	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Nenhum plug-in instalado. As alterações terão efeito na próxima vez que o FilmCraft for iniciado.
+	No presets folder: the app has no data directory	Sem pasta de predefinições: o aplicativo não tem diretório de dados
 	No save dialog is available; run the command with a `path`.	Nenhuma caixa de diálogo para salvar está disponível; execute o comando com um `path`.
 	No saved colors	Nenhuma cor salva
 	No saved guide templates.	Nenhum modelo de guias salvo.
@@ -1944,6 +1959,7 @@
 	Notch Width	Largura do notch
 	Notes	Notas
 	Notes for this project: to-dos, instructions, frame numbers… Saved with the project.	Notas deste projeto: tarefas, instruções, números de quadro… Salvas com o projeto.
+	Nothing exported: another project or sequence opened meanwhile	Nada foi exportado: outro projeto ou sequência foi aberto enquanto isso
 	Nothing found with that name.	Nada encontrado com esse nome.
 	Nothing is assigned to this key	Nada está atribuído a esta tecla
 	Nudge Clip Selection Down	Empurrar a seleção de clipes para baixo
@@ -2009,6 +2025,7 @@
 	Open Link	Abrir link
 	Open Most Recent	Abrir o mais recente
 	Open new tab	Abrir uma nova guia
+	Open Presets Folder	Abrir pasta de predefinições
 	Open Project…	Abrir projeto…
 	Open Search	Abrir pesquisa
 	Open this address in your browser yourself:	Abra este endereço no seu navegador:
@@ -2170,6 +2187,9 @@
 	Preroll	Pré-roll
 	Presence Lift	Realce de presença
 	Preserve Scale	Preservar escala
+	Preset library is up to date	A biblioteca de predefinições está atualizada
+	Preset library updated	Biblioteca de predefinições atualizada
+	Preset library updated: {imported} loaded, {removed} removed	Biblioteca de predefinições atualizada: {imported} carregadas, {removed} removidas
 	Preset name	Nome da predefinição
 	Preview	Pré-visualização
 	Preview Area	Área de pré-visualização
@@ -2192,6 +2212,7 @@
 	Project Manager…	Gerenciador de projetos…
 	Project Metadata	Metadados do projeto
 	Project Notes	Notas do projeto
+	Project saved to {path}	Projeto salvo em {path}
 	Project Settings	Configurações do projeto
 	Project View Preset {n}	Predefinição de visualização do projeto {n}
 	Project: {name}	Projeto: {name}
@@ -2466,6 +2487,7 @@
 	Scale Width	Escalar largura
 	Scaling	Escala
 	Scan Lines	Linhas de varredura
+	Scan Presets Folder	Verificar pasta de predefinições
 	Scene	Cena
 	Scene Edit Detection	Detecção de edição de cena
 	Scene Edit Detection: analysing in the background (see Progress)	Detecção de edição de cena: analisando em segundo plano (consulte Progresso)
@@ -2936,6 +2958,7 @@
 	Thumbnail Size Previous	Tamanho de miniatura anterior
 	Thumbnail View	Visualização em miniaturas
 	Thumbnails show effects applied	As miniaturas mostram os efeitos aplicados
+	Ticked attributes are removed from the selected clips.	Os atributos marcados são removidos dos clipes selecionados.
 	Ticker – Crawl	Letreiro – Rastejamento
 	TIFF	TIFF
 	TIFF Sequence	Sequência TIFF

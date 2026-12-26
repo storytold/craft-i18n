@@ -2382,3 +2382,7 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## Brazilian Portuguese suite parity additions (10 catalogs, 2026-12-26)
+
+Added 361 active Brazilian Portuguese rows across 10 catalogs: `vectorcraft.tsv` (157), `photocraft.tsv` (61, incl. #289/#307/#1010 by fusaocom, Firstbober, ametadot), `wordcraft.tsv` (37, incl. #30/#35/#38/#261/#325 by vangel76, Nikitamce, LQRD, totoz64, batistalucasv), `cadcraft.tsv` (30, incl. #563/#739 by jepharaujo, mtpiercey), `filmcraft.tsv` (23, incl. #490 by TheMiningPickaxe), `craft-anything.tsv` (18), `materialcraft.tsv` (14), `lightcraft.tsv` (13, incl. #521/#567/#789/#998 by Bruno-Alumn, AlexChambers, THEtheChad, lostwald), `deckcraft.tsv` (5, incl. AI Integrations from #1062), and `texturecraft.tsv` (3). Every key was verified against current upstream app sources (`vectorcraft@6fe993a1`, `photocraft@eea83cb6`, `wordcraft@921afb86`, `cadcraft@3ba0dc3b`, `filmcraft@4ef95a73`, `craft-anything@3e23f060`, `materialcraft@90845e4b`, `lightcraft@bb7317f9`, `deckcraft@d8aad4a5`, `texturecraft@b7ce09a0`, and `craft-libs@fdb4b222`). Clean-room AI-assisted authoring/consolidation for batistalucasv; 361 eligible rows are listed in `drafts/pt-br/` awaiting native-speaker review.
