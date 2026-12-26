@@ -48,7 +48,7 @@ catalog came from (`<app>@<sha>`). Translations are contributed under the reposi
 | `or` | GridCraft: first 396 labels by @kulveersingh (gridcraft#581), machine-made; completed and revised to 1,362 by @ruchirguitar with Claude Code (Opus 5.6), AI-assisted, clean-room; not yet reviewed line by line by a native speaker; Shared catalog (1,309 rows) and WordCraft (3,236 rows): by @ruchirguitar with Claude Code (Opus 5.6), AI-assisted, clean-room, written from the plain meaning of the English and reusing the terms of the GridCraft catalog (gridcraft#5909); not reviewed by a native speaker (new rows listed as Drafts, except `@id` rows and app overrides of shared rows, which the lists can't name); PhotoCraft (photocraft.tsv, 4,319 rows): by @ruchirguitar with Claude Code (Opus 5.6), AI-assisted, clean-room, written from the plain meaning of the English, using the GridCraft catalog's terms where the meaning is the same; not yet reviewed by a native speaker (listed as drafts, except its 7 new `@id` rows, equally unreviewed, which a draft list can't name: `edit.clear`, `edit.purge.undo`, `edit.stroke`, `edit.transform.scale`, `filter.sharpen.sharpen`, `layer.layerMask.apply` and `select.all`) | Written here, `gridcraft#581`, `gridcraft#5909` (`gridcraft@2b99e771`) |
 | `pa` | Shared catalog, PdfCraft, ArtCraft Launcher, WordCraft, PhotoCraft, VectorCraft, FilmCraft and CADCraft: @ishveet with OpenAI Codex, AI-assisted from the English; 34 starter labels reviewed by @ishveet, a native speaker; expanded entries sample-reviewed, not comprehensively reviewed line by line (craft-i18n#198); obsolete rows removed, two English or ambiguous overrides dropped, spacing fixed in 52 rows and 97 rows reworded after review (craft-i18n#906, wording partly suggested by @benandez) by @ruchirguitar with Claude Code (Opus 5.6), AI-assisted; native-speaker review pending. GridCraft: first 396 labels by @kulveersingh (gridcraft#581), machine-made; completed and revised to 1,362 by @ruchirguitar with Claude Code (Opus 5.6), AI-assisted, clean-room; not yet reviewed line by line by a native speaker | `gridcraft#581`, `gridcraft#5909` (`gridcraft@2b99e771`) |
 | `pl` | WordCraft: Konrad Witkowski with Claude (AI agent); 65 added rows from Emilian Dzierzanowski (@ed1pl1) with Claude Code (Opus 5.5), AI-assisted, written from the plain meaning of the English, reviewed line by line by the contributor, a native speaker; PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PhotoCraft: PhotoCraft contributors; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed, drafted with Claude; ArtCraft Launcher: no individual credit recorded upstream; PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; LightCraft (lightcraft#3975, "Golden Ratio"): @P2Hdontusegithub with Claude Code, AI-assisted, written from the plain meaning of the English; not reviewed by a native speaker; 165 PdfCraft rows added in place, 3 rows left in English translated and 10 English overrides of common.tsv removed (2026-11-23 and 2026-12-08, Emilian Dzierzanowski @ed1pl1): strings `pdfcraft@5cf56ee22` looks up that the catalog lacked (scan enhancement, OCR engines and re-reading, the hotbar and navigation rail, full screen, booklet creep, bookmarks from text styles, PDF/A and PDF/X preflight messages for graphics states, halftones, XMP extension schemas and file structure), written with Claude Code (Opus 5.5) from the plain meaning of the English, AI-assisted, reviewed line by line by the contributor, a native speaker; 223 PdfCraft rows added in place (2026-12-08, Emilian Dzierzanowski @ed1pl1): strings `pdfcraft@479fb615` looks up that the catalog lacked (Bates numbering of files, tab groups, copying a field into a grid, measurement calibration and units, margins and header and footer placement, custom stamps, the certificate viewer, render warnings, PDF/A and PDF/UA identification after redaction), written with Claude Code (Opus 5.5) from the plain meaning of the English, AI-assisted, reviewed line by line by the contributor, a native speaker; WordCraft (154 added interface translation rows and 14 corrected rows): @wojko6 with ChatGPT (OpenAI), AI-assisted; full native-speaker review not recorded | `wordcraft@67a0e72`, `pdfcraft@ecdd1e6`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `craft-launcher@ad7f24a`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699`, `lightcraft#3975`, `pdfcraft@5cf56ee22`, `pdfcraft@479fb615` |
-| `pt-br` | WordCraft: @edurbs with ZCode; PdfCraft: André Cardoso (andrecards), PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PhotoCraft: PhotoCraft contributors; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed; FilmCraft: FilmCraft contributors (catalog added by vangel76); CADCraft: @WladmirJunior; ArtCraft Launcher: no individual credit recorded upstream; 20 WordCraft rows added in place (2026-10-31, @RicSchonfelder): highlight colour names, style names (Ênfase, Forte, Ênfase sutil), the Cross-reference dialog, `TOC {n}` and `tOGGLE cASE`, AI-assisted and written from the English meaning, not recorded as native-reviewed; PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; 368 PdfCraft rows added in place (2026-11-07, Lucas Batista @batistalucasv): clean-room additions covering rulers, guides, grids, snapping, 3D models, geospatial measurements (GIS), page flattening and scan enhancements, navigation rail, hotbar and reading backgrounds, AI-assisted, reviewed line by line by the contributor, a native speaker; 32 CADCraft rows added in place (2026-11-07, Lucas Batista @batistalucasv): clean-room additions covering interactive command prompts, external references (xref), raster images, dynamic views and backup/DXF compatibility notifications, AI-assisted, reviewed line by line by the contributor, a native speaker; 9 shared unit rows added in place (2026-11-08, Lucas Batista @batistalucasv): byte unit symbols ({n} B, KB, MB, GB, TB, KiB, MiB, GiB, TiB) in common.tsv, AI-assisted, reviewed by the contributor, a native speaker; 18 ArtCraft Launcher rows added in place (2026-11-08, Lucas Batista @batistalucasv): clean-room additions completing 100% of ArtCraft Launcher interface strings, covering Linux package manager update commands (AUR, yay, pacman), system tray integration, AppImage format options and app navigation/sorting, AI-assisted, reviewed line by line by the contributor, a native speaker; 53 FilmCraft rows added in place (2026-11-08, Lucas Batista @batistalucasv): clean-room additions covering hardware decoding/encoding (AV1, H.265/HEVC, FLAC), safe graphics modes, duplicate frame markers, label color presets, work area and sequence graphics, AI-assisted, reviewed line by line by the contributor, a native speaker; 366 VectorCraft rows added in place (2026-11-08, Lucas Batista @batistalucasv): clean-room additions completing 100% of VectorCraft interface strings, covering perspective grid presets, PDF and print export presets, vector brushes (art, bristle, pattern, scatter), swatches, packaging, Effect Gallery filters and PostScript runtime messages, AI-assisted, reviewed line by line by the contributor, a native speaker; 536 WordCraft rows added in place (2026-11-07, Lucas Batista @batistalucasv): recovery copies, safety, custom properties, language packs, proofing, macros, panes, table and paragraph styles, citations, picture formatting, UI controls, math equations, formulas, calculus, delimiters, matrices and paper sizes (100% WordCraft coverage), AI-assisted, reviewed line by line by the contributor, a native speaker; 20 WordCraft rows added in place (2026-11-08, Lucas Batista @batistalucasv): Linux display server setting, missing fonts dialog, OpenDocument text templates (*.fodt, *.ott), status bar customization and drawing canvas member controls from interface sweep, AI-assisted, reviewed line by line by the contributor, a native speaker; 194 PhotoCraft rows added in place (2026-11-08/2026-11-17, Lucas Batista @batistalucasv): clean-room additions covering vector paths, channels and spot colors, color management policies and working spaces, Liquify tools, advanced blending and rasterization, brush presets, plural forms, SVG Smart Objects and Camera Raw adjustments, AI-assisted, reviewed line by line by the contributor, a native speaker; AniCraft: Lucas Batista (@batistalucasv), written here from the plain meaning of the English strings of `anicraft@1043492`, AI-assisted, reviewed by a native speaker; 31 PhotoCraft rows and 9 PdfCraft Scan & OCR rows added in place (2026-11-15, Lucas Batista @batistalucasv): clean-room additions covering PhotoCraft histogram stats, channels color, arrowheads, cooling/warming filters, CPU rendering, font search and preset group import, plus PdfCraft Scan & OCR engine/skip/deskew labels (pdfcraft#6856), AI-assisted, not yet reviewed by a native speaker; GridCraft (gridcraft#795, Quick Analysis): @vangel76 with Claude Code, AI-assisted, not reviewed by a native speaker; LightCraft (lightcraft#3975, "Golden Ratio"): @P2Hdontusegithub with Claude Code, AI-assisted, written from the plain meaning of the English; not reviewed by a native speaker; 13 CADCraft rows added in place (2026-11-29, Lucas Batista @batistalucasv): Write Block dialog (cadcraft#1778) and Construction Geometry (cadcraft#3049), AI-assisted (Gemini), clean-room additions written from the English meaning, native-speaker review pending; 4 GridCraft chart-type rows added in place (2026-11-29, Lucas Batista @batistalucasv): Quick Analysis chart types (Clustered Column, Pie, Recommended Charts, Scatter, gridcraft#795), AI-assisted (Gemini), clean-room additions matching WordCraft terminology, native-speaker review pending; 1 TextureCraft row added in place (2026-11-29, Lucas Batista @batistalucasv): File not found notice, AI-assisted (Gemini), clean-room addition matching PhotoCraft wording, native-speaker review pending; SoundCraft (2,111 rows moved unchanged, bar one left out because the checker rejects it, from `crates/ui-egui/locales/pt-BR/mod.rs` at `soundcraft@8ba5d5d`, 254 of them engine messages as `@msg`; first written in soundcraft#1346 by @johnpetersa19, with later rows added by SoundCraft contributors through their feature pull requests, among them @FredApps, @mtlcl410, @dotCooCoo, @istefp, @MMexicann, @alexandrucaraus, @alehel, @s0lidr0ck, @yoriswind, @davidmann4 and @ljkx): AI assistance not stated, not recorded as native-reviewed; SoundCraft Identify Beat rows: @istefp, AI-assisted, written from the plain meaning of the English text, not recorded as native-reviewed; FontCraft: AI-assisted (Claude), clean-room, not native-reviewed (listed as Drafts); WordCraft and shared rows (comment cards and the comments pane, how long ago; storytold/wordcraft#11349): @jweaver3 with Claude Code, AI-assisted, clean-room translation from the plain meaning of the English, reusing the PdfCraft catalog's wording where it has the same string; not reviewed by a native speaker (the WordCraft rows listed as Drafts); 14 WordCraft rows added (2026-11-14, @jayzed80, wordcraft#6601): the Paragraph Tools menu (split, join and separate paragraphs, blank paragraphs, leading and extra spaces, indents), AI-assisted, written from the English meaning, checked by Lucas Batista (@batistalucasv), a native speaker, in the review of craft-i18n#292; EffectCraft (part 1/4, 263 rows): Lucas Batista (@batistalucasv), clean-room rows written from the plain meaning of the English strings in `effectcraft.tsv`, AI-assisted (Gemini), native-speaker review pending; EffectCraft (part 3/4, 262 rows): Lucas Batista (@batistalucasv), clean-room rows written from the plain meaning of the English strings in `effectcraft.tsv`, AI-assisted (Gemini), native-speaker review pending; EffectCraft (part 4/4, 262 rows): Lucas Batista (@batistalucasv), clean-room rows written from the plain meaning of the English strings in `effectcraft.tsv`, AI-assisted (Gemini), native-speaker review pending | `wordcraft@67a0e72`, `pdfcraft@ecdd1e6`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `filmcraft@48088e3`, `cadcraft@c4d9e6a`, `craft-launcher@ad7f24a`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699`, `pdfcraft#6856`, `gridcraft#795`, `lightcraft#3975`, `cadcraft#1778`, `cadcraft#3049`, `soundcraft@8ba5d5d`, `wordcraft#6601` |
+| `pt-br` | WordCraft: @edurbs with ZCode; PdfCraft: André Cardoso (andrecards), PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PhotoCraft: PhotoCraft contributors; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed; FilmCraft: FilmCraft contributors (catalog added by vangel76); CADCraft: @WladmirJunior; ArtCraft Launcher: no individual credit recorded upstream; 20 WordCraft rows added in place (2026-10-31, @RicSchonfelder): highlight colour names, style names (Ênfase, Forte, Ênfase sutil), the Cross-reference dialog, `TOC {n}` and `tOGGLE cASE`, AI-assisted and written from the English meaning, not recorded as native-reviewed; PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; 368 PdfCraft rows added in place (2026-11-07, Lucas Batista @batistalucasv): clean-room additions covering rulers, guides, grids, snapping, 3D models, geospatial measurements (GIS), page flattening and scan enhancements, navigation rail, hotbar and reading backgrounds, AI-assisted, reviewed line by line by the contributor, a native speaker; 32 CADCraft rows added in place (2026-11-07, Lucas Batista @batistalucasv): clean-room additions covering interactive command prompts, external references (xref), raster images, dynamic views and backup/DXF compatibility notifications, AI-assisted, reviewed line by line by the contributor, a native speaker; 9 shared unit rows added in place (2026-11-08, Lucas Batista @batistalucasv): byte unit symbols ({n} B, KB, MB, GB, TB, KiB, MiB, GiB, TiB) in common.tsv, AI-assisted, reviewed by the contributor, a native speaker; 18 ArtCraft Launcher rows added in place (2026-11-08, Lucas Batista @batistalucasv): clean-room additions completing 100% of ArtCraft Launcher interface strings, covering Linux package manager update commands (AUR, yay, pacman), system tray integration, AppImage format options and app navigation/sorting, AI-assisted, reviewed line by line by the contributor, a native speaker; 53 FilmCraft rows added in place (2026-11-08, Lucas Batista @batistalucasv): clean-room additions covering hardware decoding/encoding (AV1, H.265/HEVC, FLAC), safe graphics modes, duplicate frame markers, label color presets, work area and sequence graphics, AI-assisted, reviewed line by line by the contributor, a native speaker; 366 VectorCraft rows added in place (2026-11-08, Lucas Batista @batistalucasv): clean-room additions completing 100% of VectorCraft interface strings, covering perspective grid presets, PDF and print export presets, vector brushes (art, bristle, pattern, scatter), swatches, packaging, Effect Gallery filters and PostScript runtime messages, AI-assisted, reviewed line by line by the contributor, a native speaker; 536 WordCraft rows added in place (2026-11-07, Lucas Batista @batistalucasv): recovery copies, safety, custom properties, language packs, proofing, macros, panes, table and paragraph styles, citations, picture formatting, UI controls, math equations, formulas, calculus, delimiters, matrices and paper sizes (100% WordCraft coverage), AI-assisted, reviewed line by line by the contributor, a native speaker; 20 WordCraft rows added in place (2026-11-08, Lucas Batista @batistalucasv): Linux display server setting, missing fonts dialog, OpenDocument text templates (*.fodt, *.ott), status bar customization and drawing canvas member controls from interface sweep, AI-assisted, reviewed line by line by the contributor, a native speaker; 194 PhotoCraft rows added in place (2026-11-08/2026-11-17, Lucas Batista @batistalucasv): clean-room additions covering vector paths, channels and spot colors, color management policies and working spaces, Liquify tools, advanced blending and rasterization, brush presets, plural forms, SVG Smart Objects and Camera Raw adjustments, AI-assisted, reviewed line by line by the contributor, a native speaker; AniCraft: Lucas Batista (@batistalucasv), written here from the plain meaning of the English strings of `anicraft@1043492`, AI-assisted, reviewed by a native speaker; 31 PhotoCraft rows and 9 PdfCraft Scan & OCR rows added in place (2026-11-15, Lucas Batista @batistalucasv): clean-room additions covering PhotoCraft histogram stats, channels color, arrowheads, cooling/warming filters, CPU rendering, font search and preset group import, plus PdfCraft Scan & OCR engine/skip/deskew labels (pdfcraft#6856), AI-assisted, not yet reviewed by a native speaker; GridCraft (gridcraft#795, Quick Analysis): @vangel76 with Claude Code, AI-assisted, not reviewed by a native speaker; LightCraft (lightcraft#3975, "Golden Ratio"): @P2Hdontusegithub with Claude Code, AI-assisted, written from the plain meaning of the English; not reviewed by a native speaker; 13 CADCraft rows added in place (2026-11-29, Lucas Batista @batistalucasv): Write Block dialog (cadcraft#1778) and Construction Geometry (cadcraft#3049), AI-assisted (Gemini), clean-room additions written from the English meaning, native-speaker review pending; 4 GridCraft chart-type rows added in place (2026-11-29, Lucas Batista @batistalucasv): Quick Analysis chart types (Clustered Column, Pie, Recommended Charts, Scatter, gridcraft#795), AI-assisted (Gemini), clean-room additions matching WordCraft terminology, native-speaker review pending; 1 TextureCraft row added in place (2026-11-29, Lucas Batista @batistalucasv): File not found notice, AI-assisted (Gemini), clean-room addition matching PhotoCraft wording, native-speaker review pending; SoundCraft (2,111 rows moved unchanged, bar one left out because the checker rejects it, from `crates/ui-egui/locales/pt-BR/mod.rs` at `soundcraft@8ba5d5d`, 254 of them engine messages as `@msg`; first written in soundcraft#1346 by @johnpetersa19, with later rows added by SoundCraft contributors through their feature pull requests, among them @FredApps, @mtlcl410, @dotCooCoo, @istefp, @MMexicann, @alexandrucaraus, @alehel, @s0lidr0ck, @yoriswind, @davidmann4 and @ljkx): AI assistance not stated, not recorded as native-reviewed; SoundCraft Identify Beat rows: @istefp, AI-assisted, written from the plain meaning of the English text, not recorded as native-reviewed; FontCraft: AI-assisted (Claude), clean-room, not native-reviewed (listed as Drafts); WordCraft and shared rows (comment cards and the comments pane, how long ago; storytold/wordcraft#11349): @jweaver3 with Claude Code, AI-assisted, clean-room translation from the plain meaning of the English, reusing the PdfCraft catalog's wording where it has the same string; not reviewed by a native speaker (the WordCraft rows listed as Drafts); 14 WordCraft rows added (2026-11-14, @jayzed80, wordcraft#6601): the Paragraph Tools menu (split, join and separate paragraphs, blank paragraphs, leading and extra spaces, indents), AI-assisted, written from the English meaning, checked by Lucas Batista (@batistalucasv), a native speaker, in the review of craft-i18n#292; EffectCraft (part 1/4, 263 rows): Lucas Batista (@batistalucasv), clean-room rows written from the plain meaning of the English strings in `effectcraft.tsv`, AI-assisted (Gemini), native-speaker review pending; EffectCraft (part 3/4, 262 rows): Lucas Batista (@batistalucasv), clean-room rows written from the plain meaning of the English strings in `effectcraft.tsv`, AI-assisted (Gemini), native-speaker review pending; EffectCraft (part 4/4, 262 rows): Lucas Batista (@batistalucasv), clean-room rows written from the plain meaning of the English strings in `effectcraft.tsv`, AI-assisted (Gemini), native-speaker review pending; DeckCraft: Daian Gallas (@daiangallas-create), AI-assisted translation from the English source, reviewed and used in the running app by the contributor, a native speaker | `wordcraft@67a0e72`, `pdfcraft@ecdd1e6`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `filmcraft@48088e3`, `cadcraft@c4d9e6a`, `craft-launcher@ad7f24a`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699`, `pdfcraft#6856`, `gridcraft#795`, `lightcraft#3975`, `cadcraft#1778`, `cadcraft#3049`, `soundcraft@8ba5d5d`, `wordcraft#6601` |
 | `ro` | WordCraft: Viorel Toader (@vioreltus) with Claude Code (Opus 5.5), AI-assisted, not yet reviewed line by line by a native speaker (a few dozen short labels reused from PdfCraft's Romanian catalog); PdfCraft: PdfCraft contributors, AI-assisted, not yet reviewed line by line by a native speaker; PhotoCraft: machine-translated for @tronicum with Claude (Anthropic) as an AI contributor, not yet reviewed by a native speaker; original translations of PhotoCraft's English labels; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker | `wordcraft@67a0e72`, `pdfcraft@ecdd1e6`, `photocraft@2772ac1`, `pdfcraft#5880`, `pdfcraft#5699` |
 | `ru` | WordCraft: Dmitrii Khlapov with Claude; PdfCraft: PdfCraft contributors, clean-room; later additions AI-assisted, not separately native-reviewed; PhotoCraft: PhotoCraft contributors; VectorCraft: mostly agent-written (`bflatastic`), not recorded as native-reviewed; FilmCraft: FilmCraft contributors (catalog added by grib_job); CADCraft: @pechnikov2026-star; ArtCraft Launcher: no individual credit recorded upstream; 41 shared rows and 30 WordCraft rows added in place (2026-10-27): Kirill M. (@JaffarSk24), a native speaker, AI-assisted, written from the English meaning; PdfCraft (pdfcraft#162, redaction messages): @eliets2, AI assistance not stated, not reviewed by a native speaker; PdfCraft (pdfcraft#2298, "Coming soon"): @snipeTR, AI assistance not stated, not recorded as native-reviewed; PdfCraft (pdfcraft#5880, "Preferences → JavaScript"): @austin62jake with Claude Code, AI-assisted, not recorded as native-reviewed; PdfCraft (pdfcraft#5699, native script prompts): @FredApps, AI-assisted, not reviewed by a native speaker; GridCraft (gridcraft#795, Quick Analysis): @vangel76 with Claude Code, AI-assisted, not reviewed by a native speaker; LightCraft (lightcraft#3975, "Golden Ratio"): @P2Hdontusegithub with Claude Code, AI-assisted, written from the plain meaning of the English; not reviewed by a native speaker; DeckCraft: Kirill M. (@JaffarSk24), AI-assisted, written from the English meaning; reviewed in full by the translator, a native speaker | `wordcraft@67a0e72`, `pdfcraft@ecdd1e6`, `photocraft@2772ac1`, `vectorcraft@73f40e3`, `filmcraft@48088e3`, `cadcraft@c4d9e6a`, `craft-launcher@ad7f24a`, `pdfcraft#162`, `pdfcraft#2298`, `pdfcraft#5880`, `pdfcraft#5699`, `gridcraft#795`, `lightcraft#3975`, `deckcraft#1571` |
 | `sk` | WordCraft: vangel76 (@vangel76), translated with OpenAI Codex (AI-generated, not reviewed by a native speaker; written from the plain meaning of the English); 35 added rows and 9 wording corrections from iM3SK (@iM3SK), WordCraft PR #4033 (a draft pending native-speaker and in-app review, as stated in that PR); @tiraria: shared strings and AniCraft, CADCraft, Craft Launcher, DeckCraft, DesignCraft, EffectCraft, FilmCraft, GridCraft, LightCraft, PdfCraft, PhotoCraft, StencilCraft, TextureCraft, VectorCraft and WordCraft (ChatGPT-assisted. Native-speaker review for this contribution: none reported); GridCraft (Quick Analysis `Bar`, 1 row): loopfall (@loopfall) with Claude Code (Opus 5.5), AI-assisted, worded like the other chart types in this catalog; checked by loopfall, a native speaker | `wordcraft@08df5b6`, `wordcraft@844e052`, `craft-i18n#571` |
@@ -78,6 +78,22 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 | --- | --- | --- |
 | `ar`, `bg`, `bn`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `uk`, `vi`, `zh-hans`, `zh-hant` | Existing Craft translators credited above for reused, equivalent English-key rows; additional core StencilCraft labels drafted with OpenAI Codex (AI-assisted, no human translator inferred) | Initial partial catalogs from StencilCraft English interface at `66076d33bac03a29d7182c892d9d5ad1698e6682`; reused same-meaning rows in this repository, prioritizing VectorCraft, and English source keys from craft-i18n#552 as an additional inventory. Newly drafted translations and cross-app reuse have not been separately native-reviewed. Missing keys fall back to English. |
 
+## AniCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+514 rows of `locales/pt-br/anicraft.tsv`: in the order of the draft file, `px/turn` to `Follows`, then `and {n} more`
+to `could not write the user guide to {path}: {e}`. The English was checked against
+`anicraft@a34e95a8` and craft-libs. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 514 are listed in `drafts/pt-br/`.
+
+## CADCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
+
+83 rows of `locales/pt-br/cadcraft.tsv`, from `({} times)` to `New style name`; the English was checked against
+`cadcraft@6b727a48`. 15 carry over the wording of `crates/ui-egui/src/i18n/pt_br.tsv` by CADCraft contributors
+(catalog started by WladmirJunior) at `cadcraft@6b727a48`. The other 68 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 83 are listed in `drafts/pt-br/cadcraft.tsv`.
+
 ## WordCraft egui 0.37 migration additions
 
 @skylartaylor contributed the `Delete Around Caret in Equation` row in `bg`, `cs`, `da`,
@@ -89,6 +105,15 @@ equation, where the command deletes adjacent editing units. They were written fr
 the English meaning; no native-speaker review is recorded. They are separate from the earlier catalog
 migrations and translator credits above.
 
+## CADCraft: Brazilian Portuguese rows, part 2 of 2 (2026-12-24)
+
+79 rows of `locales/pt-br/cadcraft.tsv`, from `New...` to `{objects} written to "{path}".`; the English was
+checked against `cadcraft@6b727a48`. 12 carry over the wording of `crates/ui-egui/src/i18n/pt_br.tsv` by
+CADCraft contributors (catalog started by WladmirJunior) at `cadcraft@6b727a48`. The other 67 were translated
+with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room),
+AI-assisted. 2 older rows that still held the English text are translated the same way. No native-speaker review
+of these rows is recorded. 81 are listed in `drafts/pt-br/cadcraft.tsv`.
+
 ## WordCraft: the language name "Romanian"
 
 @vioreltus contributed the `Romanian` row (the language name, for WordCraft's Romanian proofing,
@@ -96,6 +121,13 @@ storytold/wordcraft#3570) in `bg`, `cs`, `da`, `de`, `es`, `et`, `fr`, `hr`, `hu
 `ko`, `nl`, `pl`, `pt-br`, `ro`, `ru`, `sl`, `sr`, `sr-latn`, `sv`, `tr`, `uk`, `vi`, `zh-hans` and
 `zh-hant`, AI-assisted with Claude Code and written from the English meaning. `ro` is by a native
 speaker; no native-speaker review is recorded for the other 25.
+
+## Shared strings: Brazilian Portuguese command and key names (2026-12-24)
+
+5 rows of `locales/pt-br/common.tsv`, from `kbd.down` to `menu.panelMoveTo`; the English was checked against
+`craft-libs@8f1676e2`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. They are
+`@id` rows or strings other locales hold in `common.tsv`, which a draft list cannot name.
 
 ## WordCraft: Czech rows for strings added since the cutover
 
@@ -107,6 +139,17 @@ spelling-dictionary messages and a few status messages. AI-assisted with Claude 
 the English meaning and the call sites, with an independent AI review pass; @Losminek is a native
 Czech speaker and made the final call on the wording. Not yet proofread by another native speaker.
 Keys that other open pull requests add are left to them.
+
+## Craft Anything: Brazilian Portuguese rows, part 1 of 3 (2026-12-24)
+
+115 rows of `locales/pt-br/craft-anything.tsv`, from `(1 picture and 1 video attached)` to `Device log`. The
+English was checked against `craft-anything@a19c1194`. 67 keep the wording of
+`crates/ui-egui/src/i18n/pt-br/core.tsv` at `craft-anything@a19c1194fe687abac672786721a37cda01d45ca4`, under MIT
+OR Apache-2.0, by Craft Anything contributors. AI assistance for these rows is not stated there, and their
+credits stay in that file's history. 8 more started from that wording and were reworded in review, AI-assisted.
+The other 40 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the
+English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 115 are listed in
+`drafts/pt-br/craft-anything.tsv`.
 
 ## WordCraft: the Assistant, Nib
 
@@ -129,15 +172,55 @@ storytold/wordcraft#4237) in `ar`, `bg`, `cs`, `da`, `de`, `es`, `et`, `fr`,
 English meaning, using each locale's existing WordCraft terms (its name for the Normal style,
 template, default and Reset). No native-speaker review is recorded.
 
+## AniCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+515 rows of `locales/pt-br/anicraft.tsv`, from `for` to `Resize the layer names and the frames`. The English was
+checked against `anicraft@a34e95a8` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 515 are listed in `drafts/pt-br/`.
+
+## Craft Anything: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
+
+115 rows of `locales/pt-br/craft-anything.tsv`, from `Disconnect agent apps` to `Runs its tools without asking`.
+The English was checked against `craft-anything@a19c1194`. 57 keep the wording of
+`crates/ui-egui/src/i18n/pt-br/core.tsv` at `craft-anything@a19c1194fe687abac672786721a37cda01d45ca4`, under MIT
+OR Apache-2.0, by Craft Anything contributors. AI assistance for these rows is not stated there, and their
+credits stay in that file's history. 19 more started from that wording and were reworded in review, AI-assisted.
+The other 39 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the
+English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 115 are listed in
+`drafts/pt-br/craft-anything.tsv`.
+
 ## WordCraft: Swedish rows kept up to date
 
 Patrik Lermon (@kler) adds and updates WordCraft's `sv` rows as WordCraft gains strings, AI-assisted
 with Claude Code (craft-sv-translate) and written from the English meaning. Terms follow the
 existing Swedish rows. No native-speaker review is recorded.
 
+## Craft Anything: Brazilian Portuguese rows, part 3 of 3 (2026-12-24)
+
+116 rows of `locales/pt-br/craft-anything.tsv`, from `Runs on a server you control; no account is billed.` to
+`{} report.md`. The English was checked against `craft-anything@a19c1194`. 55 keep the wording of
+`crates/ui-egui/src/i18n/pt-br/core.tsv` at `craft-anything@a19c1194fe687abac672786721a37cda01d45ca4`, under MIT
+OR Apache-2.0, by Craft Anything contributors. AI assistance for these rows is not stated there, and their
+credits stay in that file's history. 7 more started from that wording and were reworded in review, AI-assisted.
+The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the
+English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 116 are listed in
+`drafts/pt-br/craft-anything.tsv`.
+
 ## WordCraft: Arabic rows for newer interface strings
 
 @tlomts-dev contributed 70 Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` for strings in current WordCraft code that had no row yet (recovery copies, update check, custom document properties, pane menu, spelling-dictionary messages, Print page choices, tracked-change shortcuts and similar), AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology already used by the file. No other product's localisation was consulted. @salehnemari-max, the catalog's Arabic author and a native speaker, read all 70 rows line by line, asked for three wording changes (four rows, applied before the merge) and approved the PR. A follow-up wrote four rows for the macro dialog (`Macro name:`, `Record…`, `Stop Recording` and its empty-list message), moved the recovery rows to the term `استرداد`, reworded the Print scaling rows, and removed three update-check rows that WordCraft no longer uses; @salehnemari-max read these changes as a native speaker, approved them, and asked for one agreement fix (`ما زال` in the local-recovery row), which is applied.
+
+## ArtCraft Launcher: Brazilian Portuguese rows (2026-12-24)
+
+2 rows of `locales/pt-br/craft-launcher.tsv`, from
+`{name} was installed from the AUR ({pkg}). Update it with {cmd}` to
+`{name} was installed from the {repo} repository or the AUR ({pkg}). Update it with…`. The English was checked
+against `craft-launcher@ad0fd3af`. 2 started from the wording of `crates/ui-egui/src/i18n/pt-BR.tsv` at
+`craft-launcher@ad0fd3af2cdcb5bc43b56deb27ff66ec17d57147`, under MIT OR Apache-2.0, by ArtCraft Launcher
+contributors. AI assistance for these rows is not stated there, and their credits stay in that file's history.
+They were reworded in review, AI-assisted. No native-speaker review of these rows is recorded. 2 are listed in
+`drafts/pt-br/craft-launcher.tsv`.
 
 ## WordCraft: Arabic number agreement
 
@@ -145,6 +228,17 @@ Saleh Hassan Alnemari (@salehnemari-max), AI-assisted with Claude Code (Opus 5.5
 Arabic (`ar`) rows in `locales/ar/wordcraft.tsv` whose counted noun had one form for every number
 (the status bar read "4 من 4 كلمة"), so they read correctly for any count: the noun first as a
 label, or the partitive `{n} من …`. The translator, a native speaker, read the 12 reworded rows and approved them.
+
+## DesignCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-24)
+
+128 rows of `locales/pt-br/designcraft.tsv`, from `(Paragraph Font)` to `Go To Last Page`. The English was
+checked against `designcraft@ccbf05b3`. 121 keep the wording of `crates/ui-egui/src/i18n/pt_br.rs` at
+`designcraft@ccbf05b31021b9dcc8bb98e069ea01e9041bd825`, under MIT OR Apache-2.0, by DesignCraft contributors. AI
+assistance for these rows is not stated there, and their credits stay in that file's history. 4 more started
+from that wording and were reworded in review, AI-assisted. The other 3 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted: `Active Layer`,
+`Font Style`, `Full-Width Line-End Punctuation`. No native-speaker review of these rows is recorded. 128 are
+listed in `drafts/pt-br/designcraft.tsv`.
 
 ## WordCraft: Romanian wording corrections
 
@@ -165,6 +259,24 @@ Latin), requested by Nasser (@nasserfq) and written with Claude Code (AI-assiste
 meaning of the English, in the terminology already used by the file. No other product's
 localisation was consulted. No native-speaker review is recorded for these rows.
 
+## DesignCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
+
+128 rows of `locales/pt-br/designcraft.tsv`, from `Go To Next Page` to `Pages:`. The English was checked against
+`designcraft@ccbf05b3`. 123 keep the wording of `crates/ui-egui/src/i18n/pt_br.rs` at
+`designcraft@ccbf05b31021b9dcc8bb98e069ea01e9041bd825`, under MIT OR Apache-2.0, by DesignCraft contributors. AI
+assistance for these rows is not stated there, and their credits stay in that file's history. 2 more started
+from that wording and were reworded in review, AI-assisted. The other 3 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted:
+`Half-Width Line-End Punctuation`, `Ink Limit`, `Note`. No native-speaker review of these rows is recorded. 128
+are listed in `drafts/pt-br/designcraft.tsv`.
+
+## AniCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+509 rows of `locales/pt-br/anicraft.tsv`, from `Resize the left dock` to `“{name}” is already open.`. The
+English was checked against `anicraft@a34e95a8` and craft-libs. They were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 509 are listed in `drafts/pt-br/`.
+
 ## WordCraft manual Viewing mode (Romanian)
 
 Bogdan Claudiu Petanec (@multipointmaster-glitch), with Codex assistance,
@@ -174,6 +286,18 @@ AI-assisted. The contributor, a native Romanian speaker, reviewed and approved
 all three rows on 1 November 2026. This credit and review cover these additions
 only, not the whole Romanian catalog. No in-app review is recorded. All wording
 was prepared from the English meaning without consulting another product’s localization.
+
+## DesignCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-24)
+
+127 rows of `locales/pt-br/designcraft.tsv`, from `Paragraph Border` to `⚠ out of date`. The English was checked
+against `designcraft@ccbf05b3`. 116 keep the wording of `crates/ui-egui/src/i18n/pt_br.rs` at
+`designcraft@ccbf05b31021b9dcc8bb98e069ea01e9041bd825`, under MIT OR Apache-2.0, by DesignCraft contributors. AI
+assistance for these rows is not stated there, and their credits stay in that file's history. 1 more started
+from that wording and was reworded in review, AI-assisted. The other 10 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted: `Plate`,
+`Separating…`, `Separations`, `Shows the plates the exported PDF prints.`, `Simplified Chinese Punctuation`,
+`Single Column`, `Span Columns`, `Split Column`, `Traditional Chinese Punctuation`, `not separated`. No
+native-speaker review of these rows is recorded. 127 are listed in `drafts/pt-br/designcraft.tsv`.
 
 ## WordCraft: Options > Language rows (Your languages, Add a language)
 
@@ -190,6 +314,15 @@ has reviewed these rows.** Terminology follows each locale's existing rows ("Dic
 "Dutch", "Download"); "Language pack" is translated as a pack of languages in each locale's own
 words, and the same wording is used in every row of the group.
 
+## EffectCraft: Brazilian Portuguese rows, part 1 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Clear Recently Used` to `Embed footage files`; the English
+was checked against `effectcraft@dfa38e92`. 26 carry over the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
+92 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
+
 ## File-size unit rows
 
 Martin Ball (@benandez) contributed the `unit` rows for the runtime crate's file sizes
@@ -205,6 +338,16 @@ locales' `pdfcraft.tsv` to their `common.tsv` unchanged; its credit stays with P
 
 @wojko6 contributed Polish wording for three scanner messages previously shown in English,
 with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+## EffectCraft: Brazilian Portuguese rows, part 2 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Embed up to (MB)` to `Linear Color Key`. The English was
+checked against `effectcraft@dfa38e92`. 29 keep the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) at `effectcraft@dfa38e9280a9ca421931f1f651d6f3b1c2763ef2`, under
+MIT OR Apache-2.0, by EffectCraft contributors. AI assistance for these rows is not stated there, and their
+credits stay in that file's history. 1 more started from that wording and was reworded in review, AI-assisted.
+The other 88 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the
+English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
 
 ## PdfCraft: rows from open pull requests (moved after the cutover)
 
@@ -262,6 +405,26 @@ two PRs set the same row, the later PR head wins.
 
 348 PdfCraft rows that other locales translate and `it` lacked (guides and guide sets, scan enhancement, measurement and geospatial tools, 3D models, signing tokens, certificate import), leaving out rows already proposed in open pull requests: @ktfnz4ynbs-arco with Claude Code, AI-assisted, clean-room, not recorded as native-reviewed.
 
+## EffectCraft: Brazilian Portuguese rows, part 3 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Linear Wipe` to
+`Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings`. The English was checked
+against `effectcraft@dfa38e92`. 26 keep the wording of the app's Portuguese tables (`crates/ui-egui/src/i18n.rs`
+and `i18n/ui.rs`) at `effectcraft@dfa38e9280a9ca421931f1f651d6f3b1c2763ef2`, under MIT OR Apache-2.0, by
+EffectCraft contributors. AI assistance for these rows is not stated there, and their credits stay in that
+file's history. 7 more started from that wording and were reworded in review, AI-assisted. The other 85 were
+translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
+
+## CADCraft: Brazilian Portuguese rows (2026-12-25)
+
+592 rows of `locales/pt-br/cadcraft.tsv`, from `(1, 2, 4, 8, 16, 32, 64, 128, or 256)` to `{n} in the working
+set`. The English was checked against `cadcraft@b6737ed9` and craft-libs. 2 keep the wording of the Portuguese
+tables in `cadcraft@b6737ed9` by those apps' contributors. The other 590 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 592 are listed in `drafts/pt-br/`.
+
 ## WordCraft: region names and the "Language (Region)" template
 
 WordCraft builds a name such as "Spanish (Mexico)" from the translated language and the translated
@@ -272,6 +435,15 @@ Sonnet 5.5), AI-assisted: written by the model from the plain meaning of the Eng
 product's localisation consulted. **No native speaker has reviewed these rows.** Names are the
 neutral, standard short forms; "Hong Kong SAR" and "Macao SAR" use each locale's word for special
 administrative region.
+
+## EffectCraft: Brazilian Portuguese rows, part 4 of 5 (2026-12-24)
+
+118 rows of `locales/pt-br/effectcraft.tsv`, from `Project color depth: {}` to `Sphere Wrap`; the English was
+checked against `effectcraft@dfa38e92`. 35 carry over the wording of the app's Portuguese tables
+(`crates/ui-egui/src/i18n.rs` and `i18n/ui.rs`) by EffectCraft contributors at `effectcraft@dfa38e92`. The other
+83 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
+`drafts/pt-br/effectcraft.tsv`.
 
 ## WordCraft: the Watermark dialog strings (storytold/wordcraft#5735)
 
@@ -290,6 +462,16 @@ consulted. **No native speaker has reviewed these rows.**
 The 34 translated values are in the locale catalogs, for example
 [`locales/cs/lightcraft.tsv`](locales/cs/lightcraft.tsv). The [draft lists](docs/catalog-format.md#draft-lists)
 identify those rows by context and English source for review in Weblate.
+## EffectCraft: Brazilian Portuguese rows, part 5 of 5 (2026-12-24)
+
+119 rows of `locales/pt-br/effectcraft.tsv`, from `Spill Suppressor` to `used {} times`. The English was checked
+against `effectcraft@dfa38e92`. 29 keep the wording of the app's Portuguese tables (`crates/ui-egui/src/i18n.rs`
+and `i18n/ui.rs`) at `effectcraft@dfa38e9280a9ca421931f1f651d6f3b1c2763ef2`, under MIT OR Apache-2.0, by
+EffectCraft contributors. AI assistance for these rows is not stated there, and their credits stay in that
+file's history. 6 more started from that wording and were reworded in review, AI-assisted. The other 84 were
+translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 119 are listed in
+`drafts/pt-br/effectcraft.tsv`.
 
 ## PhotoCraft native import/report additions
 
@@ -318,6 +500,20 @@ keys. No native-speaker review is recorded. FilmCraft's `zh-cn` rows are in
 listed as missing for `it` at `anicraft@ea2b059` (the Italian `common.tsv` already covers the
 rest). @ktfnz4ynbs-arco with Claude Code, AI-assisted, clean-room (written from the meaning of
 the English), not recorded as native-reviewed.
+## DeckCraft: Brazilian Portuguese rows (2026-12-25)
+
+32 rows of `locales/pt-br/deckcraft.tsv`, from `Accept All ({})` to `“{from}” isn't used explicitly.`. The
+English was checked against `deckcraft@cf4aeb02` and craft-libs. They were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 32 are listed in `drafts/pt-br/`.
+
+## encoderCraft: Brazilian Portuguese rows, part 1 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `% width` to `Channels:`. The English was checked against
+`encoderCraft@51d14bfe`, and for 3 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
 
 ## PhotoCraft: Content-Aware Fill Sampling Brush tooltips (storytold/photocraft#10404)
 
@@ -326,6 +522,13 @@ Two rows in `photocraft.tsv` of 25 locales: "Add  (hold {key} to subtract)" and 
 mode while painting. Contributor: Stefan Sels (@qvest-ssels) with Claude
 Code, AI-assisted: written from the plain meaning of the English, reusing each catalog's own words
 for add, subtract and hold. **No native speaker has reviewed these rows.**
+
+## encoderCraft: Brazilian Portuguese rows, part 2 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `Check Again` to `Exported job settings to {path}`; the
+English was checked against `encoderCraft@51d14bfe`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
 
 ## Language data
 
@@ -366,9 +569,25 @@ licence texts from [spdx/license-list-data](https://github.com/spdx/license-list
 | `language-data/en-au/spelling.dic` | Kevin Atkinson (SCOWL, with Australian data by Benjamin Titze); affix file from Geoff Kuenning's Ispell | https://github.com/en-wl/wordlist/releases/tag/rel-2026.02.25 (`hunspell-en_AU-2026.02.25.zip`, SHA-256 `f85471593b9744f64298c02d07fb62d58926bf81fb5e4552e2bac645bfa401e0`; file `en_AU.dic`, SHA-256 `2252ef7866813727361b62017fede34da7888e7ab278163055cb931bcb368189`), bundled unmodified, renamed | LicenseRef-SCOWL (permissive: use, copy, modify, distribute and sell, keeping the notice) AND Benjamin Titze's permissive notice | Embeddable | SCOWL size 60 Australian English word list (~47.5k stems), Hunspell format |
 | `language-data/en-au/LICENCE-SCOWL.txt` | Kevin Atkinson (SCOWL, with Australian data by Benjamin Titze); affix file from Geoff Kuenning's Ispell | https://github.com/en-wl/wordlist/releases/tag/rel-2026.02.25 (`hunspell-en_AU-2026.02.25.zip`, SHA-256 `f85471593b9744f64298c02d07fb62d58926bf81fb5e4552e2bac645bfa401e0`; file `README_en_AU.txt`, SHA-256 `1c1dfb5a2331ec9492b9692917760aff5aaadbb6a4c71dc1fd6eb70a82f185ca`), bundled unmodified, renamed | LicenseRef-SCOWL (permissive: use, copy, modify, distribute and sell, keeping the notice) AND Benjamin Titze's permissive notice AND BSD-3-Clause (Ispell's BSD licence, clause 4 removed with Geoff Kuenning's permission) | Embeddable | The upstream README with the full copyright and licence notices (SCOWL, Ispell BSD, Benjamin Titze); shown in About |
 
+## encoderCraft: Brazilian Portuguese rows, part 3 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `Exported {count} preset(s)` to `Not currently encoding.`.
+The English was checked against `encoderCraft@51d14bfe`, and for 2 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
+
 ## WordCraft: Arabic rows for the Macros, Create Source, Language data and Custom Document Properties labels
 
 @tlomts-dev contributed seven Arabic (`ar`) rows to `locales/ar/wordcraft.tsv` (`Run`, `Corporate Author`, `Language data`, `Language Packs`, `Install Language Pack`, `Remove Language Pack`, `Custom Document Properties`) for labels that showed in English in the Arabic interface, AI-assisted with Claude Code and written from the plain meaning of the English, in the terminology the file already uses (`Author`, `Properties`, `Remove`, `Language`, and `Run` as in the PdfCraft catalog). No other product's localisation was consulted. @salehnemari-max, the catalog's Arabic author and a native speaker, read the seven rows and approved them as they are; they match the terms already in the catalog.
+
+## encoderCraft: Brazilian Portuguese rows, part 4 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `of {total}` to `Set In (I)`. The English was checked against
+`encoderCraft@51d14bfe`, and for 5 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
 
 ## WordCraft: Arabic rows for 23 command and ribbon labels
 
@@ -392,6 +611,20 @@ Adds 74 original Hebrew translations for active PhotoCraft Preferences UI:
 - 20 `@id` rows: 10 active setting labels and help, the RAW Defaults page title, and 9 built-in preferences framework words. The framework words stay in PhotoCraft’s own catalog so the shared Hebrew vocabulary for other Craft apps is unchanged.
 
 The two active preference alerts already proposed in craft-i18n#473 are intentionally excluded to avoid duplicate rows. English source: `photocraft@fe6b6aef4c7e44bafc8152e521e64edabc16f757` and `craft-libs@a7ad9b7039edd9fdde0fe497af2b24a513a431ac`. PR #675 was used only to identify candidate setting IDs. Translations were written from the plain meaning of the English source; no other product’s localisation or UI was consulted. AI-assisted with ChatGPT (OpenAI) by @nocturney; independent native-speaker review and installed Hebrew RTL UI verification are pending.
+## GridCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+572 rows of `locales/pt-br/gridcraft.tsv`, from `(password)` to `Fixed-declining-balance depreciation for…`. The
+English was checked against `gridcraft@04a1d839` and craft-libs. They were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 572 are listed in `drafts/pt-br/`.
+
+## encoderCraft: Brazilian Portuguese rows, part 5 of 5 (2026-12-24)
+
+125 rows of `locales/pt-br/encodercraft.tsv`, from `Set Out (O)` to `✂ Crop Tool`. The English was checked
+against `encoderCraft@51d14bfe`, and for 13 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 125 are listed in `drafts/pt-br/encodercraft.tsv`.
 
 ## PhotoCraft: DDS import options
 
@@ -404,13 +637,48 @@ from the English meaning; no native-speaker review is recorded. No translations
 were newly authored during migration. PhotoCraft's former `sr` catalog maps to
 `sr-latn`, following the existing migration rules.
 
+## FilmCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
+
+99 rows of `locales/pt-br/filmcraft.tsv`, from `1 frame ({seconds} s)` to `Left margin`. The English was checked
+against `filmcraft@5a1dcee9`, and for 13 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 42 keep the wording of
+`crates/ui-egui/src/i18n/pt-br.tsv` at `filmcraft@5a1dcee991cd920338c7fa9eb81d4581a9d2da61`, under MIT OR
+Apache-2.0, by FilmCraft contributors. AI assistance for these rows is not stated there, and their credits stay
+in that file's history. 11 more started from that wording and were reworded in review, AI-assisted. The other 46
+were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 99 are listed in
+`drafts/pt-br/filmcraft.tsv`.
+
 ## PhotoCraft: Italian rows from photocraft#9889 and #8928 (moved after the cutover)
 
 Fabio D'Alessandro (@fabiodalez-dev) wrote 31 new Italian (`it`) rows in `locales/it/photocraft.tsv` and corrected 3, AI-assisted and reviewed row by row by the translator, a native speaker. They come from storytold/photocraft#9889 (Histogram panel options and statistics, the CPU rendering status, the font picker's empty result, line arrowheads and the preset group prompt on import) and #8928 (Delete Hidden Layers and the Warming and Cooling filter presets), brought across with `tools/sync_app.py ../photocraft 5d9c57e` from those branches, without #9889's Update and Restart and Release Notes rows, which PhotoCraft main no longer uses. The corrections: Sharpening (Camera Raw's section) was "Contrasto" and is now "Nitidezza"; Preview size and Print preview image were still in English. Every row was written from the plain meaning of the English, in the terms the catalog already uses (Sostituisci, predefiniti, Istogramma); no other product's localisation was consulted or copied.
 
+## FilmCraft: Brazilian Portuguese rows, part 2 of 2 (2026-12-24)
+
+99 rows of `locales/pt-br/filmcraft.tsv`, from `Line {current} of {total}` to
+`{n} Script-linked clip(s) still need review. Select each remaining source to relink.`. The English was checked
+against `filmcraft@5a1dcee9`, and for 5 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 42 keep the wording of
+`crates/ui-egui/src/i18n/pt-br.tsv` at `filmcraft@5a1dcee991cd920338c7fa9eb81d4581a9d2da61`, under MIT OR
+Apache-2.0, by FilmCraft contributors. AI assistance for these rows is not stated there, and their credits stay
+in that file's history. 5 more started from that wording and were reworded in review, AI-assisted. The other 52
+were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. No native-speaker review of these rows is recorded. 99 are listed in
+`drafts/pt-br/filmcraft.tsv`.
+
 ## TextureCraft initial migration
 
 The `texturecraft.tsv` catalogs for ar, de, es, fr, it, ja, ko, pt-br and zh-hans were migrated from [TextureCraft `21856d778347e13857f65c8f1107170797bd070f`](https://github.com/storytold/texturecraft/tree/21856d778347e13857f65c8f1107170797bd070f/crates/ui-egui/src/i18n), MIT OR Apache-2.0. Original wording and contributor credits remain in the upstream history. Migration tooling was AI-assisted; no new translations were authored and no additional native-speaker review was performed. Every original row was checked against the resolved app and shared catalogs. Tracked in storytold/texturecraft#419.
+
+## FontCraft: Brazilian Portuguese rows (2026-12-24)
+
+115 rows of `locales/pt-br/fontcraft.tsv`, from
+`A source you add isn't reviewed: add only indexes you trust. Every font is still ch…` to `{n} glyph`. The
+English was checked against `fontcraft@8822ac91`, and for 26 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 66 are listed in `drafts/pt-br/fontcraft.tsv`. The other 49 `@id` rows cannot be named
+in a draft list.
 
 ## TextureCraft: layer, mask, brush, view and export controls (2026-11-17)
 
@@ -427,6 +695,20 @@ the translations were machine-drafted and invited native-speaker review. LZW and
 ZIP stay identity rows, as in the PSD catalogs. Locales that already had these
 keys (including he, ro and ur) were left unchanged.
 
+## LightCraft: Brazilian Portuguese rows (2026-12-24)
+
+2 rows of `locales/pt-br/lightcraft.tsv`, from `(default)` to `Matching`; the English was checked against
+`lightcraft@45988314`. They were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 2 are
+listed in `drafts/pt-br/lightcraft.tsv`.
+
+## GridCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+569 rows of `locales/pt-br/gridcraft.tsv`, from `Flash Fill` to `Raises a complex number to a power.`. The
+English was checked against `gridcraft@04a1d839` and craft-libs. They were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 569 are listed in `drafts/pt-br/`.
+
 ## WordCraft descriptive feature names (2026-11-08)
 
 The Diagram and Decorative Text labels and related messages were added in `ar`, `bg`,
@@ -441,6 +723,15 @@ was changed to a schema/scheme word so it no longer repeats the Chart label. In 
 equals Chart ("Diagram") by choice, confirmed by @FredApps, a native speaker, in
 craft-i18n#211. In `da` and `hu` it still equals Chart, pending a native speaker's choice.
 
+## PdfCraft: Brazilian Portuguese rows (2026-12-24)
+
+80 rows of `locales/pt-br/pdfcraft.tsv`, from `A CMap maps a character code to a CID above 65535` to
+`Turn off to keep the page display, such as continuous scrolling, in full screen.`. The English was checked
+against `pdfcraft@63e48483`, and for 2 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 80 are listed in `drafts/pt-br/pdfcraft.tsv`.
+
 ## PhotoCraft: Rotate View Left and Right from photocraft#4931
 
 Photocraft #4931, submitted by @FredApps, carried translations of "Rotate View Left" and
@@ -450,6 +741,17 @@ ko, nl, pl, pt-br, ru, sr-latn, tr, uk, vi, zh-hans and zh-hant (sr.tsv became s
 They were written with a coding agent from the plain meaning of the English (the tool was
 not recorded); no native-speaker review has been recorded. Other locales have no rows for
 these keys yet.
+
+## PhotoCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-24)
+
+104 rows of `locales/pt-br/photocraft.tsv`, from `16 Bit` to `Filter for embedded smart objects`. The English
+was checked against `photocraft@f1707fe6`, and for 6 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 3 keep the wording of
+[photocraft#10573](https://github.com/storytold/photocraft/pull/10573)
+(`photocraft@8ba85cde6506f03d5c819e910edb96908f2949e7`), under MIT OR Apache-2.0, by RicSchonfelder,
+AI-assisted. The other 101 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 104 are
+listed in `drafts/pt-br/photocraft.tsv`.
 
 ## TextureCraft: Edit > Project Configuration... (texturecraft #525)
 
@@ -466,9 +768,30 @@ Also adds five info-icon tooltip and note strings of the same window (the mesh p
 format and UV tile hints, and the note that choosing or reimporting a mesh recomputes all channels) to the same nine
 catalogs, with the same AI-assisted origin and no native-speaker review.
 
+## DeckCraft: Brazilian Portuguese rows beyond craft-i18n#816, part 1 of 2 (2026-12-24)
+
+163 rows of `locales/pt-br/deckcraft.tsv`, from `(notes)` to `Inside Vertical Border`: strings the DeckCraft
+catalog in craft-i18n#816 does not have. The English was checked against `deckcraft@d188f9f8`, and for 4
+shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
+reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
+(clean-room). 2 of them were corrected afterwards with Claude Code and have not been reviewed since; they are
+listed in `drafts/pt-br/deckcraft.tsv`.
+
 ## PhotoCraft workspace recovery
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.
+
+## PhotoCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
+
+102 rows of `locales/pt-br/photocraft.tsv`, from `Filter for linked smart objects that are missing` to
+`Rounded Rectangle Tool`. The English was checked against `photocraft@f1707fe6`, and for 17 shared-widget rows
+against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 10 keep the wording of
+[photocraft#10573](https://github.com/storytold/photocraft/pull/10573)
+(`photocraft@8ba85cde6506f03d5c819e910edb96908f2949e7`), under MIT OR Apache-2.0, by RicSchonfelder,
+AI-assisted. 1 more started from that wording and was reworded in review, AI-assisted. The other 91 were
+translated with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English
+(clean-room), AI-assisted. 1 older row that still held the English text is translated the same way. No
+native-speaker review of these rows is recorded. All 103 rows are listed in `drafts/pt-br/photocraft.tsv`.
 
 ## Italian Craft Anything wording and additional strings
 
@@ -477,6 +800,18 @@ The two panel layout recovery messages were migrated from PhotoCraft commit `786
 - Partial catalog: 368 app-specific rows covering the 219 revised UI values, all 148 prepared additional strings and the corrected capture-inventory noun phrase. 0 equivalent rows are supplied by the existing Italian common catalog and are not duplicated.
 - Keys, placeholders, escapes and trailing ellipses are preserved; technical terms stay in English. Written from the meaning of the English, without consulting another product's localisation.
 - These rows do not wire Craft Anything to craft-i18n or update its release pin. They become visible only after the app adopts/syncs this catalog through the upstream workflow.
+
+## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-24)
+
+102 rows of `locales/pt-br/photocraft.tsv`, from `Same as Source` to `{what}: {n} Image Assets output failed`.
+The English was checked against `photocraft@f1707fe6`, and for 10 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 10 keep the wording of
+[photocraft#10573](https://github.com/storytold/photocraft/pull/10573)
+(`photocraft@8ba85cde6506f03d5c819e910edb96908f2949e7`), under MIT OR Apache-2.0, by RicSchonfelder,
+AI-assisted. The other 92 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. 1 older row that still held the English text is translated the
+same way. No native-speaker review of these rows is recorded. All 103 rows are listed in
+`drafts/pt-br/photocraft.tsv`.
 
 ## DesignCraft: Adjust Layout (designcraft#2811)
 
@@ -494,6 +829,13 @@ other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec7
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
 
+## GridCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+571 rows of `locales/pt-br/gridcraft.tsv`, from `Raises a number to a power.` to `— {steps} steps`. The English
+was checked against `gridcraft@04a1d839` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 571 are listed in `drafts/pt-br/`.
+
 ## DesignCraft: Hungarian release captions (2026-12-10)
 
 Seventeen rows from @macrobi's [DesignCraft #2268](https://github.com/storytold/designcraft/pull/2268)
@@ -501,6 +843,30 @@ Seventeen rows from @macrobi's [DesignCraft #2268](https://github.com/storytold/
 This includes a DesignCraft-only override for Open Recent. Six matching rows are reused from
 `locales/hu/common.tsv`; the common catalog is unchanged.
 @macrobi, a native Hungarian speaker, reviewed the wording of all 17 migrated translations.
+## PdfCraft: Brazilian Portuguese rows left in English (2026-12-25)
+
+14 rows of `locales/pt-br/pdfcraft.tsv` whose translation was still the English text. For 8 of them, from `Load
+to edit` to `To print this large file…`, the wording was proposed by `MarcusDF1975`, with help from ChatGPT, in
+a comment on craft-i18n#194; one was changed to quote the button it names. `Runtime` was translated with Claude
+Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. The
+other 5 rows were removed, so the app shows the translation `common.tsv` already has. No native-speaker review
+of these rows is recorded. 9 are listed in `drafts/pt-br/pdfcraft.tsv`.
+
+## VectorCraft: Brazilian Portuguese rows, part 1 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`a path, then move and click to place its overall width or height  |` to
+`` `charDirection` must be "default", "leftToRight" or "rightToLeft" ``. The English was checked against
+`vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 90 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 45 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## VectorCraft Chinese catalogs brought up to date
 
@@ -516,6 +882,20 @@ omitting `Pixel` and `RGB` because they override shared strings.
 The report's one other entry, the RTF start message, has an unclosed `{` that no `@msg` template
 can match, so it has no row. The app's `@msgplural` rows are not carried over, since the catalog
 format has no `@msgplural` context.
+
+## VectorCraft: Brazilian Portuguese rows, part 2 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` `circle` is past the last circle found ({found}) `` to
+`` `hAlign` must be default, left, center or right ``. The English was checked against `vectorcraft@a12ab85c`.
+94 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 42 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## CADCraft & StencilCraft: `pt-br` parity additions
 
@@ -536,6 +916,20 @@ catalog are removed. @dotCooCoo ported the rows and corrected about 420 of them 
 names, menu paths and the terms above). The port and those corrections were AI-assisted.
 No native-speaker review of the port or of those corrections is recorded.
 
+## VectorCraft: Brazilian Portuguese rows, part 3 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` `handles` is empty `` to
+`` `outputKinds` needs plug-in API level {OUTPUT_KINDS_API}: give `api` {OUTPUT_KINDS_… ``. The English was
+checked against `vectorcraft@a12ab85c`. 88 keep the wording of VectorCraft's own `pt-br` catalog, as it stands
+in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 1 more started from that wording and was reworded
+in review, AI-assisted. The other 50 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft Persian catalog
 
 `locales/fa/vectorcraft.tsv` is a new catalog of 11,339 rows covering VectorCraft's interface strings at
@@ -548,13 +942,63 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 `@msg` template, and the app's `@msgplural` rows are not carried over, since the catalog format has no
 `@msgplural` context.
 
+## VectorCraft: Brazilian Portuguese rows, part 4 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` `pageSize` must be one of {_1} `` to
+`` `text` must be at most {MAX_CHARS} characters ``. The English was checked against `vectorcraft@a12ab85c`. 93
+keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 44 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## MaterialCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+450 rows of `locales/pt-br/materialcraft.tsv`, from `(checker)` to `Frame Color`. The English was checked
+against `materialcraft@90845e4b` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 450 are listed in `drafts/pt-br/`.
+
 ## CADCraft: Hebrew search, command aliases and drafting commands (2026-11-21)
 
 56 original Hebrew CADCraft translations contributed by @nocturney with ChatGPT assistance. Built clean-room from the English source keys with no copying from other localized products. Source keys, unique keys, placeholders and ellipsis validated; independent native-speaker and live RTL CAD UI review pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 5 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`` `text` must be one line, without line breaks or other control characters `` to
+`` `{key}` must be [x, y, width, height]: four finite numbers, width and height not ne… ``. The English was
+checked against `vectorcraft@a12ab85c`. 93 keep the wording of VectorCraft's own `pt-br` catalog, as it stands
+in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 43 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## CADCraft: Hebrew drawing units, plot and page settings (2026-11-21)
 
 70 original clean-room Hebrew CADCraft translations by @nocturney, AI-assisted (ChatGPT). English source keys from the shared craft-i18n catalogs; placeholders and duplicate keys validated. No independent native-speaker or running RTL GUI QA is claimed.
+
+## VectorCraft: Brazilian Portuguese rows, part 6 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` `{key}` must be [x, y] `` to
+`` `{other}` doesn't search the installed fonts ``. The English was checked against `vectorcraft@a12ab85c`. 84
+keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 1 more started from that wording and was reworded
+in review, AI-assisted. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## CADCraft: Hebrew backup, save warnings and DXF retention (2026-11-21)
 
@@ -564,30 +1008,133 @@ because draft lists cannot contain `@id` rows. The RTF start message has no row,
 
 18 clean-room Hebrew translations by @nocturney, AI-assisted (ChatGPT). Each English source/context key checked against the official multilingual catalogs and the existing Hebrew proposal (#42); no duplicate keys. Placeholders and ellipses validated. Independent native-speaker and live RTL GUI testing not recorded.
 
+## VectorCraft: Brazilian Portuguese rows, part 7 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` `{panel}` has no display sizes to cycle `` to
+`a layer's name has at most {MAX_LAYER_NAME} characters`. The English was checked against
+`vectorcraft@a12ab85c`. 78 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 57 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## ArtCraft Launcher: Hebrew launcher updates, navigation and Linux package notices (2026-11-21)
 
 16 clean-room Hebrew translations by @nocturney, AI-assisted (ChatGPT). Each English source/context key checked against the official multilingual catalogs and the existing Hebrew proposal (#42); no duplicate keys. Placeholders and ellipses validated. Independent native-speaker and live RTL GUI testing not recorded.
+
+## VectorCraft: Brazilian Portuguese rows, part 8 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `a layer's relative object must be a layer or a document` to
+`a style name must be a string`. The English was checked against `vectorcraft@a12ab85c`. 88 keep the wording of
+VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 49 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## FilmCraft, VectorCraft, and CADCraft: Hebrew export, block-library, and menu additions (2026-11-25)
 
 50 clean-room Hebrew additions (9 in FilmCraft from `filmcraft@740adb3`, 10 in VectorCraft from `vectorcraft@01c602d` and `vectorcraft@8b0b808`, and 31 in CADCraft from `cadcraft@0d4b100`) contributed by @nocturney (AI-assisted) and integrated in #42 by @hrb9 with gender-neutral and suite-terminology adjustments (`cadcraft.tsv` block-library instructions and `Keyboard Shortcuts...`). Independent native-speaker review pending.
 
+## MaterialCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+460 rows of `locales/pt-br/materialcraft.tsv`, from `Frame description` to `Quadrant`. The English was checked
+against `materialcraft@90845e4b` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 460 are listed in `drafts/pt-br/`.
+
+## VectorCraft: Brazilian Portuguese rows, part 9 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `a style name must be at most {MAX_STYLE_NAME} characters` to
+`` an importer always gets an import's budget: leave `budget` out ``. The English was checked against
+`vectorcraft@a12ab85c`, and for 6 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 65 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 5 more started from that wording and were reworded
+in review, AI-assisted. The other 69 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## CADCraft: Hebrew dialog, manager, settings, and recovery additions (2026-11-26)
 
 120 clean-room Hebrew CADCraft rows (52 consolidated by @nocturney in `hrb9/craft-i18n#9` against `cadcraft@12eef227` plus 68 source-backed rows from `cadcraft@0d4b100`, `cadcraft@29baf193`, `cadcraft@414e5442`, and `cadcraft#3210` at `33e4068f`, covering alias import, right-click/update/options settings, find/hatch, PDF import, Dimension Style Manager, Block Attribute Manager, Named Viewports, autosave/fault recovery notices, WCS migration, and drawing-dialog labels) contributed by @nocturney (AI-assisted; `Type something to find` carried from `cadcraft#3210` by @hrb9). Verified against `cadcraft` `origin/main`; independent native-speaker and live RTL validation pending.
+
+## VectorCraft: Brazilian Portuguese rows, part 10 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` an importer declares 1 to {MAX_EXTENSIONS} `extensions` ``
+to `Attack`. The English was checked against `vectorcraft@a12ab85c`, and for 4 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 86 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 1 more started from that wording and was reworded
+in review, AI-assisted. The other 52 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## FilmCraft: Hebrew Script window incremental sync (2026-11-27)
 
 20 existing clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT; saved in `nocturney/filmcraft@5016dc02`), synced from `filmcraft@71e9bbf8` (base `a3b8b29c`; two incremental syncs), source strings checked at official `filmcraft@7b8e522d` after `filmcraft#2726` merged. Existing translations and contributor provenance preserved. Independent native-speaker and running RTL review pending; no new translation count. This is a scoped incremental contribution, not the final app cutover sync.
 
+## DeckCraft: Brazilian Portuguese rows beyond craft-i18n#816, part 2 of 2 (2026-12-24)
+
+162 rows of `locales/pt-br/deckcraft.tsv`, from `Inspect Presentation` to `◀ Previous`: strings the DeckCraft
+catalog in craft-i18n#816 does not have. The English was checked against `deckcraft@d188f9f8`, and for 3
+shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
+reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
+(clean-room). 3 of them were corrected afterwards with Claude Code and have not been reviewed since; they are
+listed in `drafts/pt-br/deckcraft.tsv`. `Pitch` was also corrected afterwards, with
+wording chosen by Lucas Batista.
+
 ## CADCraft: Hebrew current catalog reconciliation (2026-11-27)
 
 84 existing Hebrew draft rows from @hrb9’s CADCraft #3284 (900bac86), checked against CADCraft main a3ed0682; shared prior source coverage also includes @nocturney’s CADCraft #3210 (33e4068f, AI-assisted). 19 imperative labels refined to Hebrew action nouns (plus 3 pre-existing `Bring ...` labels in CADCraft and VectorCraft) reviewed by @hrb9; AI-assisted translations with independent native-speaker and live RTL validation still pending.
+
+## VectorCraft: Brazilian Portuguese rows, part 11 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`` attribute `{key}` must be average or userDefined, not {v} `` to
+`can't add the editing data for other apps: {why}`. The English was checked against `vectorcraft@a12ab85c`, and
+for 1 shared-widget row against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 93 keep the wording of
+VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 8 more started from that wording and were reworded
+in review, AI-assisted. The other 38 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## CADCraft: Hebrew text justification and height matching (2026-12-07)
 
 Five original clean-room Hebrew translations prepared by @nocturney with ChatGPT assistance, from the English prompts and keyword in `cadcraft@1dab966fad8ca5b47dc90700a04b37eebc254b5a`, `crates/engine/src/cmd/text_justify.rs` (lines 337, 518–528). Independent native-speaker and live RTL validation pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 12 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `can't edit the written PDF: {why}` to
+`Choose a .js, .mjs or .jsx script`. The English was checked against `vectorcraft@a12ab85c`. 63 keep the wording
+of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 5 more started from that wording and were reworded
+in review, AI-assisted. The other 71 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## ArtCraft Launcher: Hebrew catalog reconciliation (2026-12-08)
 
@@ -603,6 +1150,27 @@ not new translation. All existing Hebrew catalog rows are unchanged.
 Two shared keys already proposed in #170 and #657 are deliberately excluded
 to avoid redundant app overrides. Independent review and live RTL verification
 of the imported rows in the reconciled catalog are pending.
+
+## VectorCraft: Brazilian Portuguese rows, part 13 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Choose Align To at playback` to `Conic gradient`. The English
+was checked against `vectorcraft@a12ab85c`, and for 5 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 84 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 1 more started from that wording and was reworded
+in review, AI-assisted. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## MaterialCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+451 rows of `locales/pt-br/materialcraft.tsv`, from `Quick nodes` to `{width} × {height} draft`. The English was
+checked against `materialcraft@90845e4b` and craft-libs. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 451 are listed in `drafts/pt-br/`.
 
 ## CADCraft: Hebrew Write Block and plot style table menus (2026-12-08)
 
@@ -622,6 +1190,21 @@ draft list cannot name an override of a shared string. One more row from that fi
 catalog does. The app's 56 `@msgplural` rows are not carried over, since the catalog format has no
 `@msgplural` context, and neither is one `@msg` row whose unclosed `{` can never match.
 
+## VectorCraft: Brazilian Portuguese rows, part 14 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `connect end must be "start" or "end"` to `Dash Trail`. The
+English was checked against `vectorcraft@a12ab85c`, and for 5 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 77 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 8 more started from that wording and were reworded
+in review, AI-assisted. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. 1 older row about Data Recovery now names the File
+Handling page as its label does. No native-speaker review of these rows is recorded. 139 are listed in
+`drafts/pt-br/vectorcraft.tsv`.
+
 ## PhotoCraft Info panel labels (2026-11-17)
 
 The `Proof Color`, `HSL Color` and `Info Panel Options` rows in az, bs, he,
@@ -639,6 +1222,20 @@ in the corresponding PhotoCraft Draft lists.
 (`vectorcraft@9b3fc0948ddee49e1bc4bc2394e3fb838d48f133`) and established Hebrew catalog terms.
 Original clean-room credit, source/context keys, placeholders and draft entries are retained.
 No new coverage is claimed. Independent native-speaker and live RTL review are pending.
+## VectorCraft: Brazilian Portuguese rows, part 15 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Dash:` to
+`Draws the ends of direction handles as solid dots, hollow dots or larger solid dots.`. The English was checked
+against `vectorcraft@a12ab85c`, and for 2 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 74 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 7 more started from that wording and were reworded
+in review, AI-assisted. The other 58 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## VectorCraft: remaining Hebrew rows (2026-12-10)
 
@@ -649,6 +1246,21 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## VectorCraft: Brazilian Portuguese rows, part 16 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`Draws the grid as lines, or as dots along the major gridlines at each subdivision.` to
+`executeMenuCommand needs a menu command, as a string`. The English was checked against `vectorcraft@a12ab85c`,
+and for 4 shared-widget rows against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 78 keep the wording
+of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. The other 61 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## VectorCraft: Swedish rows from vectorcraft#8834 (2026-12-12)
 
@@ -685,6 +1297,27 @@ message with an unclosed `{` stays out of this catalog.
 Three rows take VectorCraft's Swedish Pathfinder wording from `vectorcraft@811b38c731`.
 Both command labels use `Kontur`, as does the warning about removing unpainted artwork.
 
+## VectorCraft: Brazilian Portuguese rows, part 17 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `executeMenuCommand: no command {id}` to
+`flipProfile must be along|across, got {o}`. The English was checked against `vectorcraft@a12ab85c`. 72 keep the
+wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 64 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## PhotoCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+512 rows of `locales/pt-br/photocraft.tsv`, from `% of height` to `Favorite`. The English was checked against
+`photocraft@28653552` and craft-libs. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 512 are listed in `drafts/pt-br/`.
+
 ## VectorCraft: Hebrew rows from vectorcraft#11845 (2026-12-12)
 
 59 rows of `locales/he/vectorcraft.tsv` (58 interface rows and the `@id` row `file.close`) come from the
@@ -718,6 +1351,20 @@ Seventeen more rows were added from the plain meaning of their English source te
 assistance from Copilot App. They are also clean-room drafts, have not been reviewed by a native
 speaker, and are listed in `drafts/hi/common.tsv`.
 
+## VectorCraft: Brazilian Portuguese rows, part 18 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Flips objects across an axis through a reference point.` to
+`` give `{a}` and `{b}` ``. The English was checked against `vectorcraft@a12ab85c`, and for 1 shared-widget row
+against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 86 keep the wording of VectorCraft's own `pt-br`
+catalog, as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 49 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## VectorCraft: Bengali core workflow (2026-12-11)
 
 68 new rows covering Type, Character, Paragraph, artboards, and export in
@@ -725,6 +1372,19 @@ speaker, and are listed in `drafts/hi/common.tsv`.
 were written clean-room from the English meaning, using shared Bengali
 terminology. English keys were checked against `vectorcraft@142d6534f27c6f374953b011e91e4c1d4c1f5a44`.
 No native speaker reviewed these rows. Eligible rows are listed as Drafts.
+
+## VectorCraft: Brazilian Portuguese rows, part 19 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `` give `{key}` or `{other}`, not both `` to
+`hiddenObjects {v}: "layer" (the default), "omit" or "visible"`. The English was checked against
+`vectorcraft@a12ab85c`. 89 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. The other 50 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## VectorCraft Telugu starter catalog (2026-12-11)
 
@@ -743,6 +1403,27 @@ listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 
 @wojko6 contributed four Polish translations of Linux app chooser errors, written from the
 English source with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+## VectorCraft: Brazilian Portuguese rows, part 20 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Hide Corner Widget for Angles Greater Than` to
+`invalid brush: {e}`. The English was checked against `vectorcraft@a12ab85c`, and for 3 shared-widget rows
+against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 71 keep the wording of VectorCraft's own `pt-br`
+catalog, as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 66 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## PhotoCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+506 rows of `locales/pt-br/photocraft.tsv`, from `File Extension` to `Remove existing scale markers?`. The
+English was checked against `photocraft@28653552` and craft-libs. They were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 498 are listed in `drafts/pt-br/`. The other 8 are `@id` rows
+or strings other locales hold in `common.tsv`, which a draft list cannot name.
 
 ## WordCraft recent document dates
 
@@ -757,6 +1438,19 @@ Weblate. Weblate omits `@id` rows. Native speakers can review `age.nowShort` dir
 `locales/<locale>/wordcraft.tsv`. It means “Just now” in WordCraft’s Recent list.
 To record a review, open a pull request that adds the locale and review outcome to
 this section and includes any correction to the catalog.
+
+## VectorCraft: Brazilian Portuguese rows, part 21 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `invalid color` to `` layer `{name}` has no art to export ``.
+The English was checked against `vectorcraft@a12ab85c`. 96 keep the wording of VectorCraft's own `pt-br`
+catalog, as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 39 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## German FontCraft catalog
 
@@ -786,6 +1480,15 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 `locales/he/common.tsv` for `Display`, `Format`, `Letter`, and `Light`, plus 38 strings held in other
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
+
+## VectorCraft: Brazilian Portuguese rows, part 22 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `layer must name a layer or sublayer` to `Materials`; the
+English was checked against `vectorcraft@a12ab85c`. 74 carry over the wording of the `pt-br` catalog in
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431) (`vectorcraft@776c04d7`) by VectorCraft
+contributors. The other 65 were translated with Claude Code for Lucas Batista (@batistalucasv) from the plain
+meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 139 are
+listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## VectorCraft: French EPS layer warning from vectorcraft#12599 (2026-12-18)
 
@@ -823,6 +1526,18 @@ meaning. No native speaker has reviewed them. 105 of the rows are listed as
 Drafts in `drafts/<locale>/vectorcraft.tsv`. A draft list can't name the other
 128, which await review too: 97 `@id` rows, and 31 `Browse`, `Category`,
 `Source` and `System` rows, which are shared strings.
+## VectorCraft: Brazilian Portuguese rows, part 23 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `matrix must be a Matrix with a finite {k}` to `Mist`. The
+English was checked against `vectorcraft@a12ab85c`, and for 3 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 104 keep the wording of VectorCraft's own `pt-br`
+catalog, as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. The other 35 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## VectorCraft: variable fonts in the Fonts panel (2026-12-25)
 
@@ -836,12 +1551,34 @@ which had none. The correction is `Sample` in `sv`, which was a verb. No native
 speaker has reviewed them. `Sample` stays listed as a Draft in
 `drafts/sv/vectorcraft.tsv`; a draft list can't name the 32 `@id` rows.
 
+## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.
+The English was checked against `photocraft@28653552` and craft-libs. They were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 510 are listed in `drafts/pt-br/`. The other 1 are `@id` rows
+or strings other locales hold in `common.tsv`, which a draft list cannot name.
+
 ## Japanese Up and Down
 
 One corrected and three new `ja` rows: the shared `Down` ("下へ", the pair of `Up` "上へ"), the names of the
 Up and Down keys (`kbd.up`, `kbd.down`) and WordCraft's own `Down`, which keeps its present wording. Written by
 @mOqOm with Claude Code, AI-assisted, from the plain meaning of the English; no other product's localisation
 was consulted. Not yet reviewed by a native speaker.
+
+## VectorCraft: Brazilian Portuguese rows, part 24 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Mixed` to `No cut lines are among the given objects.`. The
+English was checked against `vectorcraft@a12ab85c`, and for 5 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 94 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 42 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## WordCraft: the indent unit in characters (storytold/wordcraft#6065)
 
@@ -857,6 +1594,21 @@ product's localisation consulted. **No native speaker has reviewed these rows.**
 5 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
 Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
 
+## VectorCraft: Brazilian Portuguese rows, part 25 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `No cut lines are in the document.` to
+`no selected object fits on the sheet`. The English was checked against `vectorcraft@a12ab85c`, and for 2
+shared-widget rows against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 87 keep the wording of
+VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 7 more started from that wording and were reworded
+in review, AI-assisted. The other 45 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## WordCraft Hebrew paragraph spacing preset: Open (2026-11-22)
 
 One original Hebrew `spacing / Open` catalog row distinguishes the Paragraph Spacing
@@ -865,6 +1617,20 @@ preset from File > Open. Its meaning is taken from WordCraft's current
 translation. Drafted with AI assistance from the English meaning; independent
 native-speaker review and a live WordCraft screenshot have not been performed.
 Contributor: @nocturney.
+
+## VectorCraft: Brazilian Portuguese rows, part 26 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `no selected or given object has a visible 3D effect` to
+`not JSON: {e}`. The English was checked against `vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 93 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 6 more started from that wording and were reworded
+in review, AI-assisted. The other 40 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## WordCraft Hebrew: paragraph spacing fields and citation provider controls (2026-11-22)
 
@@ -879,10 +1645,51 @@ Independent native-speaker review, hosted Rust CI and live WordCraft RTL UI
 verification have not been completed. This is a translation source proposal only.
 Contributor: @nocturney.
 
+## VectorCraft: Brazilian Portuguese rows, part 27 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `not the SVG options` to
+`onto, above, below, icon and a column place take no x, y, width or height`. The English was checked against
+`vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 81 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 9 more started from that wording and were reworded
+in review, AI-assisted. The other 49 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## PhotoCraft: Hebrew import, export, layer cleanup and constraints (2026-11-21)
 
 4 original Hebrew strings contributed by @nocturney, AI-assisted (ChatGPT).
 Clean-room based on English source text; source keys, placeholders and duplicates checked. No independently verified native-speaker or live RTL GUI review is claimed.
+
+## Smaller additions: Brazilian Portuguese rows (2026-12-25)
+
+324 rows of `locales/pt-br/`: `craft-launcher.tsv` (15), `designcraft.tsv` (9), `effectcraft.tsv` (12),
+`filmcraft.tsv` (55), `fontcraft.tsv` (3), `lightcraft.tsv` (5), `pdfcraft.tsv` (221), `vectorcraft.tsv` (4).
+The English was checked against `craft-launcher@1bd3896b`, `designcraft@aa3b8c14`, `effectcraft@0eb10c0b`,
+`filmcraft@614a4c11`, `fontcraft@891252d3`, `lightcraft@1483b9bb`, `pdfcraft@3901956f`, `vectorcraft@5626fad6`
+and craft-libs. 11 keep the wording of the Portuguese tables in `craft-launcher@1bd3896b`,
+`designcraft@aa3b8c14`, `lightcraft@1483b9bb` by those apps' contributors. The other 313 were translated with
+Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted.
+No native-speaker review of these rows is recorded. 324 are listed in `drafts/pt-br/`.
+
+## VectorCraft: Brazilian Portuguese rows, part 28 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Opacity mask thumbnails` to
+`Paths: {paths}. Cut: {cut} mm. Travel: {travel} mm. About {minutes} min at {speed}…`. The English was checked
+against `vectorcraft@a12ab85c`, and for 7 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 84 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 51 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## PhotoCraft: Italian rows for strings added since storytold/craft-i18n#267
 
@@ -891,6 +1698,30 @@ Fabio D'Alessandro (@fabiodalez-dev) wrote 253 new Italian (`it`) rows in `local
 ## WordCraft: Italian rows for strings added since storytold/craft-i18n#267
 
 Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `locales/it/wordcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at WordCraft `8a047c33` and are not already proposed in storytold/craft-i18n#267. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Revisioni, Stampa unione, Tabella Design, Record); no other product's localisation was consulted or copied.
+
+## Brazilian Portuguese rows left in English in six catalogs (2026-12-25)
+
+17 rows whose translation was still the English text: `cadcraft.tsv` (10), `effectcraft.tsv` (1),
+`filmcraft.tsv` (1), `photocraft.tsv` (3), `vectorcraft.tsv` (1), `wordcraft.tsv` (1). Translated with Claude
+Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted, reusing
+the terms of the other `pt-br` catalogs. 2 of them were removed instead, because `common.tsv` already has the
+same translation. No native-speaker review of these rows is recorded. 14 are listed in `drafts/pt-br/`,
+13 of them added here.
+
+## VectorCraft: Brazilian Portuguese rows, part 29 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`Pattern fills and strokes transform with the art, unless a transform or the Transfo…` to
+`previewMode must be a DocumentPreviewMode value`. The English was checked against `vectorcraft@a12ab85c`. 88
+keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 47 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: Hebrew Adjust Layout (designcraft#2811)
 
@@ -902,13 +1733,62 @@ Drafted by @nocturney with ChatGPT assistance from the English source text;
 no other product localization was consulted or copied. Independent native-speaker
 review and live RTL verification have not been recorded.
 
+## VectorCraft: Brazilian Portuguese rows, part 30 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `previewMode must be default, pixel or overprint` to
+`Remove Redundant Points`. The English was checked against `vectorcraft@a12ab85c`, and for 2 shared-widget rows
+against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 64 keep the wording of VectorCraft's own `pt-br`
+catalog, as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 71 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew document, page, table and style controls (existing catalog migration)
 
 Migrates 155 previously authored Hebrew rows from [DesignCraft #2670](https://github.com/storytold/designcraft/pull/2670) (head `8176a860ac0dd0fd5dfca40c6242fbccc8f0489f`, @nocturney, AI-assisted), retaining only exact key/value agreements with [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (head `b35df080d747d0f33fa76547063555478d36ae7c`, @hrb9). English keys corroborated in current German and Arabic source tables at `37fac22e965b72896f4c29f47a102c6c20dd2d45`. Shared catalog and pending shared proposals excluded. This is a migration, not new translations; independent native-speaker and live RTL review remain pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 31 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Remove Unused Texts` to
+`Run on its own when the selection, a document or a layer changes`. The English was checked against
+`vectorcraft@a12ab85c`, and for 3 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 61 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. The other 78 were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew typography and paragraph controls (existing catalog migration)
 
 Migrates 41 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 29 verbatim, 12 terminology or clarity refinements with ChatGPT assistance. English keys corroborated in current German and Arabic source tables at 48f8430dcdd0738dc1355e66dfa9a7a8f7380830. Existing app and shared/pending shared rows excluded. New rows listed as Drafts; no independent native-speaker or live RTL review recorded. No other product localization consulted or copied.
+
+## TextureCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+573 rows of `locales/pt-br/texturecraft.tsv`, from `(built in)` to `glow`. The English was checked against
+`texturecraft@b7ce09a0` and craft-libs. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 573 are listed in `drafts/pt-br/`.
+
+## VectorCraft: Brazilian Portuguese rows, part 32 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Run Script` to `` select an object (or pass `id`) ``. The
+English was checked against `vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 78 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 1 more started from that wording and was reworded
+in review, AI-assisted. The other 60 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: Hebrew Links panel controls (existing catalog migration)
 
@@ -918,17 +1798,77 @@ Migrates 12 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/de
 
 Migrates 17 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 14 verbatim, 3 AI-assisted wording refinements. Exact English keys checked in official DesignCraft b216db5047b0161b4a3ab6830048fd4532af1727, crates/ui-egui/src/package_dialog.rs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 33 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `select an object with a 3D effect` to
+`Several menu items match. Choose one from the list.`. The English was checked against `vectorcraft@a12ab85c`,
+and for 1 shared-widget row against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 85 keep the wording
+of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 5 more started from that wording and were reworded
+in review, AI-assisted. The other 49 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew PDF and batch export controls (existing catalog migration)
 
 Migrates 19 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 13 verbatim, six AI-assisted wording refinements. English keys verified against official DesignCraft f64cd7e36966ea668aee5a0a1288653989b303db, crates/ui-egui/src/dialogs/export_forms.rs and export_batch_dialog.rs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## VectorCraft: Brazilian Portuguese rows, part 34 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Shadow Bounds` to `Some scripts were not listed`. The English
+was checked against `vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 66 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 71 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: Hebrew swatches and ink controls (existing catalog migration)
 
 Migrates 28 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); 21 verbatim, 7 AI-assisted wording refinements. Exact English keys verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/swatches.rs and dialogs/color_forms.rs. Tint: wording corrected with ChatGPT assistance from the source 0–100 percent slider, rather than a hue label. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 35 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `some text is hidden or locked, so its fo…` to `Symbol
+Instance Appearance`; the English was checked against `vectorcraft@a12ab85c`. 68 carry over the wording of the
+`pt-br` catalog in [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7`) by VectorCraft contributors. The other 71 were translated with Claude Code for Lucas
+Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
+review of these rows is recorded. 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew separations preview controls
 
 Migrates two unchanged Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2) and adds six AI-assisted Hebrew translations from the English source in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/separations.rs. Existing app, shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## VectorCraft: Brazilian Portuguese rows, part 36 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Symbol Instances` to
+`the circles are too far apart for this gap`. The English was checked against `vectorcraft@a12ab85c`, and for 1
+shared-widget row against `craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 79 keep the wording of
+VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 57 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## TextureCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+574 rows of `locales/pt-br/texturecraft.tsv`, from `Goose-eye twill` to `Save preprocessed scene files`. The
+English was checked against `texturecraft@b7ce09a0` and craft-libs. They were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 574 are listed in `drafts/pt-br/`.
 
 ## DesignCraft: Hebrew glyph panel controls (existing catalog migration)
 
@@ -938,13 +1878,56 @@ Migrates four Hebrew labels from [DesignCraft #3006](https://github.com/storytol
 
 Adds 11 source-backed Hebrew labels for the layer selection, context menu and footer controls, checked in official DesignCraft be6a20731e3a3dc825e795c1652bbc02f099c2e2, crates/ui-egui/src/panels/layers.rs. From @hrb9 DesignCraft #3006 (6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): 6 verbatim and 4 AI-assisted refinements; 1 new AI-assisted translations from English. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 37 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `the circles are too far apart for this gap: raise the gap` to
+`the file is too large`. The English was checked against `vectorcraft@a12ab85c`. 62 keep the wording of
+VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 75 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew conditional text, notes and optical margin controls
 
 Adds 16 source-backed Hebrew labels: 11 verbatim from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four AI-assisted refinements and one AI-assisted English-source translation (Note, consistent with the existing Hebrew PdfCraft catalog). Exact English source callsites checked in official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/conditions.rs, notes.rs and story.rs. Optical Margin Size denotes the type size used for hanging punctuation, not the margin width. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 38 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `the file isn't valid SVG: {e}` to
+`The list of Language packs hasn't been fetched yet: Refresh List gets it.`. The English was checked against
+`vectorcraft@a12ab85c`. 69 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 5 more started from that wording and were reworded
+in review, AI-assisted. The other 65 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew tab stop panel controls
 
 Migrates 11 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); ten verbatim and one AI-assisted refinement for the leader (repeated fill character), based on official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/tabs.rs. Shared and pending shared keys excluded; unchanged X: left to the English fallback. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## VectorCraft: Brazilian Portuguese rows, part 39 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `the list {_1} has no item {k}` to
+`The printer's paper sizes are still loading; try Print again in a moment.`. The English was checked against
+`vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 74 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 6 more started from that wording and were reworded
+in review, AI-assisted. The other 59 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: Hebrew data merge controls (existing catalog migration)
 
@@ -954,17 +1937,82 @@ Migrates 19 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/
 
 Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted wording refinements. Exact callsites checked in official DesignCraft b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/library.rs. The empty-library hint uses the same label as the Add Selection button. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 40 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`the profile question changed since it was asked: answer the question it asks now` to `the subpath is closed`.
+The English was checked against `vectorcraft@a12ab85c`, and for 2 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 83 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 54 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## TextureCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+565 rows of `locales/pt-br/texturecraft.tsv`, from `Save Preset` to `{width}x{height} (Texture Set size)`. The
+English was checked against `texturecraft@b7ce09a0` and craft-libs. They were translated with Claude Code for
+Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No
+native-speaker review of these rows is recorded. 565 are listed in `drafts/pt-br/`.
+
 ## DesignCraft: Hebrew hyperlink, bookmark and article panels
 
 Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted refinements. The official DesignCraft source b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/interactive.rs, establishes that PDF outline refers to the bookmark tree and articles are created from selected objects. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## VectorCraft: Brazilian Portuguese rows, part 41 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `the subpath is closed or too short to close` to
+`There is no window to show the dialog in.`. The English was checked against `vectorcraft@a12ab85c`. 69 keep the
+wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 4 more started from that wording and were reworded
+in review, AI-assisted. The other 66 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: clarify Hebrew tab-stop controls
 
 Six AI-assisted corrections to existing draft rows, consistent with the Hebrew WordCraft catalog terminology for tab stops. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/tabs.rs, distinguishes tab-stop alignment and removal from editing tab characters; the Repeat Tab regression test shows additional stops at equal intervals. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending.
 
+## VectorCraft: Brazilian Portuguese rows, part 42 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`These changes belong to the document this dialog was opened for.` to `Toolbar: Remove Command`. The English was
+checked against `vectorcraft@a12ab85c`, and for 3 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 66 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 70 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew paragraph keep options
 
 Eight source-backed draft rows for paragraph pagination controls, from official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs. Four labels reused verbatim from @hrb9 DesignCraft #3006 (6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); three AI-assisted refinements and one new translation (Keep with Previous). Keep with Next sets how many lines are kept with the next paragraph, not the next lines; Keep with Previous keeps the paragraph with the preceding paragraph. Shared and pending shared rows excluded. Independent native-speaker and live RTL review pending.
+
+## VectorCraft: Brazilian Portuguese rows, part 43 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `Toolbar: Rename Button` to `` unknown blend mode `{b}` ``. The English was
+checked against `vectorcraft@a12ab85c`, and for 2 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 52 keep the wording of VectorCraft's own `pt-br` catalog, as it stands
+in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft contributors, with
+the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337 and vectorcraft#6338 and that
+dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not stated there, and their credits stay in that
+file's history. 10 more started from that wording and were reworded in review, AI-assisted. The other 77 were translated with
+Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. The older
+trapping rows (shared, PhotoCraft and VectorCraft) now read `Trapping`. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: clarify object placement terminology
 
@@ -974,17 +2022,85 @@ Two AI-assisted refinements of existing draft rows. Official DesignCraft 4a5e921
 
 Nine source-backed draft rows migrated from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): eight existing translations and one AI-assisted refinement (Outside Gutter, distinct from the spacing between the split columns). Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, uses the paragraphLayout context for the three layout choices and context-free spacing labels. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 44 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `unknown blend mode {b}` to
+`` variable `{_1}` starts or ends with white space or holds a control character, which… ``. The English was
+checked against `vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 93 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 3 more started from that wording and were reworded
+in review, AI-assisted. The other 43 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: Hebrew paragraph border and shading controls
 
 Eight source-backed draft rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): one verbatim translation and seven AI-assisted refinements. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, verifies the gap between stroke marks, gap tint and overprint, em-box edges, adjacent paragraph merging, shading clipping and nonprinting/export exclusion. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
+
+## ToonCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
+
+399 rows of `locales/pt-br/tooncraft.tsv`, from `fr` to `Grain strength`. The English comes from the `de`
+catalog in this repository; the app source is not public, so it was not checked there. They were translated with
+Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted.
+No native-speaker review of these rows is recorded. 399 are listed in `drafts/pt-br/`.
+
+## VectorCraft: Brazilian Portuguese rows, part 45 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`` variable `{name}` can't be saved in a variable library: rename it to start with a l… `` to
+`{_1} can't build solids from this art: its symbol instances, blends and clipping gr…`. The English was checked
+against `vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 76 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 7 more started from that wording and were reworded
+in review, AI-assisted. The other 56 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: clarify total ink coverage in separations preview
 
 Two AI-assisted refinements of existing Hebrew draft rows. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/separations.rs (Separations::ink_limit) and crates/ui-egui/src/panels/separations.rs, define the limit as a percentage threshold for total ink coverage, not a limit on the amount of ink in a printer. All Inks selects the composite of every process and spot ink, consistent with the existing Hebrew ink terminology. No new keys or draft status changes. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 46 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from `{_1} can't go beside the source object` to
+`` {key}: unknown setting `{k}` (a paint takes {_1}) ``. The English was checked against `vectorcraft@a12ab85c`.
+78 keep the wording of VectorCraft's own `pt-br` catalog, as it stands in the open
+[vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 1 more started from that wording and was reworded
+in review, AI-assisted. The other 60 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: clarify Unicode glyph search syntax
 
 One AI-assisted refinement of an existing Hebrew draft row. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/glyphs.rs (grid_model and glyph query fixture), explicitly accepts a character or a hexadecimal code prefixed with U+ or u+. The Hebrew label now gives the actual accepted example U+0041 instead of leaving the incomplete prefix at the end of the phrase. The same key is used in the paragraph bullet glyph picker in crates/ui-egui/src/dialogs/paragraph_forms.rs. No new keys, directional controls or draft status changes. Independent native-speaker and live RTL review remain pending.
+
+## VectorCraft: Brazilian Portuguese rows, part 47 of 48 (2026-12-24)
+
+139 rows of `locales/pt-br/vectorcraft.tsv`, from
+`{kind} files have no transparency, and the file would have {what}: flatten it first…` to
+`{std} files embed their fonts, and the file would have one that isn't`. The English was checked against
+`vectorcraft@a12ab85c`, and for 4 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 89 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 9 more started from that wording and were reworded
+in review, AI-assisted. The other 41 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## DesignCraft: consolidated Hebrew draft wording proposals
 
@@ -994,9 +2110,39 @@ Five AI-assisted draft refinements from official DesignCraft commit 4a5e9218db50
 
 Two AI-assisted refinements of existing Hebrew drafts, retaining the original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/doc/src/attrs/para_attrs.rs:85–87 and 178–182, explicitly defines the outside gutter as the inset from the column edges and the overprint option as overprinting the gap colour, not the empty gap. The controls are in crates/ui-egui/src/dialogs/paragraph_forms.rs:169–172 and 840–848. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending. No other product localization consulted or copied.
 
+## VectorCraft: Brazilian Portuguese rows, part 48 of 48 (2026-12-24)
+
+115 rows of `locales/pt-br/vectorcraft.tsv`, from
+`{target} is the file this document was read from, and reading it left things out ({…` to `… {n} more lines`.
+The English was checked against `vectorcraft@a12ab85c`, and for 1 shared-widget row against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. 27 keep the wording of VectorCraft's own `pt-br` catalog,
+as it stands in the open [vectorcraft#14431](https://github.com/storytold/vectorcraft/pull/14431)
+(`vectorcraft@776c04d7abdeeb0acb96fc549ed4a15271875d39`), under MIT OR Apache-2.0. They are by VectorCraft
+contributors, with the terms and sentence case that williangauze, a native speaker, wrote for vectorcraft#6337
+and vectorcraft#6338 and that dotCooCoo continues in vectorcraft#14431. AI assistance for these rows is not
+stated there, and their credits stay in that file's history. 2 more started from that wording and were reworded
+in review, AI-assisted. The other 86 were translated with Claude Code for Lucas Batista (@batistalucasv) from
+the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
+115 are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## DesignCraft: distinguish page transitions from page breaks
 
 Two AI-assisted refinements of migrated Hebrew values, retaining their original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/engine/src/cmd/transitions.rs (page.transition and page.transitions) and crates/doc/src/page.rs (PageTransition and TransitionKind), define timed visual effects for interactive PDF, not page breaks. The two existing keys are now marked as drafts pending independent Hebrew review; no new catalog keys or other changes. No third-party product localization consulted or copied. Installed RTL review remains pending.
+
+## ToonCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
+
+413 rows of `locales/pt-br/tooncraft.tsv`, from `Grain texture` to `Press a key…`. The English comes from the
+`de` catalog in this repository; the app source is not public, so it was not checked there. They were translated
+with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of the English (clean-room),
+AI-assisted. No native-speaker review of these rows is recorded. 413 are listed in `drafts/pt-br/`.
+
+## WordCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
+
+80 rows of `locales/pt-br/wordcraft.tsv`, from `1.5 lines` to `Navigation views`. The English was checked
+against `wordcraft@cc361f18`, and for 7 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 80 are listed in `drafts/pt-br/wordcraft.tsv`.
 
 ## DesignCraft: built-in mojikumi set names (designcraft#3618)
 
@@ -1006,6 +2152,13 @@ Adds four rows to `locales/ja/designcraft.tsv`: the names of DesignCraft's built
 @con3code with AI assistance from the plain meaning of the English, and reviewed by them as a
 native speaker.
 
+## WordCraft: Brazilian Portuguese rows, part 2 of 2 (2026-12-24)
+
+78 rows of `locales/pt-br/wordcraft.tsv`, from `No line` to `{status} (not compared: {items})`. The English was
+checked against `wordcraft@cc361f18`, and for 4 shared-widget rows against
+`craft-libs@8f1676e29ecad3db19e69ddd04c7d7fef7db4bb2`. They were translated with Claude Code for Lucas Batista
+(@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
+these rows is recorded. 78 are listed in `drafts/pt-br/wordcraft.tsv`.
 
 ## VectorCraft Chinese interface additions (vectorcraft#12810)
 
@@ -1066,6 +2219,14 @@ independent native-speaker and live RTL validation are pending.
 
 18 original Hebrew rows by @nocturney with ChatGPT assistance, written from the plain meaning of the English in FilmCraft at `a8cd4562540f1298bc172e3b51acac5076600852` (source: `crates/ui-egui/src/panels/menu_dialogs.rs` and `crates/ui-egui/src/panels/export_mode/settings.rs`). Coverage lead: craft-i18n#701; no wording from other locales was used. Existing Hebrew wording and credits retained. All added rows are listed as Drafts; independent native-speaker review and installed RTL verification remain pending.
 
+## ToonCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
+
+405 rows of `locales/pt-br/tooncraft.tsv`, from `Pressure used when drawing with a mouse` to `“{name}” has
+changes that are not saved.…`. The English comes from the `de` catalog in this repository; the app source is not
+public, so it was not checked there. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 405 are listed in `drafts/pt-br/`.
+
 ## FilmCraft: Hebrew effect selection recovery notices (2026-12-10)
 
 Two additional original Hebrew rows by @nocturney (ChatGPT-assisted), from FilmCraft at `a8cd4562540f1298bc172e3b51acac5076600852`: `crates/ui-egui/src/panels/eyedropper.rs` and `crates/ui-egui/src/panels/effect_controls/values.rs`. The app source establishes the meaning; no other locale wording was used. Existing rows retained. Both are listed as Drafts; native-speaker and installed RTL review pending.
@@ -1113,6 +2274,14 @@ Seven clean-room Hebrew translations authored by ChatGPT for contributor nocturn
 ## PdfCraft: Hebrew image optimization label (2026-12-12)
 
 One clean-room Hebrew translation authored by ChatGPT for contributor nocturney, from the English label in [PdfCraft #9739](https://github.com/storytold/pdfcraft/pull/9739) at [optimize_ui.rs:425](https://github.com/storytold/pdfcraft/blob/58129601742e03edacaaff37b8d1579b25750a46/crates/ui-egui/src/workflows/optimize_ui.rs#L425). No other product localisation consulted or copied. Independent native-speaker and rendered RTL review remain pending; the key is listed in the PdfCraft draft list.
+
+## WordCraft: Brazilian Portuguese rows (2026-12-25)
+
+559 rows of `locales/pt-br/wordcraft.tsv`, from `+Bin` to `−LOC`. The English was checked against
+`wordcraft@18b29644` and craft-libs. They were translated with Claude Code for Lucas Batista (@batistalucasv)
+from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
+recorded. 544 are listed in `drafts/pt-br/`. The other 15 are `@id` rows or strings other locales hold in
+`common.tsv`, which a draft list cannot name.
 
 ## FilmCraft: fit oversized media (2026-12-13)
 
@@ -1206,6 +2375,12 @@ OpenAI Codex added 1,347 rows to `locales/fa/vectorcraft.tsv`, using the plain m
 ## Persian GridCraft catalog
 
 OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv` from the plain meaning of GridCraft's English keys, reusing and adapting this repository's existing Persian terminology. The source is `storytold/gridcraft@d72108677929c225ff39fa6aee0a36da84a64563`: the interface catalogs under `crates/ui-egui/src/i18n/`, function-argument help in `crates/functions/src/params.rs`, and the live function registry exposed by `gridcraft_engine::cmd::formulas::function_list`. The inventory contains 2,198 distinct context/source keys, including 480 function descriptions and 286 argument names; every one resolves through the Persian app or shared catalog. The earlier Quick Analysis entries held here are retained. No other product's translation was consulted or copied. No native speaker has reviewed these additions. The 1,992 eligible app rows are listed in `drafts/fa/gridcraft.tsv`; the 3 shared-key overrides are ineligible for Weblate draft lists and likewise await native-speaker review.
+
+## VectorCraft: `pt-br` knockout wording
+
+7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
+the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
+reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
 
 ## WordCraft: Polish interface additions
 
