@@ -2395,3 +2395,13 @@ The eight German rows use the wording suggested by the reporter in
 [PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance,
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
+
+## RePixel: Simplified Chinese initial catalog
+
+`locales/zh-hans/repixel.tsv` (444 rows) is the first RePixel interface catalog, written
+by @308826163 with DeepSeek V4.1 Flash (opencode), AI-assisted and clean-room from the
+plain meaning of the English interface strings of `juansebsol/re-pixel@a63fc10cf742a21afb65b074521515e71f8fad8f` (the rows
+cover v0.5.0 and the few strings added since), reusing the shared `zh-hans/common.tsv`
+wording where the English matches. No native speaker has reviewed these additions: the
+428 rows eligible for review are listed in `drafts/zh-hans/repixel.tsv`, and the 16 rows
+that override shared strings, which Weblate does not offer, await review too.
