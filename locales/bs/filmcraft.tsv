@@ -42,8 +42,11 @@
 	+ Cmd	+ Cmd
 	+ Opt	+ Opt
 	0 fastest, 8 smallest	0 najbrže, 8 najmanje
+	1 frame ({seconds} s)	1 sličica ({seconds} s)
+	1/2	1/2
 	10 Bit Black Point	10-bitna crna tačka
 	10 Bit White Point	10-bitna bijela tačka
+	10-bit color	10-bitna boja
 	105mm Prime	105 mm prime
 	29.97 fps Drop-Frame	29,97 fps s preskakanjem sličica
 	29.97 fps Non Drop-Frame	29,97 fps bez preskakanja sličica
@@ -65,6 +68,7 @@
 	A cut sequence with transitions, effects and music	Montirana sekvenca s prijelazima, efektima i muzikom
 	A file dialog is already open	Dijalog za datoteke je već otvoren
 	A news-style line that crawls in from the right and leaves at the left.	Linija u stilu vijesti koja ulazi zdesna i izlazi lijevo.
+	A range marker needs a positive duration	Marker raspona zahtijeva pozitivno trajanje
 	A rounded tag that fits its text, with a status dot.	Zaobljena oznaka koja se prilagođava tekstu, s tačkom statusa.
 	A title on a rounded card with a soft shadow.	Naslov na zaobljenoj kartici s mekom sjenom.
 	AAC Audio	AAC zvuk
@@ -81,6 +85,7 @@
 	Active Monitor	Aktivni monitor
 	Adaptive ({bpp} bits per pixel)	Prilagodljivo ({bpp} bita po pikselu)
 	Add a timecode row	Dodaj red vremenskog koda
+	Add and apply	Dodaj i primijeni
 	Add another shortcut	Dodaj još jednu prečicu
 	Add Audio Submix Track	Dodaj audio podmiks traku
 	Add audio submix tracks	Dodaj audio podmiks trake
@@ -89,21 +94,26 @@
 	Add caption at playhead	Dodaj titl na glavu za reprodukciju
 	Add captions	Dodaj titlove
 	Add Chapter Marker…	Dodaj marker poglavlja…
+	Add color	Dodaj boju
+	Add Color Grading to clip	Dodaj gradaciju boja isječku
+	Add Custom Color	Dodaj prilagođenu boju
+	Add custom color	Dodaj prilagođenu boju
+	Add custom color…	Dodaj prilagođenu boju…
 	Add Edit	Dodaj rez
 	Add Edit to All Tracks	Dodaj rez na sve trake
 	Add Flash Cue Marker…	Dodaj marker Flash znaka…
 	Add Frame Hold	Dodaj zadržavanje sličice
 	Add Guide…	Dodaj vodilicu…
 	Add keyframe	Dodaj ključnu sličicu
-	Add Lumetri Color to clip	Dodaj Lumetri boju na klip
 	Add Marker	Dodaj marker
 	Add Marker (M)	Dodaj marker (M)
-	Add media to your project. Drop files anywhere in the window, or choose a source below.	Dodajte medije u projekat. Ispustite datoteke bilo gdje u prozoru ili odaberite izvor ispod.
+	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	Dodajte medije u projekat. Ispustite datoteke ili foldere bilo gdje u prozoru ili odaberite izvor ispod.
 	Add New Caption Track…	Dodaj novu traku titlova…
 	Add Property…	Dodaj svojstvo…
 	Add Range Marker	Dodaj marker raspona
 	Add Range Marker to In and Out	Dodaj marker raspona na ulaz i izlaz
 	Add to Favorites	Dodaj u omiljene
+	Add Track	Dodaj traku
 	Add Tracks	Dodaj trake
 	Add tracks automatically when editing source clips onto the Timeline	Automatski dodaj trake pri montiranju izvornih klipova na vremensku liniju
 	Add Tracks…	Dodaj trake…
@@ -132,6 +142,7 @@
 	All Cameras	Sve kamere
 	All Empty Tracks	Sve prazne trake
 	All Events	Svi događaji
+	All Intra	Samo intra
 	All lines	Sve linije
 	All markers are hidden by the colour filter.	Svi markeri su skriveni filterom boja.
 	All media is online.	Svi mediji su dostupni.
@@ -169,6 +180,7 @@
 	Anchor point	Sidrena tačka
 	Anchor to In Point	Usidri na ulaznu tačku
 	Anchor to Out Point	Usidri na izlaznu tačku
+	Animate zoom, scrolling and menus	Animiraj zumiranje, pomjeranje i menije
 	Animated GIF	Animirani GIF
 	Animated GIF 640×360	Animirani GIF 640×360
 	Anti-aliasing Quality	Kvalitet zaglađivanja ivica
@@ -187,6 +199,7 @@
 	Application shortcuts work whatever panel has focus	Prečice aplikacije rade bez obzira na to koji panel ima fokus
 	Apply a cut at each detected cut point	Primijeni rez na svakoj otkrivenoj tački reza
 	Apply Audio Transition	Primijeni audio prijelaz
+	Apply Color Grading Preset	Primijeni predložak gradacije boja
 	Apply Default Audio Transition	Primijeni zadani audio prijelaz
 	Apply Default Transitions	Primijeni zadane prijelaze
 	Apply Default Transitions to Selection	Primijeni zadane prijelaze na odabir
@@ -232,13 +245,16 @@
 	Audio In Point	Audio ulazna tačka
 	Audio Info	Audio informacije
 	Audio Meters	Audio mjerači
+	Audio Names	Nazivi zvuka
 	Audio on track {t}	Zvuk na traci {t}
 	Audio Only	Samo zvuk
 	Audio only	Samo zvuk
 	Audio Options	Audio opcije
 	Audio Out	Audio izlaz
 	Audio Out Point	Audio izlazna tačka
+	Audio output failed: playing without sound (check Settings > Audio Hardware)	Audio izlaz nije uspio: reprodukcija bez zvuka (provjerite Postavke > Audio hardver)
 	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	Audio izlaz nije uspio: reprodukcija bez zvuka (provjerite Postavke ▸ Audio hardver)
+	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	Audio izlaz ne odgovara: reprodukcija bez zvuka (provjerite Postavke > Audio hardver)
 	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	Audio izlaz ne odgovara: reprodukcija bez zvuka (provjerite Postavke ▸ Audio hardver)
 	Audio Previews:	Audio pregledi:
 	Audio Samples	Audio uzorci
@@ -288,6 +304,11 @@
 	Automatically transcribe clips	Automatski transkribuj klipove
 	Automation Keyframe Optimization	Optimizacija ključnih sličica automatizacije
 	AV1	AV1
+	AV1 1080p Full HD	AV1 1080p Full HD
+	AV1 1920×1080, VBR 1 pass, 14 Mbps target, AAC 320 kbps	AV1 1920×1080, VBR 1 prolaz, cilj 14 Mbps, AAC 320 kbps
+	AV1 2160p 4K Ultra HD	AV1 2160p 4K Ultra HD
+	AV1 3840×2160, VBR 1 pass, 35 Mbps target, AAC 320 kbps	AV1 3840×2160, VBR 1 prolaz, cilj 35 Mbps, AAC 320 kbps
+	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1 zahtijeva hardverski enkoder; na ovom računaru nije pronađen nijedan, a FilmCraft još nema softverski AV1 enkoder.
 	Average Data Rate	Prosječna brzina podataka
 	Avid DNxHR	Avid DNxHR
 	Avid DNxHR HQ	Avid DNxHR HQ
@@ -418,6 +439,7 @@
 	Cancelled	Otkazano
 	Cannot open {dir}: {e}	Nije moguće otvoriti {dir}: {e}
 	Capitalisation	Velika slova
+	Caption Export Settings	Postavke izvoza titlova
 	Caption track options	Opcije trake titlova
 	Caption Tracks	Trake titlova
 	Captions	Titlovi
@@ -435,6 +457,7 @@
 	Cell Pattern	Ćelijski uzorak
 	Center Align Text	Centriraj tekst
 	Center align text	Centriraj tekst
+	Center at Cut	Centriraj na rezu
 	Center Channel Pan	Panorama središnjeg kanala
 	Center Gradient	Središnji gradijent
 	Center Horizontally	Centriraj vodoravno
@@ -452,6 +475,8 @@
 	Cerulean	Cerulean
 	Ch. {n}	Kan. {n}
 	Change Mask	Promijeni masku
+	Change Sequence Settings	Promijeni postavke sekvence
+	Change the sequence to match the clip's settings?	Promijeniti sekvencu da odgovara postavkama klipa?
 	Change to Color	Promijeni u boju
 	Changes are copied in the background a moment after each edit. If FilmCraft quits unexpectedly, they are offered the next time it starts.	Promjene se kopiraju u pozadini trenutak nakon svake izmjene. Ako se FilmCraft neočekivano zatvori, nude se pri sljedećem pokretanju.
 	Channel Blur	Zamućenje kanala
@@ -460,10 +485,16 @@
 	Channel Volume	Jačina kanala
 	Channel {n}	Kanal {n}
 	Chaos	Haos
+	Chapter	Poglavlje
+	Chapter Marker	Marker poglavlja
 	Chebyshev	Chebyshev
+	Check for Updates…	Provjeri ažuriranja…
 	Checker Wipe	Šahovski brisač
+	Checking for updates…	Provjera ažuriranja…
 	Chinese	Kineski
 	Choke	Sužavanje
+	Choose color with system picker	Odaberi boju sistemskim biračem
+	Choose Color…	Odaberi boju…
 	Chorus	Hor
 	Chorus/Flanger	Hor/flanger
 	Chroma	Hroma
@@ -510,6 +541,7 @@
 	Clip Keyframes	Ključne sličice klipa
 	Clip Level	Nivo klipa
 	Clip Marker	Marker klipa
+	Clip Mismatch Warning	Upozorenje o neusklađenom klipu
 	Clip Name	Naziv klipa
 	Clip Name:	Naziv klipa:
 	Clip Names	Nazivi klipova
@@ -520,6 +552,7 @@
 	Clip Volume	Jačina klipa
 	Clip {n}	Klip {n}
 	Clip: {name}	Klip: {name}
+	Clip: {settings}	Klip: {settings}
 	Clipping	Odsijecanje
 	Clips	Klipovi
 	Clock Wipe	Satni brisač
@@ -546,6 +579,10 @@
 	Color Correction	Korekcija boja
 	Color Distortion	Izobličenje boja
 	Color Emboss	Reljef u boji
+	Color Grading	Gradacija boja
+	Color Grading Preset Thumbnails	Sličice predložaka gradacije boja
+	Color Grading Presets	Predlošci gradacije boja
+	Color Grading Section	Odjeljak gradacije boja
 	Color Key	Ključ boje
 	Color Management · {n} item	Upravljanje bojama · stavki: {n}
 	Color Management · {n} items	Upravljanje bojama · stavki: {n}
@@ -554,7 +591,9 @@
 	Color Matte Color	Boja podloge u boji
 	Color Matte…	Podloga u boji…
 	Color Pass	Propuštanje boje
+	Color picker	Birač boja
 	Color Replace	Zamjena boje
+	Color selected markers	Oboji odabrane markere
 	Color Theme	Tema boja
 	Color To Leave	Boja koja ostaje
 	Color Tolerance	Tolerancija boje
@@ -563,6 +602,7 @@
 	Color/Gray	Boja/siva
 	Colour Space	Prostor boja
 	Column order	Redoslijed kolona
+	Comment Marker	Marker komentara
 	Comments:	Komentari:
 	Comparison View	Prikaz poređenja
 	Complexity	Složenost
@@ -597,10 +637,12 @@
 	Core Width	Širina jezgra
 	Corner Pin	Pribadače uglova
 	Corner Radius	Poluprečnik ugla
+	Could not check for updates:\n{error}	Nije moguće provjeriti ažuriranja:\n{error}
 	Couldn't open your web browser	Nije moguće otvoriti vaš web preglednik
 	Count	Broj
 	Countdown Sound Cues	Zvučni znakovi odbrojavanja
 	Counter-clockwise	Suprotno od kazaljke na satu
+	CQP (constant quantizer)	CQP (konstantni kvantizator)
 	Crash Recovery	Oporavak nakon pada
 	Crawl Left	Puzanje ulijevo
 	Crawl Right	Puzanje udesno
@@ -644,7 +686,9 @@
 	Custom ({n} points)	Prilagođeno ({n} tačaka)
 	Custom ({ratio})	Prilagođeno ({ratio})
 	Custom Color	Prilagođena boja
+	Custom Color…	Prilagođena boja…
 	Custom Setup	Prilagođeno podešavanje
+	Custom Start	Prilagođeni početak
 	Cut to Camera 1	Prebaci na kameru 1
 	Cut to Camera 2	Prebaci na kameru 2
 	Cut to Camera 3	Prebaci na kameru 3
@@ -711,14 +755,20 @@
 	Delete files older than	Briši datoteke starije od
 	Delete Graphic Layer	Izbriši grafički sloj
 	Delete Guide Template	Izbriši predložak vodilica
+	Delete Marker	Izbriši marker
+	Delete Markers	Izbriši markere
 	Delete Media Cache Files	Izbriši keš datoteke medija
 	Delete oldest files when the cache exceeds	Briši najstarije datoteke kad keš premaši
 	Delete Preset	Izbriši predložak
+	Delete Redoable Actions	Izbriši radnje koje se mogu ponoviti
 	Delete Render Files	Izbriši datoteke iscrtavanja
 	Delete Render Files In to Out	Izbriši datoteke iscrtavanja od ulaza do izlaza
 	Delete Search Bin	Izbriši korpu pretrage
 	Delete selected captions	Izbriši odabrane titlove
+	Delete selected markers	Izbriši odabrane markere
+	Delete the dimmed actions after the current state? They cannot be redone.	Izbrisati zatamnjene radnje nakon trenutnog stanja? Neće se moći ponoviti.
 	Delete this preset	Izbriši ovaj predložak
+	Delete Track	Izbriši traku
 	Delete Tracks	Izbriši trake
 	Delete Tracks…	Izbriši trake…
 	Delete Transcript	Izbriši transkript
@@ -805,7 +855,9 @@
 	Duck Under Dialogue	Utišavanje ispod dijaloga
 	Duck Under Voice and Effects	Utišavanje ispod glasa i efekata
 	Ducking	Utišavanje
+	Duration (frames):	Trajanje (sličice):
 	Duration:	Trajanje:
+	Duration: {tc}	Trajanje: {tc}
 	DVCPRO HD (1.5)	DVCPRO HD (1,5)
 	Dynamic Audio Waveforms	Dinamički audio talasni oblici
 	Dynamic Link	Dinamička veza
@@ -833,8 +885,13 @@
 	Edit Cameras	Uredi kamere
 	Edit Cameras…	Uredi kamere…
 	Edit Caption Text	Uredi tekst titla
+	Edit color	Uredi boju
 	Edit Columns	Uredi kolone
 	Edit Columns…	Uredi kolone…
+	Edit Custom Color	Uredi prilagođenu boju
+	Edit Marker	Uredi marker
+	Edit Markers	Uredi markere
+	Edit Marker…	Uredi marker…
 	Edit Narration	Uredi naraciju
 	Edit Offline File	Uredi nedostupnu datoteku
 	Edit Offline…	Uredi nedostupno…
@@ -845,6 +902,7 @@
 	Edit Workspaces…	Uredi radne prostore…
 	Editable properties:	Svojstva koja se mogu uređivati:
 	Editing Mode:	Način montaže:
+	Editing or removing a swatch leaves assigned colors unchanged.	Uređivanje ili uklanjanje uzorka boje ne mijenja već dodijeljene boje.
 	EDL…	EDL…
 	Effect Controls	Kontrole efekata
 	Effect presets	Predlošci efekata
@@ -852,17 +910,21 @@
 	Empty tracks	Prazne trake
 	Enable clip and XMP metadata linking	Omogući povezivanje metapodataka klipa i XMP-a
 	Enable developer mode	Omogući razvojni način
+	Enable External Video Output	Omogući vanjski video izlaz
 	Enable hardware accelerated decoding (requires restart)	Omogući hardverski ubrzano dekodiranje (zahtijeva ponovno pokretanje)
+	Enable hardware two-pass / multipass rate control	Omogući hardversku dvoprolaznu / višeprolaznu kontrolu protoka
 	Enable HSL Secondary	Omogući HSL sekundarno
 	Enable language auto-detection	Omogući automatsko otkrivanje jezika
-	Enable Mercury Transmit	Omogući Mercury Transmit
+	Enable lookahead frame analysis	Omogući analizu kadrova unaprijed
 	Enable ProRes hardware accelerated encoding, if available	Omogući hardverski ubrzano ProRes kodiranje, ako je dostupno
 	Enable proxies	Omogući proksije
 	Enable Remix	Omogući remiks
+	Enable spatial adaptive quantization	Omogući prostornu adaptivnu kvantizaciju
 	Enable track for recording	Omogući traku za snimanje
 	Encapsulate	Enkapsuliraj
 	Encoder	Koder
 	Encoding {n}%	Kodiranje {n}%
+	End at Cut	Završi na rezu
 	End Color	Krajnja boja
 	End Credits	Odjavna špica
 	End Credits – Roll	Odjavna špica – kretanje
@@ -870,8 +932,13 @@
 	End Off Screen	Završi van ekrana
 	End Point	Krajnja tačka
 	End:	Kraj:
+	End: {tc}	Kraj: {tc}
 	Ends With	Završava sa
 	Enhance Speech	Poboljšaj govor
+	Enter a positive duration within the supported speed range.	Unesite pozitivno trajanje unutar podržanog raspona brzine.
+	Enter a valid HH:MM:SS:FF timecode	Unesite važeći vremenski kod HH:MM:SS:FF
+	Enter a valid HTTP or HTTPS URL without credentials	Unesite važeći HTTP ili HTTPS URL bez pristupnih podataka
+	Enter six hex digits, for example FF80C0.	Unesite šest heksadecimalnih cifara, na primjer FF80C0.
 	Entire Source	Cijeli izvor
 	Enumerate Cameras	Nabroji kamere
 	EQ	EQ
@@ -881,6 +948,7 @@
 	EssentialSound	Osnovni zvuk
 	Estimated file size: {size}	Procijenjena veličina datoteke: {size}
 	Events	Događaji
+	Every frame a keyframe (edit-friendly, larger files)	Svaka sličica je ključna (pogodno za montažu, veće datoteke)
 	Evolution	Evolucija
 	Evolution Options	Opcije evolucije
 	Exact name matches only	Samo tačna podudaranja naziva
@@ -906,6 +974,7 @@
 	Export: no file chosen (agents: export.presets.export {path, names})	Izvoz: nije odabrana datoteka (agenti: export.presets.export {path, names})
 	Export: no file chosen (agents: shortcuts.export {path})	Izvoz: nije odabrana datoteka (agenti: shortcuts.export {path})
 	Exported graphics template to {path}	Grafički predložak izvezen u {path}
+	Exported {path} as {format}, from its file extension	Izvezeno {path} kao {format}, prema ekstenziji datoteke
 	Exporting	Izvoz
 	Exporting {path}	Izvoz {path}
 	Extend Next Edit To Playhead	Produži sljedeći rez do glave za reprodukciju
@@ -977,7 +1046,9 @@
 	FilmCraft on GitHub	FilmCraft na GitHubu
 	FilmCraft Project	FilmCraft projekat
 	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	FilmCraft se neočekivano zatvorio dok je „{name}” imao nesačuvane promjene.
+	FilmCraft Updates	FilmCraft ažuriranja
 	FilmCraft was closed while “{name}” had unsaved changes.	FilmCraft je zatvoren dok je „{name}” imao nesačuvane promjene.
+	FilmCraft {version} is currently the newest version available.	FilmCraft {version} je trenutno najnovija dostupna verzija.
 	Filter and EQ	Filter i EQ
 	Filter Frequency	Frekvencija filtera
 	Filter Resonance	Rezonancija filtera
@@ -998,6 +1069,7 @@
 	Flare Center	Središte odsjaja
 	Flare Color	Boja odsjaja
 	Flash Cue Marker	Marker Flash znaka
+	Flash Cue Point	Flash tačka znaka
 	Flicker	Treperenje
 	Flicker Removal	Uklanjanje treperenja
 	Flickers	Treperenja
@@ -1013,7 +1085,7 @@
 	Font family	Porodica fonta
 	Font Style	Stil fonta
 	Fonts used in the project:	Fontovi korišteni u projektu:
-	For color management parameters, go to the Settings tab in the Lumetri Color panel.	Za parametre upravljanja bojama idite na karticu Postavke u panelu Lumetri boja.
+	For color management parameters, go to the Settings tab in the Color Grading panel.	Za parametre upravljanja bojama otvorite karticu Postavke na panelu Gradacija boja.
 	Forest	Šuma
 	Format and size	Format i veličina
 	Four Scopes (RGB, 8 bit)	Četiri skopa (RGB, 8-bitno)
@@ -1047,6 +1119,7 @@
 	From East	S istoka
 	From file…	Iz datoteke…
 	From North	Sa sjevera
+	From preset file:	Iz datoteke predloška:
 	From Source Monitor	Iz izvornog monitora
 	From Source Monitor, Match Frame	Iz izvornog monitora, uskladi sličicu
 	From South	S juga
@@ -1128,7 +1201,6 @@
 	Graphic Equalizer (10 Bands)	Grafički ekvilajzer (10 opsega)
 	Graphic Equalizer (20 Bands)	Grafički ekvilajzer (20 opsega)
 	Graphic Equalizer (30 Bands)	Grafički ekvilajzer (30 opsega)
-	Graphics and Titles	Grafika i naslovi
 	Graphics problem: switched to software compositing	Problem s grafikom: prebačeno na softversko kompozitiranje
 	Graphics text search arrives with M10.1–M10.2	Pretraga teksta u grafici stiže s M10.1–M10.2
 	Graphics…	Grafika…
@@ -1159,7 +1231,12 @@
 	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	H.264 u veličini i brzini sličica sekvence; 0,05 bita po pikselu
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	H.264 u veličini i brzini sličica sekvence; 0,1 bita po pikselu
 	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	H.264 u veličini i brzini sličica sekvence; brzina prijenosa se prilagođava veličini kadra (0,2 bita po pikselu)
+	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master	H.264 High 10 (10-bitno 4:2:0) u veličini sekvence, konstantan kvalitet CRF 16, AAC 320 kbps; 10-bitni master
+	H.264 High 10 Intra	H.264 High 10 Intra
+	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate	H.264 High 10 Intra (10-bitno 4:2:0, svaka sličica je ključna), CRF 12, AAC 320 kbps; međuformat pogodan za montažu
+	H.264 High 10 Master	H.264 High 10 Master
 	H.265 (HEVC)	H.265 (HEVC)
+	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	H.265 (HEVC) zahtijeva hardverski enkoder (NVENC na NVIDIA GPU-ovima, VideoToolbox na macOS-u); na ovom računaru nije pronađen nijedan, a FilmCraft još nema softverski H.265 enkoder. Umjesto toga odaberite H.264 ili ProRes.
 	Half Saturation	Pola zasićenja
 	Handle Frames:	Rezervne sličice:
 	Hard Clip	Tvrdo odsijecanje
@@ -1181,9 +1258,12 @@
 	Head and Tail	Glava i rep
 	Head Size	Veličina glave
 	Heading	Smjer
+	Hex	Hex
+	Hex color	Hex boja
 	Hide All Caption Tracks	Sakrij sve trake titlova
 	Hide Back Face	Sakrij stražnje lice
 	Hide FilmCraft	Sakrij FilmCraft
+	High 10	High 10
 	High contrast with held highlights and deep shadows	Visok kontrast sa zadržanim svijetlim tonovima i dubokim sjenama
 	High Cutoff	Visoka granična frekvencija
 	High Frequency Cut	Rez visokih frekvencija
@@ -1242,6 +1322,7 @@
 	Import a preset file…	Uvezi datoteku predloška…
 	Import as Image Sequence	Uvezi kao sekvencu slika
 	Import captions file…	Uvezi datoteku titlova…
+	Import Captions…	Uvezi datoteku titlova…
 	Import From	Uvezi iz
 	Import from Media Browser	Uvezi iz preglednika medija
 	Import Image Sequence…	Uvezi sekvencu slika…
@@ -1249,6 +1330,11 @@
 	Import Presets…	Uvezi predloške…
 	Import: no file chosen (agents: export.presets.import {path})	Uvoz: nije odabrana datoteka (agenti: export.presets.import {path})
 	Import: no file chosen (agents: shortcuts.import {path})	Uvoz: nije odabrana datoteka (agenti: shortcuts.import {path})
+	Imported {n} preset(s)	Uvezeno predložaka: {n}
+	Imported {n} preset(s); not imported: {error}	Uvezeno predložaka: {n}; nije uvezeno: {error}
+	Imported {n} preset(s); {skipped} skipped	Uvezeno predložaka: {n}; preskočeno: {skipped}
+	Imported {n} preset(s); {skipped} skipped, {warnings} with unsupported parameters	Uvezeno predložaka: {n}; preskočeno: {skipped}, s nepodržanim parametrima: {warnings}
+	Imported {n} preset(s); {warnings} with unsupported parameters	Uvezeno predložaka: {n}; s nepodržanim parametrima: {warnings}
 	Imported “{name}”	Uvezeno „{name}”
 	Impulse	Impuls
 	In	Ulaz
@@ -1259,6 +1345,7 @@
 	In the Media Cache	U kešu medija
 	In the project	U projektu
 	In/Out Duration	Trajanje ulaza/izlaza
+	In:	Ulaz:
 	In: {name}	Ulaz: {name}
 	Include Alpha Channel	Uključi alfa kanal
 	Include captions on import	Uključi titlove pri uvozu
@@ -1292,6 +1379,7 @@
 	Install Motion Graphics Template (.fcgt)	Instaliraj predložak animirane grafike (.fcgt)
 	Install Motion Graphics Template…	Instaliraj predložak animirane grafike…
 	Install…	Instaliraj…
+	integrated GPU	integrisani GPU
 	Inter	Inter
 	Interior Room Tone	Ton unutrašnje prostorije
 	Internal Black Point	Unutrašnja crna tačka
@@ -1299,6 +1387,7 @@
 	Interpret Footage	Interpretiraj snimak
 	Interpret Footage…	Interpretiraj snimak…
 	Intro Duration	Trajanje uvoda
+	Invalid duration: {error}	Nevažeće trajanje: {error}
 	Inverse Falloff	Obrnuto opadanje
 	Invert Alpha	Obrni alfu
 	Invert Blur	Obrni zamućenje
@@ -1322,6 +1411,7 @@
 	JPEG Sequence	JPEG sekvenca
 	Kaleidoscope	Kaleidoskop
 	Keep a recovery copy of unsaved changes	Čuvaj kopiju za oporavak nesačuvanih promjena
+	Keep Existing Settings	Zadrži postojeće postavke
 	Key	Ključ
 	Key Color	Boja ključa
 	Key Frame Distance	Udaljenost ključnih sličica
@@ -1395,6 +1485,7 @@
 	Linked Selection	Povezani odabir
 	Linked {n} clip(s)	Povezano klipova: {n}
 	Liquid Distortion	Tečno izobličenje
+	List Color Grading Presets	Prikaži predloške gradacije boja
 	Loaded “{name}”	Učitano „{name}”
 	Local Drives	Lokalni diskovi
 	Local Projects	Lokalni projekti
@@ -1408,6 +1499,8 @@
 	Look	Izgled
 	Look LUT	LUT izgleda
 	Look-Ahead Time	Vrijeme unaprijed
+	Lookahead	Predviđanje unaprijed
+	Looks for a newer FilmCraft release and offers to update.	Traži noviju verziju FilmCrafta i nudi ažuriranje.
 	Loop	Petlja
 	Loop marked range	Ponavljaj označeni raspon
 	Looping GIF, 640×360 at 15 fps	GIF u petlji, 640×360 pri 15 fps
@@ -1439,10 +1532,6 @@
 	Luma Min / Max	Luma min. / maks.
 	Luma Source	Izvor lume
 	Luma vs Sat	Luma prema zasićenju
-	Lumetri	Lumetri
-	Lumetri Color	Lumetri boja
-	Lumetri Presets	Lumetri predlošci
-	Lumetri Scopes	Lumetri skopovi
 	Luminance Threshold	Prag luminanse
 	LUT	LUT
 	Magnify	Uvećaj
@@ -1451,6 +1540,7 @@
 	Main (8-bit)	Main (8-bitno)
 	Main (8-bit; Main 10 for HDR sequences)	Main (8-bitno; Main 10 za HDR sekvence)
 	Main 10 (10-bit, HDR)	Main 10 (10-bitno, HDR)
+	Maintain Audio Pitch	Zadrži visinu tona
 	Maintain pitch while shuttling	Zadrži visinu tona pri premotavanju
 	Major Radius	Veliki poluprečnik
 	Make Offline	Učini nedostupnim
@@ -1461,6 +1551,8 @@
 	Make {n} selected clip(s) offline. Their clips show the offline slate until you link them again.	Učinite odabrane klipove nedostupnim ({n}). Njihovi klipovi prikazuju ploču nedostupnosti dok ih ponovo ne povežete.
 	Makeup	Nadoknada
 	Male	Muški
+	Manage Colors	Upravljaj bojama
+	Manage Colors…	Upravljaj bojama…
 	Manage Guides	Upravljaj vodilicama
 	Manage Guides…	Upravljaj vodilicama…
 	Manage Saved View Presets	Upravljaj sačuvanim predlošcima prikaza
@@ -1478,6 +1570,9 @@
 	Mark Selection	Označi odabir
 	Mark Split	Označi podjelu
 	Marker	Marker
+	Marker changed or was removed. Reopen it to continue.	Marker je promijenjen ili uklonjen. Ponovo ga otvorite da nastavite.
+	Marker Color:	Boja markera:
+	Marker owner is unavailable	Vlasnik markera nije dostupan
 	Markers	Markeri
 	Mask Only	Samo maska
 	Master Amplitude	Glavna amplituda
@@ -1619,6 +1714,9 @@
 	Movie	Film
 	Movie (audio and video)	Film (zvuk i video)
 	Movies, audio and stills from disk	Filmovi, zvuk i fotografije s diska
+	MP3	MP3
+	MP3 48 kHz 320 kbps	MP3 48 kHz 320 kbps
+	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps	MPEG zvuk (.mp3), joint stereo 48 kHz pri 320 kbps
 	MPEG-4 audio (.m4a), stereo 48 kHz AAC-LC at 320 kbps	MPEG-4 zvuk (.m4a), stereo 48 kHz AAC-LC pri 320 kbps
 	Multi-Camera	Više kamera
 	Multi-Camera Audio Follows Video	Zvuk više kamera prati video
@@ -1634,6 +1732,7 @@
 	Multiband Compressor	Višeopsežni kompresor
 	Multicam	Više kamera
 	Multichannel Mono Media	Višekanalni mono mediji
+	Multipass	Višeprolazno
 	Multiple Clips Selected	Odabrano više klipova
 	Multiplexer	Multiplekser
 	Multitap Delay	Višestruko kašnjenje
@@ -1708,15 +1807,23 @@
 	no GPU adapter: the CPU compositor is used	nema GPU adaptera: koristi se CPU kompozitor
 	no Japanese font is installed on this system; the interface stays in English	na ovom sistemu nije instaliran japanski font; interfejs ostaje na engleskom
 	no Korean font is installed on this system; the interface stays in English	na ovom sistemu nije instaliran korejski font; interfejs ostaje na engleskom
+	No markers	Nema markera
 	No markers. Press M to add one.	Nema markera. Pritisnite M da dodate jedan.
 	No matching captions.	Nema odgovarajućih titlova.
+	No matching markers	Nema odgovarajućih markera
+	No matching text.	Nema odgovarajućeg teksta.
 	No model credits were built into this copy.	U ovu kopiju nisu ugrađene zasluge za modele.
 	No Motion	Bez pokreta
 	No multi-camera clip at the playhead	Nema klipa s više kamera na glavi za reprodukciju
 	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Nema instaliranih dodataka. Promjene će stupiti na snagu pri sljedećem pokretanju FilmCrafta.
+	No presets folder: the app has no data directory	Nema foldera predložaka: aplikacija nema direktorij podataka
+	No saved colors	Nema sačuvanih boja
 	No saved guide templates.	Nema sačuvanih predložaka vodilica.
 	No Scroll	Bez pomjeranja
+	No sequence open	Nijedna sekvenca nije otvorena
+	No source clip open	Nijedan izvorni klip nije otvoren
 	No templates match.	Nijedan predložak ne odgovara.
+	No text graphics in this sequence. Add text with the Type tool.	U ovoj sekvenci nema tekstualnih grafika. Dodajte tekst alatom za tekst.
 	Noise & Grain	Šum i zrno
 	Noise (Legacy)	Šum (naslijeđeno)
 	Noise Level	Nivo šuma
@@ -1741,6 +1848,7 @@
 	Notch 6	Zarez 6
 	Notch Filter	Zarezni filter
 	Notch Width	Širina zareza
+	Notes	Bilješke
 	Notes for this project: to-dos, instructions, frame numbers… Saved with the project.	Bilješke za ovaj projekat: zadaci, uputstva, brojevi sličica… Čuvaju se s projektom.
 	Nothing found with that name.	Ništa nije pronađeno s tim nazivom.
 	Nothing is assigned to this key	Ovoj tipki ništa nije dodijeljeno
@@ -1789,6 +1897,7 @@
 	Opacity 0 → 100 % over the first second	Neprozirnost 0 → 100 % tokom prve sekunde
 	Opacity 100 → 0 % over the last second	Neprozirnost 100 → 0 % tokom posljednje sekunde
 	Open a sequence to export	Otvorite sekvencu za izvoz
+	Open a sequence to search its graphics	Otvorite sekvencu da pretražite njene grafike
 	Open a sequence to see its transcript	Otvorite sekvencu da vidite njen transkript
 	Open a sequence to work with captions	Otvorite sekvencu da radite s titlovima
 	Open Air	Otvoreni prostor
@@ -1803,8 +1912,10 @@
 	Open in Source Monitor	Otvori u izvornom monitoru
 	Open in Timeline	Otvori na vremenskoj liniji
 	Open Ingest Settings	Otvori postavke unosa
+	Open Link	Otvori vezu
 	Open Most Recent	Otvori najnovije
 	Open new tab	Otvori novu karticu
+	Open Presets Folder	Otvori folder predložaka
 	Open Project…	Otvori projekat…
 	Open Search	Otvori pretragu
 	Open this address in your browser yourself:	Sami otvorite ovu adresu u svom pregledniku:
@@ -1812,9 +1923,11 @@
 	OpenEXR	OpenEXR
 	OpenEXR Sequence	OpenEXR sekvenca
 	Opens in your web browser: {url}	Otvara se u vašem web pregledniku: {url}
+	Opens this address in your web browser	Otvara ovu adresu u vašem web pregledniku
 	Opens up the shadows	Otvara sjene
 	OpenTimelineIO…	OpenTimelineIO…
 	Optical Flow	Optički tok
+	Options:	Opcije:
 	Order	Redoslijed
 	Ordering:	Redoslijed:
 	Out	Izlaz
@@ -1960,6 +2073,9 @@
 	Preroll	Predrol
 	Presence Lift	Podizanje prisutnosti
 	Preserve Scale	Očuvaj skalu
+	Preset library is up to date	Biblioteka predložaka je ažurna
+	Preset library updated	Biblioteka predložaka je ažurirana
+	Preset library updated: {imported} loaded, {removed} removed	Biblioteka predložaka je ažurirana: učitano {imported}, uklonjeno {removed}
 	Preset name	Naziv predloška
 	Preview Area	Područje pregleda
 	Preview File Format:	Format datoteke pregleda:
@@ -1973,6 +2089,7 @@
 	Progress	Napredak
 	Project	Projekat
 	Project Auto Save:	Automatsko čuvanje projekta:
+	Project Colors	Boje projekta
 	Project Manager	Upravitelj projekta
 	Project Manager: writing {path}	Upravitelj projekta: zapisivanje {path}
 	Project Manager…	Upravitelj projekta…
@@ -1995,6 +2112,7 @@
 	Push (Legacy)	Guranje (naslijeđeno)
 	Q	Q
 	Quality (CRF)	Kvalitet (CRF)
+	Quantizer (QP)	Kvantizator (QP)
 	Queue ({n})	Red ({n})
 	Quick Export	Brzi izvoz
 	Quick Export: open a sequence first	Brzi izvoz: prvo otvorite sekvencu
@@ -2022,6 +2140,7 @@
 	Ramp	Rampa
 	Ramp Shape	Oblik rampe
 	Random Seed	Nasumično sjeme
+	Range marker	Marker raspona
 	Rate Stretch Tool	Alat za rastezanje brzine
 	Ray	Zraka
 	Ray Color	Boja zraka
@@ -2029,6 +2148,7 @@
 	Rays Only	Samo zrake
 	Razor Tool	Alat žilet
 	Read	Čitaj
+	Read Video Scopes	Očitaj video skopove
 	Rec. 2100	Rec. 2100
 	Rec. 601	Rec. 601
 	Rec. 709	Rec. 709
@@ -2086,6 +2206,7 @@
 	Remove Attributes	Ukloni atribute
 	Remove Attributes…	Ukloni atribute…
 	Remove Audio from AV Clip	Ukloni zvuk iz AV klipa
+	Remove Custom Color	Ukloni prilagođenu boju
 	Remove Effect	Ukloni efekat
 	Remove Filler Words	Ukloni poštapalice
 	Remove filler words	Ukloni poštapalice
@@ -2095,6 +2216,7 @@
 	Remove Media Cache Files	Ukloni keš datoteke medija
 	Remove Pauses	Ukloni pauze
 	Remove Row	Ukloni red
+	Remove saved color	Ukloni sačuvanu boju
 	Remove Send	Ukloni slanje
 	Remove Unused	Ukloni nekorišteno
 	Render at Maximum Depth	Iscrtaj u maksimalnoj dubini
@@ -2111,6 +2233,7 @@
 	Repair	Popravi
 	Repeat Edge Pixels	Ponavljaj piksele ivica
 	Replace Color	Zamijeni boju
+	Replace File	Zamijeni datoteku
 	Replace Fonts in Projects	Zamijeni fontove u projektima
 	Replace Fonts in Projects…	Zamijeni fontove u projektima…
 	Replace With Clip	Zamijeni klipom
@@ -2121,12 +2244,14 @@
 	Reset All Parameters	Vrati sve parametre na početno
 	Reset Duration	Vrati trajanje na početno
 	Reset Effect	Vrati efekat na početno
+	Reset Interface Zoom	Vrati zumiranje interfejsa
 	Reset Parameter	Vrati parametar na početno
 	Reset to Grid	Vrati na mrežu
 	Reset to Saved Layout	Vrati na sačuvani raspored
 	Resize floating panel	Promijeni veličinu plutajućeg panela
 	Responsive Design - Position	Responzivni dizajn - položaj
 	Responsive Design - Time	Responzivni dizajn - vrijeme
+	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time	Responzivni dizajn – Vrijeme preslikava ključne sličice sloja grafike; efekti klipa poput Neprozirnosti i Kretanja zadržavaju vrijeme medija
 	Restore Arrangement	Vrati raspored
 	Restore Captions from Source Clip	Vrati titlove iz izvornog klipa
 	Restore Frame	Vrati okvir
@@ -2203,6 +2328,7 @@
 	Save as New Workspace…	Sačuvaj kao novi radni prostor…
 	Save Changes to this Workspace	Sačuvaj promjene u ovom radnom prostoru
 	Save changes to “{project_name}” before closing?	Sačuvati promjene u „{project_name}” prije zatvaranja?
+	Save color	Sačuvaj boju
 	Save current settings as:	Sačuvaj trenutne postavke kao:
 	Save Current View Preset	Sačuvaj trenutni predložak prikaza
 	Save Guides as Template	Sačuvaj vodilice kao predložak
@@ -2229,6 +2355,7 @@
 	Scale to frame size	Skaliraj na veličinu kadra
 	Scale Width	Skaliraj širinu
 	Scan Lines	Linije skeniranja
+	Scan Presets Folder	Skeniraj folder predložaka
 	Scene	Scena
 	Scene Edit Detection	Otkrivanje rezova scena
 	Scene Edit Detection: analysing in the background (see Progress)	Otkrivanje rezova scena: analiza u pozadini (pogledajte Napredak)
@@ -2241,20 +2368,25 @@
 	Search effects	Pretraži efekte
 	Search fields	Pretraži polja
 	Search in:	Pretraži u:
+	Search markers	Pretraži markere
+	Search name, notes, author	Pretraži naziv, bilješke, autora
 	Search presets	Pretraži predloške
 	Search templates	Pretraži predloške
 	Search:	Pretraga:
 	second(s)	sek.
 	Seconds	Sekunde
 	seconds	sekundi
+	Segmentation Marker	Marker segmentacije
 	Segments:	Segmenti:
 	Select a clip to grade	Odaberite klip za gradiranje
 	Select a clip to see its properties	Odaberite klip da vidite njegova svojstva
 	Select a clip to view its metadata.	Odaberite klip da vidite njegove metapodatke.
 	Select a graphic clip, or use the Type tool (T) on the Program monitor	Odaberite grafički klip ili koristite alat za tekst (T) na programskom monitoru
 	Select a layer to edit its properties.	Odaberite sloj da uredite njegova svojstva.
+	Select all	Odaberi sve
 	Select All Matching	Odaberi sve odgovarajuće
 	Select All Project Items	Odaberi sve stavke projekta
+	Select all visible markers	Odaberi sve vidljive markere
 	Select an item to preview it	Odaberite stavku za pregled
 	Select audio clips to edit them here	Odaberite audio klipove da ih uredite ovdje
 	Select audio clips, then click a preset to apply it.	Odaberite audio klipove, zatim kliknite predložak da ga primijenite.
@@ -2275,6 +2407,7 @@
 	Select Next Graphic	Odaberi sljedeću grafiku
 	Select Next Layer	Odaberi sljedeći sloj
 	Select Next Panel	Odaberi sljedeći panel
+	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename	Odaberite jedan klip (ili povezani klip) na vremenskoj liniji ili jednu stavku u panelu Projekat da biste je preimenovali
 	Select Previous Clip	Odaberi prethodni klip
 	Select Previous Graphic	Odaberi prethodnu grafiku
 	Select Previous Layer	Odaberi prethodni sloj
@@ -2309,20 +2442,26 @@
 	Sequence Time	Vrijeme sekvence
 	Sequence Timecode	Vremenski kod sekvence
 	Sequence, {w}x{h}, {fps} fps, {rate} Hz	Sekvenca, {w}x{h}, {fps} fps, {rate} Hz
+	Sequence: {name}	Sekvenca: {name}
+	Sequence: {settings}	Sekvenca: {settings}
 	Sequences	Sekvence
 	Sequence…	Sekvenca…
 	Sequentially	Uzastopno
+	Set as Default Transition	Postavi kao zadani prijelaz
 	Set Comparison Reference	Postavi referencu za poređenje
 	Set Creative Look	Postavi kreativni izgled
 	Set focus on the Timeline when performing Insert/Overwrite edits	Postavi fokus na vremensku liniju pri montaži umetanjem/prepisivanjem
 	Set Gain to:	Postavi pojačanje na:
 	Set Input LUT	Postavi ulazni LUT
+	Set Playhead	Postavi glavu za reprodukciju
 	Set Poster Frame	Postavi sličicu postera
 	Set Project Panel View	Postavi prikaz panela projekta
 	Set the reference to the playhead	Postavi referencu na glavu za reprodukciju
 	Set Timecode:	Postavi vremenski kod:
 	Set to frame size	Postavi na veličinu kadra
 	Set Transition Duration	Postavi trajanje prijelaza
+	Set Work Area Bar In Point	Postavi ulaznu tačku trake radnog područja
+	Set Work Area Bar Out Point	Postavi izlaznu tačku trake radnog područja
 	Setting	Postavka
 	SFX	SFX
 	Shadow Angle	Ugao sjene
@@ -2352,10 +2491,12 @@
 	Show Active Caption Tracks Only	Prikaži samo aktivne trake titlova
 	Show All Caption Tracks	Prikaži sve trake titlova
 	Show All Marker Colors	Prikaži sve boje markera
+	Show Audio Names	Prikaži nazive zvuka
 	Show Audio Waveform	Prikaži audio talasni oblik
 	Show Clip Mismatch Warning dialog	Prikaži dijalog upozorenja o neusklađenosti klipa
 	Show clip names	Prikaži nazive klipova
 	Show Dot	Prikaži tačku
+	Show Duplicate Frame Markers	Prikaži oznake dupliranih kadrova
 	Show durations	Prikaži trajanja
 	Show Event Indicator	Prikaži indikator događaja
 	Show finished jobs	Prikaži završene zadatke
@@ -2379,6 +2520,7 @@
 	Show the presets folder	Prikaži folder predložaka
 	Show Through Edits	Prikaži prolazne rezove
 	Show Transport Controls	Prikaži kontrole reprodukcije
+	Show Video Names	Prikaži nazive videa
 	Show Video Thumbnails	Prikaži video sličice
 	Show Workspace Reset Warning dialog on double click	Prikaži dijalog upozorenja o vraćanju radnog prostora pri dvostrukom kliku
 	Show {n}	Prikaži {n}
@@ -2454,6 +2596,7 @@
 	Sort Order	Redoslijed sortiranja
 	Source channels the selected audio clips play:	Izvorni kanali koje reprodukuju odabrani audio klipovi:
 	Source In/Out	Izvorni ulaz/izlaz
+	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.	Izvorni ulaz/izlaz traje samo 1 sličicu. Odaberite Cijeli izvor da izvezete cijelu sekvencu.
 	Source Play/Stop	Reprodukuj/zaustavi izvor
 	Source Point	Izvorna tačka
 	Source Settings	Postavke izvora
@@ -2462,7 +2605,10 @@
 	Source Timecode	Izvorni vremenski kod
 	Source · {name}	Izvor · {name}
 	Source:	Izvor:
+	Source: {name}	Izvor: {name}
+	Source: {name} (shared source markers)	Izvor: {name} (dijeljeni markeri izvora)
 	Spacer	Razmaknica
+	Spatial AQ	Prostorni AQ
 	Speaker	Govornik
 	Speaker Angle	Ugao zvučnika
 	Speaker Labeling	Označavanje govornika
@@ -2499,6 +2645,7 @@
 	Start Angle	Početni ugao
 	Start at 0	Počni od 0
 	Start at 1	Počni od 1
+	Start at Cut	Počni na rezu
 	Start Color	Početna boja
 	Start Export Queue	Pokreni red izvoza
 	Start of Ramp	Početak rampe
@@ -2508,6 +2655,7 @@
 	Start Voice-over Recording	Pokreni snimanje naracije
 	Start with an Empty Project	Počni s praznim projektom
 	Start:	Početak:
+	Start: {tc}	Početak: {tc}
 	Starting Intensity	Početni intenzitet
 	Static Plates	Statične ploče
 	Steel Blue	Čelično plava
@@ -2583,8 +2731,10 @@
 	Synchronize Clips	Sinhronizuj klipove
 	Synchronize Point	Tačka sinhronizacije
 	Synchronized {n} clip group(s)	Sinhronizovano grupa klipova: {n}
+	Synchronized {n} clip group(s). {skipped} clip(s) left in place because their audio did not match.	Sinhronizovano grupa klipova: {n}. Klipova ostavljenih na mjestu jer im se zvuk nije podudarao: {skipped}.
 	Synchronize…	Sinhronizuj…
 	Synthetic	Sintetičko
+	System color picker unavailable: {error}	Sistemski birač boja nije dostupan: {error}
 	System Compatibility Report	Izvještaj o kompatibilnosti sistema
 	System Compatibility Report…	Izvještaj o kompatibilnosti sistema…
 	System Default	Zadano sistemom
@@ -2622,6 +2772,7 @@
 	Text Styling	Stilizovanje teksta
 	Text to Speech	Tekst u govor
 	TextPanel	Panel teksta
+	The control server is disabled: FILMCRAFT_CONTROL_TOKEN must contain 64 random hex characters (see docs/control-protocol.md)	Kontrolni server je onemogućen: FILMCRAFT_CONTROL_TOKEN mora sadržavati 64 nasumična heksadecimalna znaka (pogledajte docs/control-protocol.md)
 	The default graphics are used from the next start.	Zadana grafika koristi se od sljedećeg pokretanja.
 	The language changed but could not be saved: {e}	Jezik je promijenjen, ali nije ga moguće sačuvati: {e}
 	The media cache holds render previews of unsaved projects and other files FilmCraft can recreate. Deleting them is always safe; FilmCraft rebuilds them as needed.	Keš medija sadrži preglede iscrtavanja nesačuvanih projekata i druge datoteke koje FilmCraft može ponovo kreirati. Njihovo brisanje je uvijek sigurno; FilmCraft ih ponovo gradi po potrebi.
@@ -2629,6 +2780,7 @@
 	The selected clips have different audio types. Assign one type to edit them together.	Odabrani klipovi imaju različite vrste zvuka. Dodijelite jednu vrstu da ih uređujete zajedno.
 	The sequence has no caption track.	Sekvenca nema traku titlova.
 	This build has no speech-to-text; import a transcript with transcript.set.	Ova verzija nema pretvaranje govora u tekst; uvezite transkript pomoću transcript.set.
+	This clip does not match the sequence settings.	Ovaj klip ne odgovara postavkama sekvence.
 	Thr	Prag
 	Thumbnail controls for all pointing devices	Kontrole sličica za sve pokazivačke uređaje
 	Thumbnail Size Next	Sljedeća veličina sličica
@@ -2642,6 +2794,7 @@
 	Tilt (X Axis)	Nagib (X osa)
 	Time and Pitch	Vrijeme i visina tona
 	Time Interpolation	Vremenska interpolacija
+	Time is outside the supported range	Vrijeme je izvan podržanog raspona
 	Time Remapping	Remapiranje vremena
 	Timebase:	Vremenska baza:
 	Timecode Conversion	Pretvaranje vremenskog koda
@@ -2666,6 +2819,7 @@
 	Toggle All Video Targets	Uključi/isključi sve video ciljeve
 	Toggle animation	Uključi/isključi animaciju
 	Toggle Audio During Scrubbing	Uključi/isključi zvuk pri prelasku
+	Toggle Color Grading Section	Uključi/isključi odjeljak gradacije boja
 	Toggle Full Screen	Uključi/isključi cijeli ekran
 	Toggle Mute for All Targeted Audio Tracks	Uključi/isključi utišavanje za sve ciljane audio trake
 	Toggle Proxies	Uključi/isključi proksije
@@ -2694,6 +2848,7 @@
 	Top Center	Gore po sredini
 	Total Duration	Ukupno trajanje
 	Touch	Dodir
+	Track Color	Boja trake
 	Track Fx Editor	Uređivač efekata trake
 	Track Keyframes	Ključne sličice trake
 	Track Matte Key	Ključ matte trake
@@ -2723,6 +2878,7 @@
 	Transition Softness	Mekoća prijelaza
 	Transitions	Prijelazi
 	Transmit Multi-Camera View	Prenesi prikaz više kamera
+	Transparency Grid	Mreža prozirnosti
 	Transparent Video…	Prozirni video…
 	Trash	Smeće
 	Travel Motion	Putujući pokret
@@ -2784,6 +2940,7 @@
 	Upper Frequency	Gornja frekvencija
 	Upper Left	Gore lijevo
 	Upper Right	Gore desno
+	URL	URL
 	Use Color Noise	Koristi šum u boji
 	Use Default Graphics	Koristi zadanu grafiku
 	Use Effect Shutter Angle	Koristi ugao zatvarača efekta
@@ -2840,6 +2997,7 @@
 	Video In Point	Video ulazna tačka
 	Video Info	Video informacije
 	Video Limiter	Video limiter
+	Video Names	Nazivi videa
 	Video Only	Samo video
 	Video Options	Video opcije
 	Video Out	Video izlaz
@@ -2847,6 +3005,7 @@
 	Video Previews	Video pregledi
 	Video Previews:	Video pregledi:
 	Video Rendering and Playback	Iscrtavanje i reprodukcija videa
+	Video Scopes	Video skopovi
 	Video Thumbnails	Video sličice
 	Video Tracks	Video trake
 	Video Transition Default Duration	Zadano trajanje video prijelaza
@@ -2918,8 +3077,10 @@
 	Waveform Type	Vrsta talasnog oblika
 	Wavelength	Talasna dužina
 	Web & Social	Web i društvene mreže
+	Web Link	Web veza
 	WebVTT (.vtt)	WebVTT (.vtt)
 	Wet Out	Mokri izlaz
+	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.	Kada je omogućeno, GIF prozirnost je uključena/isključena: alfa ispod 128 je prozirna; 128 i više je neprozirna.
 	When Opening a Project	Pri otvaranju projekta
 	Whip	Šibanje
 	Whip (Legacy)	Šibanje (naslijeđeno)
@@ -2938,6 +3099,7 @@
 	Without keyframes	Bez ključnih sličica
 	Wonder Glow	Čudesni sjaj
 	Work Area	Radno područje
+	Work Area Bar	Traka radnog područja
 	Working Color Space	Radni prostor boja
 	Working Color Space:	Radni prostor boja:
 	Wrap Back	Omotavanje unazad
@@ -2971,9 +3133,11 @@
 	{active} (modified)	{active} (izmijenjeno)
 	{category} · My Template	{category} · Moj predložak
 	{codec} · {rate} Hz · {n} channel(s)	{codec} · {rate} Hz · kanala: {n}
+	{count} selected	Odabrano: {count}
 	{first} - Merged	{first} - spojeno
 	{first} Multicam	{first} više kamera
 	{fps} fps · {n} frames queued	{fps} fps · sličica u redu: {n}
+	{frames} frames ({seconds} s)	{frames} sličica ({seconds} s)
 	{f} (missing)	{f} (nedostaje)
 	{key} can't be used as a shortcut	{key} se ne može koristiti kao prečica
 	{mode} · no clip	{mode} · nema klipa
@@ -2983,6 +3147,7 @@
 	{name} (Simplified)	{name} (pojednostavljeno)
 	{name} (user)	{name} (korisnički)
 	{name} - Edited	{name} - uređeno
+	{name} already exists, so nothing was exported. To replace it, choose it in the save dialog.	{name} već postoji, pa ništa nije izvezeno. Da ga zamijenite, odaberite ga u dijalogu za čuvanje.
 	{name} Selection.fcproj	{name} odabir.fcproj
 	{n} clip(s) can't find their media. Locate them, search a folder, or leave them offline.	Klipovi koji ne mogu pronaći svoje medije: {n}. Pronađite ih, pretražite folder ili ih ostavite nedostupnim.
 	{n} clip(s) selected.	Odabrano klipova: {n}.
@@ -3006,6 +3171,7 @@
 	{sel} of {total} items selected	Odabrano {sel} od {total} stavki
 	{tc}  Chapter	{tc}  Poglavlje
 	{total} items	Stavki: {total}
+	“{file}” already exists in “{folder}”. Do you want to replace it?	„{file}” već postoji u „{folder}”. Želite li ga zamijeniti?
 	✓ Enable	✓ Omogući
 	✔ matches	✔ podudara se
 	✔ same file	✔ ista datoteka

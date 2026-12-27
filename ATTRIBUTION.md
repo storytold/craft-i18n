@@ -2382,3 +2382,14 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
+## FilmCraft: cutover sync (2026-12-27)
+
+Synced from `filmcraft@48088e3` to `filmcraft@4ef95a732e822f78ff1aef9b28add26af7b1e263` with
+`tools/sync_app.py`, the final sync before FilmCraft takes its interface translations from here
+(storytold/filmcraft#6210). No translations were newly authored: the rows are FilmCraft's own,
+with the credits recorded in its `i18n/*.tsv.attribution` files and above. The round trip
+reproduces all 63,662 rows. 159 rows FilmCraft changed since the base take its wording; none of
+them had been edited here since the base. Two rows FilmCraft never changed keep this
+repository's wording (`id`: `Mirror`, `Stop`). Rows FilmCraft deleted since the base leave
+`locales/` and `drafts/`.
