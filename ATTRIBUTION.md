@@ -2396,7 +2396,7 @@ The eight German rows use the wording suggested by the reporter in
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
 
-## FilmCraft: cutover sync (2026-12-27)
+## FilmCraft: catalog sync (2026-12-27)
 
 Synced from `filmcraft@48088e3` to `filmcraft@4ef95a732e822f78ff1aef9b28add26af7b1e263` with
 `tools/sync_app.py`, so FilmCraft can take its interface translations from
