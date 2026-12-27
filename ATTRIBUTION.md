@@ -2395,3 +2395,15 @@ The eight German rows use the wording suggested by the reporter in
 [PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance,
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
+
+## DeckCraft: Arabic catalog
+
+@tlomts-dev contributed the first Arabic (`ar`) DeckCraft catalog, `locales/ar/deckcraft.tsv`: 1,825 rows.
+1,036 rows reuse wording from the Arabic in-app catalog the same contributor wrote for DeckCraft with
+Claude Code (Claude Sonnet 5.5), adjusted here where the shared catalog uses another term (Theme is
+السمة) and in a few single rows; 789 rows were newly translated with Claude Code (Claude Sonnet 5.6).
+Every row was written from the plain meaning of the English; no other product's localisation was
+consulted. The English keys were checked against `deckcraft@5231addc` and the craft-libs revision it
+pins (`c7f3ca30`) by matching string literals, not by running the app. AI-assisted and not yet reviewed
+line by line by a native speaker; the right-to-left layout was not checked in the running app. The rows
+that do not override a shared string are listed in `drafts/ar/deckcraft.tsv`.
