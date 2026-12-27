@@ -170,6 +170,7 @@
 @msg	a preset named `{_1}` exists	ມີຄ່າຕັ້ງໄວ້ລ່ວງໜ້າຊື່ `{_1}` ຢູ່ແລ້ວ
 	A saved copy of the selected preset	ສຳເນົາທີ່ບັນທຶກໄວ້ຂອງຄ່າຕັ້ງໄວ້ທີ່ເລືອກ
 @msg	a slice size must be a positive number of points	ຂະໜາດປ່ຽງຕ້ອງເປັນຈຳນວນຈຸດ (pt) ທີ່ມີຄ່າບວກ
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	ແຫຼ່ງທີ່ທ່ານເພີ່ມບໍ່ໄດ້ຮັບການກວດທານ: ເພີ່ມສະເພາະດັດຊະນີທີ່ທ່ານເຊື່ອຖືເທົ່ານັ້ນ. ທຸກຟອນຍັງຈະຖືກກວດສອບທຽບກັບດັດຊະນີຂອງມັນກ່ອນນຳໃຊ້.
 @msg	a stream runs past the end	ສະຕຣີມຍາວເກີນຈຸດສິ້ນສຸດ
 @msg	a stream's length is wrong	ຄວາມຍາວຂອງສະຕຣີມບໍ່ຖືກຕ້ອງ
 @msg	a stream's length isn't a number	ຄວາມຍາວຂອງສະຕຣີມບໍ່ແມ່ນຕົວເລກ
@@ -193,6 +194,7 @@
 	Actual Size	ຂະໜາດຕົວຈິງ
 	Add	ເພີ່ມ
 @msg	add a format to export	ເພີ່ມຮູບແບບທີ່ຈະສົ່ງອອກ
+	Add a source	ເພີ່ມແຫຼ່ງ
 	Add Anchor (Pen)	ເພີ່ມຈຸດຍຶດ (ບິກ)
 	Add Anchor Point	ເພີ່ມຈຸດຍຶດ
 	Add Anchor Point Tool	ເຄື່ອງມືເພີ່ມຈຸດຍຶດ
@@ -224,6 +226,7 @@
 	Add to Swatches	ເພີ່ມໃສ່ຕົວຢ່າງສີ
 	Add to the Current Shortcuts	ເພີ່ມໃສ່ປຸ່ມລັດປັດຈຸບັນ
 	Add Used Colors	ເພີ່ມສີທີ່ນຳໃຊ້
+	Added. It downloads once downloads are allowed.	ເພີ່ມແລ້ວ. ແຫຼ່ງນີ້ຈະຖືກດາວໂຫຼດເມື່ອອະນຸຍາດການດາວໂຫຼດ.
 	Additional Fonts Folder	ໂຟນເດີຟອນເພີ່ມເຕີມ
 	Additional Plug-ins Folder	ໂຟນເດີປລັກອິນເພີ່ມເຕີມ
 	Adjust Adjoining Width Points	ປັບຈຸດຄວາມກວ້າງທີ່ຢູ່ຕິດກັນ
@@ -257,13 +260,18 @@
 	All Artwork Above	ງານສິລະປະທັງໝົດທີ່ຢູ່ດ້ານເທິງ
 	All Caps	ຕົວພິມໃຫຍ່ທັງໝົດ
 	All Categories	ທຸກໝວດໝູ່
+	All categories	ທຸກໝວດໝູ່
 	All on Active Artboard	ທັງໝົດໃນອາດບອດທີ່ໃຊ້ງານ
 	All on Same Layers	ທັງໝົດໃນເລເຢີດຽວກັນ
 	All printer's marks	ເຄື່ອງໝາຍການພິມທັງໝົດ
 	All Scripts	ທຸກສະຄຣິບ
+	All sources	ທຸກແຫຼ່ງ
 	All Text Objects	ວັດຖຸຂໍ້ຄວາມທັງໝົດ
 	All the art	ງານສິລະປະທັງໝົດ
 	All Tools	ເຄື່ອງມືທັງໝົດ
+	Allow downloads to update	ອະນຸຍາດການດາວໂຫຼດເພື່ອອັບເດດ
+	Allow font downloads	ອະນຸຍາດໃຫ້ດາວໂຫຼດຟອນ
+	Alphabet	ຊຸດຕົວອັກສອນ
 @msg	already editing a pattern	ກຳລັງແກ້ໄຂລວດລາຍຢູ່ແລ້ວ
 	Alt	Alt
 	Alt:	Alt:
@@ -297,6 +305,8 @@
 	Anti-aliasing:	ການລົດຮອຍຫຍັກ:
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: ຕ້ອງເປັນ none, art ຫຼື type
 	Any Kind	ທຸກປະເພດ
+	Any language	ທຸກພາສາ
+	Any script	ທຸກລະບົບຕົວຂຽນ
 	Appearance	ຮູບຮ່າງລັກສະນະ
 theme	Appearance	ຮູບລັກສະນະ
 	Appearance Attribute	ຄຸນສົມບັດຮູບຮ່າງລັກສະນະ
@@ -392,6 +402,7 @@ theme	Appearance	ຮູບລັກສະນະ
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	ເສັ້ນທາງລະບົບອັດຕະໂນມັດຖືກປະຕິເສດ: ມີການອ້າງອີງຍ້ອນກັບໄປກ້ອງໂຟນເດີທີ່ບໍ່ມີຢູ່: {path}
 @msg	automation path rejected: path is empty	ເສັ້ນທາງລະບົບອັດຕະໂນມັດຖືກປະຕິເສດ: ເສັ້ນທາງວ່າງເປົ່າ
 @msg	automation path rejected: reserved device names are not allowed: {path}	ເສັ້ນທາງລະບົບອັດຕະໂນມັດຖືກປະຕິເສດ: ບໍ່ອະນຸຍາດໃຫ້ໃຊ້ຊື່ອຸປະກອນທີ່ສະຫງວນໄວ້: {path}
+	Available to all apps	ໃຊ້ໄດ້ໃນທຸກແອັບ
 	Average	ຄ່າສະເລ່ຍ
 	Average…	ຄ່າສະເລ່ຍ…
 	Axis	ແກນ
@@ -499,6 +510,7 @@ axis	Both	ທັງສອງດ້ານ
 	Bristle Density:	ຄວາມໜາແໜ້ນຂອງຂົນຂວາດ:
 	Bristle Length:	ຄວາມຍາວຂົນຂວາດ:
 	Bristle Thickness:	ຄວາມໜາຂອງຂົນຂວາດ:
+	Browse	ເລືອກເບິ່ງ
 	Browser	ບຣາວເຊີ
 	Brush Affects:	ແປງມີຜົນຕໍ່:
 	Brush Definition	ຄຳກຳນົດແປງ
@@ -525,6 +537,7 @@ axis	Both	ທັງສອງດ້ານ
 @msg	can't parse shortcut `{c}`	ບໍ່ສາມາດແຍກແຍະປຸ່ມລັດ `{c}` ໄດ້
 @msg	can't parse shortcut `{s}` for `{k}`	ບໍ່ສາມາດແຍກແຍະປຸ່ມລັດ `{s}` ສຳລັບ `{k}` ໄດ້
 	Can't print these settings: see the Summary	ບໍ່ສາມາດພິມດ້ວຍການຕັ້ງຄ່ານີ້: ກະລຸນາເບິ່ງບົດສະຫຼຸບ
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	ບໍ່ສາມາດເຊື່ອມຕໍ່ກັບເຊີບເວີຕົວຢ່າງ {server} ໄດ້: {error}. ກະລຸນາກວດສອບທີ່ຢູ່ໃນ ການຕັ້ງຄ່າ → ຂັ້ນສູງ.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	ບໍ່ສາມາດບັນທຶກເປັນເວີຊັນ {0} ໄດ້: VectorCraft ຮອງຮັບການຂຽນເວີຊັນ {MIN_VERSION} ຫາ {VERSION}
 	Can't save “{name}”.	ບໍ່ສາມາດບັນທຶກ “{name}” ໄດ້.
 @msg	can't write .{ext} images	ບໍ່ສາມາດຂຽນໄຟລ໌ຮູບພາບ .{ext} ໄດ້
@@ -541,6 +554,7 @@ axis	Both	ທັງສອງດ້ານ
 	Cap:	ຮູບແບບປາຍເສັ້ນ:
 	Capture Data Set	ຈັບພາບຊຸດຂໍ້ມູນ
 	Cascade	ຈັດຮຽງຊ້ອນຫຼັ່ນ
+	Category	ໝວດໝູ່
 	Cell Size	ຂະໜາດຊ່ອງ
 	Center	ເຄິ່ງກາງ
 	Center Artwork	ຈັດງານສິລະປະໄວ້ເຄິ່ງກາງ
@@ -556,6 +570,7 @@ axis	Both	ທັງສອງດ້ານ
 	Change to Global Rulers	ປ່ຽນເປັນໄມ້ບັນທັດທົ່ວໂຄງການ
 	Change to Left-to-Right Layout	ປ່ຽນການຈັດວາງຈາກຊ້າຍຫາຂວາ
 	Change to Right-to-Left Layout	ປ່ຽນເປັນການຈັດວາງຈາກຂວາຫາຊ້າຍ
+	Changed since added	ມີການປ່ຽນແປງຫຼັງຈາກເພີ່ມ
 	Changed since the last Refresh.	ມີການປ່ຽນແປງຕັ້ງແຕ່ການຣີເຟຣຊຫຼ້າສຸດ.
 	Changes allowed:	ການປ່ຽນແປງທີ່ອະນຸຍາດ:
 	Changes made since it was last saved will be lost.	ການປ່ຽນແປງຕັ້ງແຕ່ການບັນທຶກຫຼ້າສຸດຈະສູນຫາຍ.
@@ -598,9 +613,11 @@ axis	Both	ທັງສອງດ້ານ
 	Clear All Tabs	ລຶບລ້າງແທັບທັງໝົດ
 	Clear Amount	ຄວາມແຈ່ມແຈ້ງ
 	Clear Appearance	ລຶບລ້າງຮູບຮ່າງລັກສະນະ
+	Clear Filters	ລຶບລ້າງຕົວກັ່ນຕອງ
 	Clear Guides	ລຶບເສັ້ນແນະນຳທັງໝົດ
 	Clear Overrides	ລຶບລ້າງຄ່າແທນທີ່
 	Clear Recent Files	ລຶບລາຍຊື່ໄຟລ໌ຫຼ້າສຸດ
+	Clear Search	ລຶບລ້າງການຄົ້ນຫາ
 	Click	ກົດ
 	Click an anchor point	ກົດຈຸດຍຶດ
 @msg	Click on the canvas to place the artboards (Esc cancels)	ຄລິກໃສ່ພື້ນຜ້າໃບເພື່ອວາງອາດບອດ (Esc ເພື່ອຍົກເລີກ)
@@ -645,7 +662,7 @@ axis	Both	ທັງສອງດ້ານ
 	Cmd	Cmd
 	CMYK	CMYK
 	CMYK Color	ສີ CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
+	CMYK colors print with their own values; off, they go through the color settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
 	CMYK:	CMYK:
 	Coarse Dots	ຈຸດໃຫຍ່ຫຍາບ
 	Collapse Panels to Icons	ຫຍໍ້ແຜງເປັນໄອຄອນ
@@ -722,7 +739,7 @@ axis	Both	ທັງສອງດ້ານ
 	Compiled script: ask its author for the .jsx file	ສະຄຣິບຖືກຄອມໄພລ໌: ໃຫ້ຂໍໄຟລ໌ .jsx ຈາກຜູ້ຂຽນ
 	Complement	ສີກົງກັນຂ້າມ
 	Complexity:	ຄວາມຊັບຊ້ອນ:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
 	Composite fonts	ຟອນປະສົມ
 	Compound Path	ເສັ້ນພາທປະສົມ (Compound Path)
 @msg	compound paths can only contain paths	ເສັ້ນພາທປະສົມສາມາດບັນຈຸໄດ້ສະເພາະເສັ້ນພາທເທົ່ານັ້ນ
@@ -803,19 +820,26 @@ axis	Both	ທັງສອງດ້ານ
 @msg	could not decode image: {0}	ບໍ່ສາມາດຖອດລະຫັດຮູບພາບໄດ້: {0}
 	Couldn't copy to the system clipboard: {e}	ບໍ່ສາມາດຄັດລອກໄປໃສ່ຄລິບບອດຂອງລະບົບໄດ້: {e}
 @msg	Couldn't copy to the system clipboard: {e}	ບໍ່ສາມາດຄັດລອກໄປໃສ່ຄລິບບອດຂອງລະບົບໄດ້: {e}
+	Couldn't copy to your system's fonts folder: {error}	ບໍ່ສາມາດສຳເນົາໄປໂຟນເດີຟອນຂອງລະບົບໄດ້: {error}
+	Couldn't download	ບໍ່ສາມາດດາວໂຫຼດໄດ້
+	Couldn't install	ບໍ່ສາມາດຕິດຕັ້ງໄດ້
 @msg	Couldn't open {name}: {e}	ບໍ່ສາມາດເປີດ {name} ໄດ້: {e}
 	Couldn't paste from the clipboard: {e}	ບໍ່ສາມາດວາງຈາກຄລິບບອດໄດ້: {e}
 @msg	Couldn't paste from the clipboard: {e}	ບໍ່ສາມາດວາງຈາກຄລິບບອດໄດ້: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	ບໍ່ສາມາດວາງ {name} ໄດ້: ເອກະສານທີ່ລາກໄປໃສ່ຖືກປິດແລ້ວ
 @msg	Couldn't place {name}: {e}	ບໍ່ສາມາດວາງ {name} ໄດ້: {e}
 @msg	Couldn't read {name}: {e}	ບໍ່ສາມາດອ່ານ {name} ໄດ້: {e}
+	Couldn't remove	ບໍ່ສາມາດລຶບອອກໄດ້
 	Couldn't save recovery data: {e}	ບໍ່ສາມາດບັນທຶກຂໍ້ມູນກູ້ຄືນໄດ້: {e}
 @msg	Couldn't save recovery data: {e}	ບໍ່ສາມາດບັນທຶກຂໍ້ມູນກູ້ຄືນໄດ້: {e}
+	Couldn't update system fonts	ບໍ່ສາມາດອັບເດດຟອນຂອງລະບົບໄດ້
 	Couldn't {} {name}: {e}	ບໍ່ສາມາດ {} {name} ໄດ້: {e}
 	Cove	ໂຄ້ງວໍ້າ
 	Crack Brightness	ຄວາມສະຫວ່າງຮອຍແຕກ
 	Crack Depth	ຄວາມເລິກຮອຍແຕກ
 	Crack Spacing	ໄລຍະຫ່າງຮອຍແຕກ
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager ຈະດາວໂຫຼດ {family} ({size}) ຈາກ {host} ເຊິ່ງເປັນເຊີບເວີຂອງ {source}, ແຫຼ່ງທີ່ທ່ານເພີ່ມ, ແລະ ກວດສອບທຸກໄຟລ໌ກ່ອນນຳໃຊ້.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager ຈະດາວໂຫຼດ {family} ({size}) ຈາກ {source} ແລະ ກວດສອບທຸກໄຟລ໌ກ່ອນນຳໃຊ້.
 	Craquelure	ຮອຍແຕກລາຍງາ
 	Craquelure…	ຮອຍແຕກລາຍງາ (Craquelure)…
 	Create	ສ້າງ
@@ -969,6 +993,7 @@ axis	Both	ທັງສອງດ້ານ
 	Description	ຄຳອະທິບາຍ
 	Description:	ຄຳອະທິບາຍ:
 	Deselect	ຍົກເລີກການເລືອກ
+	Designed by {designer}	ອອກແບບໂດຍ {designer}
 	Design…	ການອອກແບບ…
 	Destination:	ປາຍທາງ:
 	Detach	ແຍກອອກ
@@ -1065,9 +1090,14 @@ axis	Both	ທັງສອງດ້ານ
 	Double-click to rename	ກົດສອງບາດເພື່ອປ່ຽນຊື່
 	Double-click to target the contents	ກົດສອງບາດເພື່ອກຳນົດເປົ້າໝາຍເນື້ອຫາ
 	Download	ດາວໂຫຼດ
+	Download from {source}?	ດາວໂຫຼດຈາກ {source} ບໍ?
 	Download:	ດາວໂຫຼດ:
 	Downloaded {what}	ດາວໂຫຼດ {what} ສຳເລັດແລ້ວ
 @msg	Downloaded {what}	ດາວໂຫຼດ {what} ສຳເລັດແລ້ວ
+	Downloading	ກຳລັງດາວໂຫຼດ
+	Downloading the sources…	ກຳລັງດາວໂຫຼດແຫຼ່ງ…
+	Downloads are off	ການດາວໂຫຼດປິດຢູ່
+	Downloads stay allowed until you turn them off.	ການດາວໂຫຼດຈະໄດ້ຮັບອະນຸຍາດຕໍ່ໄປຈົນກວ່າທ່ານຈະປິດມັນ.
 	Draft	ສະບັບຮ່າງ
 	Drag	ລາກ
 	Drag a handle	ລາກດ້າມຈັບ
@@ -1233,6 +1263,7 @@ axis	Both	ທັງສອງດ້ານ
 	Even	ເທົ່າກັນ
 	Even Fields	ຟີລດ໌ຄູ່
 	Every (minutes)	ທຸກໆ (ນາທີ)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	ທຸກແອັບ Craft ໃຊ້ຟອນໃນຄັງຟອນ. ຟອນຂອງລະບົບຕ້ອງເພີ່ມ ແລະ ລຶບອອກດ້ວຍເຄື່ອງມືຟອນຂອງລະບົບເອງ.
 @msg	every numbered name for it is taken in the Fonts folder	ຊື່ຕົວເລກທັງໝົດສຳລັບລາຍການນີ້ຖືກໃຊ້ແລ້ວໃນໂຟນເດີ Fonts
 @msg	every numbered name for {name} is taken in the document's folder	ຊື່ຕົວເລກທັງໝົດສຳລັບ {name} ຖືກໃຊ້ແລ້ວໃນໂຟນເດີຂອງເອກະສານ
 	Every option is at its default.	ທຸກໆຕົວເລືອກແມ່ນຢູ່ໃນຄ່າເລີ່ມຕົ້ນ.
@@ -1313,6 +1344,7 @@ axis	Both	ທັງສອງດ້ານ
 	Eyedropper Picks Up:	ເຄື່ອງມືດູດສີດູດເອົາ:
 	Eyedropper Tool	ເຄື່ອງມືດູດສີ
 	Eyedropper: click the art to sample the stop's colour	ເຄື່ອງມືດູດສີ: ກົດທີ່ຊິ້ນງານເພື່ອເກັບຕົວຢ່າງສີຂອງຈຸດຢຸດ
+	Families	ຕະກູນຟອນ
 	Farsi	ຟາຊີ
 	Favorites	ລາຍການໂປດ
 	Feather…	ຂອບຟຸ້ງ…
@@ -1351,6 +1383,7 @@ axis	Both	ທັງສອງດ້ານ
 	Fill: click for swatches, Shift-click for the color mixer	ສີຖົມ: ຄລິກເພື່ອເບິ່ງແຖບສີ, Shift-ຄລິກສຳລັບເຄື່ອງປະສົມສີ
 	Fills	ສີຕື່ມ
 	Film Grain…	ເກຣນຟິລ໌ມ…
+	Filters	ຕົວກັ່ນຕອງ
 	Find	ຊອກຫາ
 	Find and Replace…	ຊອກຫາ ແລະ ປ່ຽນແທນ…
 	Find Font	ຊອກຫາຟອນຕ໌
@@ -1420,18 +1453,28 @@ axis	Both	ທັງສອງດ້ານ
 	Folder	ໂຟນເດີ
 	Folder Name:	ຊື່ໂຟນເດີ:
 	Font	ຟອນ
+	Font Details	ລາຍລະອຽດຟອນ
 	Font Family	ຕະກູນຟອນ
 	Font Family & Style	ຕະກູນຟອນ ແລະ ຮູບແບບ
 	Font Family, Style & Size	ຕະກູນຟອນ, ຮູບແບບ ແລະ ຂະໜາດ
 	Font List	ລາຍການຟອນຕ໌
 	Font Preview Size	ຂະໜາດສະແດງຕົວຢ່າງຟອນຕ໌
+	Font previews are unavailable	ບໍ່ສາມາດສະແດງຕົວຢ່າງຟອນໄດ້
 	Font Size	ຂະໜາດຟອນ
+	Font sources	ແຫຼ່ງຟອນ
+	Font store	ຄັງຟອນ
 	Font:	ຟອນຕ໌:
+@id	fontPicker.classScript	ຕົວຂຽນ
+@id	fontPicker.formatVariable	ປ່ຽນແປງໄດ້
 	Fonts	ຟອນຕ໌
 	Fonts in Document	ຟອນຕ໌ໃນເອກະສານ
 	Fonts in Document: {count}	ຟອນຕ໌ໃນເອກະສານ: {count}
 	fonts not copied: {fonts}	ຟອນທີ່ບໍ່ໄດ້ສຳເນົາ: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	ຟອນທີ່ຍັງບໍ່ໄດ້ຕິດຕັ້ງຈະສະແດງຕົວຢ່າງເມື່ອທ່ານເປີດເບິ່ງຕົວຢ່າງ. ຈະບໍ່ມີຫຍັງຖືກດາວໂຫຼດຈົນກວ່າທ່ານຈະອະນຸຍາດ.
 	Fonts whose licence doesn't allow embedding are not copied.	ຟອນຕ໌ທີ່ໃບອະນຸຍາດບໍ່ອະນຸຍາດໃຫ້ຝັງຈະບໍ່ຖືກສຳເນົາ.
+	Fonts you install from Browse go here, for every Craft app.	ຟອນທີ່ທ່ານຕິດຕັ້ງຈາກ “ເລືອກເບິ່ງ” ຈະຢູ່ບ່ອນນີ້ ແລະ ໃຊ້ໄດ້ໃນທຸກແອັບ Craft.
+@id	fontsBrowse.variable	ປ່ຽນແປງໄດ້
+@id	fontsPanel.display	ສຳລັບຫົວຂໍ້
 	Force	ບັງຄັບ
 	Forced Line Break	ບັງຄັບຂຶ້ນແຖວໃໝ່
 	Forget Import Matches	ລຶບການຈື່ຈຳການຈັບຄູ່ນຳເຂົ້າ
@@ -1453,6 +1496,7 @@ axis	Both	ທັງສອງດ້ານ
 	French	ພາສາຝຣັ່ງ
 	Frequencies and angles are the output device's to apply.	ຄວາມຖີ່ ແລະ ມຸມແມ່ນຂຶ້ນກັບອຸປະກອນສົ່ງອອກເປັນຜູ້ນຳໃຊ້.
 	Frequency	ຄວາມຖີ່
+	From each font's source, only when you install or preview a font.	ຈາກແຫຼ່ງຂອງແຕ່ລະຟອນ, ສະເພາະເມື່ອທ່ານຕິດຕັ້ງ ຫຼື ສະແດງຕົວຢ່າງຟອນເທົ່ານັ້ນ.
 	from the format's public description	ຈາກຄຳອະທິບາຍສາທາລະນະຂອງຮູບແບບ
 	from your earlier imports	ຈາກການນຳເຂົ້າກ່ອນໜ້ານີ້ຂອງທ່ານ
 	Front	ດ້ານໜ້າ
@@ -1569,6 +1613,7 @@ axis	Both	ທັງສອງດ້ານ
 	Hand Tool	ເຄື່ອງມືຮູບມື
 	Hand-Drawn	ແຕ້ມດ້ວຍມື
 	Handles	ດ້າມຈັບ
+	Handwriting	ລາຍມືຂຽນ
 	Hard	ແຂງ
 	Hard Light	ແສງແຂງ (Hard Light)
 	Harmony Rules:	ກົດເກນຄວາມກົມກຽວຂອງສີ:
@@ -1640,7 +1685,7 @@ effect	Horizontal	ລວງນອນ
 	Horizontal Plane	ລະນາບແນວນອນ
 	Horizontal Scale %	ອັດຕາສ່ວນລວງນອນ %
 	Horizontal:	ລວງນອນ:
-	How colours outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
+	How colors outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
 	Hue	ໂທນສີ (Hue)
 	Hue Shift	ປ່ຽນໂທນສີ
 	Hue/Saturation…	ໂທນສີ/ຄວາມອີ່ມສີ…
@@ -1708,6 +1753,7 @@ effect	Horizontal	ລວງນອນ
 	Includes	ໄຟລ໌ທີ່ຮວມເຂົ້າ
 	Includes itself	ຮວມເອົາຕົວມັນເອງ
 	Increase Font Size	ເພີ່ມຂະໜາດຟອນ
+	Index address	ທີ່ຢູ່ດັດຊະນີ
 @msg	index must be a number or first, previous, next or last	index ຕ້ອງເປັນຕົວເລກ ຫຼື first, previous, next ຫຼື last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index ຕ້ອງເປັນຕົວເລກ ຫຼື first, previous, next ຫຼື last, ບໍ່ແມ່ນ `{other}`
 	Inflate…	ພອງອອກ…
@@ -1727,10 +1773,19 @@ effect	Horizontal	ລວງນອນ
 	Inside	ທາງໃນ
 	Inspect Document	ກວດກາເອກະສານ
 	Inspect Object	ກວດກາວັດຖຸ
+	Install	ຕິດຕັ້ງ
+	Install for All Apps	ຕິດຕັ້ງສຳລັບທຸກແອັບ
+	Install for Craft Apps Only	ຕິດຕັ້ງສຳລັບແອັບ Craft ເທົ່ານັ້ນ
 	Install Plug-in	ຕິດຕັ້ງປລັກອິນ
 	Install Plug-in…	ຕິດຕັ້ງປລັກອິນ…
+	Install {family}	ຕິດຕັ້ງ {family}
+	Install {style}	ຕິດຕັ້ງ {style}
+	Installed	ຕິດຕັ້ງແລ້ວ
+	Installed from {source}	ຕິດຕັ້ງຈາກ {source} ແລ້ວ
+	Installed on this system	ຕິດຕັ້ງຢູ່ໃນລະບົບນີ້ແລ້ວ
 @msg	Installed plug-in {_1}	ຕິດຕັ້ງປລັກອິນ {_1} ແລ້ວ
 	Installed plug-in {}	ຕິດຕັ້ງປລັກອິນ {} ສຳເລັດແລ້ວ
+	Installing	ກຳລັງຕິດຕັ້ງ
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	ການຕິດຕັ້ງຈາກເສັ້ນທາງໄຟລ໌ບໍ່ຮອງຮັບເທິງເວັບ; ກະລຸນາສົ່ງໂມດູນເປັນ `dataBase64`
 	Intensity	ຄວາມເຂັ້ມ
 	Intensity:	ຄວາມເຂັ້ມ:
@@ -1809,14 +1864,17 @@ effect	Horizontal	ລວງນອນ
 	Justify with last line aligned right	ຈັດຊິດຂອບໂດຍໃຫ້ແຖວສຸດທ້າຍຊິດຕິດຂວາ
 	Keep a link to an image file instead of only embedding it	ຮັກສາລິ້ງໄປຍັງໄຟລ໌ຮູບພາບແທນການຝັງພຽງຢ່າງດຽວ
 	Keep both sides the same width	ຮັກສາລວງກວ້າງທັງສອງຂ້າງໃຫ້ເທົ່າກັນ
+	Keep fonts in Craft apps only	ເກັບຟອນໄວ້ໃນແອັບ Craft ເທົ່ານັ້ນ
 	Keep Formatting	ຮັກສາຮູບແບບໄວ້
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	ເກັບຮັກສາກຣາຟິກ, ສີ ແລະ ຮູບແບບຂໍ້ຄວາມໄວ້ທີ່ນີ້ເພື່ອໃຊ້ໃນທຸກເອກະສານ. ຄັງຈະຖືກເກັບໄວ້ໃນເຄື່ອງນີ້ — ບໍ່ຈຳເປັນຕ້ອງມີບັນຊີຜູ້ໃຊ້.
+	Keep in Craft apps only	ເກັບໄວ້ໃນແອັບ Craft ເທົ່ານັ້ນ
 	Keep Original	ຮັກສາຕົ້ນສະບັບໄວ້
 	Keep Plain Text	ຮັກສາຂໍ້ຄວາມທຳມະດາໄວ້
 	Keep the pasted color as a new swatch with a numbered name.	ຮັກສາສີທີ່ວາງໄວ້ເປັນຕົວຢ່າງສີໃໝ່ພ້ອມຊື່ເປັນຕົວເລກ.
 	Keep this row's colors (exclude)	ຮັກສາສີຂອງແຖວນີ້ໄວ້ (ຍົກເວັ້ນ)
 	Keep visible surfaces only when expanding	ຮັກສາສະເພາະພື້ນຜິວທີ່ມອງເຫັນໄດ້ເມື່ອຂະຫຍາຍ
 	Keep:	ຮັກສາ:
+	Kept in Craft apps only	ມີຢູ່ໃນແອັບ Craft ເທົ່ານັ້ນ
 	Key Color:	ສີຫຼັກ:
 	Keyboard Increment	ໄລຍະເພີ່ມເທື່ອລະໜ້ອຍຂອງແປ້ນພິມ
 	Keyboard Shortcut Conflicts	ຂໍ້ຂັດແຍ່ງປຸ່ມລັດແປ້ນພິມ
@@ -1836,6 +1894,7 @@ effect	Horizontal	ລວງນອນ
 	Language	ພາສາ
 	Language Options	ຕົວເລືອກພາສາ
 	Language:	ພາສາ:
+	Languages · {n}	ພາສາ · {n}
 	Large	ໃຫຍ່
 	Large List View	ມຸມມອງລາຍການຂະໜາດໃຫຍ່
 	Large Tabs	ແທັບໃຫຍ່
@@ -1885,6 +1944,7 @@ effect	Horizontal	ລວງນອນ
 	Libraries	ຄັງເກັບ (Libraries)
 	Library	ຄັງ
 	Library:	ຄັງເກັບ:
+	License	ໃບອະນຸຍາດ
 	Ligatures are off while the text is tracked.	ຕົວອັກສອນຄວບຈະຖືກປິດເມື່ອມີການປັບໄລຍະຫ່າງຕົວອັກສອນ (Tracking).
 	Light	ສະຫວ່າງ
 lighting	Light	ແຫຼ່ງກຳເນີດແສງ
@@ -1968,7 +2028,9 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	Load Profile…	ໂຫຼດໂປຣໄຟລ໌…
 	Load SVG into Clipboard	ໂຫຼດ SVG ໃສ່ຄລິບບອດ
 	Load Text into Clipboard	ໂຫຼດຂໍ້ຄວາມໃສ່ຄລິບບອດ
+	Loading fonts…	ກຳລັງໂຫຼດຟອນ…
 @msg	Loading VectorCraft…	ກຳລັງໂຫຼດ VectorCraft…
+	Loading…	ກຳລັງໂຫຼດ…
 	Loads native code	ໂຫຼດໂຄ້ດແບບເນທີບ (Native)
 	Load…	ໂຫຼດ…
 	Local Libraries	ຄັງເກັບພາຍໃນເຄື່ອງ
@@ -1985,6 +2047,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	Long Lines	ເສັ້ນຍາວ
 	Long Strokes	ເສັ້ນແປງຍາວ
 	Longest:	ຍາວທີ່ສຸດ:
+	Looking for installed fonts…	ກຳລັງຊອກຫາຟອນທີ່ຕິດຕັ້ງແລ້ວ…
 	Lossy:	ແບບສູນເສຍຄຸນນະພາບ:
 	Low	ຕ່ຳ
 	Low-Latency Drawing	ການແຕ້ມແບບ Low-Latency
@@ -2002,6 +2065,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	Make a theme on Create and save it.	ສ້າງຮູບແບບສີສັນຕອນສ້າງ ແລະ ບັນທຶກມັນໄວ້.
 	Make all bleed settings the same	ຕັ້ງຄ່າໄລຍະຕັດຕົກທັງໝົດໃຫ້ເທົ່າກັນ
 	Make and Expand	ສ້າງ ແລະ ຂະຫຍາຍ
+	Make available to all apps	ເຮັດໃຫ້ໃຊ້ໄດ້ໃນທຸກແອັບ
 	Make Clipping Mask	ສ້າງຄລິບປິງມາກສ໌
 	Make Compound Path	ສ້າງເສັ້ນພາທປະສົມ
 	Make Compound Shape	ສ້າງຮູບຊົງປະສົມ
@@ -2107,6 +2171,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	Monitor RGB	RGB ຂອງຈໍພາບ
 	Mono	ໂມໂນ
 	Monochrome images	ຮູບພາບຂາວດຳ
+	Monospace	ຄວາມກວ້າງຄົງທີ່
 	Monospaced	ຄວາມກວ້າງຄົງທີ່
 	More	ເພີ່ມເຕີມ
 	More Align options	ຕົວເລືອກເພີ່ມເຕີມຂອງການຈັດລຽງ
@@ -2281,6 +2346,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	No filter plug-ins installed	ບໍ່ມີປລັກອິນຟິວເຕີຕິດຕັ້ງໄວ້
 	No fonts are available.	ບໍ່ມີຟອນຕ໌ທີ່ສາມາດນຳໃຊ້ໄດ້.
 @msg	No fonts are missing in this document	ບໍ່ມີຟອນຂາດຫາຍໃນເອກະສານນີ້
+	No fonts match	ບໍ່ມີຟອນທີ່ກົງກັນ
 @msg	no format to export to	ບໍ່ມີຮູບແບບທີ່ຈະສົ່ງອອກ
 @msg	no free recovery area	ບໍ່ມີພື້ນທີ່ກູ້ຄືນທີ່ຫວ່າງ
 @msg	no gradient stop or freeform point is selected	ບໍ່ໄດ້ເລືອກຈຸດຢຸດສີໄລ່ລະດັບ ຫຼື ຈຸດອິດສະຫຼະ
@@ -2290,6 +2356,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	No graphic styles	ບໍ່ມີຮູບແບບກຣາຟິກ
 	No Group	ບໍ່ມີກຸ່ມ
 	No images	ບໍ່ມີຮູບພາບ
+	No installed fonts match	ບໍ່ມີຟອນທີ່ຕິດຕັ້ງແລ້ວທີ່ກົງກັນ
 @msg	no interaction in progress	ບໍ່ມີການໂຕ້ຕອບທີ່ກຳລັງດຳເນີນການ
 	No items in this library match “{query}”.	ບໍ່ມີລາຍການໃນຄັງນີ້ທີ່ຕົງກັບ “{query}”.
 @msg	no key object	ບໍ່ມີວັດຖຸຫຼັກ
@@ -2335,6 +2402,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	No selection	ບໍ່ມີສ່ວນທີ່ເລືອກ
 @msg	no selection bounds	ບໍ່ມີຂອບເຂດພື້ນທີ່ເລືອກ
 @msg	no slice selected	ບໍ່ໄດ້ເລືອກປ່ຽງ
+	No styles	ບໍ່ມີຮູບແບບ
 @msg	no such action	ບໍ່ມີການກະທຳດັ່ງກ່າວ
 @msg	no such anchor	ບໍ່ພົບຈຸດຍຶດດັ່ງກ່າວ
 @msg	no such artboard	ບໍ່ພົບອາດບອດດັ່ງກ່າວ
@@ -2383,16 +2451,21 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 @msg	not a VectorCraft file: {0}	ບໍ່ແມ່ນໄຟລ໌ VectorCraft: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	ບໍ່ແມ່ນຊຸດປຸ່ມລັດຂອງ VectorCraft (ຂາດຫາຍ `overrides`)
 @msg	not an EMF or WMF file	ບໍ່ແມ່ນໄຟລ໌ EMF ຫຼື WMF
+	Not copied to your system's fonts folder: {file} already has the font name {name}	ບໍ່ໄດ້ສຳເນົາໄປໂຟນເດີຟອນຂອງລະບົບ: {file} ໃຊ້ຊື່ຟອນ {name} ຢູ່ແລ້ວ
+	Not copied to your system's fonts folder: {file} is in the way	ບໍ່ໄດ້ສຳເນົາໄປໂຟນເດີຟອນຂອງລະບົບ: ມີໄຟລ໌ຊື່ {file} ຢູ່ແລ້ວ
+	Not curated	ຍັງບໍ່ໄດ້ຮັບການກວດທານ
 	Not followed: outside the script's folder	ບໍ່ໄດ້ຕິດຕາມ: ຢູ່ນອກໂຟນເດີຂອງສະຄຣິບ
 	Not found	ບໍ່ພົບ
 @msg	not found	ບໍ່ພົບ
 @msg	not in pattern editing mode	ບໍ່ໄດ້ຢູ່ໃນໂໝດແກ້ໄຂລວດລາຍ
 	not known yet	ຍັງບໍ່ທັນຮູ້ຈັກ
+	Not Now	ບໍ່ແມ່ນຕອນນີ້
 	Not read	ບໍ່ໄດ້ອ່ານ
 	Not read: a limit was reached	ບໍ່ໄດ້ອ່ານ: ຮອດຂີດຈຳກັດແລ້ວ
 	Not valid UTF-8: unreadable bytes were replaced	ບໍ່ແມ່ນ UTF-8 ທີ່ຖືກຕ້ອງ: ໄບຕ໌ທີ່ອ່ານບໍ່ໄດ້ຖືກປ່ຽນແທນແລ້ວ
 	Note:	ໝາຍເຫດ:
 @msg	nothing encoded	ບໍ່ມີຂໍ້ມູນທີ່ເຂົ້າລະຫັດ
+	Nothing is installed until you allow downloads.	ຈະບໍ່ມີຫຍັງຖືກຕິດຕັ້ງຈົນກວ່າທ່ານຈະອະນຸຍາດການດາວໂຫຼດ.
 	Nothing matches the Show filter.	ບໍ່ມີສິ່ງໃດກົງກັບຕົວກັ່ນຕອງສະແດງ.
 @msg	nothing selected	ບໍ່ມີລາຍການທີ່ເລືອກ
 @msg	nothing to align	ບໍ່ມີຫຍັງໃຫ້ຈັດລຽງ
@@ -2406,6 +2479,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 @msg	nothing to undo	ບໍ່ມີລາຍການໃຫ້ຍົກເລີກ
 @msg	nothing to warp	ບໍ່ມີຫຍັງໃຫ້ບິດຮູບ
 @msg	nothing to wrap	ບໍ່ມີຫຍັງໃຫ້ຕັດຂໍ້ຄວາມອ້ອມຮອບ
+	Notice	ຂໍ້ຄວາມແຈ້ງທາງກົດໝາຍ
 	NTSC Colors	ສີ NTSC
 	Nudge	ຂະຫຍັບໜ້ອຍໜຶ່ງ
 	Nudge in Perspective	ຂະຫຍັບໜ້ອຍໜຶ່ງໃນທັດສະນີຍະພາບ
@@ -2417,6 +2491,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	Number of Recent URLs:	ຈຳນວນ URL ຫຼ້າສຸດ:
 	Number:	ຈຳນວນ:
 	Numbers Without Units Are Points	ຕົວເລກທີ່ບໍ່ມີຫົວໜ່ວຍຈະຖືເປັນພອຍຕ໌ (Points)
+	Numerals	ຕົວເລກ
 	Object	ວັດຖຸ
 @msg	object has no weighted stroke	ວັດຖຸບໍ່ມີເສັ້ນຂອບທີ່ມີຄວາມໜາຖືກຕ້ອງ
 	Object Highlighting	ການເນັ້ນວັດຖຸ
@@ -2445,6 +2520,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	Off-Axis Right	ດ້ານຂວານອກແກນ
 	Off-Axis Top	ດ້ານເທິງນອກແກນ
 	Off: an editable copy of its art, embedded in this document.	ປິດ: ສຳເນົາງານສິລະປະທີ່ສາມາດແກ້ໄຂໄດ້ ເຊິ່ງຖືກຝັງໄວ້ໃນເອກະສານນີ້.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	ເມື່ອປິດ: ການຕິດຕັ້ງຈະສຳເນົາຟອນໄປໂຟນເດີຟອນຂອງລະບົບນຳ ເພື່ອໃຫ້ທຸກແອັບໃຊ້ໄດ້. ຟອນທີ່ຕິດຕັ້ງແລ້ວຈະຮັກສາການຕັ້ງຄ່າຂອງມັນເອງ.
 	Offset	ໄລຍະຫ່າງ (Offset)
 	Offset Path	ເສັ້ນທາງຂະໜານ (Offset Path)
 @msg	Offset Path: select paths	ສ້າງເສັ້ນຂະໜານ (Offset Path): ເລືອກເສັ້ນພາທ
@@ -2471,6 +2547,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	One Point Perspective Preset 3	ຄ່າຕັ້ງໄວ້ລ່ວງໜ້າທັດສະນີຍະພາບ 1 ຈຸດ 3
 	One Point Perspective Preset 4	ຄ່າຕັ້ງໄວ້ລ່ວງໜ້າທັດສະນີຍະພາບ 1 ຈຸດ 4
 	One Point Perspective Preset 5	ຄ່າຕັ້ງໄວ້ລ່ວງໜ້າທັດສະນີຍະພາບ 1 ຈຸດ 5
+	Only in Craft apps: {reason}	ໃຊ້ໄດ້ໃນແອັບ Craft ເທົ່ານັ້ນ: {reason}
 	Only Web Colors	ສະເພາະສີເວັບ
 @msg	onto must name a floating panel	onto ຕ້ອງລະບຸແຜງໜ້າຕ່າງທີ່ລອຍຢູ່
 @msg	onto must name a panel floating in another group	onto ຕ້ອງລະບຸແຜງໜ້າຕ່າງທີ່ລອຍຢູ່ໃນກຸ່ມອື່ນ
@@ -2780,6 +2857,7 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Pressure	ແຮງກົດ
 	Preview	ສະແດງຕົວຢ່າງ
 	Preview All Layers	ເບິ່ງຕົວຢ່າງທຸກເລເຢີ
+	Preview downloads this font ({size}) for this session without installing it.	ການສະແດງຕົວຢ່າງຈະດາວໂຫຼດຟອນນີ້ ({size}) ສຳລັບເຊສຊັນນີ້ໂດຍບໍ່ຕິດຕັ້ງ.
 	Preview in Browser	ເບິ່ງຕົວຢ່າງໃນບຣາວເຊີ
 	Preview in Browser needs the desktop app (the web downloads files instead)	ການສະແດງຕົວຢ່າງໃນບຣາວເຊີຕ້ອງການແອັບເດັສທັອບ (ເທິງເວັບຈະດາວໂຫຼດໄຟລ໌ແທນ)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	ການສະແດງຕົວຢ່າງໃນບຣາວເຊີຕ້ອງການແອັບເດັສທັອບ (ເທິງເວັບຈະດາວໂຫຼດໄຟລ໌ແທນ)
@@ -2976,17 +3054,23 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Remember Import Matches	ຈື່ການຈັບຄູ່ນຳເຂົ້າ
 	Remember My Choices	ຈື່ການເລືອກຂອງຂ້ອຍໄວ້
 	Remove	ລຶບອອກ
+	Remove All	ລຶບອອກທັງໝົດ
 	Remove Anchor Points	ລຶບຈຸດຍຶດອອກ
 	Remove Asset	ລຶບຊັບສິນອອກ
 	Remove blank lines between paragraphs	ລຶບແຖວວ່າງລະຫວ່າງວັກຕອນ
 	Remove Brush Stroke	ລຶບຮອຍແປງອອກ
 	Remove Effect	ລຶບເອັບເຟັກອອກ
 	Remove Guide	ລຶບເສັ້ນແນະນຳອອກ
+	Remove it with your system's font tools	ລຶບອອກດ້ວຍເຄື່ອງມືຟອນຂອງລະບົບ
 	Remove Item	ລຶບລາຍການອອກ
 	Remove Plug-in	ລຶບປລັກອິນອອກ
 	Remove Selected Assets	ລຶບຊັບສິນທີ່ເລືອກອອກ
 	Remove Threading	ລຶບການເຊື່ອມຕໍ່ອອກ
+	Remove {source}	ລຶບ {source} ອອກ
+	Remove {style}	ລຶບ {style} ອອກ
 	Remove “{keyword}”	ລຶບ “{keyword}” ອອກ
+	Remove…	ລຶບອອກ…
+	Removing	ກຳລັງລຶບອອກ
 	Rename	ປ່ຽນຊື່
 	Rename Asset	ປ່ຽນຊື່ຊັບສິນ
 	Rename Character Style	ປ່ຽນຊື່ຮູບແບບຕົວອັກສອນ
@@ -3066,6 +3150,7 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Restored documents open unsaved: save them to keep them.	ເອກະສານທີ່ກູ້ຄືນຈະເປີດຂຶ້ນມາແບບຍັງບໍ່ທັນບັນທຶກ: ກະລຸນາບັນທຶກເພື່ອຮັກສາໄວ້.
 	Restrict printing, editing and other tasks	ຈຳກັດການພິມ, ການແກ້ໄຂ ແລະ ວຽກອື່ນໆ
 @msg	result would exceed the canvas (coordinates out of range)	ຜົນຮັບຈະເກີນຂອບເຂດຜືນຜ້າໃບ (ພິກັດອອກນອກຂອບເຂດ)
+	Retry	ລອງໃໝ່
 	Reverse Front to Back	ກັບດ້ານໜ້າໄປຫຼັງ
 	Reverse Gradient	ກັບດ້ານການໄລ່ລະດັບສີ
 	Reverse Order	ກັບລຳດັບ
@@ -3138,8 +3223,11 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Same file	ໄຟລ໌ດຽວກັນ
 	Same item as a later row	ລາຍການດຽວກັນກັບແຖວຕໍ່ໄປ
 	Same size	ຂະໜາດດຽວກັນ
+	Sample	ຕົວຢ່າງ
 	Sample Color	ດູດສີຕົວຢ່າງ
+	Sample Text	ຂໍ້ຄວາມຕົວຢ່າງ
 	Sandstone	ຫີນຊາຍ
+	Sans serif	ແຊນເຊຣິຟ
 	Sans Serif / Gothic	ຊານເຊຣິຟ / ໂກທິກ
 	Saturate	ເພີ່ມຄວາມອີ່ມຕົວຂອງສີ
 	Saturate…	ປັບຄວາມອີ່ມຕົວຂອງສີ…
@@ -3282,13 +3370,16 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Screen Mode Controls	ຕົວຄວບຄຸມໂໝດໜ້າຈໍ
 	Screens	ໜ້າຈໍ
 	Scribble…	ຂີດຂຽນ…
+	Script	ລະບົບຕົວຂຽນ
 	Script / Brush	ຕົວຂຽນ / ພູ່ກັນ
 	Scripts	ສະຄຣິບ
 	Scrub Numeric Fields by Dragging	ປັບຄ່າຕົວເລກໂດຍການລາກເມົາສ໌
 	Search	ຄົ້ນຫາ
 	Search All	ຄົ້ນຫາທັງໝົດ
 	Search Commands…	ຄົ້ນຫາຄຳສັ່ງ…
+	Search fonts	ຄົ້ນຫາຟອນ
 	Search Fonts Folder	ຄົ້ນຫາໂຟລເດີຟອນ
+	Search installed fonts	ຄົ້ນຫາຟອນທີ່ຕິດຕັ້ງແລ້ວ
 @msg	searching a folder isn't available on the web	ການຄົ້ນຫາໂຟນເດີບໍ່ສາມາດໃຊ້ງານໄດ້ເທິງເວັບ
 	Searching…	ກຳລັງຄົ້ນຫາ…
 	Secondary	ສຳຮອງ
@@ -3368,6 +3459,7 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Selected Styles Only	ສະເພາະຮູບແບບທີ່ເລືອກ
 	Selected Swatches	ຕົວຢ່າງສີທີ່ເລືອກ
 	Selected Swatches Only	ສະເພາະຕົວຢ່າງສີທີ່ເລືອກ
+	Selected text	ຂໍ້ຄວາມທີ່ເລືອກ
 	Selection	ສ່ວນທີ່ເລືອກ
 	Selection & Anchor Display	ການສະແດງຜົນສ່ວນທີ່ເລືອກ ແລະ ຈຸດຍຶດ
 @msg	selection has no bounds	ສ່ວນທີ່ເລືອກບໍ່ມີຂອບເຂດ
@@ -3378,12 +3470,14 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Send to Current Layer	ສົ່ງໄປເລເຢີປັດຈຸບັນ
 	Sends messages to other apps	ສົ່ງຂໍ້ຄວາມໄປຫາແອັບອື່ນ
 @msg	Sent to {_1}	ສົ່ງໄປຍັງ {_1} ແລ້ວ
+	Sentence	ປະໂຫຍກ
 	Sentence case	ຕົວພິມໃຫຍ່ຕົ້ນປະໂຫຍກ
 	Separate colors into rows	ແຍກສີອອກເປັນແຖວ
 	Separate several keywords with commas.	ແຍກຫຼາຍຄຳຄົ້ນຫາດ້ວຍເຄື່ອງໝາຍຈຸດ.
 	Separations list the document's inks here: one page per ink that prints.	ການແຍກສີຈະສະແດງລາຍຊື່ນ້ຳມຶກຂອງເອກະສານຢູ່ນີ້: ໜຶ່ງໜ້າຕໍ່ໜຶ່ງສີນ້ຳມຶກທີ່ພິມອອກ.
 	Separations Preview	ສະແດງຕົວຢ່າງການແຍກສີ
 	Serialize Document	ແປງເອກະສານເປັນລຳດັບຂໍ້ມູນ (Serialize)
+	Serif	ເຊຣິຟ
 	Serif / Mincho	ເຊຣິຟ / ມິນໂຈ
 	Server-side (.map)	ຝັ່ງເຊີບເວີ (.map)
 	Services	ບໍລິການ
@@ -3462,6 +3556,7 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Show Color Groups	ສະແດງກຸ່ມສີ
 	Show Color Swatches	ສະແດງຕົວຢ່າງສີ
 	Show Corner Widget	ສະແດງວິດເຈັດມຸມ
+	Show Details	ສະແດງລາຍລະອຽດ
 	Show East Asian Options	ສະແດງຕົວເລືອກພາສາອາຊີຕາເວັນອອກ
 	Show Edges	ສະແດງຂອບ
 	Show Embedded	ສະແດງລາຍການທີ່ຝັງໄວ້
@@ -3591,6 +3686,7 @@ effect	Soft	ນຸ່ມນວນ
 	Sort by Kind	ຈັດຮຽງຕາມປະເພດ
 	Sort by Name	ຈັດຮຽງຕາມຊື່
 	Sort by Status	ຮຽງຕາມສະຖານະ
+	Source	ແຫຼ່ງ
 	Source code on GitHub	ລະຫັດຕົ້ນສະບັບເທິງ GitHub
 	Source Image	ຮູບພາບຕົ້ນສະບັບ
 3d	Space	ໄລຍະຫ່າງ
@@ -3742,6 +3838,8 @@ effect	Soft	ນຸ່ມນວນ
 	Symbolism Tools Options	ຕົວເລືອກເຄື່ອງມືສັນຍະລັກ
 	Symbols	ສັນຍະລັກ
 	Syntax newer than ES3	ໄວຍາກອນໃໝ່ກວ່າ ES3
+	System	ລະບົບ
+	System fonts are removed with your system's own font tools.	ຟອນຂອງລະບົບຕ້ອງລຶບອອກດ້ວຍເຄື່ອງມືຟອນຂອງລະບົບເອງ.
 	System Layout	ໂຄງຮ່າງລະບົບ
 	System Title Bar	ແຖບຫົວຂໍ້ລະບົບ
 	Tab	ແທັບ
@@ -3790,6 +3888,7 @@ effect	Soft	ນຸ່ມນວນ
 	The cell shows the type object's text as HTML.	ຊ່ອງຕາລາງສະແດງຂໍ້ຄວາມຂອງວັດຖຸເປັນ HTML.
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	ໄຟລ໌ທີ່ບີບອັດເມື່ອຂະຫຍາຍອອກຈະເກີນຂະໜາດທີ່ VectorCraft ອ່ານໄດ້ (ເອກະສານ {_1} MB, ຮູບພາບລະ {_2} MB)
 @msg	the compressed file unpacks to more than {_1} MB	ໄຟລ໌ທີ່ບີບອັດເມື່ອຂະຫຍາຍອອກຈະມີຂະໜາດເກີນ {_1} MB
+	The Craft apps only setting couldn't be applied: {error}	ບໍ່ສາມາດນຳໃຊ້ການຕັ້ງຄ່າ “ແອັບ Craft ເທົ່ານັ້ນ” ໄດ້: {error}
 	The dialog was closed before its file dialog answered	ກ່ອງຂໍ້ຄວາມຖືກປິດກ່ອນທີ່ກ່ອງຂໍ້ຄວາມເລືອກໄຟລ໌ຈະຕອບສະໜອງ
 @msg	the document has never been saved	ເອກະສານນີ້ບໍ່ເຄີຍຖືກບັນທຶກມາກ່ອນ
 @msg	the document has no artboard	ເອກະສານບໍ່ມີອາດບອດ
@@ -3800,6 +3899,7 @@ effect	Soft	ນຸ່ມນວນ
 @msg	the document has no symbols	ເອກະສານບໍ່ມີສັນຍະລັກ
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	ເອກະສານໃຫຍ່ເກີນໄປທີ່ຈະບັນທຶກແບບບີບອັດໄດ້ ({0}): ກະລຸນາບັນທຶກໂດຍປິດການບີບອັດ
 	The document was closed while its file dialog was open	ເອກະສານຖືກປິດໃນຂະນະທີ່ກ່ອງຂໍ້ຄວາມເລືອກໄຟລ໌ຍັງເປີດຢູ່
+	The download setting couldn't be saved: {error}	ບໍ່ສາມາດບັນທຶກການຕັ້ງຄ່າການດາວໂຫຼດໄດ້: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	ແບບແຕ້ມບໍ່ມີໂຄງຮ່າງ `{_1}` (ມີພຽງ: {_2})
 @msg	the drawing is no longer loaded	ແບບແຕ້ມບໍ່ໄດ້ຖືກໂຫຼດອີກຕໍ່ໄປ
 @msg	the drawing is too large to open	ແບບແຕ້ມໃຫຍ່ເກີນໄປ ຈົນບໍ່ສາມາດເປີດໄດ້
@@ -3816,12 +3916,14 @@ effect	Soft	ນຸ່ມນວນ
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	ໄຟລ໌ບັນທຶກປຸ່ມ ແລະ ປຸ່ມປ່ຽນສະຖານະເປັນລະຫັດ. ກວດສອບຄວາມໝາຍທີ່ສະເໜີ ແລະ ກຳນົດລະຫັດທີ່ຍັງບໍ່ທັນຮູ້ຈັກ.
 @msg	the file's preview header points outside the file	ສ່ວນຫົວສະແດງຕົວຢ່າງຂອງໄຟລ໌ຊີ້ອອກນອກຂອບເຂດໄຟລ໌
 @msg	the files come to more than 1 GB: add fewer at a time	ໄຟລ໌ຮວມກັນໃຫຍ່ກວ່າ 1 GB: ກະລຸນາເພີ່ມຈຳນວນໜ້ອຍລົງໃນແຕ່ລະຄັ້ງ
+	The font indexes can't be read: {error}	ບໍ່ສາມາດອ່ານດັດຊະນີຟອນໄດ້: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	ໜ່ວຍປະມວນຜົນກຣາຟິກທີ່ລອງໃຊ້ກ່ອນໜ້ານີ້ບໍ່ສາມາດສະແດງໜ້າຕ່າງໄດ້ VectorCraft ຈຶ່ງເລີ່ມໃໝ່ເທິງ {summary}
 @msg	The graphics were lost and couldn't be restarted.	ກຣາຟິກສູນຫາຍ ແລະ ບໍ່ສາມາດເລີ່ມຕົ້ນໃໝ່ໄດ້.
 @msg	The graphics were lost and have been restarted	ກຣາຟິກສູນຫາຍ ແລະ ໄດ້ເລີ່ມຕົ້ນໃໝ່ແລ້ວ
 @msg	the guide is on a hidden or locked layer	ເສັ້ນແນະນຳຢູ່ໃນເລເຢີທີ່ຖືກເຊື່ອງ ຫຼື ລັອກຢູ່
 @msg	the image is {width} × {height} pixels, more than Image Trace takes ({max} megapixels)	ຮູບພາບມີຂະໜາດ {width} × {height} ພິກເຊວ ເຊິ່ງເກີນຂີດຈຳກັດຂອງການແປງຮູບພາບ ({max} ລ້ານພິກເຊວ)
 @msg	the image's pixels don't match its size	ພິກເຊວຂອງຮູບພາບບໍ່ກົງກັບຂະໜາດ
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	ດັດຊະນີຢູ່ທີ່ຢູ່ນີ້ບໍ່ແມ່ນອັນທີ່ດາວໂຫຼດມາຄັ້ງທຳອິດ. ກະລຸນາກວດສອບແຫຼ່ງນີ້ກ່ອນຕິດຕັ້ງຈາກມັນ.
 @msg	the layer has no objects to clip by	ເລເຢີບໍ່ມີວັດຖຸທີ່ຈະໃຊ້ຕັດຂອບ (clip)
 @msg	the layer or group is locked	ເລເຢີ ຫຼື ກຸ່ມຖືກລັອກຢູ່
 @msg	the layer to flatten into is hidden	ເລເຢີທີ່ຈະລວມໃສ່ຖືກເຊື່ອງຢູ່
@@ -3860,6 +3962,8 @@ effect	Soft	ນຸ່ມນວນ
 @msg	the selection has no URL (or they differ)	ສ່ວນທີ່ເລືອກບໍ່ມີ URL (ຫຼື ມີ URL ແຕກຕ່າງກັນ)
 @msg	the selection isn't in perspective	ສ່ວນທີ່ເລືອກບໍ່ໄດ້ຢູ່ໃນມິຕິ
 @msg	The shape is too complex for a 3D effect	ຮູບຊົງມີຄວາມຊັບຊ້ອນເກີນໄປສຳລັບເອັບເຟັກ 3D
+	The source couldn't be added: {error}	ບໍ່ສາມາດເພີ່ມແຫຼ່ງໄດ້: {error}
+	The source couldn't be removed: {error}	ບໍ່ສາມາດລຶບແຫຼ່ງອອກໄດ້: {error}
 @msg	the stroke has no weight	ເສັ້ນຂອບບໍ່ມີຄວາມໜາ
 @msg	the SVG's elements are nested more than {0} deep	ອົງປະກອບຂອງ SVG ຊ້ອນກັນເລິກກວ່າ {0} ຊັ້ນ
 	The system's settings of this printer	ການຕັ້ງຄ່າລະບົບຂອງເຄື່ອງພິມນີ້
@@ -3875,6 +3979,7 @@ effect	Soft	ນຸ່ມນວນ
 	Third Space	ຍະຫວ່າງ 1/3
 	Third Vanishing Point:	ຈຸດລວມສາຍຕາທີສາມ:
 	This document already has a swatch named “{name}” with another color.	ເອກະສານນີ້ມີຕົວຢ່າງສີຊື່ “{name}” ທີ່ມີສີອື່ນຢູ່ແລ້ວ.
+	This family comes from a source you added. Craft doesn't review it.	ຕະກູນຟອນນີ້ມາຈາກແຫຼ່ງທີ່ທ່ານເພີ່ມ. Craft ບໍ່ໄດ້ກວດທານມັນ.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	ໄຟລ໌ນີ້ຖືກບັນທຶກໂດຍບໍ່ມີການຮອງຮັບ PDF ແລະ ບໍ່ສາມາດອ່ານຂໍ້ມູນແກ້ໄຂໄດ້ ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	ບໍ່ສາມາດອ່ານ PostScript ຂອງໄຟລ໌ນີ້ໄດ້ ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	ຮູບແບບນີ້ຮອງຮັບອາດບອດດຽວ: ສົ່ງອອກຫຼາຍແຜ່ນເປັນ PDF ຫຼື ໃຊ້ document.exportForScreens
@@ -3994,6 +4099,8 @@ effect	Soft	ນຸ່ມນວນ
 	Trim View	ສະແດງຕົວຢ່າງຂອບຕັດ
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	ສີສົມບູນ (True colour) ຕ້ອງການເວີຊັນ 2004 ຂຶ້ນໄປ: ຈະບັນທຶກສີທີ່ໃກ້ຄຽງທີ່ສຸດໃນ 256 ສີ.
 @msg	truncated	ຖືກຕັດທ້າຍ
+	Try Again	ລອງໃໝ່
+	Try another name.	ລອງໃຊ້ຊື່ອື່ນ.
 	Turn off Data Recovery for complex documents	ປິດການກູ້ຄືນຂໍ້ມູນສຳລັບເອກະສານທີ່ຊັບຊ້ອນ
 	Tweak…	ດັດບິດ…
 	Twirl Rate:	ອັດຕາການບິດໝູນ:
@@ -4021,6 +4128,7 @@ effect	Soft	ນຸ່ມນວນ
 	Type…	ປະເພດ…
 	UI Brightness	ຄວາມສະຫວ່າງຂອງ UI
 	UI Scaling	ການປັບຂະໜາດ UI
+	Unavailable	ບໍ່ພ້ອມໃຊ້ງານ
 	Unbind Variable	ຍົກເລີກການຜູກມັດຕົວປ່ຽນ
 	Underline	ຂີດກ້ອງ
 	Undo	ຍົກເລີກການເຮັດ
@@ -4088,7 +4196,10 @@ effect	Soft	ນຸ່ມນວນ
 	Update Link	ອັບເດດການເຊື່ອມໂຍງ
 	Update Links	ອັບເດດການເຊື່ອມໂຍງ
 	Update Modified Links	ອັບເດດການເຊື່ອມໂຍງທີ່ມີການແກ້ໄຂ
+	Update sources	ອັບເດດແຫຼ່ງ
+	Updating system fonts	ກຳລັງອັບເດດຟອນຂອງລະບົບ
 	UPPERCASE	ຕົວພິມໃຫຍ່ທັງໝົດ
+	Upstream: {url}	ໂຄງການຕົ້ນທາງ: {url}
 	URL:	URL:
 	Use 	ໃຊ້ 
 	Use Artboards	ໃຊ້ອາດບອດ
@@ -4243,6 +4354,8 @@ effect	Vertical	ລວງຕັ້ງ
 	Yellow	ສີເຫຼືອງ
 	Your browser downloads the files (several as one .zip).	ບຣາວເຊີຂອງທ່ານກຳລັງດາວໂຫຼດໄຟລ໌ (ຫຼາຍໄຟລ໌ຮວມເປັນ .zip ດຽວ).
 	Your changes will be lost if you don't save them.	ການປ່ຽນແປງຂອງທ່ານຈະສູນຫາຍ ຖ້າທ່ານບໍ່ບັນທຶກ.
+	Your system's fonts folder couldn't be updated: {error}	ບໍ່ສາມາດອັບເດດໂຟນເດີຟອນຂອງລະບົບໄດ້: {error}
+	Your text	ຂໍ້ຄວາມຂອງທ່ານ
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	ການປ່ຽນແປງທີ່ຍັງບໍ່ທັນບັນທຶກຖືກເກັບໄວ້ໃນບຣາວເຊີນີ້: ໂຫຼດໜ້າເວັບໃໝ່ເພື່ອເອົາຄືນມາ.
 	Zig Zag…	ຊິກແຊກ…
 @msg	zone must be a string	zone ຕ້ອງເປັນສະຕຣິງຂໍ້ຄວາມ
@@ -4279,13 +4392,16 @@ effect	Vertical	ລວງຕັ້ງ
 @msg	{label}: select paths	{label}: ເລືອກເສັ້ນພາທ
 @msg	{label}: select paths, compound paths, groups or text	{label}: ເລືອກເສັ້ນພາທ, ເສັ້ນພາທປະສົມ, ກຸ່ມ ຫຼື ຂໍ້ຄວາມ
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} ແລະ ອີກ {n} ລາຍການ
 	{name} (spot)	{name} (ສີພິເສດ)
 @msg	{name}: CRC mismatch	{name}: ຄ່າ CRC ບໍ່ກົງກັນ
 @msg	{name}: no local header	{name}: ບໍ່ມີສ່ວນຫົວທ້ອງຖິ່ນ
 @msg	{name}: no such recovery entry	{name}: ບໍ່ມີລາຍການກູ້ຄືນດັ່ງກ່າວ
 @plural	{n} area highlighted|{n} areas highlighted	ໄຮໄລ້ {n} ພື້ນທີ່
 @plural	{n} color|{n} colors	{n} ສີ
+@plural	{n} family|{n} families	{n} ຕະກູນຟອນ
 @plural	{n} fill|{n} fills	{n} ສີຖົມ
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	ບໍ່ສາມາດໂຫຼດແຫຼ່ງຟອນ {n} ແຫຼ່ງໄດ້
 @plural	{n} glyph|{n} glyphs	{n} ອັກຂະຫຼະ
 @plural	{n} item|{n} items	{n} ລາຍການ
 @plural	{n} Layer|{n} Layers	{n} ເລເຢີ
@@ -4295,6 +4411,8 @@ effect	Vertical	ລວງຕັ້ງ
 @plural	{n} star|{n} stars	{n} ດາວ
 @plural	{n} step|{n} steps	{n} ຂັ້ນຕອນ
 @plural	{n} stroke|{n} strokes	{n} ເສັ້ນຂອບ
+@plural	{n} style installed|{n} styles installed	ຕິດຕັ້ງແລ້ວ {n} ຮູບແບບ
+@plural	{n} style|{n} styles	{n} ຮູບແບບ
 	{pages} in all, {count} per copy	ລວມທັງໝົດ {pages} ໜ້າ, {count} ໜ້າຕໍ່ຊຸດ
 	{page} of {count}	ໜ້າ {page} ຈາກ {count}
 @msg	{path} can't be found: relink it first	ບໍ່ພົບ {path}: ກະລຸນາເຊື່ອມໂຍງໃໝ່ກ່ອນ
@@ -4307,6 +4425,7 @@ effect	Vertical	ລວງຕັ້ງ
 	{ready} of {total} ready	ພ້ອມແລ້ວ {ready} ຈາກ {total}
 	{secs} sec	{secs} ວິນາທີ
 	{shortcut} with the tool sizes the brush	ໃຊ້ {shortcut} ພ້ອມກັບເຄື່ອງມືເພື່ອປັບຂະໜາດແປງ
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (ສ່ວນທີ່ເລືອກ)
 @msg	{tool} isn't in a toolbar group of several tools	{tool} ບໍ່ໄດ້ຢູ່ໃນກຸ່ມແຖບເຄື່ອງມືທີ່ມີຫຼາຍເຄື່ອງມື
@@ -4345,3 +4464,6 @@ effect	Vertical	ລວງຕັ້ງ
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	ມີອີກ {n} ກົດເກນ: ການສົ່ງອອກຈະຂຽນທັງໝົດ.
 @plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	ວັດຖຸທີ່ບໍ່ມີຊື່ {n} ອັນຖືກລະເວັ້ນ: ຕັ້ງຊື່ໃຫ້ມັນ ຫຼື ເປີດ 'ວັດຖຸທີ່ບໍ່ມີຊື່' ໃນເມນູແຜງຄວບຄຸມ.
 @msg	All colors are within the CMYK gamut	ທຸກສີຢູ່ໃນຂອບເຂດສີ CMYK
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
+	{what}…	{what}…

@@ -205,6 +205,7 @@ swatch	[Registration]	[맞춰찍기]
 @msg	a preset named `{_1}` exists	`{_1}`이라는 프리셋이 이미 있습니다
 	A saved copy of the selected preset	선택한 프리셋의 저장된 복사본
 @msg	a slice size must be a positive number of points	슬라이스 크기는 양수 포인트여야 합니다
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	직접 추가하는 소스는 검토를 거치지 않으므로 신뢰하는 색인만 추가하세요. 모든 글꼴은 사용하기 전에 해당 색인과 대조하여 확인합니다.
 @msg	a spine keeps at least two points	스파인에는 포인트가 두 개 이상 있어야 합니다
 @msg	a stream runs past the end	스트림이 끝을 넘어 이어집니다
 @msg	a stream's length is wrong	스트림 길이가 올바르지 않습니다
@@ -226,6 +227,7 @@ swatch	[Registration]	[맞춰찍기]
 	Active Perspective Plane	활성 원근 평면
 	Add	더하기
 @msg	add a format to export	내보낼 형식을 추가하세요
+	Add a source	소스 추가
 	Add Anchor (Pen)	앵커 추가(펜)
 	Add Anchor Point	앵커 포인트 추가
 	Add Anchor Point Tool	앵커 포인트 추가 도구
@@ -258,6 +260,7 @@ swatch	[Registration]	[맞춰찍기]
 	Add to Selection	선택 영역에 추가
 	Add to the Current Shortcuts	현재 단축키에 추가
 	Add Used Colors	사용한 색상 추가
+	Added. It downloads once downloads are allowed.	추가했습니다. 다운로드를 허용하면 다운로드됩니다.
 	Additional Fonts Folder	추가 글꼴 폴더
 	Additional Plug-ins Folder	추가 플러그인 폴더
 	Adjust Adjoining Width Points	인접한 너비 점 조정
@@ -286,7 +289,8 @@ swatch	[Registration]	[맞춰찍기]
 	Alignment:	정렬:
 	All Affected Objects	영향받는 모든 개체
 	All Artwork Above	위의 모든 아트워크
-	All colours are within the CMYK gamut	모든 색상이 CMYK 색상 범위 안에 있습니다
+	All categories	모든 범주
+@msg	All colors are within the CMYK gamut	모든 색상이 CMYK 색상 범위 안에 있습니다
 	All in One Folder	모두 폴더 하나에
 	All on Active Artboard	활성 아트보드의 모두
 	All on Same Layers	같은 레이어의 모두
@@ -294,10 +298,14 @@ file-filter	All placeable files	가져올 수 있는 모든 파일
 	All printer's marks	모든 인쇄 표시
 	All Rasterized Regions	모든 래스터화 영역
 file-filter	All readable files	읽을 수 있는 모든 파일
-	All Scripts	모든 스크립트
+	All Scripts	모든 문자 체계
+	All sources	모든 소스
 	All Text Objects	모든 문자 개체
 	All the art	모든 아트워크
 	All Tools	모든 도구
+	Allow downloads to update	업데이트하려면 다운로드를 허용하세요
+	Allow font downloads	글꼴 다운로드 허용
+	Alphabet	알파벳
 @msg	already editing a pattern	이미 패턴을 편집 중입니다
 	Alt+Click	Alt+클릭
 	Alt+Drag	Alt+드래그
@@ -332,6 +340,8 @@ swatch	Amber	호박색
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art 또는 type이어야 합니다
 	Any except extracting pages	페이지 추출을 제외한 모든 작업
 	Any Kind	모든 종류
+	Any language	모든 언어
+	Any script	모든 문자 체계
 	Appearance Attribute	모양새 속성
 	Appearance Item	모양새 항목
 	Appearance of Black	검정 표시 방식
@@ -417,6 +427,7 @@ swatch	Aqua	아쿠아
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	자동화 경로가 거부되었습니다: 없는 폴더 아래로 상위 경로를 이동했습니다: {path}
 @msg	automation path rejected: path is empty	자동화 경로가 거부되었습니다: 경로가 비어 있습니다
 @msg	automation path rejected: reserved device names are not allowed: {path}	자동화 경로가 거부되었습니다: 예약된 장치 이름은 허용되지 않습니다: {path}
+	Available to all apps	모든 앱에서 사용 가능
 	Average…	평균…
 	Away from the Line	선에서 떨어짐
 	Axis	축
@@ -550,6 +561,7 @@ swatch	Brown	갈색
 @msg	can't parse shortcut `{c}`	단축키 `{c}`을(를) 해석할 수 없습니다
 @msg	can't parse shortcut `{s}` for `{k}`	`{k}`의 단축키 `{s}`을(를) 해석할 수 없습니다
 	Can't print these settings: see the Summary	이 설정으로는 인쇄할 수 없습니다. 요약을 확인하세요
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	미리 보기 서버 {server}에 연결할 수 없습니다: {error}. ‘설정 → 고급’에서 주소를 확인하세요.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	버전 {0}(으)로 저장할 수 없습니다: VectorCraft는 버전 {MIN_VERSION}~{VERSION}을(를) 기록합니다
 	Can't save “{name}”.	“{name}”을(를) 저장할 수 없습니다.
 @msg	can't write .{ext} images	.{ext} 이미지는 쓸 수 없습니다
@@ -574,6 +586,7 @@ swatch	Brown	갈색
 	Change to Global Rulers	전체 눈금자로 변경
 	Change to Left-to-Right Layout	왼쪽에서 오른쪽 배치로 변경
 	Change to Right-to-Left Layout	오른쪽에서 왼쪽 레이아웃으로 변경
+	Changed since added	추가한 후 변경됨
 	Changed since the last Refresh.	마지막 새로 고침 이후 변경되었습니다.
 	Changes allowed:	허용되는 변경:
 	Changes made since it was last saved will be lost.	마지막으로 저장한 이후의 변경 사항은 사라집니다.
@@ -620,7 +633,9 @@ swatch	Chocolate	초콜릿색
 	Clear Amount	선명도
 	Clear Appearance	모양새 지우기
 	Clear Events	이벤트 지우기
+	Clear Filters	필터 지우기
 	Clear Overrides	오버라이드 지우기
+	Clear Search	검색 지우기
 	Click	클릭
 	Click an anchor point	앵커 포인트 클릭
 	Click or drag	클릭 또는 드래그
@@ -660,7 +675,7 @@ swatch	Chocolate	초콜릿색
 @msg	closing needs three anchors	닫으려면 앵커가 세 개 필요합니다
 	Clumped	뭉침
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK 색상은 자체 값으로 인쇄되며, 끄면 색상 설정도 거칩니다.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK 색상은 자체 값으로 인쇄되며, 끄면 색상 설정도 거칩니다.
 	CMYK Equivalents	CMYK 대응 색상
 	CMYK profile in effect	적용 중인 CMYK 프로파일
 swatch	Coffee	커피색
@@ -730,7 +745,7 @@ swatch	Coffee	커피색
 	Complementary 2	보색 2
 	Complete	전체
 	Complexity:	복잡도:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	합성 색상은 이 프로필로 변환되며, CMYK 프로필이면 분판에도 사용됩니다.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	합성 색상은 이 프로필로 변환되며, CMYK 프로필이면 분판에도 사용됩니다.
 	Compound	복합
 	Compound 2	복합 2
 	Compound Path	컴파운드 패스
@@ -817,15 +832,22 @@ swatch	Copper	구리색
 @msg	could not decode image: {0}	이미지를 디코딩할 수 없습니다: {0}
 	Couldn't copy to the system clipboard: {e}	시스템 클립보드로 복사할 수 없습니다: {e}
 @msg	Couldn't copy to the system clipboard: {e}	시스템 클립보드로 복사할 수 없습니다: {e}
+	Couldn't copy to your system's fonts folder: {error}	시스템 글꼴 폴더에 복사할 수 없습니다: {error}
+	Couldn't download	다운로드할 수 없음
+	Couldn't install	설치할 수 없음
 	Couldn't paste from the clipboard: {e}	클립보드에서 붙여넣을 수 없습니다: {e}
 @msg	Couldn't paste from the clipboard: {e}	클립보드에서 붙여넣을 수 없습니다: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	{name}을(를) 가져올 수 없습니다: 놓은 문서가 닫혔습니다
 @msg	Couldn't place {name}: {e}	{name}을(를) 가져올 수 없습니다: {e}
 @msg	Couldn't read {name}: {e}	{name}을(를) 읽을 수 없습니다: {e}
+	Couldn't remove	제거할 수 없음
 	Couldn't save recovery data: {e}	복구 데이터를 저장할 수 없습니다: {e}
 @msg	Couldn't save recovery data: {e}	복구 데이터를 저장할 수 없습니다: {e}
+	Couldn't update system fonts	시스템 글꼴을 업데이트할 수 없음
 	Couldn't {} {name}: {e}	{name}: {} 할 수 없습니다: {e}
 	Cove	오목
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager가 직접 추가한 소스 {source}의 서버 {host}에서 {family}({size})을(를) 다운로드하고, 사용하기 전에 모든 파일을 확인합니다.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager가 {source}에서 {family}({size})을(를) 다운로드하고, 사용하기 전에 모든 파일을 확인합니다.
 	Craquelure	크랙
 	Craquelure…	크랙…
 	Create Compound Path From Ellipses	원에서 컴파운드 패스 만들기
@@ -974,6 +996,7 @@ swatch	Cyan Green	녹청
 	Delete “{name}”?	“{name}”을(를) 삭제하시겠습니까?
 	Depth:	깊이:
 	Descender	디센더
+	Designed by {designer}	디자인: {designer}
 	Design…	디자인…
 	Desired	희망
 	Destination Folder:	대상 폴더:
@@ -1058,11 +1081,16 @@ swatch	Cyan Green	녹청
 	Double-click to rename	더블클릭하여 이름 변경
 	Double-click to target the contents	더블클릭하여 내용 선택
 	Down (right reading)	아래(정방향 읽기)
+	Download from {source}?	{source}에서 다운로드할까요?
 	Download:	다운로드:
 @msg	Downloaded {_1} file(s)	파일 {_1}개를 다운로드했습니다
 	Downloaded {what}	{what}을(를) 다운로드했습니다
 @msg	Downloaded {what}	{what}을(를) 다운로드했습니다
 	Downloaded {} file(s)	파일 {}개를 다운로드했습니다
+	Downloading	다운로드 중
+	Downloading the sources…	소스 다운로드 중…
+	Downloads are off	다운로드가 꺼져 있습니다
+	Downloads stay allowed until you turn them off.	다운로드는 직접 끌 때까지 계속 허용됩니다.
 	Drag	드래그
 	Drag a handle	핸들 드래그
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	여기에 아트웍을 끌어 놓거나 선택한 뒤 +를 클릭하세요. Alt를 누르면 여러 개체가 하나의 에셋이 됩니다.
@@ -1222,6 +1250,7 @@ swatch	Espresso	에스프레소색
 	Even	균등
 	Event:	이벤트:
 	Every (minutes)	간격 (분)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	모든 Craft 앱은 글꼴 저장소의 글꼴을 사용합니다. 시스템 글꼴은 시스템의 글꼴 도구로 추가하고 제거합니다.
 @msg	every numbered name for it is taken in the Fonts folder	글꼴 폴더에서 이를 위한 번호 이름이 모두 사용 중입니다
 @msg	every numbered name for {name} is taken in the document's folder	문서 폴더에서 {name}을(를) 위한 번호 이름이 모두 사용 중입니다
 	Every option is at its default.	모든 옵션이 기본값입니다.
@@ -1309,6 +1338,7 @@ swatch	Espresso	에스프레소색
 	Eyedropper Options	스포이드 옵션
 	Eyedropper Picks Up:	스포이드 추출 대상:
 	Eyedropper: click the art to sample the stop's colour	스포이드: 아트웍을 클릭해 정지점의 색상 추출
+	Families	패밀리
 	Farsi	페르시아어
 arrowhead	Feather	깃털
 	Feather…	페더…
@@ -1413,11 +1443,20 @@ file-filter	Flattener presets	병합 프리셋
 	Font Family:	글꼴 패밀리:
 	Font List	글꼴 목록
 	Font Preview Size	글꼴 미리 보기 크기
+	Font previews are unavailable	글꼴 미리 보기를 사용할 수 없습니다
+	Font sources	글꼴 소스
+	Font store	글꼴 저장소
 	Font Style:	글꼴 스타일:
+@id	fontPicker.classScript	필기체
+@id	fontPicker.formatVariable	가변
 	Fonts in Document	문서의 글꼴
 	Fonts in Document: {count}	문서의 글꼴: {count}
 	fonts not copied: {fonts}	복사되지 않은 글꼴: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	설치되지 않은 글꼴은 미리 보기를 하면 견본이 표시됩니다. 허용하기 전에는 아무것도 다운로드하지 않습니다.
 	Fonts whose licence doesn't allow embedding are not copied.	라이선스상 포함이 허용되지 않는 글꼴은 복사되지 않습니다.
+	Fonts you install from Browse go here, for every Craft app.	‘찾아보기’에서 설치한 글꼴이 여기에 표시되며 모든 Craft 앱에서 사용할 수 있습니다.
+@id	fontsBrowse.variable	가변
+@id	fontsPanel.display	제목용
 	For Fractions:	나머지 처리:
 	Force	강제
 	Forced Line Break	강제 줄 바꿈
@@ -1435,6 +1474,7 @@ file-filter	Flattener presets	병합 프리셋
 @msg	freeform line {i} must be an array of point indices	자유형 선 {i}은(는) 점 인덱스 배열이어야 합니다
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	자유형 점 {i}에는 `at` [x, y]과 올바른 `color`가 필요합니다
 	Frequencies and angles are the output device's to apply.	주파수와 각도는 출력 장치에서 적용합니다.
+	From each font's source, only when you install or preview a font.	글꼴을 설치하거나 미리 볼 때만 각 글꼴의 소스에서 다운로드합니다.
 	from the format's public description	형식의 공개 설명에서
 	from your earlier imports	이전 가져오기에서
 	Front	앞면
@@ -1539,6 +1579,7 @@ swatch	Green	초록
 	Hand-Drawn	손그림
 @msg	handle must be in or out	handle은 in 또는 out이어야 합니다
 	Handles	핸들
+	Handwriting	손글씨
 	Harmony Rules:	하모니 규칙:
 	Harmony Sets	조화 세트
 	HDTV 1080p	HDTV 1080p
@@ -1606,7 +1647,7 @@ effect	Horizontal	가로
 	Horizontal Plane	수평면
 	Horizontal Scale %	가로 비율 %
 	Horizontal:	가로:
-	How colours outside the press's gamut are separated.	프레스의 색상 영역을 벗어난 색상을 분리하는 방식입니다.
+	How colors outside the press's gamut are separated.	프레스의 색상 영역을 벗어난 색상을 분리하는 방식입니다.
 	HTML and Images	HTML 및 이미지
 	Hyphen Limit:	연속 하이픈 제한:
 	Hyphenate	하이픈 넣기
@@ -1677,6 +1718,7 @@ effect	Horizontal	가로
 	Includes	포함 파일
 	Includes itself	자기 자신을 포함
 	Increase Font Size by Five Steps	글꼴 크기 5단계 키우기
+	Index address	색인 주소
 @msg	index must be a number or first, previous, next or last	index는 숫자이거나 first, previous, next, last 중 하나여야 합니다
 @msg	index must be a number or first, previous, next or last, not `{other}`	index는 숫자이거나 first, previous, next, last 중 하나여야 하며 `{other}`은(는) 안 됩니다
 @msg	index must be ≥ 0	index는 0 이상이어야 합니다
@@ -1695,8 +1737,17 @@ swatch	Indigo	남색
 	Insert Whitespace Character	공백 문자 삽입
 	Inserting, deleting and rotating pages	페이지 삽입, 삭제 및 회전
 	Inspect Object	개체 검사
+	Install	설치
+	Install for All Apps	모든 앱용으로 설치
+	Install for Craft Apps Only	Craft 앱 전용으로 설치
+	Install {family}	{family} 설치
+	Install {style}	{style} 설치
+	Installed	설치됨
+	Installed from {source}	{source}에서 설치됨
+	Installed on this system	이 시스템에 설치됨
 @msg	Installed plug-in {_1}	플러그인 {_1}을(를) 설치했습니다
 	Installed plug-in {}	플러그인 {}을(를) 설치했습니다
+	Installing	설치 중
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	웹에서는 경로로 설치할 수 없습니다. 모듈을 `dataBase64`로 전달하세요
 	Intensity:	강도:
 	Intent:	의도:
@@ -1776,14 +1827,17 @@ mark-style	Japanese	일본식
 	Justify with last line aligned right	마지막 줄 오른쪽 정렬 양끝 맞춤
 	Keep a link to an image file instead of only embedding it	이미지를 포함하는 대신 이미지 파일에 대한 링크 유지
 	Keep both sides the same width	양쪽 너비를 같게 유지
+	Keep fonts in Craft apps only	글꼴을 Craft 앱에서만 사용
 	Keep Formatting	서식 유지
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	그래픽, 색상, 문자 스타일을 보관해 어떤 문서에서든 사용하세요. 라이브러리는 이 컴퓨터에 저장되며 계정이 필요 없습니다.
+	Keep in Craft apps only	Craft 앱에서만 사용
 	Keep Original	원본 유지
 	Keep Plain Text	일반 텍스트 유지
 	Keep selected	선택 유지
 	Keep the pasted color as a new swatch with a numbered name.	붙여넣은 색상을 번호가 붙은 이름의 새 견본으로 보관합니다.
 	Keep this row's colors (exclude)	이 행의 색상 유지 (제외)
 	Keep visible surfaces only when expanding	확장 시 보이는 표면만 유지
+	Kept in Craft apps only	Craft 앱에서만 사용 중
 	Kerning (0 = Auto)	커닝 (0 = 자동)
 	Key Color:	키 색상:
 	Keyboard Increment	키보드 증분
@@ -1799,6 +1853,7 @@ mark-style	Japanese	일본식
 	Landscape	가로 방향
 	Landscape (flipped)	가로(뒤집힘)
 @msg	lang must be one of {_1}	lang은 {_1} 중 하나여야 합니다
+	Languages · {n}	언어 · {n}
 	Large Gaps	큰 간격
 	Large List View	큰 목록 보기
 	Large Tabs	큰 탭
@@ -1844,6 +1899,7 @@ mark-style	Japanese	일본식
 @msg	library panel `{given}` isn't open	라이브러리 패널 `{given}`이(가) 열려 있지 않습니다
 	Library Panel Options	라이브러리 패널 옵션
 	Library:	라이브러리:
+	License	라이선스
 	Ligatures are off while the text is tracked.	자간이 적용된 텍스트에서는 합자가 꺼집니다.
 3d	Light	광원
 lighting	Light	광원
@@ -1920,7 +1976,9 @@ swatch	Lime	라임
 	Load Text into Clipboard	텍스트를 클립보드로 불러오기
 	Load Texture…	텍스처 불러오기…
 	Loaded Texture	불러온 텍스처
+	Loading fonts…	글꼴 불러오는 중…
 @msg	Loading VectorCraft…	VectorCraft 불러오는 중…
+	Loading…	불러오는 중…
 	Loads native code	네이티브 코드 로드
 	Local Libraries	로컬 라이브러리
 	Locate Object	개체 찾기
@@ -1933,6 +1991,7 @@ swatch	Lime	라임
 	Lock Variables	변수 잠그기
 	Logo 1000×1000	로고 1000×1000
 	Longest:	최장:
+	Looking for installed fonts…	설치된 글꼴 찾는 중…
 	Lossless (lossy WebP isn't available yet)	무손실 (손실 WebP는 아직 지원되지 않음)
 	Lossy:	손실 압축:
 	Low Fidelity Photo	저충실도 사진
@@ -1948,6 +2007,7 @@ swatch	Magenta	마젠타
 	Make a theme on Create and save it.	만들기 시 테마를 생성하여 저장합니다.
 	Make all bleed settings the same	모든 도련 설정을 동일하게
 	Make and Expand	만들기 및 확장
+	Make available to all apps	모든 앱에서 사용할 수 있게 하기
 	Make Blend	블렌드 만들기
 	Make Clipping Mask	클리핑 마스크 만들기
 	Make Compound Path	컴파운드 패스 만들기
@@ -2049,6 +2109,7 @@ swatch	Magenta	마젠타
 	Mojikumi Set	모지쿠미 세트
 	Monochromatic	단색 조화
 	Monochrome images	단색 이미지
+	Monospace	고정폭
 	Monospaced	고정폭
 	More Align options	정렬 옵션 더 보기
 	More Options	옵션 더 보기
@@ -2211,6 +2272,7 @@ swatch	Magenta	마젠타
 	No filter plug-ins installed	설치된 필터 플러그인 없음
 	No fonts are available.	사용할 수 있는 글꼴이 없습니다.
 @msg	No fonts are missing in this document	이 문서에는 누락된 글꼴이 없습니다
+	No fonts match	일치하는 글꼴 없음
 @msg	no format to export to	내보낼 형식이 없습니다
 @msg	no free recovery area	사용 가능한 복구 영역이 없습니다
 @msg	no gradient stop or freeform point is selected	선택된 그레이디언트 정지점이나 자유형 점이 없습니다
@@ -2221,6 +2283,7 @@ swatch	Magenta	마젠타
 	No Group	그룹 없음
 @msg	no history to clear	지울 히스토리가 없습니다
 	No images	이미지 없음
+	No installed fonts match	일치하는 설치된 글꼴 없음
 @msg	no interaction in progress	진행 중인 상호작용이 없습니다
 	No items in this library match “{query}”.	이 라이브러리에 “{query}”와(과) 일치하는 항목이 없습니다.
 @msg	no key object	키 개체가 없습니다
@@ -2264,6 +2327,7 @@ swatch	Magenta	마젠타
 @msg	no selection bounds	선택 영역 경계가 없습니다
 @msg	no slice selected	선택한 슬라이스가 없습니다
 	No Slices	분할 영역 없음
+	No styles	스타일 없음
 @msg	no such action	해당 동작이 없습니다
 @msg	no such anchor	해당 앵커가 없습니다
 @msg	no such artboard	해당 아트보드가 없습니다
@@ -2314,16 +2378,21 @@ swatch	Magenta	마젠타
 @msg	not a VectorCraft file: {0}	VectorCraft 파일이 아닙니다: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	VectorCraft 단축키 세트가 아닙니다(`overrides`가 없음)
 @msg	not an EMF or WMF file	EMF 또는 WMF 파일이 아닙니다
+	Not copied to your system's fonts folder: {file} already has the font name {name}	시스템 글꼴 폴더에 복사하지 않았습니다: {file}에서 이미 글꼴 이름 {name}을(를) 사용하고 있습니다
+	Not copied to your system's fonts folder: {file} is in the way	시스템 글꼴 폴더에 복사하지 않았습니다: 이름이 같은 파일 {file}이(가) 이미 있습니다
+	Not curated	검토되지 않음
 	Not followed: outside the script's folder	따라가지 않음: 스크립트 폴더 바깥
 	Not found	찾을 수 없음
 @msg	not found	찾을 수 없습니다
 @msg	not in pattern editing mode	패턴 편집 모드가 아닙니다
 	not known yet	아직 알 수 없음
+	Not Now	나중에
 	Not read	읽지 않음
 	Not read: a limit was reached	읽지 않음: 한도에 도달함
 	Not valid UTF-8: unreadable bytes were replaced	유효한 UTF-8이 아님: 읽을 수 없는 바이트를 바꿨습니다
 	Note:	참고:
 @msg	nothing encoded	인코딩된 내용이 없습니다
+	Nothing is installed until you allow downloads.	다운로드를 허용하기 전에는 아무것도 설치되지 않습니다.
 	Nothing is selected. Select the art to export, then open this tab again.	선택된 항목이 없습니다. 내보낼 아트를 선택한 다음 이 탭을 다시 여십시오.
 	Nothing matches the Show filter.	표시 필터와 일치하는 항목이 없습니다.
 @msg	nothing selected	선택된 항목이 없습니다
@@ -2338,6 +2407,7 @@ swatch	Magenta	마젠타
 @msg	nothing to undo	실행 취소할 항목이 없습니다
 @msg	nothing to warp	왜곡할 항목이 없습니다
 @msg	nothing to wrap	감쌀 항목이 없습니다
+	Notice	고지 사항
 	Nudge	미세 이동
 	Nudge in Perspective	원근 미세 이동
 	Number (####)	번호(####)
@@ -2376,6 +2446,7 @@ swatch	Ocean	바다
 	Off-Axis Right	비스듬한 오른쪽
 	Off-Axis Top	비스듬한 윗면
 	Off: an editable copy of its art, embedded in this document.	끔: 이 문서에 포함된 편집 가능한 아트웍 복사본입니다.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	끔: 글꼴을 설치하면 모든 앱에서 쓸 수 있도록 시스템 글꼴 폴더에도 복사합니다. 이미 설치된 글꼴은 각자의 설정을 유지합니다.
 	Offset Path	패스 간격 띄우기
 @msg	Offset Path: select paths	패스 오프셋: 패스를 선택하세요
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	패스 오프셋: 오프셋을 적용하면 선택한 패스가 남지 않습니다(안쪽 오프셋이 모양보다 큼)
@@ -2401,6 +2472,7 @@ swatch	Ocean	바다
 	One Point Perspective Preset 4	1점 원근 사전 설정 4
 	One Point Perspective Preset 5	1점 원근 사전 설정 5
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	브라우저에서는 http, https, mailto URL만 열립니다. “{url}”은(는) 열 수 없습니다
+	Only in Craft apps: {reason}	Craft 앱에서만 사용 가능: {reason}
 @msg	onto must name a floating panel	onto는 떠 있는 패널을 지정해야 합니다
 @msg	onto must name a panel floating in another group	onto는 다른 그룹에 떠 있는 패널을 지정해야 합니다
 	Opacity & Mask Define Knockout Shape	불투명도 및 마스크로 녹아웃 모양 정의
@@ -2699,6 +2771,7 @@ effect	Points	점
 	Press Quality	출판 품질
 	Preview (1 inch on the page)	미리 보기 (페이지의 1인치)
 	Preview All Layers	모든 레이어 미리 보기
+	Preview downloads this font ({size}) for this session without installing it.	미리 보기는 이 글꼴({size})을 설치하지 않고 이번 세션 동안만 다운로드합니다.
 	Preview in Browser	브라우저에서 미리 보기
 	Preview in Browser needs the desktop app (the web downloads files instead)	브라우저에서 미리 보기는 데스크톱 앱이 필요합니다(웹에서는 파일이 다운로드됩니다)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	브라우저에서 미리 보기는 데스크톱 앱이 필요합니다(웹에서는 파일을 다운로드합니다)
@@ -2888,6 +2961,7 @@ swatch	Red	빨강
 @msg	Reload the page to go on (changes not saved yet may be lost).	계속하려면 페이지를 새로 고치세요(아직 저장하지 않은 변경 내용은 사라질 수 있습니다).
 	Remember Import Matches	가져오기 대응 기억
 	Remember My Choices	내 선택 기억
+	Remove All	모두 제거
 	Remove Anchor Points	앵커 포인트 제거
 	Remove Asset	에셋 제거
 	Remove blank lines between paragraphs	단락 사이의 빈 줄 제거
@@ -2895,13 +2969,18 @@ swatch	Red	빨강
 	Remove Color Profile…	색상 프로파일 제거…
 	Remove Effect	효과 제거
 	Remove Guide	안내선 제거
+	Remove it with your system's font tools	시스템의 글꼴 도구로 제거하세요
 	Remove Item	항목 제거
 	Remove JavaScript File	JavaScript 파일 제거
 	Remove Plug-in	플러그인 제거
 	Remove Selected Assets	선택한 에셋 제거
 	Remove Selected Entry	선택한 항목 제거
 	Remove Threading	연결 제거
+	Remove {source}	{source} 제거
+	Remove {style}	{style} 제거
 	Remove “{keyword}”	“{keyword}” 제거
+	Remove…	제거…
+	Removing	제거 중
 	Rename Asset	에셋 이름 바꾸기
 	Rename Character Style	문자 스타일 이름 바꾸기
 	Rename Data Set	데이터 세트 이름 바꾸기
@@ -2984,6 +3063,7 @@ diagnostics	render	렌더링
 	Restored {} recovered document(s): save them to keep them	복구된 문서 {}개를 복원했습니다. 보관하려면 저장하십시오
 	Restrict printing, editing and other tasks	인쇄, 편집 등의 작업 제한
 @msg	result would exceed the canvas (coordinates out of range)	결과가 캔버스를 벗어납니다(좌표 범위 초과)
+	Retry	다시 시도
 	Reverse Front to Back	앞뒤 반전
 	Reverse Gradient	그레이디언트 반전
 	Reverse Order	순서 반전
@@ -3049,9 +3129,12 @@ swatch	Rust	녹슨 갈색
 	Same file	동일 파일
 	Same item as a later row	뒤의 행과 같은 항목
 	Same size	동일 크기
+	Sample	견본
 	Sample Color	색상 샘플링
 	Sample Color from Screen	화면에서 색상 추출
+	Sample Text	견본 텍스트
 swatch	Sand	모래색
+	Sans serif	산세리프
 	Sans Serif / Gothic	산세리프 / 고딕
 	Saturate	채도 높이기
 	Saturate…	채도 조정…
@@ -3188,13 +3271,16 @@ swatch	Sand	모래색
 	Screen Mode Controls	화면 모드 컨트롤
 	Screens	화면
 	Scribble…	낙서…
+	Script	문자 체계
 	Script / Brush	필기체 / 붓글씨
 	Scrub Numeric Fields by Dragging	드래그로 숫자 필드 조절
 	Search All	모두 검색
 	Search commands and tools	명령 및 도구 검색
 	Search commands and tools…	명령 및 도구 검색…
 	Search Commands…	명령 검색…
+	Search fonts	글꼴 검색
 	Search Fonts Folder	글꼴 폴더 검색
+	Search installed fonts	설치된 글꼴 검색
 @msg	searching a folder isn't available on the web	웹에서는 폴더 검색을 사용할 수 없습니다
 	Searching…	검색 중…
 @msg	Second measured segment no longer exists	두 번째 측정 세그먼트가 더 이상 없습니다
@@ -3272,12 +3358,14 @@ swatch	Sand	모래색
 	Selected Styles Only	선택한 스타일만
 	Selected Swatches	선택한 견본
 	Selected Swatches Only	선택한 견본만
+	Selected text	선택한 텍스트
 	Selection & Anchor Display	선택 및 앵커 표시
 @msg	selection has no bounds	선택 영역에 경계가 없습니다
 	Selection Only	선택 항목만
 	Send to Current Layer	현재 레이어로 보내기
 	Sends messages to other apps	다른 앱에 메시지 보내기
 @msg	Sent to {_1}	{_1}(으)로 보냈습니다
+	Sentence	문장
 	Sentence case	문장 대소문자
 	Separate colors into rows	색상을 행으로 분리
 	Separate several keywords with commas.	여러 키워드는 쉼표로 구분하세요.
@@ -3285,6 +3373,7 @@ swatch	Sand	모래색
 	Separations list the document's inks here: one page per ink that prints.	분판은 문서의 잉크를 여기에 나열합니다. 인쇄되는 잉크마다 한 페이지씩 출력됩니다.
 	Separations Preview	분판 미리 보기
 	Serialize Document	문서 직렬화
+	Serif	세리프
 	Serif / Mincho	세리프 / 명조
 	Server-side (.map)	서버 측 (.map)
 	Set 1	세트 1
@@ -3350,6 +3439,7 @@ swatch	Sand	모래색
 	Show Color Groups	색상 그룹 표시
 	Show Color Swatches	색상 견본 표시
 	Show Corner Widget	모퉁이 위젯 표시
+	Show Details	세부 정보 표시
 	Show East Asian Options	동아시아 옵션 표시
 	Show Edges	가장자리 표시
 	Show Embedded	포함된 항목 표시
@@ -3613,6 +3703,7 @@ file-filter	Swatch libraries	견본 라이브러리
 	Symbolism Tool	심볼 도구
 	Symbolism Tools Options	심볼 도구 옵션
 	Syntax newer than ES3	ES3보다 새로운 구문
+	System fonts are removed with your system's own font tools.	시스템 글꼴은 시스템의 글꼴 도구로 제거합니다.
 	System Layout	시스템 레이아웃
 	System Title Bar	시스템 제목 표시줄
 @msg	t, dx and dy must be finite	t, dx, dy는 유한한 값이어야 합니다
@@ -3670,6 +3761,7 @@ file-filter	Templates	템플릿
 @msg	the Color Picker is not open	색상 피커가 열려 있지 않습니다
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	압축된 파일의 압축을 풀면 VectorCraft가 읽을 수 있는 한도를 넘습니다(문서 {_1}MB, 이미지당 {_2}MB)
 @msg	the compressed file unpacks to more than {_1} MB	압축된 파일의 압축을 풀면 {_1}MB를 넘습니다
+	The Craft apps only setting couldn't be applied: {error}	‘Craft 앱에서만 사용’ 설정을 적용할 수 없습니다: {error}
 	The dialog was closed before its file dialog answered	파일 대화상자가 응답하기 전에 대화상자가 닫혔습니다
 @msg	the document has never been saved	문서가 저장된 적이 없습니다
 @msg	the document has no artboard	문서에 아트보드가 없습니다
@@ -3680,6 +3772,7 @@ file-filter	Templates	템플릿
 @msg	the document has no symbols	문서에 심볼이 없습니다
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	문서가 너무 커서 압축 저장할 수 없습니다({0}): 압축 사용을 끄고 저장하세요
 	The document was closed while its file dialog was open	파일 대화상자가 열려 있는 동안 문서가 닫혔습니다
+	The download setting couldn't be saved: {error}	다운로드 설정을 저장할 수 없습니다: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	도면에 레이아웃 `{_1}`이(가) 없습니다(있는 레이아웃: {_2})
 @msg	the drawing is no longer loaded	그림이 더 이상 로드되어 있지 않습니다
 @msg	the drawing is too large to open	도면이 너무 커서 열 수 없습니다
@@ -3698,6 +3791,7 @@ file-filter	Templates	템플릿
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	편집 데이터에서 파일의 레이어를 읽지 못했습니다({_1}). PDF 부분에서 가져옵니다
 @msg	the file's preview header points outside the file	파일의 미리 보기 헤더가 파일 범위를 벗어났습니다
 @msg	the files come to more than 1 GB: add fewer at a time	파일의 합계가 1GB를 넘습니다: 한 번에 적게 추가하세요
+	The font indexes can't be read: {error}	글꼴 색인을 읽을 수 없습니다: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	처음 시도한 그래픽 프로세서가 창을 표시하지 못해 {summary}에서 VectorCraft를 다시 시작했습니다
 @msg	The graphics were lost and couldn't be restarted.	그래픽을 잃었으며 다시 시작할 수 없습니다.
 @msg	The graphics were lost and have been restarted	그래픽을 잃어 다시 시작했습니다
@@ -3709,6 +3803,7 @@ file-filter	Templates	템플릿
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	이미지를 {_3} × {_4}에서 축소한 {_1} × {_2}픽셀로 추적했습니다(최대 {_5}메가픽셀).
 @msg	the image's pixels can't be read	이미지의 픽셀을 읽을 수 없습니다
 @msg	the image's pixels don't match its size	이미지의 픽셀이 크기와 맞지 않습니다
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	이 주소의 색인이 처음 다운로드한 색인과 다릅니다. 여기에서 설치하기 전에 소스를 확인하세요.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	지난번 VectorCraft 시작이 창이 나타나기 전에 {name}에서 끝나서 {summary}에서 시작했습니다. 이 그래픽 프로세서를 다시 시도하려면 환경 설정 › 성능 › 그래픽 프로세서를 변경하거나 WGPU_BACKEND를 설정하고 시작하세요
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	지난번 VectorCraft 시작이 그래픽 프로세서 목록을 가져오는 중에 끝나서 OpenGL만 사용해 {summary}에서 시작했습니다. 다른 그래픽 백엔드를 다시 시도하려면 환경 설정 › 성능 › 그래픽 프로세서를 변경하거나 WGPU_BACKEND를 설정하고 시작하세요
 @msg	the layer has no objects to clip by	레이어에 클리핑에 사용할 개체가 없습니다
@@ -3751,6 +3846,8 @@ file-filter	Templates	템플릿
 @msg	the selection has no URL (or they differ)	선택 항목에 URL이 없거나 서로 다릅니다
 @msg	the selection isn't in perspective	선택 항목이 원근 상태가 아닙니다
 @msg	The shape is too complex for a 3D effect	모양이 너무 복잡하여 3D 효과를 적용할 수 없습니다
+	The source couldn't be added: {error}	소스를 추가할 수 없습니다: {error}
+	The source couldn't be removed: {error}	소스를 제거할 수 없습니다: {error}
 @msg	the spine has no segments	스파인에 세그먼트가 없습니다
 @msg	the stroke has no weight	선에 두께가 없습니다
 @msg	the SVG's elements are nested more than {0} deep	SVG 요소가 {0}단계보다 깊게 중첩되어 있습니다
@@ -3767,6 +3864,7 @@ file-filter	Templates	템플릿
 	Third Space	3분의 1 공백
 	Third Vanishing Point:	세 번째 소실점:
 	This document already has a swatch named “{name}” with another color.	이 문서에는 다른 색상의 “{name}” 견본이 이미 있습니다.
+	This family comes from a source you added. Craft doesn't review it.	이 패밀리는 직접 추가한 소스에서 제공됩니다. Craft는 이 패밀리를 검토하지 않습니다.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	이 파일은 PDF 호환성 없이 저장되어 편집 데이터를 읽을 수 없습니다({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	이 파일의 PostScript를 읽을 수 없습니다({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	이 형식은 아트보드를 하나만 담을 수 있습니다. 여러 개는 PDF로 내보내거나 document.exportForScreens를 사용하세요
@@ -3880,6 +3978,8 @@ file-filter	Templates	템플릿
 	True Colors	트루 컬러
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	트루 컬러는 2004 이상 버전이 필요합니다. 256색 중 가장 가까운 색으로 기록됩니다.
 @msg	truncated	잘렸습니다
+	Try Again	다시 시도
+	Try another name.	다른 이름으로 검색해 보세요.
 	Turn off Data Recovery for complex documents	복잡한 문서는 데이터 복구 끄기
 	Tweak…	비틀기…
 	Twirl Rate:	돌리기 비율:
@@ -3904,6 +4004,7 @@ file-filter	Templates	템플릿
 diagnostics	ui	UI
 	UI Brightness	UI 밝기
 	UI Scaling	UI 배율
+	Unavailable	사용할 수 없음
 	Unbind Variable	변수 연결 해제
 	Undo {name}	{name} 실행 취소
 	Undo {}	{} 실행 취소
@@ -3974,9 +4075,12 @@ diagnostics	ui	UI
 	Update Links	링크 업데이트
 	Update Modified Links	수정된 링크 업데이트
 	Update Selection	선택 영역 업데이트
+	Update sources	소스 업데이트
 @msg	Updated {_1} image(s)	이미지 {_1}개를 업데이트했습니다
 @msg	Updated {_1} linked file(s) changed on disk	디스크에서 바뀐 링크된 파일 {_1}개를 업데이트했습니다
 	Updated {} image(s)	이미지 {}개 업데이트됨
+	Updating system fonts	시스템 글꼴 업데이트 중
+	Upstream: {url}	원본 프로젝트: {url}
 	URL:	URL:
 	Use 	사용 
 	Use Artboards	아트보드 사용
@@ -4143,6 +4247,8 @@ swatch	White, Black	흰색, 검정
 swatch	Yellow	노랑
 swatch	Yellow Green	황록
 	Your browser downloads the files (several as one .zip).	브라우저가 파일을 다운로드합니다(여러 개는 하나의 .zip으로).
+	Your system's fonts folder couldn't be updated: {error}	시스템 글꼴 폴더를 업데이트할 수 없습니다: {error}
+	Your text	직접 입력할 텍스트
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	저장하지 않은 변경 내용은 이 브라우저에 보관되어 있습니다. 페이지를 새로 고치면 복원할 수 있습니다.
 	Zig Zag…	지그재그…
 @msg	zipped 32-bit PSD image data with prediction can't be read	예측이 적용된 ZIP 압축 32비트 PSD 이미지 데이터는 읽을 수 없습니다
@@ -4190,15 +4296,18 @@ swatch	Yellow Green	황록
 @msg	{label}: select paths	{label}: 패스를 선택하세요
 @msg	{label}: select paths, compound paths, groups or text	{label}: 패스, 컴파운드 패스, 그룹 또는 텍스트를 선택하세요
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} 외 {n}개
 	{name} (spot)	{name}(별색)
 @msg	{name}: CRC mismatch	{name}: CRC가 일치하지 않습니다
 @msg	{name}: no local header	{name}: 로컬 헤더가 없습니다
 @msg	{name}: no such recovery entry	{name}: 해당 복구 항목이 없습니다
 @plural	{n} area highlighted|{n} areas highlighted	강조된 영역 {n}개
 @plural	{n} color|{n} colors	색상 {n}개
+@plural	{n} family|{n} families	패밀리 {n}개
 @plural	{n} fill|{n} fills	칠 {n}개
 @msg	{n} font file(s) are now in {folder}	글꼴 파일 {n}개가 이제 {folder}에 있습니다
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	글꼴 파일 {n}개가 이제 {folder}에 있으며, {failed}개는 추가할 수 없었습니다: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	글꼴 소스 {n}개를 불러올 수 없습니다
 @msg	{n} font(s) aren't available here: their text shows in another font	글꼴 {n}개를 여기서 사용할 수 없습니다: 해당 텍스트는 다른 글꼴로 표시됩니다
 @plural	{n} glyph|{n} glyphs	글리프 {n}개
 @plural	{n} more export waiting|{n} more exports waiting	대기 중인 내보내기 {n}개 더
@@ -4210,6 +4319,8 @@ swatch	Yellow Green	황록
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	단축키 {n}개가 중복 할당되어 있습니다
 @plural	{n} star|{n} stars	별 {n}개
 @plural	{n} stroke|{n} strokes	선 {n}개
+@plural	{n} style installed|{n} styles installed	스타일 {n}개 설치됨
+@plural	{n} style|{n} styles	스타일 {n}개
 	{pages} in all, {count} per copy	총 {pages}, 사본당 {count}
 	{page} of {count}	{page} / {count}
 @msg	{path} can't be found: relink it first	{path}을(를) 찾을 수 없습니다: 먼저 다시 링크하세요
@@ -4222,12 +4333,16 @@ swatch	Yellow Green	황록
 	{ready} of {total} ready	준비됨 {ready}/{total}
 	{secs} sec	{secs}초
 	{shortcut} with the tool sizes the brush	도구와 함께 {shortcut}을(를) 누르면 브러시 크기를 조절합니다
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status}({e})
 	{title} (selection)	{title}(선택 항목)
 @msg	{tool} isn't in a toolbar group of several tools	{tool}은(는) 여러 도구가 있는 도구 모음 그룹에 속하지 않습니다
 	{tool} Options	{tool} 옵션
 	{tool} Tool Options	{tool} 도구 옵션
 	{warning}: click to correct to the closest color ({hex})	{warning}: 클릭하면 가장 가까운 색상({hex})으로 보정합니다
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
+	{what}…	{what}…
 	“{file}” is protected by a password.	“{file}”은(는) 암호로 보호되어 있습니다.
 	“{name}” already exists. Replace it?	“{name}”이(가) 이미 있습니다. 바꾸시겠습니까?
 @msg	“{name}” is not a file	“{name}”은(는) 파일이 아닙니다
