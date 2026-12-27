@@ -2402,7 +2402,17 @@ Synced from `filmcraft@48088e3` to `filmcraft@4ef95a732e822f78ff1aef9b28add26af7
 `tools/sync_app.py`, so FilmCraft can take its interface translations from
 here (storytold/filmcraft#6210, #6223). No translations were newly authored: the rows are FilmCraft's own,
 with the credits recorded in its `i18n/*.tsv.attribution` files and above. The round trip
-reproduces all 63,662 rows. 159 rows FilmCraft changed since the base take its wording; none of
+reproduces 63,662 of 63,664 rows; the other two are below. 159 rows FilmCraft changed since the base take its wording; none of
 them had been edited here since the base. Two rows FilmCraft never changed keep this
 repository's wording (`id`: `Mirror`, `Stop`). Rows FilmCraft deleted since the base leave
 `locales/` and `drafts/`.
+
+The five FilmCraft catalogs new here, as FilmCraft's own records (`i18n/<code>.tsv.attribution`
+and the catalog headers) state them:
+
+- `cs`: @Losminek (2026-10-11), AI-assisted; not yet proofread by a native speaker.
+- `pl`: @lewandowskit (2026-10-13), an AI-assisted draft; not yet reviewed by a native speaker.
+- `sv`: @kler (2026-10-14); AI assistance and native-speaker review not recorded.
+- `tr`: @MOzcelik14 (2026-10-18); AI assistance and native-speaker review not recorded.
+- `zh-hant` (FilmCraft's `zh-tw`): @loeness (2026-10-13), AI-assisted; native-speaker review not
+  recorded.
