@@ -21,6 +21,12 @@
 	32 bit	32 bitů
 	32 bits/pixel	32 bitů na pixel
 	8 bit	8 bitů
+	A font from {installed} is being removed. Try again when that finishes.	Právě se odebírá písmo ze zdroje {installed}. Až se odebrání dokončí, zkuste to znovu.
+	A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools.	Písmo nainstalované mimo úložiště písem už má název rodiny {family} nebo některého z jejích stylů a úložiště písem ho nemůže nahradit. Chcete-li nainstalovat verzi ze zdroje {source}, nejdříve ono písmo odeberte nástroji pro písma ve vašem systému.
+	A font installed outside the font store has this name. Remove it with your system's font tools to install this one.	Tento název má písmo nainstalované mimo úložiště písem. Chcete-li nainstalovat toto písmo, nejdříve ono druhé odeberte nástroji pro písma ve vašem systému.
+	A newer font list couldn't be used in full, so the list in use stays.	Novější seznam písem nebylo možné použít celý, proto zůstává ten dosavadní.
+	A newer font list failed its check, so it wasn't used.	Novější seznam písem neprošel kontrolou, proto nebyl použit.
+	A newer font list needs an app update.	Novější seznam písem vyžaduje aktualizaci aplikace.
 	About	O aplikaci
 	Absolute	Absolutní
 	Absolute Colorimetric	Absolutní kolorimetrický
@@ -58,6 +64,8 @@
 	All Layers	Všechny vrstvy
 	All pages	Všechny stránky
 	All Slices	Všechny řezy
+	Allow Downloads	Povolit stahování
+	Allow font downloads?	Povolit stahování písem?
 	Alpha	Alfa
 	Alt	Alt
 	Always	Vždy
@@ -68,6 +76,7 @@
 	Angular	Úhlová
 	Animation	Animace
 	Animation effects	Animační efekty
+	Answer the question about downloads first.	Nejdříve odpovězte na otázku o stahování.
 	Anti-Alias	Vyhlazování
 	Anti-alias	Vyhlazování
 	Any	Libovolné
@@ -79,6 +88,8 @@ theme	Appearance	Motiv
 	Apply Character Style	Použít styl znaků
 	Apply Data Set	Použít sadu dat
 	Apply to:	Použít na:
+	Apply {family}	Použít {family}
+	Apply {style}	Použít {style}
 	Arc	Oblouk
 	Area	Plocha
 	Arrange	Uspořádat
@@ -158,7 +169,11 @@ theme	Appearance	Motiv
 	Bullet	Odrážka
 	Burlap	Pytlovina
 	Calculate	Výpočet
+	Can't open the font list	Seznam písem nelze otevřít
 	Cancel	Zrušit
+	Cancel the download	Zrušit stahování
+	Cancel the download of {family}	Zrušit stahování rodiny {family}
+	Cancel the download of {style}	Zrušit stahování stylu {style}
 	Canvas	Plátno
 	Caption	Popisek
 	Cascade	Do kaskády
@@ -257,12 +272,17 @@ theme	Appearance	Motiv
 	Corner	Rohový
 	Corners	Rohy
 	Correction	Korekce
+	Couldn't check for a newer font list. Showing the built-in list.	Nepodařilo se ověřit, zda existuje novější seznam písem. Zobrazuje se vestavěný seznam.
+	Couldn't check for a newer font list. Showing the list from {date}.	Nepodařilo se ověřit, zda existuje novější seznam písem. Zobrazuje se seznam ze dne {date}.
 	Couldn't open {name}: {e}	{name} nelze otevřít: {e}
 @msg	Couldn't open {name}: {e}	{name} nelze otevřít: {e}
+	Couldn't remove copies from your system's fonts folder: {error}	Kopie se nepodařilo odebrat ze systémové složky písem: {error}
+	Couldn't save where this family should be available: {error}	Nepodařilo se uložit, kde má být tato rodina k dispozici: {error}
 	Country	Země
 	Crack Brightness	Jas prasklin
 	Crack Depth	Hloubka prasklin
 	Crack Spacing	Rozestup prasklin
+	Craft apps stop using this font. Documents that use it show another font in its place.	Aplikace Craft přestanou toto písmo používat. V dokumentech, které ho používají, se místo něj zobrazí jiné písmo.
 	Create	Vytvořit
 	Create Clipping Mask	Vytvořit ořezovou masku
 	Crop	Oříznout
@@ -351,6 +371,7 @@ theme	Appearance	Motiv
 	Double-click	Dvojklik
 	Down	Dolů
 	Download	Stáhnout
+	Download canceled.	Stahování zrušeno.
 	Draft	Koncept
 	Draw	Kreslení
 	Drop Shadow	Vržený stín
@@ -437,6 +458,8 @@ theme	Appearance	Motiv
 	Fill	Výplň
 	Fill:	Výplň:
 	Filter	Filtr
+	Filters are narrowing the list. Clear them to search every font.	Seznam zužují filtry. Chcete-li hledat ve všech písmech, vymažte je.
+@plural	Filters: {n} on|Filters: {n} on	Filtry: zapnut {n}|Filtry: zapnuty {n}|Filtry: zapnuto {n}
 	Find	Najít
 	Find and Replace	Najít a nahradit
 	Find Next	Najít další
@@ -457,6 +480,7 @@ theme	Appearance	Motiv
 	Focus	Zaostření
 	Folder	Složka
 	Font	Písmo
+	Font list from {date}	Seznam písem ze dne {date}
 	Font Size	Velikost písma
 	Font size	Velikost písma
 	Font Size:	Velikost písma:
@@ -533,6 +557,7 @@ theme	Appearance	Motiv
 	Hide	Skrýt
 	Hide All	Skrýt vše
 	Hide Grid	Skrýt mřížku
+	Hide installed fonts	Skrýt nainstalovaná písma
 	Hide Others	Skrýt ostatní
 	High	Vysoká
 	High Pass	Horní propust
@@ -570,6 +595,7 @@ theme	Appearance	Motiv
 	Insert	Vložení
 	Inside	Uvnitř
 	Inspect Document	Prozkoumat dokument
+	Install All	Nainstalovat vše
 	Install Plug-in	Nainstalovat zásuvný modul
 	Install Plug-in…	Nainstalovat zásuvný modul…
 	Intensity	Intenzita
@@ -623,6 +649,7 @@ theme	Appearance	Motiv
 	Leading	Proklad
 	Left	Vlevo
 	Left Diagonal	Levá diagonála
+	Left in your system's fonts folder because the copies changed: {files}	Ponecháno v systémové složce písem, protože se kopie změnily: {files}
 	Left to Right	Zleva doprava
 	Left:	Vlevo:
 	Legal	Legal
@@ -640,6 +667,7 @@ theme	Appearance	Motiv
 	Levels…	Úrovně…
 	Libraries	Knihovny
 	Library	Knihovna
+	License text	Text licence
 	Light	Světlý
 	Light Blue	Světle modrá
 	Light Direction	Směr světla
@@ -727,6 +755,8 @@ theme	Appearance	Motiv
 	Mono	Jednobarevný
 	Monochrome	Jednobarevné
 	More	Více
+	More Install All options	Další možnosti pro Nainstalovat vše
+	More options for {family}	Další možnosti pro {family}
 	Mosaic	Mozaika
 	Mosaic Tiles	Mozaikové dlaždice
 	Motion	Pohyb
@@ -767,6 +797,7 @@ theme	Appearance	Motiv
 	No Document	Žádný dokument
 	No document	Žádný dokument
 	No document open	Není otevřen žádný dokument
+	No fonts match “{text}”	Hledání „{text}“ neodpovídá žádné písmo
 	No limit	Bez omezení
 	No matches.	Žádné shody.
 	No matching commands	Žádné odpovídající příkazy
@@ -793,6 +824,7 @@ theme	Appearance	Motiv
 	Omit	Vynechat
 	On	Zapnuto
 	Only Web Colors	Jen webové barvy
+	Only you can make this change, with your own click or key press. An automation client can't.	Tuto změnu můžete provést jen vy sami, kliknutím nebo stiskem klávesy. Automatizační klient ji provést nemůže.
 	Opacity	Krytí
 	Opacity:	Krytí:
 	Open	Otevřít
@@ -888,6 +920,7 @@ theme	Appearance	Motiv
 	Press keys…	Stiskněte klávesy…
 	Pressure	Tlak
 	Preview	Náhled
+	Preview of {family} unavailable	Náhled rodiny {family} není k dispozici
 	Previous	Předchozí
 	Previous Change	Předchozí změna
 	Previous Page	Předchozí stránka
@@ -945,12 +978,14 @@ theme	Appearance	Motiv
 	Remove	Odebrat
 	Remove Background	Odstranit pozadí
 	Remove from favorites	Odebrat z oblíbených
+	Remove {family}?	Odebrat {family}?
 	Rename	Přejmenovat
 	Rename Group…	Přejmenovat skupinu…
 	Rename Style	Přejmenovat styl
 	Rename…	Přejmenovat…
 	Repeat	Opakovat
 	Replace	Nahradit
+	Replace {family}?	Nahradit {family}?
 	Replace:	Nahradit:
 	Reply	Odpovědět
 	Report	Zpráva
@@ -989,7 +1024,9 @@ theme	Appearance	Motiv
 	Rulers	Pravítka
 	Rulers & Grids	Pravítka a mřížky
 	Russian	Ruština
+	Same name installed	Písmo se stejným názvem už je nainstalované
 	Sample Size	Velikost vzorku
+	Samples load when you reconnect.	Ukázky se načtou po obnovení připojení.
 	Sandstone	Pískovec
 	Saturation	Sytost
 	Save	Uložit
@@ -1017,6 +1054,7 @@ theme	Appearance	Motiv
 	Security	Zabezpečení
 	Segments	Segmenty
 	Select	Výběr
+	Select a font to see its styles.	Vyberte písmo a zobrazí se jeho styly.
 	Select All	Vybrat vše
 	Select Objects	Vybrat objekty
 	Select:	Vybrat:
@@ -1053,8 +1091,11 @@ theme	Appearance	Motiv
 	Show Grid	Zobrazit mřížku
 	Show Guides	Zobrazit vodítka
 	Show in Folder	Zobrazit ve složce
+	Show Installed	Zobrazit nainstalovaná
+	Show License Text	Zobrazit text licence
 	Show Mask	Zobrazit masku
 	Show Mesh	Zobrazit síť
+	Show Notice	Zobrazit právní oznámení
 	Show Rulers	Zobrazit pravítka
 	Show rulers	Zobrazit pravítka
 	Show Tool Tips	Zobrazovat popisky nástrojů
@@ -1083,6 +1124,7 @@ theme	Appearance	Motiv
 	Soften	Změkčení
 	Softness	Měkkost
 	Solarize	Solarizace
+	Some styles haven't been copied to your system's fonts folder yet	Některé styly ještě nebyly zkopírovány do systémové složky písem
 	Sort	Seřadit
 	Sort by	Seřadit podle
 	Source	Zdroj
@@ -1157,10 +1199,16 @@ theme	Appearance	Motiv
 	Text color	Barva textu
 	Text:	Text:
 	Texture	Textura
+	The font list offered is older than the one in use, so it wasn't used.	Nabízený seznam písem je starší než ten používaný, proto nebyl použit.
+	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	Písma pro {families} se v systémové složce písem nepodařilo aktualizovat. Důvod zjistíte po otevření rodiny.
+	The list on this computer is damaged. Your installed fonts still work.	Seznam v tomto počítači je poškozený. Nainstalovaná písma fungují dál.
 	The passwords don't match.	Hesla se neshodují.
+	The {source} family of this name is installed. Install offers to replace it.	Rodina tohoto názvu je nainstalovaná ze zdroje {source}. Tlačítko Nainstalovat nabídne její nahrazení.
 	Theme	Motiv
+	There are no font files to remove.	Nejsou tu žádné soubory písem k odebrání.
 	Thickness	Tloušťka
 	This document has no bookmarks.	Tento dokument nemá žádné záložky.
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	Tato rodina pochází ze zdroje, který jste přidali ({url}). Craft jeho písma ani jejich licence neprověřuje.
 	Threshold	Práh
 	Thumbnails	Miniatury
 	Tile	Vedle sebe
@@ -1190,6 +1238,7 @@ theme	Appearance	Motiv
 	Transparent	Průhledné
 	Trap…	Přesah barev…
 	Triangle	Trojúhelník
+	Try {family} again	Zkusit {family} znovu
 	Turbulent	Turbulence
 	Twirl	Zatočení
 	Twist	Zkroucení
@@ -1264,6 +1313,7 @@ theme	Appearance	Motiv
 	Yellow	Žlutá
 	Yes	Ano
 	yesterday	včera
+	You're offline	Jste bez připojení
 	Your changes will be lost if you don't save them.	Pokud změny neuložíte, budou ztraceny.
 	Zoom	Lupa
 	Zoom In	Přiblížit
@@ -1271,6 +1321,13 @@ theme	Appearance	Motiv
 	Zoom Out	Oddálit
 	Zoom out	Oddálit
 	Zoom Tool	Nástroj Lupa
+	{family} can't be installed	Rodinu {family} nelze nainstalovat
+	{family} couldn't be removed: {error}	Rodinu {family} se nepodařilo odebrat: {error}
+	{family} from {installed} is being installed. When that is done, you can replace it with the {source} version.	Rodina {family} ze zdroje {installed} se právě instaluje. Až se instalace dokončí, můžete ji nahradit verzí ze zdroje {source}.
+	{family} is already installed from {installed}. Replace it with the {source} version?	Rodina {family} už je nainstalovaná ze zdroje {installed}. Nahradit ji verzí ze zdroje {source}?
+	{family} is installed.	Rodina {family} je nainstalovaná.
+	{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app.	Rodina {family} má velikost {size} a stahuje se z {host}, serveru zdroje {source}, který jste přidali. Vaše odpověď platí pro všechny aplikace ArtCraft.
+	{family} is {size} from {source}. Your answer applies to every ArtCraft app.	Rodina {family} má velikost {size} a pochází ze zdroje {source}. Vaše odpověď platí pro všechny aplikace ArtCraft.
 @plural	{n} byte|{n} bytes	{n} bajt|{n} bajty|{n} bajtů
 @plural	{n} commit|{n} commits	{n} commit|{n} commity|{n} commitů
 	{n} files	Soubory: {n}
@@ -1279,5 +1336,9 @@ theme	Appearance	Motiv
 @plural	{n} Layer|{n} Layers	{n} vrstva|{n} vrstvy|{n} vrstev
 	{n} min ago	před {n} min
 @plural	{n} step|{n} steps	{n} krok|{n} kroky|{n} kroků
+	{shown} of {total} families	Rodiny: {shown} z {total}
+	{styles}, {size}	{styles}, {size}
+	{what}, {percent}% of {size}	{what}, {percent} % z {size}
+	{what}: {error}	{what}: {error}
 	−Bin	−Bin
 	● Recording	● Záznam

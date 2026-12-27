@@ -1432,6 +1432,7 @@ swatch	[Registration]	[רישום (Registration)]
 @msg	a slider is only for `number` and `int` parameters	מחוון מיועד רק לפרמטרים מסוג `number` ו-`int`
 @msg	a slider needs `min` below `max`, and an `int` slider a range within ±{EXACT_INT}	מחוון דורש ש-`min` יהיה קטן מ-`max`, ומחוון `int` דורש טווח בתוך ±{EXACT_INT}
 @msg	a source page item is inside another one, which is listed too	פריט עמוד מקור נמצא בתוך פריט אחר, שגם הוא מופיע ברשימה
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	מקור שמוסיפים אינו נבדק: יש להוסיף רק אינדקסים מהימנים. כל גופן עדיין נבדק מול האינדקס שלו לפני השימוש.
 @msg	a spine keeps at least two points	עמוד שדרה שומר על שתי נקודות לפחות
 @msg	a Spot stays a spot color; edit it through its Swatch	Spot נשאר צבע ספוט; יש לערוך אותו דרך ה-Swatch שלו
 @msg	a spot's color must be an RGBColor, a CMYKColor or a LabColor	הצבע של spot חייב להיות RGBColor, CMYKColor או LabColor
@@ -1525,6 +1526,7 @@ file-filter	Action sets	ערכות פעולות
 @msg	activeDataset must be a Dataset	activeDataset חייב להיות Dataset
 	Adaptive	מסתגל
 @msg	add a format to export	יש להוסיף תבנית לייצוא
+	Add a source	הוספת מקור
 	Add Anchor (Pen)	הוספת נקודת עוגן (עט)
 	Add Anchor Point	הוספת נקודת עוגן
 	Add Anchor Point Tool	כלי הוספת נקודת עוגן
@@ -1594,6 +1596,7 @@ file-filter	Action sets	ערכות פעולות
 @msg	add: give a list's items as an array	add: יש לספק את פריטי הרשימה כמערך
 @msg	add: give a list's items as the third argument or in properties.items, not both	add: יש לספק את פריטי הרשימה כארגומנט השלישי או ב-properties.items, לא בשניהם
 @msg	addDocument needs a startup preset's name	addDocument דורש שם של הגדרה קבועה מראש להפעלה
+	Added. It downloads once downloads are allowed.	המקור נוסף. הוא יירד לאחר אישור ההורדות.
 @msg	addEventListener: give the handler as a function	addEventListener: יש לספק את ה-handler כפונקציה
 	Additional Fonts Folder	תיקיית גופנים נוספת
 	Additional Plug-ins Folder	תיקיית תוספים נוספת
@@ -1651,6 +1654,7 @@ file-filter	Action sets	ערכות פעולות
 	All Artboards	כל משטחי היצירה
 	All Artwork Above	כל הגרפיקה מעל
 	All Categories	כל הקטגוריות
+	All categories	כל הקטגוריות
 @msg	All colors are within the CMYK gamut	כל הצבעים נמצאים בטווח הצבעים של CMYK
 	All colours are within the CMYK gamut	כל הצבעים נמצאים בטווח הצבעים של CMYK
 	All in One Folder	הכול בתיקייה אחת
@@ -1662,16 +1666,20 @@ file-filter	All placeable files	כל הקבצים הניתנים למיקום
 	All printer's marks	כל סימני הדפוס
 	All Rasterized Regions	כל האזורים שהומרו לרסטר
 file-filter	All readable files	כל הקבצים הקריאים
-	All Scripts	כל הסקריפטים
+	All Scripts	כל הכתבים
 	All shortcuts reset to defaults.	כל קיצורי הדרך אופסו לברירות המחדל.
 	All Slices	כל הפרוסות
+	All sources	כל המקורות
 	All Text Objects	כל אובייקטי הטקסט
 	All the art	כל הגרפיקה
 	All Tools	כל הכלים
 	Allow Continue	אפשור המשך
+	Allow downloads to update	יש לאשר הורדות כדי לעדכן
+	Allow font downloads	אישור הורדת גופנים
 	Allow Once	אישור חד-פעמי
 @msg	allowContinue must be true or false	allowContinue חייב להיות true או false
 @msg	allPages takes true or false	allPages מקבל true או false
+	Alphabet	אלפבית
 @msg	already editing a pattern	כבר במצב עריכת תבנית
 @msg	already editing an opacity mask	כבר בעריכת מסכת אטימות
 @msg	already editing another object's opacity mask	כבר בעריכת מסכת אטימות של אובייקט אחר
@@ -1827,6 +1835,8 @@ swatch	Amber	ענבר
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art או type
 	Any except extracting pages	הכול למעט חילוץ עמודים
 	Any Kind	כל סוג
+	Any language	כל שפה
+	Any script	כל כתב
 @msg	app.preferences holds at most {MAX_KEYS} keys	app.preferences מכיל לכל היותר {MAX_KEYS} מפתחות
 @msg	app.preferences holds at most {MAX_TOTAL_BYTES} bytes	app.preferences מכיל לכל היותר {MAX_TOTAL_BYTES} בתים
 	Appearance	מראה
@@ -2072,6 +2082,7 @@ swatch	Aqua	אקווה (טורקיז בהיר)
 @msg	automation path rejected: {command} writes the Language packs into the font store the Craft apps share, outside the automation roots	נתיב אוטומציה נדחה: {command} כותב את חבילות השפה למאגר הגופנים המשותף לאפליקציות Craft, מחוץ לשורשי האוטומציה
 @msg	automation path rejected: {why}: {path}	נתיב אוטומציה נדחה: {why}: {path}
 	Available	זמין
+	Available to all apps	זמינה לכל היישומים
 	Average	ממוצע
 	Average & Join	ממוצע וחיבור
 	Average & Join…	ממוצע וחיבור…
@@ -2325,6 +2336,7 @@ swatch	Brights	צבעים עזים
 	Bronze	ברונזה
 	Brown	חום
 swatch	Brown	חום
+	Browse	עיון
 	Browser	דפדפן
 	Brush Affects:	המברשת משפיעה על:
 	Brush Art	גרפיקת מברשת
@@ -2414,6 +2426,7 @@ swatch	Brown	חום
 @msg	can't place `{_1}`: {e}	לא ניתן למקם את `{_1}`: {e}
 @msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)	לא ניתן למקם את `{name}`: אינו בפורמט ש-VectorCraft קוראת (ראו document.formats)
 	Can't print these settings: see the Summary	לא ניתן להדפיס הגדרות אלו: ראו סיכום
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	לא ניתן להתחבר לשרת התצוגה המקדימה {server}: {error}. יש לבדוק את הכתובת בהגדרות ← מתקדם.
 @msg	can't read back the written PDF: {e}	לא ניתן לקרוא בחזרה את ה-PDF שנכתב: {e}
 @msg	can't read this Word document: {why}	לא ניתן לקרוא מסמך Word זה: {why}
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	לא ניתן לשמור גרסה {0}: VectorCraft כותבת גרסאות {MIN_VERSION} עד {VERSION}
@@ -2550,6 +2563,7 @@ swatch	Brown	חום
 	Change to Left-to-Right Layout	שינוי לפריסה משמאל לימין
 	Change to Right-to-Left Layout	שינוי לפריסה מימין לשמאל
 	Change, add and delete objects in the document	לשנות, להוסיף ולמחוק אובייקטים במסמך
+	Changed since added	השתנה מאז ההוספה
 	Changed since the last check.	השתנה מאז הבדיקה האחרונה.
 	Changed since the last Refresh.	שונה מאז הרענון האחרון.
 @msg	changeLineWidths must be from 0 to 100000 percent	changeLineWidths חייב להיות בין 0 ל-100000 אחוז
@@ -2669,6 +2683,7 @@ swatch	Chocolate	שוקולד
 	Clear Appearance	ניקוי מראה
 	Clear Events	ניקוי אירועים
 	Clear existing fields and use the template's	ניקוי שדות קיימים ושימוש בשדות התבנית
+	Clear Filters	ניקוי המסננים
 	Clear Guides	ניקוי קווים מנחים
 	Clear History	ניקוי היסטוריה
 	Clear Hold	ניקוי החזקה
@@ -2676,6 +2691,7 @@ swatch	Chocolate	שוקולד
 	Clear Plug-in Cache	ניקוי מטמון תוספים
 	Clear Recent Commands	ניקוי פקודות אחרונות
 	Clear Script Console	ניקוי מסוף סקריפטים
+	Clear Search	ניקוי החיפוש
 	Clear Similar Fonts	ניקוי גופנים דומים
 @msg	clearingOverrides must be true or false	clearingOverrides חייב להיות true או false
 	Click	לחיצה
@@ -2749,7 +2765,7 @@ swatch	Chocolate	שוקולד
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	עמודי CMX ארוכים מ-163,830 נקודות נפתחו באורך זה, וגרפיקה סמוך לקצותיהם נמצאת מחוץ למשטח היצירה
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	טקסט, תמונות, מלבנים, אליפסות, נתיבי חיתוך ואובייקטים נוספים של CMX ש-VectorCraft עדיין אינו קורא הושמטו
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	צבעי CMYK מודפסים עם הערכים שלהם; כשכבוי, גם הם עוברים דרך הגדרות הצבע.
+	CMYK colors print with their own values; off, they go through the color settings too.	צבעי CMYK מודפסים עם הערכים שלהם; כשכבוי, גם הם עוברים דרך הגדרות הצבע.
 	CMYK Equivalents	ערכי CMYK מקבילים
 	CMYK Images	תמונות CMYK
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	תמונות CMYK שלא ניתן היה לקרוא את הדגימות שלהן ב-CMYK יובאו ב-RGB
@@ -2904,7 +2920,7 @@ swatch	Coffee	קפה
 	Complexity:	מורכבות:
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer חייב להיות "singleLine", "everyLine", "standardSingleLine" או "standardEveryLine"
 	Composite	מורכב
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	צבעים משולבים מומרים אליו; הפרדות צבע מופרדות לפיו כאשר הוא פרופיל CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	צבעים משולבים מומרים אליו; הפרדות צבע מופרדות לפיו כאשר הוא פרופיל CMYK.
 	Composite Font	גופן מורכב
 	Composite Fonts	גופנים מורכבים
 file-filter	Composite fonts	גופנים משולבים
@@ -3097,7 +3113,10 @@ swatch	Copper	נחושת
 @msg	could not decode image: {_1}	לא ניתן לפענח תמונה: {_1}
 	Couldn't copy to the system clipboard: {e}	לא ניתן היה להעתיק ללוח של המערכת: {e}
 @msg	Couldn't copy to the system clipboard: {e}	לא ניתן היה להעתיק ללוח של המערכת: {e}
+	Couldn't copy to your system's fonts folder: {error}	לא ניתן להעתיק לתיקיית הגופנים של המערכת: {error}
+	Couldn't download	ההורדה נכשלה
 	Couldn't get the list of Language packs: {error}	לא ניתן היה לקבל את רשימת חבילות השפה: {error}
+	Couldn't install	ההתקנה נכשלה
 	Couldn't install the {language} Language pack: {error}	לא ניתן היה להתקין את חבילת השפה {language}: {error}
 @msg	Couldn't open {name}: {e}	לא ניתן היה לפתוח את {name}: {e}
 	Couldn't paste from the clipboard: {e}	לא ניתן היה להדביק מהלוח: {e}
@@ -3110,6 +3129,7 @@ swatch	Copper	נחושת
 @msg	Couldn't place {name}: the document it was placed in was reverted	לא ניתן היה למקם את {name}: המסמך שבו מוקם הוחזר למצב השמור
 @msg	Couldn't place {name}: {e}	לא ניתן היה למקם את {name}: {e}
 @msg	Couldn't read {name}: {e}	לא ניתן היה לקרוא את {name}: {e}
+	Couldn't remove	ההסרה נכשלה
 	Couldn't remove the {language} Language pack: {error}	לא ניתן היה להסיר את חבילת השפה {language}: {error}
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	לא ניתן היה לשמור נתוני שחזור עבור {title}: {e}. עותקים נשמרים ב-{folder}, תיקיית השחזור כברירת מחדל; כדי להשתמש בתיקייה אחרת, יש להגדיר העדפות → טיפול בקבצים → שחזור נתונים → תיקייה (recoveryFolder)
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	לא ניתן היה לשמור נתוני שחזור עבור {title}: {e}. עותקים נשמרים ב-{folder}, התיקייה שהוגדרה בהעדפות; כדי להשתמש בתיקייה אחרת, יש להגדיר העדפות → טיפול בקבצים → שחזור נתונים → תיקייה (recoveryFolder)
@@ -3119,12 +3139,15 @@ swatch	Copper	נחושת
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	לא ניתן היה לשמור נתוני שחזור: {e}. עותקים נשמרים ב-{folder}, התיקייה שהוגדרה בהעדפות; כדי להשתמש בתיקייה אחרת, יש להגדיר העדפות → טיפול בקבצים → שחזור נתונים → תיקייה (recoveryFolder)
 @msg	Couldn't save the disabled plug-ins for the next launch	לא ניתן היה לשמור את התוספים המושבתים להפעלה הבאה
 @msg	couldn't start the download: {e}	לא ניתן היה להתחיל את ההורדה: {e}
+	Couldn't update system fonts	עדכון גופני המערכת נכשל
 	Couldn't {} {name}: {e}	לא ניתן היה {} את {name}: {e}
 	Count	ספירה
 	Count:	ספירה:
 @msg	counterPer `{c}`: item or file	counterPer `{c}`: item או file
 	Cove	שקע מעוגל (Cove)
 	Cracked Glaze	זיגוג סדוק
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager מוריד את {family} ({size}) מ-{host}, השרת של {source}, מקור שהוספת, ובודק כל קובץ לפני השימוש בו.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager מוריד את {family} ({size}) מ-{source}, ובודק כל קובץ לפני השימוש בו.
 	Craquelure	סדקים (Craquelure)
 	Craquelure…	סדקים…
 	Crease Line	קו חריצה
@@ -3479,6 +3502,7 @@ swatch	Cyan Green	ציאן-ירוק
 	Desaturate	הפחתת רוויה
 	Descender	קו אותיות יורדות (Descender)
 	Deselect any selected blends before applying the options for new blends.	יש לבטל את בחירת המיזוגים שנבחרו לפני החלת האפשרויות על מיזוגים חדשים.
+	Designed by {designer}	עיצוב: {designer}
 	Designs	עיצובים
 	Design…	עיצוב…
 	Desired	רצוי
@@ -3659,12 +3683,17 @@ digits	Devanagari	דוונאגרי
 	Double-clicking a group, path or image with the Selection tool opens it in isolation mode.	לחיצה כפולה על קבוצה, נתיב או תמונה באמצעות כלי הבחירה פותחת אותם במצב בידוד.
 	Down (right reading)	למטה (קריאה תקינה)
 	Download	הורדה
+	Download from {source}?	להוריד מ-{source}?
 	Download:	הורדה:
 @msg	Downloaded {_1} file(s)	הורדו {_1} קבצים
 	Downloaded {what}	הורדת {what} הושלמה
 @msg	Downloaded {what}	הורדת {what} הושלמה
 	Downloaded {} file(s)	הורדו {} קבצים
+	Downloading	מוריד
 	Downloading is off. Install or Refresh List turns it on, for every Craft app.	ההורדה כבויה. 'התקנה' או 'רענון הרשימה' מפעילים אותה בכל יישומי Craft.
+	Downloading the sources…	מוריד את המקורות…
+	Downloads are off	ההורדות כבויות
+	Downloads stay allowed until you turn them off.	ההורדות יישארו מאושרות עד שיכובו.
 	Drag	גרירה
 	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.	יש לגרור פאה, צלע או את הטבעת כדי לסובב. Shift מסובב סביב ציר מסך אחד.
 	Drag a handle	גרירת ידית
@@ -4038,6 +4067,7 @@ swatch	Espresso	אספרסו
 	Event:	אירוע:
 	Events	אירועים
 	Every (minutes)	כל (דקות)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	כל יישומי Craft משתמשים בגופנים שבמאגר הגופנים. גופני מערכת מוסיפים ומסירים באמצעות כלי הגופנים של המערכת עצמה.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	בכל כמה דקות, שומר עותק שחזור של כל מסמך עם שינויים שלא נשמרו מאז העותק האחרון; כשכבוי, לא נשמרים עותקים מתוזמנים.
 @msg	every map is in use	כל המפות בשימוש
 @msg	every numbered name for it is taken in the Fonts folder	כל שם ממוספר עבורו תפוס בתיקיית הגופנים
@@ -4201,6 +4231,7 @@ file-filter	Export presets	הגדרות ייצוא קבועות מראש
 	Fade Region Outside Artboard	עמעם אזור מחוץ למשטח היצירה
 	Fade to Transparent	דעך לשקוף
 	Fail	נכשל
+	Families	משפחות
 	Fan Blender	מברשת מניפה לערבוב
 	Fan Sweep	משיחת מניפה
 	Farsi	פרסית
@@ -4453,10 +4484,15 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	Font menus list each font by its English name; off, a font that also has a name in its own language shows that name.	תפריטי גופנים מציגים כל גופן בשמו באנגלית; כשהאפשרות כבויה, גופן שיש לו גם שם בשפתו מציג שם זה.
 	Font Names Containing:	שמות גופנים המכילים:
 	Font Preview Size	גודל תצוגה מקדימה של גופן
+	Font previews are unavailable	תצוגות מקדימות של גופנים אינן זמינות
 	Font samples are drawn in dark type on white, whatever the interface's brightness; it applies only while in-menu font previews are on.	דוגמאות גופנים מוצגות באותיות כהות על רקע לבן, ללא תלות בבהירות הממשק; הגדרה זו חלה רק כאשר תצוגות מקדימות של גופנים בתפריטים פעילות.
+	Font sources	מקורות גופנים
+	Font store	מאגר הגופנים
 	Font Style	סגנון גופן
 	Font Style:	סגנון גופן:
 	Font Technology	טכנולוגיית גופן
+@id	fontPicker.classScript	קליגרפי
+@id	fontPicker.sample	דוגמה
 	Fonts added in the last 30 days	גופנים שנוספו ב-30 הימים האחרונים
 	Fonts in Document	גופנים במסמך
 	Fonts in Document: {count}	גופנים במסמך: {count}
@@ -4465,8 +4501,13 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 @msg	fonts must be a list of family names	fonts חייב להיות רשימה של שמות משפחות גופנים
 	fonts not copied: {fonts}	גופנים שלא הועתקו: {fonts}
 @msg	fonts not copied: {fonts}	גופנים שלא הועתקו: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	גופנים שאינם מותקנים מציגים דוגמה לאחר תצוגה מקדימה שלהם. שום דבר לא יורד עד לאישור שלך.
 	Fonts used in this document	גופנים שבשימוש במסמך זה
 	Fonts whose licence doesn't allow embedding are not copied.	גופנים שהרישיון שלהם אינו מתיר הטמעה אינם מועתקים.
+	Fonts you install from Browse go here, for every Craft app.	גופנים שמתקינים מהכרטיסייה 'עיון' מופיעים כאן, לשימוש בכל יישומי Craft.
+@id	fontsBrowse.cardSample	דוגמה
+@id	fontsBrowse.tabInstalled	מותקנים
+@id	fontsPanel.display	גופני ראווה
 	For Fractions	עבור שברים
 	For Fractions:	עבור שברים:
 	For you	בשבילך
@@ -4510,6 +4551,7 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	Fresco	פרסקו
 	Fresco…	פרסקו…
 @msg	from and to must be finite	from ו-to חייבים להיות סופיים
+	From each font's source, only when you install or preview a font.	מהמקור של כל גופן, רק בעת התקנה או תצוגה מקדימה של גופן.
 @msg	from must be [x0, y0, x1, y1]	from חייב להיות [x0, y0, x1, y1]
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	מעתה ואילך, מסמכים שתיפתחו או תיצרו ייפתחו כלשוניות; כשכבוי, כל אחד נפתח בחלון צף. מסמכים שכבר פתוחים נשארים במקומם.
 	From Selection	מהבחירה
@@ -4893,6 +4935,7 @@ digits	Gurmukhi	גורמוקהי
 @msg	handles[{i}]: missing id	handles[{i}]: מזהה חסר
 @msg	handles[{i}]: object {id} has no anchor {ai} in subpath {si}	handles[{i}]: לאובייקט {id} אין נקודת עוגן {ai} בנתיב המשנה {si}
 @msg	handles[{i}]: object {id} is not a path	handles[{i}]: אובייקט {id} אינו נתיב
+	Handwriting	כתב יד
 	Hanging Punctuation	פיסוק תלוי
 	Hard	קשה
 	Hard Light	אור קשה
@@ -5036,7 +5079,7 @@ effect	Horizontal	אופקי
 	Horizontal Stripes	פסים אופקיים
 	Horizontal:	אופקי:
 @msg	horizontalScale	horizontalScale
-	How colours outside the press's gamut are separated.	כיצד מופרדים צבעים שמחוץ לטווח הצבעים של הדפוס.
+	How colors outside the press's gamut are separated.	כיצד מופרדים צבעים שמחוץ לטווח הצבעים של הדפוס.
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	עד כמה מקש חץ מזיז את הבחירה; עם Shift, הוא מזיז פי עשרה.
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	עד כמה 'הדבקה' מזיזה את העותק ימינה ולמטה כאשר לא ניתן לו מיקום, כמו מתוך סקריפט; 'הדבקה' באפליקציה ממקמת אותו במרכז התצוגה.
 	How hold shortcuts work	כיצד פועלים קיצורי החזקה
@@ -5222,6 +5265,7 @@ liquify-kind	images	תמונות
 	Increase Arc Size	הגדלת גודל הקשת
 	Increase Font Size by Five Steps	הגדלת גודל גופן בחמישה צעדים
 @msg	index 0 of an Image Trace object is its source image; use index 1 or more	אינדקס 0 של אובייקט עקיבת תמונה הוא תמונת המקור שלו; יש להשתמש באינדקס 1 ומעלה
+	Index address	כתובת האינדקס
 @msg	index must be a number or first, previous, next or last	האינדקס חייב להיות מספר או first, previous, next או last
 @msg	index must be a number or first, previous, next or last, not `{other}`	האינדקס חייב להיות מספר או first, previous, next או last, לא `{other}`
 @msg	index must be a whole number	index חייב להיות מספר שלם
@@ -5282,15 +5326,22 @@ swatch	Indigo	אינדיגו
 	Inspect Object	בדיקת אובייקט
 	Inspect Plug-in	בדיקת תוסף
 	Install	התקנה
+	Install for All Apps	התקנה לכל היישומים
+	Install for Craft Apps Only	התקנה ליישומי Craft בלבד
 	Install Language Pack	התקנת חבילת שפה
 	Install Plug-in	התקנת תוסף
 	Install Plug-in…	התקנת תוסף…
+	Install {family}	התקנת {family}
+	Install {style}	התקנת {style}
 	Install “{name}” in place of the plug-in with the same ID?	להתקין את “{name}” במקום התוסף בעל אותו מזהה?
 	Install “{name}”, which asks for a heavy budget?	להתקין את “{name}”, המבקש תקציב חישוב כבד?
 	Install “{name}”, which asks for these permissions?	להתקין את “{name}”, המבקש הרשאות אלה?
 	Installed	מותקן
+	Installed from {source}	הותקנה מ-{source}
+	Installed on this system	מותקן במערכת זו
 @msg	Installed plug-in {_1}	הותקן תוסף {_1}
 	Installed plug-in {}	הותקן תוסף {}
+	Installing	מתקין
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	התקנה מנתיב אינה זמינה בדפדפן; יש להעביר את המודול בתור `dataBase64`
 	Installing… {percent}%	מתקין… {percent}%
 @msg	instances must be 1..1000	instances חייב להיות 1..1000
@@ -5499,10 +5550,12 @@ digits	Kannada	קנאדה
 	Keep Ends of Selected Segments	שמירת הקצוות של המקטעים הנבחרים
 	Keep existing fields, but append those the template has	שמירה על שדות קיימים, עם הוספת השדות שבתבנית בסוף
 	Keep existing fields, but replace those the template has	שמירה על שדות קיימים, עם החלפת השדות שבתבנית
+	Keep fonts in Craft apps only	שמירת גופנים ביישומי Craft בלבד
 	Keep Formatting	שמירה על עיצוב
 	Keep Formatting keeps the styles of text copied from VectorCraft type when it is pasted into type; Keep Plain Text gives it the style where it lands.	'שמירת עיצוב' שומר על סגנונות טקסט שהועתק מאובייקט טקסט של VectorCraft בהדבקה לתוך טקסט; 'שמירת טקסט רגיל' נותן לו את סגנון היעד.
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	שמירת גרפיקה, צבעים וסגנונות טקסט לשימוש בכל מסמך. הספריות נשמרות במחשב זה — ללא צורך בחשבון.
 	Keep Handles	שמירת ידיות
+	Keep in Craft apps only	שמירה ביישומי Craft בלבד
 	Keep Original	שמירה על המקור
 	Keep Originals	שמירה מקורות
 	Keep Plain Text	שמירה על טקסט רגיל
@@ -5517,6 +5570,7 @@ digits	Kannada	קנאדה
 	Keep:	שמירה:
 @msg	keepColors: none of the colors the trace found matches {c}, so nothing of it is traced.	keepColors: אף אחד מהצבעים שנמצאו בעקיבה אינו תואם ל-{c}, ולכן דבר ממנו לא נעקב.
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	שומר על המסמך ניתן לעריכה: VectorCraft פותחת מחדש את ה-PDF ללא אובדן מידע. מיועד לקבצים שייערכו שוב.
+	Kept in Craft apps only	נשמרת ביישומי Craft בלבד
 	Kerning (0 = Auto)	צימוד אותיות (0 = אוטומטי)
 @msg	kerning must be a number, "auto", or "optical"	kerning חייב להיות מספר, "auto", או "optical"
 	Key	מפתח
@@ -5568,6 +5622,7 @@ digits	Kannada	קנאדה
 	Language packs aren't available: there is no font store folder for this user.	חבילות שפה אינן זמינות: אין תיקיית מאגר גופנים עבור משתמש זה.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.	עדיין לא ניתן להתקין חבילות שפה בדפדפן: כאן נבדק איות לאנגלית בלבד.
 	Language:	שפה:
+	Languages · {n}	שפות · {n}
 	Lantern String	שרשרת פנסים
 	Large Gaps	מרווחים גדולים
 	Large gives each filter or command plug-in run at least 250 million instructions, with the same time limit; Normal keeps the plug-in's own budget. Live effects, exporters and importers keep theirs.	'גדול' מקצה לכל הרצת תוסף סינון או פקודה לפחות 250 מיליון הוראות באותה מגבלת זמן; 'רגיל' שומר על התקציב של התוסף עצמו. אפקטים חיים, מייצאים ומייבאים שומרים על התקציב שלהם.
@@ -5664,6 +5719,7 @@ digits	Kannada	קנאדה
 @msg	library panel `{given}` isn't open	חלונית הספרייה `{given}` אינה פתוחה
 	Library Panel Options	אפשרויות חלונית ספרייה
 	Library:	ספרייה:
+	License	רישיון
 	Lichen	חזזית
 	Lifted Card	כרטיס מורם
 	Ligatures	ליגטורות
@@ -5831,9 +5887,11 @@ variable-kind	Linked File	קובץ מקושר
 	Loaded Stroke	משיחה עשירה
 	Loaded Texture	מרקם טעון
 	Loading color profiles requires a desktop file picker.	טעינת פרופילי צבע דורשת בורר קבצים של שולחן העבודה.
+	Loading fonts…	טוען גופנים…
 @msg	loading profiles from disk isn't available in the browser	טעינת פרופילים מהדיסק אינה זמינה בדפדפן
 	Loading scripts…	טעינת סקריפטים…
 @msg	Loading VectorCraft…	טעינת VectorCraft…
+	Loading…	טוען…
 	Loads native code	טוען קוד מכונה מקורי
 	Load…	טעינה…
 	Local Libraries	ספריות מקומיות
@@ -5856,6 +5914,7 @@ variable-kind	Linked File	קובץ מקושר
 	Long Lines	קווים ארוכים
 	Long Strokes	משיכות ארוכות
 	Longest:	הארוך ביותר:
+	Looking for installed fonts…	מחפש גופנים מותקנים…
 	Lossless	ללא אובדן
 	Lossless (lossy WebP isn't available yet)	ללא איבוד איכות (WebP עם איבוד איכות אינו זמין עדיין)
 	Lossy	עם איבוד איכות
@@ -5885,6 +5944,7 @@ swatch	Magenta	מג׳נטה
 	Make a theme on Create and save it.	יש ליצור ערכת נושא בלשונית 'יצירה' ולשמור אותה.
 	Make all bleed settings the same	השוואת כל הגדרות גלישת הדפוס
 	Make and Expand	יצירה והרחבה
+	Make available to all apps	הפיכה לזמינה לכל היישומים
 	Make Blend	יצירת מיזוג
 	Make Clipping Mask	יצירת מסכת חיתוך
 	Make Compound Path	יצירת נתיב מורכב
@@ -6217,6 +6277,7 @@ liquify-kind	meshes	רשתות
 	Monochromatic	חד-גוני
 	Monochrome images	תמונות חד-גוניות
 	Monochrome Stack	ערימה מונוכרומית
+	Monospace	ברוחב אחיד
 	Monospaced	רוחב אחיד
 	Moon	ירח
 	Moonstone Shift	גוני אבן ירח
@@ -6575,6 +6636,7 @@ liquify-kind	meshes	רשתות
 	No fonts are available.	אין גופנים זמינים.
 @msg	No fonts are missing	אין גופנים חסרים
 @msg	No fonts are missing in this document	אין גופנים חסרים במסמך זה
+	No fonts match	לא נמצאו גופנים מתאימים
 @msg	no fonts to look for: they are all available	אין גופנים לחיפוש: כולם זמינים
 @msg	no format takes it (see document.formats)	אף תבנית אינה מקבלת אותו (ראו document.formats)
 @msg	no format to export to	אין תבנית לייצוא אליה
@@ -6604,6 +6666,7 @@ liquify-kind	meshes	רשתות
 	No images	אין תמונות
 @msg	no images in the folder	אין תמונות בתיקייה
 	No images match.	אין תמונות תואמות.
+	No installed fonts match	לא נמצאו גופנים מותקנים מתאימים
 @msg	no instructions	אין הוראות
 @msg	no interaction in progress	אין פעולת אינטראקציה בתהליך
 	No issues found.	לא נמצאו בעיות.
@@ -6756,6 +6819,7 @@ liquify-kind	meshes	רשתות
 @msg	no startup preset called {name}	אין הגדרת פתיחה קבועה מראש בשם {name}
 @msg	no stop {i} (the gradient has {n})	אין תחנת צבע {i} (למעבר הצבע יש {n})
 @msg	no style `{name}`	אין סגנון `{name}`
+	No styles	אין סגנונות
 @msg	no such action	אין פעולה כזו
 @msg	no such action set	אין ערכת פעולות כזו
 @msg	no such action step	אין צעד פעולה כזה
@@ -6940,6 +7004,9 @@ liquify-kind	meshes	רשתות
 @msg	not an image VectorCraft reads (see document.formats)	אינה תמונה ש-VectorCraft קוראת (ראו document.formats)
 @msg	not area type (text in a frame) outside perspective	אינו טקסט באזור (טקסט במסגרת) מחוץ לפרספקטיבה
 	Not checked	לא נבדק
+	Not copied to your system's fonts folder: {file} already has the font name {name}	לא הועתק לתיקיית הגופנים של המערכת: שם הגופן {name} כבר נמצא בקובץ {file}
+	Not copied to your system's fonts folder: {file} is in the way	לא הועתק לתיקיית הגופנים של המערכת: כבר קיים שם קובץ בשם {file}
+	Not curated	לא נבדק על ידי Craft
 @msg	not editing an opacity mask	אין עריכה של מסכת אטימות
 	Not followed: outside the script's folder	לא נעקב: מחוץ לתיקיית הסקריפט
 	Not found	לא נמצא
@@ -6949,6 +7016,7 @@ liquify-kind	meshes	רשתות
 @msg	not in pattern editing mode	לא במצב עריכת דוגמת מילוי
 @msg	not JSON: {e}	אינו JSON: {e}
 	not known yet	טרם ידוע
+	Not Now	לא עכשיו
 	Not read	לא נקרא
 	Not read: a limit was reached	לא נקרא: הושגה מגבלה
 @msg	not the SVG options	אלה אינן אפשרויות SVG
@@ -6961,6 +7029,7 @@ liquify-kind	meshes	רשתות
 	Notes	הערות
 @msg	nothing encoded	דבר לא קודד
 @msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for	דבר בערכת הנתונים {name} לא הוחל: אף אובייקט אינו קשור למשתנה שיש לה ערך עבורו
+	Nothing is installed until you allow downloads.	שום דבר לא מותקן עד לאישור ההורדות.
 	Nothing is selected.	לא נבחר דבר.
 	Nothing is selected. Select the art to export, then open this tab again.	דבר אינו נבחר. יש לבחור את הגרפיקה לייצוא, ולאחר מכן לפתוח כרטיסייה זו שוב.
 	Nothing matches the Show filter.	דבר אינו תואם למסנן התצוגה.
@@ -6996,6 +7065,7 @@ liquify-kind	meshes	רשתות
 @msg	Nothing was traced: Ignore Color leaves out every area of the colors keepColors lists.	דבר לא נעקב: 'התעלם מצבע' משמיט כל אזור בצבעים המופיעים ב-keepColors.
 @msg	Nothing was traced: none of the colors the trace found matches keepColors ({_1}).	דבר לא נעקב: אף אחד מהצבעים שמצאה העקיבה אינו תואם ל-keepColors ({_1}).
 @msg	Nothing was traced: the colors that match keepColors produce no paths.	דבר לא נעקב: הצבעים התואמים ל-keepColors אינם מפיקים נתיבים.
+	Notice	הודעה משפטית
 	NTSC Colors	צבעי NTSC
 	Nudge	הזזה קלה
 	Nudge in Perspective	הזזה קלה בפרספקטיבה
@@ -7117,6 +7187,7 @@ digits	Odia	אודיה
 	Off-Axis Right	מחוץ לציר ימני
 	Off-Axis Top	מחוץ לציר עליון
 	Off: an editable copy of its art, embedded in this document.	כבוי: עותק ניתן לעריכה של הגרפיקה שלו, מוטבע במסמך זה.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	כשהאפשרות כבויה: 'התקנה' מעתיקה את הגופנים גם לתיקיית הגופנים של המערכת, לשימוש בכל היישומים. גופנים שכבר מותקנים שומרים על ההגדרה שלהם.
 	Offline Image Trace styles, made on this computer	סגנונות עקיבת תמונה לא מקוונים, שנוצרו במחשב זה
 	Offline styles do not use prompts	סגנונות לא מקוונים אינם משתמשים בהנחיות
 	Offset Keyline	קו מתאר בהיסט
@@ -7184,6 +7255,7 @@ digits	Odia	אודיה
 @msg	only groups, layers, type and images have a Contents (Characters) row	רק לקבוצות, שכבות, טקסט ותמונות יש שורת 'תוכן (תווים)'
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	רק כתובות http, https ו-mailto נפתחות בדפדפן, לא “{url}”
 @msg	Only Image Trace can make a tracing	רק הפקודה 'עקיבת תמונה' יכולה ליצור אובייקט עקיבת תמונה
+	Only in Craft apps: {reason}	ביישומי Craft בלבד: {reason}
 @msg	only interior mesh lines can be deleted	ניתן למחוק רק קווי רשת פנימיים
 @msg	Only linear dimensions are horizontal or vertical	רק מידות ליניאריות הן אופקיות או אנכיות
 @msg	only paths and compound paths can be aligned to the pixel grid	ניתן ליישר לרשת הפיקסלים רק נתיבים ונתיבים מורכבים
@@ -7896,6 +7968,7 @@ file-filter	Preferences	העדפות
 	Pressure Sensitive	רגיש ללחץ
 	Preview (1 inch on the page)	תצוגה מקדימה (1 אינץ' בעמוד)
 	Preview All Layers	תצוגה מקדימה של כל השכבות
+	Preview downloads this font ({size}) for this session without installing it.	התצוגה המקדימה מורידה את הגופן ({size}) להפעלה הנוכחית בלי להתקין אותו.
 	Preview in Browser	תצוגה מקדימה בדפדפן
 	Preview in Browser needs the desktop app (the web downloads files instead)	תצוגה מקדימה בדפדפן דורשת את יישום שולחן העבודה (גרסת האינטרנט מורידה קבצים במקום זאת)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	תצוגה מקדימה בדפדפן דורשת את יישום שולחן העבודה (גרסת האינטרנט מורידה קבצים במקום זאת)
@@ -8275,6 +8348,7 @@ effect	Regular	רגיל
 @msg	Reload the page to go on (changes not saved yet may be lost).	יש לטעון מחדש את העמוד כדי להמשיך (שינויים שטרם נשמרו עלולים לאבוד).
 	Remember Import Matches	שמירת התאמות ייבוא
 	Remember My Choices	שמירת הבחירות שלי
+	Remove All	הסרת הכול
 	Remove Anchor Points	הסרת נקודות עוגן
 	Remove Asset	הסרת נכס
 	Remove Background…	הסרת רקע…
@@ -8295,6 +8369,7 @@ effect	Regular	רגיל
 	Remove Gaps	הסרת מרווחים
 	Remove Graphic	הסרת גרפיקה
 	Remove Guide	הסרת קו עזר
+	Remove it with your system's font tools	יש להסיר אותו באמצעות כלי הגופנים של המערכת
 	Remove Item	הסרת פריט
 	Remove JavaScript File	הסרת קובץ JavaScript
 	Remove Language Pack	הסרת חבילת שפה
@@ -8312,10 +8387,14 @@ effect	Regular	רגיל
 	Remove Unused Texts	הסרת טקסטים שאינם בשימוש
 	Remove White Overprint	הסרת הדפסת-על של לבן
 	Remove {count} Assets	הסרת {count} נכסים
+	Remove {source}	הסרת {source}
+	Remove {style}	הסרת {style}
 	Remove “{keyword}”	הסרת “{keyword}”
 @msg	remove: this is not a ScriptUI window or control	remove: זה אינו חלון או פקד של ScriptUI
 @msg	removeAll deletes at most {_1} layers at once	removeAll מוחק לכל היותר {_1} שכבות בבת אחת
 	Removed SVG event {event}	אירוע SVG {event} הוסר
+	Remove…	הסרה…
+	Removing	מסיר
 	Rename Action	שינוי שם פעולה
 	Rename Artboards	שינוי שם משטחי יצירה
 	Rename Asset	שינוי שם נכס
@@ -8490,6 +8569,7 @@ liquify-kind	repeats	חזרות
 	Reticulation…	רשתית…
 	Retract Handles	כנס ידיות
 	Retract Handles…	כנס ידיות…
+	Retry	ניסיון חוזר
 	Retry All	ניסיון חוזר לכול
 	Retry Plug-in	ניסיון חוזר של התוסף
 	Return to the document where this dialog opened.	יש לחזור למסמך שבו נפתחה תיבת דו-שיח זו.
@@ -8682,11 +8762,13 @@ swatch	Rust	חלודה
 	Sample	דגימה
 	Sample Color	דגימת צבע
 	Sample Color from Screen	דגימת צבע מהמסך
+	Sample Text	טקסט לדוגמה
 	Sample Text:	טקסט לדוגמה:
 @msg	sampled text would exceed the canvas (coordinates out of range)	הטקסט שנדגם יחרוג ממשטח העבודה (קואורדינטות מחוץ לטווח)
 	Sand	חול
 swatch	Sand	חול
 	Sandstone	אבן חול
+	Sans serif	סנס-סריף
 	Sans Serif / Gothic	ללא סריף / גותי
 	Sanskrit	סנסקריט
 	Saturate	הרוויה
@@ -8918,6 +9000,7 @@ liquify-tool	Scallop	סלסול
 	Scribble Fill	מילוי שרבוט
 @msg	scribble is too long	השרבוט ארוך מדי
 	Scribble…	שרבוט…
+	Script	כתב
 	Script / Brush	כתב יד / מברשת
 	Script Alert	התראת סקריפט
 	Script Console	מסוף סקריפטים
@@ -8979,8 +9062,10 @@ liquify-tool	Scallop	סלסול
 	Search commands, tools, panels and effects	חיפוש פקודות, כלים, חלוניות ואפקטים
 	Search commands, tools, panels and effects…	חיפוש פקודות, כלים, חלוניות ואפקטים…
 	Search Commands…	חיפוש פקודות…
+	Search fonts	חיפוש גופנים
 	Search Fonts Folder	חיפוש בתיקיית גופנים
 	Search images	חיפוש תמונות
+	Search installed fonts	חיפוש בגופנים מותקנים
 	Search Preferences	חיפוש בהעדפות
 @msg	searching a folder isn't available on the web	חיפוש בתיקייה אינו זמין בגרסת האינטרנט
 	Searching…	חיפוש…
@@ -9201,6 +9286,7 @@ liquify-tool	Scallop	סלסול
 	Selected Swatches Only	דוגמיות צבע נבחרות בלבד
 	Selected Swatches Only (0)	דוגמיות צבע נבחרות בלבד (0)
 	Selected Symbols Only	סמלים נבחרים בלבד
+	Selected text	הטקסט שנבחר
 	Selected Text Only	טקסט נבחר בלבד
 	Selection & Anchor Display	תצוגת בחירה ועוגנים
 @msg	selection `{m}`: one or each	selection `{m}`: one או each
@@ -9221,6 +9307,7 @@ liquify-tool	Scallop	סלסול
 @msg	Sent to {_1}	נשלח אל {_1}
 @msg	Sent “{title}” to {to}	“{title}” נשלח אל {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	“{title}” נשלח אל {to}. תור ההדפסה השיב: {note}
+	Sentence	משפט
 	Sentence case	אותיות רישיות בתחילת משפט
 	Separate colors into rows	הפרדת צבעים לשורות
 	Separate Scales	קני מידה נפרדים
@@ -9231,6 +9318,7 @@ liquify-tool	Scallop	סלסול
 	Serbian: Cyrillic	סרבית: קירילית
 	Serbian: Latin	סרבית: לטינית
 	Serialize Document	סריאליזציה למסמך
+	Serif	סריף
 	Serif / Mincho	סריף / מינצ'ו (Mincho)
 	Server-side (.map)	צד שרת (.map)
 	Services	שירותים
@@ -9370,6 +9458,7 @@ antiAlias	Sharp	חד
 	Show Corner Widget	הצגת ווידג'ט פינה
 	Show Curvature Comb	הצגת מסרק עקמומיות
 	Show DCS Transparency Interactions	הצגת יחסי גומלין של שקיפות DCS
+	Show Details	הצגת פרטים
 	Show Diameter	הצגת קוטר
 	Show Document Colors	הצגת צבעי המסמך
 	Show East Asian Options	הצגת אפשרויות מזרח אסיה
@@ -9689,6 +9778,7 @@ effect	Soft	רך
 	Sort Objects…	מיון אובייקטים…
 	Sort Swatches	מיון דוגמיות צבע
 	Sort Variables	מיון משתנים
+	Source	מקור
 	Source code on GitHub	קוד מקור ב-GitHub
 	Source Folder:	תיקיית מקור:
 	Source Image	תמונת מקור
@@ -10032,6 +10122,7 @@ liquify-kind	symbols	סמלים
 @msg	symbols.add needs the source art	symbols.add דורש את גרפיקת המקור
 	Syntax newer than ES3	תחביר חדש יותר מ-ES3
 @msg	SyntaxError: {e}	SyntaxError: {e}
+	System fonts are removed with your system's own font tools.	גופני מערכת מוסרים באמצעות כלי הגופנים של המערכת עצמה.
 	System Layout	פריסת מערכת
 	System Title Bar	שורת כותרת של המערכת
 	System Title Bar takes precedence over this option while it is on.	לשורת הכותרת של המערכת יש קדימות על אפשרות זו כל עוד היא מופעלת.
@@ -10286,6 +10377,7 @@ file-filter	Templates	תבניות
 @msg	the copy was not made	העותק לא נוצר
 @msg	the copy would leave the canvas	העותק יחרוג ממשטח העבודה
 	The corner radius the Rounded Rectangle tool draws with; changing the radius while drawing changes this value too.	רדיוס הפינה שאיתו מצייר כלי המלבן המעוגל; שינוי הרדיוס בזמן הציור משנה גם ערך זה.
+	The Craft apps only setting couldn't be applied: {error}	לא ניתן להחיל את ההגדרה 'יישומי Craft בלבד': {error}
 @msg	the current fill is None: pick a fill or give `color`	המילוי הנוכחי הוא 'ללא': יש לבחור מילוי או לציין `color`
 	The Curvature tool previews the curve to the pointer before you place the next point.	כלי העקמומיות מציג תצוגה מקדימה של העקומה עד לסמן לפני הצבת הנקודה הבאה.
 @msg	the curve tolerance must be from 0.01 to 10 points	סבולת העקומה חייבת להיות בין 0.01 ל-10 נקודות
@@ -10366,6 +10458,7 @@ file-filter	Templates	תבניות
 @msg	the document's color mode is {_1}, not RGB	מצב הצבע של המסמך הוא {_1}, לא RGB
 @msg	the document's swatches hold {_1} colors; the document reduction takes at most 255	דוגמיות הצבע של המסמך מכילות {_1} צבעים; הפחתת צבעי המסמך מקבלת לכל היותר 255
 @msg	the DocumentPreset settings would hold more than {_1} bytes	הגדרות DocumentPreset יכילו יותר מ-{_1} בתים
+	The download setting couldn't be saved: {error}	לא ניתן לשמור את הגדרת ההורדה: {error}
 	The drawing dragged from was reverted.	הציור שממנו בוצעה הגרירה הוחזר למצב השמור.
 @msg	the drawing has no layout `{_1}` (it has {_2})	לשרטוט אין פריסה `{_1}` (יש לו {_2})
 @msg	the drawing is no longer loaded	השרטוט אינו טעון עוד
@@ -10439,6 +10532,7 @@ file-filter	Templates	תבניות
 @msg	the Flare Tool Options dialog is gone	תיבת הדו-שיח 'אפשרויות כלי הבהק' כבר אינה קיימת
 @msg	the Flatten Transparency dialog is closed	תיבת הדו-שיח 'שיטוח שקיפות' סגורה
 @msg	The fold lines are too complex to check.	קווי הקיפול מורכבים מדי לבדיקה.
+	The font indexes can't be read: {error}	לא ניתן לקרוא את אינדקסי הגופנים: {error}
 @msg	the font {_1} is not available	הגופן {_1} אינו זמין
 @msg	the format has no file extension	לתבנית אין סיומת קובץ
 @msg	the function's prototype is not an object	אב-הטיפוס (prototype) של הפונקציה אינו אובייקט
@@ -10514,6 +10608,7 @@ file-filter	Templates	תבניות
 @msg	the import did not answer	הייבוא לא הגיב
 @msg	the import walked more layer lists than the test allows	הייבוא עבר על יותר רשימות שכבות ממה שהבדיקה מתירה
 @msg	the importer returned no objects	המייבא לא החזיר אובייקטים
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	האינדקס בכתובת זו אינו זה שהורד ממנה לראשונה. יש לבדוק את המקור לפני התקנה ממנו.
 @msg	the Indexed Color dialog is gone	תיבת הדו-שיח של צבעי אינדקס כבר אינה פתוחה
 @msg	the inset leaves artboard {i} ({_1}) no width or height	השוליים הפנימיים לא משאירים למשטח היצירה {i} ({_1}) רוחב או גובה
 @msg	the instance was not made	המופע לא נוצר
@@ -10904,6 +10999,8 @@ file-filter	Templates	תבניות
 @msg	the slices' descriptor nests too deep	מתאר הפרוסות מקונן עמוק מדי
 @msg	the Smooth slider is not open	מחוון ההחלקה אינו פתוח
 @msg	The source art must be in this document	גרפיקת המקור חייבת להיות במסמך זה
+	The source couldn't be added: {error}	לא ניתן להוסיף את המקור: {error}
+	The source couldn't be removed: {error}	לא ניתן להסיר את המקור: {error}
 @msg	the source does not fit in the typed array at that offset	המקור אינו נכנס ב-typed array בהיסט זה
 @msg	the source image has no single resolution	לתמונת המקור אין רזולוציה אחידה
 @msg	the source object has no height	לאובייקט המקור אין גובה
@@ -11125,6 +11222,7 @@ file-filter	Templates	תבניות
 	This document uses no available fonts	מסמך זה אינו משתמש בגופנים זמינים
 @msg	This effect	אפקט זה
 @msg	this export dialog is no longer open	תיבת דו-שיח זו של הייצוא כבר אינה פתוחה
+	This family comes from a source you added. Craft doesn't review it.	משפחת גופנים זו מגיעה ממקור שהוספת. Craft אינה בודקת אותה.
 	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.	קובץ זה אינו התוסף שהותקן קודם לכן עם מזהה זה. הוא מקבל את ההגדרות ואת המטמון שנשמרו עבור מזהה זה.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	קובץ זה נשמר ללא תאימות PDF, ולא ניתן לקרוא את נתוני העריכה שלו ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	לא ניתן היה לקרוא את ה-PostScript של קובץ זה ({why}): {what}
@@ -11455,6 +11553,8 @@ file-filter	Tracing presets	הגדרות קבועות מראש לעקיבה
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	צבע אמיתי דורש גרסה 2004 או חדשה יותר: נכתב הצבע הקרוב ביותר מתוך 256 צבעים.
 @msg	true or false	true או false
 @msg	truncated	קטוע
+	Try Again	ניסיון חוזר
+	Try another name.	אפשר לנסות שם אחר.
 	Tsume	צומה (Tsume)
 	Turkish	טורקית
 	Turn Off	כיבוי
@@ -11546,6 +11646,7 @@ diagnostics	ui	ממשק משתמש
 @msg	ui.glyphs.show needs a category	ui.glyphs.show דורש קטגוריה
 	Ult	אולט (Ult)
 	Umber	אומברה (Umber)
+	Unavailable	לא זמינה
 	Unbind Variable	ביטול קישור משתנה
 	Underpainting	ציור תחתון
 	Underpainting…	ציור תחתון…
@@ -11774,11 +11875,14 @@ variable-kind	Unknown	לא ידוע
 	Update Links	עדכון קישורים
 	Update Modified Links	עדכון קישורים ששונו
 	Update Selection	עדכון בחירה
+	Update sources	עדכון המקורות
 	Update While Dragging	עדכון בזמן גרירה
 @msg	update: this is not a ScriptUI window or container	update: זה אינו חלון או מכל של ScriptUI
 @msg	Updated {_1} image(s)	עודכנו {_1} תמונות
 @msg	Updated {_1} linked file(s) changed on disk	עודכנו {_1} קבצים מקושרים שהשתנו בכונן
 	Updated {} image(s)	עודכנו {} תמונות
+	Updating system fonts	מעדכן גופני מערכת
+	Upstream: {url}	פרויקט המקור: {url}
 	Urdu	אורדו
 @msg	URIError: {e}	URIError: {e}
 	URL:	כתובת URL:
@@ -12174,6 +12278,8 @@ swatch	Yellow Green	צהוב-ירוק
 	You finished the last tutorial in this skill.	סיימת את המדריך האחרון במיומנות זו.
 @msg	You must choose a side pattern.	עליך לבחור תבנית צד.
 	Your browser downloads the files (several as one .zip).	הדפדפן מוריד את הקבצים (מספר קבצים כקובץ .zip אחד).
+	Your system's fonts folder couldn't be updated: {error}	לא ניתן לעדכן את תיקיית הגופנים של המערכת: {error}
+	Your text	הטקסט שלך
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	השינויים שלא נשמרו נשמרים בדפדפן זה: יש לטעון מחדש את העמוד כדי לשחזר אותם.
 	Zero-Opacity Objects	אובייקטים באטימות 0
 	Zeros	אפסים
@@ -12466,6 +12572,7 @@ variable-list-two	{0}, {1}	{0} ו{1}
 @msg	{label}…	{label}…
 	{language} spelling and hyphenation need a Language pack.	איות ומיקוף עבור {language} דורשים חבילת שפה.
 @msg	{len} bytes is over the {MAX_CATALOG_BYTES}-byte limit	{len} בתים חורג ממגבלת {MAX_CATALOG_BYTES} הבתים
+	{list} and {n} more	{list} ועוד {n}
 @msg	{MAX_WAITING} script palette events already wait; this one was not kept	כבר ממתינים {MAX_WAITING} אירועים של לוח סקריפט; אירוע זה לא נשמר
 @msg	{message} (no window to ask in)	{message} (אין חלון שבו לשאול)
 @msg	{message}: {path}	{message}: {path}
@@ -12546,6 +12653,7 @@ variable-list-two	{0}, {1}	{0} ו{1}
 @plural	{n} color|{n} colors	{n} צבע|שני צבעים ({n})|{n} צבעים
 @plural	{n} column|{n} columns	{n} עמודה|{n} עמודות|{n} עמודות
 @plural	{n} earlier line dropped|{n} earlier lines dropped	הושמטה {n} שורה קודמת|הושמטו {n} שורות קודמות|הושמטו {n} שורות קודמות
+@plural	{n} family|{n} families	{n} משפחה|{n} משפחות|{n} משפחות
 @plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?	{n} קובץ ב-{folder} {note}. להציג את תיקיית החבילה?|{n} קבצים ב-{folder} {note}. להציג את תיקיית החבילה?|{n} קבצים ב-{folder} {note}. להציג את תיקיית החבילה?
 @plural	{n} file in {folder}. Show the package folder?|{n} files in {folder}. Show the package folder?	{n} קובץ ב-{folder}. להציג את תיקיית החבילה?|{n} קבצים ב-{folder}. להציג את תיקיית החבילה?|{n} קבצים ב-{folder}. להציג את תיקיית החבילה?
 @msg	{n} fill layers were not drawn (a gradient or pattern fill, a color that can't be read, or a shape that stores no pixels)	{n} שכבות מילוי לא צוירו (מילוי מעבר או דוגמה, צבע שלא ניתן לקרוא, או צורה שאינה מכילה פיקסלים)
@@ -12555,6 +12663,7 @@ variable-list-two	{0}, {1}	{0} ו{1}
 @plural	{n} folder|{n} folders	{n} תיקייה|{n} תיקיות|{n} תיקיות
 @msg	{n} font file(s) are now in {folder}	{n} קובצי גופנים נמצאים כעת ב-{folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} קובצי גופנים נמצאים כעת ב-{folder}; לא ניתן היה להוסיף {failed}: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	לא ניתן היה לטעון {n} מקור גופנים|לא ניתן היה לטעון {n} מקורות גופנים|לא ניתן היה לטעון {n} מקורות גופנים
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} גופנים אינם זמינים כאן: הטקסט שלהם מוצג בגופן אחר
 @plural	{n} glyph|{n} glyphs	{n} גליף|שני גליפים ({n})|{n} גליפים
 @msg	{n} hidden objects	{n} אובייקטים מוסתרים
@@ -12585,6 +12694,8 @@ variable-list-two	{0}, {1}	{0} ו{1}
 @msg	{n} slices would lie outside the canvas and were left out	{n} פרוסות היו חורגות מבד הציור והושמטו
 @plural	{n} star|{n} stars	{n} כוכב|שני כוכבים ({n})|{n} כוכבים
 @plural	{n} stroke|{n} strokes	{n} קו מתאר|שני קווי מתאר ({n})|{n} קווי מתאר
+@plural	{n} style installed|{n} styles installed	{n} סגנון מותקן|{n} סגנונות מותקנים|{n} סגנונות מותקנים
+@plural	{n} style|{n} styles	{n} סגנון|{n} סגנונות|{n} סגנונות
 @msg	{n} type layers came in as pixels: the text isn't editable	{n} שכבות טקסט נטענו כפיקסלים: הטקסט אינו ניתן לעריכה
 @plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	{n} אובייקט ללא שם הושמט: יש לתת לו שם, או להפעיל את 'אובייקטים ללא שם' בתפריט החלונית.|{n} אובייקטים ללא שם הושמטו: יש לתת להם שם, או להפעיל את 'אובייקטים ללא שם' בתפריט החלונית.|{n} אובייקטים ללא שם הושמטו: יש לתת להם שם, או להפעיל את 'אובייקטים ללא שם' בתפריט החלונית.
 @plural	{n} use|{n} uses	{n} שימוש|{n} שימושים|{n} שימושים
@@ -12620,6 +12731,7 @@ variable-list-two	{0}, {1}	{0} ו{1}
 	{size} — {file}	{size} — {file}
 	{size}, within {target}	{size}, בטווח {target}
 @msg	{source} is not a gradient	{source} אינו מעבר צבע
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 @msg	{std} files are CMYK, and the file would have colours in {_1}	קובצי {std} הם CMYK, והקובץ היה מכיל צבעים ב-{_1}
 @msg	{std} files embed their fonts, and the file would have one that isn't	קובצי {std} מטמיעים את הגופנים שלהם, ובקובץ היה גופן שאינו מוטמע
@@ -13086,3 +13198,6 @@ variable-list-two	{0}, {1}	{0} ו{1}
 	Width and Height	רוחב וגובה
 	Zoom Tool	כלי שינוי תקריב
 @plural	{n} file|{n} files	{n} קובץ|{n} קבצים|{n} קבצים
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}%
+	{what}…	{what}…

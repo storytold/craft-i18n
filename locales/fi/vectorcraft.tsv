@@ -215,6 +215,7 @@
 @msg	a preset named `{_1}` exists	esiasetus nimeltä `{_1}` on olemassa
 	A saved copy of the selected preset	Tallennettu kopio valitusta esiasetuksesta
 @msg	a slice size must be a positive number of points	viipaleen koon on oltava positiivinen määrä pisteitä
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Lisäämiäsi lähteitä ei ole arvioitu: lisää vain indeksejä, joihin luotat. Jokainen fontti tarkistetaan silti indeksiään vasten ennen käyttöä.
 @msg	a spine keeps at least two points	selkärangassa on oltava vähintään kaksi pistettä
 @msg	a stream runs past the end	virta jatkuu loppumerkin yli
 @msg	a stream's length is wrong	virran pituus on väärä
@@ -236,6 +237,7 @@
 	Activate Document	Aktivoi asiakirja
 	Active Perspective Plane	Aktiivinen perspektiivitaso
 @msg	add a format to export	lisää vietävä muoto
+	Add a source	Lisää lähde
 	Add Anchor (Pen)	Lisää ankkuri (kynä)
 	Add Anchor Point	Lisää ankkuripiste
 	Add Anchor Point Tool	Lisää ankkuripiste -työkalu
@@ -268,6 +270,7 @@
 	Add to Selection	Lisää valintaan
 	Add to the Current Shortcuts	Lisää nykyisiin pikanäppäimiin
 	Add Used Colors	Lisää käytetyt värit
+	Added. It downloads once downloads are allowed.	Lisätty. Lähde ladataan, kun lataukset on sallittu.
 	Additional Fonts Folder	Lisäfonttien kansio
 	Additional Plug-ins Folder	Lisälaajennusten kansio
 	Adjust Adjoining Width Points	Säädä viereisiä leveyspisteitä
@@ -294,7 +297,8 @@
 	Alignment Guides	Tasausapuviivat
 	All Affected Objects	Kaikki muuttuvat objektit
 	All Artwork Above	Kaikki yllä oleva kuvitus
-	All colours are within the CMYK gamut	Kaikki värit ovat CMYK-väriavaruuden sisällä
+	All categories	Kaikki luokat
+@msg	All colors are within the CMYK gamut	Kaikki värit ovat CMYK-väriavaruuden sisällä
 	All in One Folder	Kaikki yhteen kansioon
 	All on Active Artboard	Kaikki aktiivisella piirtoalustalla
 	All on Same Layers	Kaikki samoilla tasoilla
@@ -304,9 +308,13 @@ file-filter	All placeable files	Kaikki sijoitettavat tiedostot
 file-filter	All readable files	Kaikki luettavat tiedostot
 	All Scripts	Kaikki kirjoitusjärjestelmät
 	All shortcuts reset to defaults.	Kaikki pikanäppäimet palautettiin oletuksiin.
+	All sources	Kaikki lähteet
 	All Text Objects	Kaikki tekstiobjektit
 	All the art	Koko kuvitus
 	All Tools	Kaikki työkalut
+	Allow downloads to update	Päivitä sallimalla lataukset
+	Allow font downloads	Salli fonttien lataaminen
+	Alphabet	Aakkoset
 @msg	already editing a pattern	kuviota muokataan jo
 	Alt+Click	Alt+napsauta
 	Alt+Drag	Alt+vedä
@@ -341,6 +349,8 @@ file-filter	All readable files	Kaikki luettavat tiedostot
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none, art tai type
 	Any except extracting pages	Kaikki paitsi sivujen poimiminen
 	Any Kind	Mikä tahansa laji
+	Any language	Mikä tahansa kieli
+	Any script	Mikä tahansa kirjoitusjärjestelmä
 	Appearance Attribute	Ulkoasun määrite
 	Appearance Item	Ulkoasukohde
 	Appearance of Black	Mustan ulkoasu
@@ -429,6 +439,7 @@ file-filter	All readable files	Kaikki luettavat tiedostot
 @msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	automaation polku hylättiin: ylätasolle siirtyminen olemattoman kansion alta: {path}
 @msg	automation path rejected: path is empty	automaation polku hylättiin: polku on tyhjä
 @msg	automation path rejected: reserved device names are not allowed: {path}	automaation polku hylättiin: varatut laitenimet eivät ole sallittuja: {path}
+	Available to all apps	Kaikkien sovellusten käytettävissä
 	Average…	Keskiarvota…
 	Axis	Akseli
 @msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{v}`	akselin on oltava "vertical", "horizontal" tai kulma asteina, ei `{v}`
@@ -519,6 +530,7 @@ axis	Both	Molemmat
 	Bristle Density:	Harjasten tiheys:
 	Bristle Length:	Harjasten pituus:
 	Bristle Thickness:	Harjasten paksuus:
+	Browse	Selaa
 	Browser	Selain
 	Brush Affects:	Sivellin vaikuttaa:
 	Brush Definition	Siveltimen määritys
@@ -550,6 +562,7 @@ axis	Both	Molemmat
 @msg	can't parse shortcut `{c}`	pikanäppäintä `{c}` ei voi jäsentää
 @msg	can't parse shortcut `{s}` for `{k}`	pikanäppäintä `{s}` kohteelle `{k}` ei voi jäsentää
 	Can't print these settings: see the Summary	Näillä asetuksilla ei voi tulostaa: katso Yhteenveto
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Esikatselupalvelimeen {server} ei saada yhteyttä: {error}. Tarkista osoite kohdasta Asetukset → Lisäasetukset.
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	versiota {0} ei voi tallentaa: VectorCraft kirjoittaa versioita {MIN_VERSION}–{VERSION}
 	Can't save “{name}”.	Kohdetta ”{name}” ei voi tallentaa.
 @msg	can't write .{ext} images	.{ext}-kuvia ei voi kirjoittaa
@@ -566,6 +579,7 @@ axis	Both	Molemmat
 	Cap Height	Versaalikorkeus
 	Cap:	Pää:
 	Capture Data Set	Tallenna tietojoukko
+	Category	Luokka
 	Center Artwork	Keskitä kuvitus
 	Center on Artboard	Keskitä piirtoalustalle
 	Center-Justified Tab	Keskitetty sarkain
@@ -574,6 +588,7 @@ axis	Both	Molemmat
 	Change to Global Rulers	Vaihda yleisiin viivaimiin
 	Change to Left-to-Right Layout	Vaihda vasemmalta oikealle -asetteluun
 	Change to Right-to-Left Layout	Vaihda oikealta vasemmalle -asetteluun
+	Changed since added	Muuttunut lisäämisen jälkeen
 	Changed since the last Refresh.	Muuttunut edellisen päivityksen jälkeen.
 	Changes allowed:	Sallitut muutokset:
 	Changes made since it was last saved will be lost.	Viimeisen tallennuksen jälkeen tehdyt muutokset menetetään.
@@ -621,7 +636,9 @@ axis	Both	Molemmat
 	Clear Amount	Kirkkaan alueen määrä
 	Clear Appearance	Tyhjennä ulkoasu
 	Clear Events	Tyhjennä tapahtumat
+	Clear Filters	Tyhjennä suodattimet
 	Clear Overrides	Tyhjennä ohitukset
+	Clear Search	Tyhjennä haku
 	Click	Napsauta
 	Click an anchor point	Napsauta ankkuripistettä
 	Click or drag	Napsauta tai vedä
@@ -662,7 +679,7 @@ axis	Both	Molemmat
 @msg	closing needs three anchors	sulkeminen vaatii kolme ankkuria
 	Clumped	Kasautunut
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-värit tulostetaan omilla arvoillaan; pois päältä ne kulkevat myös väriasetusten kautta.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-värit tulostetaan omilla arvoillaan; pois päältä ne kulkevat myös väriasetusten kautta.
 	CMYK Equivalents	CMYK-vastineet
 	CMYK profile in effect	Käytössä oleva CMYK-profiili
 	Collapse Panels to Icons	Pienennä paneelit kuvakkeiksi
@@ -730,7 +747,7 @@ axis	Both	Molemmat
 	Complementary 2	Vastaväri 2
 	Complete	Kokonainen
 	Complexity:	Monimutkaisuus:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Yhdistelmävärit muunnetaan siihen; erottelut tehdään sen mukaan, kun se on CMYK-profiili.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Yhdistelmävärit muunnetaan siihen; erottelut tehdään sen mukaan, kun se on CMYK-profiili.
 	Compound	Yhdistelmä
 	Compound 2	Yhdistelmä 2
 	Compound Path	Yhdistelmäpolku
@@ -817,15 +834,22 @@ axis	Both	Molemmat
 @msg	could not decode image: {0}	kuvaa ei voitu purkaa: {0}
 	Couldn't copy to the system clipboard: {e}	Järjestelmän leikepöydälle ei voitu kopioida: {e}
 @msg	Couldn't copy to the system clipboard: {e}	Järjestelmän leikepöydälle ei voitu kopioida: {e}
+	Couldn't copy to your system's fonts folder: {error}	Kopiointi järjestelmän fonttikansioon epäonnistui: {error}
+	Couldn't download	Lataus epäonnistui
+	Couldn't install	Asennus epäonnistui
 	Couldn't paste from the clipboard: {e}	Leikepöydältä ei voitu liittää: {e}
 @msg	Couldn't paste from the clipboard: {e}	Leikepöydältä ei voitu liittää: {e}
 @msg	Couldn't place {name}: the document it was dropped on was closed	Kohdetta {name} ei voitu sijoittaa: asiakirja, johon se pudotettiin, on suljettu
 @msg	Couldn't place {name}: {e}	Kohdetta {name} ei voitu sijoittaa: {e}
 @msg	Couldn't read {name}: {e}	Tiedostoa {name} ei voitu lukea: {e}
+	Couldn't remove	Poisto epäonnistui
 	Couldn't save recovery data: {e}	Palautustietoja ei voitu tallentaa: {e}
 @msg	Couldn't save recovery data: {e}	Palautustietoja ei voitu tallentaa: {e}
+	Couldn't update system fonts	Järjestelmän fonttien päivitys epäonnistui
 	Couldn't {} {name}: {e}	Toiminto {} epäonnistui ({name}): {e}
 	Cove	Kouru
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager lataa fontin {family} ({size}) palvelimelta {host}, joka kuuluu lisäämällesi lähteelle {source}, ja tarkistaa jokaisen tiedoston ennen käyttöä.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager lataa fontin {family} ({size}) lähteestä {source} ja tarkistaa jokaisen tiedoston ennen käyttöä.
 	Craquelure	Krakelyyri
 	Craquelure…	Krakelyyri…
 	Create Compound Path From Ellipses	Luo yhdistelmäpolku ellipseistä
@@ -973,6 +997,7 @@ axis	Both	Molemmat
 	Delete “{name}”?	Poistetaanko ”{name}”?
 	Depth:	Syvyys:
 	Descender	Alapidennys
+	Designed by {designer}	Suunnittelu: {designer}
 	Design…	Malli…
 	Desired	Haluttu
 	Destination Folder:	Kohdekansio:
@@ -1065,11 +1090,16 @@ axis	Both	Molemmat
 	Double-click to rename	Nimeä uudelleen kaksoisnapsauttamalla
 	Double-click to target the contents	Kohdista sisältöön kaksoisnapsauttamalla
 	Down (right reading)	Alas (oikein luettava)
+	Download from {source}?	Ladataanko lähteestä {source}?
 	Download:	Lataus:
 @msg	Downloaded {_1} file(s)	Ladattiin {_1} tiedosto(a)
 	Downloaded {what}	Ladattu {what}
 @msg	Downloaded {what}	Ladattiin {what}
 	Downloaded {} file(s)	Ladattu {} tiedosto(a)
+	Downloading	Ladataan
+	Downloading the sources…	Ladataan lähteitä…
+	Downloads are off	Lataukset ovat pois päältä
+	Downloads stay allowed until you turn them off.	Lataukset ovat sallittuja, kunnes poistat ne käytöstä.
 	Drag	Vedä
 	Drag a handle	Vedä kahvaa
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	Vedä kuvitus tähän tai valitse se ja napsauta +. Pidä Alt painettuna, kun haluat useista objekteista yhden resurssin.
@@ -1223,6 +1253,7 @@ axis	Both	Molemmat
 	Even	Tasainen
 	Event:	Tapahtuma:
 	Every (minutes)	Välein (minuuttia)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Kaikki Craft-sovellukset käyttävät fonttivaraston fontteja. Järjestelmän fontit lisätään ja poistetaan järjestelmän omilla fonttityökaluilla.
 @msg	every numbered name for it is taken in the Fonts folder	kaikki sen numeroidut nimet ovat jo käytössä Fonts-kansiossa
 @msg	every numbered name for {name} is taken in the document's folder	kaikki kohteen {name} numeroidut nimet ovat jo käytössä asiakirjan kansiossa
 	Every option is at its default.	Kaikki asetukset ovat oletusarvoissa.
@@ -1311,6 +1342,7 @@ axis	Both	Molemmat
 	Eyedropper Options	Pipetin asetukset
 	Eyedropper Picks Up:	Pipetti poimii:
 	Eyedropper: click the art to sample the stop's colour	Pipetti: ota väripisteen väri näytteeksi napsauttamalla kuvitusta
+	Families	Fonttiperheet
 	Farsi	Farsi
 	Feather…	Pehmennä reunat…
 	Feet	Jalat
@@ -1413,11 +1445,21 @@ file-filter	Flattener presets	Litistyksen esiasetukset
 	Font Family:	Fonttiperhe:
 	Font List	Fonttiluettelo
 	Font Preview Size	Fontin esikatselukoko
+	Font previews are unavailable	Fonttien esikatselut eivät ole saatavilla
+	Font sources	Fonttilähteet
+	Font store	Fonttivarasto
 	Font Style:	Fonttityyli:
+@id	fontPicker.classScript	Kaunokirjoitus
+@id	fontPicker.formatVariable	Muuttuva
 	Fonts in Document	Asiakirjan fontit
 	Fonts in Document: {count}	Asiakirjan fontit: {count}
 	fonts not copied: {fonts}	fontteja ei kopioitu: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Asentamattomista fonteista näytetään näyte, kun esikatselet niitä. Mitään ei ladata, ennen kuin sallit sen.
 	Fonts whose licence doesn't allow embedding are not copied.	Fontteja, joiden lisenssi ei salli upottamista, ei kopioida.
+	Fonts you install from Browse go here, for every Craft app.	Selaa-välilehdeltä asentamasi fontit tulevat tänne kaikkien Craft-sovellusten käyttöön.
+@id	fontsBrowse.tabInstalled	Asennetut
+@id	fontsBrowse.variable	Muuttuva
+@id	fontsPanel.display	Otsikkofontit
 	For Fractions:	Murto-osille:
 	Force	Pakota
 	Forced Line Break	Pakotettu rivinvaihto
@@ -1435,6 +1477,7 @@ file-filter	Flattener presets	Litistyksen esiasetukset
 @msg	freeform line {i} must be an array of point indices	vapaamuotoisen viivan {i} on oltava pisteindeksien taulukko
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	vapaamuotoinen piste {i} tarvitsee arvon `at` [x, y] ja kelvollisen arvon `color`
 	Frequencies and angles are the output device's to apply.	Tulostuslaite määrittää taajuudet ja kulmat.
+	From each font's source, only when you install or preview a font.	Kunkin fontin omasta lähteestä ja vain, kun asennat tai esikatselet fontin.
 	from the format's public description	muodon julkisesta kuvauksesta
 	from your earlier imports	aiemmista tuonneistasi
 	Front	Edestä
@@ -1543,6 +1586,7 @@ file-filter	Flattener presets	Litistyksen esiasetukset
 	Hand-Drawn	Käsin piirretyt
 @msg	handle must be in or out	handle-arvon on oltava in tai out
 	Handles	Kahvat
+	Handwriting	Käsinkirjoitettu
 	Harmony Rules	Harmoniasäännöt
 	Harmony Rules:	Harmoniasäännöt:
 	Harmony Sets	Harmoniajoukot
@@ -1611,7 +1655,7 @@ effect	Horizontal	Vaaka
 	Horizontal Plane	Vaakataso
 	Horizontal Scale %	Vaakaskaalaus %
 	Horizontal:	Vaaka:
-	How colours outside the press's gamut are separated.	Miten painokoneen väriavaruuden ulkopuoliset värit erotellaan.
+	How colors outside the press's gamut are separated.	Miten painokoneen väriavaruuden ulkopuoliset värit erotellaan.
 	HTML and Images	HTML ja kuvat
 	Hyphen Limit:	Tavuviivaraja:
 	Hyphenate	Tavuta
@@ -1681,6 +1725,7 @@ effect	Horizontal	Vaaka
 	Includes	Sisällytykset
 	Includes itself	Sisällyttää itsensä
 	Increase Font Size by Five Steps	Suurenna fonttikokoa viisi askelta
+	Index address	Indeksin osoite
 @msg	index must be a number or first, previous, next or last	indeksin on oltava luku tai first, previous, next tai last
 @msg	index must be a number or first, previous, next or last, not `{other}`	indeksin on oltava luku tai first, previous, next tai last, ei `{other}`
 @msg	index must be ≥ 0	indeksi ei voi olla negatiivinen
@@ -1698,8 +1743,17 @@ effect	Horizontal	Vaaka
 	Insert Whitespace Character	Lisää välilyöntimerkki
 	Inserting, deleting and rotating pages	Sivujen lisääminen, poistaminen ja kiertäminen
 	Inspect Object	Tarkastele objektia
+	Install	Asenna
+	Install for All Apps	Asenna kaikille sovelluksille
+	Install for Craft Apps Only	Asenna vain Craft-sovelluksille
+	Install {family}	Asenna {family}
+	Install {style}	Asenna tyyli {style}
+	Installed	Asennettu
+	Installed from {source}	Asennettu lähteestä {source}
+	Installed on this system	Asennettu tähän järjestelmään
 @msg	Installed plug-in {_1}	Asennettiin laajennus {_1}
 	Installed plug-in {}	Asennettu laajennus {}
+	Installing	Asennetaan
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	polusta asentaminen ei ole käytettävissä verkossa; välitä moduuli muodossa `dataBase64`
 	Intensity:	Voimakkuus:
 	Intent:	Tavoite:
@@ -1780,8 +1834,10 @@ mark-style	Japanese	Japanilainen
 	Justify with last line aligned right	Tasaa molemmat reunat, viimeinen rivi oikealle
 	Keep a link to an image file instead of only embedding it	Säilytä linkki kuvatiedostoon sen sijaan, että kuva vain upotetaan
 	Keep both sides the same width	Pidä molemmat puolet samanlevyisinä
+	Keep fonts in Craft apps only	Pidä fontit vain Craft-sovelluksissa
 	Keep Formatting	Säilytä muotoilu
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	Säilytä grafiikkaa, värejä ja tekstityylejä täällä, niin voit käyttää niitä missä tahansa asiakirjassa. Kirjastot tallennetaan tälle koneelle — tiliä ei tarvita.
+	Keep in Craft apps only	Pidä vain Craft-sovelluksissa
 	Keep Original	Säilytä alkuperäinen
 	Keep Plain Text	Säilytä pelkkä teksti
 	Keep selected	Pidä valittuna
@@ -1789,6 +1845,7 @@ mark-style	Japanese	Japanilainen
 	Keep this row's colors (exclude)	Säilytä tämän rivin värit (jätä pois)
 	Keep visible surfaces only when expanding	Säilytä laajennettaessa vain näkyvät pinnat
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Pitää asiakirjan muokattavana: VectorCraft avaa PDF:n uudelleen ilman menetyksiä. Tiedostoille, joita muokataan uudelleen.
+	Kept in Craft apps only	Käytettävissä vain Craft-sovelluksissa
 	Kerning (0 = Auto)	Parivälistys (0 = automaattinen)
 	Key Color:	Avainväri:
 	Keyboard Increment	Näppäimistön lisäys
@@ -1807,6 +1864,7 @@ mark-style	Japanese	Japanilainen
 @msg	lang must be one of {_1}	lang-arvon on oltava jokin seuraavista: {_1}
 	Language Level 2	Kielitaso 2
 	Language Level 3	Kielitaso 3
+	Languages · {n}	Kielet · {n}
 	Large Gaps	Suuret aukot
 	Large List View	Suuri luettelonäkymä
 	Large Tabs	Suuret välilehdet
@@ -1851,6 +1909,7 @@ mark-style	Japanese	Japanilainen
 @msg	library panel `{given}` isn't open	kirjastopaneeli `{given}` ei ole auki
 	Library Panel Options	Kirjastopaneelin asetukset
 	Library:	Kirjasto:
+	License	Lisenssi
 	Ligatures are off while the text is tracked.	Ligatuurit eivät ole käytössä, kun tekstin merkkiväliä on muutettu.
 3d	Light	Valo
 lighting	Light	Valo
@@ -1924,7 +1983,9 @@ lighting	Light	Valo
 	Load Text into Clipboard	Lataa teksti leikepöydälle
 	Load Texture…	Lataa tekstuuri…
 	Loaded Texture	Ladattu tekstuuri
+	Loading fonts…	Ladataan fontteja…
 @msg	Loading VectorCraft…	Ladataan VectorCraftia…
+	Loading…	Ladataan…
 	Loads native code	Lataa natiivikoodia
 	Local Libraries	Paikalliset kirjastot
 	Locate Object	Paikanna objekti
@@ -1935,6 +1996,7 @@ lighting	Light	Valo
 	Lock Variables	Lukitse muuttujat
 	Logo 1000×1000	Logo 1000×1000
 	Longest:	Pisin:
+	Looking for installed fonts…	Etsitään asennettuja fontteja…
 	Lossless (lossy WebP isn't available yet)	Häviötön (häviöllinen WebP ei ole vielä käytettävissä)
 	Lossy:	Häviöllinen:
 	Low Fidelity Photo	Karkea valokuva
@@ -1950,6 +2012,7 @@ lighting	Light	Valo
 	Make a theme on Create and save it.	Luo teema Luo-välilehdellä ja tallenna se.
 	Make all bleed settings the same	Tee kaikista leikkuuvara-asetuksista samat
 	Make and Expand	Luo ja laajenna
+	Make available to all apps	Tuo kaikkien sovellusten käyttöön
 	Make Blend	Luo sulautus
 	Make Clipping Mask	Luo leikkausmaski
 	Make Compound Path	Luo yhdistelmäpolku
@@ -2052,6 +2115,7 @@ lighting	Light	Valo
 	Mojikumi Set	Mojikumi-joukko
 	Monochromatic	Yksivärinen
 	Monochrome images	Yksiväriset kuvat
+	Monospace	Tasalevyinen
 	Monospaced	Tasalevyiset
 	More Align options	Lisää tasausasetuksia
 	More Options	Lisää asetuksia
@@ -2216,6 +2280,7 @@ lighting	Light	Valo
 	No filter plug-ins installed	Suodinlaajennuksia ei ole asennettu
 	No fonts are available.	Fontteja ei ole saatavilla.
 @msg	No fonts are missing in this document	Tästä asiakirjasta ei puutu fontteja
+	No fonts match	Ei vastaavia fontteja
 @msg	no format to export to	ei vientimuotoa
 @msg	no free recovery area	ei vapaata palautusaluetta
 @msg	no gradient stop or freeform point is selected	liukuvärin väripistettä tai vapaamuotoista pistettä ei ole valittu
@@ -2226,6 +2291,7 @@ lighting	Light	Valo
 	No Group	Ei ryhmää
 @msg	no history to clear	ei tyhjennettävää historiaa
 	No images	Ei kuvia
+	No installed fonts match	Ei vastaavia asennettuja fontteja
 @msg	no interaction in progress	mikään vuorovaikutus ei ole käynnissä
 	No items in this library match “{query}”.	Mikään tämän kirjaston kohde ei vastaa hakua ”{query}”.
 @msg	no key object	ei avainobjektia
@@ -2269,6 +2335,7 @@ lighting	Light	Valo
 @msg	no selection bounds	ei valinnan rajoja
 @msg	no slice selected	viipaletta ei ole valittu
 	No Slices	Ei viipaleita
+	No styles	Ei tyylejä
 @msg	no such action	toimintoa ei ole
 @msg	no such anchor	ankkuria ei ole
 @msg	no such artboard	piirtoalustaa ei ole
@@ -2319,16 +2386,21 @@ lighting	Light	Valo
 @msg	not a VectorCraft file: {0}	ei VectorCraft-tiedosto: {0}
 @msg	not a VectorCraft shortcut set (missing `overrides`)	ei VectorCraftin pikanäppäinjoukko (`overrides` puuttuu)
 @msg	not an EMF or WMF file	ei EMF- tai WMF-tiedosto
+	Not copied to your system's fonts folder: {file} already has the font name {name}	Ei kopioitu järjestelmän fonttikansioon: tiedoston {file} fontilla on jo nimi {name}
+	Not copied to your system's fonts folder: {file} is in the way	Ei kopioitu järjestelmän fonttikansioon, koska siellä on jo samanniminen tiedosto: {file}
+	Not curated	Ei arvioitu
 	Not followed: outside the script's folder	Ei seurattu: komentosarjan kansion ulkopuolella
 	Not found	Ei löytynyt
 @msg	not found	ei löytynyt
 @msg	not in pattern editing mode	ei kuvion muokkaustilassa
 	not known yet	ei vielä tiedossa
+	Not Now	Ei nyt
 	Not read	Ei luettu
 	Not read: a limit was reached	Ei luettu: raja saavutettiin
 	Not valid UTF-8: unreadable bytes were replaced	Virheellistä UTF-8:aa: lukukelvottomat tavut korvattiin
 	Note:	Huomautus:
 @msg	nothing encoded	mitään ei koodattu
+	Nothing is installed until you allow downloads.	Mitään ei asenneta, ennen kuin sallit lataukset.
 	Nothing is selected. Select the art to export, then open this tab again.	Mitään ei ole valittu. Valitse vietävä kuvitus ja avaa tämä välilehti uudelleen.
 	Nothing matches the Show filter.	Mikään ei vastaa Näytä-suodinta.
 @msg	nothing selected	mitään ei ole valittu
@@ -2343,6 +2415,7 @@ lighting	Light	Valo
 @msg	nothing to undo	ei kumottavaa
 @msg	nothing to warp	ei taivutettavaa
 @msg	nothing to wrap	ei rivitettävää
+	Notice	Oikeudellinen ilmoitus
 	Nudge	Tönäise
 	Nudge in Perspective	Tönäise perspektiivissä
 	Number (####)	Numero (####)
@@ -2380,6 +2453,7 @@ lighting	Light	Valo
 	Off-Axis Right	Akselin ulkopuolinen oikea
 	Off-Axis Top	Akselin ulkopuolinen ylä
 	Off: an editable copy of its art, embedded in this document.	Pois: muokattava kopio sen kuvituksesta upotettuna tähän asiakirjaan.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	Kun asetus on pois päältä, Asenna kopioi fontit myös järjestelmän fonttikansioon kaikkien sovellusten käyttöön. Jo asennetut fontit säilyttävät oman asetuksensa.
 	Offset Path	Siirrä polkua
 @msg	Offset Path: select paths	Siirrä polkua: valitse polkuja
 @msg	Offset Path: the offset leaves nothing of the selected paths (an inset larger than the shapes)	Siirrä polkua: siirtymän jälkeen valituista poluista ei jää mitään (sisennys on muotoja suurempi)
@@ -2404,6 +2478,7 @@ lighting	Light	Valo
 	One Point Perspective Preset 4	Yhden pisteen perspektiivin esiasetus 4
 	One Point Perspective Preset 5	Yhden pisteen perspektiivin esiasetus 5
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	selaimessa avataan vain http-, https- ja mailto-URL-osoitteet, ei “{url}”
+	Only in Craft apps: {reason}	Vain Craft-sovelluksissa: {reason}
 @msg	onto must name a floating panel	onto-arvon on nimettävä kelluva paneeli
 @msg	onto must name a panel floating in another group	onto-arvon on nimettävä toisessa ryhmässä kelluva paneeli
 	Opacity & Mask Define Knockout Shape	Peittävyys ja maski määrittävät poistomuodon
@@ -2702,6 +2777,7 @@ effect	Points	Pisteet
 	Press Quality	Painolaatu
 	Preview (1 inch on the page)	Esikatselu (1 tuuma sivulla)
 	Preview All Layers	Esikatsele kaikki tasot
+	Preview downloads this font ({size}) for this session without installing it.	Esikatselu lataa tämän fontin ({size}) tätä istuntoa varten asentamatta sitä.
 	Preview in Browser	Esikatsele selaimessa
 	Preview in Browser needs the desktop app (the web downloads files instead)	Esikatselu selaimessa vaatii työpöytäsovelluksen (verkkoversio lataa tiedostot sen sijaan)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	Esikatselu selaimessa vaatii työpöytäsovelluksen (verkkoversio lataa tiedostot sen sijaan)
@@ -2891,6 +2967,7 @@ effect	Regular	Normaali
 @msg	Reload the page to go on (changes not saved yet may be lost).	Lataa sivu uudelleen jatkaaksesi (tallentamattomat muutokset voivat kadota).
 	Remember Import Matches	Muista tuonnin vastaavuudet
 	Remember My Choices	Muista valintani
+	Remove All	Poista kaikki
 	Remove Anchor Points	Poista ankkuripisteitä
 	Remove Asset	Poista resurssi
 	Remove blank lines between paragraphs	Poista tyhjät rivit kappaleiden välistä
@@ -2898,6 +2975,7 @@ effect	Regular	Normaali
 	Remove Color Profile…	Poista väriprofiili…
 	Remove Effect	Poista tehoste
 	Remove Guide	Poista apuviiva
+	Remove it with your system's font tools	Poista se järjestelmän fonttityökaluilla
 	Remove Item	Poista kohde
 	Remove JavaScript File	Poista JavaScript-tiedosto
 	Remove Plug-in	Poista laajennus
@@ -2905,7 +2983,11 @@ effect	Regular	Normaali
 	Remove Selected Entry	Poista valittu merkintä
 	Remove the shortcut	Poista pikanäppäin
 	Remove Threading	Poista ketjutus
+	Remove {source}	Poista lähde {source}
+	Remove {style}	Poista tyyli {style}
 	Remove “{keyword}”	Poista ”{keyword}”
+	Remove…	Poista…
+	Removing	Poistetaan
 	Rename Asset	Nimeä resurssi uudelleen
 	Rename Character Style	Nimeä merkkityyli uudelleen
 	Rename Data Set	Nimeä tietojoukko uudelleen
@@ -2998,6 +3080,7 @@ diagnostics	render	renderöinti
 	Restrict printing, editing and other tasks	Rajoita tulostusta, muokkausta ja muita toimintoja
 	Restricted Colors	Rajoitetut värit
 @msg	result would exceed the canvas (coordinates out of range)	tulos ylittäisi kankaan (koordinaatit alueen ulkopuolella)
+	Retry	Yritä uudelleen
 	Reverse Front to Back	Käännä edestä taakse
 	Reverse Gradient	Käännä liukuväri
 	Reverse Order	Käänteinen järjestys
@@ -3062,8 +3145,11 @@ diagnostics	render	renderöinti
 	Same file	Sama tiedosto
 	Same item as a later row	Sama kohde kuin myöhemmällä rivillä
 	Same size	Sama koko
+	Sample	Näyte
 	Sample Color	Ota värinäyte
 	Sample Color from Screen	Poimi väri näytöltä
+	Sample Text	Näyteteksti
+	Sans serif	Pääteviivaton
 	Sans Serif / Gothic	Groteski / Gothic
 	Saturate	Kyllästä
 	Saturate…	Kyllästä…
@@ -3204,13 +3290,16 @@ diagnostics	render	renderöinti
 	Screen Mode Controls	Näyttötilan säätimet
 	Screens	Rasterit
 	Scribble…	Töherrys…
+	Script	Kirjoitusjärjestelmä
 	Script / Brush	Käsialat / sivellin
 	Scrub Numeric Fields by Dragging	Muuta numerokenttiä vetämällä
 	Search All	Hae kaikista
 	Search commands and tools	Hae komentoja ja työkaluja
 	Search commands and tools…	Hae komentoja ja työkaluja…
 	Search Commands…	Hae komentoja…
+	Search fonts	Etsi fontteja
 	Search Fonts Folder	Hae fonttikansiosta
+	Search installed fonts	Etsi asennettuja fontteja
 @msg	searching a folder isn't available on the web	kansion haku ei ole käytettävissä verkossa
 	Searching…	Haetaan…
 @msg	Second measured segment no longer exists	Toista mitattua segmenttiä ei ole enää
@@ -3290,12 +3379,14 @@ diagnostics	render	renderöinti
 	Selected Swatches	Valitut värimallit
 	Selected Swatches Only	Vain valitut värimallit
 	Selected Swatches Only (0)	Vain valitut värimallit (0)
+	Selected text	Valittu teksti
 	Selection & Anchor Display	Valinnan ja ankkurien näyttö
 @msg	selection has no bounds	valinnalla ei ole rajoja
 	Selection Only	Vain valinta
 	Send to Current Layer	Lähetä nykyiselle tasolle
 	Sends messages to other apps	Lähettää viestejä muille sovelluksille
 @msg	Sent to {_1}	Lähetettiin kohteeseen {_1}
+	Sentence	Virke
 	Sentence case	Virkkeen kirjainkoko
 	Separate colors into rows	Erottele värit riveille
 	Separate several keywords with commas.	Erota useat avainsanat pilkuilla.
@@ -3303,6 +3394,7 @@ diagnostics	render	renderöinti
 	Separations list the document's inks here: one page per ink that prints.	Erottelut luettelevat asiakirjan musteet tässä: yksi sivu kutakin tulostuvaa mustetta kohden.
 	Separations Preview	Erottelujen esikatselu
 	Serialize Document	Sarjallista asiakirja
+	Serif	Pääteviivallinen
 	Serif / Mincho	Antiikva / Mincho
 	Server-side (.map)	Palvelinpuoli (.map)
 	Set 1	Sarja 1
@@ -3369,6 +3461,7 @@ diagnostics	render	renderöinti
 	Show Color Groups	Näytä väriryhmät
 	Show Color Swatches	Näytä tasavärimallit
 	Show Corner Widget	Näytä kulmasäädin
+	Show Details	Näytä tiedot
 	Show East Asian Options	Näytä Itä-Aasian asetukset
 	Show Edges	Näytä reunat
 	Show Embedded	Näytä upotetut
@@ -3490,6 +3583,7 @@ effect	Soft	Pehmeä
 	Sort by Popularity	Lajittele yleisyyden mukaan
 	Sort by Status	Lajittele tilan mukaan
 	Sort Swatches	Lajittele värimallit
+	Source	Lähde
 	Source Folder:	Lähdekansio:
 	Source Image	Lähdekuva
 	Source Sans 3	Source Sans 3
@@ -3631,6 +3725,7 @@ file-filter	Swatch libraries	Värimallikirjastot
 	Symbolism Tool	Symbolityökalu
 	Symbolism Tools Options	Symbolityökalujen asetukset
 	Syntax newer than ES3	ES3:a uudempaa syntaksia
+	System fonts are removed with your system's own font tools.	Järjestelmän fontit poistetaan järjestelmän omilla fonttityökaluilla.
 	System Layout	Järjestelmän asettelu
 	System Title Bar	Järjestelmän otsikkorivi
 @msg	t, dx and dy must be finite	t:n, dx:n ja dy:n on oltava äärellisiä
@@ -3690,6 +3785,7 @@ file-filter	Templates	Mallit
 @msg	the Color Picker is not open	värinvalitsin ei ole auki
 @msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	pakattu tiedosto purkautuu suuremmaksi kuin VectorCraft lukee ({_1} MB asiakirjaa, {_2} MB kuvaa kohden)
 @msg	the compressed file unpacks to more than {_1} MB	pakattu tiedosto purkautuu yli {_1} megatavuksi
+	The Craft apps only setting couldn't be applied: {error}	Asetusta ”Vain Craft-sovelluksissa” ei voitu ottaa käyttöön: {error}
 	The dialog was closed before its file dialog answered	Valintaikkuna suljettiin ennen kuin sen tiedostovalintaikkuna vastasi
 @msg	the document has never been saved	asiakirjaa ei ole koskaan tallennettu
 @msg	the document has no artboard	asiakirjassa ei ole piirtoalustaa
@@ -3700,6 +3796,7 @@ file-filter	Templates	Mallit
 @msg	the document has no symbols	asiakirjassa ei ole symboleja
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	asiakirja on liian suuri pakattuna tallennettavaksi ({0}): tallenna se Käytä pakkausta -asetus pois päältä
 	The document was closed while its file dialog was open	Asiakirja suljettiin, kun sen tiedostovalintaikkuna oli auki
+	The download setting couldn't be saved: {error}	Latausasetusta ei voitu tallentaa: {error}
 @msg	the drawing has no layout `{_1}` (it has {_2})	piirustuksessa ei ole asettelua `{_1}` (siinä on {_2})
 @msg	the drawing is no longer loaded	piirustus ei ole enää ladattuna
 @msg	the drawing is too large to open	piirustus on liian suuri avattavaksi
@@ -3718,6 +3815,7 @@ file-filter	Templates	Mallit
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	tiedoston tasoja ei luettu sen muokkaustiedoista ({_1}): ne tulevat sen PDF-osasta
 @msg	the file's preview header points outside the file	tiedoston esikatseluotsake osoittaa tiedoston ulkopuolelle
 @msg	the files come to more than 1 GB: add fewer at a time	tiedostojen koko on yli 1 GB: lisää vähemmän kerrallaan
+	The font indexes can't be read: {error}	Fontti-indeksejä ei voi lukea: {error}
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	Ensin kokeiltu grafiikkasuoritin ei pystynyt näyttämään ikkunaa, joten VectorCraft käynnistyi uudelleen: {summary}
 @msg	The graphics were lost and couldn't be restarted.	Grafiikka menetettiin, eikä sitä voitu käynnistää uudelleen.
 @msg	The graphics were lost and have been restarted	Grafiikka menetettiin ja se käynnistettiin uudelleen
@@ -3729,6 +3827,7 @@ file-filter	Templates	Mallit
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	Kuva jäljitettiin kokoon {_1} × {_2} kuvapistettä pienennettynä koosta {_3} × {_4} (enintään {_5} megapikseliä).
 @msg	the image's pixels can't be read	kuvan pikseleitä ei voi lukea
 @msg	the image's pixels don't match its size	kuvan pikselit eivät vastaa sen kokoa
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	Tässä osoitteessa oleva indeksi ei ole sama, joka siitä alun perin ladattiin. Tarkista lähde, ennen kuin asennat siitä mitään.
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	VectorCraftin edellinen käynnistys päättyi grafiikkasuorittimella {name} ennen kuin sen ikkuna tuli näkyviin, joten se käynnistyi: {summary}. Jos haluat kokeilla tätä grafiikkasuoritinta uudelleen, muuta kohtaa Asetukset › Suorituskyky › Grafiikkasuoritin tai käynnistä WGPU_BACKEND-muuttuja asetettuna
 @msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	VectorCraftin edellinen käynnistys päättyi grafiikkasuorittimien luetteloinnin aikana, joten se käynnistyi pelkällä OpenGL:llä: {summary}. Jos haluat kokeilla muita grafiikkataustoja uudelleen, muuta kohtaa Asetukset › Suorituskyky › Grafiikkasuoritin tai käynnistä WGPU_BACKEND-muuttuja asetettuna
 @msg	the layer has no objects to clip by	tasolla ei ole objekteja, joilla leikata
@@ -3771,6 +3870,8 @@ file-filter	Templates	Mallit
 @msg	the selection has no URL (or they differ)	valinnalla ei ole URL-osoitetta (tai ne eroavat)
 @msg	the selection isn't in perspective	valinta ei ole perspektiivissä
 @msg	The shape is too complex for a 3D effect	Muoto on liian monimutkainen 3D-tehosteelle
+	The source couldn't be added: {error}	Lähdettä ei voitu lisätä: {error}
+	The source couldn't be removed: {error}	Lähdettä ei voitu poistaa: {error}
 @msg	the spine has no segments	selkärangassa ei ole segmenttejä
 @msg	the stroke has no weight	viivalla ei ole paksuutta
 @msg	the SVG's elements are nested more than {0} deep	elementit ovat SVG-tiedostossa sisäkkäin yli {0} tason syvyydessä
@@ -3787,6 +3888,7 @@ file-filter	Templates	Mallit
 	Third Space	Kolmasosaväli
 	Third Vanishing Point:	Kolmas pakopiste:
 	This document already has a swatch named “{name}” with another color.	Asiakirjassa on jo värimalli nimeltä ”{name}” eri värillä.
+	This family comes from a source you added. Craft doesn't review it.	Tämä fonttiperhe on peräisin lisäämästäsi lähteestä. Craft ei arvioi sitä.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	tämä tiedosto tallennettiin ilman PDF-yhteensopivuutta, eikä sen muokkaustietoja voi lukea ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	tämän tiedoston PostScriptiä ei voitu lukea ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	tähän muotoon mahtuu yksi piirtoalusta: vie useita PDF-muodossa tai komennolla document.exportForScreens
@@ -3906,6 +4008,8 @@ file-filter	Templates	Mallit
 	True Colors	Täysvärit
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	Täysväri vaatii version 2004 tai uudemman: käytetään lähintä 256 väristä.
 @msg	truncated	katkaistu
+	Try Again	Yritä uudelleen
+	Try another name.	Kokeile toista nimeä.
 	Turn off Data Recovery for complex documents	Poista tietojen palautus käytöstä monimutkaisille asiakirjoille
 	Tweak…	Säädä…
 	Twirl Rate:	Pyörteen nopeus:
@@ -3930,6 +4034,7 @@ file-filter	Templates	Mallit
 diagnostics	ui	käyttöliittymä
 	UI Brightness	Käyttöliittymän kirkkaus
 	UI Scaling	Käyttöliittymän skaalaus
+	Unavailable	Ei saatavilla
 	Unbind Variable	Pura muuttujan sidonta
 	Undo {name}	Kumoa: {name}
 	Undo {}	Kumoa: {}
@@ -3997,9 +4102,12 @@ diagnostics	ui	käyttöliittymä
 	Update Links	Päivitä linkit
 	Update Modified Links	Päivitä muokatut linkit
 	Update Selection	Päivitä valinta
+	Update sources	Päivitä lähteet
 @msg	Updated {_1} image(s)	Päivitettiin {_1} kuva(a)
 @msg	Updated {_1} linked file(s) changed on disk	Päivitettiin {_1} levyllä muuttunutta linkitettyä tiedostoa
 	Updated {} image(s)	Päivitetty {} kuva(a)
+	Updating system fonts	Päivitetään järjestelmän fontteja
+	Upstream: {url}	Alkuperäinen projekti: {url}
 	URL:	URL:
 	Use 	Käytä 
 	Use Artboards	Käytä piirtoalustoja
@@ -4170,6 +4278,8 @@ effect	Vertical	Pysty
 	Y:	Y:
 	Yards	Jaardit
 	Your browser downloads the files (several as one .zip).	Selain lataa tiedostot (useat yhtenä .zip-tiedostona).
+	Your system's fonts folder couldn't be updated: {error}	Järjestelmän fonttikansiota ei voitu päivittää: {error}
+	Your text	Oma teksti
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Tallentamattomat muutokset säilytetään tässä selaimessa: lataa sivu uudelleen saadaksesi ne takaisin.
 	Zig Zag…	Siksak…
 @msg	zipped 32-bit PSD image data with prediction can't be read	ennustusta käyttävää zip-pakattua 32-bittistä PSD-kuvadataa ei voi lukea
@@ -4217,15 +4327,18 @@ effect	Vertical	Pysty
 @msg	{label}: select paths	{label}: valitse polkuja
 @msg	{label}: select paths, compound paths, groups or text	{label}: valitse polkuja, yhdistelmäpolkuja, ryhmiä tai tekstiä
 @msg	{label}…	{label}…
+	{list} and {n} more	{list} ja {n} muuta
 	{name} (spot)	{name} (spottiväri)
 @msg	{name}: CRC mismatch	{name}: CRC ei täsmää
 @msg	{name}: no local header	{name}: ei paikallista otsaketta
 @msg	{name}: no such recovery entry	{name}: palautusmerkintää ei ole
 @plural	{n} area highlighted|{n} areas highlighted	{n} alue korostettu|{n} aluetta korostettu
 @plural	{n} color|{n} colors	{n} väri|{n} väriä
+@plural	{n} family|{n} families	{n} fonttiperhe|{n} fonttiperhettä
 @plural	{n} fill|{n} fills	{n} täyttö|{n} täyttöä
 @msg	{n} font file(s) are now in {folder}	{n} fonttitiedosto(a) on nyt kansiossa {folder}
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} fonttitiedosto(a) on nyt kansiossa {folder}; {failed} ei voitu lisätä: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} fonttilähdettä ei voitu ladata|{n} fonttilähdettä ei voitu ladata
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} fontti(a) ei ole käytettävissä täällä: niiden teksti näytetään toisella fontilla
 @plural	{n} glyph|{n} glyphs	{n} merkki|{n} merkkiä
 @plural	{n} more export waiting|{n} more exports waiting	{n} vienti odottaa|{n} vientiä odottaa
@@ -4237,6 +4350,8 @@ effect	Vertical	Pysty
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} pikanäppäin on määritetty useammin kuin kerran|{n} pikanäppäintä on määritetty useammin kuin kerran
 @plural	{n} star|{n} stars	{n} tähti|{n} tähteä
 @plural	{n} stroke|{n} strokes	{n} viiva|{n} viivaa
+@plural	{n} style installed|{n} styles installed	{n} tyyli asennettu|{n} tyyliä asennettu
+@plural	{n} style|{n} styles	{n} tyyli|{n} tyyliä
 	{pages} in all, {count} per copy	{pages} yhteensä, {count} kopiota kohden
 	{page} of {count}	{page} / {count}
 @msg	{path} can't be found: relink it first	{path} ei löydy: linkitä se ensin uudelleen
@@ -4249,12 +4364,16 @@ effect	Vertical	Pysty
 	{ready} of {total} ready	{ready}/{total} valmiina
 	{secs} sec	{secs} s
 	{shortcut} with the tool sizes the brush	{shortcut} työkalun kanssa muuttaa siveltimen kokoa
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (valinta)
 @msg	{tool} isn't in a toolbar group of several tools	{tool} ei ole usean työkalun työkaluriviryhmässä
 	{tool} Options	{tool}: asetukset
 	{tool} Tool Options	{tool}: työkalun asetukset
 	{warning}: click to correct to the closest color ({hex})	{warning}: korjaa lähimpään väriin ({hex}) napsauttamalla
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent} %
+	{what}…	{what}…
 	“{file}” is protected by a password.	”{file}” on suojattu salasanalla.
 	“{name}” already exists. Replace it?	”{name}” on jo olemassa. Korvataanko se?
 @msg	“{name}” is not a file	“{name}” ei ole tiedosto

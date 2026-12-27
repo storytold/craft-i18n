@@ -1431,6 +1431,7 @@ swatch	[Registration]	[ثبت]
 @msg	a slider is only for `number` and `int` parameters	لغزنده فقط برای پارامترهای `number` و `int` است
 @msg	a slider needs `min` below `max`, and an `int` slider a range within ±{EXACT_INT}	لغزنده به `min` کمتر از `max` نیاز دارد، و لغزندهٔ `int` به محدوده‌ای درون ±{EXACT_INT} نیاز دارد
 @msg	a source page item is inside another one, which is listed too	یکی از اشیای صفحهٔ منبع درون شیء دیگری است که آن هم فهرست شده است
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	منبعی که می‌افزایید بررسی نمی‌شود: فقط نمایه‌هایی را بیفزایید که به آن‌ها اعتماد دارید. با این حال، هر قلم پیش از استفاده با نمایهٔ خود سنجیده می‌شود.
 @msg	a spine keeps at least two points	ستون حداقل دو نقطه را نگه می‌دارد
 @msg	a Spot stays a spot color; edit it through its Swatch	Spot رنگ نقطه‌ای می‌ماند؛ آن را از طریق Swatch ویرایش کنید
 @msg	a spot's color must be an RGBColor, a CMYKColor or a LabColor	رنگ نقطه‌ای باید RGBColor، CMYKColor یا LabColor باشد
@@ -1521,6 +1522,7 @@ file-filter	Action sets	مجموعه‌های کنش
 	Active Perspective Plane	صفحهٔ پرسپکتیو فعال
 @msg	activeDataset must be a Dataset	activeDataset باید یک Dataset باشد
 @msg	add a format to export	یک قالب برای برون‌بری اضافه کنید
+	Add a source	افزودن منبع
 	Add Anchor (Pen)	افزودن لنگر (قلم)
 	Add Anchor Point	افزودن نقطهٔ لنگر
 	Add Anchor Point Tool	ابزار افزودن نقطهٔ لنگر
@@ -1593,6 +1595,7 @@ file-filter	Action sets	مجموعه‌های کنش
 @msg	add: give a list's items as an array	add: موارد فهرست را به صورت array بدهید
 @msg	add: give a list's items as the third argument or in properties.items, not both	add: موارد فهرست را به‌عنوان آرگومان سوم یا در properties.items بدهید، نه هر دو
 @msg	addDocument needs a startup preset's name	addDocument به نام یک پیش‌تنظیم آغازین نیاز دارد
+	Added. It downloads once downloads are allowed.	افزوده شد. وقتی بارگیری مجاز شود، این منبع بارگیری می‌شود.
 @msg	addEventListener: give the handler as a function	addEventListener: handler را به صورت تابع بدهید
 	Additional Fonts Folder	پوشهٔ قلم‌های اضافی
 	Additional Plug-ins Folder	پوشهٔ افزونه‌های اضافی
@@ -1654,6 +1657,7 @@ file-filter	Action sets	مجموعه‌های کنش
 	All Anchors	همهٔ لنگرها
 	All Artboards	همهٔ بوم‌های هنری
 	All Artwork Above	همهٔ طرح‌های بالاتر
+	All categories	همهٔ دسته‌ها
 @msg	All colors are within the CMYK gamut	همهٔ رنگ‌ها درون گسترهٔ رنگی CMYK هستند
 	All colours are within the CMYK gamut	همهٔ رنگ‌ها در گسترهٔ CMYK هستند
 	All in One Folder	همه در یک پوشه
@@ -1664,15 +1668,19 @@ file-filter	All placeable files	همهٔ فایل‌های قابل قرار د�
 	All printer's marks	همهٔ نشانه‌های چاپگر
 	All Rasterized Regions	همهٔ نواحی شطرنجی‌شده
 file-filter	All readable files	همهٔ فایل‌های خواندنی
-	All Scripts	همهٔ اسکریپت‌ها
+	All Scripts	همهٔ خط‌های نوشتاری
 	All shortcuts reset to defaults.	همهٔ میان‌برها به پیش‌فرض بازنشانی شدند.
+	All sources	همهٔ منابع
 	All Text Objects	همهٔ اشیای متنی
 	All the art	همهٔ طرح
 	All Tools	همهٔ ابزارها
 	Allow Continue	اجازهٔ ادامه
+	Allow downloads to update	برای به‌روزرسانی، بارگیری را مجاز کنید
+	Allow font downloads	اجازهٔ بارگیری قلم‌ها
 	Allow Once	اجازه برای یک بار
 @msg	allowContinue must be true or false	allowContinue باید true یا false باشد
 @msg	allPages takes true or false	allPages مقدار true یا false می‌گیرد
+	Alphabet	الفبا
 @msg	already editing a pattern	یک الگو از قبل در حال ویرایش است
 @msg	already editing an opacity mask	یک ماسک کدری از قبل در حال ویرایش است
 @msg	already editing another object's opacity mask	ماسک کدری شیء دیگری از قبل در حال ویرایش است
@@ -1821,6 +1829,8 @@ swatch	Amber	کهربایی
 @msg	antiAlias `{id}`: none, art or type	antiAlias `{id}`: none، art یا type
 	Any except extracting pages	هر چیزی بهجز استخراج صفحه‌ها
 	Any Kind	هر نوع
+	Any language	هر زبانی
+	Any script	هر خط نوشتاری
 @msg	app.preferences holds at most {MAX_KEYS} keys	app.preferences حداکثر {MAX_KEYS} کلید نگه می‌دارد
 @msg	app.preferences holds at most {MAX_TOTAL_BYTES} bytes	app.preferences حداکثر {MAX_TOTAL_BYTES} بایت نگه می‌دارد
 	Appearance Attribute	ویژگی ظاهر
@@ -2063,6 +2073,7 @@ swatch	Aqua	آکوا
 @msg	automation path rejected: {_1} isn't valid text	مسیر خودکارسازی رد شد: {_1} متن معتبری نیست
 @msg	automation path rejected: {command} writes the Language packs into the font store the Craft apps share, outside the automation roots	مسیر خودکارسازی رد شد: {command} بسته‌های زبان را در مخزن قلم مشترک برنامه‌های Craft می‌نویسد، بیرون از ریشه‌های خودکارسازی
 @msg	automation path rejected: {why}: {path}	مسیر خودکارسازی رد شد: {why}: {path}
+	Available to all apps	در دسترس همهٔ برنامه‌ها
 	Average & Join	میانگین و پیوستن
 	Average & Join…	میانگین و پیوستن…
 	Average…	میانگین…
@@ -2386,6 +2397,7 @@ swatch	Brown	قهوه‌ای
 @msg	can't place `{_1}`: {e}	نمی‌توان `{_1}` را قرار داد: {e}
 @msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)	نمی‌توان `{name}` را قرار داد: قالبی نیست که VectorCraft بخواند (document.formats را ببینید)
 	Can't print these settings: see the Summary	نمی‌توان با این تنظیمات چاپ کرد: خلاصه را ببینید
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	دسترسی به سرور پیش‌نمایش {server} ممکن نیست: {error}. نشانی را در تنظیمات ← پیشرفته بررسی کنید.
 @msg	can't read back the written PDF: {e}	نمی‌توان PDF نوشته‌شده را دوباره خواند: {e}
 @msg	can't read this Word document: {why}	نمی‌توان این سند Word را خواند: {why}
 @msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	نمی‌توان نسخهٔ {0} را ذخیره کرد: VectorCraft نسخه‌های {MIN_VERSION} تا {VERSION} را می‌نویسد
@@ -2519,6 +2531,7 @@ swatch	Brown	قهوه‌ای
 	Change to Right-to-Left Layout	تغییر به چیدمان راست به چپ
 	Change to:	تغییر به:
 	Change, add and delete objects in the document	تغییر، افزودن و حذف اشیا در سند
+	Changed since added	تغییریافته از زمان افزودن
 	Changed since the last check.	از آخرین بررسی تغییر کرده است.
 	Changed since the last Refresh.	از آخرین «تازه‌سازی» تغییر کرده است.
 @msg	changeLineWidths must be from 0 to 100000 percent	changeLineWidths باید از ۰ تا ۱۰۰۰۰۰ درصد باشد
@@ -2636,11 +2649,13 @@ swatch	Chocolate	شکلاتی
 	Clear Appearance	پاک‌کردن ظاهر
 	Clear Events	پاک‌کردن رویدادها
 	Clear existing fields and use the template's	پاک‌کردن فیلدهای موجود و استفاده از فیلدهای قالب
+	Clear Filters	پاک کردن پالایه‌ها
 	Clear Hold	پاک‌کردن نگه‌داشتن
 	Clear Overrides	پاک‌کردن بازنویسی‌ها
 	Clear Plug-in Cache	پاک‌کردن حافظهٔ نهان افزونه‌ها
 	Clear Recent Commands	پاک‌کردن فرمان‌های اخیر
 	Clear Script Console	پاک‌کردن کنسول اسکریپت
+	Clear Search	پاک کردن جست‌وجو
 	Clear Selection	پاک‌کردن انتخاب
 	Clear Similar Fonts	پاک‌کردن قلم‌های مشابه
 @msg	clearingOverrides must be true or false	clearingOverrides باید true یا false باشد
@@ -2719,7 +2734,7 @@ swatch	Chocolate	شکلاتی
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	صفحه‌های CMX بلندتر از ۱۶۳٬۸۳۰ pt با همین طول باز شدند و طرح نزدیک لبه‌هایشان بیرون از بوم هنری است
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	متن، تصاویر، مستطیل‌ها، بیضی‌ها، مسیرهای برشی و دیگر اشیای CMX که VectorCraft هنوز نمی‌خواند کنار گذاشته شدند
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	رنگ‌های CMYK با مقادیر خودشان چاپ می‌شوند؛ اگر خاموش باشد، از تنظیمات رنگ نیز می‌گذرند.
+	CMYK colors print with their own values; off, they go through the color settings too.	رنگ‌های CMYK با مقادیر خودشان چاپ می‌شوند؛ اگر خاموش باشد، از تنظیمات رنگ نیز می‌گذرند.
 	CMYK Equivalents	معادل‌های CMYK
 	CMYK Images	تصاویر CMYK
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	تصاویر CMYK که نمونه‌هایشان در CMYK خوانده نشد به‌صورت RGB درون‌ریزی شدند
@@ -2876,7 +2891,7 @@ swatch	Coffee	قهوه
 	Complexity:	پیچیدگی:
 @msg	composer must be "singleLine" or "everyLine"	composer باید "singleLine" یا "everyLine" باشد
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer باید "singleLine"، "everyLine"، "standardSingleLine" یا "standardEveryLine" باشد
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	رنگ‌های ترکیبی به آن تبدیل می‌شوند؛ وقتی نمایهٔ CMYK باشد، تفکیک رنگ‌ها با آن انجام می‌شود.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	رنگ‌های ترکیبی به آن تبدیل می‌شوند؛ وقتی نمایهٔ CMYK باشد، تفکیک رنگ‌ها با آن انجام می‌شود.
 	Composite Font	قلم ترکیبی
 	Composite Fonts	قلم‌های ترکیبی
 	Composite fonts	قلم‌های ترکیبی
@@ -3070,7 +3085,10 @@ swatch	Copper	مسی
 @msg	could not decode image: {_1}	رمزگشایی تصویر ممکن نشد: {_1}
 	Couldn't copy to the system clipboard: {e}	رونوشت در کلیپ‌بورد سیستم ممکن نشد: {e}
 @msg	Couldn't copy to the system clipboard: {e}	رونوشت در کلیپ‌بورد سیستم ممکن نشد: {e}
+	Couldn't copy to your system's fonts folder: {error}	رونوشت در پوشهٔ قلم‌های سیستم شما ممکن نشد: {error}
+	Couldn't download	بارگیری نشد
 	Couldn't get the list of Language packs: {error}	دریافت فهرست بسته‌های زبان ممکن نشد: {error}
+	Couldn't install	نصب نشد
 	Couldn't install the {language} Language pack: {error}	نصب بستهٔ زبان {language} ممکن نشد: {error}
 	Couldn't paste from the clipboard: {e}	چسباندن از کلیپ‌بورد ممکن نشد: {e}
 @msg	Couldn't paste from the clipboard: {e}	چسباندن از کلیپ‌بورد ممکن نشد: {e}
@@ -3082,6 +3100,7 @@ swatch	Copper	مسی
 @msg	Couldn't place {name}: the document it was placed in was reverted	قرار دادن {name} ممکن نشد: سندی که در آن قرار داده شد به نسخهٔ ذخیره‌شده برگردانده شد
 @msg	Couldn't place {name}: {e}	قرار دادن {name} ممکن نشد: {e}
 @msg	Couldn't read {name}: {e}	خواندن {name} ممکن نشد: {e}
+	Couldn't remove	حذف نشد
 	Couldn't remove the {language} Language pack: {error}	حذف بستهٔ زبان {language} ممکن نشد: {error}
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	ذخیرهٔ دادهٔ بازیابی برای {title} ممکن نشد: {e}. نسخه‌ها در {folder}، پوشهٔ پیش‌فرض بازیابی، نگه داشته می‌شوند؛ برای استفاده از پوشه‌ای دیگر، تنظیمات → مدیریت فایل → بازیابی داده → پوشه (recoveryFolder) را تنظیم کنید
 @msg	Couldn't save recovery data for {title}: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	ذخیرهٔ دادهٔ بازیابی برای {title} ممکن نشد: {e}. نسخه‌ها در {folder}، پوشهٔ تعیین‌شده در تنظیمات، نگه داشته می‌شوند؛ برای استفاده از پوشه‌ای دیگر، تنظیمات → مدیریت فایل → بازیابی داده → پوشه (recoveryFolder) را تنظیم کنید
@@ -3091,12 +3110,15 @@ swatch	Copper	مسی
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	ذخیرهٔ دادهٔ بازیابی ممکن نشد: {e}. نسخه‌ها در {folder}، پوشهٔ تعیین‌شده در تنظیمات، نگه داشته می‌شوند؛ برای استفاده از پوشه‌ای دیگر، تنظیمات → مدیریت فایل → بازیابی داده → پوشه (recoveryFolder) را تنظیم کنید
 @msg	Couldn't save the disabled plug-ins for the next launch	ذخیرهٔ افزونه‌های غیرفعال برای اجرای بعدی ممکن نشد
 @msg	couldn't start the download: {e}	شروع بارگیری ممکن نشد: {e}
+	Couldn't update system fonts	قلم‌های سیستم به‌روزرسانی نشدند
 	Couldn't {} {name}: {e}	ممکن نشد {} {name}: {e}
 	Count	تعداد
 	Count:	تعداد:
 @msg	counterPer `{c}`: item or file	counterPer `{c}`: item یا file
 	Cove	خلیج کوچک
 	Cracked Glaze	لعاب ترک‌خورده
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager قلم {family} ({size}) را از {host}، سرور {source} که منبعی افزودهٔ شماست، بارگیری می‌کند و هر فایل را پیش از استفاده بررسی می‌کند.
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager قلم {family} ({size}) را از {source} بارگیری می‌کند و هر فایل را پیش از استفاده بررسی می‌کند.
 	Craquelure	ترک‌خوردگی
 	Craquelure…	ترک‌خوردگی…
 	Crease Line	خط تاخوردگی
@@ -3438,6 +3460,7 @@ swatch	Cyan Green	سبز فیروزه‌ای
 	Depth:	عمق:
 	Descender	پایین‌رو
 	Deselect any selected blends before applying the options for new blends.	پیش از اعمال گزینه‌های آمیزش‌های جدید، انتخاب آمیزش‌ها را لغو کنید.
+	Designed by {designer}	طراحی: {designer}
 	Designs	طرح‌ها
 	Design…	طراحی…
 	Desired	مطلوب
@@ -3612,12 +3635,17 @@ digits	Devanagari	دیوناگری
 	Double-click to target the contents	برای هدف‌گیری محتوا دوبار کلیک کنید
 	Double-clicking a group, path or image with the Selection tool opens it in isolation mode.	دوبار کلیک روی گروه، مسیر یا تصویر با ابزار انتخاب، آن را در حالت جداسازی باز می‌کند.
 	Down (right reading)	پایین (خوانا، بدون قرینه‌سازی)
+	Download from {source}?	از {source} بارگیری شود؟
 	Download:	بارگیری:
 @msg	Downloaded {_1} file(s)	{_1} فایل دانلود شد
 	Downloaded {what}	{what} بارگیری شد
 @msg	Downloaded {what}	{what} بارگیری شد
 	Downloaded {} file(s)	{} فایل دانلود شد
+	Downloading	در حال بارگیری
 	Downloading is off. Install or Refresh List turns it on, for every Craft app.	دانلود خاموش است. «نصب» یا «بازخوانی فهرست» آن را برای همهٔ برنامه‌های Craft روشن می‌کند.
+	Downloading the sources…	در حال بارگیری منابع…
+	Downloads are off	بارگیری خاموش است
+	Downloads stay allowed until you turn them off.	بارگیری تا وقتی آن را خاموش نکنید مجاز می‌ماند.
 	Drag	کشیدن
 	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.	برای چرخاندن، یک وجه، یک لبه یا حلقه را بکشید. Shift حول یک محور صفحه می‌چرخاند.
 	Drag a handle	یک دستگیره را بکشید
@@ -3989,6 +4017,7 @@ swatch	Espresso	اسپرسو
 	Event:	رویداد:
 	Events	رویدادها
 	Every (minutes)	هر (دقیقه)
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	همهٔ برنامه‌های Craft از قلم‌های مخزن قلم استفاده می‌کنند. قلم‌های سیستم با ابزارهای قلم خود سیستم افزوده و حذف می‌شوند.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	هر چند دقیقه یک بار، از هر سندی که از آخرین رونوشتش تغییرات ذخیره‌نشده دارد یک رونوشت بازیابی نگه می‌دارد؛ در حالت خاموش، هیچ رونوشت زمان‌بندی‌شده‌ای ساخته نمی‌شود.
 @msg	every map is in use	همهٔ نگاشت‌ها در حال استفاده‌اند
 @msg	every numbered name for it is taken in the Fonts folder	همهٔ نام‌های شماره‌دار برای آن در پوشهٔ Fonts گرفته شده است
@@ -4160,6 +4189,7 @@ file-filter	Export presets	پیش‌تنظیم‌های برون‌بری
 	Fade Region Outside Artboard	کم‌رنگ کردن ناحیهٔ بیرون بوم هنری
 	Fade to Transparent	محو شدن تا شفاف
 	Fail	ناموفق
+	Families	خانواده‌ها
 	Fan Blender	ترکیب‌کنندهٔ بادبزنی
 	Fan Sweep	جاروب بادبزنی
 	Farsi	فارسی
@@ -4419,10 +4449,14 @@ file-filter	Flattener presets	پیش‌تنظیم‌های تخت‌ساز
 	Font menus list each font by its English name; off, a font that also has a name in its own language shows that name.	منوهای قلم هر قلم را با نام انگلیسی‌اش فهرست می‌کنند؛ در حالت خاموش، قلمی که در زبان خودش نیز نامی دارد همان نام را نشان می‌دهد.
 	Font Names Containing:	نام قلم‌های شامل:
 	Font Preview Size	اندازهٔ پیش‌نمایش قلم
+	Font previews are unavailable	پیش‌نمایش قلم‌ها در دسترس نیست
 	Font samples are drawn in dark type on white, whatever the interface's brightness; it applies only while in-menu font previews are on.	نمونه‌های قلم، صرف‌نظر از روشنایی رابط، با حروف تیره روی زمینهٔ سفید کشیده می‌شوند؛ این تنظیم فقط وقتی اعمال می‌شود که پیش‌نمایش قلم در منو روشن باشد.
+	Font sources	منابع قلم
+	Font store	مخزن قلم
 	Font Style	سبک قلم
 	Font Style:	سبک قلم:
 	Font Technology	فناوری قلم
+@id	fontPicker.classScript	تحریری
 	Fonts added in the last 30 days	قلم‌های افزوده‌شده در ۳۰ روز گذشته
 	Fonts in Document	قلم‌های سند
 	Fonts in Document: {count}	قلم‌های سند: {count}
@@ -4431,8 +4465,11 @@ file-filter	Flattener presets	پیش‌تنظیم‌های تخت‌ساز
 @msg	fonts must be a list of family names	fonts باید فهرستی از نام‌های خانوادهٔ قلم باشد
 	fonts not copied: {fonts}	قلم‌های رونوشت‌نشده: {fonts}
 @msg	fonts not copied: {fonts}	قلم‌های رونوشت‌نشده: {fonts}
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	نمونهٔ قلم‌های نصب‌نشده پس از پیش‌نمایش آن‌ها نشان داده می‌شود. تا اجازه ندهید چیزی بارگیری نمی‌شود.
 	Fonts used in this document	قلم‌های به‌کاررفته در این سند
 	Fonts whose licence doesn't allow embedding are not copied.	قلم‌هایی که مجوزشان اجازهٔ جاسازی نمی‌دهد رونوشت نمی‌شوند.
+	Fonts you install from Browse go here, for every Craft app.	قلم‌هایی که از «مرور» نصب می‌کنید، برای همهٔ برنامه‌های Craft اینجا قرار می‌گیرند.
+@id	fontsPanel.display	مخصوص تیتر
 	For Fractions	برای کسرها
 	For Fractions:	برای کسرها:
 	For you	برای شما
@@ -4474,6 +4511,7 @@ file-filter	Flattener presets	پیش‌تنظیم‌های تخت‌ساز
 	Fresco…	فرسک…
 @msg	from and to must be finite	from و to باید متناهی باشند
 	From Center	از مرکز
+	From each font's source, only when you install or preview a font.	از منبع هر قلم، فقط وقتی قلمی را نصب یا پیش‌نمایش می‌کنید.
 @msg	from must be [x0, y0, x1, y1]	from باید [x0, y0, x1, y1] باشد
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	از این پس، سندهایی که باز می‌کنید یا می‌سازید به‌صورت زبانه باز می‌شوند؛ در حالت خاموش، هر کدام در یک پنجرهٔ شناور باز می‌شود. سندهایی که از قبل باز هستند در جای خود می‌مانند.
 	From Selection	از انتخاب
@@ -4843,6 +4881,7 @@ digits	Gurmukhi	گورموکی
 @msg	handles[{i}]: missing id	handles[{i}]: id گم‌شده است
 @msg	handles[{i}]: object {id} has no anchor {ai} in subpath {si}	handles[{i}]: شیء {id} در زیرمسیر {si} لنگر {ai} ندارد
 @msg	handles[{i}]: object {id} is not a path	handles[{i}]: شیء {id} مسیر نیست
+	Handwriting	دست‌نویس
 	Hanging Punctuation	نقطه‌گذاری آویزان
 	Hard Shadow	سایهٔ سخت
 	Harmony color	رنگ هماهنگ
@@ -4983,7 +5022,7 @@ effect	Horizontal	افقی
 	Horizontal Stripes	راه‌راه افقی
 	Horizontal:	افقی:
 @msg	horizontalScale	horizontalScale
-	How colours outside the press's gamut are separated.	چگونگی تفکیک رنگ‌های بیرون از گسترهٔ رنگی دستگاه چاپ.
+	How colors outside the press's gamut are separated.	چگونگی تفکیک رنگ‌های بیرون از گسترهٔ رنگی دستگاه چاپ.
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	میزان جابه‌جایی انتخاب با هر کلید جهت‌نما؛ با Shift، ده برابر این مقدار جابه‌جا می‌شود.
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	میزان جابه‌جایی رونوشت به راست و پایین با «چسباندن» وقتی موقعیتی داده نشود، مانند اجرا از یک اسکریپت؛ «چسباندن» در خود برنامه آن را در مرکز نما قرار می‌دهد.
 	How hold shortcuts work	میان‌برهای نگه‌داشتن چگونه کار می‌کنند
@@ -5173,6 +5212,7 @@ liquify-kind	images	تصاویر
 	Increase Arc Size	افزایش اندازهٔ کمان
 	Increase Font Size by Five Steps	افزایش اندازهٔ قلم به اندازهٔ پنج گام
 @msg	index 0 of an Image Trace object is its source image; use index 1 or more	اندیس ۰ شیء ردگیری تصویر، تصویر منبع آن است؛ از اندیس ۱ یا بیشتر استفاده کنید
+	Index address	نشانی نمایه
 @msg	index must be a number or first, previous, next or last	index باید یک عدد یا first، previous، next یا last باشد
 @msg	index must be a number or first, previous, next or last, not `{other}`	index باید یک عدد یا first، previous، next یا last باشد، نه `{other}`
 @msg	index must be a whole number	index باید عدد صحیح باشد
@@ -5231,13 +5271,20 @@ swatch	Indigo	نیلی
 	Inspect Object	بازرسی شیء
 	Inspect Plug-in	بازرسی افزونه
 	Install	نصب
+	Install for All Apps	نصب برای همهٔ برنامه‌ها
+	Install for Craft Apps Only	نصب فقط برای برنامه‌های Craft
 	Install Language Pack	نصب بستهٔ زبان
+	Install {family}	نصب {family}
+	Install {style}	نصب {style}
 	Install “{name}” in place of the plug-in with the same ID?	«{name}» به جای افزونه‌ای با همان شناسه نصب شود؟
 	Install “{name}”, which asks for a heavy budget?	«{name}» که بودجهٔ سنگین درخواست می‌کند نصب شود؟
 	Install “{name}”, which asks for these permissions?	«{name}» که این مجوزها را درخواست می‌کند نصب شود؟
 	Installed	نصب‌شده
+	Installed from {source}	نصب‌شده از {source}
+	Installed on this system	نصب‌شده در این سیستم
 @msg	Installed plug-in {_1}	افزونهٔ {_1} نصب شد
 	Installed plug-in {}	افزونهٔ {} نصب شد
+	Installing	در حال نصب
 @msg	installing from a path is not available on the web; pass the module as `dataBase64`	نصب از یک مسیر در وب در دسترس نیست؛ ماژول را به‌صورت `dataBase64` بدهید
 	Installing… {percent}%	در حال نصب… {percent}٪
 @msg	instances must be 1..1000	instances باید ۱..۱۰۰۰ باشد
@@ -5449,10 +5496,12 @@ digits	Kannada	کانادا
 	Keep Ends of Selected Segments	حفظ انتهای پاره‌خط‌های انتخاب‌شده
 	Keep existing fields, but append those the template has	نگه‌داشتن فیلدهای موجود و افزودن فیلدهایی که قالب دارد
 	Keep existing fields, but replace those the template has	نگه‌داشتن فیلدهای موجود، اما جایگزینی فیلدهایی که قالب دارد
+	Keep fonts in Craft apps only	نگه‌داشتن قلم‌ها فقط در برنامه‌های Craft
 	Keep Formatting	حفظ قالب‌بندی
 	Keep Formatting keeps the styles of text copied from VectorCraft type when it is pasted into type; Keep Plain Text gives it the style where it lands.	«حفظ قالب‌بندی» سبک‌های متنی را که از متن VectorCraft کپی شده، هنگام چسباندن در متن حفظ می‌کند؛ «حفظ متن ساده» سبکِ جایی را که در آن چسبانده می‌شود به آن می‌دهد.
 	Keep graphics, colors and text styles here to use them in any document. Libraries are stored on this machine — no account required.	نگاره‌ها، رنگ‌ها و سبک‌های متن را اینجا نگه دارید تا در هر سندی از آن‌ها استفاده کنید. کتابخانه‌ها روی این دستگاه ذخیره می‌شوند و به حساب کاربری نیازی نیست.
 	Keep Handles	حفظ دستگیره‌ها
+	Keep in Craft apps only	نگه‌داشتن فقط در برنامه‌های Craft
 	Keep Original	حفظ اصلی
 	Keep Originals	حفظ اصلی‌ها
 	Keep Plain Text	حفظ متن ساده
@@ -5466,6 +5515,7 @@ digits	Kannada	کانادا
 	Keep {name} as spot	حفظ {name} به‌صورت رنگ نقطه‌ای
 @msg	keepColors: none of the colors the trace found matches {c}, so nothing of it is traced.	keepColors: هیچ‌یک از رنگ‌هایی که ردیابی یافت با {c} مطابقت ندارد، پس چیزی از آن ردیابی نمی‌شود.
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	سند را ویرایش‌پذیر نگه می‌دارد: VectorCraft فایل PDF را بدون ازدست‌رفتن چیزی باز می‌کند. برای فایل‌هایی که دوباره ویرایش می‌کنید.
+	Kept in Craft apps only	فقط در برنامه‌های Craft نگه داشته شده
 	Kerning (0 = Auto)	فاصله‌بندی (۰ = خودکار)
 @msg	kerning must be a number, "auto", or "optical"	kerning باید یک عدد، "auto" یا "optical" باشد
 	Key	کلید
@@ -5515,6 +5565,7 @@ digits	Kannada	کانادا
 	Language packs aren't available: there is no font store folder for this user.	بسته‌های زبان موجود نیستند: برای این کاربر پوشهٔ مخزن قلم وجود ندارد.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.	بسته‌های زبان هنوز در مرورگر نصب نمی‌شوند: اینجا فقط املای انگلیسی بررسی می‌شود.
 	Language unavailable	زبان موجود نیست
+	Languages · {n}	زبان‌ها · {n}
 	Lantern String	ریسهٔ فانوس
 	Large Gaps	فاصله‌های بزرگ
 	Large gives each filter or command plug-in run at least 250 million instructions, with the same time limit; Normal keeps the plug-in's own budget. Live effects, exporters and importers keep theirs.	«بزرگ» به هر اجرای افزونهٔ پالایه یا فرمان دست‌کم ۲۵۰ میلیون دستورالعمل می‌دهد، با همان محدودیت زمانی؛ «عادی» بودجهٔ خود افزونه را نگه می‌دارد. جلوه‌های زنده، برون‌برها و درون‌ریزها بودجهٔ خود را نگه می‌دارند.
@@ -5601,6 +5652,7 @@ digits	Kannada	کانادا
 @msg	library panel `{given}` isn't open	پنل کتابخانهٔ `{given}` باز نیست
 	Library Panel Options	گزینه‌های پنل کتابخانه
 	Library:	کتابخانه:
+	License	مجوز
 	Lichen	گلسنگ
 	Lifted Card	کارت برجسته
 	Ligatures	لیگاتورها
@@ -5764,9 +5816,11 @@ variable-kind	Linked File	فایل پیوندشده
 	Loaded Stroke	ضربهٔ بارگذاری‌شده
 	Loaded Texture	بافت بارگذاری‌شده
 	Loading color profiles requires a desktop file picker.	بارگذاری نمایه‌های رنگ به انتخابگر فایل رومیزی نیاز دارد.
+	Loading fonts…	در حال بارگذاری قلم‌ها…
 @msg	loading profiles from disk isn't available in the browser	بارگذاری نمایه‌ها از دیسک در مرورگر در دسترس نیست
 	Loading scripts…	در حال بارگذاری اسکریپت‌ها…
 @msg	Loading VectorCraft…	در حال بارگذاری VectorCraft…
+	Loading…	در حال بارگذاری…
 	Loads native code	کد بومی را بارگذاری می‌کند
 	Load…	بارگذاری…
 	Local Libraries	کتابخانه‌های محلی
@@ -5791,6 +5845,7 @@ variable-kind	Linked File	فایل پیوندشده
 	Logo 1000×1000	لوگو ۱۰۰۰×۱۰۰۰
 	Long	بلند
 	Longest:	بلندترین:
+	Looking for installed fonts…	در حال جست‌وجوی قلم‌های نصب‌شده…
 	Lossless	بدون اتلاف
 	Lossless (lossy WebP isn't available yet)	بی‌اتلاف (WebP با اتلاف هنوز موجود نیست)
 	Lossy	با اتلاف
@@ -5818,6 +5873,7 @@ swatch	Magenta	ارغوانی
 	Make a theme on Create and save it.	در «ساختن» یک پوسته بسازید و آن را ذخیره کنید.
 	Make all bleed settings the same	یکسان کردن همهٔ تنظیمات حاشیهٔ اضافی
 	Make and Expand	ساختن و گسترش
+	Make available to all apps	قرار دادن در دسترس همهٔ برنامه‌ها
 	Make Blend	ساختن ترکیب
 	Make Clipping Mask	ساختن ماسک برش
 	Make Compound Path	ساختن مسیر مرکب
@@ -6140,6 +6196,7 @@ liquify-kind	meshes	مش‌ها
 	Monochromatic	تک‌فام
 	Monochrome images	تصاویر تک‌رنگ
 	Monochrome Stack	پشتهٔ تک‌رنگ
+	Monospace	تک‌فاصله
 	Monospaced	هم‌عرض
 	Moon	ماه
 	Moonstone Shift	تغییر سنگ ماه
@@ -6502,6 +6559,7 @@ liquify-kind	meshes	مش‌ها
 	No fonts are available.	هیچ قلمی در دسترس نیست.
 @msg	No fonts are missing	هیچ قلمی گم‌شده نیست
 @msg	No fonts are missing in this document	هیچ قلمی در این سند گم‌شده نیست
+	No fonts match	هیچ قلمی مطابقت ندارد
 @msg	no fonts to look for: they are all available	قلمی برای جست‌وجو نیست: همه در دسترس‌اند
 @msg	no format takes it (see document.formats)	هیچ قالبی آن را نمی‌پذیرد (document.formats را ببینید)
 @msg	no format to export to	قالبی برای برون‌بری نیست
@@ -6532,6 +6590,7 @@ liquify-kind	meshes	مش‌ها
 @msg	no images in the folder	در پوشه تصویری نیست
 	No images match.	هیچ تصویری مطابقت ندارد.
 	No importer plug-ins installed	هیچ افزونهٔ درون‌ریزی نصب نشده است
+	No installed fonts match	هیچ قلم نصب‌شده‌ای مطابقت ندارد
 @msg	no instructions	دستورالعملی وجود ندارد
 @msg	no interaction in progress	هیچ تعاملی در جریان نیست
 	No issues found.	هیچ مشکلی یافت نشد.
@@ -6685,6 +6744,7 @@ liquify-kind	meshes	مش‌ها
 @msg	no startup preset called {name}	پیش‌تنظیم آغازینی به نام {name} وجود ندارد
 @msg	no stop {i} (the gradient has {n})	توقف {i} وجود ندارد (گرادیان {n} توقف دارد)
 @msg	no style `{name}`	سبک `{name}` وجود ندارد
+	No styles	بدون سبک
 @msg	no such action	چنین کنشی وجود ندارد
 @msg	no such action set	چنین مجموعهٔ کنشی وجود ندارد
 @msg	no such action step	چنین گام کنشی وجود ندارد
@@ -6870,6 +6930,9 @@ liquify-kind	meshes	مش‌ها
 @msg	not an image VectorCraft reads (see document.formats)	تصویری نیست که VectorCraft بخواند (document.formats را ببینید)
 @msg	not area type (text in a frame) outside perspective	متن ناحیه‌ای (متن در قاب) بیرون از پرسپکتیو نیست
 	Not checked	بررسی نشده
+	Not copied to your system's fonts folder: {file} already has the font name {name}	در پوشهٔ قلم‌های سیستم شما رونوشت نشد: فایل {file} از قبل نام قلم {name} را دارد
+	Not copied to your system's fonts folder: {file} is in the way	در پوشهٔ قلم‌های سیستم شما رونوشت نشد: فایل {file} از قبل آنجاست
+	Not curated	بررسی‌نشده
 @msg	not editing an opacity mask	در حال ویرایش ماسک کدری نیستید
 	Not followed: outside the script's folder	دنبال نشد: بیرون از پوشهٔ اسکریپت
 	Not found	یافت نشد
@@ -6880,6 +6943,7 @@ liquify-kind	meshes	مش‌ها
 @msg	not in pattern editing mode	در حالت ویرایش الگو نیستید
 @msg	not JSON: {e}	JSON نیست: {e}
 	not known yet	هنوز معلوم نیست
+	Not Now	اکنون نه
 	Not read	خوانده نشد
 	Not read: a limit was reached	خوانده نشد: به یک حد رسید
 @msg	not the SVG options	گزینه‌های SVG نیست
@@ -6892,6 +6956,7 @@ liquify-kind	meshes	مش‌ها
 	Notes	یادداشت‌ها
 @msg	nothing encoded	چیزی رمزگذاری نشد
 @msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for	هیچ‌چیز از مجموعهٔ داده {name} اعمال نشد: هیچ شیئی به متغیری که این مجموعه برای آن مقدار دارد متصل نیست
+	Nothing is installed until you allow downloads.	تا بارگیری را مجاز نکنید چیزی نصب نمی‌شود.
 	Nothing is selected.	چیزی انتخاب نشده است.
 	Nothing is selected. Select the art to export, then open this tab again.	چیزی انتخاب نشده است. طرحی را که می‌خواهید برون‌بری کنید انتخاب کنید و سپس این زبانه را دوباره باز کنید.
 	Nothing matches the Show filter.	هیچ‌چیز با پالایهٔ «نمایش» مطابقت ندارد.
@@ -6928,6 +6993,7 @@ liquify-kind	meshes	مش‌ها
 @msg	Nothing was traced: Ignore Color leaves out every area of the colors keepColors lists.	هیچ‌چیز ردیابی نشد: «نادیده گرفتن رنگ» همهٔ ناحیه‌های رنگ‌هایی را که keepColors فهرست می‌کند کنار می‌گذارد.
 @msg	Nothing was traced: none of the colors the trace found matches keepColors ({_1}).	هیچ‌چیز ردیابی نشد: هیچ‌یک از رنگ‌هایی که ردیابی یافت با keepColors ({_1}) مطابقت ندارد.
 @msg	Nothing was traced: the colors that match keepColors produce no paths.	هیچ‌چیز ردیابی نشد: رنگ‌هایی که با keepColors مطابقت دارند هیچ مسیری تولید نمی‌کنند.
+	Notice	اطلاعیهٔ حقوقی
 	Nudge	جابه‌جایی ریز
 	Nudge in Perspective	جابه‌جایی ریز در پرسپکتیو
 @msg	numArtBoards must be a whole number from 1 to 100	numArtBoards باید عددی صحیح از ۱ تا ۱۰۰ باشد
@@ -7048,6 +7114,7 @@ digits	Odia	اودیا
 	Off-Axis Right	راست مایل
 	Off-Axis Top	بالا مایل
 	Off: an editable copy of its art, embedded in this document.	خاموش: یک رونوشت قابل ویرایش از طرح آن، جاسازی‌شده در این سند.
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	در حالت خاموش: «نصب» قلم‌ها را در پوشهٔ قلم‌های سیستم شما نیز برای همهٔ برنامه‌ها رونوشت می‌کند. قلم‌هایی که از قبل نصب شده‌اند تنظیم خود را حفظ می‌کنند.
 	Offline Image Trace styles, made on this computer	سبک‌های آفلاین ردگیری تصویر، ساخته‌شده روی این رایانه
 	Offline styles do not use prompts	سبک‌های آفلاین از دستور متنی استفاده نمی‌کنند
 	Offset Keyline	خط کلیدی افست
@@ -7116,6 +7183,7 @@ digits	Odia	اودیا
 @msg	only groups, layers, type and images have a Contents (Characters) row	فقط گروه‌ها، لایه‌ها، متن و تصاویر ردیف محتوا (کاراکترها) دارند
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	فقط URLهای http، https و mailto در مرورگر باز می‌شوند، نه «{url}»
 @msg	Only Image Trace can make a tracing	فقط ردگیری تصویر می‌تواند ردگیری بسازد
+	Only in Craft apps: {reason}	فقط در برنامه‌های Craft: {reason}
 @msg	only interior mesh lines can be deleted	فقط خطوط داخلی مش را می‌توان حذف کرد
 @msg	Only linear dimensions are horizontal or vertical	فقط اندازه‌گذاری‌های خطی افقی یا عمودی هستند
 @msg	only paths and compound paths can be aligned to the pixel grid	فقط مسیرها و مسیرهای مرکب را می‌توان با شبکهٔ پیکسلی تراز کرد
@@ -7820,6 +7888,7 @@ file-filter	Preferences	تنظیمات
 	Pressure Sensitive	حساس به فشار
 	Preview (1 inch on the page)	پیش‌نمایش (۱ اینچ روی صفحه)
 	Preview All Layers	پیش‌نمایش همهٔ لایه‌ها
+	Preview downloads this font ({size}) for this session without installing it.	«پیش‌نمایش» این قلم ({size}) را بدون نصب، برای این نشست بارگیری می‌کند.
 	Preview in Browser	پیش‌نمایش در مرورگر
 	Preview in Browser needs the desktop app (the web downloads files instead)	پیش‌نمایش در مرورگر به برنامهٔ دسکتاپ نیاز دارد (نسخهٔ وب به‌جای آن فایل‌ها را دانلود می‌کند)
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	پیش‌نمایش در مرورگر به برنامهٔ دسکتاپ نیاز دارد (نسخهٔ وب به‌جای آن فایل‌ها را دانلود می‌کند)
@@ -8184,6 +8253,7 @@ effect	Regular	معمولی
 @msg	Reload the page to go on (changes not saved yet may be lost).	برای ادامه، صفحه را دوباره بارگذاری کنید (تغییراتی که هنوز ذخیره نشده‌اند ممکن است از دست بروند).
 	Remember Import Matches	به خاطر سپردن تطبیق‌های درون‌ریزی
 	Remember My Choices	به خاطر سپردن انتخاب‌های من
+	Remove All	حذف همه
 	Remove Anchor Points	حذف نقطه‌های لنگر
 	Remove Asset	حذف دارایی
 	Remove Background…	حذف پس‌زمینه…
@@ -8206,6 +8276,7 @@ effect	Regular	معمولی
 	Remove Gaps	حذف شکاف‌ها
 	Remove Graphic	حذف نگاره
 	Remove Guide	حذف راهنما
+	Remove it with your system's font tools	آن را با ابزارهای قلم سیستم خود حذف کنید
 	Remove Item	حذف مورد
 	Remove JavaScript File	حذف فایل JavaScript
 	Remove Language Pack	حذف بستهٔ زبان
@@ -8223,10 +8294,14 @@ effect	Regular	معمولی
 	Remove Unused Texts	حذف متن‌های استفاده‌نشده
 	Remove White Overprint	حذف چاپ روی هم سفید
 	Remove {count} Assets	حذف {count} دارایی
+	Remove {source}	حذف {source}
+	Remove {style}	حذف {style}
 	Remove “{keyword}”	حذف «{keyword}»
 @msg	remove: this is not a ScriptUI window or control	remove: این یک پنجره یا کنترل ScriptUI نیست
 @msg	removeAll deletes at most {_1} layers at once	removeAll حداکثر {_1} لایه را هم‌زمان حذف می‌کند
 	Removed SVG event {event}	رویداد SVG با نام {event} حذف شد
+	Remove…	حذف…
+	Removing	در حال حذف
 	Rename Action	تغییر نام کنش
 	Rename Artboards	تغییر نام بوم‌های هنری
 	Rename Asset	تغییر نام دارایی
@@ -8396,6 +8471,7 @@ liquify-kind	repeats	تکرارها
 	Reticulation…	شبکه‌شدگی…
 	Retract Handles	جمع کردن دستگیره‌ها
 	Retract Handles…	جمع کردن دستگیره‌ها…
+	Retry	تلاش دوباره
 	Retry All	تلاش دوباره برای همه
 	Retry Plug-in	تلاش دوبارهٔ افزونه
 	Return to the document where this dialog opened.	به سندی بازگردید که این پنجره در آن باز شد.
@@ -8585,10 +8661,12 @@ swatch	Rust	زنگاری
 	Sample Color	نمونه‌برداری رنگ
 	Sample Color from Screen	نمونه‌برداری رنگ از صفحه‌نمایش
 	Sample Key Color from Brush Preview	نمونه‌گیری رنگ کلیدی از پیش‌نمایش قلم‌مو
+	Sample Text	متن نمونه
 	Sample Text:	متن نمونه:
 @msg	sampled text would exceed the canvas (coordinates out of range)	متن نمونه‌برداری‌شده از بوم فراتر می‌رود (مختصات خارج از محدوده)
 	Sand	شن
 swatch	Sand	شنی
+	Sans serif	بی‌سریف
 	Sans Serif / Gothic	بدون سریف / گوتیک
 	Sanskrit	سانسکریت
 	Saturate	اشباع کردن
@@ -8823,6 +8901,7 @@ preflight-output	Screen	نمایشگر
 	Scribble Fill	پُرکنندهٔ خط‌خطی
 @msg	scribble is too long	خط‌خطی بیش از حد طولانی است
 	Scribble…	خط‌خطی…
+	Script	خط نوشتاری
 	Script / Brush	دست‌نویس / قلم‌مو
 	Script Alert	هشدار اسکریپت
 	Script Console	کنسول اسکریپت
@@ -8886,8 +8965,10 @@ preflight-output	Screen	نمایشگر
 	Search commands, tools, panels and effects	جست‌وجوی فرمان‌ها، ابزارها، پنل‌ها و جلوه‌ها
 	Search commands, tools, panels and effects…	جست‌وجوی فرمان‌ها، ابزارها، پنل‌ها و جلوه‌ها…
 	Search Commands…	جست‌وجوی فرمان‌ها…
+	Search fonts	جست‌وجوی قلم‌ها
 	Search Fonts Folder	جست‌وجوی پوشهٔ قلم‌ها
 	Search images	جست‌وجوی تصاویر
+	Search installed fonts	جست‌وجوی قلم‌های نصب‌شده
 	Search Preferences	جست‌وجوی تنظیمات
 @msg	searching a folder isn't available on the web	جست‌وجوی پوشه در وب در دسترس نیست
 	Searching…	در حال جست‌وجو…
@@ -9123,6 +9204,7 @@ preflight-output	Screen	نمایشگر
 	Selected Swatches Only	فقط نمونه‌رنگ‌های انتخاب‌شده
 	Selected Swatches Only (0)	فقط نمونه‌رنگ‌های انتخاب‌شده (۰)
 	Selected Symbols Only	فقط نمادهای انتخاب‌شده
+	Selected text	متن انتخاب‌شده
 	Selected Text Only	فقط متن انتخاب‌شده
 	Selected: {n}, Total number of files to export: {m}	انتخاب‌شده: {n}، تعداد کل فایل‌ها برای برون‌بری: {m}
 	Selection & Anchor Display	نمایش انتخاب و لنگر
@@ -9148,6 +9230,7 @@ preflight-output	Screen	نمایشگر
 	Sent {bytes} bytes to the cutter.	{bytes} بایت به برشگر ارسال شد.
 @msg	Sent “{title}” to {to}	«{title}» به {to} فرستاده شد
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	«{title}» به {to} فرستاده شد. صف چاپ پاسخ داد: {note}
+	Sentence	جمله
 	Sentence case	حالت جمله
 	Separate colors into rows	جداکردن رنگ‌ها در ردیف‌ها
 	Separate Scales	مقیاس‌های جداگانه
@@ -9159,6 +9242,7 @@ preflight-output	Screen	نمایشگر
 	Serbian: Latin	صربی: لاتین
 	Serial Port:	درگاه سریال:
 	Serialize Document	سریال‌سازی سند
+	Serif	سریف‌دار
 	Serif / Mincho	سریف / مینچو
 	Server-side (.map)	سمت سرور (.map)
 	Set 1	مجموعهٔ ۱
@@ -9296,6 +9380,7 @@ antiAlias	Sharp	تیز
 	Show Cross Hairs	نمایش خطوط نشانه‌روی
 	Show Curvature Comb	نمایش شانهٔ انحنا
 	Show DCS Transparency Interactions	نمایش برهم‌کنش‌های شفافیت DCS
+	Show Details	نمایش جزئیات
 	Show Diameter	نمایش قطر
 	Show Document Colors	نمایش رنگ‌های سند
 	Show East Asian Options	نمایش گزینه‌های آسیای شرقی
@@ -9948,6 +10033,7 @@ liquify-kind	symbols	نمادها
 @msg	symbols.add needs the source art	symbols.add به طرح منبع نیاز دارد
 	Syntax newer than ES3	نحو جدیدتر از ES3
 @msg	SyntaxError: {e}	SyntaxError: {e}
+	System fonts are removed with your system's own font tools.	قلم‌های سیستم با ابزارهای قلم خود سیستم حذف می‌شوند.
 	System Layout	چیدمان سیستم
 	System Title Bar	نوار عنوان سیستم
 	System Title Bar takes precedence over this option while it is on.	«نوار عنوان سیستم» تا وقتی روشن است بر این گزینه اولویت دارد.
@@ -10201,6 +10287,7 @@ file-filter	Templates	الگوها
 @msg	the copy was not made	رونوشت ساخته نشد
 @msg	the copy would leave the canvas	رونوشت از بوم بیرون می‌رفت
 	The corner radius the Rounded Rectangle tool draws with; changing the radius while drawing changes this value too.	شعاع گوشه‌ای که ابزار مستطیل گوشه‌گرد با آن رسم می‌کند؛ تغییر شعاع هنگام رسم این مقدار را هم تغییر می‌دهد.
+	The Craft apps only setting couldn't be applied: {error}	تنظیم «فقط برنامه‌های Craft» اعمال نشد: {error}
 @msg	the current fill is None: pick a fill or give `color`	پُرکردن جاری «هیچ» است: پُرکردنی انتخاب کنید یا `color` بدهید
 	The Curvature tool previews the curve to the pointer before you place the next point.	ابزار انحنا پیش از آنکه نقطهٔ بعدی را قرار دهید، پیش‌نمایش منحنی تا نشانگر را نشان می‌دهد.
 @msg	the curve tolerance must be from 0.01 to 10 points	تلرانس منحنی باید از ۰٫۰۱ تا ۱۰ پوینت باشد
@@ -10285,6 +10372,7 @@ file-filter	Templates	الگوها
 @msg	the document's color mode is {_1}, not RGB	حالت رنگ سند {_1} است، نه RGB
 @msg	the document's swatches hold {_1} colors; the document reduction takes at most 255	نمونه‌رنگ‌های سند {_1} رنگ دارند؛ کاهش رنگ سند حداکثر ۲۵۵ رنگ می‌پذیرد
 @msg	the DocumentPreset settings would hold more than {_1} bytes	تنظیمات DocumentPreset بیش از {_1} بایت می‌شد
+	The download setting couldn't be saved: {error}	تنظیم بارگیری ذخیره نشد: {error}
 	The drawing dragged from was reverted.	ترسیمی که از آن کشیدید بازگردانده شد.
 @msg	the drawing has no layout `{_1}` (it has {_2})	نقشه طرح‌بندی `{_1}` را ندارد (طرح‌بندی‌های آن: {_2})
 @msg	the drawing is no longer loaded	نقشه دیگر بارگذاری‌شده نیست
@@ -10362,6 +10450,7 @@ file-filter	Templates	الگوها
 @msg	the Flare Tool Options dialog is gone	کادر گفتگوی گزینه‌های ابزار درخشش دیگر باز نیست
 @msg	the Flatten Transparency dialog is closed	کادر گفتگوی تخت‌سازی شفافیت بسته است
 @msg	The fold lines are too complex to check.	خطوط تا برای بررسی بیش از حد پیچیده‌اند.
+	The font indexes can't be read: {error}	نمایه‌های قلم خوانده نمی‌شوند: {error}
 @msg	the font {_1} is not available	قلم {_1} در دسترس نیست
 @msg	the format has no file extension	قالب پسوند فایل ندارد
 @msg	the function's prototype is not an object	prototype تابع یک شیء نیست
@@ -10439,6 +10528,7 @@ file-filter	Templates	الگوها
 @msg	the import did not answer	درون‌ریزی پاسخ نداد
 @msg	the import walked more layer lists than the test allows	درون‌ریزی بیش از آنچه آزمون اجازه می‌دهد فهرست لایه پیمود
 @msg	the importer returned no objects	درون‌ریز هیچ شیئی برنگرداند
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	نمایهٔ موجود در این نشانی همان نمایه‌ای نیست که نخستین بار از آن بارگیری شد. پیش از نصب از این منبع، آن را بررسی کنید.
 @msg	the Indexed Color dialog is gone	کادر گفتگوی رنگ نمایه‌دار دیگر باز نیست
 @msg	the inset leaves artboard {i} ({_1}) no width or height	فاصلهٔ داخلی برای بوم هنری {i} ({_1}) عرض یا ارتفاعی باقی نمی‌گذارد
 @msg	the instance was not made	نمونه ساخته نشد
@@ -10830,6 +10920,8 @@ file-filter	Templates	الگوها
 @msg	the slices' descriptor nests too deep	توصیفگر برش‌ها بیش از حد تودرتو است
 @msg	the Smooth slider is not open	لغزندهٔ هموارسازی باز نیست
 @msg	The source art must be in this document	طرح منبع باید در این سند باشد
+	The source couldn't be added: {error}	منبع افزوده نشد: {error}
+	The source couldn't be removed: {error}	منبع حذف نشد: {error}
 @msg	the source does not fit in the typed array at that offset	منبع در آن آفست در آرایهٔ نوع‌دار جا نمی‌شود
 @msg	the source image has no single resolution	تصویر منبع وضوح یگانه ندارد
 @msg	the source object has no height	شیء مبدأ ارتفاع ندارد
@@ -11056,6 +11148,7 @@ file-filter	Templates	الگوها
 	This document uses no available fonts	این سند از هیچ قلم در دسترسی استفاده نمی‌کند
 @msg	This effect	این جلوه
 @msg	this export dialog is no longer open	این کادر گفتگوی برون‌بری دیگر باز نیست
+	This family comes from a source you added. Craft doesn't review it.	این خانواده از منبعی می‌آید که شما افزوده‌اید. Craft آن را بررسی نمی‌کند.
 	This file is not the plug-in installed before with this ID. It gets the settings and cache kept for that ID.	این فایل همان افزونه‌ای نیست که پیش‌تر با این شناسه نصب شده بود. تنظیمات و حافظهٔ نهانِ نگه‌داشته‌شده برای آن شناسه به آن داده می‌شود.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	این فایل بدون سازگاری PDF ذخیره شده است و داده‌های ویرایش آن خوانده نمی‌شود ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	PostScript این فایل خوانده نشد ({why}): {what}
@@ -11389,6 +11482,8 @@ file-filter	Tracing presets	پیش‌تنظیم‌های ردیابی
 	True colour needs version 2004 or later: the nearest of 256 colours is written.	رنگ واقعی به نسخهٔ ۲۰۰۴ یا جدیدتر نیاز دارد: نزدیک‌ترین رنگ از میان ۲۵۶ رنگ نوشته می‌شود.
 @msg	true or false	true یا false
 @msg	truncated	کوتاه‌شده
+	Try Again	تلاش دوباره
+	Try another name.	نام دیگری را امتحان کنید.
 	Tsume	تسومه
 	Turkish	ترکی
 	Turn Off	خاموش‌کردن
@@ -11477,6 +11572,7 @@ diagnostics	ui	رابط کاربری
 @msg	ui.glyphs.show needs a category	ui.glyphs.show به یک دسته نیاز دارد
 	Ult	نهایی
 	Umber	اُمبر
+	Unavailable	در دسترس نیست
 	Unbind Variable	لغو مقیدسازی متغیر
 	Underpainting	زیرنقاشی
 	Underpainting…	زیرنقاشی…
@@ -11708,11 +11804,14 @@ variable-kind	Unknown	ناشناخته
 	Update Links	به‌روزرسانی پیوندها
 	Update Modified Links	به‌روزرسانی پیوندهای ویرایش‌شده
 	Update Selection	به‌روزرسانی انتخاب
+	Update sources	به‌روزرسانی منابع
 	Update While Dragging	به‌روزرسانی هنگام کشیدن
 @msg	update: this is not a ScriptUI window or container	update: این پنجره یا محفظهٔ ScriptUI نیست
 @msg	Updated {_1} image(s)	{_1} تصویر به‌روز شد
 @msg	Updated {_1} linked file(s) changed on disk	{_1} فایل پیوندی تغییرکرده روی دیسک به‌روز شد
 	Updated {} image(s)	{} تصویر به‌روز شد
+	Updating system fonts	در حال به‌روزرسانی قلم‌های سیستم
+	Upstream: {url}	پروژهٔ اصلی: {url}
 	Urdu	اردو
 @msg	URIError: {e}	URIError: {e}
 	URL:	URL:
@@ -12111,6 +12210,8 @@ swatch	Yellow Green	سبز زرد
 	You finished the last tutorial in this skill.	آخرین آموزش این مهارت را به پایان رساندید.
 @msg	You must choose a side pattern.	باید یک الگوی ضلع انتخاب کنید.
 	Your browser downloads the files (several as one .zip).	مرورگر شما فایل‌ها را بارگیری می‌کند (چند فایل به‌صورت یک .zip).
+	Your system's fonts folder couldn't be updated: {error}	پوشهٔ قلم‌های سیستم شما به‌روزرسانی نشد: {error}
+	Your text	متن شما
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	تغییرات ذخیره‌نشدهٔ شما در این مرورگر نگه داشته می‌شوند: برای بازگرداندن آن‌ها صفحه را دوباره بارگذاری کنید.
 	Zero-Opacity Objects	اشیای با کدری صفر
 	Zeros	صفرها
@@ -12406,6 +12507,7 @@ variable-list-two	{0}, {1}	{0}، {1}
 @msg	{label}…	{label}…
 	{language} spelling and hyphenation need a Language pack.	املا و هجابندی {language} به بستهٔ زبان نیاز دارند.
 @msg	{len} bytes is over the {MAX_CATALOG_BYTES}-byte limit	{len} بایت از حد {MAX_CATALOG_BYTES} بایت بیشتر است
+	{list} and {n} more	{list} و {n} مورد دیگر
 @msg	{MAX_WAITING} script palette events already wait; this one was not kept	{MAX_WAITING} رویداد پالت اسکریپت از قبل در انتظارند؛ این یکی نگه داشته نشد
 @msg	{message} (no window to ask in)	{message} (پنجره‌ای برای پرسیدن وجود ندارد)
 @msg	{message}: {path}	{message}: {path}
@@ -12486,6 +12588,7 @@ variable-list-two	{0}, {1}	{0}، {1}
 @plural	{n} color|{n} colors	{n} رنگ|{n} رنگ
 @plural	{n} column|{n} columns	{n} ستون|{n} ستون
 @plural	{n} earlier line dropped|{n} earlier lines dropped	{n} خط پیشین حذف شد|{n} خط پیشین حذف شد
+@plural	{n} family|{n} families	{n} خانواده|{n} خانواده
 @plural	{n} file in {folder} {note}. Show the package folder?|{n} files in {folder} {note}. Show the package folder?	{n} فایل در {folder} {note}. پوشهٔ بسته‌بندی نمایش داده شود؟|{n} فایل در {folder} {note}. پوشهٔ بسته‌بندی نمایش داده شود؟
 @plural	{n} file in {folder}. Show the package folder?|{n} files in {folder}. Show the package folder?	{n} فایل در {folder}. پوشهٔ بسته‌بندی نمایش داده شود؟|{n} فایل در {folder}. پوشهٔ بسته‌بندی نمایش داده شود؟
 @plural	{n} file|{n} files	{n} فایل|{n} فایل
@@ -12496,6 +12599,7 @@ variable-list-two	{0}, {1}	{0}، {1}
 @plural	{n} folder|{n} folders	{n} پوشه|{n} پوشه
 @msg	{n} font file(s) are now in {folder}	{n} فایل قلم اکنون در {folder} هستند
 @msg	{n} font file(s) are now in {folder}; {failed} couldn't be added: {reason}	{n} فایل قلم اکنون در {folder} هستند؛ افزودن {failed} مورد ممکن نشد: {reason}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} منبع قلم بارگذاری نشد|{n} منبع قلم بارگذاری نشد
 @msg	{n} font(s) aren't available here: their text shows in another font	{n} قلم اینجا موجود نیستند: متنشان با قلم دیگری نمایش می‌یابد
 @plural	{n} glyph|{n} glyphs	{n} گلیف|{n} گلیف
 @msg	{n} hidden objects	{n} شیء پنهان
@@ -12527,6 +12631,8 @@ variable-list-two	{0}, {1}	{0}، {1}
 @msg	{n} slices would lie outside the canvas and were left out	{n} برش بیرون از بوم قرار می‌گرفتند و کنار گذاشته شدند
 @plural	{n} star|{n} stars	{n} ستاره|{n} ستاره
 @plural	{n} stroke|{n} strokes	{n} ضربه|{n} ضربه
+@plural	{n} style installed|{n} styles installed	{n} سبک نصب شده|{n} سبک نصب شده
+@plural	{n} style|{n} styles	{n} سبک|{n} سبک
 @msg	{n} type layers came in as pixels: the text isn't editable	{n} لایهٔ متن به‌صورت پیکسل وارد شدند: متن قابل ویرایش نیست
 @plural	{n} unnamed object left out: name it, or turn on Unnamed Objects in the panel menu.|{n} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	{n} شیء بی‌نام کنار گذاشته شد: به آن نام بدهید، یا «اشیای بی‌نام» را در منوی پنل روشن کنید.|{n} شیء بی‌نام کنار گذاشته شدند: به آن‌ها نام بدهید، یا «اشیای بی‌نام» را در منوی پنل روشن کنید.
 @plural	{n} use|{n} uses	{n} کاربرد|{n} کاربرد
@@ -12562,6 +12668,7 @@ variable-list-two	{0}, {1}	{0}، {1}
 	{size} — {file}	{size}، {file}
 	{size}, within {target}	{size}، در محدودهٔ {target}
 @msg	{source} is not a gradient	{source} گرادیان نیست
+	{source}: {error}	{source}: {error}
 @msg	{status} ({e})	{status} ({e})
 @msg	{std} files are CMYK, and the file would have colours in {_1}	فایل‌های {std} از نوع CMYK هستند، و فایل رنگ‌هایی در {_1} می‌داشت
 @msg	{std} files embed their fonts, and the file would have one that isn't	فایل‌های {std} قلم‌هایشان را جای‌گذاری می‌کنند، و فایل قلمی می‌داشت که جای‌گذاری نشده است
@@ -12640,6 +12747,8 @@ variable-list-two	{0}, {1}	{0}، {1}
 @msg	{what} would print more than {MAX_COPIES_PER_SHEET} copies on a sheet: scale it up	{what} بیش از {MAX_COPIES_PER_SHEET} نسخه روی یک برگه چاپ می‌کند: آن را بزرگ کنید
 @msg	{what} would print on more than {MAX_TILES} tiles: scale it down	{what} روی بیش از {MAX_TILES} کاشی چاپ می‌شود: آن را کوچک کنید
 @msg	{what} {i} out of range	{what} {i} خارج از محدوده
+	{what} {percent}	{what} {percent}
+	{what} {percent} %	{what} {percent}٪
 @msg	{what}.next was called on a value that is not an {what}	{what}.next روی مقداری فراخوانی شد که {what} نیست
 @msg	{what}: an invalid UnitValue cannot be converted or calculated with	{what}: با یک UnitValue نامعتبر نمی‌توان تبدیل یا محاسبه کرد
 @msg	{what}: RasterImageLocation.LINK is not available yet	{what}: مقدار RasterImageLocation.LINK هنوز موجود نیست
@@ -12670,6 +12779,7 @@ variable-list-two	{0}, {1}	{0}، {1}
 @msg	{what}: {name} is not a simple property	{what}: {name} یک ویژگی ساده نیست
 @msg	{what}: {name} is not a valid property name	{what}: {name} نام ویژگی معتبری نیست
 @msg	{what}: {name} is not an array	{what}: {name} یک array نیست
+	{what}…	{what}…
 @msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)	{why} (نمونه‌رنگ نقش {_1}؛ addon.packaging.setRoleSwatch نمونه‌رنگ دیگری انتخاب می‌کند)
 @msg	{width} × {height} pixels is too large for JPEG (at most 65535 pixels a side): lower the resolution	{width} × {height} پیکسل برای JPEG بیش از حد بزرگ است (حداکثر ۶۵۵۳۵ پیکسل در هر ضلع): وضوح را کاهش دهید
 @msg	{width} × {height} pixels is too large for Targa (at most 65535 pixels a side): lower the resolution	{width} × {height} پیکسل برای Targa بیش از حد بزرگ است (حداکثر ۶۵۵۳۵ پیکسل در هر ضلع): وضوح را کاهش دهید
