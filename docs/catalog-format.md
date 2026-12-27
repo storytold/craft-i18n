@@ -27,6 +27,8 @@ context <TAB> English source text <TAB> translation
 - **Escapes** inside a column: `\n`, `\t`, `\\`. No others.
 - `{name}` **placeholders** must appear in both the source text and the translation, in any order.
 - A trailing `…` in one needs one in the other.
+- A machine translation's stand-in for a placeholder (`PXXYZ0END`, `__PH0__`) left in a translation
+  is an error.
 - An empty translation is an error: leave the row out and the app shows English.
 - Each (context, source text) appears once per catalog.
 - Lines starting with `#` and blank lines are ignored. Windows line endings and a byte-order mark
