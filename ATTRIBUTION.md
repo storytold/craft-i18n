@@ -144,9 +144,8 @@ with OpenAI Codex assistance; that revised entry was explicitly approved by the 
 ## Russian translations (craft-i18n#382)
 
 Viacheslav Revin (@supersfera-online) contributed Russian (`ru`) catalogs and additions in
-`locales/ru/anicraft.tsv`, `locales/ru/cadcraft.tsv`, `locales/ru/common.tsv`,
-`locales/ru/pdfcraft.tsv`, `locales/ru/photocraft.tsv`, `locales/ru/texturecraft.tsv`, and
-`locales/ru/wordcraft.tsv`. The translations were drafted with AI assistance from the plain
+`locales/ru/cadcraft.tsv`, `locales/ru/common.tsv`, `locales/ru/pdfcraft.tsv`,
+`locales/ru/photocraft.tsv`, and `locales/ru/wordcraft.tsv`. The translations were drafted with AI assistance from the plain
 meaning of the English source strings and reviewed by a native Russian speaker (@supersfera-online).
 
 ## WordCraft: Arabic rows for picture, cross-reference and recovery strings
