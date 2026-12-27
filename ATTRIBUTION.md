@@ -543,3 +543,12 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## Synthetic nonstandard hyphenation test records (craft-i18n#152)
+
+The inline records in `crates/craft-i18n-tests/src/packs/hu.rs` and
+`crates/craft-i18n-tests/tests/packs.rs` were invented for craft-i18n#152
+with OpenAI Codex assistance, under this repository's MIT OR Apache-2.0 licence.
+The fictional archive metadata exercises licence inclusion and raw-byte preservation;
+it does not describe a downloaded fixture. Real language data is fetched unchanged
+from the pinned manifest sources and checked separately.

@@ -1,14 +1,14 @@
 //! Hungarian archive regressions: upstream bytes are data, never repair inputs.
 use super::*;
 
-/// A verified synthetic upstream entry, including the original replacement errors.
+/// Fictional upstream metadata for our own synthetic test bytes; never fetched.
 fn patterns(kind: Kind, bytes: &[u8]) -> Entry {
-    let commit = "4f1df64b2e8e14751aa7c2205d170ca016071315";
+    let commit = "1111111111111111111111111111111111111111";
     Entry {
         locale: "hu".into(),
         kind,
         url: format!(
-            "https://raw.githubusercontent.com/LibreOffice/dictionaries/{commit}/hu_HU/hyph_hu_HU.dic"
+            "https://raw.githubusercontent.com/example/synthetic-fixtures/{commit}/hu/hyphenation.dic"
         ),
         commit: commit.into(),
         sha256: sha256_hex(bytes),
@@ -22,19 +22,19 @@ fn patterns(kind: Kind, bytes: &[u8]) -> Entry {
 
 /// Packing preserves broken records, line endings and source checksums at any pin.
 #[test]
-fn upstream_hungarian_records_are_exact_and_unmodified() {
-    let source = b"UTF-8\r\ngic5csetek/cs=,3,1 ,1,9\r\nas5szon2y/sz=,2,1\r\n";
+fn synthetic_hungarian_archive_preserves_raw_records() {
+    let source = b"UTF-8\r\nte5fuv/e=,2,1,9\r\nlo5pim/o=,2,1 ,1,9\r\nqa5buv/az=,2,1\r\n";
     let root =
         Path::new(env!("CARGO_MANIFEST_DIR")).join("../../language-data/licences/MPL-1.1.txt");
     let texts = BTreeMap::from([("MPL-1.1".into(), std::fs::read(root).unwrap())]);
     for commit in [
-        "4f1df64b2e8e14751aa7c2205d170ca016071315",
         "1111111111111111111111111111111111111111",
+        "2222222222222222222222222222222222222222",
     ] {
         let mut nonstandard = patterns(Kind::HyphenationNonstandard, source);
         nonstandard.commit = commit.into();
         nonstandard.url = format!(
-            "https://raw.githubusercontent.com/LibreOffice/dictionaries/{commit}/hu_HU/hyph_hu_HU.dic"
+            "https://raw.githubusercontent.com/example/synthetic-fixtures/{commit}/hu/hyphenation.dic"
         );
         let standard_bytes = b"\\patterns{ba1na}\n";
         let standard = patterns(Kind::Hyphenation, standard_bytes);

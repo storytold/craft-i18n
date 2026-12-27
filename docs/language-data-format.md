@@ -78,12 +78,14 @@ gap in the pinned `craft-proof`: an unsupported feature (`craft-proof doesn't su
 (<AFF flag>)`), missing word segmentation, or suggestions too slow to use. It is a statement of fact
 about the pinned `craft-proof`, so refresh it when the pin moves.
 The full fetch/load check at craft-proof revision
-`c664fee740c5f0ec70e303f8c77d6beb17291b98` (2026-11-11) covers **80 locales**:
-**3 Excluded**, **2 hidden** (`mn`, `th`), and **75 published**. Every published
-pack loads and passes its check words and hyphenation compilation. The hidden
+`2d21b372f67b67366b393ede30eeb9056250f8d6` (2026-12-27) covers **82 locales**:
+**3 Excluded** (`eu`, `ug`, `uk`), **2 hidden** (`mn`, `th`), and **77 published-eligible**.
+All 366 manifest entries pass their pinned size and SHA-256 checks. Every published-eligible
+pack loads and passes its applicable check words and hyphenation compilation. The hidden
 packs also pass their word checks, but remain hidden for interactive-use reasons:
-Mongolian suggestions took 311–809 ms for the three check misspellings in an
-unoptimized, single-threaded Apple M3 run; Thai still needs word segmentation.
+Mongolian suggestions took 531–1054 ms for the three check misspellings (up to 8 suggestions
+per word) in an unoptimized, single-threaded Linux x86_64 AMD EPYC 9V74 run; Thai still
+needs word segmentation. This is a validation snapshot, not a new published release.
 These are a dated snapshot, not a guarantee for other revisions or machines.
 Refresh the counts and hidden reasons when the craft-proof pin changes.
 
@@ -191,16 +193,14 @@ in layout and PDF output without modifying the source text.
 
 The Hungarian file is copied byte for byte from LibreOffice/dictionaries commit
 `4f1df64b2e8e14751aa7c2205d170ca016071315`. Its archive bytes and `pack.toml`
-source SHA-256 both match the manifest, including these malformed records:
-
-- line 97192: `.mas5száz8s3zok1ni/sz=3,1,1,14`
-- line 100649: `gic5csetek/cs=,3,1 ,1,9`
-
-The shared reader logs and skips those records; it neither rewrites their bytes
-nor repairs their replacement declarations. Valid neighbouring records still
-load. This intentionally loses the special breaks for `masszázszokni` and
-`giccsetek` until upstream fixes them. No modification notice is generated.
+source SHA-256 both match the manifest, including the two malformed replacement
+records at source lines 97192 and 100649. Their declarations contain unexpected
+fields or invalid numeric fields. The shared reader logs and skips those records;
+it neither rewrites their bytes nor repairs their replacement declarations. Valid
+neighbouring records still load. The affected special breaks remain unavailable
+until upstream fixes them. No modification notice is generated.
 Original authors, notices and full selected MPL-1.1 licence remain in the pack.
+The archive and parser fixtures use invented replacement rules, not source excerpts.
 The archive regression checks byte preservation at different source pins, and
 the real generated archive is also tested through craft-font-store's installer.
 

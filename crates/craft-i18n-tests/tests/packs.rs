@@ -157,10 +157,9 @@ fn nonstandard_kind_rejects_unsupported_two_level_patterns() {
 
 #[test]
 fn nonstandard_kind_reads_headerless_replacements() {
-    let patterns =
-        hyphenation_patterns(Kind::HyphenationNonstandard, "as5szon2y/sz=,2,1\n").unwrap();
+    let patterns = hyphenation_patterns(Kind::HyphenationNonstandard, "qa5buv/az=,2,1\n").unwrap();
     let points = patterns
-        .opportunities(&"asszony".chars().collect::<Vec<_>>())
+        .opportunities(&"qabuv".chars().collect::<Vec<_>>())
         .unwrap();
     assert_eq!(points.len(), 1);
     assert_eq!(points[0].at, 2);
@@ -169,9 +168,37 @@ fn nonstandard_kind_reads_headerless_replacements() {
 
 #[test]
 fn nonstandard_kind_rejects_a_file_with_only_malformed_records() {
-    assert!(
-        hyphenation_patterns(Kind::HyphenationNonstandard, "as5szony/not-a-replacement\n").is_err()
-    );
+    for record in [
+        "te5fuv/e=,2,1,9",
+        "lo5pim/o=,2,1 ,1,9",
+        "qa5buv/not-a-replacement",
+    ] {
+        assert!(hyphenation_patterns(Kind::HyphenationNonstandard, record).is_err());
+    }
+}
+
+/// Valid synthetic rules still load when neighbouring malformed declarations are skipped.
+#[test]
+fn nonstandard_kind_skips_malformed_records_but_keeps_valid_control() {
+    let patterns = hyphenation_patterns(
+        Kind::HyphenationNonstandard,
+        "UTF-8\r\nte5fuv/e=,2,1,9\r\nlo5pim/o=,2,1 ,1,9\r\nqa5buv/az=,2,1\r\n",
+    )
+    .unwrap();
+    let points = patterns
+        .opportunities(&"qabuv".chars().collect::<Vec<_>>())
+        .unwrap();
+    assert_eq!(points.len(), 1);
+    assert_eq!(points[0].at, 2);
+    assert_eq!(points[0].suffix.as_ref(), "z");
+    for word in ["tefuv", "lopim"] {
+        assert!(
+            patterns
+                .opportunities(&word.chars().collect::<Vec<_>>())
+                .unwrap_or_default()
+                .is_empty()
+        );
+    }
 }
 
 /// The exact hu sources load through the pinned shared reader, without fetching other packs.
