@@ -296,6 +296,15 @@ committed: `language-data/manifest.toml` records each pack file's source, licenc
 licence texts from [spdx/license-list-data](https://github.com/spdx/license-list-data) @
 `31846481de7ea17d92f2f46fad76abe58b2e9bb0`, copied verbatim as each licence permits.
 
+**Synthetic nonstandard hyphenation test records (craft-i18n#152).**
+
+The inline records in `crates/craft-i18n-tests/src/packs/hu.rs` and
+`crates/craft-i18n-tests/tests/packs.rs` were invented for craft-i18n#152
+with OpenAI Codex assistance, under this repository's MIT OR Apache-2.0 licence.
+The fictional archive metadata exercises licence inclusion and raw-byte preservation;
+it does not describe a downloaded fixture. Real language data is fetched unchanged
+from the pinned manifest sources and checked separately.
+
 | File | Author | Source | Licence | Licence class | Notes |
 |---|---|---|---|---|---|
 | `language-data/en-us/hyphenation.pat` | DesignCraft contributors (generated) | trained from the Moby list by DesignCraft's patgen | Public Domain (CC0-1.0) | Embeddable | Our own Liang hyphenation patterns (no TeX patterns) |
@@ -543,12 +552,3 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
-
-## Synthetic nonstandard hyphenation test records (craft-i18n#152)
-
-The inline records in `crates/craft-i18n-tests/src/packs/hu.rs` and
-`crates/craft-i18n-tests/tests/packs.rs` were invented for craft-i18n#152
-with OpenAI Codex assistance, under this repository's MIT OR Apache-2.0 licence.
-The fictional archive metadata exercises licence inclusion and raw-byte preservation;
-it does not describe a downloaded fixture. Real language data is fetched unchanged
-from the pinned manifest sources and checked separately.
