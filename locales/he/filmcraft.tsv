@@ -42,11 +42,18 @@
 	+ Cmd	+ Cmd
 	+ Opt	+ Opt
 	0 fastest, 8 smallest	0 המהיר ביותר, 8 הקטן ביותר
+	0. Export Script text	0. ייצוא טקסט התסריט
+	1 frame ({seconds} s)	פריים אחד ({seconds} שנ׳)
+	1 result · {sources} transcribed · {missing} not transcribed	תוצאה אחת · מקורות עם תמלול: {sources} · מקורות ללא תמלול: {missing}
+	1. Import Text	1. ייבוא טקסט
 	10 Bit Black Point	נקודת שחור 10 סיביות
 	10 Bit White Point	נקודת לבן 10 סיביות
+	10-bit color	צבע בעומק 10 סיביות
 	105mm Prime	עדשת פריים 105 מ״מ
+	2. Add clips	2. הוספת קליפים
 	29.97 fps Drop-Frame	29.97 פריימים/שנייה עם דילוג פריימים (Drop-Frame)
 	29.97 fps Non Drop-Frame	29.97 פריימים/שנייה ללא דילוג פריימים (Non Drop-Frame)
+	3. Follow candles	3. מעקב אחר קווי הטייק
 	32 bit float	32 סיביות נקודה צפה
 	35mm Prime	עדשת פריים 35 מ״מ
 	3D Roll	גלגול תלת-ממדי
@@ -54,6 +61,7 @@
 	3D Spin	סחרור תלת-ממדי
 	3D Spinback	סחרור חוזר תלת-ממדי
 	4-Color Gradient	מעבר 4 צבעים
+	4. Add marks	4. הוספת סמנים
 	5.1 Media	מדיה 5.1
 	5.1 Mixdown Type	סוג מיקס 5.1
 	5.1 panner (drag the puck; double-click: front centre)	פאנר 5.1 (יש לגרור את הסמן; לחיצה כפולה: מרכז קדמי)
@@ -61,6 +69,7 @@
 	59.94 fps Drop-Frame	59.94 פריימים/שנייה עם דילוג פריימים (Drop-Frame)
 	59.94 fps Non Drop-Frame	59.94 פריימים/שנייה ללא דילוג פריימים (Non Drop-Frame)
 	A boxed label with a round pointer; move the label and the pointer follows.	תווית ממוסגרת עם מצביע עגול; הזזת התווית מזיזה את המצביע בעקבותיה.
+	A candle shows a take's row coverage. Double-click a candle or thumbnail to open Source; press Space to play.	קו טייק מציג את השורות המכוסות על ידי הטייק. לחיצה כפולה על קו טייק או על תמונה ממוזערת תפתח את מוניטור המקור; לחיצה על מקש הרווח תתחיל את הניגון.
 	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	עורך וידאו לא-ליניארי שנכתב מאפס ב-Rust טהור. חלק ממשפחת ArtCraft.
 	A cut sequence with transitions, effects and music	רצף ערוך עם מעברים, אפקטים ומוזיקה
 	A file dialog is already open	תיבת דו-שיח של קובץ כבר פתוחה
@@ -80,7 +89,9 @@
 	Action:	פעולה:
 	Active Monitor	מוניטור פעיל
 	Adaptive ({bpp} bits per pixel)	מסתגל ({bpp} סיביות לפיקסל)
+	Add a mark at the Source playhead; cues the selected candle's source if needed	הוספת סימון במיקום סמן הניגון של המקור; טעינת המקור של הטייק שנבחר לפי הצורך
 	Add a timecode row	הוספת שורת קוד זמן
+	Add Another Candle	הוספת טייק נוסף
 	Add another shortcut	הוספת קיצור דרך נוסף
 	Add Audio Submix Track	הוספת ערוץ תת-מיקס שמע
 	Add audio submix tracks	הוספת ערוצי תת-מיקס שמע
@@ -89,20 +100,22 @@
 	Add caption at playhead	הוספת כתובית במיקום סמן הניגון
 	Add captions	הוספת כתוביות
 	Add Chapter Marker…	הוספת סמן פרק…
+	Add Custom Color	הוספת צבע מותאם אישית
 	Add Edit	הוספת חיתוך עריכה
 	Add Edit to All Tracks	הוספת חיתוך עריכה לכל הערוצים
 	Add Flash Cue Marker…	הוספת סמן אות Flash…
 	Add Frame Hold	הוספת הקפאת פריים
 	Add Guide…	הוספת קו עזר…
 	Add keyframe	הוספת פריים מפתח
-	Add Lumetri Color to clip	הוספת צבע Lumetri לקליפ
 	Add Marker	הוספת סמן
 	Add Marker (M)	הוספת סמן (M)
-	Add media to your project. Drop files anywhere in the window, or choose a source below.	הוספת מדיה לפרויקט. יש לגרור קבצים לכל מקום בחלון, או לבחור מקור למטה.
 	Add New Caption Track…	הוספת ערוץ כתוביות חדש…
+	Add or edit Page on the selected line	הוספה או עריכה של מספר העמוד בשורה שנבחרה
+	Add or edit Scene on the selected line	הוספה או עריכה של הסצנה בשורה שנבחרה
 	Add Property…	הוספת מאפיין…
 	Add Range Marker	הוספת סמן טווח
 	Add Range Marker to In and Out	הוספת סמן טווח לנקודות הכניסה והיציאה
+	Add Script Mark	הוספת סימון בתסריט
 	Add to Favorites	הוספה למועדפים
 	Add Tracks	הוספת ערוצים
 	Add tracks automatically when editing source clips onto the Timeline	הוספת ערוצים אוטומטית בעת עריכת קליפי מקור אל ציר הזמן
@@ -114,6 +127,7 @@
 	Additive Dissolve	התפוגגות חיבורית
 	Additive Dissolve (Legacy)	התפוגגות חיבורית (מדור קודם)
 	Adjust Gain by:	התאמת הגבר ב:
+	Adjust Track Height:	שינוי גובה הרצועה:
 	Adjustment Layer…	שכבת התאמה…
 	After {name}	אחרי {name}
 	Aggressive	אגרסיבי
@@ -132,6 +146,7 @@
 	All Cameras	כל המצלמות
 	All Empty Tracks	כל הערוצים הריקים
 	All Events	כל האירועים
+	All Intra	קידוד תוך־תמונתי בלבד (All Intra)
 	All lines	כל השורות
 	All markers are hidden by the colour filter.	כל הסמנים מוסתרים על ידי מסנן הצבע.
 	All media is online.	כל המדיה מקוונת.
@@ -144,6 +159,8 @@
 	Alpha Blurriness	טשטוש אלפא
 	Alpha Channel	ערוץ אלפא
 	Alpha Glow	זוהר אלפא
+	Alternate Drag Speed	מהירות גרירה חלופית
+	Alternate Slider Position	מיקום חלופי של המחוון
 	Always Deinterlace	ביטול שזירה תמיד
 	Always import embedded CEA-708 closed captions with wide aspect.	יש לייבא תמיד כתוביות סמויות מוטמעות מסוג CEA-708 ביחס רחב.
 	Always override audio tags	דרוס תמיד תגי שמע
@@ -169,6 +186,7 @@
 	Anchor point	נקודת עוגן
 	Anchor to In Point	עיגון לנקודת כניסה
 	Anchor to Out Point	עיגון לנקודת יציאה
+	Animate zoom, scrolling and menus	הנפשת שינוי גודל התצוגה, גלילה ותפריטים
 	Animated GIF	GIF מונפש
 	Animated GIF 640×360	GIF מונפש 640×360
 	Anti-aliasing Quality	איכות החלקת קצוות
@@ -200,6 +218,8 @@
 	APV 422-10	APV 422-10
 	APV 422-12	APV 422-12
 	Are you sure you want to discard your changes to '{file}'?	האם לבטל את השינויים בקובץ '{file}'?
+	As Shot	כפי שצולם
+	As shot: {temperature} K, tint {tint}	כפי שצולם: {temperature} K, גוון {tint}
 	ASC CDL	ASC CDL
 	Aspect	יחס גובה-רוחב
 	Assembly	הרכבה
@@ -238,7 +258,9 @@
 	Audio Options	אפשרויות שמע
 	Audio Out	יציאת שמע
 	Audio Out Point	נקודת יציאת שמע
+	Audio output failed: playing without sound (check Settings > Audio Hardware)	פלט השמע נכשל: ההפעלה נמשכת ללא קול (יש לבדוק הגדרות > חומרת שמע)
 	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	פלט השמע נכשל: מנגן ללא קול (יש לבדוק הגדרות ▸ חומרת שמע)
+	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	פלט השמע אינו מגיב: ההפעלה נמשכת ללא קול (יש לבדוק הגדרות > חומרת שמע)
 	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	פלט השמע אינו מגיב: מנגן ללא קול (יש לבדוק הגדרות ▸ חומרת שמע)
 	Audio Previews:	תצוגות מקדימות של שמע:
 	Audio Samples	דגימות שמע
@@ -288,6 +310,7 @@
 	Automatically transcribe clips	תמלל קליפים אוטומטית
 	Automation Keyframe Optimization	מיטוב פריימי מפתח של אוטומציה
 	AV1	AV1
+	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1 דורש מקודד חומרה; לא נמצא מקודד כזה במחשב הזה, ול־FilmCraft עדיין אין מקודד AV1 תוכנתי.
 	Average Data Rate	קצב נתונים ממוצע
 	Avid DNxHR	Avid DNxHR
 	Avid DNxHR HQ	Avid DNxHR HQ
@@ -415,9 +438,17 @@
 	Cameras shown in the Multi-Camera view (uncheck to hide).	מצלמות המוצגות בתצוגה מרובת-מצלמות (יש לבטל סימון להסתרה).
 	Cancel Dynamic Trim	ביטול קיצוץ דינמי
 	Cancel Queued Export	ביטול ייצוא בתור
+	Cancel relink	ביטול קישור מחדש
 	Cancelled	בוטל
+	Candle Color	צבע הטייק
+	Candle color	צבע הטייק
+	Cannot check export destination: {e}	לא ניתן לבדוק את יעד הייצוא: {e}
 	Cannot open {dir}: {e}	לא ניתן לפתוח את {dir}: {e}
+	Cannot read script as UTF-8 text: {error}	לא ניתן לקרוא את התסריט כטקסט UTF-8: {error}
+	Cannot read script: {error}	לא ניתן לקרוא את התסריט: {error}
 	Capitalisation	אותיות רישיות
+	Caption Export Settings	הגדרות ייצוא כתוביות
+	Caption Track	רצועת כתוביות
 	Caption track options	אפשרויות ערוץ כתוביות
 	Caption Tracks	ערוצי כתוביות
 	Captions	כתוביות
@@ -460,10 +491,14 @@
 	Channel Volume	עוצמת שמע של ערוץ
 	Channel {n}	ערוץ {n}
 	Chaos	כאוס
+	Chapter Marker	סמן פרק
 	Chebyshev	צ'בישב (Chebyshev)
 	Checker Wipe	מחיקת משבצות
 	Chinese	סינית
 	Choke	צמצום קצה (Choke)
+	Choose a script	בחירת תסריט
+	Choose Color…	בחירת צבע…
+	Choose linked take ({count})	בחירת טייק מקושר ({count})
 	Chorus	קורוס (Chorus)
 	Chorus/Flanger	קורוס/פלנג'ר
 	Chroma	כרומה
@@ -486,6 +521,7 @@
 	Clear In and Out	ניקוי נקודות כניסה ויציאה
 	Clear Markers	ניקוי סמנים
 	Clear Muddiness	ניקוי עמימות צליל
+	Clear Offscreen	ביטול סימון מחוץ לפריים
 	Clear Out	ניקוי נקודת יציאה
 	Clear Poster Frame	ניקוי פריים מייצג
 	Clear Recent Directories	ניקוי תיקיות אחרונות
@@ -495,6 +531,7 @@
 	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	יש ללחוץ על תא קיצור הדרך של פקודה והקש על מקשים להקצאה; + מוסיף קיצור דרך נוסף.
 	Click a key on the keyboard to see its shortcuts	יש ללחוץ על מקש במקלדת כדי לראות את קיצורי הדרך שלו
 	Click in the Program monitor to place mask points (drag for curves); click the first point or press Enter to close	יש ללחוץ במוניטור התוכנית להצבת נקודות מסכה (גרירה ליצירת עקומות); יש ללחוץ על הנקודה הראשונה או להקיש Enter לסגירה
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	לחיצה למעבר למיקום במקור; גרירה עם Command/Ctrl להעברת הסימון לשורה אחרת בתסריט
 	Click to select all clips to the left in all tracks. Shift-click for a single track.	יש ללחוץ לבחירת כל הקליפים משמאל בכל הערוצים. Shift+לחיצה לערוץ בודד.
 	Click to select all clips to the right in all tracks. Shift-click for a single track.	יש ללחוץ לבחירת כל הקליפים מימין בכל הערוצים. Shift+לחיצה לערוץ בודד.
 	Click to select, or click in empty space and drag to marquee select. Use Shift, Alt, and Ctrl for other options.	יש ללחוץ לבחירה, או ללחוץ בשטח ריק ולגרור לבחירת תיבה. ניתן להשתמש ב-Shift, Alt ו-Ctrl לאפשרויות נוספות.
@@ -520,6 +557,7 @@
 	Clip Volume	עוצמת שמע של קליפ
 	Clip {n}	קליפ {n}
 	Clip: {name}	קליפ: {name}
+	Clip: {settings}	קליפ: {settings}
 	Clipping	קטימה (Clipping)
 	Clips	קליפים
 	Clock Wipe	מחיקת מחוג שעון
@@ -537,6 +575,7 @@
 	Codec: {codec}	מקודד: {codec}
 	Cold Mono	מונו קר
 	Collect Files and Copy to New Location	איסוף קבצים והעתקה למיקום חדש
+	Collecting system information…	איסוף מידע על המערכת…
 	Color & Alpha	צבע ואלפא
 	Color 1	צבע 1
 	Color 2	צבע 2
@@ -563,6 +602,8 @@
 	Color/Gray	צבע/אפור
 	Colour Space	מרחב צבע
 	Column order	סדר עמודות
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	גרירה עם Command (Mac) או Ctrl (Windows) לשינוי אורך הטייק
+	Comment Marker	סמן הערה
 	Comments:	הערות:
 	Comparison View	תצוגת השוואה
 	Complexity	מורכבות
@@ -578,6 +619,7 @@
 	Compression Level	רמת דחיסה
 	Compressor	מדחס (Compressor)
 	Configure…	הגדרה…
+	Confirm Same Footage and Relink	אישור שזהו אותו חומר מצולם וקישור מחדש
 	Conflict: {key} is assigned to {commands} ({ctx})	התנגשות: {key} מוקצה אל {commands} ({ctx})
 	Consolidate and Transcode	איחוד והמרת קידוד
 	Consolidate Duplicates	איחוד כפילויות
@@ -594,9 +636,12 @@
 	Cool, desaturated and punchy	קריר, מופחת רוויה וחד
 	Copy and Create Proxies	העתקה ויצירת קובצי פרוקסי
 	Copy Paste Includes Sequence Markers	העתקה והדבקה כוללות סמני רצף
+	Copy these details into your bug report.	יש להעתיק פרטים אלה לדיווח על התקלה.
 	Core Width	רוחב ליבה
 	Corner Pin	הצמדת פינות
 	Corner Radius	רדיוס פינה
+	Could not open the search result: {error}	לא ניתן לפתוח את תוצאת החיפוש: {error}
+	Couldn't copy the system information: {error}	לא ניתן היה להעתיק את מידע המערכת: {error}
 	Couldn't open your web browser	לא ניתן היה לפתוח את דפדפן האינטרנט
 	Count	ספירה
 	Countdown Sound Cues	צלילי ספירה לאחור
@@ -671,8 +716,10 @@
 	days	ימים
 	Decay	דעיכה
 	Decay Time (RT60)	זמן דעיכה (RT60)
+	Decode Quality	איכות הפענוח
 	Decoded frames held for the monitors and thumbnails: {used} of {budget}.	פריימים מפוענחים השמורים עבור המוניטורים והתמונות הממוזערות: {used} מתוך {budget}.
 	Decoders	מפענחים
+	Decouple Edges	ניתוק הקישור בין הקצוות
 	Decrease Audio Tracks Height	הקטנת גובה ערוצי שמע
 	Decrease Clip Volume	הנמכת עוצמת שמע של קליפ
 	Decrease Clip Volume Many	הנמכת עוצמת שמע של קליפ משמעותית
@@ -711,13 +758,19 @@
 	Delete files older than	מחיקת קבצים הישנים מ-
 	Delete Graphic Layer	מחיקת שכבה גרפית
 	Delete Guide Template	מחיקת תבנית קווי עזר
+	Delete Line	מחיקת שורה
+	Delete Mark	מחיקת סימון
+	Delete Marker	מחיקת סמן
+	Delete Markers	מחיקת סמנים
 	Delete Media Cache Files	מחיקת קובצי מטמון מדיה
 	Delete oldest files when the cache exceeds	מחיקת הקבצים הישנים ביותר כאשר המטמון חורג מ-
 	Delete Preset	מחיקת הגדרה קבועה מראש
+	Delete Redoable Actions	מחיקת פעולות שאפשר לבצע מחדש
 	Delete Render Files	מחיקת קובצי רינדור
 	Delete Render Files In to Out	מחיקת קובצי רינדור מנקודת הכניסה עד היציאה
 	Delete Search Bin	מחיקת סל חיפוש
 	Delete selected captions	מחיקת כתוביות נבחרות
+	Delete the dimmed actions after the current state? They cannot be redone.	למחוק את הפעולות המעומעמות שאחרי המצב הנוכחי? לא ניתן יהיה לבצע אותן מחדש.
 	Delete this preset	מחיקת הגדרה קבועה מראש זו
 	Delete Tracks	מחיקת ערוצים
 	Delete Tracks…	מחיקת ערוצים…
@@ -729,6 +782,7 @@
 	Demo footage	חומר גלם להדגמה
 	Demo Project	פרויקט הדגמה
 	Demo project	פרויקט הדגמה
+	Demosaic	פענוח מוזאיקה
 	DeNoise	הפחתת רעש (DeNoise)
 	Denoise	הפחתת רעש
 	DeReverb	הפחתת הדהוד (DeReverb)
@@ -777,10 +831,13 @@
 	Distribute Vertically	פיזור אנכית
 	Do not delete cache files automatically	ללא מחיקה אוטומטית של קובצי מטמון
 	Docking Action	פעולת עיגון
+	DOCX Document (.docx)	מסמך DOCX (.docx)
 	Does Not Contain	אינו מכיל
 	Don't label speakers	ללא תיוג דוברים
 	Dot Color	צבע נקודה
 	Double-click a sequence in the Project panel to open it here.	לחיצה כפולה על רצף בחלונית הפרויקט פותחת אותו כאן.
+	Double-click to edit Page	לחיצה כפולה לעריכת מספר העמוד
+	Double-click to edit Scene	לחיצה כפולה לעריכת הסצנה
 	Download Speech Model	הורדת מודל דיבור
 	DPX	DPX
 	DPX Sequence	רצף DPX
@@ -792,6 +849,8 @@
 	Drag an edit point to roll it: the out of one clip and the in of the next move together.	יש לגרור נקודת עריכה לגלגול: נקודת היציאה של קליפ אחד ונקודת הכניסה של הבא זזות יחד.
 	Drag inward to round the corners	יש לגרור פנימה לעיגול הפינות
 	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	יש לגרור את הקצה של קליפ מוזיקה כדי לערוך אותו מחדש למשך החדש בפעמות מוזיקליות תואמות.
+	Drag to change script wrapping	גרירה לשינוי גלישת השורות בתסריט
+	Drag to change the script's left margin	גרירה לשינוי השוליים השמאליים של התסריט
 	Drag to scroll the timeline.	יש לגרור לגלילת ציר הזמן.
 	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	גרירה: הזזה · Alt+לחיצה: חלק/פינה · Cmd+לחיצה: מחיקה
 	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	גרירה: הזזה · Alt+לחיצה: חלק/פינה · Ctrl+לחיצה: מחיקה
@@ -806,6 +865,7 @@
 	Duck Under Voice and Effects	הנמכה מתחת לקול ואפקטים
 	Ducking	הנמכה אוטומטית (Ducking)
 	Duration:	משך:
+	Duration: {tc}	משך: {tc}
 	DVCPRO HD (1.5)	DVCPRO HD (1.5)
 	Dynamic Audio Waveforms	צורות גל שמע דינמיות
 	Dynamic Link	קישור דינמי
@@ -835,6 +895,10 @@
 	Edit Caption Text	עריכת טקסט כתובית
 	Edit Columns	עריכת עמודות
 	Edit Columns…	עריכת עמודות…
+	Edit Line	עריכת שורה
+	Edit Marker	עריכת סמן
+	Edit Markers	עריכת סמנים
+	Edit Marker…	עריכת סמן…
 	Edit Narration	עריכת קריינות
 	Edit Offline File	עריכת קובץ לא מקוון
 	Edit Offline…	עריכת קובץ לא מקוון…
@@ -852,13 +916,16 @@
 	Empty tracks	ערוצים ריקים
 	Enable clip and XMP metadata linking	הפעלת קישור מטא-נתונים של קליפ ו-XMP
 	Enable developer mode	הפעלת מצב מפתח
+	Enable External Video Output	הפעלת פלט וידאו חיצוני
 	Enable hardware accelerated decoding (requires restart)	הפעלת פענוח מואץ חומרה (דורש הפעלה מחדש)
+	Enable hardware two-pass / multipass rate control	הפעלת בקרת קצב סיביות בחומרה בשני מעברים או יותר
 	Enable HSL Secondary	הפעלת HSL משני
 	Enable language auto-detection	הפעלת זיהוי שפה אוטומטי
-	Enable Mercury Transmit	הפעלת Mercury Transmit
+	Enable lookahead frame analysis	הפעלת ניתוח פריימים מראש
 	Enable ProRes hardware accelerated encoding, if available	הפעלת קידוד ProRes מואץ חומרה, אם זמין
 	Enable proxies	הפעלת קובצי פרוקסי
 	Enable Remix	הפעלת רמיקס
+	Enable spatial adaptive quantization	הפעלת כימות מרחבי מסתגל
 	Enable track for recording	הפעלת ערוץ להקלטה
 	Encapsulate	כימוס (Encapsulate)
 	Encoder	מקודד
@@ -870,6 +937,7 @@
 	End Off Screen	סיום מחוץ למסך
 	End Point	נקודת סיום
 	End:	סיום:
+	End: {tc}	סיום: {tc}
 	Ends With	מסתיים ב-
 	Enhance Speech	שיפור דיבור
 	Entire Source	כל המקור
@@ -881,6 +949,7 @@
 	EssentialSound	שמע חיוני
 	Estimated file size: {size}	גודל קובץ משוער: {size}
 	Events	אירועים
+	Every frame a keyframe (edit-friendly, larger files)	כל פריים הוא פריים מפתח (נוח לעריכה, קבצים גדולים יותר)
 	Evolution	התפתחות
 	Evolution Options	אפשרויות התפתחות
 	Exact name matches only	התאמות שם מדויקות בלבד
@@ -903,6 +972,7 @@
 	Export presets	הגדרות ייצוא קבועות מראש
 	Export Preset…	ייצוא הגדרה קבועה מראש…
 	Export the labels to a preset file…	ייצוא התוויות לקובץ הגדרה קבועה מראש…
+	Export Transcript…	ייצוא תמלול…
 	Export: no file chosen (agents: export.presets.export {path, names})	ייצוא: לא נבחר קובץ (סוכנים: export.presets.export {path, names})
 	Export: no file chosen (agents: shortcuts.export {path})	ייצוא: לא נבחר קובץ (סוכנים: shortcuts.export {path})
 	Exported graphics template to {path}	תבנית הגרפיקה יוצאה אל {path}
@@ -921,6 +991,7 @@
 	Extract selected text	חילוץ טקסט נבחר
 	Eyedropper (pick a color from the Program monitor)	טפטפת (בחירת צבע ממוניטור התוכנית)
 	Eyedropper: no picture to sample	טפטפת: אין תמונה לדגימה
+	Eyedropper: the clip's effects changed; arm it again	טפטפת: האפקטים של הקליפ השתנו; יש להפעיל אותה מחדש
 	Face Detection (protect skin tones)	זיהוי פנים (הגנה על גווני עור)
 	Fade	עמעום
 	Fade In	עמעום בכניסה (Fade In)
@@ -931,6 +1002,8 @@
 	Failed: {e}	נכשל: {e}
 	Falloff	דעיכה הדרגתית (Falloff)
 	Far Away	ממרחק רב
+	Fast (bilinear)	מהיר (דו-ליניארי)
+	Fast Timeline Scroll:	גלילה מהירה בציר הזמן:
 	Faster Motion	תנועה מהירה יותר
 	Faux Bold	הדגשה מדומה
 	Faux Italic	הטיה מדומה
@@ -956,6 +1029,7 @@
 	File Types Displayed	סוגי קבצים מוצגים
 	File…	קובץ…
 	Fill Background	מילוי רקע
+	Fill Clips	מילוי קליפים
 	Fill Color	צבע מילוי
 	Fill frame	מילוי מסגרת
 	Fill Left with Right	מילוי שמאל בימין
@@ -969,6 +1043,7 @@
 	Film Emulation	הדמיית סרט צילום
 	Film Roll	גלגול סרט צילום
 	FilmCraft always composites in linear light	FilmCraft תמיד משלבת באור ליניארי
+	FilmCraft cannot confirm this is the same footage used by linked Script takes.	ל־FilmCraft אין אפשרות לוודא שזהו אותו חומר מצולם המשמש את הטייקים המקושרים לתסריט.
 	FilmCraft Graphics Template	תבנית גרפיקה של FilmCraft
 	FilmCraft Help…	עזרה של FilmCraft…
 	FilmCraft hit an error	FilmCraft נתקלה בשגיאה
@@ -983,9 +1058,14 @@
 	Filter Resonance	תהודת מסנן
 	Final Cut Pro XML…	Final Cut Pro XML…
 	Final Delay	השהיה סופית
+	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	ייצוא מ-Final Draft:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).
 	Find Edges	איתור קצוות
+	Find in Project	חיפוש בפרויקט
+	Find in Script	חיפוש בתסריט
 	Find in:	חיפוש ב:
+	Find spoken words in any transcribed source, including unused clips.	חיפוש מילים שנאמרו בכל מקור שתומלל, כולל קליפים שאינם בשימוש.
 	first marker	סמן ראשון
+	Fit oversized media	הקטנת מדיה החורגת מגודל המסגרת
 	Fit to frame	התאמה למסגרת
 	FLAC	FLAC
 	FLAC (lossless)	FLAC (ללא איבוד איכות)
@@ -1013,7 +1093,6 @@
 	Font family	משפחת גופנים
 	Font Style	סגנון גופן
 	Fonts used in the project:	גופנים בשימוש בפרויקט:
-	For color management parameters, go to the Settings tab in the Lumetri Color panel.	עבור פרמטרים של ניהול צבע, יש לעבור לכרטיסיית ההגדרות בחלונית הצבע של Lumetri.
 	Forest	יער
 	Format and size	תבנית וגודל
 	Four Scopes (RGB, 8 bit)	ארבעה מחוונים (RGB, 8 סיביות)
@@ -1058,6 +1137,8 @@
 	Front + Rear + LFE	קדמי + אחורי + LFE
 	Front Only	קדמי בלבד
 	Full screen	מסך מלא
+	Full Screen on Monitor	מסך מלא בצג נבחר
+	Full Screen Program Monitor	מוניטור התוכנית במסך מלא
 	Fuzz	דיסטורשן (Fuzz)
 	Gain	הגבר (Gain)
 	Gamut Warning Color	צבע אזהרת טווח צבעים
@@ -1078,6 +1159,7 @@
 	Generating waveform…	יצירת צורת גל…
 	Get Media File Properties for	קבלת מאפייני קובץ מדיה עבור
 	Get Project Notes	קבלת הערות פרויקט
+	Get started with Script	צעדים ראשונים בחלון התסריט
 	Ghosts	דמויות רפאים
 	Glint	נצנוץ
 	Glitch	תקלה דיגיטלית (Glitch)
@@ -1128,7 +1210,6 @@
 	Graphic Equalizer (10 Bands)	אקולייזר גרפי (10 תחומים)
 	Graphic Equalizer (20 Bands)	אקולייזר גרפי (20 תחומים)
 	Graphic Equalizer (30 Bands)	אקולייזר גרפי (30 תחומים)
-	Graphics and Titles	גרפיקה וכותרות
 	Graphics problem: switched to software compositing	בעיית גרפיקה: הועבר לשילוב בתוכנה
 	Graphics text search arrives with M10.1–M10.2	חיפוש טקסט בגרפיקה יגיע בגרסאות M10.1–M10.2
 	Graphics…	גרפיקה…
@@ -1160,6 +1241,7 @@
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	H.264 בגודל המסגרת ובקצב הפריימים של הרצף; 0.1 סיביות לפיקסל
 	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	H.264 בגודל המסגרת ובקצב הפריימים של הרצף; קצב הסיביות מותאם לגודל המסגרת (0.2 סיביות לפיקסל)
 	H.265 (HEVC)	H.265 (HEVC)
+	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	H.265 (HEVC) דורש מקודד חומרה (NVENC בכרטיסי NVIDIA או VideoToolbox ב־macOS); לא נמצא מקודד כזה במחשב הזה, ול־FilmCraft עדיין אין מקודד H.265 תוכנתי. יש לבחור H.264 או ProRes במקום זאת.
 	Half Saturation	חצי רוויה
 	Handle Frames:	פריימי שוליים (Handles):
 	Hard Clip	קטימה חדה
@@ -1177,6 +1259,7 @@
 	HDR Range	טווח HDR
 	HDR Specular	בוהק HDR
 	HDR White	לבן HDR
+	HDR10 base layer	שכבת בסיס HDR10
 	Head	ראש
 	Head and Tail	ראש וזנב
 	Head Size	גודל ראש
@@ -1184,6 +1267,8 @@
 	Hide All Caption Tracks	הסתרת כל ערוצי הכתוביות
 	Hide Back Face	הסתרת פאה אחורית
 	Hide FilmCraft	הסתרת FilmCraft
+	Hide Slider	הסתרת המחוון
+	High (gradient-corrected)	גבוה (עם תיקון גרדיאנט)
 	High contrast with held highlights and deep shadows	ניגודיות גבוהה עם שמירה על אזורים בהירים וצללים עמוקים
 	High Cutoff	תדר קיטעון גבוה
 	High Frequency Cut	חיתוך תדרים גבוהים
@@ -1204,8 +1289,10 @@
 	Highlight Threshold	סף אזורים בהירים
 	Highlight Tint	גוון אזורים בהירים
 	Highlights Lightness	בהירות אור באזורים בהירים
+	Highlights: clipped (highlight recovery is not available yet)	אזורים בהירים: חתוכים (שחזור אזורים בהירים עדיין אינו זמין)
 	Highpass	מעביר גבוהים (Highpass)
 	Hindi digits	ספרות הינדיות
+	HLG base layer	שכבת בסיס HLG
 	HLS Vectorscope + Histogram	וקטורסקופ HLS + היסטוגרמה
 	Hold	החזקה
 	Hold Filters	מסנני הקפאה
@@ -1228,8 +1315,10 @@
 	Hue vs Hue	גוון מול גוון
 	Hue vs Luma	גוון מול בהירות (Luma)
 	Hue vs Sat	גוון מול רוויה
+	HWPX Document (.hwpx)	מסמך HWPX (.hwpx)
 	I/O Buffer Size	גודל מאגר קלט/פלט
 	Icon View	תצוגת סמלים
+	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	אם זהו אותו חומר מצולם, יש לאשר את הקישור מחדש כדי לשמור על הסימונים. אחרת יש לבטל ולהחליף את הטייקים בתסריט.
 	Ignore Alpha	התעלמות מאלפא
 	Ignore Audio	התעלמות משמע
 	Ignore Hours	התעלמות משעות
@@ -1247,6 +1336,7 @@
 	Import Image Sequence…	ייבוא רצף תמונות…
 	Import numbered stills as image sequences	ייבוא תמונות ממוספרות כרצפי תמונות
 	Import Presets…	ייבוא הגדרות קבועות מראש…
+	Import Text…	ייבוא טקסט…
 	Import: no file chosen (agents: export.presets.import {path})	ייבוא: לא נבחר קובץ (סוכנים: export.presets.import {path})
 	Import: no file chosen (agents: shortcuts.import {path})	ייבוא: לא נבחר קובץ (סוכנים: shortcuts.import {path})
 	Imported “{name}”	יובא “{name}”
@@ -1265,6 +1355,8 @@
 	Include Handles:	הכללת שוליים (Handles):
 	Include Preview Files	הכללת קובצי תצוגה מקדימה
 	Include Proxies	הכללת קובצי פרוקסי
+	Include speaker names	כלילת שמות הדוברים
+	Include timecodes	כלילת קודי זמן
 	Incoming	נכנס
 	Increase Audio Tracks Height	הגדלת גובה ערוצי שמע
 	Increase Clip Volume	הגברת עוצמת שמע של קליפ
@@ -1287,6 +1379,7 @@
 	Insert and overwrite sequences as nests or individual clips	הכנסה ודריסה של רצפים כרצפים מקוננים או כקליפים בודדים
 	Insert Edit	עריכת הכנסה
 	Insert Frame Hold Segment	הכנסת מקטע הקפאת פריים
+	Insert Line Below	הוספת שורה מתחת
 	Inset	שקוע
 	Inside Color	צבע פנימי
 	Install Motion Graphics Template (.fcgt)	התקנת תבנית גרפיקה בתנועה (.fcgt)
@@ -1299,6 +1392,7 @@
 	Interpret Footage	פרשנות חומר גלם
 	Interpret Footage…	פרשנות חומר גלם…
 	Intro Duration	משך פתיח
+	Invalid duration	משך לא תקין
 	Inverse Falloff	דעיכה הפוכה
 	Invert Alpha	היפוך אלפא
 	Invert Blur	היפוך טשטוש
@@ -1320,6 +1414,7 @@
 	Join Through Edits	איחוד חיתוכים רציפים
 	JPEG	JPEG
 	JPEG Sequence	רצף JPEG
+	Jump to {caption} label	מעבר לתווית {caption}
 	Kaleidoscope	קליידוסקופ
 	Keep a recovery copy of unsaved changes	שמירת עותק שחזור של שינויים שלא נשמרו
 	Key	מפתח
@@ -1353,6 +1448,8 @@
 	Left Align Text	יישור טקסט לשמאל
 	Left align text	יישור טקסט לשמאל
 	Left channel to device output	ערוץ שמאל לפלט ההתקן
+	Left click is reserved for controlling the application and cannot be assigned.	לחיצה בלחצן השמאלי שמורה לשליטה ביישום ולא ניתן להקצות אותה.
+	Left margin	שוליים שמאליים
 	Left to right	משמאל לימין
 	Legacy	מדור קודם
 	Legal Range Squeeze	דחיסה לטווח תקני (Legal Range)
@@ -1382,6 +1479,7 @@
 	Limiter Release	שחרור מגביל
 	Limiter Threshold	סף מגביל
 	Line Thickness	עובי קו
+	Line {current} of {total}	שורה {current} מתוך {total}
 	Linear Dodge (Add)	הבהרה ליניארית (חיבור)
 	Linear keyframe thinning	דילול ליניארי של פריימי מפתח
 	Linear Ramp	מעבר הדרגתי ליניארי
@@ -1408,6 +1506,7 @@
 	Look	מראה (Look)
 	Look LUT	טבלת LUT למראה
 	Look-Ahead Time	זמן צפייה קדימה
+	Lookahead	ניתוח פריימים מראש
 	Loop	לולאה
 	Loop marked range	ניגון בלולאה של הטווח המסומן
 	Looping GIF, 640×360 at 15 fps	GIF בלולאה, 640×360 ב-15 פריימים/שנייה
@@ -1439,10 +1538,6 @@
 	Luma Min / Max	בהירות מזערית / מרבית
 	Luma Source	מקור בהירות
 	Luma vs Sat	בהירות מול רוויה
-	Lumetri	Lumetri
-	Lumetri Color	צבע Lumetri
-	Lumetri Presets	הגדרות Lumetri קבועות מראש
-	Lumetri Scopes	מחווני Lumetri
 	Luminance Threshold	סף בהירות
 	LUT	LUT
 	Magnify	הגדלה
@@ -1461,6 +1556,7 @@
 	Make {n} selected clip(s) offline. Their clips show the offline slate until you link them again.	הפיכת {n} קליפים נבחרים ללא מקוונים. הקליפים יציגו שקופית 'לא מקוון' עד לקישורם מחדש.
 	Makeup	פיצוי הגבר (Makeup)
 	Male	זכר
+	Manage Colors	ניהול צבעים
 	Manage Guides	ניהול קווי עזר
 	Manage Guides…	ניהול קווי עזר…
 	Manage Saved View Presets	ניהול הגדרות תצוגה שמורות
@@ -1472,12 +1568,15 @@
 	Mark In	סימון נקודת כניסה
 	Mark In (Hover Scrub)	סימון נקודת כניסה (גרירה בריחוף)
 	Mark In (I)	סימון נקודת כניסה (I)
+	Mark Offscreen	סימון מחוץ לפריים
+	Mark or clear the selected candle rows as off-screen	סימון או ביטול סימון מחוץ לפריים בשורות הטייק שנבחרו
 	Mark Out	סימון נקודת יציאה
 	Mark Out (Hover Scrub)	סימון נקודת יציאה (גרירה בריחוף)
 	Mark Out (O)	סימון נקודת יציאה (O)
 	Mark Selection	סימון בחירה
 	Mark Split	סימון פיצול
 	Marker	סמן
+	Marker Color:	צבע סמן:
 	Markers	סמנים
 	Mask Only	מסכה בלבד
 	Master Amplitude	משרעת ראשית
@@ -1514,6 +1613,7 @@
 	Maximum Reduction	הפחתה מרבית
 	Maximum Render Quality	איכות רינדור מרבית
 	Maximum Scale	קנה מידה מרבי
+	Maximum Zoom Level	רמת הגדלה מרבית
 	MB	MB
 	Media	מדיה
 	Media Analysis	ניתוח מדיה
@@ -1571,6 +1671,7 @@
 	Minor Radius	רדיוס משני
 	minute(s)	דקות
 	Mirror Alternate	שיקוף לסירוגין
+	Mirror Sliders:	היפוך מיקום המחוונים:
 	Missing font replacement	החלפת גופן חסר
 	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT או Apache-2.0. גופנים: Inter, Noto Serif ו-JetBrains Mono (SIL OFL 1.1).
 	Miter join	חיבור חד
@@ -1607,6 +1708,8 @@
 	Move All Video Targets Down	הזזת כל יעדי הווידאו למטה
 	Move All Video Targets Up	הזזת כל יעדי הווידאו למעלה
 	Move clips to the lowest track possible	העברת קליפים לערוץ הנמוך ביותר האפשרי
+	Move Left	הזזה שמאלה
+	Move Right	הזזה ימינה
 	Move Selection Down	הזזת בחירה למטה
 	Move Selection End	הזזת בחירה לסוף
 	Move Selection Home	הזזת בחירה להתחלה
@@ -1634,6 +1737,7 @@
 	Multiband Compressor	מדחס מרובה-תחומים
 	Multicam	מרובה-מצלמות
 	Multichannel Mono Media	מדיה מרובת-ערוצי מונו
+	Multipass	ריבוי מעברים
 	Multiple Clips Selected	נבחרו קליפים מרובים
 	Multiplexer	ממרבב (Multiplexer)
 	Multitap Delay	השהיה מרובת-נקישות (Multitap Delay)
@@ -1665,6 +1769,7 @@
 	Navigate to Previous Line	ניווט לשורה הקודמת
 	Navigate to Previous Word	ניווט למילה הקודמת
 	Navigate to Start of Segment	ניווט להתחלת המקטע
+	Needs analysis	נדרש ניתוח
 	Neon Color	צבע ניאון
 	Neon Wipe	מחיקת ניאון
 	Nested Sequence Name	שם רצף מקונן
@@ -1690,6 +1795,7 @@
 	New {format} track	ערוץ {format} חדש
 	Next in Sequence	הבא ברצף
 	Next in Track	הבא בערוץ
+	Next match (Enter)	התוצאה הבאה (Enter)
 	Next Multi-Camera Page	העמוד הבא בתצוגה מרובת-מצלמות
 	Next to original media files	לצד קובצי המדיה המקוריים
 	Next to the media	לצד המדיה
@@ -1700,6 +1806,7 @@
 	No candidates yet — Search a folder or Locate the file.	אין התאמות עדיין — ניתן לחפש בתיקייה או לאתר את הקובץ.
 	No captions on this track. Press + to add one at the playhead.	אין כתוביות בערוץ זה. יש ללחוץ על + להוספת כתובית במיקום סמן הניגון.
 	no Chinese font is installed on this system; the interface stays in English	לא מותקן גופן סיני במערכת זו; הממשק נשאר באנגלית
+	no compatible base layer	אין שכבת בסיס תואמת
 	No contributor data was built into this copy.	לא נכללו נתוני תורמים בעותק זה.
 	No effects	ללא אפקטים
 	No events.	אין אירועים.
@@ -1708,15 +1815,24 @@
 	no GPU adapter: the CPU compositor is used	אין מתאם GPU: נעשה שימוש במשלב ה-CPU
 	no Japanese font is installed on this system; the interface stays in English	לא מותקן גופן יפני במערכת זו; הממשק נשאר באנגלית
 	no Korean font is installed on this system; the interface stays in English	לא מותקן גופן קוריאני במערכת זו; הממשק נשאר באנגלית
+	No markers	אין סמנים
 	No markers. Press M to add one.	אין סמנים. יש להקיש M להוספת סמן.
+	No matches	לא נמצאו תוצאות
 	No matching captions.	אין כתוביות תואמות.
+	No matching text.	לא נמצא טקסט תואם.
+	No matching words.	לא נמצאו מילים תואמות.
 	No model credits were built into this copy.	לא נכללו קרדיטים למודלים בעותק זה.
 	No Motion	ללא תנועה
 	No multi-camera clip at the playhead	אין קליפ מרובה-מצלמות במיקום סמן הניגון
 	No plugins are installed. Changes will take effect the next time you start FilmCraft.	לא מותקנים תוספים. השינויים ייכנסו לתוקף בפעם הבאה שתפעיל את FilmCraft.
+	No save dialog is available; run the command with a `path`.	תיבת דו-שיח לשמירה אינה זמינה; יש להפעיל את הפקודה עם `path`.
+	No saved colors	אין צבעים שמורים
 	No saved guide templates.	אין תבניות קווי עזר שמורות.
 	No Scroll	ללא גלילה
+	No sequence open	אין רצף פתוח
+	No source clip open	אין קליפ מקור פתוח
 	No templates match.	אין תבניות תואמות.
+	No text graphics in this sequence. Add text with the Type tool.	אין גרפיקת טקסט ברצף הזה. יש להוסיף טקסט באמצעות כלי הטקסט.
 	Noise & Grain	רעש וגרעיניות
 	Noise (Legacy)	רעש (מדור קודם)
 	Noise Level	רמת רעש
@@ -1741,7 +1857,9 @@
 	Notch 6	חריץ (Notch) 6
 	Notch Filter	מסנן חריץ (Notch Filter)
 	Notch Width	רוחב חריץ
+	Notes	הערות
 	Notes for this project: to-dos, instructions, frame numbers… Saved with the project.	הערות לפרויקט זה: משימות, הנחיות, מספרי פריימים… נשמרות עם הפרויקט.
+	Nothing exported: another project or sequence opened meanwhile	לא בוצע ייצוא: בינתיים נפתח פרויקט אחר או רצף אחר
 	Nothing found with that name.	לא נמצא דבר בשם זה.
 	Nothing is assigned to this key	דבר אינו מוקצה למקש זה
 	Nudge Clip Selection Down	הזזת בחירת קליפים למטה
@@ -1789,6 +1907,7 @@
 	Opacity 0 → 100 % over the first second	אטימות 0 → 100% במהלך השנייה הראשונה
 	Opacity 100 → 0 % over the last second	אטימות 100 → 0% במהלך השנייה האחרונה
 	Open a sequence to export	יש לפתוח רצף לייצוא
+	Open a sequence to search its graphics	יש לפתוח רצף כדי לחפש בגרפיקה שלו
 	Open a sequence to see its transcript	יש לפתוח רצף כדי לראות את התמלול שלו
 	Open a sequence to work with captions	יש לפתוח רצף כדי לעבוד עם כתוביות
 	Open Air	אוויר פתוח
@@ -1803,9 +1922,11 @@
 	Open in Source Monitor	פתיחה במוניטור המקור
 	Open in Timeline	פתיחה בציר הזמן
 	Open Ingest Settings	פתיחת הגדרות קליטת מדיה
+	Open Link	פתיחת קישור
 	Open Most Recent	פתיחת האחרון ביותר
 	Open new tab	פתיחת כרטיסייה חדשה
 	Open Project…	פתיחת פרויקט…
+	Open Script	פתיחת תסריט
 	Open Search	פתיחת חיפוש
 	Open this address in your browser yourself:	יש לפתוח כתובת זו בדפדפן:
 	Opened {url}	נפתח {url}
@@ -1824,6 +1945,7 @@
 	Out: {name}	יציאה: {name}
 	Outer	חיצוני
 	Outgoing	יוצא
+	Output color space: scene-linear Rec. 709	מרחב צבע לפלט: Rec. 709 ליניארי לסצנה
 	Output Gain	הגבר פלט
 	Output Mapping	מיפוי פלט
 	Outro Duration	משך סגיר
@@ -1862,6 +1984,7 @@
 	Paste Attributes	הדבקת תכונות
 	Paste Attributes…	הדבקת תכונות…
 	Paste Insert	הדבקה בהוספה
+	Pasted text exceeds the 4 MiB limit.	הטקסט שהודבק חורג מהמגבלה של 4 MiB.
 	Path Points	נקודות נתיב
 	Path: {path}	נתיב: {path}
 	Pause Media Encoder queue during playback	השהיית תור קידוד מדיה במהלך הניגון
@@ -1892,6 +2015,9 @@
 	Place files dropped onto the Timeline directly on the Timeline	מיקום קבצים שנגררו לציר הזמן ישירות על ציר הזמן
 	Placement	מיקום
 	Placement:	מיקום:
+	Plain Text (.txt)	טקסט פשוט (.txt)
+	Plain text .txt supported.	קובצי טקסט פשוט מסוג .txt נתמכים.
+	Plain-text script	תסריט בטקסט פשוט
 	Plate	לוח הדהוד (Plate)
 	Plateau Wipe	מחיקת מישור
 	Plateaus	מישורים
@@ -1911,6 +2037,8 @@
 	Playback starts the pre-roll before the playhead (or the In point); with In/Out marked, recording punches in and out there.	הניגון מתחיל בהרצה מוקדמת לפני סמן הניגון (או נקודת הכניסה); כאשר מסומנות נקודות כניסה/יציאה, ההקלטה נכנסת ויוצאת שם.
 	Playback…	ניגון…
 	Playhead	סמן ניגון
+	Playhead Centering	מרכוז סביב סמן הניגון
+	Playhead Centering Range	טווח מרכוז סביב סמן הניגון
 	Playhead position determines trim monitor loop playback	מיקום סמן הניגון קובע את הניגון בלולאה במוניטור הקיצוץ
 	Playhead:	סמן ניגון:
 	Plugins	תוספים
@@ -1943,6 +2071,7 @@
 	Pop Motion	תנועת קפיצה
 	Position & Rotation	מיקום וסיבוב
 	Position Amount	כמות מיקום
+	Position Indicator	מציין מיקום
 	Position, Scale & Rotation	מיקום, קנה מידה וסיבוב
 	Position, Scale, Rotation	מיקום, קנה מידה, סיבוב
 	Position: bottom	מיקום: למטה
@@ -1965,7 +2094,9 @@
 	Preview File Format:	תבנית קובץ תצוגה מקדימה:
 	Previous in Sequence	הקודם ברצף
 	Previous in Track	הקודם בערוץ
+	Previous match (Shift+Enter)	התוצאה הקודמת (Shift+Enter)
 	Previous Multi-Camera Page	העמוד הקודם בתצוגה מרובת-מצלמות
+	Prioritise Audio	מתן עדיפות לשמע
 	ProcAmp	מגבר עיבוד (ProcAmp)
 	Processing Options	אפשרויות עיבוד
 	Program	תוכנית
@@ -1973,6 +2104,7 @@
 	Progress	התקדמות
 	Project	פרויקט
 	Project Auto Save:	שמירה אוטומטית של פרויקט:
+	Project Colors	צבעי הפרויקט
 	Project Manager	מנהל פרויקט
 	Project Manager: writing {path}	מנהל פרויקט: כותב את {path}
 	Project Manager…	מנהל פרויקט…
@@ -1995,6 +2127,7 @@
 	Push (Legacy)	דחיפה (מדור קודם)
 	Q	Q
 	Quality (CRF)	איכות (CRF)
+	Quantizer (QP)	פרמטר כימות (QP)
 	Queue ({n})	תור ({n})
 	Quick Export	ייצוא מהיר
 	Quick Export: open a sequence first	ייצוא מהיר: יש לפתוח רצף תחילה
@@ -2022,6 +2155,7 @@
 	Ramp	מעבר הדרגתי (Ramp)
 	Ramp Shape	צורת מעבר הדרגתי
 	Random Seed	גרעין אקראיות
+	Range marker	סמן טווח
 	Rate Stretch Tool	כלי מתיחת קצב
 	Ray	קרן
 	Ray Color	צבע קרניים
@@ -2029,12 +2163,16 @@
 	Rays Only	קרניים בלבד
 	Razor Tool	כלי סכין חיתוך
 	Read	קריאה
+	Reattach this candle's source first.	יש לחבר מחדש תחילה את המקור של קו טייק זה.
+	Rebind to Selected Project Clip	קישור מחדש לקליפ שנבחר בפרויקט
 	Rec. 2100	Rec. 2100
 	Rec. 601	Rec. 601
 	Rec. 709	Rec. 709
 	Recent Directories	תיקיות אחרונות
 	Recognize when different speakers are talking	זיהוי מתי דוברים שונים מדברים
+	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.	חיבור מחדש של כל קווי הטייק התואמים בכל התסריטים. אם חומר הגלם זהה, הסמנים נשמרים; החלפות אחרות מחייבות בדיקה.
 	Reconnect Full Resolution Media…	חיבור מחדש של מדיה ברזולוציה מלאה…
+	Reconnected {count} Script candle(s)	קווי טייק שחוברו מחדש בתסריט: {count}
 	Record	הקלטה
 	Record (voice-over on the record-enabled track)	הקלטה (קריינות בערוץ המופעל להקלטה)
 	Recorded {n} multi-camera cut(s)	הוקלטו {n} חיתוכים מרובי-מצלמות
@@ -2075,6 +2213,7 @@
 	Rel	שחרור
 	Release	שחרור (Release)
 	Release Time	זמן שחרור
+	Relink canceled; Script marks were preserved.	הקישור מחדש בוטל; הסימונים בתסריט נשמרו.
 	Relink others automatically	קישור מחדש של אחרים אוטומטית
 	Remaining	נותר
 	Remix	רמיקס
@@ -2095,6 +2234,7 @@
 	Remove Media Cache Files	הסרת קובצי מטמון מדיה
 	Remove Pauses	הסרת הפסקות
 	Remove Row	הסרת שורה
+	Remove saved color	הסרת צבע שמור
 	Remove Send	הסרת שליחה
 	Remove Unused	הסרת פריטים שאינם בשימוש
 	Render at Maximum Depth	רינדור בעומק מרבי
@@ -2110,18 +2250,25 @@
 	Rendering:	רינדור:
 	Repair	תיקון
 	Repeat Edge Pixels	חזרה על פיקסלי קצה
+	Replace and Clear Marks	החלפה ומחיקת סימונים
 	Replace Color	החלפת צבע
+	Replace File	החלפת קובץ
 	Replace Fonts in Projects	החלפת גופנים בפרויקטים
 	Replace Fonts in Projects…	החלפת גופנים בפרויקטים…
+	Replace matching candles and clear their marks?	להחליף את קווי הטייק התואמים ולמחוק את הסמנים שלהם?
+	Replace take?	להחליף את הטייק?
 	Replace With Clip	החלפה בקליפ
 	Replace With Clip From Source Monitor	החלפה בקליפ ממוניטור המקור
 	Replaced {n} font uses	הוחלפו {n} מופעי גופן
 	Replicate	שכפול תבנית
 	Report an issue	דווח על בעיה
+	reserved base layer	שכבת בסיס שמורה
 	Reset All Parameters	איפוס כל הפרמטרים
 	Reset Duration	איפוס משך
 	Reset Effect	איפוס אפקט
+	Reset Interface Zoom	איפוס קנה המידה של הממשק
 	Reset Parameter	איפוס פרמטר
+	Reset to As Shot	איפוס להגדרות הצילום
 	Reset to Grid	איפוס לרשת
 	Reset to Saved Layout	איפוס לפריסה השמורה
 	Resize floating panel	שינוי גודל חלונית צפה
@@ -2132,6 +2279,7 @@
 	Restore Frame	שחזור מסגרת
 	Restore open sequences when opening projects	שחזור רצפים פתוחים בעת פתיחת פרויקטים
 	Restore Original	שחזור מקור
+	Restore Program Monitor	החזרת מוניטור התוכנית למיקומו
 	Restore View Preset	שחזור הגדרת תצוגה קבועה מראש
 	Restore Workspace	שחזור סביבת עבודה
 	Restrict Trims To Subclip Boundaries	הגבלת קיצוצים לגבולות תת-הקליפ
@@ -2150,6 +2298,7 @@
 	Reverse Speed	היפוך מהירות
 	Revert Remix	ביטול רמיקס
 	Revert to the preset's colors and names	חזרה לצבעים ולשמות של ההגדרה הקבועה מראש
+	Review Script marks	בדיקת הסימונים בתסריט
 	RGB Curves	עקומות RGB
 	RGB Split	פיצול RGB
 	RGB-White	RGB-לבן
@@ -2159,6 +2308,7 @@
 	Right Align Text	יישור טקסט לימין
 	Right align text	יישור טקסט לימין
 	Right channel to device output	ערוץ ימין לפלט ההתקן
+	Right click is reserved for opening slider settings and cannot be assigned.	לחיצה בלחצן הימני שמורה לפתיחת הגדרות המחוון ולא ניתן להקצות אותה.
 	Right to left	מימין לשמאל
 	Ripple Delete	מחיקת אדווה (Ripple Delete)
 	Ripple Delete Head Frame	מחיקת אדווה של פריים התחלתי
@@ -2203,6 +2353,7 @@
 	Save as New Workspace…	שמירה כסביבת עבודה חדשה…
 	Save Changes to this Workspace	שמירת שינויים בסביבת עבודה זו
 	Save changes to “{project_name}” before closing?	האם לשמור את השינויים ב-“{project_name}” לפני הסגירה?
+	Save color	שמירת צבע
 	Save current settings as:	שמירת הגדרות נוכחיות בשם:
 	Save Current View Preset	שמירת הגדרת תצוגה נוכחית קבועה מראש
 	Save Guides as Template	שמירת קווי עזר כתבנית
@@ -2210,6 +2361,7 @@
 	Save Preset	שמירת הגדרה קבועה מראש
 	Save preset as:	שמירת הגדרה קבועה מראש בשם:
 	Save Project	שמירת פרויקט
+	Save your .txt file as UTF-8 plain text, then choose Import Text… above. Or choose New to write a script.	יש לשמור את קובץ ה-.txt כטקסט פשוט בקידוד UTF-8, ואז לבחור באפשרות ייבוא טקסט… שלמעלה. לחלופין, יש לבחור באפשרות חדש כדי לכתוב תסריט.
 	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	נשמר כתבנית גרפיקה של FilmCraft (.fcgt) בתיקיית התבניות.
 	Saved preset “{name}”	נשמרה הגדרה קבועה מראש “{name}”
 	Saved template {path}	נשמרה תבנית {path}
@@ -2236,18 +2388,38 @@
 	Scene:	סצנה:
 	Scientific Filter	מסנן מדעי
 	Scratch disk location for Captured Audio	מיקום כונן טיוטה עבור שמע שנלכד
+	Script	תסריט
+	Script help	עזרה בחלון התסריט
+	Script section copied	קטע התסריט הועתק
+	Script settings	הגדרות התסריט
+	Script text exceeds the 4 MiB import limit	טקסט התסריט חורג ממגבלת הייבוא של 4 MiB
+	Script text needs room for five leading setup lines	נדרש מקום לחמש שורות הכנה בתחילת טקסט התסריט
+	Script Thumbnail Back	תמונה ממוזערת קודמת בתסריט
+	Script Thumbnail Forward	תמונה ממוזערת הבאה בתסריט
+	Scroll Track Rows:	גלילה בשורות הרצועות:
+	SDR base layer	שכבת בסיס SDR
+	Search all source transcripts	חיפוש בכל תמלולי המקור
 	Search Bin	סל חיפוש
 	Search commands or keys	חיפוש פקודות או מקשים
+	Search could not start: {error}	לא ניתן להתחיל את החיפוש: {error}
 	Search effects	חיפוש אפקטים
+	Search failed; the project is unchanged	החיפוש נכשל; הפרויקט לא השתנה
 	Search fields	חיפוש שדות
 	Search in:	חיפוש ב:
+	Search limit reached. Refine your query.	מגבלת החיפוש הושגה. יש למקד את החיפוש.
+	Search markers	חיפוש סמנים
 	Search presets	חיפוש הגדרות קבועות מראש
+	Search results	תוצאות חיפוש
+	Search status	מצב החיפוש
 	Search templates	חיפוש תבניות
+	Search text	חיפוש טקסט
+	Search worker stopped	תהליך החיפוש נעצר
 	Search:	חיפוש:
 	second(s)	שניות
 	Seconds	שניות
 	seconds	שניות
 	Segments:	מקטעים:
+	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.	יש לבחור שורה בקו הטייק, לאתר את הפריים המתאים במוניטור המקור וללחוץ על לחצן הסימון בצורת מעוין בחלון התסריט. לחיצה על סמן תחזיר לאותו פריים.
 	Select a clip to grade	יש לבחור קליפ לדירוג צבע
 	Select a clip to see its properties	יש לבחור קליפ כדי לראות את המאפיינים שלו
 	Select a clip to view its metadata.	יש לבחור קליפ כדי להציג את המטא-נתונים שלו.
@@ -2255,6 +2427,7 @@
 	Select a layer to edit its properties.	יש לבחור שכבה כדי לערוך את המאפיינים שלה.
 	Select All Matching	בחירת כל התואמים
 	Select All Project Items	בחירת כל פריטי הפרויקט
+	Select all visible markers	בחירת כל הסמנים הגלויים
 	Select an item to preview it	יש לבחור פריט לתצוגה מקדימה
 	Select audio clips to edit them here	יש לבחור קליפי שמע כדי לערוך אותם כאן
 	Select audio clips, then click a preset to apply it.	יש לבחור קליפי שמע, ולאחר מכן ללחוץ על הגדרה קבועה מראש להחלתה.
@@ -2275,10 +2448,12 @@
 	Select Next Graphic	בחירת גרפיקה הבאה
 	Select Next Layer	בחירת שכבה הבאה
 	Select Next Panel	בחירת חלונית הבאה
+	Select one available media clip, subclip, or multicamera source in Project first.	יש לבחור תחילה בפרויקט קליפ מדיה זמין, קליפ משנה או מקור מרובה מצלמות.
 	Select Previous Clip	בחירת קליפ קודם
 	Select Previous Graphic	בחירת גרפיקה קודמת
 	Select Previous Layer	בחירת שכבה קודמת
 	Select Previous Panel	בחירת חלונית קודמת
+	Select rows, then drag a clip from the Project panel onto the selection.	יש לבחור שורות ולגרור קליפ מלוח הפרויקט אל השורות שנבחרו.
 	Select to Next Line	בחירה עד השורה הבאה
 	Select to Next Word	בחירה עד המילה הבאה
 	Select to Previous Line	בחירה עד השורה הקודמת
@@ -2309,6 +2484,8 @@
 	Sequence Time	זמן רצף
 	Sequence Timecode	קוד זמן של רצף
 	Sequence, {w}x{h}, {fps} fps, {rate} Hz	רצף, {w}x{h}, {fps} פריימים/שנייה, {rate} Hz
+	Sequence: {name}	רצף: {name}
+	Sequence: {settings}	רצף: {settings}
 	Sequences	רצפים
 	Sequence…	רצף…
 	Sequentially	ברצף
@@ -2319,6 +2496,7 @@
 	Set Input LUT	הגדרת טבלת LUT לקלט
 	Set Poster Frame	הגדרת פריים מייצג
 	Set Project Panel View	הגדרת תצוגת חלונית פרויקט
+	Set selected candle rows to the current color; right-click for palette	החלת הצבע הנוכחי על שורות הטייק שנבחרו; לחיצה ימנית לפתיחת לוח הצבעים
 	Set the reference to the playhead	הגדרת הייחוס למיקום סמן הניגון
 	Set Timecode:	הגדרת קוד זמן:
 	Set to frame size	הגדרה לגודל המסגרת
@@ -2346,6 +2524,7 @@
 	Sharpen Amount	כמות חידוד
 	Shift Center To	הסטת מרכז אל
 	Shift clips that overlap trim point during ripple trimming	הזזת קליפים החופפים לנקודת הקיצוץ במהלך קיצוץ אדווה
+	Shortcut unavailable	קיצור הדרך אינו זמין
 	Shot	שוט
 	Shot/Take:	שוט/טייק:
 	Show "Project:" and "Bin:" in Project panel tab	הצגת "פרויקט:" ו-"סל:" בכרטיסיית חלונית הפרויקט
@@ -2356,6 +2535,7 @@
 	Show Clip Mismatch Warning dialog	הצגת תיבת דו-שיח של אזהרת אי-התאמת קליפ
 	Show clip names	הצגת שמות קליפים
 	Show Dot	הצגת נקודה
+	Show Duplicate Frame Markers	הצגת סמנים של פריימים כפולים
 	Show durations	הצגת משכים
 	Show Event Indicator	הצגת מחוון אירועים
 	Show finished jobs	הצגת משימות שהסתיימו
@@ -2364,6 +2544,7 @@
 	Show Home	הצגת מסך בית
 	Show in the Preset menu	הצגה בתפריט ההגדרות הקבועות מראש
 	Show Keyframes	הצגת פריימי מפתח
+	Show line numbers	הצגת מספרי שורות
 	Show Mask Tracker Preview	הצגת תצוגה מקדימה של עוקב המסכה
 	Show Multi-Camera Preview Monitor	הצגת מוניטור תצוגה מקדימה מרובה-מצלמות
 	Show Next Screen	הצגת מסך הבא
@@ -2375,11 +2556,13 @@
 	Show Project Load Error Dialog	הצגת תיבת דו-שיח של שגיאת טעינת פרויקט
 	Show Rich Tool Tips	הצגת תיאורי כלים עשירים
 	Show Role	הצגת תפקיד
+	Show row colors	הצגת צבעי שורות
 	Show system compatibility issues at startup	הצגת בעיות תאימות מערכת בעת ההפעלה
 	Show the presets folder	הצגת תיקיית ההגדרות הקבועות מראש
 	Show Through Edits	הצגת חיתוכים רציפים
 	Show Transport Controls	הצגת פקדי ניגון
 	Show Video Thumbnails	הצגת תמונות ממוזערות של וידאו
+	Show Whole Timeline	הצגת ציר הזמן כולו
 	Show Workspace Reset Warning dialog on double click	הצגת תיבת דו-שיח של אזהרת איפוס סביבת עבודה בלחיצה כפולה
 	Show {n}	הצגת {n}
 	Show/Hide Effects and Sends	הצגת/הסתרת אפקטים ושליחות
@@ -2387,6 +2570,7 @@
 	Show/Hide Tracks…	הצגת/הסתרת ערוצים…
 	Shows a report on this computer.	מציג דוח על מחשב זה.
 	Shows the version, community links and credits in a FilmCraft window.	מציג את הגרסה, קישורי הקהילה והקרדיטים בחלון של FilmCraft.
+	Shows this computer's details to copy into a bug report.	הצגת פרטי מחשב זה להעתקה לדיווח על תקלה.
 	Shrink	כיווץ
 	Shutter Angle	זווית תריס
 	Shuttle Left	הרצה שמאלה
@@ -2416,6 +2600,7 @@
 	Slide Clip Selection Right Five Frames	החלקת בחירת קליפים ימינה בחמישה פריימים
 	Slide Clip Selection Right One Frame	החלקת בחירת קליפים ימינה בפריים אחד
 	Slide Tool	כלי החלקה (Slide)
+	Slider Minimap	מפת ניווט ממוזערת במחוון
 	Slip Clip Selection Left Five Frames	הזזת תוכן קליפים נבחרים שמאלה בחמישה פריימים
 	Slip Clip Selection Left One Frame	הזזת תוכן קליפים נבחרים שמאלה בפריים אחד
 	Slip Clip Selection Right Five Frames	הזזת תוכן קליפים נבחרים ימינה בחמישה פריימים
@@ -2429,6 +2614,7 @@
 	Smart Limit	הגבלה חכמה
 	Smart Tools	כלים חכמים
 	Smooth	חלק
+	Smooth Animations	הנפשות חלקות
 	Smooth Motion	תנועה חלקה
 	Smooth Scroll	גלילה חלקה
 	SMPTE HD bars with 1 kHz reference tone	פסי בדיקה SMPTE HD עם צליל ייחוס של 1 kHz
@@ -2437,6 +2623,7 @@
 	Snap in Timeline (S)	הצמדה בציר הזמן (S)
 	Snap playhead in Timeline when Snap is enabled	הצמדת סמן הניגון בציר הזמן כאשר ההצמדה מופעלת
 	Snap to grid	הצמדה לרשת
+	Snap to Tracks	הצמדה לרצועות
 	Social Vertical 1080×1920	אנכי לרשתות חברתיות 1080×1920
 	Soft Clamp	הגבלה רכה
 	Soft Clip	קטימה רכה
@@ -2454,8 +2641,6 @@
 	Sort Order	סדר מיון
 	Source channels the selected audio clips play:	ערוצי מקור שקליפי השמע הנבחרים מנגנים:
 	Source In/Out	כניסה/יציאה של מקור
-	1 frame ({seconds} s)	פריים אחד ({seconds} שנ׳)
-	{frames} frames ({seconds} s)	{frames} פריימים ({seconds} שנ׳)
 	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.	טווח הכניסה/יציאה של המקור כולל פריים אחד בלבד. יש לבחור באפשרות ״כל המקור״ כדי לייצא את הרצף כולו.
 	Source Play/Stop	ניגון/עצירה במקור
 	Source Point	נקודת מקור
@@ -2465,7 +2650,10 @@
 	Source Timecode	קוד זמן של מקור
 	Source · {name}	מקור · {name}
 	Source:	מקור:
+	Source: {name}	מקור: {name}
+	Source: {name} (shared source markers)	מקור: {name} (סמני מקור משותפים)
 	Spacer	מרווחן
+	Spatial AQ	כימות מרחבי מסתגל (AQ)
 	Speaker	דובר
 	Speaker Angle	זווית רמקול
 	Speaker Labeling	תיוג דוברים
@@ -2491,10 +2679,12 @@
 	Square 1:1	ריבוע 1:1
 	Square Pixels (1.0)	פיקסלים מרובעים (1.0)
 	Stabilization	ייצוב
+	Stabilize	ייצוב
 	Stabilize Only	ייצוב בלבד
 	Stabilize, Crop	ייצוב, חיתוך
 	Stabilize, Crop, Auto-scale	ייצוב, חיתוך, שינוי קנה מידה אוטומטי
 	Stabilize, Synthesize Edges	ייצוב, השלמת קצוות
+	Stabilizing	ייצוב
 	Stack	ערימה
 	Stack Clips	הערם קליפים
 	Stages	דרגות
@@ -2511,6 +2701,7 @@
 	Start Voice-over Recording	התחלת הקלטת קריינות
 	Start with an Empty Project	התחלה עם פרויקט ריק
 	Start:	התחלה:
+	Start: {tc}	התחלה: {tc}
 	Starting Intensity	עוצמה התחלתית
 	Static Plates	לוחות סטטיים
 	Steel Blue	כחול פלדה
@@ -2591,8 +2782,14 @@
 	System Compatibility Report	דוח תאימות מערכת
 	System Compatibility Report…	דוח תאימות מערכת…
 	System Default	ברירת מחדל של המערכת
+	System Info	מידע על המערכת
+	System information	מידע על המערכת
+	System information copied	מידע המערכת הועתק
+	System information is ready to copy	מידע המערכת מוכן להעתקה
+	System Info…	מידע על המערכת…
 	System Language	שפת המערכת
 	Tag Color	צבע תגית
+	Take	טייק
 	Tan	חום-צהבהב (Tan)
 	Tape	סרט הקלטה
 	Tape Name	שם קלטת
@@ -2622,9 +2819,11 @@
 	Text Color	צבע טקסט
 	Text Layer Type	סוג שכבת טקסט
 	Text Properties	מאפייני טקסט
+	Text size	גודל הטקסט
 	Text Styling	עיצוב טקסט
 	Text to Speech	טקסט לדיבור
 	TextPanel	חלונית טקסט
+	The clip's effects changed while the LUT was chosen; the LUT was not set.	האפקטים של הקליפ השתנו במהלך בחירת ה-LUT; ה-LUT לא הוחל.
 	The default graphics are used from the next start.	הגרפיקה שבברירת המחדל תשמש החל מההפעלה הבאה.
 	The language changed but could not be saved: {e}	השפה שונתה אך לא ניתן היה לשמור אותה: {e}
 	The media cache holds render previews of unsaved projects and other files FilmCraft can recreate. Deleting them is always safe; FilmCraft rebuilds them as needed.	מטמון המדיה מחזיק תצוגות מקדימות מרונדרות של פרויקטים שלא נשמרו וקבצים אחרים ש-FilmCraft יכולה ליצור מחדש. מחיקתם תמיד בטוחה; FilmCraft בונה אותם מחדש לפי הצורך.
@@ -2632,8 +2831,12 @@
 	The selected clips have different audio types. Assign one type to edit them together.	לקליפים הנבחרים יש סוגי שמע שונים. יש להקצות סוג אחד כדי לערוך אותם יחד.
 	The sequence has no caption track.	לרצף אין ערוץ כתוביות.
 	This build has no speech-to-text; import a transcript with transcript.set.	בגרסה זו אין דיבור-לטקסט; ניתן לייבא תמלול באמצעות transcript.set.
+	This replacement could be different footage. Old script marks would point to the wrong frames.	הקובץ החלופי עשוי להכיל חומר מצולם אחר. הסימונים הישנים בתסריט יצביעו על פריימים שגויים.
+	This shortcut is already assigned. Open Keyboard Shortcuts to review it.	קיצור דרך זה כבר מוקצה. יש לפתוח את הגדרות קיצורי המקלדת כדי לבדוק אותו.
+	This updates every matching candle in all scripts.	פעולה זו תעדכן את כל קווי הטייק התואמים בכל התסריטים.
 	Thr	סף
 	Thumbnail controls for all pointing devices	פקדי תמונות ממוזערות עבור כל התקני ההצבעה
+	Thumbnail size	גודל התמונה הממוזערת
 	Thumbnail Size Next	גודל תמונה ממוזערת הבא
 	Thumbnail Size Previous	גודל תמונה ממוזערת קודם
 	Thumbnail View	תצוגת תמונות ממוזערות
@@ -2646,6 +2849,7 @@
 	Time and Pitch	זמן וגובה צליל
 	Time Interpolation	אינטרפולציית זמן
 	Time Remapping	מיפוי זמן מחדש
+	Time ruler	סרגל זמן
 	Timebase:	בסיס זמן:
 	Timecode Conversion	המרת קוד זמן
 	Timecode Overlay	שכבת-על של קוד זמן
@@ -2654,6 +2858,7 @@
 	Timeline Display Settings	הגדרות תצוגה של ציר הזמן
 	Timeline Mouse Scrolling	גלילת עכבר בציר הזמן
 	Timeline Playback Auto-Scrolling	גלילה אוטומטית בניגון ציר הזמן
+	Timeline Slider Settings	הגדרות מחוון ציר הזמן
 	Timeline: (no sequences)	ציר זמן: (אין רצפים)
 	Timeline…	ציר זמן…
 	Title Color	צבע כותרת
@@ -2672,6 +2877,7 @@
 	Toggle Full Screen	החלפת מצב מסך מלא
 	Toggle Mute for All Targeted Audio Tracks	החלפת מצב השתקה עבור כל ערוצי השמע המיועדים
 	Toggle Proxies	הפעלת/כיבוי קובצי פרוקסי
+	Toggle Script Offscreen	החלפת מצב מחוץ לפריים בתסריט
 	Toggle Solo for All Targeted Audio Tracks	החלפת מצב סולו עבור כל ערוצי השמע המיועדים
 	Toggle Source/Program Monitor Focus	החלפת מיקוד בין מוניטור המקור למוניטור התוכנית
 	Toggle Target Audio 1	החלפת מצב יעד שמע 1
@@ -2697,6 +2903,7 @@
 	Top Center	למעלה במרכז
 	Total Duration	משך כולל
 	Touch	מגע (Touch)
+	Track Color	צבע רצועה
 	Track Fx Editor	עורך אפקטים של ערוץ
 	Track Keyframes	פריימי מפתח של ערוץ
 	Track Matte Key	מפתח מסכת ערוץ
@@ -2707,6 +2914,7 @@
 	Track selected mask backward 1 frame	מעקב אחר המסכה הנבחרת פריים 1 אחורה
 	Track selected mask forward	מעקב אחר המסכה הנבחרת קדימה
 	Track selected mask forward 1 frame	מעקב אחר המסכה הנבחרת פריים 1 קדימה
+	Track Slider Settings	הגדרות מחוון הרצועות
 	Track type	סוג ערוץ
 	Tracking method: {method}	שיטת מעקב: {method}
 	Tracks	ערוצים
@@ -2718,14 +2926,20 @@
 	Transcribe Sequence…	תמלל רצף…
 	Transcribe…	תמלל…
 	Transcript	תמלול
+	Transcript Export Settings	הגדרות ייצוא תמלול
 	Transcription	תמלול
 	Transcription preferences	העדפות תמלול
 	Transformers	שנאים (Transformers)
 	Transience	חדות מעבר (Transience)
+	Transition	מעבר
 	Transition Completion	השלמת מעבר
+	Transition controls	פקדי מעבר
+	Transition settings	הגדרות מעבר
 	Transition Softness	רכות מעבר
+	Transition timeline	ציר הזמן של המעבר
 	Transitions	מעברים
 	Transmit Multi-Camera View	שידור תצוגה מרובת-מצלמות
+	Transparency Grid	רשת שקיפות
 	Transparent Video…	וידאו שקוף…
 	Trash	אשפה
 	Travel Motion	תנועת מסע
@@ -2761,19 +2975,25 @@
 	Type a shortcut… (Esc cancels)	יש להקליד קיצור דרך… (Esc לביטול)
 	UI Scale	קנה מידה של הממשק
 	UI:	ממשק:
+	Ultra HD Blu-ray HDR base layer	שכבת בסיס HDR של Ultra HD Blu-ray
 	Ultra Key	אולטרה קי (Ultra Key)
 	Uncompressed (PCM)	ללא דחיסה (PCM)
 	Undock Panel	ניתוק חלונית מעיגון
+	Unhide Slider	הצגת המחוון
+	Unhide Timeline Slider	הצגת מחוון ציר הזמן
+	Unhide Track Slider	הצגת מחוון הרצועות
 	Uniform Scale	קנה מידה אחיד
 	Uniform Spacing	ריווח אחיד
 	Universal Counting Leader…	ספירה לאחור אוניברסלית…
 	Unlink	ביטול קישור
+	unlisted base layer	שכבת בסיס שאינה ברשימה
 	Unreadable	לא קריא
 	Unrendered: render to play back in real time	לא מרונדר: יש לרנדר לניגון בזמן אמת
 	Unrendered: should play back in real time	לא מרונדר: אמור להתנגן בזמן אמת
 	Unstack	ביטול הערמה
 	Unstack Clips	ביטול הערמת קליפים
 	Untagged	ללא תיוג
+	Untitled Script	תסריט ללא שם
 	Untitled Workspace	סביבת עבודה ללא שם
 	Up One Level	רמה אחת למעלה
 	Up one level	רמה אחת למעלה
@@ -2787,6 +3007,8 @@
 	Upper Frequency	תדר עליון
 	Upper Left	למעלה משמאל
 	Upper Right	למעלה מימין
+	Use a query of at most {count} bytes.	אורך החיפוש המרבי הוא {count} בתים.
+	Use at most {count} words.	ניתן לחפש עד {count} מילים.
 	Use Color Noise	שימוש ברעש צבעוני
 	Use Default Graphics	שימוש בגרפיקת ברירת המחדל
 	Use Effect Shutter Angle	שימוש בזווית התריס של האפקט
@@ -2921,14 +3143,18 @@
 	Waveform Type	סוג צורת גל
 	Wavelength	אורך גל
 	Web & Social	אינטרנט ורשתות חברתיות
+	Web Link	קישור אינטרנט
 	WebVTT (.vtt)	WebVTT (.vtt)
 	Wet Out	פלט רטוב (Wet)
+	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.	כאשר האפשרות מופעלת, השקיפות ב־GIF היא בינארית: ערך אלפא נמוך מ־128 הוא שקוף, וערך של 128 ומעלה הוא אטום.
 	When Opening a Project	בעת פתיחת פרויקט
 	Whip	הצלפה (Whip)
 	Whip (Legacy)	הצלפה (מדור קודם)
 	Whisper base (balanced)	Whisper base (מאוזן)
 	Whisper small (most accurate)	Whisper small (המדויק ביותר)
 	Whisper tiny (fastest)	Whisper tiny (המהיר ביותר)
+	White Balance	איזון לבן
+	White balance	איזון לבן
 	White Input Level	רמת לבן בקלט
 	White/Black	לבן/שחור
 	Wide gamut color (composite in BT.2020)	צבע בטווח רחב (שילוב ב-BT.2020)
@@ -2941,9 +3167,11 @@
 	Without keyframes	ללא פריימי מפתח
 	Wonder Glow	זוהר פלאי
 	Work Area	אזור עבודה
+	Work Area Bar	סרגל אזור העבודה
 	Working Color Space	מרחב צבע לעבודה
 	Working Color Space:	מרחב צבע לעבודה:
 	Wrap Back	עטיפה לאחור
+	Wrap margin	שוליים לגלישת שורות
 	Write	כתיבה
 	Write Automation	כתיבת אוטומציה
 	Write clip markers to XMP	כתיבת סמני קליפ ל-XMP
@@ -2965,18 +3193,26 @@
 	ZIP (16 scan lines)	ZIP (16 שורות סריקה)
 	Zoom Amount	כמות זום
 	Zoom Blur	טשטוש זום
+	Zoom In:	הגדלת התצוגה:
+	Zoom Out:	הקטנת התצוגה:
 	Zoom Program Monitor to 100%	מרחק תצוגה במוניטור התוכנית ל-100%
 	Zoom Program Monitor to Fit	התאמת מרחק תצוגה במוניטור התוכנית
 	Zoom Source Monitor to 100%	מרחק תצוגה במוניטור המקור ל-100%
 	Zoom Source Monitor to Fit	התאמת מרחק תצוגה במוניטור המקור
 	Zoom Strength	עוצמת זום
+	Zoom Timeline:	שינוי קנה המידה של ציר הזמן:
 	Zoom to Sequence	התאמת מרחק תצוגה לרצף
 	{active} (modified)	{active} (שונה)
 	{category} · My Template	{category} · התבנית שלי
 	{codec} · {rate} Hz · {n} channel(s)	{codec} · {rate} Hz · {n} ערוצים
+	{count} matches lie outside their source and are not listed.	התאמות שלא מוצגות מפני שהן חורגות מגבולות המקור: {count}.
+	{count} results · {sources} transcribed · {missing} not transcribed	תוצאות: {count} · מקורות עם תמלול: {sources} · מקורות ללא תמלול: {missing}
+	{count} words over 8 KB were not searched.	מילים שלא נכללו בחיפוש (מעל 8 KB): {count}.
+	{current} of {count}	{current} מתוך {count}
 	{first} - Merged	{first} - ממוזג
 	{first} Multicam	{first} מרובה-מצלמות
 	{fps} fps · {n} frames queued	{fps} פריימים/שנייה · {n} פריימים בתור
+	{frames} frames ({seconds} s)	{frames} פריימים ({seconds} שנ׳)
 	{f} (missing)	{f} (חסר)
 	{key} can't be used as a shortcut	לא ניתן להשתמש ב-{key} כקיצור דרך
 	{mode} · no clip	{mode} · אין קליפ
@@ -2997,6 +3233,7 @@
 	{n} items	{n} פריטים
 	{n} Position	מיקום {n}
 	{n} s ago	לפני {n} שניות
+	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	נותרו {n} קליפים המקושרים לתסריט שדורשים בדיקה. יש לבחור כל מקור שנותר כדי לקשר אותו מחדש.
 	{n} sessions have unsaved changes:	ב-{n} הפעלות יש שינויים שלא נשמרו:
 	{n} Size	גודל {n}
 	{n}. (empty)	{n}. (ריק)
@@ -3013,267 +3250,3 @@
 	✔ matches	✔ תואם
 	✔ same file	✔ אותו קובץ
 	✖ different file	✖ קובץ שונה
-
-# Hebrew: timeline search, audio/encoder warnings and interface controls
-	Animate zoom, scrolling and menus	הנפשת שינוי גודל התצוגה, גלילה ותפריטים
-	Audio output failed: playing without sound (check Settings > Audio Hardware)	פלט השמע נכשל: ההפעלה נמשכת ללא קול (יש לבדוק הגדרות > חומרת שמע)
-	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	פלט השמע אינו מגיב: ההפעלה נמשכת ללא קול (יש לבדוק הגדרות > חומרת שמע)
-	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1 דורש מקודד חומרה; לא נמצא מקודד כזה במחשב הזה, ול־FilmCraft עדיין אין מקודד AV1 תוכנתי.
-	Delete Redoable Actions	מחיקת פעולות שאפשר לבצע מחדש
-	Delete the dimmed actions after the current state? They cannot be redone.	למחוק את הפעולות המעומעמות שאחרי המצב הנוכחי? לא ניתן יהיה לבצע אותן מחדש.
-	Duration: {tc}	משך: {tc}
-	End: {tc}	סיום: {tc}
-	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	H.265 (HEVC) דורש מקודד חומרה (NVENC בכרטיסי NVIDIA או VideoToolbox ב־macOS); לא נמצא מקודד כזה במחשב הזה, ול־FilmCraft עדיין אין מקודד H.265 תוכנתי. יש לבחור H.264 או ProRes במקום זאת.
-	No matching text.	לא נמצא טקסט תואם.
-	No text graphics in this sequence. Add text with the Type tool.	אין גרפיקת טקסט ברצף הזה. יש להוסיף טקסט באמצעות כלי הטקסט.
-	Open a sequence to search its graphics	יש לפתוח רצף כדי לחפש בגרפיקה שלו
-	Reset Interface Zoom	איפוס קנה המידה של הממשק
-	Show Duplicate Frame Markers	הצגת סמנים של פריימים כפולים
-	Start: {tc}	התחלה: {tc}
-	Track Color	צבע רצועה
-
-# Timeline and track slider settings
-	Timeline Slider Settings	הגדרות מחוון ציר הזמן
-	Track Slider Settings	הגדרות מחוון הרצועות
-	Unhide Timeline Slider	הצגת מחוון ציר הזמן
-	Unhide Track Slider	הצגת מחוון הרצועות
-	Slider Minimap	מפת ניווט ממוזערת במחוון
-	Show Whole Timeline	הצגת ציר הזמן כולו
-	Prioritise Audio	מתן עדיפות לשמע
-	Position Indicator	מציין מיקום
-	Fill Clips	מילוי קליפים
-	Decouple Edges	ניתוק הקישור בין הקצוות
-	Alternate Slider Position	מיקום חלופי של המחוון
-	Playhead Centering	מרכוז סביב סמן הניגון
-	Smooth Animations	הנפשות חלקות
-	Alternate Drag Speed	מהירות גרירה חלופית
-	Playhead Centering Range	טווח מרכוז סביב סמן הניגון
-	Snap to Tracks	הצמדה לרצועות
-	Hide Slider	הסתרת המחוון
-	Unhide Slider	הצגת המחוון
-	Maximum Zoom Level	רמת הגדלה מרבית
-	Transparency Grid	רשת שקיפות
-	Work Area Bar	סרגל אזור העבודה
-
-# FilmCraft Script window
-	Script	תסריט
-	Open Script	פתיחת תסריט
-	Find in Script	חיפוש בתסריט
-	Take	טייק
-	Add Script Mark	הוספת סימון בתסריט
-	Script Thumbnail Back	תמונה ממוזערת קודמת בתסריט
-	Script Thumbnail Forward	תמונה ממוזערת הבאה בתסריט
-	Toggle Script Offscreen	החלפת מצב מחוץ לפריים בתסריט
-	Add Another Candle	הוספת טייק נוסף
-	Add a mark at the Source playhead; cues the selected candle's source if needed	הוספת סימון במיקום סמן הניגון של המקור; טעינת המקור של הטייק שנבחר לפי הצורך
-	Add or edit Page on the selected line	הוספה או עריכה של מספר העמוד בשורה שנבחרה
-	Add or edit Scene on the selected line	הוספה או עריכה של הסצנה בשורה שנבחרה
-	Candle Color	צבע הטייק
-	Candle color	צבע הטייק
-	Cannot read script as UTF-8 text: {error}	לא ניתן לקרוא את התסריט כטקסט UTF-8: {error}
-	Cannot read script: {error}	לא ניתן לקרוא את התסריט: {error}
-	Choose a script	בחירת תסריט
-	Choose linked take ({count})	בחירת טייק מקושר ({count})
-	Clear Offscreen	ביטול סימון מחוץ לפריים
-	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	לחיצה למעבר למיקום במקור; גרירה עם Command/Ctrl להעברת הסימון לשורה אחרת בתסריט
-	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	גרירה עם Command (Mac) או Ctrl (Windows) לשינוי אורך הטייק
-	Delete Line	מחיקת שורה
-	Delete Mark	מחיקת סימון
-	Double-click to edit Page	לחיצה כפולה לעריכת מספר העמוד
-	Double-click to edit Scene	לחיצה כפולה לעריכת הסצנה
-	Drag to change script wrapping	גרירה לשינוי גלישת השורות בתסריט
-	Drag to change the script's left margin	גרירה לשינוי השוליים השמאליים של התסריט
-	Edit Line	עריכת שורה
-	Find in Project	חיפוש בפרויקט
-	Import Text…	ייבוא טקסט…
-	Insert Line Below	הוספת שורה מתחת
-	Jump to {caption} label	מעבר לתווית {caption}
-	Left margin	שוליים שמאליים
-	Mark Offscreen	סימון מחוץ לפריים
-	Mark or clear the selected candle rows as off-screen	סימון או ביטול סימון מחוץ לפריים בשורות הטייק שנבחרו
-	Move Left	הזזה שמאלה
-	Move Right	הזזה ימינה
-	Next match (Enter)	התוצאה הבאה (Enter)
-	No matches	לא נמצאו תוצאות
-	Plain text .txt supported.	קובצי טקסט פשוט מסוג .txt נתמכים.
-	Plain-text script	תסריט בטקסט פשוט
-	Previous match (Shift+Enter)	התוצאה הקודמת (Shift+Enter)
-	Replace and Clear Marks	החלפה ומחיקת סימונים
-	Replace take?	להחליף את הטייק?
-	Script section copied	קטע התסריט הועתק
-	Script settings	הגדרות התסריט
-	Script text exceeds the 4 MiB import limit	טקסט התסריט חורג ממגבלת הייבוא של 4 MiB
-	Script text needs room for five leading setup lines	נדרש מקום לחמש שורות הכנה בתחילת טקסט התסריט
-	Search text	חיפוש טקסט
-	Set selected candle rows to the current color; right-click for palette	החלת הצבע הנוכחי על שורות הטייק שנבחרו; לחיצה ימנית לפתיחת לוח הצבעים
-	Show line numbers	הצגת מספרי שורות
-	Show row colors	הצגת צבעי שורות
-	Text size	גודל הטקסט
-	This replacement could be different footage. Old script marks would point to the wrong frames.	הקובץ החלופי עשוי להכיל חומר מצולם אחר. הסימונים הישנים בתסריט יצביעו על פריימים שגויים.
-	Thumbnail size	גודל התמונה הממוזערת
-	Untitled Script	תסריט ללא שם
-	Wrap margin	שוליים לגלישת שורות
-	{current} of {count}	{current} מתוך {count}
-	Line {current} of {total}	שורה {current} מתוך {total}
-	Cancel relink	ביטול קישור מחדש
-	Confirm Same Footage and Relink	אישור שזהו אותו חומר מצולם וקישור מחדש
-	FilmCraft cannot confirm this is the same footage used by linked Script takes.	ל־FilmCraft אין אפשרות לוודא שזהו אותו חומר מצולם המשמש את הטייקים המקושרים לתסריט.
-	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	אם זהו אותו חומר מצולם, יש לאשר את הקישור מחדש כדי לשמור על הסימונים. אחרת יש לבטל ולהחליף את הטייקים בתסריט.
-	Relink canceled; Script marks were preserved.	הקישור מחדש בוטל; הסימונים בתסריט נשמרו.
-	Review Script marks	בדיקת הסימונים בתסריט
-	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	נותרו {n} קליפים המקושרים לתסריט שדורשים בדיקה. יש לבחור כל מקור שנותר כדי לקשר אותו מחדש.
-
-# Timeline and track-slider shortcuts and warnings
-	Adjust Track Height:	שינוי גובה הרצועה:
-	Fast Timeline Scroll:	גלילה מהירה בציר הזמן:
-	Mirror Sliders:	היפוך מיקום המחוונים:
-	Scroll Track Rows:	גלילה בשורות הרצועות:
-	Zoom In:	הגדלת התצוגה:
-	Zoom Out:	הקטנת התצוגה:
-	Zoom Timeline:	שינוי קנה המידה של ציר הזמן:
-	Shortcut unavailable	קיצור הדרך אינו זמין
-	Left click is reserved for controlling the application and cannot be assigned.	לחיצה בלחצן השמאלי שמורה לשליטה ביישום ולא ניתן להקצות אותה.
-	Right click is reserved for opening slider settings and cannot be assigned.	לחיצה בלחצן הימני שמורה לפתיחת הגדרות המחוון ולא ניתן להקצות אותה.
-	This shortcut is already assigned. Open Keyboard Shortcuts to review it.	קיצור דרך זה כבר מוקצה. יש לפתוח את הגדרות קיצורי המקלדת כדי לבדוק אותו.
-
-# Caption and video export settings
-	Caption Export Settings	הגדרות ייצוא כתוביות
-	Caption Track	רצועת כתוביות
-	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.	כאשר האפשרות מופעלת, השקיפות ב־GIF היא בינארית: ערך אלפא נמוך מ־128 הוא שקוף, וערך של 128 ומעלה הוא אטום.
-	10-bit color	צבע בעומק 10 סיביות
-	All Intra	קידוד תוך־תמונתי בלבד (All Intra)
-	Every frame a keyframe (edit-friendly, larger files)	כל פריים הוא פריים מפתח (נוח לעריכה, קבצים גדולים יותר)
-
-# FilmCraft Script window: incremental sync from filmcraft@a88cc3a03b16983142077d093fd2592c19711fbe.
-	0. Export Script text	0. ייצוא טקסט התסריט
-	1. Import Text	1. ייבוא טקסט
-	2. Add clips	2. הוספת קליפים
-	3. Follow candles	3. מעקב אחר קווי הטייק
-	4. Add marks	4. הוספת סמנים
-	A candle shows a take's row coverage. Double-click a candle or thumbnail to open Source; press Space to play.	קו טייק מציג את השורות המכוסות על ידי הטייק. לחיצה כפולה על קו טייק או על תמונה ממוזערת תפתח את מוניטור המקור; לחיצה על מקש הרווח תתחיל את הניגון.
-	Get started with Script	צעדים ראשונים בחלון התסריט
-	Pasted text exceeds the 4 MiB limit.	הטקסט שהודבק חורג מהמגבלה של 4 MiB.
-	Reattach this candle's source first.	יש לחבר מחדש תחילה את המקור של קו טייק זה.
-	Rebind to Selected Project Clip	קישור מחדש לקליפ שנבחר בפרויקט
-	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.	חיבור מחדש של כל קווי הטייק התואמים בכל התסריטים. אם חומר הגלם זהה, הסמנים נשמרים; החלפות אחרות מחייבות בדיקה.
-	Reconnected {count} Script candle(s)	קווי טייק שחוברו מחדש בתסריט: {count}
-	Replace matching candles and clear their marks?	להחליף את קווי הטייק התואמים ולמחוק את הסמנים שלהם?
-	Save your .txt file as UTF-8 plain text, then choose Import Text… above. Or choose New to write a script.	יש לשמור את קובץ ה-.txt כטקסט פשוט בקידוד UTF-8, ואז לבחור באפשרות ייבוא טקסט… שלמעלה. לחלופין, יש לבחור באפשרות חדש כדי לכתוב תסריט.
-	Script help	עזרה בחלון התסריט
-	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.	יש לבחור שורה בקו הטייק, לאתר את הפריים המתאים במוניטור המקור וללחוץ על לחצן הסימון בצורת מעוין בחלון התסריט. לחיצה על סמן תחזיר לאותו פריים.
-	Select one available media clip, subclip, or multicamera source in Project first.	יש לבחור תחילה בפרויקט קליפ מדיה זמין, קליפ משנה או מקור מרובה מצלמות.
-	Select rows, then drag a clip from the Project panel onto the selection.	יש לבחור שורות ולגרור קליפ מלוח הפרויקט אל השורות שנבחרו.
-	This updates every matching candle in all scripts.	פעולה זו תעדכן את כל קווי הטייק התואמים בכל התסריטים.
-	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	ייצוא מ-Final Draft:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).
-	Enable External Video Output	הפעלת פלט וידאו חיצוני
-	Replace File	החלפת קובץ
-	Add Custom Color	הוספת צבע מותאם אישית
-	Chapter Marker	סמן פרק
-	Choose Color…	בחירת צבע…
-	Comment Marker	סמן הערה
-	Delete Marker	מחיקת סמן
-	Edit Marker	עריכת סמן
-	Edit Marker…	עריכת סמן…
-	Manage Colors	ניהול צבעים
-	Marker Color:	צבע סמן:
-	No markers	אין סמנים
-	No sequence open	אין רצף פתוח
-	No source clip open	אין קליפ מקור פתוח
-	Notes	הערות
-	Project Colors	צבעי הפרויקט
-	Range marker	סמן טווח
-	Search markers	חיפוש סמנים
-	Web Link	קישור אינטרנט
-	Clip: {settings}	קליפ: {settings}
-	Sequence: {settings}	רצף: {settings}
-	No saved colors	אין צבעים שמורים
-	Remove saved color	הסרת צבע שמור
-	Save color	שמירת צבע
-	Select all visible markers	בחירת כל הסמנים הגלויים
-	Sequence: {name}	רצף: {name}
-	Source: {name}	מקור: {name}
-	Source: {name} (shared source markers)	מקור: {name} (סמני מקור משותפים)
-	Edit Markers	עריכת סמנים
-	Delete Markers	מחיקת סמנים
-	Open Link	פתיחת קישור
-
-# FilmCraft camera RAW source settings and hardware encoder controls (2026-12-10)
-	As Shot	כפי שצולם
-	As shot: {temperature} K, tint {tint}	כפי שצולם: {temperature} K, גוון {tint}
-	White Balance	איזון לבן
-	White balance	איזון לבן
-	Decode Quality	איכות הפענוח
-	Demosaic	פענוח מוזאיקה
-	Fast (bilinear)	מהיר (דו-ליניארי)
-	High (gradient-corrected)	גבוה (עם תיקון גרדיאנט)
-	Highlights: clipped (highlight recovery is not available yet)	אזורים בהירים: חתוכים (שחזור אזורים בהירים עדיין אינו זמין)
-	Output color space: scene-linear Rec. 709	מרחב צבע לפלט: Rec. 709 ליניארי לסצנה
-	Reset to As Shot	איפוס להגדרות הצילום
-	Quantizer (QP)	פרמטר כימות (QP)
-	Multipass	ריבוי מעברים
-	Enable hardware two-pass / multipass rate control	הפעלת בקרת קצב סיביות בחומרה בשני מעברים או יותר
-	Spatial AQ	כימות מרחבי מסתגל (AQ)
-	Enable spatial adaptive quantization	הפעלת כימות מרחבי מסתגל
-	Lookahead	ניתוח פריימים מראש
-	Enable lookahead frame analysis	הפעלת ניתוח פריימים מראש
-
-# FilmCraft effect selection recovery notices (2026-12-10)
-	Eyedropper: the clip's effects changed; arm it again	טפטפת: האפקטים של הקליפ השתנו; יש להפעיל אותה מחדש
-	The clip's effects changed while the LUT was chosen; the LUT was not set.	האפקטים של הקליפ השתנו במהלך בחירת ה-LUT; ה-LUT לא הוחל.
-
-# FilmCraft stabilization controls and status (2026-12-11)
-	Stabilize	ייצוב
-	Stabilizing	ייצוב
-	Needs analysis	נדרש ניתוח
-	Plain Text (.txt)	טקסט פשוט (.txt)
-	DOCX Document (.docx)	מסמך DOCX (.docx)
-	HWPX Document (.hwpx)	מסמך HWPX (.hwpx)
-	Include timecodes	כלילת קודי זמן
-	Include speaker names	כלילת שמות הדוברים
-	Transcript Export Settings	הגדרות ייצוא תמלול
-	No save dialog is available; run the command with a `path`.	תיבת דו-שיח לשמירה אינה זמינה; יש להפעיל את הפקודה עם `path`.
-	Nothing exported: another project or sequence opened meanwhile	לא בוצע ייצוא: בינתיים נפתח פרויקט אחר או רצף אחר
-	Cannot check export destination: {e}	לא ניתן לבדוק את יעד הייצוא: {e}
-	Export Transcript…	ייצוא תמלול…
-	Transition settings	הגדרות מעבר
-	Transition controls	פקדי מעבר
-	Transition timeline	ציר הזמן של המעבר
-	Time ruler	סרגל זמן
-	Transition	מעבר
-	Invalid duration	משך לא תקין
-	1 result · {sources} transcribed · {missing} not transcribed	תוצאה אחת · מקורות עם תמלול: {sources} · מקורות ללא תמלול: {missing}
-	Could not open the search result: {error}	לא ניתן לפתוח את תוצאת החיפוש: {error}
-	Find spoken words in any transcribed source, including unused clips.	חיפוש מילים שנאמרו בכל מקור שתומלל, כולל קליפים שאינם בשימוש.
-	No matching words.	לא נמצאו מילים תואמות.
-	Search all source transcripts	חיפוש בכל תמלולי המקור
-	Search could not start: {error}	לא ניתן להתחיל את החיפוש: {error}
-	Search failed; the project is unchanged	החיפוש נכשל; הפרויקט לא השתנה
-	Search limit reached. Refine your query.	מגבלת החיפוש הושגה. יש למקד את החיפוש.
-	Search results	תוצאות חיפוש
-	Search status	מצב החיפוש
-	Search worker stopped	תהליך החיפוש נעצר
-	Use a query of at most {count} bytes.	אורך החיפוש המרבי הוא {count} בתים.
-	Use at most {count} words.	ניתן לחפש עד {count} מילים.
-	{count} matches lie outside their source and are not listed.	התאמות שלא מוצגות מפני שהן חורגות מגבולות המקור: {count}.
-	{count} results · {sources} transcribed · {missing} not transcribed	תוצאות: {count} · מקורות עם תמלול: {sources} · מקורות ללא תמלול: {missing}
-	{count} words over 8 KB were not searched.	מילים שלא נכללו בחיפוש (מעל 8 KB): {count}.
-	Full Screen Program Monitor	מוניטור התוכנית במסך מלא
-	Full Screen on Monitor	מסך מלא בצג נבחר
-	Restore Program Monitor	החזרת מוניטור התוכנית למיקומו
-	Shows this computer's details to copy into a bug report.	הצגת פרטי מחשב זה להעתקה לדיווח על תקלה.
-	System Info…	מידע על המערכת…
-	System information is ready to copy	מידע המערכת מוכן להעתקה
-	System Info	מידע על המערכת
-	Copy these details into your bug report.	יש להעתיק פרטים אלה לדיווח על התקלה.
-	Collecting system information…	איסוף מידע על המערכת…
-	System information	מידע על המערכת
-	System information copied	מידע המערכת הועתק
-	Couldn't copy the system information: {error}	לא ניתן היה להעתיק את מידע המערכת: {error}
-	no compatible base layer	אין שכבת בסיס תואמת
-	HDR10 base layer	שכבת בסיס HDR10
-	SDR base layer	שכבת בסיס SDR
-	HLG base layer	שכבת בסיס HLG
-	Ultra HD Blu-ray HDR base layer	שכבת בסיס HDR של Ultra HD Blu-ray
-	reserved base layer	שכבת בסיס שמורה
-	unlisted base layer	שכבת בסיס שאינה ברשימה
-	Fit oversized media	הקטנת מדיה החורגת מגודל המסגרת

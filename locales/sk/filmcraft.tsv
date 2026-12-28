@@ -43,14 +43,18 @@
 	+ Cmd	+ Cmd
 	+ Opt	+ Opt
 	0 fastest, 8 smallest	0 najrýchlejšie, 8 najmenší súbor
+	0. Export Script text	0. Exportujte text scenára
 	1 frame ({seconds} s)	1 snímka ({seconds} s)
+	1. Import Text	1. Importujte text
 	1/2	1/2
 	10 Bit Black Point	10-bitový čierny bod
 	10 Bit White Point	10-bitový biely bod
 	10-bit color	10-bitové farby
 	105mm Prime	Pevné ohnisko 105 mm
+	2. Add clips	2. Pridajte klipy
 	29.97 fps Drop-Frame	29,97 sn./s s vynechávaním čísel snímok
 	29.97 fps Non Drop-Frame	29,97 sn./s bez vynechávania čísel snímok
+	3. Follow candles	3. Sledujte sviečky
 	32 bit float	32-bitové číslo s pohyblivou rádovou čiarkou
 	35mm Prime	Pevné ohnisko 35 mm
 	3D Roll	3D preklopenie
@@ -58,6 +62,7 @@
 	3D Spin	3D roztočenie
 	3D Spinback	3D spätné roztočenie
 	4-Color Gradient	Štvorfarebný prechod
+	4. Add marks	4. Pridajte značky
 	5.1 Media	Médiá 5.1
 	5.1 Mixdown Type	Typ zmiešania 5.1
 	5.1 panner (drag the puck; double-click: front centre)	Priestorové umiestnenie 5.1 (potiahnite bod, dvojitým kliknutím ho presuniete dopredu do stredu)
@@ -65,6 +70,7 @@
 	59.94 fps Drop-Frame	59,94 sn./s s vynechávaním čísel snímok
 	59.94 fps Non Drop-Frame	59,94 sn./s bez vynechávania čísel snímok
 	A boxed label with a round pointer; move the label and the pointer follows.	Štítok v rámčeku s okrúhlym ukazovateľom, ktorý sa pohybuje spolu so štítkom.
+	A candle shows a take's row coverage. Double-click a candle or thumbnail to open Source; press Space to play.	Sviečka ukazuje, ktoré riadky pokrýva daný záber. Dvojitým kliknutím na sviečku alebo miniatúru otvoríte panel Zdroj. Medzerníkom spustíte prehrávanie.
 	A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.	Nezávisle vyvinutý nelineárny editor videa napísaný výlučne v jazyku Rust. Patrí do rodiny ArtCraft.
 	A cut sequence with transitions, effects and music	Zostrihaná sekvencia s prechodmi, efektmi a hudbou
 	A file dialog is already open	Dialógové okno súborov je už otvorené
@@ -108,10 +114,8 @@
 	Add Frame Hold	Pridať zmrazenie snímky
 	Add Guide…	Pridať vodiacu čiaru…
 	Add keyframe	Pridať kľúčovú snímku
-	Add Lumetri Color to clip	Pridať ku klipu farby Lumetri
 	Add Marker	Pridať značku
 	Add Marker (M)	Pridať značku (M)
-	Add media to your project. Drop files anywhere in the window, or choose a source below.	Pridajte do projektu médiá. Presuňte súbory na ľubovoľné miesto v okne alebo nižšie vyberte zdroj.
 	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	Pridajte do projektu médiá. Presuňte súbory alebo priečinky na ľubovoľné miesto v okne alebo nižšie vyberte zdroj.
 	Add New Caption Track…	Pridať novú stopu titulkov…
 	Add or edit Page on the selected line	Pridať alebo upraviť stranu vo vybranom riadku
@@ -132,6 +136,7 @@
 	Additive Dissolve	Aditívne prelínanie
 	Additive Dissolve (Legacy)	Aditívne prelínanie (staršia verzia)
 	Adjust Gain by:	Zmeniť zosilnenie o:
+	Adjust Track Height:	Upraviť výšku stopy:
 	Adjustment Layer…	Vrstva úprav…
 	After {name}	Za položkou {name}
 	Aggressive	Agresívne
@@ -163,6 +168,8 @@
 	Alpha Blurriness	Rozostrenie alfy
 	Alpha Channel	Kanál alfa
 	Alpha Glow	Žiara alfy
+	Alternate Drag Speed	Alternatívna rýchlosť ťahania
+	Alternate Slider Position	Alternatívna poloha posúvača
 	Always Deinterlace	Vždy odstrániť prekladanie
 	Always import embedded CEA-708 closed captions with wide aspect.	Vložené skryté titulky CEA-708 vždy importovať v širokouhlom formáte.
 	Always override audio tags	Vždy prepísať značky zvuku
@@ -456,6 +463,7 @@
 	Cannot read script: {error}	Scenár sa nedá načítať: {error}
 	Capitalisation	Veľkosť písmen
 	Caption Export Settings	Nastavenia exportu titulkov
+	Caption Track	Stopa titulkov
 	Caption track options	Možnosti stopy titulkov
 	Caption Tracks	Stopy titulkov
 	Captions	Titulky
@@ -741,6 +749,7 @@
 	Decode Quality	Kvalita dekódovania
 	Decoded frames held for the monitors and thumbnails: {used} of {budget}.	Dekódované snímky uchovávané pre monitory a miniatúry: {used} z {budget}.
 	Decoders	Dekodéry
+	Decouple Edges	Rozpojiť okraje
 	Decrease Audio Tracks Height	Zmenšiť výšku zvukových stôp
 	Decrease Clip Volume	Znížiť hlasitosť klipu
 	Decrease Clip Volume Many	Výrazne znížiť hlasitosť klipu
@@ -948,7 +957,6 @@
 	Enable HSL Secondary	Zapnúť sekundárnu korekciu HSL
 	Enable language auto-detection	Zapnúť automatické rozpoznávanie jazyka
 	Enable lookahead frame analysis	Zapnúť analýzu nasledujúcich snímok
-	Enable Mercury Transmit	Zapnúť Mercury Transmit
 	Enable ProRes hardware accelerated encoding, if available	Ak je to možné, zapnúť hardvérovú akceleráciu kódovania ProRes
 	Enable proxies	Zapnúť zástupné súbory
 	Enable Remix	Zapnúť remix
@@ -1036,6 +1044,7 @@
 	Falloff	Útlm
 	Far Away	V diaľke
 	Fast (bilinear)	Rýchla (bilineárna)
+	Fast Timeline Scroll:	Rýchle posúvanie časovej osi:
 	Faster Motion	Rýchlejší pohyb
 	Faux Bold	Simulované tučné písmo
 	Faux Italic	Simulovaná kurzíva
@@ -1061,6 +1070,7 @@
 	File Types Displayed	Zobrazené typy súborov
 	File…	Súbor…
 	Fill Background	Vyplniť pozadie
+	Fill Clips	Vyplniť klipy
 	Fill Color	Farba výplne
 	Fill frame	Vyplniť snímku
 	Fill Left with Right	Nahradiť ľavý kanál pravým
@@ -1091,6 +1101,7 @@
 	Filter Resonance	Rezonancia filtra
 	Final Cut Pro XML…	Final Cut Pro XML…
 	Final Delay	Konečné oneskorenie
+	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	Export z aplikácie Final Draft:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).
 	Find Edges	Nájsť hrany
 	Find in Project	Nájsť v projekte
 	Find in Script	Nájsť v scenári
@@ -1125,7 +1136,6 @@
 	Font Style	Štýl písma
 	Fonts used in the project:	Písma použité v projekte:
 	For color management parameters, go to the Settings tab in the Color Grading panel.	Parametre správy farieb nájdete na karte Nastavenia v paneli Farebné úpravy.
-	For color management parameters, go to the Settings tab in the Lumetri Color panel.	Parametre správy farieb nájdete na karte Nastavenia v paneli Farby Lumetri.
 	Forest	Les
 	Format and size	Formát a veľkosť
 	Four Scopes (RGB, 8 bit)	Štyri meracie grafy (RGB, 8 bitov)
@@ -1191,6 +1201,7 @@
 	Generating waveform…	Vytvára sa priebeh zvuku…
 	Get Media File Properties for	Získať vlastnosti mediálneho súboru pre
 	Get Project Notes	Načítať poznámky projektu
+	Get started with Script	Začíname s panelom Scenár
 	Ghosts	Duchovia
 	Glint	Odlesk
 	Glitch	Porucha obrazu
@@ -1241,7 +1252,6 @@
 	Graphic Equalizer (10 Bands)	Grafický ekvalizér (10 pásiem)
 	Graphic Equalizer (20 Bands)	Grafický ekvalizér (20 pásiem)
 	Graphic Equalizer (30 Bands)	Grafický ekvalizér (30 pásiem)
-	Graphics and Titles	Grafika a nadpisy
 	Graphics problem: switched to software compositing	Problém s grafikou: prechod na softvérovú kompozíciu
 	Graphics text search arrives with M10.1–M10.2	Vyhľadávanie textu v grafike bude dostupné vo verziách M10.1 – M10.2
 	Graphics…	Grafika…
@@ -1304,6 +1314,7 @@
 	Hide All Caption Tracks	Skryť všetky stopy titulkov
 	Hide Back Face	Skryť zadnú stranu
 	Hide FilmCraft	Skryť FilmCraft
+	Hide Slider	Skryť posúvač
 	High (gradient-corrected)	Vysoká (s korekciou podľa gradientu)
 	High 10	High 10
 	High contrast with held highlights and deep shadows	Vysoký kontrast so zachovanými svetlami a hlbokými tieňmi
@@ -1490,6 +1501,7 @@
 	Left Align Text	Zarovnať text doľava
 	Left align text	Zarovnať text doľava
 	Left channel to device output	Ľavý kanál na výstup zariadenia
+	Left click is reserved for controlling the application and cannot be assigned.	Kliknutie ľavým tlačidlom je vyhradené na ovládanie aplikácie a nemožno ho priradiť.
 	Left margin	Ľavý okraj
 	Left to right	Zľava doprava
 	Legacy	Staršia verzia
@@ -1581,10 +1593,6 @@
 	Luma Min / Max	Minimum a maximum jasu
 	Luma Source	Zdroj jasu
 	Luma vs Sat	Jas podľa sýtosti
-	Lumetri	Lumetri
-	Lumetri Color	Farby Lumetri
-	Lumetri Presets	Predvoľby Lumetri
-	Lumetri Scopes	Meracie grafy Lumetri
 	Luminance Threshold	Prah jasu
 	LUT	LUT
 	Magnify	Zväčšiť
@@ -1664,6 +1672,7 @@
 	Maximum Reduction	Maximálne zníženie
 	Maximum Render Quality	Maximálna kvalita vykresľovania
 	Maximum Scale	Maximálna mierka
+	Maximum Zoom Level	Maximálna úroveň priblíženia
 	MB	MB
 	Media	Médiá
 	Media Analysis	Analýza médií
@@ -1721,6 +1730,7 @@
 	Minor Radius	Vedľajší polomer
 	minute(s)	min
 	Mirror Alternate	Striedavo zrkadliť
+	Mirror Sliders:	Zrkadliť posúvače:
 	Missing font replacement	Náhrada chýbajúceho písma
 	MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).	MIT ALEBO Apache-2.0. Písma: Inter, Noto Serif a JetBrains Mono (SIL OFL 1.1).
 	Miter join	Ostrý spoj
@@ -2037,6 +2047,7 @@
 	Paste Attributes	Prilepiť vlastnosti
 	Paste Attributes…	Prilepiť vlastnosti…
 	Paste Insert	Prilepiť vložením
+	Pasted text exceeds the 4 MiB limit.	Vložený text prekračuje limit 4 MiB.
 	Path Points	Body cesty
 	Path: {path}	Cesta: {path}
 	Pause Media Encoder queue during playback	Počas prehrávania pozastaviť front Media Encoder
@@ -2088,6 +2099,8 @@
 	Playback starts the pre-roll before the playhead (or the In point); with In/Out marked, recording punches in and out there.	Prehrávanie sa začne s predstihom pred prehrávacou hlavou (alebo vstupným bodom). Ak sú označené vstupný a výstupný bod, nahráva sa medzi nimi.
 	Playback…	Prehrávanie…
 	Playhead	Prehrávacia hlava
+	Playhead Centering	Centrovanie prehrávacej hlavy
+	Playhead Centering Range	Rozsah centrovania prehrávacej hlavy
 	Playhead position determines trim monitor loop playback	Poloha prehrávacej hlavy určuje prehrávanie slučky v monitore orezania
 	Playhead:	Prehrávacia hlava:
 	Plugins	Doplnky
@@ -2120,6 +2133,7 @@
 	Pop Motion	Vyskočenie
 	Position & Rotation	Poloha a otočenie
 	Position Amount	Miera posunu
+	Position Indicator	Ukazovateľ polohy
 	Position, Scale & Rotation	Poloha, mierka a otočenie
 	Position, Scale, Rotation	Poloha, mierka, otočenie
 	Position: bottom	Poloha: dole
@@ -2148,6 +2162,7 @@
 	Previous match (Shift+Enter)	Predchádzajúca zhoda (Shift+Enter)
 	Previous Multi-Camera Page	Predchádzajúca strana kamier
 	Previous: {name}	Predchádzajúce: {name}
+	Prioritise Audio	Uprednostniť zvuk
 	ProcAmp	ProcAmp
 	Processing Options	Možnosti spracovania
 	Program	Program
@@ -2215,12 +2230,16 @@
 	Razor Tool	Nástroj žiletka
 	Read	Čítať
 	Read Video Scopes	Odčítať meracie grafy videa
+	Reattach this candle's source first.	Najprv znova pripojte zdroj tejto sviečky.
+	Rebind to Selected Project Clip	Prepojiť s vybraným klipom projektu
 	Rec. 2100	Rec. 2100
 	Rec. 601	Rec. 601
 	Rec. 709	Rec. 709
 	Recent Directories	Nedávne priečinky
 	Recognize when different speakers are talking	Rozpoznať striedanie hovoriacich
+	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.	Znova pripojiť všetky zodpovedajúce sviečky vo všetkých scenároch. Pri zhodných záberoch sa značky zachovajú. Ostatné náhrady treba skontrolovať.
 	Reconnect Full Resolution Media…	Znova pripojiť médiá v plnom rozlíšení…
+	Reconnected {count} Script candle(s)	Počet znova pripojených sviečok v scenároch: {count}
 	Record	Nahrávať
 	Record (voice-over on the record-enabled track)	Nahrávať (hlasový komentár na stopu s povoleným nahrávaním)
 	Recorded {n} multi-camera cut(s)	Počet zaznamenaných strihov medzi kamerami: {n}
@@ -2304,6 +2323,7 @@
 	Replace File	Nahradiť súbor
 	Replace Fonts in Projects	Nahradiť písma v projektoch
 	Replace Fonts in Projects…	Nahradiť písma v projektoch…
+	Replace matching candles and clear their marks?	Nahradiť zodpovedajúce sviečky a vymazať ich značky?
 	Replace take?	Nahradiť záber?
 	Replace the take and clear its marks?	Nahradiť záber a vymazať jeho značky?
 	Replace With Clip	Nahradiť klipom
@@ -2356,6 +2376,7 @@
 	Right Align Text	Zarovnať text doprava
 	Right align text	Zarovnať text doprava
 	Right channel to device output	Pravý kanál na výstup zariadenia
+	Right click is reserved for opening slider settings and cannot be assigned.	Kliknutie pravým tlačidlom je vyhradené na otvorenie nastavení posúvača a nemožno ho priradiť.
 	Right to left	Sprava doľava
 	Ripple Delete	Odstrániť s posunom
 	Ripple Delete Head Frame	Odstrániť prvú snímku s posunom
@@ -2408,6 +2429,7 @@
 	Save Preset	Uložiť predvoľbu
 	Save preset as:	Uložiť predvoľbu ako:
 	Save Project	Uložiť projekt
+	Save your .txt file as UTF-8 plain text, then choose Import Text… above. Or choose New to write a script.	Uložte súbor .txt ako obyčajný text v kódovaní UTF-8 a potom vyššie vyberte položku Importovať text… Ak chcete napísať scenár, vyberte položku Nový.
 	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	Uložené ako grafická šablóna FilmCraft (.fcgt) v priečinku šablón.
 	Saved preset “{name}”	Predvoľba „{name}“ bola uložená
 	Saved template {path}	Šablóna bola uložená do {path}
@@ -2436,12 +2458,14 @@
 	Scientific Filter	Vedecký filter
 	Scratch disk location for Captured Audio	Umiestnenie pracovného disku pre zachytený zvuk
 	Script	Scenár
+	Script help	Pomocník pre panel Scenár
 	Script section copied	Úsek scenára bol skopírovaný
 	Script settings	Nastavenia scenára
 	Script text exceeds the 4 MiB import limit	Text scenára prekračuje limit importu 4 MiB
 	Script text needs room for five leading setup lines	Text scenára musí mať na začiatku priestor na päť riadkov nastavení
 	Script Thumbnail Back	Predchádzajúca miniatúra scenára
 	Script Thumbnail Forward	Nasledujúca miniatúra scenára
+	Scroll Track Rows:	Posúvať riadky stôp:
 	Search Bin	Vyhľadávací priečinok
 	Search commands or keys	Hľadať príkazy alebo klávesy
 	Search effects	Hľadať efekty
@@ -2458,6 +2482,7 @@
 	seconds	sekúnd
 	Segmentation Marker	Značka členenia
 	Segments:	Úseky:
+	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.	Vyberte riadok sviečky, na paneli Zdroj nájdite príslušnú snímku a na paneli Scenár kliknite na tlačidlo Značka v tvare kosoštvorca. Kliknutím na značku sa vrátite na danú snímku.
 	Select a clip to grade	Vyberte klip na farebné úpravy
 	Select a clip to see its properties	Vyberte klip a zobrazte jeho vlastnosti
 	Select a clip to view its metadata.	Vyberte klip a zobrazte jeho metadáta.
@@ -2487,11 +2512,13 @@
 	Select Next Graphic	Vybrať nasledujúcu grafiku
 	Select Next Layer	Vybrať nasledujúcu vrstvu
 	Select Next Panel	Vybrať nasledujúci panel
+	Select one available media clip, subclip, or multicamera source in Project first.	Najprv na paneli Projekt vyberte jeden dostupný mediálny klip, čiastkový klip alebo zdroj z viacerých kamier.
 	Select one clip (or a linked clip) in the Timeline, or one item in the Project panel, to rename	Na premenovanie vyberte jeden klip (aj prepojený) na časovej osi alebo jednu položku v paneli projektu
 	Select Previous Clip	Vybrať predchádzajúci klip
 	Select Previous Graphic	Vybrať predchádzajúcu grafiku
 	Select Previous Layer	Vybrať predchádzajúcu vrstvu
 	Select Previous Panel	Vybrať predchádzajúci panel
+	Select rows, then drag a clip from the Project panel onto the selection.	Vyberte riadky a potom na výber presuňte klip z panela Projekt.
 	Select to Next Line	Vybrať po nasledujúci riadok
 	Select to Next Word	Vybrať po nasledujúce slovo
 	Select to Previous Line	Vybrať po predchádzajúci riadok
@@ -2566,6 +2593,7 @@
 	Sharpen Amount	Miera doostrenia
 	Shift Center To	Posunúť stred na
 	Shift clips that overlap trim point during ripple trimming	Pri orezaní s posunom posunúť klipy, ktoré prekrývajú bod orezania
+	Shortcut unavailable	Skratka nie je dostupná
 	Shot	Záber
 	Shot/Take:	Záber/pokus:
 	Show "Project:" and "Bin:" in Project panel tab	Zobraziť „Projekt:“ a „Priečinok médií:“ na karte panela projektu
@@ -2605,6 +2633,7 @@
 	Show Transport Controls	Zobraziť ovládacie prvky prehrávania
 	Show Video Names	Zobraziť názvy videí
 	Show Video Thumbnails	Zobraziť miniatúry videí
+	Show Whole Timeline	Zobraziť celú časovú os
 	Show Workspace Reset Warning dialog on double click	Pri dvojitom kliknutí zobraziť upozornenie na obnovenie pracovného priestoru
 	Show {n}	Zobraziť {n}
 	Show/Hide Effects and Sends	Zobraziť/skryť efekty a odosielanie signálu
@@ -2641,6 +2670,7 @@
 	Slide Clip Selection Right Five Frames	Posunúť vybrané klipy medzi susedmi doprava o päť snímok
 	Slide Clip Selection Right One Frame	Posunúť vybrané klipy medzi susedmi doprava o jednu snímku
 	Slide Tool	Nástroj na posun klipu medzi susedmi
+	Slider Minimap	Minimapa posúvača
 	Slip Clip Selection Left Five Frames	Posunúť obsah vybraných klipov doľava o päť snímok
 	Slip Clip Selection Left One Frame	Posunúť obsah vybraných klipov doľava o jednu snímku
 	Slip Clip Selection Right Five Frames	Posunúť obsah vybraných klipov doprava o päť snímok
@@ -2656,6 +2686,7 @@
 	Smart Limit	Inteligentné obmedzenie
 	Smart Tools	Inteligentné nástroje
 	Smooth	Hladké
+	Smooth Animations	Plynulé animácie
 	Smooth Motion	Plynulý pohyb
 	Smooth Scroll	Plynulé posúvanie
 	SMPTE HD bars with 1 kHz reference tone	Farebné pruhy SMPTE HD s referenčným tónom 1 kHz
@@ -2664,6 +2695,7 @@
 	Snap in Timeline (S)	Prichytávať na časovej osi (S)
 	Snap playhead in Timeline when Snap is enabled	Pri zapnutom prichytávaní prichytávať aj prehrávaciu hlavu na časovej osi
 	Snap to grid	Prichytiť k mriežke
+	Snap to Tracks	Prichytiť k stopám
 	Social Vertical 1080×1920	Na výšku pre sociálne siete 1080 × 1920
 	Soft Clamp	Mäkké obmedzenie
 	Soft Clip	Mäkké orezanie
@@ -2870,6 +2902,8 @@
 	This build has no speech-to-text; import a transcript with transcript.set.	Táto zostava nepodporuje prevod reči na text. Importujte prepis pomocou transcript.set.
 	This clip does not match the sequence settings.	Tento klip nezodpovedá nastaveniam sekvencie.
 	This replacement could be different footage. Old script marks would point to the wrong frames.	Náhradný súbor môže obsahovať iné zábery. Pôvodné značky scenára by ukazovali na nesprávne snímky.
+	This shortcut is already assigned. Open Keyboard Shortcuts to review it.	Táto skratka už je priradená. Priradenie môžete skontrolovať v časti Klávesové skratky.
+	This updates every matching candle in all scripts.	Aktualizujú sa všetky zodpovedajúce sviečky vo všetkých scenároch.
 	Thr	Prah
 	Thumbnail controls for all pointing devices	Ovládanie miniatúr pre všetky ukazovacie zariadenia
 	Thumbnail size	Veľkosť miniatúr
@@ -2894,6 +2928,7 @@
 	Timeline Display Settings	Nastavenia zobrazenia časovej osi
 	Timeline Mouse Scrolling	Posúvanie časovej osi myšou
 	Timeline Playback Auto-Scrolling	Automatické posúvanie časovej osi pri prehrávaní
+	Timeline Slider Settings	Nastavenia posúvača časovej osi
 	Timeline: (no sequences)	Časová os: (žiadne sekvencie)
 	Timeline…	Časová os…
 	Tint:	Odtieň:
@@ -2951,6 +2986,7 @@
 	Track selected mask backward 1 frame	Sledovať vybranú masku o 1 snímku dozadu
 	Track selected mask forward	Sledovať vybranú masku dopredu
 	Track selected mask forward 1 frame	Sledovať vybranú masku o 1 snímku dopredu
+	Track Slider Settings	Nastavenia posúvača stôp
 	Track type	Typ stopy
 	Tracking method: {method}	Metóda sledovania: {method}
 	Tracks	Stopy
@@ -3009,6 +3045,9 @@
 	Ultra Key	Ultra Key
 	Uncompressed (PCM)	Bez kompresie (PCM)
 	Undock Panel	Uvoľniť panel
+	Unhide Slider	Zobraziť posúvač
+	Unhide Timeline Slider	Zobraziť posúvač časovej osi
+	Unhide Track Slider	Zobraziť posúvač stôp
 	Uniform Scale	Rovnomerná mierka
 	Uniform Spacing	Rovnomerné rozstupy
 	Universal Counting Leader…	Univerzálny odpočítavací pás…
@@ -3220,11 +3259,14 @@
 	ZIP (16 scan lines)	ZIP (16 rastrových riadkov)
 	Zoom Amount	Miera priblíženia
 	Zoom Blur	Rozostrenie priblížením
+	Zoom In:	Priblížiť:
+	Zoom Out:	Oddialiť:
 	Zoom Program Monitor to 100%	Nastaviť monitor programu na 100 %
 	Zoom Program Monitor to Fit	Prispôsobiť obraz monitoru programu
 	Zoom Source Monitor to 100%	Nastaviť monitor zdroja na 100 %
 	Zoom Source Monitor to Fit	Prispôsobiť obraz monitoru zdroja
 	Zoom Strength	Intenzita priblíženia
+	Zoom Timeline:	Priblížiť alebo oddialiť časovú os:
 	Zoom to Sequence	Prispôsobiť priblíženie sekvencii
 	{active} (modified)	{active} (upravené)
 	{category} · My Template	{category} · Moja šablóna
@@ -3274,54 +3316,3 @@
 	✔ matches	✔ zhoduje sa
 	✔ same file	✔ rovnaký súbor
 	✖ different file	✖ iný súbor
-	0. Export Script text	0. Exportujte text scenára
-	1. Import Text	1. Importujte text
-	2. Add clips	2. Pridajte klipy
-	3. Follow candles	3. Sledujte sviečky
-	4. Add marks	4. Pridajte značky
-	A candle shows a take's row coverage. Double-click a candle or thumbnail to open Source; press Space to play.	Sviečka ukazuje, ktoré riadky pokrýva daný záber. Dvojitým kliknutím na sviečku alebo miniatúru otvoríte panel Zdroj. Medzerníkom spustíte prehrávanie.
-	Adjust Track Height:	Upraviť výšku stopy:
-	Alternate Drag Speed	Alternatívna rýchlosť ťahania
-	Alternate Slider Position	Alternatívna poloha posúvača
-	Caption Track	Stopa titulkov
-	Decouple Edges	Rozpojiť okraje
-	Fast Timeline Scroll:	Rýchle posúvanie časovej osi:
-	Fill Clips	Vyplniť klipy
-	Final Draft export:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).	Export z aplikácie Final Draft:\n    • macOS: File → Export → Script → Avid Script-Based Editing (.txt).\n    • Windows: File → Export → Document → Save as Type → Avid Script-Based Editing (.txt).
-	Get started with Script	Začíname s panelom Scenár
-	Hide Slider	Skryť posúvač
-	Left click is reserved for controlling the application and cannot be assigned.	Kliknutie ľavým tlačidlom je vyhradené na ovládanie aplikácie a nemožno ho priradiť.
-	Maximum Zoom Level	Maximálna úroveň priblíženia
-	Mirror Sliders:	Zrkadliť posúvače:
-	Pasted text exceeds the 4 MiB limit.	Vložený text prekračuje limit 4 MiB.
-	Playhead Centering	Centrovanie prehrávacej hlavy
-	Playhead Centering Range	Rozsah centrovania prehrávacej hlavy
-	Position Indicator	Ukazovateľ polohy
-	Prioritise Audio	Uprednostniť zvuk
-	Reattach this candle's source first.	Najprv znova pripojte zdroj tejto sviečky.
-	Rebind to Selected Project Clip	Prepojiť s vybraným klipom projektu
-	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.	Znova pripojiť všetky zodpovedajúce sviečky vo všetkých scenároch. Pri zhodných záberoch sa značky zachovajú. Ostatné náhrady treba skontrolovať.
-	Reconnected {count} Script candle(s)	Počet znova pripojených sviečok v scenároch: {count}
-	Replace matching candles and clear their marks?	Nahradiť zodpovedajúce sviečky a vymazať ich značky?
-	Right click is reserved for opening slider settings and cannot be assigned.	Kliknutie pravým tlačidlom je vyhradené na otvorenie nastavení posúvača a nemožno ho priradiť.
-	Save your .txt file as UTF-8 plain text, then choose Import Text… above. Or choose New to write a script.	Uložte súbor .txt ako obyčajný text v kódovaní UTF-8 a potom vyššie vyberte položku Importovať text… Ak chcete napísať scenár, vyberte položku Nový.
-	Script help	Pomocník pre panel Scenár
-	Scroll Track Rows:	Posúvať riadky stôp:
-	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.	Vyberte riadok sviečky, na paneli Zdroj nájdite príslušnú snímku a na paneli Scenár kliknite na tlačidlo Značka v tvare kosoštvorca. Kliknutím na značku sa vrátite na danú snímku.
-	Select one available media clip, subclip, or multicamera source in Project first.	Najprv na paneli Projekt vyberte jeden dostupný mediálny klip, čiastkový klip alebo zdroj z viacerých kamier.
-	Select rows, then drag a clip from the Project panel onto the selection.	Vyberte riadky a potom na výber presuňte klip z panela Projekt.
-	Shortcut unavailable	Skratka nie je dostupná
-	Show Whole Timeline	Zobraziť celú časovú os
-	Slider Minimap	Minimapa posúvača
-	Smooth Animations	Plynulé animácie
-	Snap to Tracks	Prichytiť k stopám
-	This shortcut is already assigned. Open Keyboard Shortcuts to review it.	Táto skratka už je priradená. Priradenie môžete skontrolovať v časti Klávesové skratky.
-	This updates every matching candle in all scripts.	Aktualizujú sa všetky zodpovedajúce sviečky vo všetkých scenároch.
-	Timeline Slider Settings	Nastavenia posúvača časovej osi
-	Track Slider Settings	Nastavenia posúvača stôp
-	Unhide Slider	Zobraziť posúvač
-	Unhide Timeline Slider	Zobraziť posúvač časovej osi
-	Unhide Track Slider	Zobraziť posúvač stôp
-	Zoom In:	Priblížiť:
-	Zoom Out:	Oddialiť:
-	Zoom Timeline:	Priblížiť alebo oddialiť časovú os:

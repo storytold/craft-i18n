@@ -46,6 +46,7 @@
 	1 file	1 ملف
 	10 Bit Black Point	10 بت بلاك بوينت
 	10 Bit White Point	10 بت وايت بوينت
+	10-bit color	لون 10 بت
 	105mm Prime	105 ملم برايم
 	29.97 fps Drop-Frame	إطار منسدل بمعدل 29.97 إطارًا في الثانية
 	29.97 fps Non Drop-Frame	29.97 إطارًا في الثانية بدون إطار منسدل
@@ -85,8 +86,10 @@
 	Adaptive	التكيف
 	Adaptive ({bpp} bits per pixel)	التكيف ({bpp} بت لكل بكسل)
 	Add	أضف
+	Add a mark at the Source playhead; cues the selected candle's source if needed	إضافة علامة عند رأس تشغيل المصدر؛ يجهّز مصدر الشريط المحدد عند الحاجة
 	Add a timecode row	أضف صفًا للرمز الزمني
 	Add and apply	إضافة وتطبيق
+	Add Another Candle	إضافة شريط أخذ آخر
 	Add another shortcut	أضف اختصارًا آخر
 	Add Audio Submix Track	إضافة مسار مزج فرعي للصوت
 	Add audio submix tracks	إضافة مسارات فرعية للصوت
@@ -96,6 +99,7 @@
 	Add captions	إضافة التسميات التوضيحية
 	Add Chapter Marker…	إضافة علامة فصل…
 	Add color	إضافة لون
+	Add Color Grading to clip	إضافة تدرج لوني إلى المقطع
 	Add Custom Color	إضافة لون مخصص
 	Add custom color	إضافة لون مخصص
 	Add custom color…	إضافة لون مخصص…
@@ -105,14 +109,16 @@
 	Add Frame Hold	تثبيت الإطار
 	Add Guide…	إضافة خط إرشادي…
 	Add keyframe	إضافة الإطار الرئيسي
-	Add Lumetri Color to clip	أضف لون Lumetri إلى المقطع
 	Add Marker	إضافة علامة
 	Add Marker (M)	إضافة علامة (م)
-	Add media to your project. Drop files anywhere in the window, or choose a source below.	أضف الوسائط إلى مشروعك. قم بإسقاط الملفات في أي مكان في النافذة، أو اختر مصدرًا أدناه.
+	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	أضف وسائط إلى مشروعك. أفلت الملفات أو المجلدات في أي مكان بالنافذة، أو اختر مصدراً أدناه.
 	Add New Caption Track…	إضافة مسار ترجمة جديد…
+	Add or edit Page on the selected line	إضافة أو تحرير الصفحة في السطر المحدد
+	Add or edit Scene on the selected line	إضافة أو تحرير المشهد في السطر المحدد
 	Add Property…	إضافة خاصية…
 	Add Range Marker	إضافة علامة نطاق
 	Add Range Marker to In and Out	إضافة علامة نطاق بين نقطتي البداية والنهاية
+	Add Script Mark	إضافة علامة نص سينمائي
 	Add to Favorites	أضف إلى المفضلة
 	Add to favorites	أضف إلى المفضلة
 	Add Tracks	إضافة المسارات
@@ -147,6 +153,7 @@
 	All Categories	جميع الفئات
 	All Empty Tracks	جميع المسارات الفارغة
 	All Events	جميع الأحداث
+	All Intra	All Intra
 	All lines	جميع الخطوط
 	All markers are hidden by the colour filter.	يتم إخفاء جميع العلامات بواسطة مرشح الألوان.
 	All media is online.	جميع وسائل الإعلام على الانترنت.
@@ -206,6 +213,7 @@
 	Application shortcuts work whatever panel has focus	تعمل اختصارات التطبيقات مهما كانت اللوحة التي تركز عليها
 	Apply a cut at each detected cut point	قم بتطبيق قطع عند كل نقطة قطع تم اكتشافها
 	Apply Audio Transition	تطبيق انتقال صوتي
+	Apply Color Grading Preset	تطبيق إعداد تدرج لوني مسبق
 	Apply Default Audio Transition	تطبيق انتقال الصوت الافتراضي
 	Apply Default Transitions	تطبيق التحولات الافتراضية
 	Apply Default Transitions to Selection	تطبيق الانتقالات الافتراضية على التحديد
@@ -261,7 +269,9 @@
 	Audio Out	نقطة انتهاء الصوت
 	Audio Out Point	نقطة إخراج الصوت
 	Audio output failed: playing without sound (check Settings > Audio Hardware)	فشل إخراج الصوت: التشغيل بدون صوت (تحقق من الإعدادات > أجهزة الصوت)
+	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	فشل إخراج الصوت: يتم التشغيل بدون صوت (تحقق من الإعدادات ▸ عتاد الصوت)
 	Audio output is not responding: playing without sound (check Settings > Audio Hardware)	إخراج الصوت لا يستجيب: التشغيل بدون صوت (تحقق من الإعدادات > أجهزة الصوت)
+	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	إخراج الصوت لا يستجيب: يتم التشغيل بدون صوت (تحقق من الإعدادات ▸ عتاد الصوت)
 	Audio Previews:	معاينة الصوت:
 	Audio Samples	عينات صوتية
 	Audio Time Units	وحدات الوقت الصوتي
@@ -451,8 +461,13 @@
 	Cameras shown in the Multi-Camera view (uncheck to hide).	الكاميرات المعروضة في عرض الكاميرات المتعددة (قم بإلغاء التحديد للإخفاء).
 	Cancel Dynamic Trim	إلغاء القطع الديناميكي
 	Cancel Queued Export	إلغاء التصدير في قائمة الانتظار
+	Cancel relink	إلغاء إعادة الربط
 	Cancelled	تم الإلغاء
+	Candle Color	لون الشريط
+	Candle color	لون الشريط
 	Cannot open {dir}: {e}	لا يمكن فتح {dir}: {e}
+	Cannot read script as UTF-8 text: {error}	تعذرت قراءة النص السينمائي كنص UTF-8: {error}
+	Cannot read script: {error}	تعذرت قراءة النص السينمائي: {error}
 	Capitalisation	الكتابة بالأحرف الكبيرة
 	Caption track options	خيارات مسار التسمية التوضيحية
 	Caption Tracks	مسارات التسمية التوضيحية
@@ -510,8 +525,10 @@
 	Checking for updates…	جارٍ التحقق من وجود تحديثات…
 	Chinese	简体中文
 	Choke	خنق
+	Choose a script	اختيار نص سينمائي
 	Choose color with system picker	اختيار اللون باستخدام منتقي النظام
 	Choose Color…	اختيار لون…
+	Choose linked take ({count})	اختيار اللقطة المرتبطة ({count})
 	Chorus	جوقة
 	Chorus/Flanger	جوقة / فلانجر
 	Chroma	صفاء
@@ -536,6 +553,7 @@
 	Clear In and Out	مسح نقطتي البداية والنهاية
 	Clear Markers	مسح العلامات
 	Clear Muddiness	الوحل الواضح
+	Clear Offscreen	مسح خارج الشاشة
 	Clear Out	مسح نقطة النهاية (Out)
 	Clear Poster Frame	إطار الملصق الشفاف
 	Clear Recent Directories	مسح الدلائل الأخيرة
@@ -546,6 +564,7 @@
 	Click a command's Shortcut cell and press keys to assign it; + adds another shortcut.	انقر فوق خلية اختصار الأمر واضغط على المفاتيح لتعيينها؛ + يضيف اختصار آخر.
 	Click a key on the keyboard to see its shortcuts	انقر فوق أحد المفاتيح الموجودة على لوحة المفاتيح لرؤية اختصاراته
 	Click in the Program monitor to place mask points (drag for curves); click the first point or press Enter to close	انقر في شاشة البرنامج لوضع نقاط القناع (اسحب للحصول على المنحنيات)؛ انقر فوق النقطة الأولى أو اضغط على Enter للإغلاق
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	انقر لتجهيز المصدر؛ اضغط Command/Ctrl مع السحب لنقل هذه العلامة إلى سطر نص آخر
 	Click to select all clips to the left in all tracks. Shift-click for a single track.	انقر لتحديد كافة المقاطع الموجودة على اليسار في كافة المسارات. انقر مع الضغط على Shift للحصول على مسار واحد.
 	Click to select all clips to the right in all tracks. Shift-click for a single track.	انقر لتحديد كافة المقاطع الموجودة على اليمين في كافة المسارات. انقر مع الضغط على Shift للحصول على مسار واحد.
 	Click to select, or click in empty space and drag to marquee select. Use Shift, Alt, and Ctrl for other options.	انقر للتحديد، أو انقر في المساحة الفارغة واسحب إلى شريط التحديد. استخدم Shift وAlt وCtrl للخيارات الأخرى.
@@ -602,6 +621,10 @@
 	Color Distortion	تشويه اللون
 	Color Dodge	تفتيح لوني
 	Color Emboss	نقش اللون
+	Color Grading	التدرج اللوني
+	Color Grading Preset Thumbnails	مصغرات الإعدادات المسبقة للتدرج اللوني
+	Color Grading Presets	إعدادات التدرج اللوني المسبقة
+	Color Grading Section	قسم التدرج اللوني
 	Color Key	مفتاح اللون
 	Color Management · {n} item	إدارة الألوان · عنصر {n}
 	Color Management · {n} items	إدارة الألوان · {n} من العناصر
@@ -623,6 +646,7 @@
 	Colour Space	مساحة اللون
 	Column order	ترتيب العمود
 	Command	الأمر
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	اسحب مع Command (Mac) أو Ctrl (Windows) لضبط طول الشريط
 	Comment	التعليق
 	Comment Marker	علامة تعليق
 	Comments:	التعليقات:
@@ -642,6 +666,7 @@
 	Compression Level	مستوى الضغط
 	Compressor	ضاغط الصوت (Compressor)
 	Configure…	تكوين…
+	Confirm Same Footage and Relink	تأكيد أنها نفس اللقطات وإعادة الربط
 	Conflict: {key} is assigned to {commands} ({ctx})	التعارض: تم تعيين {key} إلى {commands} ({ctx})
 	Consolidate and Transcode	توحيد وتحويل التعليمات البرمجية
 	Consolidate Duplicates	دمج التكرارات
@@ -676,6 +701,7 @@
 	Create a bin of subclips from each detected cut point	قم بإنشاء سلة من المقاطع الفرعية من كل نقطة قطع تم اكتشافها
 	Create a caption track or import a caption file.	قم بإنشاء مسار تسمية توضيحية أو قم باستيراد ملف تسمية توضيحية.
 	Create a clip marker at each detected cut point	قم بإنشاء علامة مقطع عند كل نقطة قطع تم اكتشافها
+	Create a script or import a plain-text script.	أنشئ نصاً سينمائياً أو استورد نصاً عادياً.
 	Create captions	إنشاء التسميات التوضيحية
 	Create Captions from Transcript…	إنشاء ترجمات من النص المنطوق…
 	Create ellipse mask	إنشاء قناع القطع الناقص
@@ -786,6 +812,8 @@
 	Delete files older than	حذف الملفات الأقدم من
 	Delete Graphic Layer	حذف الطبقة الرسومية
 	Delete Guide Template	حذف قالب الدليل
+	Delete Line	حذف السطر
+	Delete Mark	حذف العلامة
 	Delete Marker	حذف العلامة
 	Delete Markers	حذف العلامات
 	Delete Media Cache Files	حذف ملفات ذاكرة التخزين المؤقت للوسائط
@@ -869,6 +897,8 @@
 	Dot Color	لون النقطة
 	Double-click	انقر نقرا مزدوجا
 	Double-click a sequence in the Project panel to open it here.	انقر نقرًا مزدوجًا فوق التسلسل في لوحة المشروع لفتحه هنا.
+	Double-click to edit Page	انقر نقراً مزدوجاً لتحرير الصفحة
+	Double-click to edit Scene	انقر نقراً مزدوجاً لتحرير المشهد
 	Download Speech Model	تحميل نموذج الكلام
 	DPX	دبكس
 	DPX Sequence	تسلسل DPX
@@ -880,6 +910,8 @@
 	Drag an edit point to roll it: the out of one clip and the in of the next move together.	اسحب نقطة التحرير لتحريكها: الجزء الخارجي من مقطع واحد والجزء الداخلي من المقطع التالي معًا.
 	Drag inward to round the corners	اسحب إلى الداخل لتقريب الزوايا
 	Drag the edge of a music clip to remix it to the new duration at musically matching beats.	اسحب حافة مقطع الموسيقى لإعادة مزجه إلى المدة الجديدة مع إيقاعات متطابقة موسيقيًا.
+	Drag to change script wrapping	اسحب لتغيير التفاف النص السينمائي
+	Drag to change the script's left margin	اسحب لتغيير الهامش الأيسر للنص السينمائي
 	Drag to scroll the timeline.	اسحب للتمرير في المخطط الزمني.
 	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	السحب: نقل · النقر مع الضغط على Alt: ناعم/زاوية · النقر فوق Cmd: حذف
 	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	السحب: نقل · النقر مع الضغط على Alt: ناعم/زاوية · النقر مع الضغط على Ctrl: حذف
@@ -929,6 +961,7 @@
 	Edit Columns	تحرير الأعمدة
 	Edit Columns…	تحرير الأعمدة…
 	Edit Custom Color	تعديل اللون المخصص
+	Edit Line	تحرير السطر
 	Edit Marker	تعديل العلامة
 	Edit Markers	تعديل العلامات
 	Edit Marker…	تعديل العلامة…
@@ -952,10 +985,10 @@
 	Empty tracks	مسارات فارغة
 	Enable clip and XMP metadata linking	تمكين ربط المقطع وبيانات تعريف XMP
 	Enable developer mode	تمكين وضع المطور
+	Enable External Video Output	تمكين إخراج الفيديو الخارجي
 	Enable hardware accelerated decoding (requires restart)	تمكين فك تشفير الأجهزة المسرع (يتطلب إعادة التشغيل)
 	Enable HSL Secondary	تمكين HSL الثانوية
 	Enable language auto-detection	تمكين الاكتشاف التلقائي للغة
-	Enable Mercury Transmit	تمكين إرسال الزئبق
 	Enable ProRes hardware accelerated encoding, if available	تمكين التشفير المسرع لأجهزة ProRes، إذا كان متاحًا
 	Enable proxies	تمكين الوكلاء
 	Enable Remix	تمكين الريمكس
@@ -987,6 +1020,7 @@
 	EssentialSound	الصوت الأساسي
 	Estimated file size: {size}	حجم الملف المقدر: {size}
 	Events	الأحداث
+	Every frame a keyframe (edit-friendly, larger files)	كل إطار عبارة عن إطار مفتاحي (مناسب للتحرير، ملفات أكبر)
 	Evolution	التطور
 	Evolution Options	خيارات التطور
 	Exact name matches only	الاسم الدقيق يطابق فقط
@@ -1081,6 +1115,7 @@
 	Film Emulation	محاكاة الفيلم
 	Film Roll	لفة الفيلم
 	FilmCraft always composites in linear light	يتم تركيب FilmCraft دائمًا في الضوء الخطي
+	FilmCraft cannot confirm this is the same footage used by linked Script takes.	لا يستطيع FilmCraft تأكيد أن هذه هي نفس اللقطات المستخدمة في لقطات النص السينمائي المرتبطة.
 	FilmCraft Graphics Template	قالب رسومات FilmCraft
 	FilmCraft Help…	تعليمات FilmCraft…
 	FilmCraft hit an error	حدث خطأ في FilmCraft
@@ -1099,6 +1134,8 @@
 	Final Delay	التأخير النهائي
 	Find	البحث عن
 	Find Edges	البحث عن الحواف
+	Find in Project	بحث في المشروع
+	Find in Script	بحث في النص السينمائي
 	Find in:	تجد في:
 	Find:	البحث عن:
 	First commit	الالتزام الأول
@@ -1131,7 +1168,7 @@
 	Font family	عائلة الخطوط
 	Font Style	نمط الخط
 	Fonts used in the project:	الخطوط المستخدمة في المشروع:
-	For color management parameters, go to the Settings tab in the Lumetri Color panel.	للحصول على معلمات إدارة الألوان، انتقل إلى علامة التبويب "الإعدادات" في لوحة Lumetri Color.
+	For color management parameters, go to the Settings tab in the Color Grading panel.	لمعاملات إدارة الألوان، انتقل إلى علامة تبويب الإعدادات في لوحة التدرج اللوني.
 	Forest	غابي (أخضر داكن)
 	Format	التنسيق
 	Format and size	الشكل والحجم
@@ -1168,6 +1205,7 @@
 	From East	من الشرق
 	From file…	من ملف…
 	From North	من الشمال
+	From preset file:	من ملف إعداد مسبق:
 	From Source Monitor	من شاشة المصدر
 	From Source Monitor, Match Frame	من شاشة المصدر، مطابقة الإطار
 	From South	من الجنوب
@@ -1258,7 +1296,6 @@
 	Graphic Equalizer (10 Bands)	المعادل الرسومي (10 نطاقات)
 	Graphic Equalizer (20 Bands)	المعادل الرسومي (20 نطاقًا)
 	Graphic Equalizer (30 Bands)	المعادل الرسومي (30 نطاقًا)
-	Graphics and Titles	الرسومات والعناوين
 	Graphics problem: switched to software compositing	مشكلة في الرسومات: تم التبديل إلى تركيب البرامج
 	Graphics text search arrives with M10.1–M10.2	يصل البحث عن النص الرسومي باستخدام M10.1 – M10.2
 	Graphics…	الرسومات…
@@ -1291,6 +1328,10 @@
 	H.264 at the sequence's frame size and rate; 0.05 bits per pixel	H.264 بحجم إطار التسلسل ومعدله؛ 0.05 بت لكل بكسل
 	H.264 at the sequence's frame size and rate; 0.1 bits per pixel	H.264 بحجم إطار التسلسل ومعدله؛ 0.1 بت لكل بكسل
 	H.264 at the sequence's frame size and rate; bitrate adapts to the frame size (0.2 bits per pixel)	H.264 بحجم إطار التسلسل ومعدله؛ يتكيف معدل البت مع حجم الإطار (0.2 بت لكل بكسل)
+	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master	H.264 High 10 (10-bit 4:2:0) بحجم التسلسل، جودة ثابتة CRF 16، صوت AAC 320 kbps؛ نسخة رئيسية 10 بت
+	H.264 High 10 Intra	H.264 High 10 Intra
+	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate	H.264 High 10 Intra (10-bit 4:2:0، كل إطار إطار مفتاحي)، CRF 12، صوت AAC 320 kbps؛ ملف وسيط مناسب للتحرير
+	H.264 High 10 Master	H.264 High 10 رئيسي
 	H.265 (HEVC)	H.265 (شفت)
 	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	يحتاج H.265 (HEVC) إلى برنامج تشفير الأجهزة (NVENC على وحدات معالجة الرسومات NVIDIA، وVideoToolbox على macOS)؛ لم يتم العثور على أي شيء على هذا الجهاز، ولا يوجد لدى FilmCraft برنامج تشفير H.265 حتى الآن. اختر H.264 أو ProRes بدلاً من ذلك.
 	Half Saturation	نصف التشبع
@@ -1325,6 +1366,7 @@
 	Hide Back Face	إخفاء الوجه الخلفي
 	Hide FilmCraft	إخفاء فيلم كرافت
 	Hide Others	إخفاء الآخرين
+	High 10	High 10
 	High contrast with held highlights and deep shadows	تباين عالٍ مع الإبرازات الثابتة والظلال العميقة
 	High Cutoff	قطع عالية
 	High Frequency Cut	قطع عالية التردد
@@ -1379,6 +1421,7 @@
 	I/O Buffer Size	حجم المخزن المؤقت للإدخال/الإخراج
 	Icon	أيقونة
 	Icon View	عرض الأيقونة
+	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	إذا كانت نفس اللقطات، أكّد إعادة الربط للحفاظ على علاماتها. وإلا ألغِ واستبدل اللقطات في النص السينمائي.
 	Ignore Alpha	تجاهل ألفا
 	Ignore Audio	تجاهل الصوت
 	Ignore Hours	تجاهل ساعات
@@ -1396,8 +1439,14 @@
 	Import Image Sequence…	استيراد تسلسل صور…
 	Import numbered stills as image sequences	استيراد الصور الثابتة المرقمة كتسلسلات صور
 	Import Presets…	استيراد الإعدادات المسبقة…
+	Import Text…	استيراد نص…
 	Import: no file chosen (agents: export.presets.import {path})	الاستيراد: لم يتم اختيار ملف (الوكلاء:export.presets.import {path})
 	Import: no file chosen (agents: shortcuts.import {path})	الاستيراد: لم يتم اختيار ملف (الوكلاء: Shortcuts.import {path})
+	Imported {n} preset(s)	تم استيراد {n} إعداد(ات) مسبقة
+	Imported {n} preset(s); not imported: {error}	تم استيراد {n} إعداد(ات) مسبقة؛ لم يُستورد: {error}
+	Imported {n} preset(s); {skipped} skipped	تم استيراد {n} إعداد(ات) مسبقة؛ تم تخطي {skipped}
+	Imported {n} preset(s); {skipped} skipped, {warnings} with unsupported parameters	تم استيراد {n} إعداد(ات) مسبقة؛ تم تخطي {skipped}، و{warnings} بمعاملات غير مدعومة
+	Imported {n} preset(s); {warnings} with unsupported parameters	تم استيراد {n} إعداد(ات) مسبقة؛ {warnings} بمعاملات غير مدعومة
 	Imported “{name}”	مستورد "{name}"
 	Impulse	دفعة
 	In	في
@@ -1437,12 +1486,14 @@
 	Insert and overwrite sequences as nests or individual clips	قم بإدراج التسلسلات واستبدالها كأعشاش أو مقاطع فردية
 	Insert Edit	إدراج تحرير
 	Insert Frame Hold Segment	إدراج شريحة تثبيت الإطار
+	Insert Line Below	إدراج سطر أدناه
 	Inset	أقحم
 	Inside	في الداخل
 	Inside Color	اللون الداخلي
 	Install Motion Graphics Template (.fcgt)	تثبيت قالب الرسوم المتحركة (.fcgt)
 	Install Motion Graphics Template…	تثبيت قالب رسوم متحركة…
 	Install…	تثبيت…
+	integrated GPU	معالج رسومات مدمج
 	Inter	انتر
 	Interior Room Tone	نغمة الغرفة الداخلية
 	Internal Black Point	النقطة السوداء الداخلية
@@ -1477,6 +1528,7 @@
 	Join us on Discord	انضم إلينا على الديسكورد
 	JPEG	جبيغ
 	JPEG Sequence	تسلسل JPEG
+	Jump to {caption} label	الانتقال إلى تسمية {caption}
 	just now	الآن فقط
 	Justify	تبرير
 	Kaleidoscope	المشكال
@@ -1520,6 +1572,7 @@
 	Left Align Text	محاذاة النص إلى اليسار
 	Left align text	محاذاة النص إلى اليسار
 	Left channel to device output	القناة اليسرى لإخراج الجهاز
+	Left margin	الهامش الأيسر
 	Left to right	من اليسار إلى اليمين
 	Legacy	تراث
 	Legal Range Squeeze	ضغط النطاق القانوني
@@ -1555,6 +1608,7 @@
 	Limiter Threshold	عتبة المحدد
 	Line delta	دلتا الخط
 	Line Thickness	سمك الخط
+	Line {current} of {total}	السطر {current} من {total}
 	Linear	خطي (Linear)
 	Linear Burn	تغميق خطي
 	Linear Dodge (Add)	تفتيح خطي (إضافة)
@@ -1575,6 +1629,7 @@
 	Linked Selection	تحديد مرتبط
 	Linked {n} clip(s)	مقطع (مقاطع) {n} المرتبطة
 	Liquid Distortion	تشويه السائل
+	List Color Grading Presets	سرد إعدادات التدرج اللوني المسبقة
 	Loaded “{name}”	تم تحميل "{name}"
 	Local Drives	محركات الأقراص المحلية
 	Local Projects	المشاريع المحلية
@@ -1622,10 +1677,6 @@
 	Luma Min / Max	لوما مين / ماكس
 	Luma Source	مصدر لوما
 	Luma vs Sat	لوما مقابل السبت
-	Lumetri	لومتري
-	Lumetri Color	ألوان Lumetri
-	Lumetri Presets	إعدادات لومتري المسبقة
-	Lumetri Scopes	نطاقات Lumetri
 	Luminance	النصوع
 	Luminance Threshold	عتبة النصوع
 	Luminosity	لمعان
@@ -1637,6 +1688,7 @@
 	Main (8-bit)	الرئيسية (8 بت)
 	Main (8-bit; Main 10 for HDR sequences)	رئيسي (8 بت؛ رئيسي 10 لتسلسلات HDR)
 	Main 10 (10-bit, HDR)	Main 10 (10 بت، HDR)
+	Maintain Audio Pitch	الحفاظ على طبقة الصوت
 	Maintain pitch while shuttling	الحفاظ على الملعب أثناء الرحلات المكوكية
 	Major Radius	الشعاع الرئيسي
 	Make Offline	جعل غير متصل
@@ -1660,6 +1712,8 @@
 	Mark In	تحديد نقطة البداية (In)
 	Mark In (Hover Scrub)	وضع علامة في (تحويم فرك)
 	Mark In (I)	مارك إن (أنا)
+	Mark Offscreen	تعيين خارج الشاشة
+	Mark or clear the selected candle rows as off-screen	تعيين صفوف الأشرطة المحددة كخارج الشاشة أو مسحها
 	Mark Out	تحديد نقطة النهاية (Out)
 	Mark Out (Hover Scrub)	علامة الخروج (تحويم فرك)
 	Mark Out (O)	علامة الخروج (O)
@@ -1811,6 +1865,8 @@
 	Move All Video Targets Down	انقل جميع أهداف الفيديو إلى الأسفل
 	Move All Video Targets Up	حرك جميع أهداف الفيديو لأعلى
 	Move clips to the lowest track possible	انقل المقاطع إلى أدنى مسار ممكن
+	Move Left	تحريك لليسار
+	Move Right	تحريك لليمين
 	Move Selection Down	نقل التحديد إلى الأسفل
 	Move Selection End	نقل نهاية التحديد
 	Move Selection Home	نقل التحديد إلى الصفحة الرئيسية
@@ -1823,6 +1879,9 @@
 	Movie	فيلم
 	Movie (audio and video)	الفيلم (الصوت والفيديو)
 	Movies, audio and stills from disk	الأفلام والصوت واللقطات من القرص
+	MP3	MP3
+	MP3 48 kHz 320 kbps	MP3 48 kHz 320 kbps
+	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps	صوت MPEG ‏(.mp3)، ستيريو مشترك 48 كيلوهرتز بمعدل 320 كيلوبت/ث
 	MPEG-4 audio (.m4a), stereo 48 kHz AAC-LC at 320 kbps	صوت MPEG-4 (.m4a)، ستيريو 48 كيلو هرتز AAC-LC بسرعة 320 كيلوبت في الثانية
 	Multi-Camera	كاميرات متعددة
 	Multi-Camera Audio Follows Video	صوت الكاميرا المتعددة يتبع الفيديو
@@ -1896,6 +1955,7 @@
 	New {format} track	مسار {format} الجديد
 	Next in Sequence	التالي في التسلسل
 	Next in Track	التالي في المسار
+	Next match (Enter)	المطابقة التالية (Enter)
 	Next Multi-Camera Page	الصفحة التالية للكاميرات المتعددة
 	Next to original media files	بجوار ملفات الوسائط الأصلية
 	Next to the media	بجانب وسائل الإعلام
@@ -1916,6 +1976,7 @@
 	no Korean font is installed on this system; the interface stays in English	لم يتم تثبيت أي خط كوري على هذا النظام؛ تبقى الواجهة باللغة الإنجليزية
 	No markers	لا توجد علامات
 	No markers. Press M to add one.	لا علامات. اضغط على M لإضافة واحدة.
+	No matches	لا توجد تطابقات
 	No matching captions.	لا توجد تسميات توضيحية مطابقة.
 	No matching markers	لا توجد علامات مطابقة
 	No matching text.	لا يوجد نص مطابق.
@@ -1923,6 +1984,7 @@
 	No Motion	لا حركة
 	No multi-camera clip at the playhead	لا يوجد مقطع متعدد الكاميرات في رأس التشغيل
 	No plugins are installed. Changes will take effect the next time you start FilmCraft.	لم يتم تثبيت أي مكونات إضافية. ستدخل التغييرات حيز التنفيذ في المرة التالية التي تبدأ فيها تشغيل FilmCraft.
+	No presets folder: the app has no data directory	لا يوجد مجلد إعدادات مسبقة: التطبيق لا يملك دليل بيانات
 	No saved colors	لا توجد ألوان محفوظة
 	No saved guide templates.	لا توجد قوالب دليل محفوظة.
 	No Scroll	لا التمرير
@@ -2028,8 +2090,10 @@
 	Open Link	فتح الرابط
 	Open Most Recent	افتح الأحدث
 	Open new tab	افتح علامة تبويب جديدة
+	Open Presets Folder	فتح مجلد الإعدادات المسبقة
 	Open Project…	فتح مشروع…
 	Open Recent	فتح ملف حديث
+	Open Script	فتح النص السينمائي
 	Open Search	افتح البحث
 	Open this address in your browser yourself:	افتح هذا العنوان في متصفحك بنفسك:
 	Opened {url}	تم فتح {url}
@@ -2131,6 +2195,8 @@
 	Place files dropped onto the Timeline directly on the Timeline	ضع الملفات المسقطة على المخطط الزمني مباشرة على المخطط الزمني
 	Placement	التنسيب
 	Placement:	التنسيب:
+	Plain text .txt supported.	يُدعم النص العادي .txt.
+	Plain-text script	نص سينمائي بنص عادي
 	Plate	لوحة
 	Plateau Wipe	مسح الهضبة
 	Plateaus	الهضاب
@@ -2206,6 +2272,9 @@
 	Presence Lift	رفع الحضور
 	Preserve Scale	الحفاظ على المقياس
 	Preset	محددة مسبقا
+	Preset library is up to date	مكتبة الإعدادات المسبقة محدَّثة
+	Preset library updated	تم تحديث مكتبة الإعدادات المسبقة
+	Preset library updated: {imported} loaded, {removed} removed	تم تحديث مكتبة الإعدادات المسبقة: تم تحميل {imported}، وإزالة {removed}
 	Preset Manager	مدير الإعداد المسبق
 	Preset name	اسم محدد مسبقًا
 	Presets	الإعدادات المسبقة
@@ -2213,6 +2282,7 @@
 	Preview File Format:	تنسيق ملف المعاينة:
 	Previous in Sequence	السابق في التسلسل
 	Previous in Track	السابق في المسار
+	Previous match (Shift+Enter)	المطابقة السابقة (Shift+Enter)
 	Previous Multi-Camera Page	الصفحة السابقة للكاميرات المتعددة
 	ProcAmp	ProcAmp
 	Processing Options	خيارات المعالجة
@@ -2285,6 +2355,7 @@
 	Rays Only	الأشعة فقط
 	Razor Tool	أداة الشفرة
 	Read	اقرأ
+	Read Video Scopes	قراءة نطاقات الفيديو
 	Rec. 2100	تفصيل. 2100
 	Rec. 601	تفصيل. 601
 	Rec. 709	تفصيل. 709
@@ -2337,6 +2408,7 @@
 	Release	الافراج
 	Release Time	وقت الإصدار
 	Relief	الإغاثة
+	Relink canceled; Script marks were preserved.	أُلغيت إعادة الربط؛ تم الحفاظ على علامات النص السينمائي.
 	Relink others automatically	إعادة ربط الآخرين تلقائيًا
 	Remaining	المتبقي
 	Remix	ريمكس
@@ -2375,10 +2447,13 @@
 	Rendering:	تقديم:
 	Repair	إصلاح
 	Repeat Edge Pixels	كرر بكسل الحافة
+	Replace and Clear Marks	استبدال ومسح العلامات
 	Replace Color	استبدال اللون
 	Replace File	استبدال الملف
 	Replace Fonts in Projects	استبدال الخطوط في المشاريع
 	Replace Fonts in Projects…	استبدال الخطوط في المشاريع…
+	Replace take?	استبدال اللقطة؟
+	Replace the take and clear its marks?	هل تريد استبدال اللقطة ومسح علاماتها؟
 	Replace With Clip	استبدال بمقطع
 	Replace With Clip From Source Monitor	استبدل بالمقطع من مراقب المصدر
 	Replaced {n} font uses	تم استبدال استخدامات الخط {n}
@@ -2419,6 +2494,7 @@
 	Revert	استعادة المحفوظ
 	Revert Remix	إلغاء الريمكس
 	Revert to the preset's colors and names	العودة إلى الألوان والأسماء المحددة مسبقا
+	Review Script marks	مراجعة علامات النص السينمائي
 	RGB Curves	منحنيات RGB
 	RGB Split	تقسيم RGB
 	RGB-White	RGB-أبيض
@@ -2503,6 +2579,7 @@
 	Scale to frame size	مقياس لحجم الإطار
 	Scale Width	عرض المقياس
 	Scan Lines	خطوط المسح
+	Scan Presets Folder	فحص مجلد الإعدادات المسبقة
 	Scene	المشهد
 	Scene Edit Detection	كشف تحرير المشهد
 	Scene Edit Detection: analysing in the background (see Progress)	اكتشاف تحرير المشهد: التحليل في الخلفية (انظر التقدم)
@@ -2512,6 +2589,13 @@
 	Scratch disk location for Captured Audio	موقع القرص المؤقت للصوت الملتقط
 	Scratch Disks	أقراص الصفر
 	Screen	شاشة (Screen)
+	Script	النص السينمائي
+	Script section copied	تم نسخ قسم النص السينمائي
+	Script settings	إعدادات النص السينمائي
+	Script text exceeds the 4 MiB import limit	يتجاوز نص النص السينمائي حد الاستيراد البالغ 4 MiB
+	Script text needs room for five leading setup lines	يحتاج النص السينمائي إلى مساحة لخمسة أسطر إعداد تمهيدية
+	Script Thumbnail Back	صورة النص المصغرة للخلف
+	Script Thumbnail Forward	صورة النص المصغرة للأمام
 	Search Bin	مجلد بحث
 	Search commands or keys	أوامر البحث أو المفاتيح
 	Search effects	تأثيرات البحث
@@ -2521,6 +2605,7 @@
 	Search name, notes, author	بحث بالاسم، الملاحظات، المؤلف
 	Search presets	البحث في الإعدادات المسبقة
 	Search templates	قوالب البحث
+	Search text	نص البحث
 	Search:	بحث:
 	second(s)	ثانية (ثواني)
 	Seconds	ثواني
@@ -2605,6 +2690,7 @@
 	Set Input LUT	تعيين جدول البحث للإدخال
 	Set Poster Frame	ضبط إطار الملصق
 	Set Project Panel View	قم بتعيين عرض لوحة المشروع
+	Set selected candle rows to the current color; right-click for palette	تعيين صفوف الأشرطة المحددة إلى اللون الحالي؛ انقر بزر الفأرة الأيمن للوحة الألوان
 	Set the reference to the playhead	قم بتعيين المرجع إلى رأس التشغيل
 	Set Timecode:	ضبط الرمز الزمني:
 	Set to frame size	اضبط على حجم الإطار
@@ -2659,6 +2745,7 @@
 	Show Home	عرض الصفحة الرئيسية
 	Show in the Preset menu	عرض في قائمة الإعداد المسبق
 	Show Keyframes	عرض الإطارات الرئيسية
+	Show line numbers	إظهار أرقام الأسطر
 	Show Mask	عرض القناع
 	Show Mask Tracker Preview	عرض معاينة تعقب القناع
 	Show Multi-Camera Preview Monitor	عرض شاشة معاينة الكاميرا المتعددة
@@ -2671,6 +2758,7 @@
 	Show Project Load Error Dialog	إظهار مربع حوار خطأ تحميل المشروع
 	Show Rich Tool Tips	عرض تلميحات الأداة الغنية
 	Show Role	عرض الدور
+	Show row colors	إظهار ألوان الصفوف
 	Show system compatibility issues at startup	إظهار مشكلات توافق النظام عند بدء التشغيل
 	Show the presets folder	إظهار مجلد الإعدادات المسبقة
 	Show Through Edits	إظهار نقاط القص المستمرة
@@ -2916,6 +3004,7 @@
 	System Language	لغة النظام
 	Table	الجدول
 	Tag Color	لون العلامة
+	Take	لقطة
 	Tan	أسمر فاتح
 	Tape	الشريط
 	Tape Name	اسم الشريط
@@ -2946,6 +3035,7 @@
 	Text Color	لون النص
 	Text Layer Type	نوع طبقة النص
 	Text Properties	خصائص النص
+	Text size	حجم النص
 	Text Styling	تصميم النص
 	Text to Speech	تحويل النص إلى كلام
 	TextPanel	TextPanel
@@ -2959,8 +3049,10 @@
 	Thickness	سمك
 	This build has no speech-to-text; import a transcript with transcript.set.	لا يحتوي هذا البناء على تحويل الكلام إلى نص؛ استيراد نسخة مع Transcript.set.
 	This clip does not match the sequence settings.	هذا المقطع لا يتطابق مع إعدادات التسلسل.
+	This replacement could be different footage. Old script marks would point to the wrong frames.	قد يكون هذا الاستبدال لقطات مختلفة. ستشير علامات النص القديمة إلى إطارات خاطئة.
 	Thr	ث
 	Thumbnail controls for all pointing devices	ضوابط الصورة المصغرة لجميع أجهزة التأشير
+	Thumbnail size	حجم الصور المصغرة
 	Thumbnail Size Next	حجم الصورة المصغرة التالي
 	Thumbnail Size Previous	حجم الصورة المصغرة السابق
 	Thumbnail View	عرض الصورة المصغرة
@@ -3003,9 +3095,11 @@
 	Toggle All Video Targets	تبديل جميع أهداف الفيديو
 	Toggle animation	تبديل الرسوم المتحركة
 	Toggle Audio During Scrubbing	تبديل الصوت أثناء الغسل
+	Toggle Color Grading Section	تبديل قسم التدرج اللوني
 	Toggle Full Screen	تبديل الشاشة الكاملة
 	Toggle Mute for All Targeted Audio Tracks	تبديل كتم الصوت لجميع المسارات الصوتية المستهدفة
 	Toggle Proxies	تبديل ملفات البروكسي
+	Toggle Script Offscreen	تبديل خارج الشاشة في النص
 	Toggle Solo for All Targeted Audio Tracks	تبديل Solo لجميع المسارات الصوتية المستهدفة
 	Toggle Source/Program Monitor Focus	تبديل التركيز على مراقبة المصدر/البرنامج
 	Toggle Target Audio 1	تبديل الصوت المستهدف 1
@@ -3118,6 +3212,7 @@
 	Unstack	قم بفك الكومة
 	Unstack Clips	قم بفك المقاطع
 	Untagged	بدون علامات
+	Untitled Script	نص سينمائي بدون عنوان
 	Untitled Workspace	مساحة عمل بلا عنوان
 	Up One Level	أعلى مستوى واحد
 	Up one level	أعلى مستوى واحد
@@ -3200,6 +3295,7 @@
 	Video Previews	معاينات الفيديو
 	Video Previews:	معاينات الفيديو:
 	Video Rendering and Playback	عرض الفيديو وتشغيله
+	Video Scopes	نطاقات الفيديو
 	Video Thumbnails	الصور المصغرة للفيديو
 	Video Tracks	مسارات الفيديو
 	Video Transition Default Duration	المدة الافتراضية لانتقال الفيديو
@@ -3301,6 +3397,7 @@
 	Working Color Space	مساحة لون العمل
 	Working Color Space:	مساحة لون العمل:
 	Wrap Back	التفاف مرة أخرى
+	Wrap margin	هامش الالتفاف
 	Write	اكتب
 	Write Automation	أتمتة الكتابة
 	Write clip markers to XMP	اكتب علامات المقطع إلى XMP
@@ -3334,6 +3431,7 @@
 	{category} · My Template	{category} · القالب الخاص بي
 	{codec} · {rate} Hz · {n} channel(s)	{codec} · {rate} هرتز · قناة (قنوات) {n}
 	{count} selected	تم تحديد {count}
+	{current} of {count}	{current} من {count}
 	{first} - Merged	{first} - مدمج
 	{first} Multicam	{first} متعددة الكاميرات
 	{fps} fps · {n} frames queued	{fps} إطارًا في الثانية · تم وضع إطارات {n} في قائمة الانتظار
@@ -3360,6 +3458,7 @@
 	{n} min ago	{n} منذ دقيقة
 	{n} Position	موقف {n}
 	{n} s ago	منذ {n}
+	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	لا يزال {n} مقطع(مقاطع) مرتبطة بالنص بحاجة إلى مراجعة. حدد كل مصدر متبقٍ لإعادة الربط.
 	{n} sessions have unsaved changes:	تحتوي جلسات {n} على تغييرات غير محفوظة:
 	{n} Size	حجم {n}
 	{n}. (empty)	{n}. (فارغ)
@@ -3378,111 +3477,3 @@
 	✔ matches	✔ المباريات
 	✔ same file	✔ نفس الملف
 	✖ different file	✖ ملف مختلف
-	Script	النص السينمائي
-	No matches	لا توجد تطابقات
-	Text size	حجم النص
-	Thumbnail size	حجم الصور المصغرة
-	Color Grading	التدرج اللوني
-	Video Scopes	نطاقات الفيديو
-	Audio output failed: playing without sound (check Settings ▸ Audio Hardware)	فشل إخراج الصوت: يتم التشغيل بدون صوت (تحقق من الإعدادات ▸ عتاد الصوت)
-	Audio output is not responding: playing without sound (check Settings ▸ Audio Hardware)	إخراج الصوت لا يستجيب: يتم التشغيل بدون صوت (تحقق من الإعدادات ▸ عتاد الصوت)
-	Open Script	فتح النص السينمائي
-	Find in Script	بحث في النص السينمائي
-	Take	لقطة
-	Add Script Mark	إضافة علامة نص سينمائي
-	Script Thumbnail Back	صورة النص المصغرة للخلف
-	Script Thumbnail Forward	صورة النص المصغرة للأمام
-	Toggle Script Offscreen	تبديل خارج الشاشة في النص
-	Add Another Candle	إضافة شريط أخذ آخر
-	Add a mark at the Source playhead; cues the selected candle's source if needed	إضافة علامة عند رأس تشغيل المصدر؛ يجهّز مصدر الشريط المحدد عند الحاجة
-	Add or edit Page on the selected line	إضافة أو تحرير الصفحة في السطر المحدد
-	Add or edit Scene on the selected line	إضافة أو تحرير المشهد في السطر المحدد
-	Candle Color	لون الشريط
-	Candle color	لون الشريط
-	Cannot read script as UTF-8 text: {error}	تعذرت قراءة النص السينمائي كنص UTF-8: {error}
-	Cannot read script: {error}	تعذرت قراءة النص السينمائي: {error}
-	Choose a script	اختيار نص سينمائي
-	Choose linked take ({count})	اختيار اللقطة المرتبطة ({count})
-	Clear Offscreen	مسح خارج الشاشة
-	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	انقر لتجهيز المصدر؛ اضغط Command/Ctrl مع السحب لنقل هذه العلامة إلى سطر نص آخر
-	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	اسحب مع Command (Mac) أو Ctrl (Windows) لضبط طول الشريط
-	Create a script or import a plain-text script.	أنشئ نصاً سينمائياً أو استورد نصاً عادياً.
-	Delete Line	حذف السطر
-	Delete Mark	حذف العلامة
-	Double-click to edit Page	انقر نقراً مزدوجاً لتحرير الصفحة
-	Double-click to edit Scene	انقر نقراً مزدوجاً لتحرير المشهد
-	Drag to change script wrapping	اسحب لتغيير التفاف النص السينمائي
-	Drag to change the script's left margin	اسحب لتغيير الهامش الأيسر للنص السينمائي
-	Edit Line	تحرير السطر
-	Find in Project	بحث في المشروع
-	Import Text…	استيراد نص…
-	Insert Line Below	إدراج سطر أدناه
-	Jump to {caption} label	الانتقال إلى تسمية {caption}
-	Left margin	الهامش الأيسر
-	Mark Offscreen	تعيين خارج الشاشة
-	Mark or clear the selected candle rows as off-screen	تعيين صفوف الأشرطة المحددة كخارج الشاشة أو مسحها
-	Move Left	تحريك لليسار
-	Move Right	تحريك لليمين
-	Next match (Enter)	المطابقة التالية (Enter)
-	Plain text .txt supported.	يُدعم النص العادي .txt.
-	Plain-text script	نص سينمائي بنص عادي
-	Previous match (Shift+Enter)	المطابقة السابقة (Shift+Enter)
-	Replace and Clear Marks	استبدال ومسح العلامات
-	Replace take?	استبدال اللقطة؟
-	Replace the take and clear its marks?	هل تريد استبدال اللقطة ومسح علاماتها؟
-	Script section copied	تم نسخ قسم النص السينمائي
-	Script settings	إعدادات النص السينمائي
-	Script text exceeds the 4 MiB import limit	يتجاوز نص النص السينمائي حد الاستيراد البالغ 4 MiB
-	Script text needs room for five leading setup lines	يحتاج النص السينمائي إلى مساحة لخمسة أسطر إعداد تمهيدية
-	Search text	نص البحث
-	Set selected candle rows to the current color; right-click for palette	تعيين صفوف الأشرطة المحددة إلى اللون الحالي؛ انقر بزر الفأرة الأيمن للوحة الألوان
-	Show line numbers	إظهار أرقام الأسطر
-	Show row colors	إظهار ألوان الصفوف
-	This replacement could be different footage. Old script marks would point to the wrong frames.	قد يكون هذا الاستبدال لقطات مختلفة. ستشير علامات النص القديمة إلى إطارات خاطئة.
-	Untitled Script	نص سينمائي بدون عنوان
-	Wrap margin	هامش الالتفاف
-	{current} of {count}	{current} من {count}
-	Line {current} of {total}	السطر {current} من {total}
-	Cancel relink	إلغاء إعادة الربط
-	Confirm Same Footage and Relink	تأكيد أنها نفس اللقطات وإعادة الربط
-	FilmCraft cannot confirm this is the same footage used by linked Script takes.	لا يستطيع FilmCraft تأكيد أن هذه هي نفس اللقطات المستخدمة في لقطات النص السينمائي المرتبطة.
-	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	إذا كانت نفس اللقطات، أكّد إعادة الربط للحفاظ على علاماتها. وإلا ألغِ واستبدل اللقطات في النص السينمائي.
-	Relink canceled; Script marks were preserved.	أُلغيت إعادة الربط؛ تم الحفاظ على علامات النص السينمائي.
-	Review Script marks	مراجعة علامات النص السينمائي
-	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	لا يزال {n} مقطع(مقاطع) مرتبطة بالنص بحاجة إلى مراجعة. حدد كل مصدر متبقٍ لإعادة الربط.
-	MP3	MP3
-	10-bit color	لون 10 بت
-	Add Color Grading to clip	إضافة تدرج لوني إلى المقطع
-	Add media to your project. Drop files or folders anywhere in the window, or choose a source below.	أضف وسائط إلى مشروعك. أفلت الملفات أو المجلدات في أي مكان بالنافذة، أو اختر مصدراً أدناه.
-	All Intra	All Intra
-	Apply Color Grading Preset	تطبيق إعداد تدرج لوني مسبق
-	Color Grading Preset Thumbnails	مصغرات الإعدادات المسبقة للتدرج اللوني
-	Color Grading Presets	إعدادات التدرج اللوني المسبقة
-	Color Grading Section	قسم التدرج اللوني
-	Enable External Video Output	تمكين إخراج الفيديو الخارجي
-	Every frame a keyframe (edit-friendly, larger files)	كل إطار عبارة عن إطار مفتاحي (مناسب للتحرير، ملفات أكبر)
-	For color management parameters, go to the Settings tab in the Color Grading panel.	لمعاملات إدارة الألوان، انتقل إلى علامة تبويب الإعدادات في لوحة التدرج اللوني.
-	From preset file:	من ملف إعداد مسبق:
-	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master	H.264 High 10 (10-bit 4:2:0) بحجم التسلسل، جودة ثابتة CRF 16، صوت AAC 320 kbps؛ نسخة رئيسية 10 بت
-	H.264 High 10 Intra	H.264 High 10 Intra
-	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate	H.264 High 10 Intra (10-bit 4:2:0، كل إطار إطار مفتاحي)، CRF 12، صوت AAC 320 kbps؛ ملف وسيط مناسب للتحرير
-	H.264 High 10 Master	H.264 High 10 رئيسي
-	High 10	High 10
-	Imported {n} preset(s)	تم استيراد {n} إعداد(ات) مسبقة
-	Imported {n} preset(s); not imported: {error}	تم استيراد {n} إعداد(ات) مسبقة؛ لم يُستورد: {error}
-	Imported {n} preset(s); {skipped} skipped	تم استيراد {n} إعداد(ات) مسبقة؛ تم تخطي {skipped}
-	Imported {n} preset(s); {skipped} skipped, {warnings} with unsupported parameters	تم استيراد {n} إعداد(ات) مسبقة؛ تم تخطي {skipped}، و{warnings} بمعاملات غير مدعومة
-	Imported {n} preset(s); {warnings} with unsupported parameters	تم استيراد {n} إعداد(ات) مسبقة؛ {warnings} بمعاملات غير مدعومة
-	List Color Grading Presets	سرد إعدادات التدرج اللوني المسبقة
-	MP3 48 kHz 320 kbps	MP3 48 kHz 320 kbps
-	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps	صوت MPEG ‏(.mp3)، ستيريو مشترك 48 كيلوهرتز بمعدل 320 كيلوبت/ث
-	Maintain Audio Pitch	الحفاظ على طبقة الصوت
-	No presets folder: the app has no data directory	لا يوجد مجلد إعدادات مسبقة: التطبيق لا يملك دليل بيانات
-	Open Presets Folder	فتح مجلد الإعدادات المسبقة
-	Preset library is up to date	مكتبة الإعدادات المسبقة محدَّثة
-	Preset library updated	تم تحديث مكتبة الإعدادات المسبقة
-	Preset library updated: {imported} loaded, {removed} removed	تم تحديث مكتبة الإعدادات المسبقة: تم تحميل {imported}، وإزالة {removed}
-	Read Video Scopes	قراءة نطاقات الفيديو
-	Scan Presets Folder	فحص مجلد الإعدادات المسبقة
-	Toggle Color Grading Section	تبديل قسم التدرج اللوني
-	integrated GPU	معالج رسومات مدمج
