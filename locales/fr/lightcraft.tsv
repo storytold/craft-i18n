@@ -1,0 +1,43 @@
+# Français (fr) interface catalog for LightCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	Golden Ratio	Nombre d’or
+	Matching	Correspondance
+	(default)	(par défaut)
+	Faces per person in a match	Visages par personne pour une correspondance
+	A face is matched to a person by the mean of that many of their faces that look most like it. More faces: fewer wrong suggestions for people with many photos. A person with fewer faces than that is scored on the ones they have.	Un visage est rapproché d'une personne par la moyenne de ce nombre de ses visages qui lui ressemblent le plus. Plus de visages : moins de propositions fausses pour les personnes qui ont beaucoup de photos. Une personne qui a moins de visages que ce nombre est jugée sur ceux qu'elle a.
+	Ignore a person's odd faces (from behind, misnamed)	Ignorer les visages atypiques d'une personne (de dos, mal nommés)
+	Improves suggestions by leaving out faces seen from behind or misnamed. Double-edged: it also leaves out some for photos that look very different (childhood, beard…). Best used for a while, if you have many photos.	Améliore les propositions en écartant les visages de dos ou mal nommés. À double tranchant : en écarte aussi pour les photos très différentes (enfance, barbe…). Parfait en usage temporaire si vous avez beaucoup de photos.
+	Use as Person's Picture	Utiliser comme image de la personne
+	Use Their Largest Face	Utiliser son visage le plus grand
+	This face is now their picture in People	Ce visage est maintenant son image dans Personnes
+	Their largest face is their picture again	Son visage le plus grand redevient son image
+	Suggestions sorted again after a face was set aside: check them, then confirm again	Suggestions triées à nouveau après la mise de côté d'un visage : vérifiez-les, puis confirmez à nouveau
+	Bring Back Set-Aside Faces	Remettre les visages écartés
+	The faces you set aside with × are offered again	Les visages écartés avec × sont de nouveau proposés
+	Open Photo	Ouvrir la photo
+	Click to select (Shift-click for a range), then type a name; double-click or right-click to open the photo	Cliquez pour sélectionner (Maj-clic pour une plage), puis tapez un nom ; double-cliquez ou faites un clic droit pour ouvrir la photo
+	Go to Suggestions	Aller aux suggestions
+	The faces that look like them, below theirs	Les visages qui lui ressemblent, sous les siens
+	Delete the effect preset “{name}”?	Supprimer le préréglage d’effet « {name} » ?
+	Delete these {n} effect presets?	Supprimer ces {n} préréglages d’effet ?
+	Apple Photos Imports	Importations d’Apple Photos
+	Info overlay	Infos en surimpression
+	e.g. sky · the red car · car, road	ex. : sky · the red car · car, road (en anglais)
+	Crop Mask	Masque de recadrage
+	Crop Mask Opacity	Opacité du masque de recadrage
+	Pixel limit	Limite en pixels
+	Percentage of the photo's long edge. The smaller limit wins; -1 means no pixel limit. 0% keeps a minimum preview. Smaller previews are faster.	Pourcentage du grand côté de la photo. La plus petite limite est retenue ; -1 signifie aucune limite en pixels. À 0 %, un aperçu minimal est conservé. Les petits aperçus sont plus rapides.
+	Limits apply to whole-frame previews. Zoomed detail stays sharp; exports and 1:1 preview builds keep their own sizes.	Les limites concernent les aperçus de toute l’image. Les détails agrandis restent nets ; les exports et les aperçus 1:1 conservent leurs propres dimensions.
+	Enter a positive pixel limit, or -1 for no limit.	Saisissez une limite en pixels positive, ou -1 pour aucune limite.
+	No pixel limit	Aucune limite en pixels
