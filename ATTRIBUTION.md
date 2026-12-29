@@ -2413,3 +2413,10 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## GridCraft: Brazilian Portuguese labels still shown in English
+
+170 rows added to `locales/pt-br/gridcraft.tsv`: border, colour, icon set and cell style menus, chart names, PivotTable
+Fields, printing messages and options. The English was read from `storytold/gridcraft@2811faa27d975e29b260fd67b78d9c279d8601a1`.
+Drafted with Claude Code for João Augusto (@joao-augusto-dev01), from the plain meaning of the English and this catalog's
+existing terms. No native-speaker review of these rows is recorded, so all are listed as Drafts.
