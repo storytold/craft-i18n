@@ -78,6 +78,21 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 | --- | --- | --- |
 | `ar`, `bg`, `bn`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `uk`, `vi`, `zh-hans`, `zh-hant` | Existing Craft translators credited above for reused, equivalent English-key rows; additional core StencilCraft labels drafted with OpenAI Codex (AI-assisted, no human translator inferred) | Initial partial catalogs from StencilCraft English interface at `66076d33bac03a29d7182c892d9d5ad1698e6682`; reused same-meaning rows in this repository, prioritizing VectorCraft, and English source keys from craft-i18n#552 as an additional inventory. Newly drafted translations and cross-app reuse have not been separately native-reviewed. Missing keys fall back to English. |
 
+## StencilCraft: the missing menu, message and panel rows in 30 languages (2026-12-29)
+
+442 new rows in `locales/de/stencilcraft.tsv` and 440 to 451 (12,967 in all) in the `stencilcraft.tsv` of `ar`, `bg`,
+`bn`, `bs`, `cs`, `da`, `el`, `es`, `fi`, `fr`, `gl`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nl`, `pl`, `pt-br`,
+`ru`, `sk`, `sv`, `ta`, `uk`, `vi`, `zh-hans` and `zh-hant`, for texts the app looks up and showed in English. The
+English was read from the source of `stencilcraft@03e6344`. Written by Claude Code (Opus 5.6) for @ElPaule,
+AI-generated, clean-room, from the plain meaning of the English; more than 1,300 of the rows outside German take the
+wording this repository's catalogs already had for the same label. German trade terms were checked in general
+glossaries and guides on plotter cutting, printing and CNC work. No wording was taken from another product's
+localisation.
+
+No native speaker has reviewed any of these rows, German included. They are listed as Drafts in
+`drafts/<locale>/stencilcraft.tsv`, as is the German `Registration Marks`, changed to "Passermarken" with them. The one
+exception is the German `Hand`, a shared string, which a draft list can't name.
+
 ## AniCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
 
 514 rows of `locales/pt-br/anicraft.tsv`: in the order of the draft file, `px/turn` to `Follows`, then `and {n} more`
