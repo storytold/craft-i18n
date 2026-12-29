@@ -19,6 +19,12 @@
 	24 bits/pixel	24 位元/像素
 	32 bits/pixel	32 位元/像素
 	8 bit	8 位元
+	A font from {installed} is being removed. Try again when that finishes.	正在移除來自 {installed} 的字型。請在移除完成後再試一次。
+	A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools.	在字型存放區以外安裝的字型已使用 {family} 或其某個樣式的名稱，字型存放區無法取代該字型。若要安裝 {source} 的版本，請先使用系統的字型工具移除該字型。
+	A font installed outside the font store has this name. Remove it with your system's font tools to install this one.	在字型存放區以外安裝的字型已使用此名稱。若要安裝此字型，請先使用系統的字型工具移除該字型。
+	A newer font list couldn't be used in full, so the list in use stays.	較新的字型清單無法完整使用，因此繼續使用目前的清單。
+	A newer font list failed its check, so it wasn't used.	較新的字型清單未通過檢查，因此未使用。
+	A newer font list needs an app update.	必須更新應用程式，才能使用較新的字型清單。
 	About	關於
 	Absolute	絕對
 	Absolute Colorimetric	絕對色度
@@ -56,6 +62,8 @@
 	All Layers	所有圖層
 	All pages	所有頁面
 	All Slices	所有切片
+	Allow Downloads	允許下載
+	Allow font downloads?	要允許下載字型嗎？
 	Alt	Alt
 	Always	一律
 	Amount	數量
@@ -65,6 +73,7 @@
 	Angular	角度
 	Animation	動畫
 	Animation effects	動畫效果
+	Answer the question about downloads first.	請先回答有關下載的問題。
 	Anti-Alias	消除鋸齒
 	Anti-alias	消除鋸齒
 	Any	任何
@@ -75,6 +84,8 @@
 	Apply Character Style	套用字元樣式
 	Apply Data Set	套用資料集
 	Apply to:	套用至：
+	Apply {family}	套用 {family}
+	Apply {style}	套用 {style}
 	Arc	弧形
 	Area	面積
 	Arrange	排列順序
@@ -149,7 +160,11 @@
 	Bullet	項目符號
 	Burlap	粗麻布
 	Calculate	計算
+	Can't open the font list	無法開啟字型清單
 	Cancel	取消
+	Cancel the download	取消下載
+	Cancel the download of {family}	取消下載 {family}
+	Cancel the download of {style}	取消下載 {style}
 	Canvas	畫布
 	Caption	標號
 	Cascade	重疊顯示
@@ -241,11 +256,16 @@
 	Corner	角點
 	Corners	轉角
 	Correction	校正
+	Couldn't check for a newer font list. Showing the built-in list.	無法檢查是否有較新的字型清單。目前顯示內建清單。
+	Couldn't check for a newer font list. Showing the list from {date}.	無法檢查是否有較新的字型清單。目前顯示 {date} 的清單。
 	Couldn't open {name}: {e}	無法開啟{name}：{e}
+	Couldn't remove copies from your system's fonts folder: {error}	無法從系統的字型資料夾移除複本：{error}
+	Couldn't save where this family should be available: {error}	無法儲存此字型家族的可用範圍：{error}
 	Country	國家/地區
 	Crack Brightness	裂紋亮度
 	Crack Depth	裂紋深度
 	Crack Spacing	裂紋間距
+	Craft apps stop using this font. Documents that use it show another font in its place.	Craft 應用程式將不再使用此字型。使用此字型的文件會改以其他字型顯示。
 	Create	建立
 	Create Clipping Mask	建立剪裁遮色片
 	Crop	裁切
@@ -333,6 +353,7 @@
 	Double-click	按兩下
 	Down	下
 	Download	下載
+	Download canceled.	已取消下載。
 	Draft	草稿
 	Draw	繪製
 	Drop Shadow	製作陰影
@@ -411,6 +432,8 @@
 	Fill	填滿
 	Fill:	填色：
 	Filter	篩選
+	Filters are narrowing the list. Clear them to search every font.	篩選條件縮小了清單範圍。清除篩選即可搜尋所有字型。
+@plural	Filters: {n} on|Filters: {n} on	篩選條件：已啟用 {n} 個
 	Find	尋找
 	Find and Replace	尋找及取代
 	Find Next	尋找下一個
@@ -430,6 +453,7 @@
 	Focus	專注
 	Folder	資料夾
 	Font	字型
+	Font list from {date}	{date} 的字型清單
 	Font Size	字體大小
 	Font size	字體大小
 	Font Size:	字體大小：
@@ -502,6 +526,7 @@
 	Hide	隱藏
 	Hide All	全部隱藏
 	Hide Grid	隱藏格點
+	Hide installed fonts	隱藏已安裝的字型
 	Hide Others	隱藏其他
 	High	高
 	High Resolution	高解析度
@@ -538,6 +563,7 @@
 	Insert	插入
 	Inside	內側
 	Inspect Document	檢查文件
+	Install All	全部安裝
 	Install Plug-in	安裝增效模組
 	Install Plug-in…	安裝增效模組…
 	Intensity	強度
@@ -591,6 +617,7 @@
 	Leading	行距
 	Left	左
 	Left Diagonal	左對角線
+	Left in your system's fonts folder because the copies changed: {files}	複本已遭變更，因此保留在系統的字型資料夾中：{files}
 	Left to Right	由左至右
 	Left:	左：
 	Legal	Legal
@@ -602,6 +629,7 @@
 	Levels…	色階…
 	Libraries	資料庫
 	Library	資料庫
+	License text	授權條款全文
 	Light	淺色
 	Light Blue	淺藍色
 	Light Direction	光源方向
@@ -686,6 +714,8 @@
 	Mono	單色
 	Monochrome	單色
 	More	更多
+	More Install All options	「全部安裝」的更多選項
+	More options for {family}	{family} 的更多選項
 	Mosaic Tiles	馬賽克拼貼
 	Motion	動態
 	Move	移動
@@ -725,6 +755,7 @@
 	No Document	無文件
 	No document	無文件
 	No document open	沒有開啟的文件
+	No fonts match “{text}”	沒有符合「{text}」的字型
 	No limit	無限制
 	No matches.	沒有相符項目。
 	No matching commands	沒有相符的指令
@@ -748,6 +779,7 @@
 	Omit	略過
 	On	開
 	Only Web Colors	僅限網頁色彩
+	Only you can make this change, with your own click or key press. An automation client can't.	只有您親自按一下或按鍵才能進行這項變更，自動化用戶端無法執行。
 	Opacity	不透明度
 	Opacity:	不透明度：
 	Open	開啟
@@ -836,6 +868,7 @@
 	Press keys…	按下按鍵…
 	Pressure	壓力
 	Preview	預覽
+	Preview of {family} unavailable	無法預覽 {family}
 	Previous	上一個
 	Previous Change	上一個變更
 	Previous Page	上一頁
@@ -890,12 +923,14 @@
 	Remove	刪除
 	Remove Background	移除背景
 	Remove from favorites	從最愛移除
+	Remove {family}?	要移除 {family} 嗎？
 	Rename	重新命名
 	Rename Group…	重新命名群組…
 	Rename Style	重新命名樣式
 	Rename…	重新命名…
 	Repeat	重複
 	Replace	取代
+	Replace {family}?	要取代 {family} 嗎？
 	Replace:	取代:
 	Reply	回覆
 	Report	報告
@@ -932,6 +967,8 @@
 	Rulers	尺標
 	Rulers & Grids	尺標與格點
 	Russian	俄文
+	Same name installed	已安裝同名字型
+	Samples load when you reconnect.	重新連線後就會載入範例。
 	Sandstone	砂岩
 	Saturation	飽和度
 	Save	儲存
@@ -959,6 +996,7 @@
 	Security	安全性
 	Segments	分段數
 	Select	選取
+	Select a font to see its styles.	選取字型即可查看其樣式。
 	Select All	全選
 	Select Objects	選取物件
 	Select:	選取：
@@ -995,8 +1033,11 @@
 	Show Grid	顯示格點
 	Show Guides	顯示參考線
 	Show in Folder	在資料夾中顯示
+	Show Installed	顯示已安裝的字型
+	Show License Text	顯示授權條款全文
 	Show Mask	顯示遮色片
 	Show Mesh	顯示網格
+	Show Notice	顯示聲明
 	Show Rulers	顯示尺標
 	Show rulers	顯示尺標
 	Show Tool Tips	顯示工具提示
@@ -1025,6 +1066,7 @@
 	Soften	柔化
 	Softness	柔和度
 	Solarize	曝光過度
+	Some styles haven't been copied to your system's fonts folder yet	部分樣式尚未複製到系統的字型資料夾
 	Sort	排序
 	Sort by	排序方式
 	Source	來源
@@ -1095,10 +1137,16 @@
 	Text color	文字顏色
 	Text:	文字：
 	Texture	紋理
+	The font list offered is older than the one in use, so it wasn't used.	所提供的字型清單比目前使用的清單舊，因此未使用。
+	The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why.	無法在系統的字型資料夾中更新下列字型家族：{families}。開啟該字型家族即可查看原因。
+	The list on this computer is damaged. Your installed fonts still work.	這部電腦上的清單已損毀。已安裝的字型仍可使用。
 	The passwords don't match.	兩次輸入的密碼不一致。
+	The {source} family of this name is installed. Install offers to replace it.	已安裝來自 {source} 的同名字型家族。按「安裝」時會詢問是否取代。
 	Theme	主題
+	There are no font files to remove.	沒有可移除的字型檔案。
 	Thickness	粗細
 	This document has no bookmarks.	本文件沒有書籤。
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses.	此字型家族來自您新增的來源（{url}）。Craft 不會審核其中的字型或授權。
 	Threshold	臨界值
 	Thumbnails	縮圖
 	Tile	並排顯示
@@ -1125,6 +1173,7 @@
 	Transparent	透明
 	Trap…	補漏白…
 	Triangle	三角形
+	Try {family} again	重試 {family}
 	Twirl	旋轉扭曲
 	Twist	扭轉
 	Type	型別
@@ -1190,6 +1239,7 @@
 	Yellow	黃色
 	Yes	是
 	yesterday	昨天
+	You're offline	您目前離線
 	Your changes will be lost if you don't save them.	若不儲存，您的變更將會遺失。
 	Zoom	縮放
 	Zoom In	放大顯示
@@ -1197,6 +1247,13 @@
 	Zoom Out	縮小顯示
 	Zoom out	縮小
 	Zoom Tool	縮放工具
+	{family} can't be installed	無法安裝 {family}
+	{family} couldn't be removed: {error}	無法移除 {family}：{error}
+	{family} from {installed} is being installed. When that is done, you can replace it with the {source} version.	正在安裝來自 {installed} 的 {family}。安裝完成後，您可以用 {source} 的版本取代。
+	{family} is already installed from {installed}. Replace it with the {source} version?	已從 {installed} 安裝 {family}。要以 {source} 的版本取代嗎？
+	{family} is installed.	已安裝 {family}。
+	{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app.	即將從 {host}（您新增的來源 {source} 的伺服器）下載 {family}（{size}）。您的選擇會套用到每個 ArtCraft 應用程式。
+	{family} is {size} from {source}. Your answer applies to every ArtCraft app.	即將從 {source} 下載 {family}（{size}）。您的選擇會套用到每個 ArtCraft 應用程式。
 @plural	{n} commit|{n} commits	{n} 次提交
 	{n} files	{n} 個檔案
 	{n} h ago	{n} 小時前
@@ -1204,5 +1261,11 @@
 @plural	{n} Layer|{n} Layers	{n} 個圖層
 	{n} min ago	{n} 分鐘前
 @plural	{n} step|{n} steps	{n} 個步驟
+	{shown} of {total} families	顯示 {shown} 個字型家族，共 {total} 個
+	{styles}, {size}	{styles}，{size}
+	{what}, {percent}% of {size}	{what}，已完成 {percent}%（共 {size}）
+	{what}: {error}	{what}：{error}
 	−Bin	移除二進位
 	● Recording	● 錄製中
+@id	age.justNow	剛剛
+@id	age.yesterday	昨天
