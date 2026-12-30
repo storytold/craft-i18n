@@ -1,0 +1,3250 @@
+# മലയാളം (ml) interface catalog for WordCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	(All)	(എല്ലാം)
+	(no style)	(ശൈലിയില്ല)
+	(no suggestions)	(നിർദ്ദേശങ്ങളൊന്നുമില്ല)
+	(normal text)	(സാധാരണ എഴുത്ത്)
+	(not matched)	(പൊരുത്തപ്പെട്ടില്ല)
+	(picture or object)	(ചിത്രം അല്ലെങ്കിൽ ഒബ്ജക്റ്റ്)
+	*Bold* and _italic_ as real formatting	*കടുപ്പവും* _ചരിവും_ യഥാർത്ഥ ഫോർമാറ്റിംഗായി
+	0 picks a free port; AI apps find it by themselves	0 എന്നത് ഒഴിവുള്ള ഒരു പോർട്ട് തിരഞ്ഞെടുക്കും; AI ആപ്പുകൾ അത് സ്വയം കണ്ടെത്തും
+	1. Formatting restrictions	1. ഫോർമാറ്റിംഗ് നിയന്ത്രണങ്ങൾ
+	1.5 Line Spacing	1.5 വരി അകലം
+	1.5 lines	1.5 വരി
+	1/4 Em Space	1/4 എം സ്പേസ്
+	1×2 Empty Matrix	1×2 ശൂന്യ മാട്രിക്സ്
+	1×3 Empty Matrix	1×3 ശൂന്യ മാട്രിക്സ്
+	2. Editing restrictions	2. തിരുത്തൽ നിയന്ത്രണങ്ങൾ
+	2×1 Empty Matrix	2×1 ശൂന്യ മാട്രിക്സ്
+	2×2 Determinant	2×2 ഡിറ്റർമിനന്റ്
+	2×2 Empty Matrix	2×2 ശൂന്യ മാട്രിക്സ്
+	2×2 Identity Matrix	2×2 ഏകക മാട്രിക്സ്
+	2×2 Identity Matrix (sparse)	2×2 ഏകക മാട്രിക്സ് (പൂജ്യങ്ങളില്ലാതെ)
+	2×2 Matrix in Brackets	ചതുര ബ്രാക്കറ്റിൽ 2×2 മാട്രിക്സ്
+	2×2 Matrix in Double Bars	ഇരട്ട ലംബരേഖകളിൽ 2×2 മാട്രിക്സ്
+	2×2 Matrix in Parentheses	വൃത്ത ബ്രാക്കറ്റിൽ 2×2 മാട്രിക്സ്
+	2×3 Empty Matrix	2×3 ശൂന്യ മാട്രിക്സ്
+	3. Start enforcement	3. നടപ്പാക്കൽ തുടങ്ങുക
+	3D Models	3D മോഡലുകൾ
+	3×1 Empty Matrix	3×1 ശൂന്യ മാട്രിക്സ്
+	3×2 Empty Matrix	3×2 ശൂന്യ മാട്രിക്സ്
+	3×3 Empty Matrix	3×3 ശൂന്യ മാട്രിക്സ്
+	3×3 Identity Matrix	3×3 ഏകക മാട്രിക്സ്
+	3×3 Identity Matrix (sparse)	3×3 ഏകക മാട്രിക്സ് (പൂജ്യങ്ങളില്ലാതെ)
+	<< Less	<< കുറവ്
+	<< Remove	<< നീക്കം ചെയ്യുക
+	<<Selection in document>>	<<ഡോക്യുമെന്റിൽ തിരഞ്ഞെടുത്തത്>>
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} വരികൾ (Δ {delta}), +{binAdded} / −{binDeleted} ബൈനറി ഫയലുകൾ, {first} – {last}
+	[ ] needs at least one character	[ ] എന്നതിൽ കുറഞ്ഞത് ഒരു അക്ഷരമെങ്കിലും വേണം
+	[{from}-{to}] is not in ascending order	[{from}-{to}] ആരോഹണ ക്രമത്തിലല്ല
+	A ( needs a closing )	( എന്നതിന് അടയ്ക്കുന്ന ) വേണം
+	A ) has no ( before it	) എന്നതിന് മുമ്പ് ( ഇല്ല
+	A [ needs a closing ]	[ എന്നതിന് അടയ്ക്കുന്ന ] വേണം
+	A \\ must be followed by a character it can escape	\\ എന്നതിന് ശേഷം അതിന് എസ്കേപ്പ് ചെയ്യാവുന്ന ഒരു അക്ഷരം വേണം
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	പ്രധാന നിഘണ്ടുവിനൊപ്പം ഉപയോഗിക്കുന്ന, ഇഷ്ടാനുസൃത വാക്കുകളുള്ള നിഘണ്ടു ഫയൽ (.dic അല്ലെങ്കിൽ വെറും എഴുത്ത്). ശൂന്യമായി വിട്ടാൽ custom-dictionary.txt ഉപയോഗിക്കും.
+@msg	a diagram holds at most {MAX_ITEMS} items	ഒരു രേഖാചിത്രത്തിൽ പരമാവധി {MAX_ITEMS} ഇനങ്ങൾ ആകാം
+	a drawing canvas can't be ungrouped	വര ക്യാൻവാസിന്റെ ഗ്രൂപ്പ് വേർപെടുത്താനാവില്ല
+	a drawing canvas can't go inside a text box	വര ക്യാൻവാസ് എഴുത്ത് ബോക്സിനുള്ളിൽ വയ്ക്കാനാവില്ല
+	A file dialog is already open.	ഒരു ഫയൽ ഡയലോഗ് ഇതിനകം തുറന്നിട്ടുണ്ട്.
+	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rust-ൽ ആദ്യം മുതൽ എഴുതിയ, സൗജന്യവും ഓപ്പൺ സോഴ്സുമായ വേഡ് പ്രോസസർ.\nArtCraft ടീമിന്റെ Crafting Apps-ന്റെ ഭാഗം.
+	a group holding Word ink can't be ungrouped yet	Word മഷിയുള്ള ഗ്രൂപ്പ് ഇതുവരെ വേർപെടുത്താനാവില്ല
+	A group name must be a word, used once	ഗ്രൂപ്പിന്റെ പേര് ഒരു വാക്കായിരിക്കണം, ഒരു തവണ മാത്രം ഉപയോഗിക്കണം
+	A mail merge field	ഒരു മെയിൽ മെർജ് ഫീൽഡ്
+	A number between {low} and {high} is required. Closest value inserted.	{low} മുതൽ {high} വരെയുള്ള ഒരു സംഖ്യ വേണം. ഏറ്റവും അടുത്ത മൂല്യം ചേർത്തു.
+	A numbered sequence (figures, tables…)	അക്കമിട്ട ക്രമം (ചിത്രങ്ങൾ, പട്ടികകൾ…)
+	A password is required to open this document.	ഈ ഡോക്യുമെന്റ് തുറക്കാൻ പാസ്‌വേഡ് ആവശ്യമാണ്.
+	A range of a [ ] class must go up, as in [a-z]	[ ] ഗണത്തിലെ ശ്രേണി [a-z] പോലെ ആരോഹണ ക്രമത്തിലായിരിക്കണം
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	ആവർത്തന എണ്ണം ഒരു സംഖ്യയോ, ഒരു സംഖ്യയും കോമയുമോ, ആദ്യത്തേത് രണ്ടാമത്തേതിനേക്കാൾ വലുതല്ലാത്ത രണ്ട് സംഖ്യകളോ ആയിരിക്കണം
+	a shape inside a drawing canvas is placed by the canvas	വര ക്യാൻവാസിനുള്ളിലെ ആകൃതിയുടെ സ്ഥാനം ക്യാൻവാസാണ് നിശ്ചയിക്കുന്നത്
+	A table of contents	ഒരു ഉള്ളടക്കപ്പട്ടിക
+	A value between {low} and {high} is required. Closest value inserted.	{low} മുതൽ {high} വരെയുള്ള ഒരു മൂല്യം വേണം. ഏറ്റവും അടുത്ത മൂല്യം ചേർത്തു.
+	A window for “{name}” could not be opened, so that document has no window.	“{name}” എന്നതിനായി വിൻഡോ തുറക്കാനായില്ല, അതിനാൽ ആ ഡോക്യുമെന്റിന് വിൻഡോയില്ല.
+	About WordCraft	WordCraft-നെക്കുറിച്ച്
+	About {app}	{app}-നെക്കുറിച്ച്
+	Above Chart	ചാർട്ടിന് മുകളിൽ
+	Above the item	ഇനത്തിന് മുകളിൽ
+	Above/below	മുകളിൽ/താഴെ
+	Absolute value cases	കേവലമൂല്യ സാഹചര്യങ്ങൾ
+	Accent	ഉച്ചാരണ ചിഹ്നം
+	Accent Gradient	ഊന്നൽ ഗ്രേഡിയന്റ്
+	Accent with Reflection	പ്രതിഫലനമുള്ള ഊന്നൽ
+	Accent {n}	ഊന്നൽ {n}
+	Accents	ഉച്ചാരണ ചിഹ്നങ്ങൾ
+	Accept	സ്വീകരിക്കുക
+	Accept All Changes	എല്ലാ മാറ്റങ്ങളും സ്വീകരിക്കുക
+	Accept All Changes and Stop Tracking	എല്ലാ മാറ്റങ്ങളും സ്വീകരിച്ച് ട്രാക്കിംഗ് നിർത്തുക
+	Accept and Move to Next	സ്വീകരിച്ച് അടുത്തതിലേക്ക് പോകുക
+	Accept This Change	ഈ മാറ്റം സ്വീകരിക്കുക
+	Accepted	സ്വീകരിച്ചു
+	Accessed on	സന്ദർശിച്ച തീയതി
+	Accessibility findings	പ്രവേശനക്ഷമതാ കണ്ടെത്തലുകൾ
+	Accessibility Pane	പ്രവേശനക്ഷമതാ പാളി
+	Account	അക്കൗണ്ട്
+	Acute	അക്യൂട്ട്
+	Add >>	ചേർക്കുക >>
+	Add a language	ഭാഷ ചേർക്കുക
+	Add a language…	ഭാഷ ചേർക്കുക…
+	Add a period with double-space	രണ്ടുതവണ സ്പേസ് അമർത്തുമ്പോൾ പൂർണ്ണവിരാമം ചേർക്കുക
+	Add a reply	മറുപടി ചേർക്കുക
+	Add a Table	പട്ടിക ചേർക്കുക
+	Add at least one field.	കുറഞ്ഞത് ഒരു ഫീൽഡെങ്കിലും ചേർക്കുക.
+	Add Blank Paragraphs Between	ഇടയിൽ ശൂന്യ ഖണ്ഡികകൾ ചേർക്കുക
+	Add Chart Element	ചാർട്ട് ഘടകം ചേർക്കുക
+	Add Field	ഫീൽഡ് ചേർക്കുക
+	Add Font…	അക്ഷരരൂപം ചേർക്കുക…
+	Add line numbering	വരി നമ്പറുകൾ ചേർക്കുക
+	Add New Source…	പുതിയ ഉറവിടം ചേർക്കുക…
+	Add Note	കുറിപ്പ് ചേർക്കുക
+	Add Object to Selection	തിരഞ്ഞെടുത്തതിൽ ഒബ്ജക്റ്റ് ചേർക്കുക
+	Add Pen	പേന ചേർക്കുക
+	Add Row	വരി ചേർക്കുക
+	Add Series	സീരീസ് ചേർക്കുക
+	Add Shape	ആകൃതി ചേർക്കുക
+	Add Space Before Paragraph	ഖണ്ഡികയ്ക്ക് മുമ്പ് അകലം ചേർക്കുക
+	Add space between Asian and Latin text	ഏഷ്യൻ, ലാറ്റിൻ എഴുത്തുകൾക്കിടയിൽ അകലം ചേർക്കുക
+	Add space between Asian text and numbers	ഏഷ്യൻ എഴുത്തിനും സംഖ്യകൾക്കും ഇടയിൽ അകലം ചേർക്കുക
+	Add tab stop at:	ടാബ് സ്റ്റോപ്പ് ചേർക്കേണ്ട ഇടം:
+	Add Text	എഴുത്ത് ചേർക്കുക
+	Add the chapter number	അധ്യായ നമ്പർ ചേർക്കുക
+	Add to AutoCorrect	സ്വയം തിരുത്തലിൽ ചേർക്കുക
+	Add to Document	ഡോക്യുമെന്റിൽ ചേർക്കുക
+	Add to Quick Access Toolbar	ദ്രുത പ്രവേശന ടൂൾബാറിൽ ചേർക്കുക
+	Add to Style Gallery	ശൈലി ഗാലറിയിൽ ചേർക്കുക
+	Add whether it is above or below	മുകളിലാണോ താഴെയാണോ എന്നത് ചേർക്കുക
+	Add/Edit Bibliography	ഗ്രന്ഥസൂചി ചേർക്കുക/തിരുത്തുക
+	Add/Edit Citation	അവലംബം ചേർക്കുക/തിരുത്തുക
+	Add/Edit\nBibliography	ഗ്രന്ഥസൂചി\nചേർക്കുക/തിരുത്തുക
+	Add/Edit\nCitation	അവലംബം\nചേർക്കുക/തിരുത്തുക
+	Add\nNote	കുറിപ്പ്\nചേർക്കുക
+	Add\nPen	പേന\nചേർക്കുക
+	Add\nShape	ആകൃതി\nചേർക്കുക
+	Added 1 font	1 അക്ഷരരൂപം ചേർത്തു
+	Added Fonts	ചേർത്ത അക്ഷരരൂപങ്ങൾ
+	Added {n} fonts	{n} അക്ഷരരൂപങ്ങൾ ചേർത്തു
+	Address	വിലാസം
+	Address Block	വിലാസ ബ്ലോക്ക്
+	Address labels	വിലാസ ലേബലുകൾ
+	Address part	വിലാസത്തിന്റെ ഭാഗം
+	Address parts	വിലാസത്തിന്റെ ഭാഗങ്ങൾ
+	Address:	വിലാസം:
+	Address\nBlock	വിലാസ\nബ്ലോക്ക്
+	Adjust spaces when pasting after punctuation	ചിഹ്നനത്തിന് ശേഷം ഒട്ടിക്കുമ്പോൾ സ്പേസുകൾ ക്രമീകരിക്കുക
+	Advanced Find	വിപുലമായ കണ്ടെത്തൽ
+	Advanced Find…	വിപുലമായ കണ്ടെത്തൽ…
+	Advanced Properties…	വിപുലമായ പ്രോപ്പർട്ടികൾ…
+	Afrikaans	ആഫ്രിക്കാൻസ്
+	After	ശേഷം
+	After text	എഴുത്തിന് ശേഷം
+	After:	ശേഷം:
+	Agents	ഏജന്റുകൾ
+	Agents can connect on 127.0.0.1:{port}.	ഏജന്റുകൾക്ക് 127.0.0.1:{port}-ൽ ബന്ധിപ്പിക്കാം.
+	Agents can't connect: Allow Agent Control is off in the preferences file.	ഏജന്റുകൾക്ക് ബന്ധിപ്പിക്കാനാവില്ല: മുൻഗണനാ ഫയലിൽ ഏജന്റ് നിയന്ത്രണം അനുവദിക്കുക എന്നത് ഓഫാണ്.
+	Agents can't connect: the control port {port} is outside 0 to 65535.	ഏജന്റുകൾക്ക് ബന്ധിപ്പിക്കാനാവില്ല: നിയന്ത്രണ പോർട്ട് {port} 0 മുതൽ 65535 വരെയുള്ള പരിധിക്ക് പുറത്താണ്.
+	Agents can't connect: the token file could not be written: {error}	ഏജന്റുകൾക്ക് ബന്ധിപ്പിക്കാനാവില്ല: ടോക്കൺ ഫയൽ എഴുതാനായില്ല: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).	ഏജന്റുകൾക്ക് ബന്ധിപ്പിക്കാനാവില്ല: {app}-ന് ക്രമീകരണ ഫോൾഡർ ഇല്ല (ഹോം ഫോൾഡർ ഇല്ല).
+	Agents can't open or save files: there is no agent folder. Choose one below.	ഏജന്റുകൾക്ക് ഫയലുകൾ തുറക്കാനോ സംരക്ഷിക്കാനോ കഴിയില്ല: ഏജന്റ് ഫോൾഡർ ഇല്ല. താഴെ ഒന്ന് തിരഞ്ഞെടുക്കുക.
+	Agents can't open or save files: {error}	ഏജന്റുകൾക്ക് ഫയലുകൾ തുറക്കാനോ സംരക്ഷിക്കാനോ കഴിയില്ല: {error}
+	AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there.	ഈ കമ്പ്യൂട്ടറിലെ AI ആപ്പുകൾ `wordcraft-cli mcp` വഴിയാണ് ബന്ധിപ്പിക്കുന്നത്; WordCraft-ന്റെ ഏജന്റ് ഫോൾഡറുകളാണ് അതിന് റൂട്ടുകളായി നൽകുന്നത് (WordCraft-ന്റെ ക്രമീകരണ ഫയലിൽ മറ്റുള്ളവ നൽകിയിട്ടില്ലെങ്കിൽ Documents/ArtCraft/Agents/WordCraft). അവ ഫയലുകൾ തുറക്കുന്നതും സംരക്ഷിക്കുന്നതും അവിടെ മാത്രമാണ്.
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	ArtCraft Launcher › ക്രമീകരണങ്ങൾ › AI ഏജന്റുകൾ › Craft ആപ്പുകൾ ഉപയോഗിക്കാൻ AI ഏജന്റുകളെ അനുവദിക്കുക എന്നത് ഓണായിരിക്കുമ്പോൾ, Claude പോലുള്ള AI ആപ്പുകൾക്ക് ഈ വിൻഡോയിൽ ഡോക്യുമെന്റുകൾ തുറക്കാനും തിരുത്താനും സംരക്ഷിക്കാനും കഴിയും. ഈ കമ്പ്യൂട്ടറിലെ പ്രോഗ്രാമുകൾക്ക് മാത്രമേ ബന്ധിപ്പിക്കാനാകൂ.
+	Albanian	അൽബേനിയൻ
+	Align Bottom Center	താഴെ മധ്യത്തിൽ വിന്യസിക്കുക
+	Align Bottom Left	താഴെ ഇടത്ത് വിന്യസിക്കുക
+	Align Bottom Right	താഴെ വലത്ത് വിന്യസിക്കുക
+	Align Center	മധ്യത്തിൽ വിന്യസിക്കുക
+	Align Center Left	നടുവിൽ ഇടത്ത് വിന്യസിക്കുക
+	Align Center Right	നടുവിൽ വലത്ത് വിന്യസിക്കുക
+	Align Top Center	മുകളിൽ മധ്യത്തിൽ വിന്യസിക്കുക
+	Align Top Left	മുകളിൽ ഇടത്ത് വിന്യസിക്കുക
+	Align Top Right	മുകളിൽ വലത്ത് വിന്യസിക്കുക
+	Aligned at:	വിന്യസിച്ച ഇടം:
+	All - Linear	എല്ലാം - രേഖീയം
+	All - Professional	എല്ലാം - പ്രൊഫഷണൽ
+	All Borders	എല്ലാ അതിരുകളും
+	All caps	എല്ലാം വലിയക്ഷരം
+	All Classes	എല്ലാ വിഭാഗങ്ങളും
+	All Commands	എല്ലാ കമാൻഡുകളും
+	All documents based on the Normal template?	Normal ടെംപ്ലേറ്റിനെ അടിസ്ഥാനമാക്കിയ എല്ലാ ഡോക്യുമെന്റുകളും?
+	All done. We made {n} replacements.	എല്ലാം പൂർത്തിയായി. മാറ്റിസ്ഥാപിച്ചവയുടെ എണ്ണം: {n}.
+	All Fonts	എല്ലാ അക്ഷരരൂപങ്ങളും
+	All Levels	എല്ലാ തലങ്ങളും
+	All Markup	എല്ലാ അടയാളപ്പെടുത്തലുകളും
+	All pages in the range	ശ്രേണിയിലെ എല്ലാ പേജുകളും
+	All releases are listed at	എല്ലാ റിലീസുകളുടെയും ലിസ്റ്റ് ഇവിടെയുണ്ട്:
+	All Scripts	എല്ലാ ലിപികളും
+	All symbol sets	എല്ലാ ചിഹ്ന സെറ്റുകളും
+	All system fonts are already available.	സിസ്റ്റത്തിലെ എല്ലാ അക്ഷരരൂപങ്ങളും ഇതിനകം ലഭ്യമാണ്.
+	Allow Agent Control	ഏജന്റ് നിയന്ത്രണം അനുവദിക്കുക
+	Allow hanging punctuation	വരിക്ക് പുറത്തേക്ക് നീളുന്ന ചിഹ്നനം അനുവദിക്കുക
+	Allow Latin text to wrap in the middle of a word	ലാറ്റിൻ എഴുത്ത് വാക്കിന്റെ നടുവിൽ വച്ച് അടുത്ത വരിയിലേക്ക് മടക്കാൻ അനുവദിക്കുക
+	Allow line breaks	വരി വിഭജനം അനുവദിക്കുക
+	Allow row to break across pages	വരി പേജുകൾക്കിടയിൽ മുറിയാൻ അനുവദിക്കുക
+	Alphabetical	അക്ഷരമാലാക്രമം
+	Alt Text	പകര എഴുത്ത്
+	Alt text	പകര എഴുത്ത്
+	Alt Text Pane	പകര എഴുത്ത് പാളി
+	Alt:	പകരം:
+	Alt\nText	പകര\nഎഴുത്ത്
+	an agent	ഒരു ഏജന്റ്
+	An installed Language pack is used after this folder.	ഈ ഫോൾഡറിന് ശേഷം, ഇൻസ്റ്റാൾ ചെയ്ത ഭാഷാ പാക്ക് ഉപയോഗിക്കും.
+	An integer between {low} and {high} is required. Closest value inserted.	{low} മുതൽ {high} വരെയുള്ള ഒരു പൂർണ്ണസംഖ്യ വേണം. ഏറ്റവും അടുത്ത മൂല്യം ചേർത്തു.
+	An opening brace needs a closing brace	തുറക്കുന്ന ചുരുൾ ബ്രാക്കറ്റിന് അടയ്ക്കുന്ന ചുരുൾ ബ്രാക്കറ്റ് വേണം
+	An opening bracket needs a closing bracket	തുറക്കുന്ന ബ്രാക്കറ്റിന് അടയ്ക്കുന്ന ബ്രാക്കറ്റ് വേണം
+	And	കൂടാതെ
+	Angle Brackets	കോൺ ബ്രാക്കറ്റുകൾ
+	Angle Brackets with Separator	വേർതിരിക്കൽ ചിഹ്നമുള്ള കോൺ ബ്രാക്കറ്റുകൾ
+	Angle Brackets with Two Separators	രണ്ട് വേർതിരിക്കൽ ചിഹ്നങ്ങളുള്ള കോൺ ബ്രാക്കറ്റുകൾ
+	Angola	അംഗോള
+	Animate the caret (it glides and fades)	കഴ്സർ ആനിമേറ്റ് ചെയ്യുക (അത് ഒഴുകിനീങ്ങുകയും മങ്ങുകയും ചെയ്യും)
+	Animation effects are turned off because the window is drawn using software rendering.	വിൻഡോ സോഫ്റ്റ്‌വെയർ റെൻഡറിംഗ് ഉപയോഗിച്ച് വരയ്ക്കുന്നതിനാൽ ആനിമേഷൻ ഇഫക്റ്റുകൾ ഓഫാണ്.
+	Animation effects:	ആനിമേഷൻ ഇഫക്റ്റുകൾ:
+	Annotation Reference	വ്യാഖ്യാന റഫറൻസ്
+	Annotation Subject	വ്യാഖ്യാന വിഷയം
+	Annotation Text	വ്യാഖ്യാന എഴുത്ത്
+	Another file	മറ്റൊരു ഫയൽ
+	Any Character	ഏതെങ്കിലും ചിഹ്നം
+	Any Digit	ഏതെങ്കിലും അക്കം
+	Any Kind	ഏതു തരവും
+	Any Letter	ഏതെങ്കിലും അക്ഷരം
+	Any Number of Characters	എത്ര അക്ഷരങ്ങളും
+	Any Single Character	ഏതെങ്കിലും ഒരു അക്ഷരം
+	Anyone can open this document. Encrypt it with a password to keep it private.	ആർക്കും ഈ ഡോക്യുമെന്റ് തുറക്കാം. സ്വകാര്യമായി സൂക്ഷിക്കാൻ പാസ്‌വേഡ് ഉപയോഗിച്ച് എൻക്രിപ്റ്റ് ചെയ്യുക.
+	Applies the next time WordCraft starts.	WordCraft അടുത്ത തവണ തുടങ്ങുമ്പോൾ ബാധകമാകും.
+	Apply as you type	ടൈപ്പ് ചെയ്യുമ്പോൾ പ്രയോഗിക്കുക
+	Apply Asian line-breaking rules (kinsoku)	ഏഷ്യൻ വരി വിഭജന നിയമങ്ങൾ (kinsoku) പ്രയോഗിക്കുക
+	Apply formatting to:	ഫോർമാറ്റിംഗ് പ്രയോഗിക്കേണ്ടത്:
+	Apply Style	ശൈലി പ്രയോഗിക്കുക
+	Apply Styles	ശൈലികൾ പ്രയോഗിക്കുക
+	Apply to the whole document	മുഴുവൻ ഡോക്യുമെന്റിലും പ്രയോഗിക്കുക
+	Arabic	അറബിക്
+numerals	Arabic	അറബിക്
+	Arch Down	താഴേക്ക് കമാനം
+	Arch Up	മുകളിലേക്ക് കമാനം
+	Argentina	അർജന്റീന
+	Armenian	അർമേനിയൻ
+	Around	ചുറ്റും
+	Arrange All	എല്ലാം ക്രമപ്പെടുത്തുക
+	Arrange\nAll	എല്ലാം\nക്രമപ്പെടുത്തുക
+	artboard, canvas	ആർട്ട്ബോർഡ്, ക്യാൻവാസ്
+	Article I.	അനുച്ഛേദം I.
+	Artistic Effects	കലാപരമായ ഇഫക്റ്റുകൾ
+	As Recommended	ശുപാർശ ചെയ്തതുപോലെ
+	As you type	ടൈപ്പ് ചെയ്യുമ്പോൾ
+	ASAP	എത്രയും വേഗം
+	Asian text font:	ഏഷ്യൻ എഴുത്തിന്റെ അക്ഷരരൂപം:
+	Asian Typography	ഏഷ്യൻ ടൈപ്പോഗ്രഫി
+	Ask to open {app}	{app} തുറക്കാൻ ആവശ്യപ്പെടുക
+	At	അളവ്
+	At least	കുറഞ്ഞത്
+	At least {n}	കുറഞ്ഞത് {n}
+	Atelier	അറ്റ്ലിയർ
+	Atmosphere	അന്തരീക്ഷം
+	Attach Template	ടെംപ്ലേറ്റ് ബന്ധിപ്പിക്കുക
+	Australia	ഓസ്ട്രേലിയ
+	Austria	ഓസ്ട്രിയ
+	Auto orientation	സ്വയമേവയുള്ള ദിശ
+	Auto-Collapse Iconic Panels	ഐക്കൺ പാനലുകൾ സ്വയമേവ ചുരുക്കുക
+	AutoCorrect	സ്വയം തിരുത്തൽ
+	AutoCorrect Options	സ്വയം തിരുത്തൽ ഓപ്ഷനുകൾ
+	AutoCorrect Options…	സ്വയം തിരുത്തൽ ഓപ്ഷനുകൾ…
+	AutoFit	സ്വയം പാകമാക്കുക
+	AutoFit behavior	സ്വയം പാകമാക്കൽ രീതി
+	AutoFit Column by Double-Clicking	ഡബിൾ-ക്ലിക്ക് ചെയ്ത് നിര സ്വയം പാകമാക്കുക
+	AutoFit Contents	ഉള്ളടക്കത്തിന് സ്വയം പാകമാക്കുക
+	AutoFit to contents	ഉള്ളടക്കത്തിന് സ്വയം പാകമാക്കുക
+	AutoFit to window	വിൻഡോയ്ക്ക് സ്വയം പാകമാക്കുക
+	AutoFit Window	വിൻഡോയ്ക്ക് സ്വയം പാകമാക്കുക
+	AutoFormat As You Type	ടൈപ്പ് ചെയ്യുമ്പോൾ സ്വയം ഫോർമാറ്റ് ചെയ്യുക
+	Automatic ({language})	സ്വയമേവ ({language})
+	Automatic ({region})	സ്വയമേവ ({region})
+	Automatic bulleted lists	സ്വയമേവയുള്ള ബുള്ളറ്റ് ലിസ്റ്റുകൾ
+	Automatic follows your system's language. Menus and commands change; your documents don't.	'സ്വയമേവ' നിങ്ങളുടെ സിസ്റ്റത്തിന്റെ ഭാഷ പിന്തുടരുന്നു. മെനുകളും കമാൻഡുകളും മാറും; നിങ്ങളുടെ ഡോക്യുമെന്റുകൾ മാറില്ല.
+	Automatic numbered lists	സ്വയമേവയുള്ള അക്കമിട്ട ലിസ്റ്റുകൾ
+	Automatic Table 1 (3 levels)	സ്വയമേവയുള്ള പട്ടിക 1 (3 തലങ്ങൾ)
+	Automatic Table 2 (2 levels)	സ്വയമേവയുള്ള പട്ടിക 2 (2 തലങ്ങൾ)
+	Automatically add words to list (First Letter)	വാക്കുകൾ സ്വയമേവ ലിസ്റ്റിൽ ചേർക്കുക (ആദ്യ അക്ഷരം)
+	Automatically add words to list (INitial CAps)	വാക്കുകൾ സ്വയമേവ ലിസ്റ്റിൽ ചേർക്കുക (തുടക്കത്തിലെ രണ്ട് വലിയക്ഷരങ്ങൾ)
+	Automatically as you type	ടൈപ്പ് ചെയ്യുമ്പോൾ സ്വയമേവ
+	Automatically hyphenate document	ഡോക്യുമെന്റിൽ സ്വയമേവ ഹൈഫനേഷൻ ചെയ്യുക
+	Automatically Update Document Styles	ഡോക്യുമെന്റ് ശൈലികൾ സ്വയമേവ അപ്ഡേറ്റ് ചെയ്യുക
+	Automatically update document styles	ഡോക്യുമെന്റ് ശൈലികൾ സ്വയമേവ അപ്ഡേറ്റ് ചെയ്യുക
+	AutoSave documents you have saved in WordCraft	WordCraft-ൽ സംരക്ഷിച്ച ഡോക്യുമെന്റുകൾ സ്വയം സംരക്ഷിക്കുക
+	AutoSave failed: {error}. Save the document to turn AutoSave back on.	സ്വയം സംരക്ഷിക്കൽ പരാജയപ്പെട്ടു: {error}. സ്വയം സംരക്ഷിക്കൽ വീണ്ടും ഓണാക്കാൻ ഡോക്യുമെന്റ് സംരക്ഷിക്കുക.
+	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	ബ്രൗസറിൽ സ്വയം സംരക്ഷിക്കൽ ലഭ്യമല്ല: അതിന് നിങ്ങളുടെ ഫയലുകളിൽ എഴുതാനാവില്ല. സംരക്ഷിക്കുമ്പോൾ ഒരു പകർപ്പ് ഡൗൺലോഡ് ചെയ്യപ്പെടും.
+	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	സ്വയം സംരക്ഷിക്കൽ .docx, .odt, .rtf ഫയലുകൾക്ക് മാത്രമേ പ്രവർത്തിക്കൂ; {name} എന്നതിന് എല്ലാ ഫോർമാറ്റിംഗും നിലനിർത്താനാവില്ല. സ്വയം സംരക്ഷിക്കൽ ഓണാക്കാൻ .docx ആയി സംരക്ഷിക്കുക.
+	AutoSave saves every change to the file (needs a saved document)	സ്വയം സംരക്ഷിക്കൽ ഓരോ മാറ്റവും ഫയലിൽ സംരക്ഷിക്കുന്നു (സംരക്ഷിച്ച ഡോക്യുമെന്റ് വേണം)
+	AutoSave writes your changes to the file a moment after you stop typing.	നിങ്ങൾ ടൈപ്പിംഗ് നിർത്തി അൽപ്പസമയത്തിനകം സ്വയം സംരക്ഷിക്കൽ മാറ്റങ്ങൾ ഫയലിൽ എഴുതുന്നു.
+	AutoText	ഓട്ടോടെക്സ്റ്റ്
+	Back	തിരികെ
+	Back-references (\\1) work in Replace with, not in Find what	പിൻറഫറൻസുകൾ (\\1) പ്രവർത്തിക്കുന്നത് പകരം വയ്ക്കേണ്ടത് എന്നതിലാണ്, കണ്ടെത്തേണ്ടത് എന്നതിലല്ല
+	Back-references and look-around are not supported	പിൻറഫറൻസുകളും മുന്നോട്ടോ പിന്നോട്ടോ നോക്കുന്ന വ്യവസ്ഥകളും പിന്തുണയ്ക്കുന്നില്ല
+	background, bg	പശ്ചാത്തലം, ബാക്ക്ഗ്രൗണ്ട്
+	Balloons	ബലൂണുകൾ
+	Banded Columns	പട്ടയിട്ട നിരകൾ
+	Banded Rows	പട്ടയിട്ട വരികൾ
+	Base text:	അടിസ്ഥാന എഴുത്ത്:
+	Based on: {style}	അടിസ്ഥാനം: {style}
+	Baseline Dots	ആധാരരേഖയിലെ കുത്തുകൾ
+	Basic Cycle	അടിസ്ഥാന ചക്രം
+	Basic List	അടിസ്ഥാന ലിസ്റ്റ്
+	Basic Math	അടിസ്ഥാന ഗണിതം
+	Basic Matrix	അടിസ്ഥാന മാട്രിക്സ്
+	Basic Process	അടിസ്ഥാന പ്രക്രിയ
+	Basic Pyramid	അടിസ്ഥാന പിരമിഡ്
+	Basic Radial	അടിസ്ഥാന റേഡിയൽ
+	Basic Venn	അടിസ്ഥാന വെൻ
+	Bayes' rule	ബെയ്സ് നിയമം
+	Before	മുമ്പ്
+	Before text	എഴുത്തിന് മുമ്പ്
+	Before:	മുമ്പ്:
+	Beginning of Word	വാക്കിന്റെ തുടക്കം
+	Behind Text	എഴുത്തിന് പിന്നിൽ
+	Belarus	ബെലാറൂസ്
+	Belarusian	ബെലാറൂസിയൻ
+	Belgium	ബെൽജിയം
+	Below text	എഴുത്തിന് താഴെ
+	Below the item	ഇനത്തിന് താഴെ
+	Bengali	ബംഗാളി
+	Between	ഇടയിൽ
+	Bibliography	ഗ്രന്ഥസൂചി
+	Binomial Coefficient	ദ്വിപദ ഗുണാങ്കം
+	Binomial Coefficient (angle)	ദ്വിപദ ഗുണാങ്കം (കോൺ)
+	Binomial Coefficient with Angle Brackets	കോൺ ബ്രാക്കറ്റുകളുള്ള ദ്വിപദ ഗുണാങ്കം
+	Binomial expansion of (x+a)ⁿ	(x+a)ⁿ-ന്റെ ദ്വിപദ വിപുലീകരണം
+	Blackletter	ബ്ലാക്ക്‌ലെറ്റർ
+	Blank	ശൂന്യം
+	Blank (Three Columns)	ശൂന്യം (മൂന്ന് നിരകൾ)
+	Blank document	ശൂന്യ ഡോക്യുമെന്റ്
+	Blank Page	ശൂന്യ പേജ്
+	Block Authors	രചയിതാക്കളെ തടയുക
+	Block\nAuthors	രചയിതാക്കളെ\nതടയുക
+	Blue:	നീല:
+	Body Text	പ്രധാന എഴുത്ത്
+	Body text in a short paragraph to show spacing.	അകലം കാണിക്കാൻ ഒരു ചെറിയ ഖണ്ഡികയിലെ പ്രധാന എഴുത്ത്.
+	Bolivia	ബൊളീവിയ
+	Book	പുസ്തകം
+	Book Title	പുസ്തക ശീർഷകം
+	Book title	പുസ്തക ശീർഷകം
+	Booklets: duplex on the short edge. Blank pages are added at the end.	ലഘുപുസ്തകങ്ങൾ: നീളം കുറഞ്ഞ അരികിൽ ഇരുവശ അച്ചടി. അവസാനം ശൂന്യ പേജുകൾ ചേർക്കും.
+	Bookmark	ബുക്ക്‌മാർക്ക്
+	Bookmark name:	ബുക്ക്‌മാർക്കിന്റെ പേര്:
+	Bookmark text	ബുക്ക്‌മാർക്ക് എഴുത്ത്
+	Bookmark:	ബുക്ക്‌മാർക്ക്:
+	Bookmarks	ബുക്ക്‌മാർക്കുകൾ
+	Border lines	അതിർരേഖകൾ
+	Border Painter	അതിര് പെയിന്റർ
+	Border\nPainter	അതിര്\nപെയിന്റർ
+	Borders and Shading	അതിരുകളും ഷേഡിംഗും
+	Borders and Shading…	അതിരുകളും ഷേഡിംഗും…
+	Borders:	അതിരുകൾ:
+	Bosnia and Herzegovina	ബോസ്നിയ ഹെർസഗോവിന
+	Bosnian	ബോസ്നിയൻ
+	Both Sides	ഇരുവശവും
+	Bottom Border	താഴത്തെ അതിര്
+	Bottom left	താഴെ ഇടത്
+	Bottom Left Cell	താഴെ ഇടത് സെൽ
+	Bottom Margin	താഴത്തെ മാർജിൻ
+	Bottom of Page	പേജിന്റെ താഴെ
+	Bottom right	താഴെ വലത്
+	Bottom Right Cell	താഴെ വലത് സെൽ
+	Box	ബോക്സ്
+	Boxed Formula	ബോക്സിലുള്ള സൂത്രവാക്യം
+	Boxed Formula (example)	ബോക്സിലുള്ള സൂത്രവാക്യം (ഉദാഹരണം)
+	Boxed Formulas	ബോക്സിലുള്ള സൂത്രവാക്യങ്ങൾ
+	Braces	ചുരുൾ ബ്രാക്കറ്റുകൾ
+	Braces with Separator	വേർതിരിക്കൽ ചിഹ്നമുള്ള ചുരുൾ ബ്രാക്കറ്റുകൾ
+	Bracket	ബ്രാക്കറ്റ്
+	Brackets	ബ്രാക്കറ്റുകൾ
+	Brackets with Separators	വേർതിരിക്കൽ ചിഹ്നങ്ങളുള്ള ബ്രാക്കറ്റുകൾ
+	Brazil	ബ്രസീൽ
+	Breaks	വിഭജനങ്ങൾ
+	Breve	ബ്രീവ്
+	Bright Green	തിളങ്ങുന്ന പച്ച
+	Brighter +20%	കൂടുതൽ തെളിച്ചം +20%
+	Brightness, contrast and sharpness	തെളിച്ചം, കോൺട്രാസ്റ്റ്, മൂർച്ച
+	Browse in WordCraft…	WordCraft-ൽ ബ്രൗസ് ചെയ്യുക…
+	Building Block Gallery Content Control	ബിൽഡിംഗ് ബ്ലോക്ക് ഗാലറി ഉള്ളടക്ക നിയന്ത്രണം
+	Built in	അന്തർനിർമ്മിതം
+	Built-In	അന്തർനിർമ്മിതം
+	Built-in Heading styles	അന്തർനിർമ്മിത തലക്കെട്ട് ശൈലികൾ
+	Built-in style	അന്തർനിർമ്മിത ശൈലി
+	Built-in styles can't be deleted.	അന്തർനിർമ്മിത ശൈലികൾ ഇല്ലാതാക്കാനാവില്ല.
+	Bulgarian	ബൾഗേറിയൻ
+	Bullet character	ബുള്ളറ്റ് ചിഹ്നം
+	Bullet Library	ബുള്ളറ്റ് ലൈബ്രറി
+	Bullets	ബുള്ളറ്റുകൾ
+	By	അളവ്
+	By author	രചയിതാവ് അനുസരിച്ച്
+	by {developer}	നിർമ്മിച്ചത്: {developer}
+	Cabo Verde	കേപ് വെർദെ
+	Calendar	കലണ്ടർ
+	Can't be deleted	ഇല്ലാതാക്കാനാവില്ല
+	can't split at the first row	ആദ്യ വരിയിൽ വിഭജിക്കാനാവില്ല
+	Canada	കാനഡ
+	Cancel printing	അച്ചടി റദ്ദാക്കുക
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	റദ്ദാക്കിയെന്ന് ഇവിടെ സ്ഥിരീകരിക്കാനായില്ല. പ്രിന്റർ ഡ്രൈവർ ഇപ്പോഴും ജോലി പ്രോസസ്സ് ചെയ്യുന്നുണ്ടാകാം. സിസ്റ്റത്തിന്റെ അച്ചടി ക്യൂവിൽ അത് കണ്ടാൽ അവിടെ റദ്ദാക്കുക.
+	Cancelled	റദ്ദാക്കി
+	Cannot auto-update this installation type. Please download manually.	ഈ ഇൻസ്റ്റാളേഷൻ തരം സ്വയമേവ അപ്ഡേറ്റ് ചെയ്യാനാവില്ല. ദയവായി നേരിട്ട് ഡൗൺലോഡ് ചെയ്യുക.
+	Canvas Member	ക്യാൻവാസ് അംഗം
+	Cap type	രേഖാഗ്രത്തിന്റെ തരം
+	Capitalize Each Word	ഓരോ വാക്കിന്റെയും ആദ്യക്ഷരം വലുത്
+	Capitalize first letter of sentences	വാക്യങ്ങളുടെ ആദ്യക്ഷരം വലുതാക്കുക
+	Capitalize first letter of table cells	പട്ടിക സെല്ലുകളുടെ ആദ്യക്ഷരം വലുതാക്കുക
+	Capitalize names of days	ദിവസങ്ങളുടെ പേരുകളുടെ ആദ്യക്ഷരം വലുതാക്കുക
+	Capitalize the first word of a sentence	വാക്യത്തിലെ ആദ്യ വാക്കിന്റെ ആദ്യക്ഷരം വലുതാക്കുക
+	Caps Only	വലിയക്ഷരം മാത്രം
+	Caption Numbering	ക്യാപ്ഷൻ അക്കമിടൽ
+	Caption text	ക്യാപ്ഷൻ എഴുത്ത്
+	Caption:	ക്യാപ്ഷൻ:
+	Captions	ക്യാപ്ഷനുകൾ
+	Caret Character	കാരറ്റ് ചിഹ്നം
+	Case	വലിയ/ചെറിയ അക്ഷരം
+	Case changes	വലിയ/ചെറിയ അക്ഷര മാറ്റങ്ങൾ
+	Case-sensitive	വലിയ/ചെറിയ അക്ഷര വ്യത്യാസം നോക്കുക
+	Cases (Three Conditions)	സാഹചര്യങ്ങൾ (മൂന്ന് നിബന്ധനകൾ)
+	Cases (Two Conditions)	സാഹചര്യങ്ങൾ (രണ്ട് നിബന്ധനകൾ)
+	Cases and Stacks	സാഹചര്യങ്ങളും അടുക്കുകളും
+	Catalan	കറ്റാലൻ
+	Catalan (Valencian)	കറ്റാലൻ (വലൻസിയൻ)
+	Categories	വിഭാഗങ്ങൾ
+	Categories:	വിഭാഗങ്ങൾ:
+	Category {n}	വിഭാഗം {n}
+	Ceiling	സീലിംഗ്
+	Cell	സെൽ
+	Cell Margins	സെൽ മാർജിനുകൾ
+	Cell\nMargins	സെൽ\nമാർജിനുകൾ
+	Center Glow	മധ്യത്തിൽ തിളക്കം
+	center, centre	മധ്യം, നടുവിൽ, സെന്റർ
+	Centered as Group	ഗ്രൂപ്പായി മധ്യത്തിലാക്കിയത്
+	Centimetres	സെന്റിമീറ്റർ
+	Centre	മധ്യം
+	Change Chart Type	ചാർട്ട് തരം മാറ്റുക
+	Change Colors	നിറങ്ങൾ മാറ്റുക
+	Change in y over change in x	y-ലെ മാറ്റവും x-ലെ മാറ്റവും തമ്മിലുള്ള അനുപാതം
+	Change Layout	ലേഔട്ട് മാറ്റുക
+	Change List Level	ലിസ്റ്റ് തലം മാറ്റുക
+	Change Password…	പാസ്‌വേഡ് മാറ്റുക…
+	Change Picture	ചിത്രം മാറ്റുക
+	Change Picture…	ചിത്രം മാറ്റുക…
+	Change Shape	ആകൃതി മാറ്റുക
+	Change Structure	ഘടന മാറ്റുക
+	Change to Display	പ്രത്യേക വരിയിലാക്കുക
+	Change to Inline	വരിക്കുള്ളിലാക്കുക
+	Change to Level {n}	തലം {n} ആക്കി മാറ്റുക
+	Change to:	ഇങ്ങനെ മാറ്റുക:
+	Change view	കാഴ്ച മാറ്റുക
+	Change\nChart Type	ചാർട്ട് തരം\nമാറ്റുക
+	Change\nColors	നിറങ്ങൾ\nമാറ്റുക
+	Changed lines:	മാറ്റം വന്ന വരികൾ:
+	Changes	മാറ്റങ്ങൾ
+	Change…	മാറ്റുക…
+	Chapter 1	അധ്യായം 1
+	Chapter in a book	പുസ്തകത്തിലെ അധ്യായം
+	Chapters begin at:	അധ്യായങ്ങൾ തുടങ്ങുന്നത്:
+	Character Border	അക്ഷര അതിര്
+	Character code:	അക്ഷര കോഡ്:
+	Character in Range	ശ്രേണിയിലെ അക്ഷരം
+	Character level	അക്ഷര തലം
+	Character Position	അക്ഷര സ്ഥാനം
+	Character Scale	അക്ഷര സ്കെയിൽ
+	Character Shading	അക്ഷര ഷേഡിംഗ്
+	Character Spacing	അക്ഷര അകലം
+	Character spacing	അക്ഷര അകലം
+	Character style	അക്ഷര ശൈലി
+	Characters (no spaces)	അക്ഷരങ്ങൾ (സ്പേസുകൾ ഇല്ലാതെ)
+	Characters (with spaces)	അക്ഷരങ്ങൾ (സ്പേസുകൾ ഉൾപ്പെടെ)
+	Characters per line	ഒരു വരിയിലെ അക്ഷരങ്ങൾ
+	Chart	ചാർട്ട്
+	Chart data	ചാർട്ട് ഡാറ്റ
+	Chart Design	ചാർട്ട് ഡിസൈൻ
+	Chart Layouts	ചാർട്ട് ലേഔട്ടുകൾ
+	Chart Title	ചാർട്ട് ശീർഷകം
+	Chart types	ചാർട്ട് തരങ്ങൾ
+	charts and diagrams can't be moved or resized yet	ചാർട്ടുകളും രേഖാചിത്രങ്ങളും ഇതുവരെ നീക്കാനോ വലുപ്പം മാറ്റാനോ ആവില്ല
+	Check	ശരിയടയാളം
+	Check Accessibility	പ്രവേശനക്ഷമത പരിശോധിക്കുക
+	Check Again	വീണ്ടും പരിശോധിക്കുക
+	Check box	ചെക്ക്ബോക്സ്
+	Check Box Content Control	ചെക്ക്ബോക്സ് ഉള്ളടക്ക നിയന്ത്രണം
+	Check Compatibility	പൊരുത്തം പരിശോധിക്കുക
+	Check for Errors	പിശകുകൾ പരിശോധിക്കുക
+	Check for\nUpdates…	അപ്ഡേറ്റുകൾ\nപരിശോധിക്കുക…
+	Check Now	ഇപ്പോൾ പരിശോധിക്കുക
+	Check Spelling as You Type	ടൈപ്പ് ചെയ്യുമ്പോൾ അക്ഷരത്തെറ്റ് പരിശോധിക്കുക
+	Check spelling as you type	ടൈപ്പ് ചെയ്യുമ്പോൾ അക്ഷരത്തെറ്റ് പരിശോധിക്കുക
+	Check\nAccessibility	പ്രവേശനക്ഷമത\nപരിശോധിക്കുക
+	Checked	ശരിയിട്ടത്
+	Checked styles are allowed:	ശരിയടയാളമിട്ട ശൈലികൾ അനുവദനീയമാണ്:
+	Checked symbol	ശരിയടയാളമിട്ട ചിഹ്നം
+	Checking for updates…	അപ്ഡേറ്റുകൾ പരിശോധിക്കുന്നു…
+	Checkmark	ശരിചിഹ്നം
+	Chevron Down	താഴേക്ക് ഷെവ്റോൺ
+	Chevron Up	മുകളിലേക്ക് ഷെവ്റോൺ
+	Chile	ചിലി
+	China	ചൈന
+	Chinese (Simplified)	ചൈനീസ് (ലളിതം)
+	Chinese (Traditional)	ചൈനീസ് (പരമ്പരാഗതം)
+	Choose a command	കമാൻഡ് തിരഞ്ഞെടുക്കുക
+	Choose a workspace	വർക്ക്സ്പേസ് തിരഞ്ഞെടുക്കുക
+	Choose date	തീയതി തിരഞ്ഞെടുക്കുക
+	Choose item	ഇനം തിരഞ്ഞെടുക്കുക
+	Choose List Item	ലിസ്റ്റ് ഇനം തിരഞ്ഞെടുക്കുക
+	Choose the sheet that holds the recipients.	സ്വീകർത്താക്കളുള്ള ഷീറ്റ് തിരഞ്ഞെടുക്കുക.
+	Circle area from its radius	ആരത്തിൽ നിന്ന് വൃത്തത്തിന്റെ വിസ്തീർണ്ണം
+	Circled Dot	വൃത്തത്തിനുള്ളിലെ കുത്ത്
+	Circled Plus	വൃത്തത്തിനുള്ളിലെ അധികചിഹ്നം
+	Circled Times	വൃത്തത്തിനുള്ളിലെ ഗുണനചിഹ്നം
+	Citation Provider	അവലംബ ദാതാവ്
+	Citation Style	അവലംബ ശൈലി
+	Citations	അവലംബങ്ങൾ
+	Citations & Bibliography	അവലംബങ്ങളും ഗ്രന്ഥസൂചിയും
+	Clear All Formatting	എല്ലാ ഫോർമാറ്റിംഗും മായ്ക്കുക
+	Clear Character Formatting	അക്ഷര ഫോർമാറ്റിംഗ് മായ്ക്കുക
+	Clear Character Style	അക്ഷര ശൈലി മായ്ക്കുക
+	Clear Formatting Level	ഫോർമാറ്റിംഗ് തലം മായ്ക്കുക
+	Clear Highlighting	ഹൈലൈറ്റിംഗ് മായ്ക്കുക
+	Clear Paragraph Formatting	ഖണ്ഡികാ ഫോർമാറ്റിംഗ് മായ്ക്കുക
+	Clear search	തിരയൽ മായ്ക്കുക
+	Clear Similar Fonts	സമാന അക്ഷരരൂപങ്ങൾ മായ്ക്കുക
+	Click a border between two cells to merge them. Esc stops.	രണ്ട് സെല്ലുകൾ ഒന്നിപ്പിക്കാൻ അവയ്ക്കിടയിലുള്ള അതിരിൽ ക്ലിക്ക് ചെയ്യുക. നിർത്താൻ Esc അമർത്തുക.
+	Click an item to paste it.	ഒട്ടിക്കാൻ ഒരു ഇനത്തിൽ ക്ലിക്ക് ചെയ്യുക.
+	Click level to modify:	പരിഷ്കരിക്കേണ്ട തലത്തിൽ ക്ലിക്ക് ചെയ്യുക:
+	Click the empty text box the text should continue in (Esc cancels)	എഴുത്ത് തുടരേണ്ട ശൂന്യമായ എഴുത്ത് ബോക്സിൽ ക്ലിക്ക് ചെയ്യുക (റദ്ദാക്കാൻ Esc)
+	Click to sort.	അടുക്കാൻ ക്ലിക്ക് ചെയ്യുക.
+	Click to switch back to inserting	ചേർക്കൽ രീതിയിലേക്ക് മടങ്ങാൻ ക്ലിക്ക് ചെയ്യുക
+	Clipboard Contents	ക്ലിപ്പ്ബോർഡ് ഉള്ളടക്കം
+	Clipboard Items	ക്ലിപ്പ്ബോർഡ് ഇനങ്ങൾ
+	Clipboard Pane	ക്ലിപ്പ്ബോർഡ് പാളി
+	Clipped to the layer below	താഴെയുള്ള ലെയറിലേക്ക് ക്ലിപ്പ് ചെയ്തത്
+	Close Document	ഡോക്യുമെന്റ് അടയ്ക്കുക
+	Close Equation	സമവാക്യം അടയ്ക്കുക
+	Close Header and Footer	ഹെഡറും ഫൂട്ടറും അടയ്ക്കുക
+	Close Outline View	രൂപരേഖാ കാഴ്ച അടയ്ക്കുക
+	Close Outline\nView	രൂപരേഖാ കാഴ്ച\nഅടയ്ക്കുക
+	Close panel window	പാനൽ വിൻഡോ അടയ്ക്കുക
+	Close Tab Group	ടാബ് ഗ്രൂപ്പ് അടയ്ക്കുക
+	Close {name}	{name} അടയ്ക്കുക
+	Close {tab}	{tab} അടയ്ക്കുക
+	Close\nOutline View	രൂപരേഖാ കാഴ്ച\nഅടയ്ക്കുക
+	Clustered Bar	കൂട്ടമായ ബാർ
+	Clustered Column	കൂട്ടമായ സ്തംഭം
+	Collapse (Alt-click: all groups)	ചുരുക്കുക (Alt-ക്ലിക്ക്: എല്ലാ ഗ്രൂപ്പുകളും)
+	Collapse all pages	എല്ലാ പേജുകളും ചുരുക്കുക
+	Collapse Class and Tag List	വിഭാഗങ്ങളുടെയും ടാഗുകളുടെയും ലിസ്റ്റ് ചുരുക്കുക
+	Collapse column to icons	നിര ഐക്കണുകളാക്കി ചുരുക്കുക
+	Collapse Selection	തിരഞ്ഞെടുത്തത് ചുരുക്കുക
+	Collapse the Ribbon	റിബൺ ചുരുക്കുക
+	Collapse to Icons	ഐക്കണുകളാക്കി ചുരുക്കുക
+	Collapse {row}	{row} ചുരുക്കുക
+	Collate copies	പകർപ്പുകൾ ക്രമത്തിലാക്കുക
+	Collect entries from:	എൻട്രികൾ ശേഖരിക്കേണ്ടത്:
+	Colombia	കൊളംബിയ
+	Colon Equal	കോളൻ സമം
+	Color model:	നിറ മോഡൽ:
+	Color only	നിറം മാത്രം
+	color, colour	നിറം, വർണ്ണം, കളർ
+	Color: {color}	നിറം: {color}
+	Colorful	വർണ്ണാഭം
+	Column	നിര
+	Column Break	നിര വിഭജനം
+	Column divider	നിര വിഭജനരേഖ
+	Column Selection	നിര തിരഞ്ഞെടുക്കൽ
+	Column {n}	നിര {n}
+	Column:	നിര:
+	Combine Documents	ഡോക്യുമെന്റുകൾ സംയോജിപ്പിക്കുക
+	Combo Box Content Control	കോംബോ ബോക്സ് ഉള്ളടക്ക നിയന്ത്രണം
+	Commands	കമാൻഡുകൾ
+	Commas	കോമകൾ
+	Comment edits paused. Reopen the comment with the draft.	അഭിപ്രായം തിരുത്തൽ താൽക്കാലികമായി നിർത്തി. ഡ്രാഫ്റ്റുള്ള അഭിപ്രായം വീണ്ടും തുറക്കുക.
+	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	PDF, അച്ചടി, ചിത്രം എന്നിവയിൽ ഓരോ പേജിനും അരികിൽ അഭിപ്രായങ്ങളും ട്രാക്ക് ചെയ്ത മാറ്റങ്ങളും; വെബ് പേജ്, Markdown, എഴുത്ത് എന്നിവയുടെ അവസാനം അഭിപ്രായങ്ങളുടെ ലിസ്റ്റ്.
+	Comments Pane	അഭിപ്രായ പാളി
+	Comments {n}	അഭിപ്രായങ്ങൾ {n}
+	Common Accent Objects	സാധാരണ ഉച്ചാരണ ചിഹ്ന ഒബ്ജക്റ്റുകൾ
+	Common Brackets	സാധാരണ ബ്രാക്കറ്റുകൾ
+	Common Fractions	സാധാരണ ഭിന്നസംഖ്യകൾ
+	Common Functions	സാധാരണ ഫംഗ്ഷനുകൾ
+	Common Large Operators	സാധാരണ വലിയ ഓപ്പറേറ്ററുകൾ
+	Common Operator Structures	സാധാരണ ഓപ്പറേറ്റർ ഘടനകൾ
+	Common Operators	സാധാരണ ഓപ്പറേറ്ററുകൾ
+	Common Radicals	സാധാരണ മൂലങ്ങൾ
+	Common Subscripts and Superscripts	സാധാരണ കീഴക്ഷരങ്ങളും മേലക്ഷരങ്ങളും
+	Communication	ആശയവിനിമയം
+	Community\nDiscord	കമ്മ്യൂണിറ്റി\nDiscord
+	Compact	ഒതുക്കമുള്ളത്
+	Compare Documents	ഡോക്യുമെന്റുകൾ താരതമ്യം ചെയ്യുക
+	Compare to	താരതമ്യം ചെയ്യേണ്ടത്
+	Compared: {changes} changes	താരതമ്യം ചെയ്തു: {changes} മാറ്റങ്ങൾ
+	Comparing with another file needs the desktop app.	മറ്റൊരു ഫയലുമായി താരതമ്യം ചെയ്യാൻ ഡെസ്ക്ടോപ്പ് ആപ്പ് വേണം.
+	Comparison settings	താരതമ്യ ക്രമീകരണങ്ങൾ
+	Completed	പൂർത്തിയായി
+	Compress Pictures	ചിത്രങ്ങൾ കംപ്രസ് ചെയ്യുക
+	Compress punctuation at the start of a line	വരിയുടെ തുടക്കത്തിലെ ചിഹ്നനം ഞെരുക്കുക
+	Conference	സമ്മേളനം
+	Conference paper	സമ്മേളന പ്രബന്ധം
+	CONFIDENTIAL	രഹസ്യം
+	Confirm password:	പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക:
+	Connect Shapes	ആകൃതികൾ ബന്ധിപ്പിക്കുക
+	Connection sites	ബന്ധിപ്പിക്കൽ ബിന്ദുക്കൾ
+	Container Title	ഉൾക്കൊള്ളുന്ന കൃതിയുടെ ശീർഷകം
+	Content Control at Selection	തിരഞ്ഞെടുത്തതിലെ ഉള്ളടക്ക നിയന്ത്രണം
+	Content Control Properties	ഉള്ളടക്ക നിയന്ത്രണ പ്രോപ്പർട്ടികൾ
+	Content controls	ഉള്ളടക്ക നിയന്ത്രണങ്ങൾ
+	Contents can't be edited	ഉള്ളടക്കം തിരുത്താനാവില്ല
+	Context	സന്ദർഭം
+numerals	Context	സന്ദർഭാനുസൃതം
+	Context Menu	സന്ദർഭ മെനു
+	Contextual Tabs	സന്ദർഭാനുസൃത ടാബുകൾ
+	Continue from previous section	മുൻ വിഭാഗത്തിൽ നിന്ന് തുടരുക
+	Continue without restoring	പുനഃസ്ഥാപിക്കാതെ തുടരുക
+	Continuous	തുടർച്ചയായത്
+	Continuous numbering	തുടർച്ചയായ അക്കമിടൽ
+	Contour Integral	കോണ്ടൂർ സമാകലം
+	Contour Integral with Limits	സീമകളുള്ള കോണ്ടൂർ സമാകലം
+	Contour Integral with Stacked Limits	മുകളിലും താഴെയും സീമകളുള്ള കോണ്ടൂർ സമാകലം
+	Contour Integrals	കോണ്ടൂർ സമാകലങ്ങൾ
+	Control Port	നിയന്ത്രണ പോർട്ട്
+	Controls	നിയന്ത്രണങ്ങൾ
+	Conversions	പരിവർത്തനങ്ങൾ
+	Convert Indents to Spaces	ഇൻഡന്റുകൾ സ്പേസുകളാക്കി മാറ്റുക
+	Convert Line Breaks to Paragraphs	വരി വിഭജനങ്ങൾ ഖണ്ഡികകളാക്കി മാറ്റുക
+	Convert Notes	കുറിപ്പുകൾ പരിവർത്തനം ചെയ്യുക
+	Convert Spaces to Indentation	സ്പേസുകൾ ഇൻഡന്റാക്കി മാറ്റുക
+	Convert Text to Table	എഴുത്ത് പട്ടികയാക്കി മാറ്റുക
+	Convert Text to Table…	എഴുത്ത് പട്ടികയാക്കി മാറ്റുക…
+	Convert to Shapes	ആകൃതികളാക്കി മാറ്റുക
+	Convert to Text	എഴുത്താക്കി മാറ്റുക
+	Coproduct	സഹഗുണനഫലം
+	Coproduct with Limits	സീമകളുള്ള സഹഗുണനഫലം
+	Coproduct with Lower Limit	കീഴ്‌സീമയുള്ള സഹഗുണനഫലം
+	Coproduct with Subscript-Superscript Limits	കീഴക്ഷര-മേലക്ഷര സീമകളുള്ള സഹഗുണനഫലം
+	Copy Formatting	ഫോർമാറ്റിംഗ് പകർത്തുക
+	Copy of the text a bookmark marks	ബുക്ക്‌മാർക്ക് അടയാളപ്പെടുത്തിയ എഴുത്തിന്റെ പകർപ്പ്
+	Copy Styles	ശൈലികൾ പകർത്തുക
+	Copy text	എഴുത്ത് പകർത്തുക
+	Copy to	പകർത്തേണ്ട ഇടം
+	Copyright Sign	പകർപ്പവകാശ ചിഹ്നം
+	Corporate Author	സ്ഥാപന രചയിതാവ്
+	Correct accidental usage of cAPS LOCK key	Caps Lock കീ അബദ്ധത്തിൽ ഉപയോഗിച്ചത് തിരുത്തുക
+	Correct TWo INitial CApitals	തുടക്കത്തിലെ രണ്ട് വലിയക്ഷരങ്ങൾ തിരുത്തുക
+	Corrections	തിരുത്തലുകൾ
+	Cosecant Function	കൊസീക്കന്റ് ഫംഗ്ഷൻ
+	Cosine 2x	കൊസൈൻ 2x
+	Cosine Function	കൊസൈൻ ഫംഗ്ഷൻ
+	Costa Rica	കോസ്റ്റാറിക്ക
+	Cotangent Function	കൊടാൻജന്റ് ഫംഗ്ഷൻ
+	Could not save the preferences: {error}	മുൻഗണനകൾ സംരക്ഷിക്കാനായില്ല: {error}
+	Couldn't download {name}: {error}	{name} ഡൗൺലോഡ് ചെയ്യാനായില്ല: {error}
+	Couldn't get the list of languages: {error}	ഭാഷകളുടെ ലിസ്റ്റ് ലഭിച്ചില്ല: {error}
+	Couldn't install: {error}	ഇൻസ്റ്റാൾ ചെയ്യാനായില്ല: {error}
+	Couldn't listen on 127.0.0.1:{port}: {error}	127.0.0.1:{port}-ൽ കണക്ഷനുകൾ സ്വീകരിക്കാനായില്ല: {error}
+	Couldn't make WordCraft the default: {error}	WordCraft സ്വതേയുള്ള ആപ്പാക്കാനായില്ല: {error}
+	Couldn't open {path}: {error}	{path} തുറക്കാനായില്ല: {error}
+	Couldn't publish the agent connection: {error}	ഏജന്റ് കണക്ഷൻ പ്രസിദ്ധപ്പെടുത്താനായില്ല: {error}
+	Couldn't remove: {error}	നീക്കം ചെയ്യാനായില്ല: {error}
+	Couldn't save preferences: {error}. Retrying…	മുൻഗണനകൾ സംരക്ഷിക്കാനായില്ല: {error}. വീണ്ടും ശ്രമിക്കുന്നു…
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	{name} സംരക്ഷിക്കാനായില്ല, അതിനാൽ അത് ഇപ്പോഴും തുറന്നിരിക്കുന്നു, ഒന്നും നഷ്ടപ്പെട്ടിട്ടില്ല: {error}
+	Couldn't turn on downloading: {error}	ഡൗൺലോഡ് ചെയ്യൽ ഓണാക്കാനായില്ല: {error}
+	Count by:	എണ്ണേണ്ട ഇടവേള:
+	Count words in text boxes and notes	എഴുത്ത് ബോക്സുകളിലെയും കുറിപ്പുകളിലെയും വാക്കുകൾ എണ്ണുക
+	Counts go up to {max}	എണ്ണം പരമാവധി {max} വരെയാകാം
+	Courtesy Title	അഭിസംബോധന
+	Cover Page	മുഖപേജ്
+	Craft	ക്രാഫ്റ്റ്
+	Create a Style	ശൈലി സൃഷ്ടിക്കുക
+	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	നിങ്ങളുടെ ഡോക്യുമെന്റിന്റെ സംവേദനാത്മക രൂപരേഖ സൃഷ്ടിക്കുക.\n\nനിങ്ങൾ എവിടെയാണെന്ന് അറിയാനും ഉള്ളടക്കം വേഗത്തിൽ സ്ഥാനം മാറ്റാനും ഇത് നല്ല മാർഗ്ഗമാണ്.\n\nതുടങ്ങാൻ, ഹോം ടാബിൽ പോയി ഡോക്യുമെന്റിലെ തലക്കെട്ടുകൾക്ക് തലക്കെട്ട് ശൈലികൾ പ്രയോഗിക്കുക.
+	Create Graphic	ഗ്രാഫിക് സൃഷ്ടിക്കുക
+	Create Link	ലിങ്ക് സൃഷ്ടിക്കുക
+	Create New Document from Current State	നിലവിലെ നിലയിൽ നിന്ന് പുതിയ ഡോക്യുമെന്റ് സൃഷ്ടിക്കുക
+	Create New Snapshot	പുതിയ സ്നാപ്ഷോട്ട് സൃഷ്ടിക്കുക
+	Create New Style	പുതിയ ശൈലി സൃഷ്ടിക്കുക
+	Create Source	ഉറവിടം സൃഷ്ടിക്കുക
+	Created	സൃഷ്ടിച്ചത്
+	Croatian	ക്രൊയേഷ്യൻ
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	പേജിൽ വച്ചുള്ള ക്രോപ്പിംഗ് തിരിക്കാത്ത ചിത്രങ്ങളിലേ പ്രവർത്തിക്കൂ: ആദ്യം തിരിവ് 0° ആക്കുക, അല്ലെങ്കിൽ ക്രോപ്പ് ബോക്സുകൾ ഉപയോഗിക്കുക
+	Cross-reference	ക്രോസ്-റഫറൻസ്
+	Cross-reference text:	ക്രോസ്-റഫറൻസ് എഴുത്ത്:
+	Cross-reference:	ക്രോസ്-റഫറൻസ്:
+	Cuba	ക്യൂബ
+	Cube Root	ഘനമൂലം
+	Current - Linear	നിലവിലുള്ളത് - രേഖീയം
+	Current - Professional	നിലവിലുള്ളത് - പ്രൊഫഷണൽ
+	Current Document	നിലവിലെ ഡോക്യുമെന്റ്
+	Current Position	നിലവിലെ സ്ഥാനം
+	Current record	നിലവിലെ റെക്കോർഡ്
+	Current style: {style}	നിലവിലെ ശൈലി: {style}
+	Curved Arrow Connector	വളഞ്ഞ അമ്പ് കണക്റ്റർ
+	Curved Connector	വളഞ്ഞ കണക്റ്റർ
+	Custom dictionary	ഇഷ്ടാനുസൃത നിഘണ്ടു
+	Custom Margins…	ഇഷ്ടാനുസൃത മാർജിനുകൾ…
+	Custom mark:	ഇഷ്ടാനുസൃത അടയാളം:
+	Custom Properties	ഇഷ്ടാനുസൃത പ്രോപ്പർട്ടികൾ
+	Custom range	ഇഷ്ടാനുസൃത ശ്രേണി
+	Custom size	ഇഷ്ടാനുസൃത വലുപ്പം
+	Custom Table of Contents…	ഇഷ്ടാനുസൃത ഉള്ളടക്കപ്പട്ടിക…
+	Custom Watermark	ഇഷ്ടാനുസൃത വാട്ടർമാർക്ക്
+	Custom Watermark…	ഇഷ്ടാനുസൃത വാട്ടർമാർക്ക്…
+	Customize	ഇഷ്ടാനുസൃതമാക്കുക
+	Customize Keyboard	കീബോർഡ് ഇഷ്ടാനുസൃതമാക്കുക
+	Customize Quick Access Toolbar	ദ്രുത പ്രവേശന ടൂൾബാർ ഇഷ്ടാനുസൃതമാക്കുക
+	Customize Quick Access Toolbar…	ദ്രുത പ്രവേശന ടൂൾബാർ ഇഷ്ടാനുസൃതമാക്കുക…
+	Customize Ribbon	റിബൺ ഇഷ്ടാനുസൃതമാക്കുക
+	Customize the Ribbon…	റിബൺ ഇഷ്ടാനുസൃതമാക്കുക…
+	Cycle	ചക്രം
+	Cyprus	സൈപ്രസ്
+	Czech	ചെക്ക്
+	Danish	ഡാനിഷ്
+	Dark Blue	കടുംനീല
+	Dark Mode	ഡാർക്ക് മോഡ്
+	Dark page (white text on black)	ഇരുണ്ട പേജ് (കറുപ്പിൽ വെളുത്ത എഴുത്ത്)
+	Dark Red	കടുംചുവപ്പ്
+	Dark Variations	ഇരുണ്ട വകഭേദങ്ങൾ
+	Dark with Shadow	നിഴലോടെ ഇരുണ്ടത്
+	Dark Yellow	കടുംമഞ്ഞ
+	Darker −20%	കൂടുതൽ ഇരുണ്ടത് −20%
+	Darkroom	ഡാർക്ക്റൂം
+	Dash type	വരയിടലിന്റെ തരം
+	Data Labels	ഡാറ്റ ലേബലുകൾ
+	Date & Time	തീയതി & സമയം
+	Date formats:	തീയതി ഫോർമാറ്റുകൾ:
+	Date Picker Content Control	തീയതി തിരഞ്ഞെടുക്കൽ ഉള്ളടക്ക നിയന്ത്രണം
+	Day	ദിവസം
+	Decibels	ഡെസിബെൽ
+	Decimal	ദശാംശം
+	Decorative	അലങ്കാരം
+	Decorative objects only add visual interest: screen readers skip them.	അലങ്കാര ഒബ്ജക്റ്റുകൾ കാഴ്ചഭംഗിക്ക് മാത്രമാണ്: സ്ക്രീൻ റീഡറുകൾ അവ ഒഴിവാക്കും.
+	Decorative Text	അലങ്കാര എഴുത്ത്
+	Decorative Text Styles	അലങ്കാര എഴുത്ത് ശൈലികൾ
+	Decrease Indent	ഇൻഡന്റ് കുറയ്ക്കുക
+	Deep	ഗാഢം
+	Default (field language)	സ്വതേയുള്ളത് (ഫീൽഡിന്റെ ഭാഷ)
+	Default font	സ്വതേയുള്ള അക്ഷരരൂപം
+	Default format saved.	സ്വതേയുള്ള ഫോർമാറ്റ് സംരക്ഷിച്ചു.
+	Default formatting	സ്വതേയുള്ള ഫോർമാറ്റിംഗ്
+	Default local file location:	കമ്പ്യൂട്ടറിലെ സ്വതേയുള്ള ഫയൽ സ്ഥാനം:
+	Default Paragraph Font	സ്വതേയുള്ള ഖണ്ഡികാ അക്ഷരരൂപം
+	Default tab stops:	സ്വതേയുള്ള ടാബ് സ്റ്റോപ്പുകൾ:
+	Define New Bullet	പുതിയ ബുള്ളറ്റ് നിർവചിക്കുക
+	Define New Bullet…	പുതിയ ബുള്ളറ്റ് നിർവചിക്കുക…
+	Define New Multilevel List	പുതിയ ബഹുതല ലിസ്റ്റ് നിർവചിക്കുക
+	Define New Multilevel List…	പുതിയ ബഹുതല ലിസ്റ്റ് നിർവചിക്കുക…
+	Define New Number Format	പുതിയ സംഖ്യാ ഫോർമാറ്റ് നിർവചിക്കുക
+	Deflate	ഉള്ളിലേക്ക് ചുരുങ്ങിയത്
+	Degrees	ഡിഗ്രി
+	Delete	ഇല്ലാതാക്കുക
+	Delete All Comments in Document	ഡോക്യുമെന്റിലെ എല്ലാ അഭിപ്രായങ്ങളും ഇല്ലാതാക്കുക
+	Delete All Resolved Comments	പരിഹരിച്ച എല്ലാ അഭിപ്രായങ്ങളും ഇല്ലാതാക്കുക
+	Delete Around Caret in Equation	സമവാക്യത്തിൽ കഴ്സറിന് ചുറ്റുമുള്ളത് ഇല്ലാതാക്കുക
+	Delete Back in Equation	സമവാക്യത്തിൽ പിന്നിലുള്ളത് ഇല്ലാതാക്കുക
+	Delete Blank Paragraphs	ശൂന്യ ഖണ്ഡികകൾ ഇല്ലാതാക്കുക
+	Delete Blank Paragraphs in the Whole Document	മുഴുവൻ ഡോക്യുമെന്റിലെയും ശൂന്യ ഖണ്ഡികകൾ ഇല്ലാതാക്കുക
+	Delete Bookmark	ബുക്ക്‌മാർക്ക് ഇല്ലാതാക്കുക
+	Delete Cells	സെല്ലുകൾ ഇല്ലാതാക്കുക
+	Delete Clipboard Item	ക്ലിപ്പ്ബോർഡ് ഇനം ഇല്ലാതാക്കുക
+	Delete Columns	നിരകൾ ഇല്ലാതാക്കുക
+	Delete Comment	അഭിപ്രായം ഇല്ലാതാക്കുക
+	Delete Current State	നിലവിലെ നില ഇല്ലാതാക്കുക
+	Delete in Equation	സമവാക്യത്തിൽ ഇല്ലാതാക്കുക
+	Delete Label	ലേബൽ ഇല്ലാതാക്കുക
+	Delete Next Word	അടുത്ത വാക്ക് ഇല്ലാതാക്കുക
+	Delete Previous Sentence	മുമ്പത്തെ വാക്യം ഇല്ലാതാക്കുക
+	Delete Previous Word	മുമ്പത്തെ വാക്ക് ഇല്ലാതാക്കുക
+	Delete Rows	വരികൾ ഇല്ലാതാക്കുക
+	Delete Selected Ink	തിരഞ്ഞെടുത്ത മഷിവര ഇല്ലാതാക്കുക
+	Delete Table	പട്ടിക ഇല്ലാതാക്കുക
+	Delete Table Style	പട്ടിക ശൈലി ഇല്ലാതാക്കുക
+	Deletions:	ഇല്ലാതാക്കിയവ:
+	Delivery address:	എത്തിക്കേണ്ട വിലാസം:
+	Delta Equal To	ഡെൽറ്റ സമം
+	Delta over arrow	അമ്പിന് മുകളിൽ ഡെൽറ്റ
+	Demote	തലം താഴ്ത്തുക
+	Demote to Body Text	പ്രധാന എഴുത്തായി താഴ്ത്തുക
+	Density:	സാന്ദ്രത:
+	Derivative as a limit	സീമയായി അവകലജം
+	Describe what this object shows, for people who can't see it.	കാണാൻ കഴിയാത്തവർക്കായി, ഈ ഒബ്ജക്റ്റ് എന്താണ് കാണിക്കുന്നതെന്ന് വിവരിക്കുക.
+	Describe what this table shows, for people who can't see it.	കാണാൻ കഴിയാത്തവർക്കായി, ഈ പട്ടിക എന്താണ് കാണിക്കുന്നതെന്ന് വിവരിക്കുക.
+	Design	ഡിസൈൻ
+	Design Mode	ഡിസൈൻ മോഡ്
+	Detach Template	ടെംപ്ലേറ്റ് വേർപെടുത്തുക
+	Detect language automatically	ഭാഷ സ്വയമേവ കണ്ടെത്തുക
+	Devanagari	ദേവനാഗരി
+	Developer	ഡെവലപ്പർ
+	development build	വികസന ബിൽഡ്
+	Diagonal Dots	കോണോടുകോൺ കുത്തുകൾ
+	Diagram	രേഖാചിത്രം
+	Diagram Design	രേഖാചിത്ര ഡിസൈൻ
+	Diagram Styles	രേഖാചിത്ര ശൈലികൾ
+	Dictate	പറഞ്ഞെഴുതിക്കുക
+	Dictionaries	നിഘണ്ടുക്കൾ
+	Dictionaries folder:	നിഘണ്ടുക്കളുടെ ഫോൾഡർ:
+	Dictionary file:	നിഘണ്ടു ഫയൽ:
+	Dictionary files	നിഘണ്ടു ഫയലുകൾ
+	Different First Page	ആദ്യ പേജ് വ്യത്യസ്തം
+	Different Odd & Even Pages	ഒറ്റ & ഇരട്ട പേജുകൾ വ്യത്യസ്തം
+	Differential	അവകലം
+	Differential theta	അവകലം തീറ്റ
+	Differential x	അവകലം x
+	Differential y	അവകലം y
+	Differentials	അവകലങ്ങൾ
+	Direct formatting	നേരിട്ടുള്ള ഫോർമാറ്റിംഗ്
+	Directory	ഡയറക്ടറി
+	Discard recovery copy	വീണ്ടെടുക്കൽ പകർപ്പ് ഉപേക്ഷിക്കുക
+	Discard the recovery copy of {name}?	{name} എന്നതിന്റെ വീണ്ടെടുക്കൽ പകർപ്പ് ഉപേക്ഷിക്കണോ?
+	Discard…	ഉപേക്ഷിക്കുക…
+	Discord community	Discord കമ്മ്യൂണിറ്റി
+	Display for Review	അവലോകനത്തിനുള്ള കാഴ്ച
+	Display server:	ഡിസ്‌പ്ലേ സെർവർ:
+	Display text	കാണിക്കേണ്ട എഴുത്ത്
+	Distance from text	എഴുത്തിൽ നിന്നുള്ള ദൂരം
+	Distance from text:	എഴുത്തിൽ നിന്നുള്ള ദൂരം:
+	Distribute Columns	നിരകൾ തുല്യമായി വിതരണം ചെയ്യുക
+	Distribute letters	അക്ഷരങ്ങൾ തുല്യമായി വിതരണം ചെയ്യുക
+	Distribute Rows	വരികൾ തുല്യമായി വിതരണം ചെയ്യുക
+	Distribute spacing	അകലം തുല്യമായി വിതരണം ചെയ്യുക
+	Distributed	തുല്യമായി വിതരണം ചെയ്തത്
+	Do Not Check Spelling or Grammar	അക്ഷരത്തെറ്റോ വ്യാകരണമോ പരിശോധിക്കരുത്
+	Do not check spelling or grammar	അക്ഷരത്തെറ്റോ വ്യാകരണമോ പരിശോധിക്കരുത്
+	DO NOT COPY	പകർത്തരുത്
+	Do Not Show in TOC	ഉള്ളടക്കപ്പട്ടികയിൽ കാണിക്കരുത്
+	Dock Left	ഇടത്ത് ഡോക്ക് ചെയ്യുക
+	Dock Right	വലത്ത് ഡോക്ക് ചെയ്യുക
+	Document background	ഡോക്യുമെന്റ് പശ്ചാത്തലം
+	Document End	ഡോക്യുമെന്റിന്റെ അവസാനം
+	Document fitted to 1 page (font: -2.0 pt, spacing: 88%).	ഡോക്യുമെന്റ് 1 പേജിൽ ഒതുക്കി (അക്ഷരരൂപം: -2.0 pt, അകലം: 88%).
+	Document Fonts	ഡോക്യുമെന്റിലെ അക്ഷരരൂപങ്ങൾ
+	Document Formatting	ഡോക്യുമെന്റ് ഫോർമാറ്റിംഗ്
+	Document Grid	ഡോക്യുമെന്റ് ഗ്രിഡ്
+	Document Information	ഡോക്യുമെന്റ് വിവരങ്ങൾ
+	Document name	ഡോക്യുമെന്റിന്റെ പേര്
+	Document Preferences	ഡോക്യുമെന്റ് മുൻഗണനകൾ
+	Document Property	ഡോക്യുമെന്റ് പ്രോപ്പർട്ടി
+	Document Setup	ഡോക്യുമെന്റ് സജ്ജീകരണം
+	Document Start	ഡോക്യുമെന്റിന്റെ തുടക്കം
+	Document Tabs	ഡോക്യുമെന്റ് ടാബുകൾ
+	Document template:	ഡോക്യുമെന്റ് ടെംപ്ലേറ്റ്:
+	Document Text	ഡോക്യുമെന്റിലെ എഴുത്ത്
+	Document1	ഡോക്യുമെന്റ്1
+	Document\nPreferences	ഡോക്യുമെന്റ്\nമുൻഗണനകൾ
+	Documents you open will show up here.	നിങ്ങൾ തുറക്കുന്ന ഡോക്യുമെന്റുകൾ ഇവിടെ കാണാം.
+	Does not contain	അടങ്ങിയിട്ടില്ല
+	Dominican Republic	ഡൊമിനിക്കൻ റിപ്പബ്ലിക്
+	Don't add space between paragraphs of the same style	ഒരേ ശൈലിയിലുള്ള ഖണ്ഡികകൾക്കിടയിൽ അകലം ചേർക്കരുത്
+	Don't capitalize after:	ഇവയ്ക്ക് ശേഷം വലിയക്ഷരമാക്കരുത്:
+	Don't hyphenate	ഹൈഫനേറ്റ് ചെയ്യരുത്
+	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Zotero, Mendeley, EndNote എന്നിവയുടെ അവലംബങ്ങളും ഗ്രന്ഥസൂചികളും വായിക്കരുത്
+	Don't Replace	മാറ്റിസ്ഥാപിക്കരുത്
+	Don't show again	വീണ്ടും കാണിക്കരുത്
+	Don't show this again	ഇത് വീണ്ടും കാണിക്കരുത്
+	Dot dash	കുത്ത് ഡാഷ്
+	Dot-dash	കുത്ത്-ഡാഷ്
+	Dot-dot-dash	കുത്ത്-കുത്ത്-ഡാഷ്
+	Double	ഇരട്ട
+	Double Bar	ഇരട്ട വര
+	Double Closing Quote	അവസാന ഇരട്ട ഉദ്ധരണി ചിഹ്നം
+	Double Dot	ഇരട്ടക്കുത്ത്
+	Double Integral	ഇരട്ട സമാകലം
+	Double Integral with Limits	സീമകളുള്ള ഇരട്ട സമാകലം
+	Double Integral with Stacked Limits	മുകളിലും താഴെയും സീമകളുള്ള ഇരട്ട സമാകലം
+	Double Left Arrow with Text Above	മുകളിൽ എഴുത്തുള്ള ഇരട്ട ഇടത് അമ്പ്
+	Double Left Arrow with Text Below	താഴെ എഴുത്തുള്ള ഇരട്ട ഇടത് അമ്പ്
+	Double Left Right Arrow with Text Above	മുകളിൽ എഴുത്തുള്ള ഇരട്ട ഇടത്-വലത് അമ്പ്
+	Double Left Right Arrow with Text Below	താഴെ എഴുത്തുള്ള ഇരട്ട ഇടത്-വലത് അമ്പ്
+	Double Opening Quote	ആരംഭ ഇരട്ട ഉദ്ധരണി ചിഹ്നം
+	Double Right Arrow with Text Above	മുകളിൽ എഴുത്തുള്ള ഇരട്ട വലത് അമ്പ്
+	Double Right Arrow with Text Below	താഴെ എഴുത്തുള്ള ഇരട്ട വലത് അമ്പ്
+	Double Spacing	ഇരട്ടി വരി അകലം
+	Double Square Brackets	ഇരട്ട ചതുര ബ്രാക്കറ്റുകൾ
+	Double Strikethrough	ഇരട്ട വെട്ടിവര
+	Double strikethrough	ഇരട്ട വെട്ടിവര
+	Double summation	ഇരട്ട സങ്കലനം
+	Double Underline	ഇരട്ട അടിവര
+	Double Vertical Bars	ഇരട്ട ലംബരേഖകൾ
+	Doughnut	ഡോനട്ട്
+	Download the font. If it comes as a .zip file, unpack it.	അക്ഷരരൂപം ഡൗൺലോഡ് ചെയ്യുക. അത് .zip ഫയലായാണ് ലഭിക്കുന്നതെങ്കിൽ അൺപാക്ക് ചെയ്യുക.
+	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	ഡൗൺലോഡ് ചെയ്യൽ ഓഫാണ്. ഭാഷ ചേർക്കുക… അല്ലെങ്കിൽ ഇൻസ്റ്റാൾ ചെയ്യുക ക്ലിക്ക് ചെയ്താൽ അത് ഓണാകും: തുടർന്ന് WordCraft, GitHub-ൽ നിന്ന് ഭാഷാ പാക്കുകളും അക്ഷരരൂപങ്ങളും ഡൗൺലോഡ് ചെയ്യും.
+	Downloading the {language} dictionary…	{language} നിഘണ്ടു ഡൗൺലോഡ് ചെയ്യുന്നു…
+	DRAFT	ഡ്രാഫ്റ്റ്
+	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	പട്ടിക വരയ്ക്കാൻ ഒരു ദീർഘചതുരം വലിക്കുക, അല്ലെങ്കിൽ സെല്ലുകൾ വിഭജിക്കാൻ അവയ്ക്ക് കുറുകെ ഒരു വര വലിക്കുക. നിർത്താൻ Esc അമർത്തുക.
+	Drag its edge to resize it.	വലുപ്പം മാറ്റാൻ അതിന്റെ അരിക് വലിക്കുക.
+	Drag to move the column.	നിര നീക്കാൻ വലിക്കുക.
+	Draw Ink	മഷി കൊണ്ട് വരയ്ക്കുക
+	Draw Table	പട്ടിക വരയ്ക്കുക
+	Draw\nTable	പട്ടിക\nവരയ്ക്കുക
+	Drawing Canvas	വര ക്യാൻവാസ്
+	Drawing Tools	വര ഉപകരണങ്ങൾ
+	Drawing\nCanvas	വര\nക്യാൻവാസ്
+	Drop Cap	ഡ്രോപ്പ് ക്യാപ്
+	Drop cap	ഡ്രോപ്പ് ക്യാപ്
+	Drop Cap Options…	ഡ്രോപ്പ് ക്യാപ് ഓപ്ഷനുകൾ…
+	drop caps can't go in a table	ഡ്രോപ്പ് ക്യാപ് പട്ടികയിൽ വയ്ക്കാനാവില്ല
+	Drop-Down List Content Control	ഡ്രോപ്പ്ഡൗൺ ലിസ്റ്റ് ഉള്ളടക്ക നിയന്ത്രണം
+	Dropped	താഴ്ത്തിയത്
+	Drops all formatting and pastes plain text.	എല്ലാ ഫോർമാറ്റിംഗും ഒഴിവാക്കി വെറും എഴുത്ത് മാത്രം ഒട്ടിക്കുന്നു.
+	duplicate, clone	പകർപ്പ്, ഡ്യൂപ്ലിക്കേറ്റ്, ക്ലോൺ
+	E-mail Address	ഇ-മെയിൽ വിലാസം
+	E-mail address:	ഇ-മെയിൽ വിലാസം:
+	E-mail Messages	ഇ-മെയിൽ സന്ദേശങ്ങൾ
+	East	കിഴക്ക്
+	East Asian	കിഴക്കൻ ഏഷ്യൻ
+	Ecuador	ഇക്വഡോർ
+	Edit Comment	അഭിപ്രായം തിരുത്തുക
+	Edit Data	ഡാറ്റ തിരുത്തുക
+	Edit Document	ഡോക്യുമെന്റ് തിരുത്തുക
+	Edit Equation	സമവാക്യം തിരുത്തുക
+	Edit Field Code	ഫീൽഡ് കോഡ് തിരുത്തുക
+	Edit Field…	ഫീൽഡ് തിരുത്തുക…
+	Edit Footer	ഫൂട്ടർ തിരുത്തുക
+	Edit Header	ഹെഡർ തിരുത്തുക
+	Edit Hyperlink	ഹൈപ്പർലിങ്ക് തിരുത്തുക
+	Edit Individual Documents…	ഓരോ ഡോക്യുമെന്റും തിരുത്തുക…
+	Edit Items	ഇനങ്ങൾ തിരുത്തുക
+	Edit Recipient List	സ്വീകർത്താക്കളുടെ ലിസ്റ്റ് തിരുത്തുക
+	Edit Source	ഉറവിടം തിരുത്തുക
+	Edit\nData	ഡാറ്റ\nതിരുത്തുക
+	Edit\nRecipient List	സ്വീകർത്താക്കളുടെ ലിസ്റ്റ്\nതിരുത്തുക
+	Edited	തിരുത്തിയത്
+	Editing endnote	അവസാനക്കുറിപ്പ് തിരുത്തുന്നു
+	Editing footnote	അടിക്കുറിപ്പ് തിരുത്തുന്നു
+	Editing header/footer	ഹെഡർ/ഫൂട്ടർ തിരുത്തുന്നു
+	Editing in this document is restricted.	ഈ ഡോക്യുമെന്റിലെ തിരുത്തൽ നിയന്ത്രിച്ചിരിക്കുന്നു.
+	Editing — edit the document directly	തിരുത്തൽ — ഡോക്യുമെന്റ് നേരിട്ട് തിരുത്തുക
+	Edition	എഡിഷൻ
+	Editor	എഡിറ്റർ
+	Egypt	ഈജിപ്ത്
+	El Salvador	എൽ സാൽവഡോർ
+	Elbow Arrow Connector	മടങ്ങിയ അമ്പ് കണക്റ്റർ
+	Elbow Connector	മടങ്ങിയ കണക്റ്റർ
+	Emphasis	ഊന്നൽ
+	Emphasis Mark	ഊന്നൽ ചിഹ്നം
+	Empty Matrices	ശൂന്യമായ മെട്രിക്സുകൾ
+	Enclose Characters	അക്ഷരങ്ങൾ വലയത്തിലാക്കുക
+	Enclosure	വലയം
+	Encrypt with Password	പാസ്‌വേഡ് ഉപയോഗിച്ച് എൻക്രിപ്റ്റ് ചെയ്യുക
+	Encrypt with Password…	പാസ്‌വേഡ് ഉപയോഗിച്ച് എൻക്രിപ്റ്റ് ചെയ്യുക…
+	End	അവസാനം
+	End of document	ഡോക്യുമെന്റിന്റെ അവസാനം
+	End of section	വിഭാഗത്തിന്റെ അവസാനം
+	End of Word	വാക്കിന്റെ അവസാനം
+	Endnote Mark	അവസാനക്കുറിപ്പ് ചിഹ്നം
+	Endnote Reference	അവസാനക്കുറിപ്പ് റഫറൻസ്
+	Endnote Text	അവസാനക്കുറിപ്പ് എഴുത്ത്
+	Endnotes	അവസാനക്കുറിപ്പുകൾ
+	Endnotes to footnotes	അവസാനക്കുറിപ്പുകൾ അടിക്കുറിപ്പുകളാക്കുക
+	English (Australia)	ഇംഗ്ലീഷ് (ഓസ്ട്രേലിയ)
+	English (Canada)	ഇംഗ്ലീഷ് (കാനഡ)
+	English (India)	ഇംഗ്ലീഷ് (ഇന്ത്യ)
+	English (Ireland)	ഇംഗ്ലീഷ് (അയർലൻഡ്)
+	English (New Zealand)	ഇംഗ്ലീഷ് (ന്യൂസിലാൻഡ്)
+	English (South Africa)	ഇംഗ്ലീഷ് (ദക്ഷിണാഫ്രിക്ക)
+	English (United Kingdom)	ഇംഗ്ലീഷ് (യുണൈറ്റഡ് കിംഗ്ഡം)
+	English (United States)	ഇംഗ്ലീഷ് (യുണൈറ്റഡ് സ്റ്റേറ്റ്സ്)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	ഇംഗ്ലീഷ്, ഈ ഡോക്യുമെന്റിലെ ഭാഷകൾ, ഇൻസ്റ്റാൾ ചെയ്ത എല്ലാ ഭാഷാ പാക്കുകളും. ഭാഷാ പാക്കുകൾ അക്ഷരത്തെറ്റ് പരിശോധനാ നിഘണ്ടുക്കളും ഹൈഫനേഷനും ചേർക്കുന്നു.
+	Engrave	കൊത്തിയത്
+	Enlarge symbol	ചിഹ്നം വലുതാക്കുക
+	Enter a number.	ഒരു സംഖ്യ നൽകുക.
+	Enter formatting for number:	സംഖ്യയുടെ ഫോർമാറ്റിംഗ് നൽകുക:
+	Enter in Equation	സമവാക്യത്തിൽ എന്റർ
+	Entire caption	മുഴുവൻ ക്യാപ്ഷൻ
+	Entry marked.	എൻട്രി അടയാളപ്പെടുത്തി.
+	Envelope #10	കവർ #10
+	Envelope Address	കവറിലെ വിലാസം
+	Envelope Return	കവറിലെ മടക്കവിലാസം
+	Envelope size:	കവറിന്റെ വലുപ്പം:
+	Envelopes	കവറുകൾ
+	Equal by Definition	നിർവചനപ്രകാരം സമം
+	Equal column width	തുല്യ നിര വീതി
+	Equal Equal	സമം സമം
+	Equal to	തുല്യം
+	Equals:	തുല്യം:
+	Equation	സമവാക്യം
+	Equation frame	സമവാക്യ ഫ്രെയിം
+	Equation Gallery	സമവാക്യ ഗാലറി
+	Equation Info	സമവാക്യ വിവരം
+	Equation Number	സമവാക്യ നമ്പർ
+	Equation Options	സമവാക്യ ഓപ്ഷനുകൾ
+	Equation options	സമവാക്യ ഓപ്ഷനുകൾ
+	Equatorial Guinea	ഇക്വറ്റോറിയൽ ഗിനി
+	Erase Ink	മഷി മായ്ക്കുക
+	Error! Bookmark not defined.	പിശക്! ബുക്ക്‌മാർക്ക് നിർവചിച്ചിട്ടില്ല.
+	Error! Reference source not found.	പിശക്! റഫറൻസിന്റെ ഉറവിടം കണ്ടെത്തിയില്ല.
+	Errors ({n})	പിശകുകൾ ({n})
+	Esperanto	എസ്പെരാന്റോ
+	Estonian	എസ്റ്റോണിയൻ
+	Euler's identity	ഓയ്‌ലറുടെ സർവസമവാക്യം
+	Even Banded Columns	ഇരട്ടസംഖ്യാ പട്ടയിട്ട നിരകൾ
+	Even Banded Rows	ഇരട്ടസംഖ്യാ പട്ടയിട്ട വരികൾ
+	Even Page	ഇരട്ടസംഖ്യാ പേജ്
+	Every change is recorded as a tracked change.	എല്ലാ മാറ്റവും ട്രാക്ക് ചെയ്ത മാറ്റമായി രേഖപ്പെടുത്തും.
+	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	എല്ലാ കമാൻഡുകളും സ്ക്രിപ്റ്റുകൾക്കും AI ഏജന്റുകൾക്കും ലഭ്യമാണ്: MCP സെർവറിനായി `wordcraft-cli mcp` പ്രവർത്തിപ്പിക്കുക, അല്ലെങ്കിൽ JSON നിയന്ത്രണ ചാനലിനായി ആപ്പ് `--control <port>` ചേർത്ത് തുടങ്ങുക.
+	Every field needs a name.	എല്ലാ ഫീൽഡിനും പേര് വേണം.
+	Everyone	എല്ലാവരും
+	Exactly	കൃത്യം
+	Exactly {n}	കൃത്യം {n}
+	Exceptions…	ഒഴിവാക്കലുകൾ…
+	Executive	എക്സിക്യൂട്ടീവ്
+	Existing File or Web Page	നിലവിലുള്ള ഫയൽ അല്ലെങ്കിൽ വെബ് പേജ്
+	Exit Focus	ഫോക്കസിൽ നിന്ന് പുറത്തുകടക്കുക
+	Exit Focus (Esc)	ഫോക്കസിൽ നിന്ന് പുറത്തുകടക്കുക (Esc)
+	Expand (Alt-click: all groups)	വികസിപ്പിക്കുക (Alt-ക്ലിക്ക്: എല്ലാ ഗ്രൂപ്പുകളും)
+	Expand all pages	എല്ലാ പേജുകളും വികസിപ്പിക്കുക
+	Expand column	നിര വികസിപ്പിക്കുക
+	Expand or Collapse Heading	തലക്കെട്ട് വികസിപ്പിക്കുക അല്ലെങ്കിൽ ചുരുക്കുക
+	Expand Panels	പാനലുകൾ വികസിപ്പിക്കുക
+	Expand Selection	തിരഞ്ഞെടുത്തത് വികസിപ്പിക്കുക
+	Expand {row}	{row} വികസിപ്പിക്കുക
+	Exponential	എക്സ്പൊനൻഷ്യൽ
+	Exponential series	എക്സ്പൊനൻഷ്യൽ ശ്രേണി
+	Export Page as PNG	പേജ് PNG ആയി കയറ്റുമതി ചെയ്യുക
+	Extend Selection	തിരഞ്ഞെടുത്തത് നീട്ടുക
+	Extend Selection by Units	തിരഞ്ഞെടുത്തത് ഏകകങ്ങളായി നീട്ടുക
+	Extra space	അധിക സ്പേസ്
+	eyedropper, dropper	ഐഡ്രോപ്പർ, ഡ്രോപ്പർ, നിറമെടുക്കൽ
+	Facing Pages	അഭിമുഖ പേജുകൾ
+	Faster: {command} is {key} on the keyboard.	കൂടുതൽ വേഗത്തിൽ: കീബോർഡിൽ {command} എന്നതിന് {key}.
+	Favorite {row}	{row} പ്രിയപ്പെട്ടതാക്കുക
+	Feet	അടി
+	Feet & Inches	അടിയും ഇഞ്ചും
+	Field Code	ഫീൽഡ് കോഡ്
+	Field code:	ഫീൽഡ് കോഡ്:
+	Field Codes	ഫീൽഡ് കോഡുകൾ
+	Field codes	ഫീൽഡ് കോഡുകൾ
+	Field codes:	ഫീൽഡ് കോഡുകൾ:
+	Field name	ഫീൽഡിന്റെ പേര്
+	Field name:	ഫീൽഡിന്റെ പേര്:
+	Field names must be different.	ഫീൽഡുകളുടെ പേരുകൾ വ്യത്യസ്തമായിരിക്കണം.
+	Field names:	ഫീൽഡ് പേരുകൾ:
+	Field:	ഫീൽഡ്:
+	Field…	ഫീൽഡ്…
+	Figure	ചിത്രം
+	Figures	അക്കങ്ങൾ
+	File locations	ഫയൽ സ്ഥാനങ്ങൾ
+	File type	ഫയൽ തരം
+	File type: {type}	ഫയൽ തരം: {type}
+	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	ഫയൽ › പുതിയത് എന്നതിൽ ഇവിടത്തെ .dotx, .dotm ടെംപ്ലേറ്റുകൾ വ്യക്തിഗതം എന്നതിന് കീഴിൽ കാണിക്കുന്നു; Word ടെംപ്ലേറ്റായി സംരക്ഷിക്കുക ഇവിടെ നിന്ന് തുടങ്ങുന്നു.
+	Files you open show here.	നിങ്ങൾ തുറക്കുന്ന ഫയലുകൾ ഇവിടെ കാണാം.
+	Fill color:	നിറയ്ക്കൽ നിറം:
+	Filling in forms	ഫോമുകൾ പൂരിപ്പിക്കൽ
+	Film	ഫിലിം
+	Filter and Sort	ഫിൽട്ടറും അടുക്കലും
+	Filter by class	വിഭാഗം അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യുക
+	Filter comments	അഭിപ്രായങ്ങൾ ഫിൽട്ടർ ചെയ്യുക
+	Filter Recipients	സ്വീകർത്താക്കളെ ഫിൽട്ടർ ചെയ്യുക
+	Filtering {filters}	ഫിൽട്ടർ ചെയ്യുന്നത്: {filters}
+	Find in list:	ലിസ്റ്റിൽ കണ്ടെത്തുക:
+	Find Next Editable Region	തിരുത്താവുന്ന അടുത്ത ഭാഗം കണ്ടെത്തുക
+	Find options	കണ്ടെത്തൽ ഓപ്ഷനുകൾ
+	Find Previous	മുമ്പത്തേത് കണ്ടെത്തുക
+	Find Recipient	സ്വീകർത്താവിനെ കണ്ടെത്തുക
+	Find text	എഴുത്ത് കണ്ടെത്തുക
+	Find What Expression	കണ്ടെത്തേണ്ട എക്സ്പ്രഷൻ
+	Find What Text	കണ്ടെത്തേണ്ട എഴുത്ത്
+	Find what:	കണ്ടെത്തേണ്ടത്:
+	Find whole words only	മുഴുവൻ വാക്കുകൾ മാത്രം കണ്ടെത്തുക
+	Find “{text}” in the document	ഡോക്യുമെന്റിൽ “{text}” കണ്ടെത്തുക
+	Finding printers…	പ്രിന്ററുകൾ കണ്ടെത്തുന്നു…
+	Finish & Merge	പൂർത്തിയാക്കി മെർജ് ചെയ്യുക
+	Finish &\nMerge	പൂർത്തിയാക്കി\nമെർജ് ചെയ്യുക
+	Finished	പൂർത്തിയായി
+	Finland	ഫിൻലൻഡ്
+	Finnish	ഫിന്നിഷ്
+	First Column	ആദ്യ നിര
+	First line	ആദ്യ വരി
+	First line:	ആദ്യ വരി:
+	First Name	പേരിന്റെ ആദ്യഭാഗം
+	First Record	ആദ്യ റെക്കോർഡ്
+	First row of data contains column headers	ഡാറ്റയുടെ ആദ്യ വരിയിൽ നിരകളുടെ തലക്കെട്ടുകളുണ്ട്
+	Fit One Page	ഒരു പേജിൽ ഒതുക്കുക
+	Fit\nOne Page	ഒരു പേജിൽ\nഒതുക്കുക
+	Fix Position on Page	പേജിലെ സ്ഥാനം ഉറപ്പിക്കുക
+	Fixed Column Width	നിശ്ചിത നിര വീതി
+	Flat OpenDocument Text (*.fodt)	ഫ്ലാറ്റ് OpenDocument എഴുത്ത് (*.fodt)
+	Float	ഫ്ലോട്ട്
+	Floor	ഫ്ലോർ
+	Folder agents can open from	ഏജന്റുകൾക്ക് തുറക്കാവുന്ന ഫോൾഡർ
+	Folder agents can save to	ഏജന്റുകൾക്ക് സംരക്ഷിക്കാവുന്ന ഫോൾഡർ
+	Folder path	ഫോൾഡർ പാത
+	Folder unavailable	ഫോൾഡർ ലഭ്യമല്ല
+	Follow number with:	നമ്പറിന് ശേഷം:
+	font '{family}' is not installed; text may render using a fallback face	'{family}' എന്ന അക്ഷരരൂപം ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല; എഴുത്ത് പകരമുള്ള അക്ഷരരൂപത്തിൽ കാണിച്ചേക്കാം
+	Font Color	അക്ഷരനിറം
+	Font color	അക്ഷരനിറം
+	Font color:	അക്ഷരനിറം:
+	Font Dialog	അക്ഷരരൂപ ഡയലോഗ്
+	Font information is loading.	അക്ഷരരൂപ വിവരങ്ങൾ ലോഡ് ചെയ്യുകയാണ്.
+	Font Preview Size	അക്ഷരരൂപ പ്രിവ്യൂ വലുപ്പം
+	Font preview: {family}	അക്ഷരരൂപ പ്രിവ്യൂ: {family}
+	Font Technology	അക്ഷരരൂപ സാങ്കേതികവിദ്യ
+	font, typeface	അക്ഷരരൂപം, ഫോണ്ട്, ലിപി
+	Font: {font}	അക്ഷരരൂപം: {font}
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	അക്ഷരരൂപങ്ങൾക്ക് ലൈസൻസ് വ്യവസ്ഥകളുണ്ട്. ഡൗൺലോഡ് പേജിൽ പ്രസാധകരുടെ വ്യവസ്ഥകൾ വായിക്കുക: അവ പാലിക്കേണ്ടത് നിങ്ങളുടെ ഉത്തരവാദിത്തമാണ്.
+	Font…	അക്ഷരരൂപം…
+	Footer	ഫൂട്ടർ
+	Footer Margin	ഫൂട്ടർ മാർജിൻ
+	Footnote and Endnote	അടിക്കുറിപ്പും അവസാനക്കുറിപ്പും
+	Footnote Mark	അടിക്കുറിപ്പ് ചിഹ്നം
+	Footnote Reference	അടിക്കുറിപ്പ് റഫറൻസ്
+	Footnote Text	അടിക്കുറിപ്പ് എഴുത്ത്
+	Footnotes	അടിക്കുറിപ്പുകൾ
+	Footnotes and endnotes	അടിക്കുറിപ്പുകളും അവസാനക്കുറിപ്പുകളും
+	Footnotes to endnotes	അടിക്കുറിപ്പുകൾ അവസാനക്കുറിപ്പുകളാക്കുക
+	For which item:	ഏത് ഇനത്തിന്:
+	Format Page Numbers	പേജ് നമ്പറുകളുടെ ഫോർമാറ്റ്
+	Format Page Numbers…	പേജ് നമ്പറുകളുടെ ഫോർമാറ്റ്…
+	Format Painter	ഫോർമാറ്റ് പെയിന്റർ
+	Format Shape	ആകൃതി ഫോർമാറ്റ് ചെയ്യുക
+	Format Shape Pane	ആകൃതി ഫോർമാറ്റ് പാളി
+	Format Shape…	ആകൃതി ഫോർമാറ്റ് ചെയ്യുക…
+	Formatted	ഫോർമാറ്റ് ചെയ്തത്
+	Formatted Text	ഫോർമാറ്റ് ചെയ്ത എഴുത്ത്
+	Formatting	ഫോർമാറ്റിംഗ്
+	Formatting at Selection	തിരഞ്ഞെടുത്തതിലെ ഫോർമാറ്റിംഗ്
+	Formatting exceptions	ഫോർമാറ്റിംഗ് ഒഴിവാക്കലുകൾ
+	Formatting marks	ഫോർമാറ്റിംഗ് ചിഹ്നങ്ങൾ
+	Formatting saved for new documents:	പുതിയ ഡോക്യുമെന്റുകൾക്കായി സംരക്ഷിച്ച ഫോർമാറ്റിംഗ്:
+	Formatting, case changes, white space and tables are compared; the other settings are kept for later.	ഫോർമാറ്റിംഗ്, വലിയ/ചെറിയ അക്ഷര മാറ്റങ്ങൾ, ശൂന്യ ഇടം, പട്ടികകൾ എന്നിവ താരതമ്യം ചെയ്യും; മറ്റ് ക്രമീകരണങ്ങൾ പിന്നീടത്തേക്ക് നിലനിർത്തിയിരിക്കുന്നു.
+	Formula	സൂത്രവാക്യം
+	Formula:	സൂത്രവാക്യം:
+	Forward	മുന്നോട്ട്
+	Fraction	ഭിന്നസംഖ്യ
+	Fractions (1/2) as fraction characters (½)	ഭിന്നസംഖ്യകൾ (1/2) ഭിന്നസംഖ്യാ ചിഹ്നങ്ങളായി (½)
+	Frames	ഫ്രെയിമുകൾ
+	Frames and effects	ഫ്രെയിമുകളും ഇഫക്റ്റുകളും
+	Frames/Second	ഫ്രെയിം/സെക്കൻഡ്
+	France	ഫ്രാൻസ്
+	French (France)	ഫ്രഞ്ച് (ഫ്രാൻസ്)
+	From Bottom Left Corner	താഴെ ഇടത് മൂലയിൽ നിന്ന്
+	From Bottom Right Corner	താഴെ വലത് മൂലയിൽ നിന്ന്
+	From Center	മധ്യത്തിൽ നിന്ന്
+	From text:	എഴുത്തിൽ നിന്ന്:
+	From Top Left Corner	മുകളിൽ ഇടത് മൂലയിൽ നിന്ന്
+	From Top Right Corner	മുകളിൽ വലത് മൂലയിൽ നിന്ന്
+	from Unicode (hex)	Unicode-ൽ നിന്ന് (ഹെക്സ്)
+	From {name}	{name}-ൽ നിന്ന്
+	From:	മുതൽ:
+	Fuchsia	ഫ്യൂഷ
+	Full page of the same label	ഒരേ ലേബലിന്റെ മുഴുവൻ പേജ്
+	Full Saturation 100%	പൂർണ്ണ പൂരിതത 100%
+	Full Screen View	പൂർണ്ണ സ്ക്രീൻ കാഴ്ച
+	Full\nScreen	പൂർണ്ണ\nസ്ക്രീൻ
+	Function	ഫംഗ്ഷൻ
+	Galician	ഗലീഷ്യൻ
+	Gallery	ഗാലറി
+	Georgian	ജോർജിയൻ
+	German (Germany)	ജർമ്മൻ (ജർമ്മനി)
+	Germany	ജർമ്മനി
+	Get Add-ins	ആഡ്-ഇന്നുകൾ നേടുക
+	Get the Missing Fonts	ഇല്ലാത്ത അക്ഷരരൂപങ്ങൾ നേടുക
+	Get the Missing Fonts…	ഇല്ലാത്ത അക്ഷരരൂപങ്ങൾ നേടുക…
+	Getting the list of languages…	ഭാഷകളുടെ ലിസ്റ്റ് എടുക്കുന്നു…
+	GitHub's request limit was reached. Try again later.	GitHub-ന്റെ അഭ്യർത്ഥനാ പരിധി എത്തി. പിന്നീട് വീണ്ടും ശ്രമിക്കുക.
+	Glow Colors	തിളക്ക നിറങ്ങൾ
+	Go Back	തിരികെ പോകുക
+	Go To	പോകുക
+	Go to	പോകുക
+	Go To (⌘⌥G)	പോകുക (⌘⌥G)
+	Go to Record	റെക്കോർഡിലേക്ക് പോകുക
+	Go to what:	എവിടേക്ക് പോകണം:
+	Go To…	പോകുക…
+	Good afternoon	ശുഭ ഉച്ച
+	Good evening	ശുഭ സായാഹ്നം
+	Good morning	സുപ്രഭാതം
+	GOST (name sort)	GOST (പേര് അനുസരിച്ച് അടുക്കിയത്)
+	GOST (title sort)	GOST (ശീർഷകം അനുസരിച്ച് അടുക്കിയത്)
+	Grab bag	പലവക
+	Gradient fill	ഗ്രേഡിയന്റ് നിറയ്ക്കൽ
+	Gradient stops	ഗ്രേഡിയന്റ് സ്റ്റോപ്പുകൾ
+	Grammar built in	വ്യാകരണം അന്തർനിർമ്മിതം
+	Grave	ഗ്രേവ്
+	Gray 0%	ചാരനിറം 0%
+	gray, grey	ചാരനിറം, ചാരം, ഗ്രേ
+	Gray-25%	ചാരനിറം-25%
+	Gray-50%	ചാരനിറം-50%
+	grayscale, greyscale	ഗ്രേസ്കെയിൽ, ചാരനിറം
+	Greater than	ഇതിലും വലുത്
+	Greater than or equal	ഇതിലും വലുത് അല്ലെങ്കിൽ തുല്യം
+	Greek	ഗ്രീക്ക്
+	Greek Letters	ഗ്രീക്ക് അക്ഷരങ്ങൾ
+	Green:	പച്ച:
+	Greeting Line	അഭിവാദ്യ വരി
+	Greeting\nLine	അഭിവാദ്യ\nവരി
+	Grid Table 1 Light	ഗ്രിഡ് പട്ടിക 1 ഇളം
+	Grid Table 4 – Blue	ഗ്രിഡ് പട്ടിക 4 – നീല
+	Grid Table 4 – Green	ഗ്രിഡ് പട്ടിക 4 – പച്ച
+	Grid Table 4 – Orange	ഗ്രിഡ് പട്ടിക 4 – ഓറഞ്ച്
+	Grid Table 4 – Purple	ഗ്രിഡ് പട്ടിക 4 – പർപ്പിൾ
+	Gridlines	ഗ്രിഡ്‌ലൈനുകൾ
+	Grouping Character Above	മുകളിൽ ഗ്രൂപ്പിംഗ് ചിഹ്നം
+	Grouping Character Below	താഴെ ഗ്രൂപ്പിംഗ് ചിഹ്നം
+	Grow Font 1 Point	അക്ഷരവലുപ്പം 1 പോയിന്റ് കൂട്ടുക
+	Guatemala	ഗ്വാട്ടിമാല
+	Gujarati	ഗുജറാത്തി
+	Gurmukhi	ഗുരുമുഖി
+	Gutter	ഗട്ടർ
+	Handwritten	കൈയെഴുത്ത്
+	Hanging	ഹാംഗിംഗ്
+	Hanging Indent	ഹാംഗിംഗ് ഇൻഡന്റ്
+	Hardness:	കാഠിന്യം:
+	Hat	ഹാറ്റ്
+	Header	ഹെഡർ
+	Header & Footer	ഹെഡറും ഫൂട്ടറും
+	Header Margin	ഹെഡർ മാർജിൻ
+	Header Row	ഹെഡർ വരി
+	Header row	ഹെഡർ വരി
+	Header/Footer Position	ഹെഡർ/ഫൂട്ടർ സ്ഥാനം
+	Headers and footers	ഹെഡറുകളും ഫൂട്ടറുകളും
+	Heading	തലക്കെട്ട്
+	Heading 1	തലക്കെട്ട് 1
+	Heading 2	തലക്കെട്ട് 2
+	Heading 3	തലക്കെട്ട് 3
+	Heading styles (levels 1–{n})	തലക്കെട്ട് ശൈലികൾ (തലങ്ങൾ 1–{n})
+	Heading text	തലക്കെട്ടിലെ എഴുത്ത്
+	Heading {n}	തലക്കെട്ട് {n}
+	Heavy	അതികനം
+	Hebrew	ഹീബ്രു
+	Hex color	ഹെക്സ് നിറം
+	Hidden bookmarks	മറച്ച ബുക്ക്‌മാർക്കുകൾ
+	Hidden text is not shown unless you display it.	മറച്ച എഴുത്ത് നിങ്ങൾ പ്രദർശിപ്പിച്ചാൽ മാത്രമേ കാണിക്കൂ.
+	Hide bar	ബാർ മറയ്ക്കുക
+	Hide Codes	കോഡുകൾ മറയ്ക്കുക
+	Hide Font Classes	അക്ഷരരൂപ വിഭാഗങ്ങൾ മറയ്ക്കുക
+	Hide from style lists	ശൈലി ലിസ്റ്റുകളിൽ നിന്ന് മറയ്ക്കുക
+	Hide Ink	മഷി മറയ്ക്കുക
+	Hide Quick Access Toolbar	ദ്രുത പ്രവേശന ടൂൾബാർ മറയ്ക്കുക
+	Hide styles	ശൈലികൾ മറയ്ക്കുക
+	Hide White Space	ശൂന്യ ഇടം മറയ്ക്കുക
+	Hide\nInk	മഷി\nമറയ്ക്കുക
+	Hierarchy	ശ്രേണീക്രമം
+	Highlight	ഹൈലൈറ്റ്
+	Highlight All	എല്ലാം ഹൈലൈറ്റ് ചെയ്യുക
+	Highlight click	ക്ലിക്ക് ഹൈലൈറ്റ് ചെയ്യുക
+	Highlight Merge Fields	മെർജ് ഫീൽഡുകൾ ഹൈലൈറ്റ് ചെയ്യുക
+	Highlight\nMerge Fields	മെർജ് ഫീൽഡുകൾ\nഹൈലൈറ്റ് ചെയ്യുക
+	Highlighter	ഹൈലൈറ്റർ
+numerals	Hindi	അറബി-ഇന്ത്യൻ
+	History Brush Source	ഹിസ്റ്ററി ബ്രഷിന്റെ ഉറവിടം
+	Hold {chord}	{chord} അമർത്തിപ്പിടിക്കുക
+	Honduras	ഹോണ്ടുറാസ്
+	Hong Kong SAR	ഹോങ്കോങ് SAR
+	Horizontal guide	തിരശ്ചീന ഗൈഡ്
+	Horizontal Line	തിരശ്ചീന രേഖ
+	How many pages the whole document has	മുഴുവൻ ഡോക്യുമെന്റിലും എത്ര പേജുകളുണ്ട്
+	How many pages this section has	ഈ വിഭാഗത്തിൽ എത്ര പേജുകളുണ്ട്
+	How many words the document holds	ഡോക്യുമെന്റിൽ എത്ര വാക്കുകളുണ്ട്
+	HTML Format	HTML ഫോർമാറ്റ്
+	Hue:	വർണ്ണഭേദം:
+	Hungarian	ഹംഗേറിയൻ
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	ഇവിടെയുള്ള Hunspell .aff, .dic ഫയലുകൾ (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) സിസ്റ്റത്തിലുള്ളവയ്ക്ക് മുമ്പ് ഉപയോഗിക്കും.
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	ഇവിടെയുള്ള Hunspell .aff, .dic ഫയലുകൾ (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) സിസ്റ്റത്തിലുള്ളവയ്ക്ക് മുമ്പ് ഉപയോഗിക്കും.\nഇൻസ്റ്റാൾ ചെയ്ത ഭാഷാ പാക്ക് ഈ ഫോൾഡറിന് ശേഷം ഉപയോഗിക്കും.
+	Hyperbolic Cosecant Function	ഹൈപ്പർബോളിക് കൊസീക്കന്റ് ഫംഗ്ഷൻ
+	Hyperbolic Cosine Function	ഹൈപ്പർബോളിക് കൊസൈൻ ഫംഗ്ഷൻ
+	Hyperbolic Cotangent Function	ഹൈപ്പർബോളിക് കൊടാൻജന്റ് ഫംഗ്ഷൻ
+	Hyperbolic Functions	ഹൈപ്പർബോളിക് ഫംഗ്ഷനുകൾ
+	Hyperbolic Secant Function	ഹൈപ്പർബോളിക് സീക്കന്റ് ഫംഗ്ഷൻ
+	Hyperbolic Sine Function	ഹൈപ്പർബോളിക് സൈൻ ഫംഗ്ഷൻ
+	Hyperbolic Tangent Function	ഹൈപ്പർബോളിക് ടാൻജന്റ് ഫംഗ്ഷൻ
+	Hyperlink	ഹൈപ്പർലിങ്ക്
+	Hyphenate at:	ഇവിടെ ഹൈഫനേറ്റ് ചെയ്യുക:
+	Hyphenate words in CAPS	വലിയക്ഷരത്തിലുള്ള വാക്കുകൾ ഹൈഫനേറ്റ് ചെയ്യുക
+	Hyphenation Options…	ഹൈഫനേഷൻ ഓപ്ഷനുകൾ…
+	Hyphenation zone:	ഹൈഫനേഷൻ മേഖല:
+	Hyphens	ഹൈഫനുകൾ
+	Hyphens (--) as dashes (—)	ഹൈഫനുകൾ (--) ഡാഷുകളായി (—)
+	Hypotenuse	കർണം
+	Icelandic	ഐസ്‌ലാൻഡിക്
+	Icon Color	ഐക്കൺ നിറം
+	Icons	ഐക്കണുകൾ
+	Identity Matrices	ഏകക മെട്രിക്സുകൾ
+	If you have the font file, add it with Add Font… at the end of this list.	നിങ്ങളുടെ കൈവശം അക്ഷരരൂപ ഫയൽ ഉണ്ടെങ്കിൽ, ഈ ലിസ്റ്റിന്റെ അവസാനമുള്ള അക്ഷരരൂപം ചേർക്കുക… ഉപയോഗിച്ച് അത് ചേർക്കുക.
+	If…Then…Else	എങ്കിൽ…അപ്പോൾ…അല്ലെങ്കിൽ
+	If…Then…Else…	എങ്കിൽ…അപ്പോൾ…അല്ലെങ്കിൽ…
+	Ignore Once	ഒരു തവണ അവഗണിക്കുക
+	Ignore punctuation characters	ചിഹ്നന അക്ഷരങ്ങൾ അവഗണിക്കുക
+	Ignore web and file addresses	വെബ്, ഫയൽ വിലാസങ്ങൾ അവഗണിക്കുക
+	Ignore white-space characters	ശൂന്യ ഇട അക്ഷരങ്ങൾ അവഗണിക്കുക
+	Ignore words in capitals	വലിയക്ഷരത്തിലുള്ള വാക്കുകൾ അവഗണിക്കുക
+	Ignore words with numbers	സംഖ്യകളുള്ള വാക്കുകൾ അവഗണിക്കുക
+	Illustrations	ചിത്രീകരണങ്ങൾ
+	image, picture, photo, img, bitmap	ചിത്രം, പടം, ഫോട്ടോ, ഇമേജ്, ബിറ്റ്മാപ്പ്
+	Immersive	ഇമ്മേഴ്‌സീവ്
+	Immersive Reader	ഇമ്മേഴ്‌സീവ് റീഡർ
+	Immersive\nReader	ഇമ്മേഴ്‌സീവ്\nറീഡർ
+	Imported 1 source	1 ഉറവിടം ഇറക്കുമതി ചെയ്തു
+	Imported {n} sources	{n} ഉറവിടങ്ങൾ ഇറക്കുമതി ചെയ്തു
+	In Default apps, choose WordCraft for the document types you want it to open.	സ്വതേയുള്ള ആപ്പുകളിൽ, WordCraft തുറക്കേണ്ട ഡോക്യുമെന്റ് തരങ്ങൾക്ക് WordCraft തിരഞ്ഞെടുക്കുക.
+	In equations, typing a name after a backslash replaces it with its symbol.	സമവാക്യങ്ങളിൽ, ബാക്ക്സ്ലാഷിന് ശേഷം ഒരു പേര് ടൈപ്പ് ചെയ്താൽ അതിന് പകരം അതിന്റെ ചിഹ്നം വരും.
+	In Front of Text	എഴുത്തിന് മുന്നിൽ
+	In Line with Text	എഴുത്തിന്റെ വരിയിൽ
+	In margin	മാർജിനിൽ
+	In the margin	മാർജിനിൽ
+	Include label and number	ലേബലും നമ്പറും ഉൾപ്പെടുത്തുക
+	Include level number from:	തല നമ്പർ ഉൾപ്പെടുത്തേണ്ടത്:
+	Include page numbers	പേജ് നമ്പറുകൾ ഉൾപ്പെടുത്തുക
+	Increase Indent	ഇൻഡന്റ് കൂട്ടുക
+	Indent	ഇൻഡന്റ്
+	Indent from left	ഇടതുവശത്ത് നിന്നുള്ള ഇൻഡന്റ്
+	Indent Leading Spaces	തുടക്കത്തിലെ സ്പേസുകൾ ഇൻഡന്റാക്കുക
+	Indentation	ഇൻഡന്റേഷൻ
+	Indented	ഇൻഡന്റ് ചെയ്തത്
+	Indents	ഇൻഡന്റുകൾ
+	Indents and Spacing	ഇൻഡന്റുകളും അകലവും
+	Indents to Leading Spaces	ഇൻഡന്റുകൾ തുടക്കത്തിലെ സ്പേസുകളാക്കുക
+	Index and Tables	സൂചികയും പട്ടികകളും
+	Index Heading	സൂചിക തലക്കെട്ട്
+	Index {n}	സൂചിക {n}
+	India	ഇന്ത്യ
+	Indic fonts	ഇന്ത്യൻ ഭാഷാ അക്ഷരരൂപങ്ങൾ
+	Indigo	ഇൻഡിഗോ
+	Indonesian	ഇന്തോനേഷ്യൻ
+	Initial column width:	ആദ്യ നിര വീതി:
+	Initials:	ഇനീഷ്യലുകൾ:
+	Ink	മഷി
+	Ink Equation	മഷി സമവാക്യം
+	Ink Replay	മഷി റീപ്ലേ
+	Ink to Math	മഷി ഗണിതമാക്കുക
+	Ink to Shape	മഷി ആകൃതിയാക്കുക
+	Ink to\nMath	മഷി\nഗണിതമാക്കുക
+	Ink to\nShape	മഷി\nആകൃതിയാക്കുക
+	Ink\nReplay	മഷി\nറീപ്ലേ
+	Inline	വരിക്കുള്ളിൽ
+	Input Format	ഇൻപുട്ട് ഫോർമാറ്റ്
+	Insert Above	മുകളിൽ ചേർക്കുക
+	Insert Below	താഴെ ചേർക്കുക
+	Insert Blank Paragraphs Between	ഇടയിൽ ശൂന്യ ഖണ്ഡികകൾ ചേർക്കുക
+	Insert Caption	ക്യാപ്ഷൻ ചേർക്കുക
+	Insert Caption…	ക്യാപ്ഷൻ ചേർക്കുക…
+	Insert Chart	ചാർട്ട് ചേർക്കുക
+	Insert Citation	അവലംബം ചേർക്കുക
+	Insert Columns to the Left	ഇടതുവശത്ത് നിരകൾ ചേർക്കുക
+	Insert Columns to the Right	വലതുവശത്ത് നിരകൾ ചേർക്കുക
+	Insert Date Field	തീയതി ഫീൽഡ് ചേർക്കുക
+	Insert Diagram	രേഖാചിത്രം ചേർക്കുക
+	Insert Endnote	അവസാനക്കുറിപ്പ് ചേർക്കുക
+	Insert Footnote	അടിക്കുറിപ്പ് ചേർക്കുക
+	Insert Hyperlink	ഹൈപ്പർലിങ്ക് ചേർക്കുക
+	Insert Index	സൂചിക ചേർക്കുക
+	Insert Left	ഇടത്ത് ചേർക്കുക
+	Insert Merge Field	മെർജ് ഫീൽഡ് ചേർക്കുക
+	Insert Merge\nField	മെർജ് ഫീൽഡ്\nചേർക്കുക
+	Insert New Equation	പുതിയ സമവാക്യം ചേർക്കുക
+	Insert one text or another, depending on a field's value.	ഒരു ഫീൽഡിന്റെ മൂല്യം അനുസരിച്ച് ഒരു എഴുത്തോ മറ്റൊന്നോ ചേർക്കുക.
+	Insert Page Field	പേജ് ഫീൽഡ് ചേർക്കുക
+	Insert reference to:	ഇതിലേക്കുള്ള റഫറൻസ് ചേർക്കുക:
+	Insert Right	വലത്ത് ചേർക്കുക
+	Insert Row or Column by Clicking	ക്ലിക്ക് ചെയ്ത് വരിയോ നിരയോ ചേർക്കുക
+	Insert Rows Above	മുകളിൽ വരികൾ ചേർക്കുക
+	Insert Rows Below	താഴെ വരികൾ ചേർക്കുക
+	Insert Shapes	ആകൃതികൾ ചേർക്കുക
+	Insert SmartArt	SmartArt ചേർക്കുക
+	Insert Spike	ശേഖരം ചേർക്കുക
+	Insert Structure	ഘടന ചേർക്കുക
+	Insert Symbol	ചിഹ്നം ചേർക്കുക
+	Insert Table	പട്ടിക ചേർക്കുക
+	Insert Table of Authorities	പ്രമാണസ്രോതസ്സുകളുടെ പട്ടിക ചേർക്കുക
+	Insert Table of Figures	ചിത്രങ്ങളുടെ പട്ടിക ചേർക്കുക
+	Insert Table…	പട്ടിക ചേർക്കുക…
+	Insert Time Field	സമയ ഫീൽഡ് ചേർക്കുക
+	Insert\nAbove	മുകളിൽ\nചേർക്കുക
+	Insert\nCaption	ക്യാപ്ഷൻ\nചേർക്കുക
+	Insert\nCitation	അവലംബം\nചേർക്കുക
+	Insert\nFootnote	അടിക്കുറിപ്പ്\nചേർക്കുക
+	Inserted	ചേർത്തത്
+	Insertions and Deletions	ചേർത്തവയും ഇല്ലാതാക്കിയവയും
+	Insertions:	ചേർത്തവ:
+	Inside Borders	അകത്തെ അതിരുകൾ
+	Inside Horizontal Border	അകത്തെ തിരശ്ചീന അതിര്
+	Inside Vertical Border	അകത്തെ ലംബ അതിര്
+	Inside:	അകത്ത്:
+	Inspect Styles at Selection	തിരഞ്ഞെടുത്തതിലെ ശൈലികൾ പരിശോധിക്കുക
+	Install	ഇൻസ്റ്റാൾ ചെയ്യുക
+	Install ({size})	ഇൻസ്റ്റാൾ ചെയ്യുക ({size})
+	Install Language Pack	ഭാഷാ പാക്ക് ഇൻസ്റ്റാൾ ചെയ്യുക
+	Install spelling ({size})	അക്ഷരത്തെറ്റ് പരിശോധന ഇൻസ്റ്റാൾ ചെയ്യുക ({size})
+	Installed	ഇൻസ്റ്റാൾ ചെയ്തു
+	Installing turns on downloading of fonts and Language packs from GitHub.	ഇൻസ്റ്റാൾ ചെയ്യുമ്പോൾ GitHub-ൽ നിന്ന് അക്ഷരരൂപങ്ങളും ഭാഷാ പാക്കുകളും ഡൗൺലോഡ് ചെയ്യുന്നത് ഓണാകും.
+	Installing…	ഇൻസ്റ്റാൾ ചെയ്യുന്നു…
+	Installing… {percent}%	ഇൻസ്റ്റാൾ ചെയ്യുന്നു… {percent}%
+	Institution	സ്ഥാപനം
+	Integral	സമാകലം
+	Integral of e^(−x²)	e^(−x²)-ന്റെ സമാകലം
+	Integral with Limits	സീമകളുള്ള സമാകലം
+	Integral with Stacked Limits	മുകളിലും താഴെയും സീമകളുള്ള സമാകലം
+	Integrals	സമാകലങ്ങൾ
+	Intense Emphasis	തീവ്രമായ ഊന്നൽ
+	Intense Quote	തീവ്രമായ ഉദ്ധരണി
+	Intense Reference	തീവ്രമായ റഫറൻസ്
+	Interface language:	ഇന്റർഫേസ് ഭാഷ:
+	Interface size:	ഇന്റർഫേസ് വലുപ്പം:
+	Interface theme:	ഇന്റർഫേസ് തീം:
+	Interface\nTheme	ഇന്റർഫേസ്\nതീം
+	Internet addresses as links	ഇന്റർനെറ്റ് വിലാസങ്ങൾ ലിങ്കുകളായി
+	Intersection with Limits	സീമകളുള്ള സംഗമം
+	Intersection with Lower Limit	കീഴ്‌സീമയുള്ള സംഗമം
+	Intersection with Subscript-Superscript Limits	കീഴക്ഷര-മേലക്ഷര സീമകളുള്ള സംഗമം
+	Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted.	സംഖ്യ അസാധുവാണ്. {low} മുതൽ {high} വരെയുള്ള ഒരു സംഖ്യ വേണം. മുമ്പത്തെ മൂല്യം ചേർത്തു.
+	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	സംഖ്യ അസാധുവാണ്. {low} മുതൽ {high} വരെയുള്ള ഒരു മൂല്യം വേണം. മുമ്പത്തെ മൂല്യം ചേർത്തു.
+	Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted.	സംഖ്യ അസാധുവാണ്. {low} മുതൽ {high} വരെയുള്ള ഒരു പൂർണ്ണസംഖ്യ വേണം. മുമ്പത്തെ മൂല്യം ചേർത്തു.
+	Inverse	വിപരീതം
+	Inverse Cosecant Function	വിപരീത കൊസീക്കന്റ് ഫംഗ്ഷൻ
+	Inverse Cosine Function	വിപരീത കൊസൈൻ ഫംഗ്ഷൻ
+	Inverse Cotangent Function	വിപരീത കൊടാൻജന്റ് ഫംഗ്ഷൻ
+	Inverse Functions	വിപരീത ഫംഗ്ഷനുകൾ
+	Inverse Hyperbolic Cosecant Function	വിപരീത ഹൈപ്പർബോളിക് കൊസീക്കന്റ് ഫംഗ്ഷൻ
+	Inverse Hyperbolic Cosine Function	വിപരീത ഹൈപ്പർബോളിക് കൊസൈൻ ഫംഗ്ഷൻ
+	Inverse Hyperbolic Cotangent Function	വിപരീത ഹൈപ്പർബോളിക് കൊടാൻജന്റ് ഫംഗ്ഷൻ
+	Inverse Hyperbolic Functions	വിപരീത ഹൈപ്പർബോളിക് ഫംഗ്ഷനുകൾ
+	Inverse Hyperbolic Secant Function	വിപരീത ഹൈപ്പർബോളിക് സീക്കന്റ് ഫംഗ്ഷൻ
+	Inverse Hyperbolic Sine Function	വിപരീത ഹൈപ്പർബോളിക് സൈൻ ഫംഗ്ഷൻ
+	Inverse Hyperbolic Tangent Function	വിപരീത ഹൈപ്പർബോളിക് ടാൻജന്റ് ഫംഗ്ഷൻ
+	Inverse Secant Function	വിപരീത സീക്കന്റ് ഫംഗ്ഷൻ
+	Inverse Sine Function	വിപരീത സൈൻ ഫംഗ്ഷൻ
+	Inverse Tangent Function	വിപരീത ടാൻജന്റ് ഫംഗ്ഷൻ
+	Ionosphere	അയണോസ്ഫിയർ
+	Iraq	ഇറാഖ്
+	Ireland	അയർലൻഡ്
+	Irish	ഐറിഷ്
+	Is blank	ശൂന്യമാണ്
+	Is not blank	ശൂന്യമല്ല
+	ISO 690 (author-date)	ISO 690 (രചയിതാവ്-തീയതി)
+	ISO 690 (numerical)	ISO 690 (അക്കമിട്ടത്)
+	Issue	ലക്കം
+	Italy	ഇറ്റലി
+	Item Color	ഇനത്തിന്റെ നിറം
+	Its dictionary couldn't be read: {reason}	ഇതിന്റെ നിഘണ്ടു വായിക്കാനായില്ല: {reason}
+	Its licence limits who may use it: read the terms first.	ഇത് ആർക്കൊക്കെ ഉപയോഗിക്കാമെന്ന് ഇതിന്റെ ലൈസൻസ് പരിമിതപ്പെടുത്തുന്നു: ആദ്യം വ്യവസ്ഥകൾ വായിക്കുക.
+	Jamaica	ജമൈക്ക
+	Join Lines	വരികൾ കൂട്ടിച്ചേർക്കുക
+	Join the ArtCraft community on Discord	Discord-ലെ ArtCraft കമ്മ്യൂണിറ്റിയിൽ ചേരുക
+	Join us on Discord: discord.gg/artcraft	Discord-ൽ ഞങ്ങളോടൊപ്പം ചേരുക: discord.gg/artcraft
+	Jordan	ജോർദാൻ
+	Journal	ജേണൽ
+	Journal article	ജേണൽ ലേഖനം
+	Just now	ഇപ്പോൾ
+	Justification of a display equation	പ്രത്യേക വരിയിലുള്ള സമവാക്യത്തിന്റെ വിന്യാസം
+	Justified	ഇരുവശവും ഒപ്പിച്ചത്
+	Justify low	ഇരുവശവും ഒപ്പിക്കുക (കുറവ്)
+	Kannada	കന്നഡ
+	Kazakhstan	കസാഖിസ്ഥാൻ
+	Keep Lines Together	വരികൾ ഒരുമിച്ച് നിർത്തുക
+	Keep lines together	വരികൾ ഒരുമിച്ച് നിർത്തുക
+	Keep Text Only	എഴുത്ത് മാത്രം നിലനിർത്തുക
+	Keep with Next	അടുത്തതിനൊപ്പം നിർത്തുക
+	Keep with next	അടുത്തതിനൊപ്പം നിർത്തുക
+	Keeps the fonts and formatting of the copied text.	പകർത്തിയ എഴുത്തിന്റെ അക്ഷരരൂപങ്ങളും ഫോർമാറ്റിംഗും നിലനിർത്തുന്നു.
+	Kerning for fonts:	അക്ഷരങ്ങൾക്ക് കേണിംഗ്:
+	Keyboard shortcuts:	കീബോർഡ് കുറുക്കുവഴികൾ:
+	Kuwait	കുവൈറ്റ്
+	Label changes with:	മാറ്റങ്ങൾക്ക് നൽകേണ്ട ലേബൽ:
+	Label:	ലേബൽ:
+	Language data	ഭാഷാ ഡാറ്റ
+	Language Packs	ഭാഷാ പാക്കുകൾ
+	Language packs	ഭാഷാ പാക്കുകൾ
+	Language packs aren't available in the browser	ഭാഷാ പാക്കുകൾ ബ്രൗസറിൽ ലഭ്യമല്ല
+	Language packs aren't available in the browser.	ഭാഷാ പാക്കുകൾ ബ്രൗസറിൽ ലഭ്യമല്ല.
+	Language packs come from a test source: {source}	ഭാഷാ പാക്കുകൾ ഒരു പരീക്ഷണ ഉറവിടത്തിൽ നിന്നാണ് വരുന്നത്: {source}
+	Language packs need the font store folder, and there is none on this computer.	ഭാഷാ പാക്കുകൾക്ക് അക്ഷരരൂപ ശേഖര ഫോൾഡർ ആവശ്യമാണ്, ഈ കമ്പ്യൂട്ടറിൽ അതില്ല.
+	Language Preferences…	ഭാഷാ മുൻഗണനകൾ…
+	Languages	ഭാഷകൾ
+	Large\nOperator	വലിയ\nഓപ്പറേറ്റർ
+	Larger Thumbnails	വലിയ ലഘുചിത്രങ്ങൾ
+	Largest Only	വലിയ വശത്ത് മാത്രം
+	Lasso Select	ലാസോ തിരഞ്ഞെടുക്കൽ
+	Lasso selection	ലാസോ തിരഞ്ഞെടുക്കൽ
+	Last Column	അവസാന നിര
+	Last Modified	അവസാനം പരിഷ്കരിച്ചത്
+	Last Name	കുടുംബപ്പേര്
+	Last Opened	അവസാനം തുറന്നത്
+	Last Record	അവസാന റെക്കോർഡ്
+	Last, First; Last, First	കുടുംബപ്പേര്, പേര്; കുടുംബപ്പേര്, പേര്
+	Latin	ലാറ്റിൻ
+	Latin text font:	ലാറ്റിൻ എഴുത്തിന്റെ അക്ഷരരൂപം:
+	Latvian	ലാത്വിയൻ
+	Layout & Properties	ലേഔട്ടും പ്രോപ്പർട്ടികളും
+	Layout Summary	ലേഔട്ട് സംഗ്രഹം
+	Layouts	ലേഔട്ടുകൾ
+	Leader	ലീഡർ
+	Leave a recipient out of the merge when a field has this value.	ഒരു ഫീൽഡിന് ഈ മൂല്യമുള്ളപ്പോൾ സ്വീകർത്താവിനെ മെർജിൽ നിന്ന് ഒഴിവാക്കുക.
+	Leave Equation	സമവാക്യത്തിൽ നിന്ന് പുറത്തുകടക്കുക
+	Leave out the date and time of comments and tracked changes when saving	സംരക്ഷിക്കുമ്പോൾ അഭിപ്രായങ്ങളുടെയും ട്രാക്ക് ചെയ്ത മാറ്റങ്ങളുടെയും തീയതിയും സമയവും ഒഴിവാക്കുക
+	Leave the equation (Esc)	സമവാക്യത്തിൽ നിന്ന് പുറത്തുകടക്കുക (Esc)
+	leave the equation first	ആദ്യം സമവാക്യത്തിൽ നിന്ന് പുറത്തുകടക്കുക
+	Leave the label out of the caption	ക്യാപ്ഷനിൽ നിന്ന് ലേബൽ ഒഴിവാക്കുക
+	Lebanon	ലെബനൻ
+	Left Arrow with Text Above	മുകളിൽ എഴുത്തുള്ള ഇടത് അമ്പ്
+	Left Arrow with Text Below	താഴെ എഴുത്തുള്ള ഇടത് അമ്പ്
+	Left Border	ഇടത് അതിര്
+	Left border	ഇടത് അതിര്
+	Left Bracket Twice	ഇടത് ബ്രാക്കറ്റ് രണ്ടുതവണ
+	Left indent	ഇടത് ഇൻഡന്റ്
+	Left Margin	ഇടത് മാർജിൻ
+	Left Only	ഇടത്ത് മാത്രം
+	Left Right Arrow Above	മുകളിൽ ഇടത്-വലത് അമ്പ്
+	Left Right Arrow with Text Above	മുകളിൽ എഴുത്തുള്ള ഇടത്-വലത് അമ്പ്
+	Left Right Arrow with Text Below	താഴെ എഴുത്തുള്ള ഇടത്-വലത് അമ്പ്
+	Left Subscript-Superscript	ഇടത് കീഴക്ഷരം-മേലക്ഷരം
+	Left-to-right	ഇടത്തുനിന്ന് വലത്തോട്ട്
+	Left-to-Right Text Direction	എഴുത്തിന്റെ ദിശ ഇടത്തുനിന്ന് വലത്തോട്ട്
+	Leftwards Arrow Above	മുകളിൽ ഇടത്തോട്ടുള്ള അമ്പ്
+	Leftwards Harpoon Above	മുകളിൽ ഇടത്തോട്ടുള്ള ഹാർപൂൺ
+	Legal - Half	ലീഗൽ - പകുതി
+	Legal style numbering	നിയമരേഖാ ശൈലിയിലുള്ള അക്കമിടൽ
+	Legend	ലെജൻഡ്
+	Less Contrast −20%	കുറഞ്ഞ കോൺട്രാസ്റ്റ് −20%
+	Less than	ഇതിലും ചെറുത്
+	Less than or equal	ഇതിലും ചെറുത് അല്ലെങ്കിൽ തുല്യം
+	Let AI agents use this window	ഈ വിൻഡോ ഉപയോഗിക്കാൻ AI ഏജന്റുകളെ അനുവദിക്കുക
+template	Letter	കത്ത്
+	Letter - Half	ലെറ്റർ - പകുതി
+	Letter headings	അക്ഷര തലക്കെട്ടുകൾ
+	Letter-Like Symbols	അക്ഷരസമാന ചിഹ്നങ്ങൾ
+	Letters	കത്തുകൾ
+	Level 5	തലം 5
+	Level 6	തലം 6
+	Level 7	തലം 7
+	Level 8	തലം 8
+	Level 9	തലം 9
+	Level {n}	തലം {n}
+	Levels:	തലങ്ങൾ:
+	Licence: {licence}. Source: {source}	ലൈസൻസ്: {licence}. ഉറവിടം: {source}
+	License	ലൈസൻസ്
+	Licenses	ലൈസൻസുകൾ
+	Liechtenstein	ലിച്ചെൻസ്റ്റൈൻ
+	Light Variations	ഇളം വകഭേദങ്ങൾ
+	Light with Outline	ബാഹ്യരേഖയോടെ ഇളം
+	Limit	സീമ
+	Limit and	സീമയും
+	Limit and\nLog	സീമയും\nലോഗും
+	Limit consecutive hyphens to:	തുടർച്ചയായ ഹൈഫനുകളുടെ പരിധി:
+	Limit Example	സീമ ഉദാഹരണം
+	Limit formatting to a selection of styles	തിരഞ്ഞെടുത്ത ശൈലികളിലേക്ക് ഫോർമാറ്റിംഗ് പരിമിതപ്പെടുത്തുക
+	Line and Page Breaks	വരി, പേജ് വിഭജനങ്ങൾ
+	Line and Paragraph Spacing	വരി, ഖണ്ഡികാ അകലം
+	Line between	ഇടയിൽ രേഖ
+	Line Break	വരി വിഭജനം
+	Line breaking	വരി മുറിക്കൽ
+	Line End	വരിയുടെ അവസാനം
+	Line Number	വരി നമ്പർ
+	Line Numbering Options…	വരി അക്കമിടൽ ഓപ്ഷനുകൾ…
+	Line Numbers	വരി നമ്പറുകൾ
+	Line Spacing	വരി അകലം
+	Line Spacing Options…	വരി അകല ഓപ്ഷനുകൾ…
+	Line spacing:	വരി അകലം:
+	Line Start	വരിയുടെ തുടക്കം
+	Linear Diagonal - Bottom Left to Top Right	രേഖീയ കോണോടുകോൺ - താഴെ ഇടത്തുനിന്ന് മുകളിൽ വലത്തേക്ക്
+	Linear Diagonal - Bottom Right to Top Left	രേഖീയ കോണോടുകോൺ - താഴെ വലത്തുനിന്ന് മുകളിൽ ഇടത്തേക്ക്
+	Linear Diagonal - Top Left to Bottom Right	രേഖീയ കോണോടുകോൺ - മുകളിൽ ഇടത്തുനിന്ന് താഴെ വലത്തേക്ക്
+	Linear Diagonal - Top Right to Bottom Left	രേഖീയ കോണോടുകോൺ - മുകളിൽ വലത്തുനിന്ന് താഴെ ഇടത്തേക്ക്
+	Linear Down	രേഖീയം താഴേക്ക്
+	Linear Fraction	രേഖീയ ഭിന്നസംഖ്യ
+	Linear Left	രേഖീയം ഇടത്തേക്ക്
+	Linear Right	രേഖീയം വലത്തേക്ക്
+	Linear Up	രേഖീയം മുകളിലേക്ക്
+	Lines and characters	വരികളും അക്ഷരങ്ങളും
+	Lines only	വരികൾ മാത്രം
+	Lines per page	ഒരു പേജിലെ വരികൾ
+	Lines to drop:	താഴ്ത്തേണ്ട വരികൾ:
+	Lines/Centimetre	രേഖകൾ/സെന്റിമീറ്റർ
+	Lines/Inch	രേഖകൾ/ഇഞ്ച്
+	Lining	ഒരേ ഉയരം
+	Link entries to their headings	എൻട്രികൾ അവയുടെ തലക്കെട്ടുകളുമായി ലിങ്ക് ചെയ്യുക
+	Link level to style:	തലം ലിങ്ക് ചെയ്യേണ്ട ശൈലി:
+	Link Text Box	എഴുത്ത് ബോക്സ് ലിങ്ക് ചെയ്യുക
+	Link to Previous	മുമ്പത്തേതുമായി ലിങ്ക് ചെയ്യുക
+	Link to:	ലിങ്ക് ചെയ്യേണ്ടത്:
+	Linked style (paragraph and character)	ലിങ്ക് ചെയ്ത ശൈലി (ഖണ്ഡികയും അക്ഷരവും)
+	Links and References	ലിങ്കുകളും റഫറൻസുകളും
+	Link…	ലിങ്ക്…
+	Linux display server	Linux ഡിസ്‌പ്ലേ സെർവർ
+	List Definition	ലിസ്റ്റ് നിർവചനം
+	List entries	ലിസ്റ്റ് എൻട്രികൾ
+	List Paragraph	ലിസ്റ്റ് ഖണ്ഡിക
+	List Table 3 – Blue	ലിസ്റ്റ് പട്ടിക 3 – നീല
+	List Table 3 – Green	ലിസ്റ്റ് പട്ടിക 3 – പച്ച
+	List Table 3 – Orange	ലിസ്റ്റ് പട്ടിക 3 – ഓറഞ്ച്
+	List Table 3 – Purple	ലിസ്റ്റ് പട്ടിക 3 – പർപ്പിൾ
+	Lit from Bottom	താഴെ നിന്ന് പ്രകാശം
+	Lit from Top	മുകളിൽ നിന്ന് പ്രകാശം
+	Lithuanian	ലിത്വാനിയൻ
+	Load System Installed Fonts…	സിസ്റ്റത്തിൽ ഇൻസ്റ്റാൾ ചെയ്ത അക്ഷരരൂപങ്ങൾ ലോഡ് ചെയ്യുക…
+	Loaded {count} system fonts.	ലോഡ് ചെയ്ത സിസ്റ്റം അക്ഷരരൂപങ്ങൾ: {count}.
+	Loading fonts…	അക്ഷരരൂപങ്ങൾ ലോഡ് ചെയ്യുന്നു…
+	Local font access is not supported by your browser.	കമ്പ്യൂട്ടറിലെ അക്ഷരരൂപങ്ങൾ എടുക്കുന്നതിനെ നിങ്ങളുടെ ബ്രൗസർ പിന്തുണയ്ക്കുന്നില്ല.
+	Local font access was denied.	കമ്പ്യൂട്ടറിലെ അക്ഷരരൂപങ്ങൾ എടുക്കാൻ അനുമതി ലഭിച്ചില്ല.
+	Local recovery is unavailable or still loading.	ഈ കമ്പ്യൂട്ടറിലെ വീണ്ടെടുക്കൽ ലഭ്യമല്ല അല്ലെങ്കിൽ ഇപ്പോഴും ലോഡ് ചെയ്യുകയാണ്.
+	Location: {path}	സ്ഥാനം: {path}
+	Lock aspect ratio	വീതി-ഉയര അനുപാതം ലോക്ക് ചെയ്യുക
+	Lock Fields	ഫീൽഡുകൾ ലോക്ക് ചെയ്യുക
+	Lock {row}	{row} ലോക്ക് ചെയ്യുക
+	Log	ലോഗ്
+	Logarithm	ലോഗരിതം
+	Logarithm with Base	ആധാരമുള്ള ലോഗരിതം
+	Logical AND	ലോജിക്കൽ AND
+	Logical AND with Limits	സീമകളുള്ള ലോജിക്കൽ AND
+	Logical OR	ലോജിക്കൽ OR
+	Logical OR with Limits	സീമകളുള്ള ലോജിക്കൽ OR
+	Looking for files…	ഫയലുകൾ തിരയുന്നു…
+	Luxembourg	ലക്സംബർഗ്
+	Macao SAR	മക്കാവു SAR
+	Macedonian	മാസിഡോണിയൻ
+	Macro name:	മാക്രോയുടെ പേര്:
+	Macros	മാക്രോകൾ
+	Made from the author and year when empty	ശൂന്യമാണെങ്കിൽ രചയിതാവിൽ നിന്നും വർഷത്തിൽ നിന്നും ഉണ്ടാക്കും
+	Magazine or newspaper article	മാസികയിലെയോ പത്രത്തിലെയോ ലേഖനം
+	Mail Merge	മെയിൽ മെർജ്
+	Mailings	മെയിലിംഗുകൾ
+	Main entry:	പ്രധാന എൻട്രി:
+	Make WordCraft the default for Word documents…	Word ഡോക്യുമെന്റുകൾ സ്വതേ WordCraft-ൽ തുറക്കുന്നതാക്കുക…
+	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	റിബണും മെനുകളും ഡയലോഗുകളും വലുതോ ചെറുതോ ആക്കുന്നു. സ്വയമേവ എന്നത് നിങ്ങളുടെ സിസ്റ്റത്തിന്റെ ഡിസ്‌പ്ലേ സ്കെയിലിംഗ് പിന്തുടരും; 100% എന്നാൽ ഒരു പോയിന്റിന് ഒരു സ്ക്രീൻ പിക്സൽ. ഡോക്യുമെന്റ് സൂം വേറെയാണ്.
+	Malayalam	മലയാളം
+	Malaysia	മലേഷ്യ
+	Manage Sources	ഉറവിടങ്ങൾ കൈകാര്യം ചെയ്യുക
+	Manage Styles	ശൈലികൾ കൈകാര്യം ചെയ്യുക
+	Manage Styles…	ശൈലികൾ കൈകാര്യം ചെയ്യുക…
+	Managed by the launch options (--control).	തുടങ്ങുമ്പോഴുള്ള ഓപ്ഷനുകളാണ് (--control) ഇത് നിയന്ത്രിക്കുന്നത്.
+	Manual Hyphenation	സ്വമേധയാ ഹൈഫനേഷൻ
+	Manual hyphenation is complete.	സ്വമേധയാ ഹൈഫനേഷൻ പൂർത്തിയായി.
+	Manual Line Break	സ്വമേധയാ വരി വിഭജനം
+	Manual Page Break	സ്വമേധയാ പേജ് വിഭജനം
+	Manual…	സ്വമേധയാ…
+	Many pages	ഒന്നിലധികം പേജുകൾ
+	Mark	അടയാളപ്പെടുത്തുക
+	Mark All	എല്ലാം അടയാളപ്പെടുത്തുക
+	Mark as decorative	അലങ്കാരമായി അടയാളപ്പെടുത്തുക
+	Mark Citation	അവലംബം അടയാളപ്പെടുത്തുക
+	Mark Entry	എൻട്രി അടയാളപ്പെടുത്തുക
+	Mark Entry…	എൻട്രി അടയാളപ്പെടുത്തുക…
+	Mark grammar errors as you type	ടൈപ്പ് ചെയ്യുമ്പോൾ വ്യാകരണ പിശകുകൾ അടയാളപ്പെടുത്തുക
+	Mark Index Entry	സൂചികാ എൻട്രി അടയാളപ്പെടുത്തുക
+	Mark selected text as:	തിരഞ്ഞെടുത്ത എഴുത്ത് ഇങ്ങനെ അടയാളപ്പെടുത്തുക:
+	Mark the whole document as:	മുഴുവൻ ഡോക്യുമെന്റും ഇങ്ങനെ അടയാളപ്പെടുത്തുക:
+	Mark with checkmark	ശരിചിഹ്നം ഇടുക
+	Mark\nCitation	അവലംബം\nഅടയാളപ്പെടുത്തുക
+	Mark\nEntry	എൻട്രി\nഅടയാളപ്പെടുത്തുക
+	Markdown Source	Markdown ഉറവിടം
+	Markdown Source takes up to 2 MB of text	Markdown ഉറവിടത്തിൽ 2 MB വരെ എഴുത്ത് ഉൾക്കൊള്ളും
+	Markdown Source Text	Markdown ഉറവിട എഴുത്ത്
+	Marked	അടയാളപ്പെടുത്തിയത്
+	Match case	വലിയ-ചെറിയ അക്ഷരവ്യത്യാസം നോക്കുക
+	Match Fields	ഫീൽഡുകൾ ഒത്തുനോക്കുക
+	Match prefix	വാക്കിന്റെ തുടക്കം ഒത്തുനോക്കുക
+	Match suffix	വാക്കിന്റെ അവസാനം ഒത്തുനോക്കുക
+	Matches: {count}	പൊരുത്തങ്ങൾ: {count}
+	Math AutoCorrect	ഗണിത സ്വയം തിരുത്തൽ
+	Matrices with Brackets	ബ്രാക്കറ്റുകളുള്ള മെട്രിക്സുകൾ
+	Matrix	മാട്രിക്സ്
+	Maximize Frame	ഫ്രെയിം പരമാവധി വലുതാക്കുക
+	Maximum Example	പരമാവധി ഉദാഹരണം
+	Measured By	അളന്നത്
+	Measurement units:	അളവ് ഏകകങ്ങൾ:
+	Menu	മെനു
+	Menu bar	മെനു ബാർ
+	Merge cells before split	വിഭജിക്കുന്നതിന് മുമ്പ് സെല്ലുകൾ ഒന്നിപ്പിക്കുക
+	Merge Formatting	ഫോർമാറ്റിംഗ് ഒന്നിപ്പിക്കുക
+	Merge Record #	മെർജ് റെക്കോർഡ് #
+	Merge to New Document	പുതിയ ഡോക്യുമെന്റിലേക്ക് മെർജ് ചെയ്യുക
+	Merge to Printer	പ്രിന്ററിലേക്ക് മെർജ് ചെയ്യുക
+	Mesosphere	മെസോസ്ഫിയർ
+	Metres	മീറ്റർ
+	Mexico	മെക്സിക്കോ
+	Midline Dots	മധ്യരേഖയിലെ കുത്തുകൾ
+	Millimetres	മില്ലിമീറ്റർ
+	Milliseconds	മില്ലിസെക്കൻഡ്
+	Minus Equal	ന്യൂനം സമം
+	Minutes	മിനിറ്റ്
+	Mirror indents	പ്രതിബിംബ ഇൻഡന്റുകൾ
+	Mirror margins	പ്രതിബിംബ മാർജിനുകൾ
+	Mirrored	പ്രതിബിംബം
+	Missing Fonts	ഇല്ലാത്ത അക്ഷരരൂപങ്ങൾ
+	Missing fonts	ഇല്ലാത്ത അക്ഷരരൂപങ്ങൾ
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. പകർപ്പവകാശം (c) 2026 ArtCraft Team, WordCraft-ന് സംഭാവന നൽകിയവർ.
+	Mixed	ഇടകലർന്നത്
+	Moderate	മിതമായത്
+	Modify Style	ശൈലി പരിഷ്കരിക്കുക
+	Modify Table Style	പട്ടിക ശൈലി പരിഷ്കരിക്കുക
+	Modify Table Style…	പട്ടിക ശൈലി പരിഷ്കരിക്കുക…
+	Modify…	പരിഷ്കരിക്കുക…
+	Mon	തിങ്കൾ
+	Monaco	മൊണാക്കോ
+	Monospace	തുല്യവീതി
+	Montenegro	മോണ്ടിനെഗ്രോ
+	Month	മാസം
+	More ({row})	കൂടുതൽ ({row})
+	More >>	കൂടുതൽ >>
+	More actions	കൂടുതൽ പ്രവൃത്തികൾ
+	More Colors…	കൂടുതൽ നിറങ്ങൾ…
+	More Columns…	കൂടുതൽ നിരകൾ…
+	More Commands…	കൂടുതൽ കമാൻഡുകൾ…
+	More Contrast +20%	കൂടുതൽ കോൺട്രാസ്റ്റ് +20%
+	More Gradients…	കൂടുതൽ ഗ്രേഡിയന്റുകൾ…
+	More options	കൂടുതൽ ഓപ്ഷനുകൾ
+	More Paper Sizes…	കൂടുതൽ കടലാസ് വലുപ്പങ്ങൾ…
+	More Symbols…	കൂടുതൽ ചിഹ്നങ്ങൾ…
+	More tabs	കൂടുതൽ ടാബുകൾ
+	More templates →	കൂടുതൽ ടെംപ്ലേറ്റുകൾ →
+	More Underlines…	കൂടുതൽ അടിവരകൾ…
+	Morocco	മൊറോക്കോ
+	Mouse wheel scroll speed:	മൗസ് വീൽ സ്ക്രോൾ വേഗത:
+	Move bar	ബാർ നീക്കുക
+	Move in Equation	സമവാക്യത്തിൽ നീങ്ങുക
+	Move or Resize	നീക്കുക അല്ലെങ്കിൽ വലുപ്പം മാറ്റുക
+	Move panel column	പാനൽ നിര നീക്കുക
+	Move Panel To	പാനൽ നീക്കേണ്ട ഇടം
+	Move panel window	പാനൽ വിൻഡോ നീക്കുക
+	Move Paragraph Down	ഖണ്ഡിക താഴേക്ക് നീക്കുക
+	Move Paragraph Up	ഖണ്ഡിക മുകളിലേക്ക് നീക്കുക
+	Move Past Citation	അവലംബത്തിനപ്പുറത്തേക്ക് നീങ്ങുക
+	Move Past\nCitation	അവലംബത്തിനപ്പുറത്തേക്ക്\nനീങ്ങുക
+	Move Selected Ink	തിരഞ്ഞെടുത്ത മഷിവര നീക്കുക
+	Move tab group	ടാബ് ഗ്രൂപ്പ് നീക്കുക
+	Move Table by Dragging	വലിച്ച് പട്ടിക നീക്കുക
+	Move with Text	എഴുത്തിനൊപ്പം നീങ്ങുക
+	Moved from	ഇവിടെ നിന്ന് നീക്കി
+	Moved from:	ഇവിടെ നിന്ന് നീക്കി:
+	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	നീക്കുന്ന ഒബ്ജക്റ്റുകൾ പേജിന്റെ അരികുകളിലും മധ്യത്തിലും മാർജിനുകളിലും മറ്റ് ഒബ്ജക്റ്റുകളിലും ചേർന്നുനിൽക്കും. സ്വതന്ത്രമായി നീക്കാൻ Alt അമർത്തിപ്പിടിക്കുക.
+	Moved to	ഇവിടേക്ക് നീക്കി
+	Moved to:	ഇവിടേക്ക് നീക്കി:
+	Moves	നീക്കങ്ങൾ
+	Mozambique	മൊസാംബിക്
+	Multilevel List	ബഹുതല ലിസ്റ്റ്
+	Multilevel List Library	ബഹുതല ലിസ്റ്റ് ലൈബ്രറി
+	Multiple	ഒന്നിലധികം
+	Multiple Pages	ഒന്നിലധികം പേജുകൾ
+	Muted 50%	മങ്ങിയത് 50%
+	My list has	എന്റെ ലിസ്റ്റിലുള്ളത്
+	Name of the file this document is saved as	ഈ ഡോക്യുമെന്റ് സംരക്ഷിച്ചിരിക്കുന്ന ഫയലിന്റെ പേര്
+	Narrow	ഇടുങ്ങിയത്
+	Narrow  {size} all	ഇടുങ്ങിയത്  എല്ലാ വശവും {size}
+	Natural Logarithm	സ്വാഭാവിക ലോഗരിതം
+	Nature	പ്രകൃതി
+	Navigation Pane	നാവിഗേഷൻ പാളി
+	Navigation views	നാവിഗേഷൻ കാഴ്ചകൾ
+	Negated Relations	നിഷേധിച്ച ബന്ധങ്ങൾ
+	Netherlands	നെതർലൻഡ്സ്
+	New Comment	പുതിയ അഭിപ്രായം
+	New comments and tracked changes are recorded under this name and these initials.	പുതിയ അഭിപ്രായങ്ങളും ട്രാക്ക് ചെയ്ത മാറ്റങ്ങളും ഈ പേരിലും ഇനീഷ്യലുകളിലും രേഖപ്പെടുത്തും.
+	New Documents Based on This Template	ഈ ടെംപ്ലേറ്റ് അടിസ്ഥാനമാക്കിയ പുതിയ ഡോക്യുമെന്റുകൾ
+	New documents based on this template	ഈ ടെംപ്ലേറ്റ് അടിസ്ഥാനമാക്കിയ പുതിയ ഡോക്യുമെന്റുകൾ
+	New documents will use this font.	പുതിയ ഡോക്യുമെന്റുകൾ ഈ അക്ഷരരൂപം ഉപയോഗിക്കും.
+	New documents will use this page setup.	പുതിയ ഡോക്യുമെന്റുകൾ ഈ പേജ് സജ്ജീകരണം ഉപയോഗിക്കും.
+	New documents will use this paragraph formatting.	പുതിയ ഡോക്യുമെന്റുകൾ ഈ ഖണ്ഡികാ ഫോർമാറ്റിംഗ് ഉപയോഗിക്കും.
+	New documents will use this style.	പുതിയ ഡോക്യുമെന്റുകൾ ഈ ശൈലി ഉപയോഗിക്കും.
+	New documents will use WordCraft's built-in formatting.	പുതിയ ഡോക്യുമെന്റുകൾ WordCraft-ന്റെ അന്തർനിർമ്മിത ഫോർമാറ്റിംഗ് ഉപയോഗിക്കും.
+	New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?	പുതിയ ഡോക്യുമെന്റുകൾ WordCraft-ന്റെ അന്തർനിർമ്മിത ഫോർമാറ്റിംഗ് ഉപയോഗിക്കും. നിങ്ങൾ സംരക്ഷിച്ച സ്വതേയുള്ള ക്രമീകരണങ്ങൾ വീണ്ടെടുക്കാനാവില്ല. പുനഃസജ്ജമാക്കണോ?
+	New Drawing Canvas	പുതിയ വര ക്യാൻവാസ്
+	New Entry	പുതിയ എൻട്രി
+	New Label	പുതിയ ലേബൽ
+	New Label…	പുതിയ ലേബൽ…
+	New Paragraph	പുതിയ ഖണ്ഡിക
+	New shortcut:	പുതിയ കുറുക്കുവഴി:
+	New Tab	പുതിയ ടാബ്
+	New Table Style	പുതിയ പട്ടിക ശൈലി
+	New Table Style…	പുതിയ പട്ടിക ശൈലി…
+	New word	പുതിയ വാക്ക്
+	New Zealand	ന്യൂസിലാൻഡ്
+	New\nComment	പുതിയ\nഅഭിപ്രായം
+	New\nWindow	പുതിയ\nവിൻഡോ
+	Next Comment	അടുത്ത അഭിപ്രായം
+	Next Field	അടുത്ത ഫീൽഡ്
+	Next Footnote	അടുത്ത അടിക്കുറിപ്പ്
+	Next Record	അടുത്ത റെക്കോർഡ്
+	Next row	അടുത്ത വരി
+	Next Screen	അടുത്ത സ്ക്രീൻ
+	Next Section	അടുത്ത വിഭാഗം
+	Next Sentence	അടുത്ത വാക്യം
+	Next sentence	അടുത്ത വാക്യം
+	Next sheet	അടുത്ത ഷീറ്റ്
+	Nicaragua	നിക്കരാഗ്വ
+	No accessibility issues found.	പ്രവേശനക്ഷമതാ പ്രശ്നങ്ങളൊന്നും കണ്ടെത്തിയില്ല.
+	No Border	അതിരില്ല
+	No changes (read only)	മാറ്റങ്ങളില്ല (വായിക്കാൻ മാത്രം)
+	No color	നിറമില്ല
+	No comments match.	പൊരുത്തപ്പെടുന്ന അഭിപ്രായങ്ങളില്ല.
+	No comments yet.	ഇതുവരെ അഭിപ്രായങ്ങളില്ല.
+	No contributor data was built into this copy.	ഈ പകർപ്പിൽ സംഭാവന നൽകിയവരുടെ ഡാറ്റ ഉൾപ്പെടുത്തിയിട്ടില്ല.
+	No document is open. Create a document or open one first.	ഡോക്യുമെന്റൊന്നും തുറന്നിട്ടില്ല. ആദ്യം ഒരു ഡോക്യുമെന്റ് സൃഷ്ടിക്കുകയോ തുറക്കുകയോ ചെയ്യുക.
+	no equation at the caret	കഴ്സറിന്റെ സ്ഥാനത്ത് സമവാക്യമില്ല
+	No errors	പിശകുകളില്ല
+	No errors found: every merge field is in the recipient list.	പിശകുകളൊന്നും കണ്ടെത്തിയില്ല: എല്ലാ മെർജ് ഫീൽഡും സ്വീകർത്താക്കളുടെ ലിസ്റ്റിലുണ്ട്.
+	No favorite fonts yet: click the star beside a font to add it.	ഇതുവരെ പ്രിയപ്പെട്ട അക്ഷരരൂപങ്ങളില്ല: ചേർക്കാൻ അക്ഷരരൂപത്തിന് അടുത്തുള്ള നക്ഷത്രത്തിൽ ക്ലിക്ക് ചെയ്യുക.
+	No file picker is available here.	ഫയൽ തിരഞ്ഞെടുക്കാനുള്ള സൗകര്യം ഇവിടെ ലഭ്യമല്ല.
+	No files	ഫയലുകളില്ല
+	No Fill	നിറയ്ക്കൽ ഇല്ല
+	No fill	നിറയ്ക്കൽ ഇല്ല
+	No findings	കണ്ടെത്തലുകളില്ല
+	No Glow	തിളക്കമില്ല
+	No Gradient	ഗ്രേഡിയന്റ് ഇല്ല
+	No grid	ഗ്രിഡ് ഇല്ല
+	No header row	ഹെഡർ വരിയില്ല
+	No history	ചരിത്രമില്ല
+	No icons match your search.	നിങ്ങളുടെ തിരയലുമായി പൊരുത്തപ്പെടുന്ന ഐക്കണുകളില്ല.
+	No Indic preset	ഇന്ത്യൻ ഭാഷാ പ്രീസെറ്റ് ഇല്ല
+	No items to show.	കാണിക്കാൻ ഇനങ്ങളൊന്നുമില്ല.
+	No language matches your search.	നിങ്ങളുടെ തിരയലുമായി പൊരുത്തപ്പെടുന്ന ഭാഷയില്ല.
+	No languages to show yet.	ഇതുവരെ കാണിക്കാൻ ഭാഷകളൊന്നുമില്ല.
+	No line	രേഖയില്ല
+	No Markup	അടയാളപ്പെടുത്തലുകൾ ഇല്ല
+	No matches	പൊരുത്തങ്ങളില്ല
+	No matches found.	പൊരുത്തങ്ങളൊന്നും കണ്ടെത്തിയില്ല.
+	No matching settings	പൊരുത്തപ്പെടുന്ന ക്രമീകരണങ്ങളില്ല
+	No model credits were built into this copy.	ഈ പകർപ്പിൽ മോഡലുകൾക്കുള്ള കടപ്പാട് ഉൾപ്പെടുത്തിയിട്ടില്ല.
+	No new sources in that file	ആ ഫയലിൽ പുതിയ ഉറവിടങ്ങളില്ല
+	No other WordCraft windows are open.	മറ്റ് WordCraft വിൻഡോകളൊന്നും തുറന്നിട്ടില്ല.
+	No Outline	ബാഹ്യരേഖയില്ല
+	No Paragraph Space	ഖണ്ഡികകൾക്കിടയിൽ അകലമില്ല
+	No printers found. Configure a system printer or export a PDF.	പ്രിന്ററുകളൊന്നും കണ്ടെത്തിയില്ല. സിസ്റ്റം പ്രിന്റർ സജ്ജീകരിക്കുക അല്ലെങ്കിൽ PDF ആയി കയറ്റുമതി ചെയ്യുക.
+	No properties	പ്രോപ്പർട്ടികളില്ല
+	No recovery copies.	വീണ്ടെടുക്കൽ പകർപ്പുകളൊന്നുമില്ല.
+	No Reflection	പ്രതിഫലനമില്ല
+	No Scaling	വലുപ്പമാറ്റമില്ല
+	No Shadow	നിഴലില്ല
+	No similar fonts: the current font doesn't say what it looks like.	സമാന അക്ഷരരൂപങ്ങളില്ല: നിലവിലെ അക്ഷരരൂപത്തിൽ അതിന്റെ രൂപത്തെക്കുറിച്ചുള്ള വിവരമില്ല.
+	No Soft Edges	മൃദുവായ അരികുകളില്ല
+	No sources yet.	ഇതുവരെ ഉറവിടങ്ങളൊന്നുമില്ല.
+	No Spacing	അകലമില്ല
+	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} ഭാഷയ്ക്ക് അക്ഷരത്തെറ്റ് പരിശോധനാ നിഘണ്ടു ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല, അതിനാൽ അത് പരിശോധിക്കുന്നില്ല. {name} എന്ന Hunspell നിഘണ്ടു WORDCRAFT_DICTIONARIES ഫോൾഡറിലും സിസ്റ്റത്തിലെ സാധാരണ സ്ഥാനങ്ങളിലും WordCraft തിരയുന്നു.
+	No templates match your search.	നിങ്ങളുടെ തിരയലുമായി പൊരുത്തപ്പെടുന്ന ടെംപ്ലേറ്റുകളില്ല.
+	No Transform	രൂപമാറ്റമില്ല
+	No words yet. Add to Dictionary on a misspelled word puts it here.	ഇതുവരെ വാക്കുകളൊന്നുമില്ല. അക്ഷരത്തെറ്റുള്ള വാക്കിൽ നിഘണ്ടുവിൽ ചേർക്കുക തിരഞ്ഞെടുത്താൽ അത് ഇവിടെ വരും.
+	No-Width Non Break	വീതിയില്ലാത്ത മുറിയാത്ത ചിഹ്നം
+	No-Width Optional Break	വീതിയില്ലാത്ത ഐച്ഛിക വിഭജനം
+	Nonbreaking Hyphen	മുറിയാത്ത ഹൈഫൻ
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	ഈ ഡോക്യുമെന്റിൽ ഇല്ലാത്ത അക്ഷരരൂപങ്ങളൊന്നും അവയുടെ പ്രസാധകരിൽ നിന്ന് സൗജന്യമായി ഡൗൺലോഡ് ചെയ്യാനാവില്ല.
+	Normal  {size} all	സാധാരണ  എല്ലാ വശവും {size}
+	Normal Indent	സാധാരണ ഇൻഡന്റ്
+	Normal probability density	സാധാരണ സംഭാവ്യതാ സാന്ദ്രത
+	Normal speed	സാധാരണ വേഗത
+	Normal Style	സാധാരണ ശൈലി
+	Normal Table	സാധാരണ പട്ടിക
+	Normal Text	സാധാരണ എഴുത്ത്
+	Normal Word Document	സാധാരണ Word ഡോക്യുമെന്റ്
+	North	വടക്ക്
+	Norwegian (Bokmål)	നോർവീജിയൻ (ബൂക്മോൾ)
+	Norwegian (Nynorsk)	നോർവീജിയൻ (നീനോർസ്ക്)
+	Not	അല്ല
+	Not available right now	ഇപ്പോൾ ലഭ്യമല്ല
+	Not available yet	ഇതുവരെ ലഭ്യമല്ല
+	not editing an equation	സമവാക്യം തിരുത്തുന്നില്ല
+	Not equal to	തുല്യമല്ല
+	not in a protected document	പരിരക്ഷിത ഡോക്യുമെന്റിൽ പറ്റില്ല
+	Not in Dictionary	നിഘണ്ടുവിലില്ല
+	not in Read Mode	വായനാ മോഡിൽ പറ്റില്ല
+	Not installed	ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല
+	Not installed — shown as	ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല — കാണിക്കുന്നത്
+	Not linked: click a text box	ലിങ്ക് ചെയ്തിട്ടില്ല: ഒരു എഴുത്ത് ബോക്സിൽ ക്ലിക്ക് ചെയ്യുക
+	Not saved	സംരക്ഷിച്ചിട്ടില്ല
+	Not saved yet	ഇതുവരെ സംരക്ഷിച്ചിട്ടില്ല
+	Not set	സജ്ജമാക്കിയിട്ടില്ല
+	Not set: the system's choice	സജ്ജമാക്കിയിട്ടില്ല: സിസ്റ്റം തിരഞ്ഞെടുക്കുന്നത്
+	Not set: the system's usual places	സജ്ജമാക്കിയിട്ടില്ല: സിസ്റ്റത്തിലെ സാധാരണ സ്ഥാനങ്ങൾ
+	Not used by any command	ഒരു കമാൻഡും ഉപയോഗിക്കുന്നില്ല
+	not with tracked changes	ട്രാക്ക് ചെയ്ത മാറ്റങ്ങളുള്ളപ്പോൾ പറ്റില്ല
+	Not {name}	{name} അല്ല
+	Note	കുറിപ്പ്
+	Nothing	ഒന്നുമില്ല
+	Nothing before the repeat (*, +, ? or a count)	ആവർത്തനത്തിന് (*, +, ? അല്ലെങ്കിൽ എണ്ണം) മുമ്പ് ഒന്നുമില്ല
+	Nothing collected yet. Items you copy or cut appear here.	ഇതുവരെ ഒന്നും ശേഖരിച്ചിട്ടില്ല. നിങ്ങൾ പകർത്തുകയോ മുറിക്കുകയോ ചെയ്യുന്ന ഇനങ്ങൾ ഇവിടെ കാണാം.
+	nothing is selected	ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല
+	Nothing of this type in the document.	ഡോക്യുമെന്റിൽ ഈ തരത്തിലുള്ള ഒന്നുമില്ല.
+	Noto Sans - Devanagari	Noto Sans - ദേവനാഗരി
+	Noto Sans - Gujarati	Noto Sans - ഗുജറാത്തി
+	Noto Sans - South Indian	Noto Sans - ദക്ഷിണേന്ത്യൻ
+	Noto Serif - Devanagari	Noto Serif - ദേവനാഗരി
+	Noto Serif - Gujarati	Noto Serif - ഗുജറാത്തി
+	Noto Serif - South Indian	Noto Serif - ദക്ഷിണേന്ത്യൻ
+	Now used by {command}	ഇപ്പോൾ ഉപയോഗിക്കുന്നത്: {command}
+	Nudge	അല്പം നീക്കുക
+	Num Occurrences	എത്ര തവണ വരുന്നു
+	Number alignment:	നമ്പർ വിന്യാസം:
+	Number format	സംഖ്യാ ഫോർമാറ്റ്
+	Number of columns	നിരകളുടെ എണ്ണം
+	Number of columns:	നിരകളുടെ എണ്ണം:
+	Number of Pages	പേജുകളുടെ എണ്ണം
+	Number of rows	വരികളുടെ എണ്ണം
+	Number of rows:	വരികളുടെ എണ്ണം:
+	Number of the page the field sits on	ഫീൽഡ് ഉള്ള പേജിന്റെ നമ്പർ
+	Number of the section the field sits in	ഫീൽഡ് ഉള്ള വിഭാഗത്തിന്റെ നമ്പർ
+	Number only, without the label's words	നമ്പർ മാത്രം, ലേബലിലെ വാക്കുകളില്ലാതെ
+	Number style for this level:	ഈ തലത്തിനുള്ള നമ്പർ ശൈലി:
+	Number the equation; the number sits at the right margin (or type # then the number)	സമവാക്യത്തിന് നമ്പർ നൽകുക; നമ്പർ വലത് മാർജിനിൽ വരും (അല്ലെങ്കിൽ # ടൈപ്പ് ചെയ്ത ശേഷം നമ്പർ ടൈപ്പ് ചെയ്യുക)
+	Numbering	അക്കമിടൽ
+	Numbering:	അക്കമിടൽ:
+	Numbering…	അക്കമിടൽ…
+	Numerals	അക്കങ്ങൾ
+	Numerals:	അക്കങ്ങൾ:
+	n×n Identity Matrix	n×n ഏകക മാട്രിക്സ്
+	n×n Matrix	n×n മാട്രിക്സ്
+	Object frame	ഒബ്ജക്റ്റ് ഫ്രെയിം
+	Odd Banded Columns	ഒറ്റസംഖ്യാ പട്ടയിട്ട നിരകൾ
+	Odd Banded Rows	ഒറ്റസംഖ്യാ പട്ടയിട്ട വരികൾ
+	Odd Page	ഒറ്റസംഖ്യാ പേജ്
+	Odia	ഒഡിയ
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	ഓഫാണ്: ArtCraft Launcher › ക്രമീകരണങ്ങൾ › AI ഏജന്റുകൾ എന്നതിൽ AI ഏജന്റുകൾ ഓണാക്കുക.
+	Office	ഓഫീസ്
+	Office 2003 Default	Office 2003 സ്വതേയുള്ളത്
+	Offset (pt):	ഓഫ്‌സെറ്റ് (pt):
+	Offset: Bottom	ഓഫ്‌സെറ്റ്: താഴെ
+	Offset: Bottom Left	ഓഫ്‌സെറ്റ്: താഴെ ഇടത്
+	Offset: Bottom Right	ഓഫ്‌സെറ്റ്: താഴെ വലത്
+	Offset: Center	ഓഫ്‌സെറ്റ്: മധ്യം
+	Offset: Left	ഓഫ്‌സെറ്റ്: ഇടത്
+	Offset: Right	ഓഫ്‌സെറ്റ്: വലത്
+	Offset: Top	ഓഫ്‌സെറ്റ്: മുകളിൽ
+	Offset: Top Left	ഓഫ്‌സെറ്റ്: മുകളിൽ ഇടത്
+	Offset: Top Right	ഓഫ്‌സെറ്റ്: മുകളിൽ വലത്
+	Old menu keys	പഴയ മെനു കീകൾ
+	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	പഴയ മെനു കീകൾ: Alt, {keys}. ടൈപ്പ് ചെയ്യുന്നത് തുടരുക, അല്ലെങ്കിൽ റദ്ദാക്കാൻ Esc അമർത്തുക.
+	Oldstyle	പഴയ രീതി
+	On X11, the touchpad follows the mouse wheel speed.	X11-ൽ, ടച്ച്പാഡ് മൗസ് വീലിന്റെ വേഗത പിന്തുടരുന്നു.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	ഓൺ: നിങ്ങൾ ടൈപ്പ് ചെയ്യുമ്പോഴോ അമ്പടയാള കീകൾ ഉപയോഗിക്കുമ്പോഴോ കഴ്സർ പുതിയ സ്ഥാനത്തേക്ക് ഒഴുകിനീങ്ങും, അതിന്റെ മിന്നൽ മങ്ങിത്തെളിയും. ഓഫ്: അത് ചാടിനീങ്ങുകയും മിന്നിമറയുകയും ചെയ്യും.
+	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	ഓൺ: ശൂന്യ ഡോക്യുമെന്റും ടെംപ്ലേറ്റുകളും അടുത്തിടെ ഉപയോഗിച്ച ഡോക്യുമെന്റുകളുമായി WordCraft, ഫയൽ › ഹോം എന്നതിൽ തുറക്കും. ഓഫ്: ശൂന്യ ഡോക്യുമെന്റ് തുറക്കും.
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	ഓണാണെങ്കിൽ: . ! അല്ലെങ്കിൽ ? എന്നതിന് തൊട്ടുപിന്നാലെ ഒട്ടിക്കുന്ന വാക്കുകൾക്ക് മുമ്പ് വിട്ടുപോയ സ്പേസ് ചേർക്കും. കോഡ്, വിലാസങ്ങൾ, ഡാറ്റ എന്നിവ പകർത്തിയതുപോലെ തന്നെ ഒട്ടിക്കാൻ ഇത് ഓഫാക്കുക.
+	One	ഒന്ന്
+	One half	പകുതി
+	One label per recipient	ഓരോ സ്വീകർത്താവിനും ഒരു ലേബൽ
+	One line per item. Enter adds an item.	ഓരോ ഇനത്തിനും ഒരു വരി. എന്റർ അമർത്തിയാൽ ഒരു ഇനം ചേർക്കും.
+	One Page	ഒരു പേജ്
+	One-sided	ഒരു വശത്ത്
+	Online Pictures	ഓൺലൈൻ ചിത്രങ്ങൾ
+	Online Video	ഓൺലൈൻ വീഡിയോ
+	Only allow this kind of editing:	ഈ തരം തിരുത്തൽ മാത്രം അനുവദിക്കുക:
+	Only comments can be added, except in regions marked editable.	തിരുത്താവുന്നതായി അടയാളപ്പെടുത്തിയ ഭാഗങ്ങളിലൊഴികെ അഭിപ്രായങ്ങൾ മാത്രമേ ചേർക്കാനാകൂ.
+	only floating connectors in the body text can be glued	പ്രധാന എഴുത്തിലെ ഫ്ലോട്ട് ചെയ്യുന്ന കണക്റ്ററുകൾ മാത്രമേ ആകൃതികളോട് ഘടിപ്പിക്കാനാകൂ
+	only for Markdown (.md) files	Markdown (.md) ഫയലുകൾക്ക് മാത്രം
+	Only for the selected text	തിരഞ്ഞെടുത്ത എഴുത്തിന് മാത്രം
+	Only form fields can be filled in.	ഫോം ഫീൽഡുകൾ മാത്രമേ പൂരിപ്പിക്കാനാകൂ.
+	only in Markdown Source	Markdown ഉറവിടത്തിൽ മാത്രം
+	only in Outline view	രൂപരേഖാ കാഴ്ചയിൽ മാത്രം
+	Only label and number	ലേബലും നമ്പറും മാത്രം
+	Only text properties can be changed.	എഴുത്തിന്റെ പ്രോപ്പർട്ടികൾ മാത്രമേ മാറ്റാനാകൂ.
+	Only the allowed styles can be applied.	അനുവദിച്ച ശൈലികൾ മാത്രമേ പ്രയോഗിക്കാനാകൂ.
+	only the desktop app has several windows	ഡെസ്ക്ടോപ്പ് ആപ്പിൽ മാത്രമേ ഒന്നിലധികം വിൻഡോകളുള്ളൂ
+	Only web (http, https) and email (mailto) links can be followed	വെബ് (http, https), ഇമെയിൽ (mailto) ലിങ്കുകൾ മാത്രമേ തുറക്കാനാകൂ
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	ഡൗൺലോഡ് ചെയ്യൽ ഓണാക്കാൻ നിങ്ങൾക്ക് മാത്രമേ കഴിയൂ: ബട്ടണിൽ സ്വയം ക്ലിക്ക് ചെയ്യുക. അത് ഓണായാൽ ഏജന്റുകൾക്ക് ഇൻസ്റ്റാൾ ചെയ്യാം.
+	opacity, transparency	അതാര്യത, സുതാര്യത
+spacing	Open	തുറന്നത്
+	Open a document first	ആദ്യം ഒരു ഡോക്യുമെന്റ് തുറക്കുക
+	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	സിസ്റ്റത്തിന്റെ ഫയൽ ഡയലോഗ് വരുന്നില്ലെങ്കിൽ WordCraft-ന്റെ സ്വന്തം ബ്രൗസർ ഉപയോഗിച്ച് ഫയൽ തുറക്കുക.
+	Open path	തുറന്ന പാത
+	Open {app}	{app} തുറക്കുക
+	Open, and Save As for a document you have not saved yet, start in this folder.	തുറക്കുക എന്നതും, ഇതുവരെ സംരക്ഷിക്കാത്ത ഡോക്യുമെന്റിനുള്ള മറ്റൊരു പേരിൽ സംരക്ഷിക്കുക എന്നതും ഈ ഫോൾഡറിൽ തുടങ്ങും.
+	OpenDocument Text (*.odt)	OpenDocument എഴുത്ത് (*.odt)
+	OpenDocument Text Template (*.ott)	OpenDocument എഴുത്ത് ടെംപ്ലേറ്റ് (*.ott)
+	Opening {name}…	{name} തുറക്കുന്നു…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	ഇനി മുതൽ .docx, .doc, .rtf, .odt ഫയലുകളും Word ടെംപ്ലേറ്റുകളും WordCraft-ൽ തുറക്കും.
+	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	ക്രമീകരണങ്ങൾ › സ്വതേയുള്ള ആപ്പുകൾ തുറക്കുന്നു, അവിടെ .docx-നും മറ്റ് ഡോക്യുമെന്റ് തരങ്ങൾക്കും നിങ്ങൾക്ക് WordCraft തിരഞ്ഞെടുക്കാം.
+	Operator	ഓപ്പറേറ്റർ
+	Operator Structures	ഓപ്പറേറ്റർ ഘടനകൾ
+	Operators	ഓപ്പറേറ്ററുകൾ
+	Optional Hyphen	ഐച്ഛിക ഹൈഫൻ
+	Or	അല്ലെങ്കിൽ
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	അല്ലെങ്കിൽ എല്ലാ ആപ്പുകൾക്കുമായി ഇൻസ്റ്റാൾ ചെയ്യുക: അക്ഷരരൂപ ഫയലുകൾ നിങ്ങളുടെ ഹോം ഫോൾഡറിലെ .local/share/fonts ഫോൾഡറിലേക്ക് പകർത്തുക, തുടർന്ന് WordCraft വീണ്ടും തുടങ്ങുക.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	അല്ലെങ്കിൽ എല്ലാ ആപ്പുകൾക്കുമായി ഇൻസ്റ്റാൾ ചെയ്യുക: ഓരോ അക്ഷരരൂപ ഫയലിലും ഡബിൾ-ക്ലിക്ക് ചെയ്ത് Font Book-ൽ Install തിരഞ്ഞെടുക്കുക, തുടർന്ന് WordCraft വീണ്ടും തുടങ്ങുക.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	അല്ലെങ്കിൽ എല്ലാ ആപ്പുകൾക്കുമായി ഇൻസ്റ്റാൾ ചെയ്യുക: അക്ഷരരൂപ ഫയലുകൾ തിരഞ്ഞെടുത്ത് വലത് ക്ലിക്ക് ചെയ്ത് Install തിരഞ്ഞെടുക്കുക, തുടർന്ന് WordCraft വീണ്ടും തുടങ്ങുക.
+	Or save a copy in another format:	അല്ലെങ്കിൽ മറ്റൊരു ഫോർമാറ്റിൽ ഒരു പകർപ്പ് സംരക്ഷിക്കുക:
+	Order	ക്രമം
+	Ordinals (1st) as superscript	ക്രമസംഖ്യകൾ (1st) മേലക്ഷരമായി
+	Organizer	ഓർഗനൈസർ
+	Organizer…	ഓർഗനൈസർ…
+	Original document	യഥാർത്ഥ ഡോക്യുമെന്റ്
+	Original size	യഥാർത്ഥ വലുപ്പം
+	Other Large Operators	മറ്റ് വലിയ ഓപ്പറേറ്ററുകൾ
+	Other styles and their TOC level:	മറ്റ് ശൈലികളും അവയുടെ ഉള്ളടക്കപ്പട്ടിക തലവും:
+	Other:	മറ്റുള്ളത്:
+	Otherwise insert:	അല്ലാത്തപക്ഷം ചേർക്കേണ്ടത്:
+	Outline edges	ബാഹ്യരേഖയുടെ അരികുകൾ
+	Outline Level	രൂപരേഖാ തലം
+	Outline level	രൂപരേഖാ തലം
+	Outline levels	രൂപരേഖാ തലങ്ങൾ
+	Outline State	രൂപരേഖാ നില
+	Outline Tools	രൂപരേഖാ ഉപകരണങ്ങൾ
+	Outlining	രൂപരേഖ
+	Outside border	പുറത്തെ അതിര്
+	Outside Borders	പുറത്തെ അതിരുകൾ
+	Outside:	പുറത്ത്:
+	Outward Brackets	പുറത്തേക്ക് തിരിഞ്ഞ ബ്രാക്കറ്റുകൾ
+	Overbar	മേൽവര
+	Overbars and Underbars	മേൽവരകളും കീഴ്‌വരകളും
+	Overbrace	മുകളിൽ ചുരുൾ ബ്രാക്കറ്റ്
+	Overtype	മേലെഴുത്ത്
+	Overtype (typing replaces the characters after the caret)	മേലെഴുത്ത് (ടൈപ്പ് ചെയ്യുമ്പോൾ കഴ്സറിന് ശേഷമുള്ള അക്ഷരങ്ങൾക്ക് പകരം വരും)
+	Own name and code	സ്വന്തം പേരും കോഡും
+	Page Background	പേജ് പശ്ചാത്തലം
+	Page Border	പേജ് അതിര്
+	Page Borders	പേജ് അതിരുകൾ
+	Page Break	പേജ് വിഭജനം
+	Page Break Before	മുമ്പ് പേജ് വിഭജനം
+	Page break before	മുമ്പ് പേജ് വിഭജനം
+	Page Breaks	പേജ് വിഭജനങ്ങൾ
+	Page Color	പേജ് നിറം
+	Page color	പേജ് നിറം
+	Page display	പേജ് പ്രദർശനം
+	Page Down	ഒരു പേജ് താഴേക്ക്
+	Page image (*.png)	പേജ് ചിത്രം (*.png)
+	Page Movement	പേജ് നീക്കം
+	Page Number	പേജ് നമ്പർ
+	Page number	പേജ് നമ്പർ
+	Page Number Format	പേജ് നമ്പർ ഫോർമാറ്റ്
+	Page number style	പേജ് നമ്പർ ശൈലി
+	Page numbering	പേജ് അക്കമിടൽ
+	Page numbers at the right margin	വലത് മാർജിനിൽ പേജ് നമ്പറുകൾ
+	Page on which a bookmarked passage falls	ബുക്ക്‌മാർക്ക് ചെയ്ത ഭാഗം വരുന്ന പേജ്
+	Page Setup	പേജ് സജ്ജീകരണം
+	Page text	പേജിലെ എഴുത്ത്
+	Page title	പേജ് ശീർഷകം
+	Page Up	ഒരു പേജ് മുകളിലേക്ക്
+	Page Width	പേജ് വീതി
+	Page width	പേജ് വീതി
+	Page X of Y	പേജ് X / Y
+	Page {label}	പേജ് {label}
+	Page {page}	പേജ് {page}
+	Page {page} of {count}	പേജ് {page} / {count}
+	Page\nBorders	പേജ്\nഅതിരുകൾ
+	Page\nColor	പേജ്\nനിറം
+	Page\nNumber	പേജ്\nനമ്പർ
+	Pages in the range	ശ്രേണിയിലെ പേജുകൾ
+	Pages like 1-3, 5	പേജുകൾ, ഉദാ. 1-3, 5
+	Pages of bookmark:	ബുക്ക്‌മാർക്കിന്റെ പേജുകൾ:
+	Pages per sheet	ഓരോ ഷീറ്റിലും പേജുകൾ
+	Panama	പനാമ
+	Pane options	പാളി ഓപ്ഷനുകൾ
+	Panel Menu	പാനൽ മെനു
+	Paper size	പേപ്പർ വലുപ്പം
+	Paper size:	കടലാസ് വലുപ്പം:
+	Paragraph Character	ഖണ്ഡികാ അക്ഷരം
+	Paragraph Details	ഖണ്ഡികയുടെ വിശദാംശങ്ങൾ
+	Paragraph Down	ഒരു ഖണ്ഡിക താഴേക്ക്
+	Paragraph Mark	ഖണ്ഡികാ ചിഹ്നം
+	Paragraph marks	ഖണ്ഡികാ ചിഹ്നങ്ങൾ
+	Paragraph Settings	ഖണ്ഡികാ ക്രമീകരണങ്ങൾ
+	Paragraph Spacing	ഖണ്ഡികാ അകലം
+	Paragraph style	ഖണ്ഡികാ ശൈലി
+	Paragraph Tools	ഖണ്ഡികാ ഉപകരണങ്ങൾ
+	Paragraph Up	ഒരു ഖണ്ഡിക മുകളിലേക്ക്
+	Paragraph\nTools	ഖണ്ഡികാ\nഉപകരണങ്ങൾ
+	Paragraphs	ഖണ്ഡികകൾ
+	Paragraph…	ഖണ്ഡിക…
+	Paraguay	പരാഗ്വേ
+	Parentheses	വൃത്ത ബ്രാക്കറ്റുകൾ
+	Parentheses with Separator	വേർതിരിക്കൽ ചിഹ്നമുള്ള വൃത്ത ബ്രാക്കറ്റുകൾ
+	Part of	ഇതിന്റെ ഭാഗം
+	Partial Differential	ഭാഗിക അവകലം
+	Password:	പാസ്‌വേഡ്:
+	Paste (⌘V)	ഒട്ടിക്കുക (⌘V)
+	Paste All	എല്ലാം ഒട്ടിക്കുക
+	Paste as Nested Table	അകത്തെ പട്ടികയായി ഒട്ടിക്കുക
+	Paste as:	ഒട്ടിക്കേണ്ട രീതി:
+	Paste Clipboard Item	ക്ലിപ്പ്ബോർഡ് ഇനം ഒട്ടിക്കുക
+	Paste Formatting	ഫോർമാറ്റിംഗ് ഒട്ടിക്കുക
+	Paste function:	ഫംഗ്ഷൻ ഒട്ടിക്കുക:
+	Paste Special…	പ്രത്യേക ഒട്ടിക്കൽ…
+	Paste: Keep Text Only	ഒട്ടിക്കുക: എഴുത്ത് മാത്രം നിലനിർത്തുക
+	Paste: Merge Formatting	ഒട്ടിക്കുക: ഫോർമാറ്റിംഗ് ഒന്നിപ്പിക്കുക
+	Pasteboard	പേസ്റ്റ്ബോർഡ്
+	Pastes the clipboard's picture.	ക്ലിപ്പ്ബോർഡിലെ ചിത്രം ഒട്ടിക്കുന്നു.
+	Paused	താൽക്കാലികമായി നിർത്തി
+	PDF document (*.pdf)	PDF ഡോക്യുമെന്റ് (*.pdf)
+	Pens	പേനകൾ
+	People	ആളുകൾ
+	Per Inch	ഒരു ഇഞ്ചിൽ
+	Periodical	ആനുകാലികം
+	Persian	പേർഷ്യൻ
+	Personal	വ്യക്തിഗതം
+	Personal Templates	വ്യക്തിഗത ടെംപ്ലേറ്റുകൾ
+	Personalize	വ്യക്തിപരമാക്കുക
+	Peru	പെറു
+	Philippines	ഫിലിപ്പീൻസ്
+	Phonetic Guide	ഉച്ചാരണ സഹായി
+	Pi Over 2	പൈയുടെ പകുതി
+	Pick a date	തീയതി തിരഞ്ഞെടുക്കുക
+	Pick a field from the list	ലിസ്റ്റിൽ നിന്ന് ഒരു ഫീൽഡ് തിരഞ്ഞെടുക്കുക
+	Pick a template on the desktop app	ഡെസ്ക്ടോപ്പ് ആപ്പിൽ ഒരു ടെംപ്ലേറ്റ് തിരഞ്ഞെടുക്കുക
+	Pick an annotation tool, or type above.	ഒരു വ്യാഖ്യാന ഉപകരണം തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ മുകളിൽ ടൈപ്പ് ചെയ്യുക.
+	Pick by	തിരഞ്ഞെടുക്കേണ്ട രീതി
+	Pick the font files:	അക്ഷരരൂപ ഫയലുകൾ തിരഞ്ഞെടുക്കുക:
+	picked	തിരഞ്ഞെടുത്തത്
+	Picked objects	തിരഞ്ഞെടുത്ത ഒബ്ജക്റ്റുകൾ
+	Picture	ചിത്രം
+	Picture Border	ചിത്രത്തിന്റെ അതിര്
+	Picture border	ചിത്രത്തിന്റെ അതിര്
+	Picture Content Control	ചിത്ര ഉള്ളടക്ക നിയന്ത്രണം
+	Picture Format	ചിത്ര ഫോർമാറ്റ്
+	Picture right-click menu	ചിത്രത്തിന്റെ റൈറ്റ്-ക്ലിക്ക് മെനു
+	Picture source	ചിത്രത്തിന്റെ ഉറവിടം
+	Picture Styles	ചിത്ര ശൈലികൾ
+	Picture transparency	ചിത്രത്തിന്റെ സുതാര്യത
+	Pictures	ചിത്രങ്ങൾ
+	Pie	പൈ
+	Pin bar position	ബാറിന്റെ സ്ഥാനം പിൻ ചെയ്യുക
+	Pin Folder…	ഫോൾഡർ പിൻ ചെയ്യുക…
+	Pin the folders you open often.	നിങ്ങൾ പതിവായി തുറക്കുന്ന ഫോൾഡറുകൾ പിൻ ചെയ്യുക.
+	Pinned folder	പിൻ ചെയ്ത ഫോൾഡർ
+	Pinned Folders	പിൻ ചെയ്ത ഫോൾഡറുകൾ
+	Pixels/Centimetre	പിക്സൽ/സെന്റിമീറ്റർ
+	Pixels/Inch	പിക്സൽ/ഇഞ്ച്
+	Place in This Document	ഈ ഡോക്യുമെന്റിലെ സ്ഥാനം
+	Placeholder text	സ്ഥാനസൂചക എഴുത്ത്
+	Plain Table 1	ലളിത പട്ടിക 1
+	Plain text (*.txt)	വെറും എഴുത്ത് (*.txt)
+	Plain Text Content Control	വെറും എഴുത്ത് ഉള്ളടക്ക നിയന്ത്രണം
+	Play/Pause	പ്ലേ/താൽക്കാലിക നിർത്തൽ
+	Plus Equal	അധികം സമം
+	Points and above	പോയിന്റും അതിന് മുകളിലും
+	Polish	പോളിഷ്
+	Portugal	പോർച്ചുഗൽ
+	Portuguese (Brazil)	പോർച്ചുഗീസ് (ബ്രസീൽ)
+	Portuguese (Portugal)	പോർച്ചുഗീസ് (പോർച്ചുഗൽ)
+	Possible spelling mistake	അക്ഷരത്തെറ്റാകാൻ സാധ്യത
+	Post	പോസ്റ്റ് ചെയ്യുക
+	Postal Code	പിൻ കോഡ്
+	Power series of (1+x)ⁿ	(1+x)ⁿ-ന്റെ ഘാതശ്രേണി
+	Preferences can't be saved	മുൻഗണനകൾ സംരക്ഷിക്കാനാവില്ല
+	Preferences saved	മുൻഗണനകൾ സംരക്ഷിച്ചു
+	Preferences were reset; the unreadable file was kept as {path}.	മുൻഗണനകൾ പുനഃസജ്ജമാക്കി; വായിക്കാനാവാത്ത ഫയൽ {path} എന്ന പേരിൽ സൂക്ഷിച്ചിട്ടുണ്ട്.
+	Preferences won't be saved: {reason}	മുൻഗണനകൾ സംരക്ഷിക്കില്ല: {reason}
+	preferences, settings, prefs	മുൻഗണനകൾ, ക്രമീകരണങ്ങൾ, സെറ്റിംഗ്സ്
+	Preferred width	താൽപ്പര്യപ്പെടുന്ന വീതി
+	Preferred width:	താൽപ്പര്യപ്പെടുന്ന വീതി:
+	Preserve formatting during updates	അപ്ഡേറ്റ് ചെയ്യുമ്പോൾ ഫോർമാറ്റിംഗ് നിലനിർത്തുക
+	Preset gradients	പ്രീസെറ്റ് ഗ്രേഡിയന്റുകൾ
+	Prev	മുമ്പത്തേത്
+	Preview failed	പ്രിവ്യൂ പരാജയപ്പെട്ടു
+	Preview Results	ഫലങ്ങളുടെ പ്രിവ്യൂ
+	Preview\nResults	ഫലങ്ങളുടെ\nപ്രിവ്യൂ
+	Previous 1 or More	മുമ്പത്തേത് 1 അല്ലെങ്കിൽ കൂടുതൽ
+	Previous Comment	മുമ്പത്തെ അഭിപ്രായം
+	Previous Field	മുമ്പത്തെ ഫീൽഡ്
+	Previous Record	മുമ്പത്തെ റെക്കോർഡ്
+	Previous row	മുമ്പത്തെ വരി
+	Previous Screen	മുമ്പത്തെ സ്ക്രീൻ
+	Previous Section	മുമ്പത്തെ വിഭാഗം
+	Previous Sentence	മുമ്പത്തെ വാക്യം
+	Previous sentence	മുമ്പത്തെ വാക്യം
+	Previous sheet	മുമ്പത്തെ ഷീറ്റ്
+	Print Documents	ഡോക്യുമെന്റുകൾ അച്ചടിക്കുക
+	Print Documents…	ഡോക്യുമെന്റുകൾ അച്ചടിക്കുക…
+	Print failed: the printing worker stopped.	അച്ചടി പരാജയപ്പെട്ടു: അച്ചടി പ്രക്രിയ നിന്നുപോയി.
+	Print failed: {error}	അച്ചടി പരാജയപ്പെട്ടു: {error}
+	Print job submitted.	അച്ചടി ജോലി സമർപ്പിച്ചു.
+	Print job submitted: spooled {count} sheet(s)	അച്ചടി ജോലി സമർപ്പിച്ചു: ക്യൂവിൽ ചേർത്ത ഷീറ്റുകൾ: {count}
+	Print job submitted: {receipt}	അച്ചടി ജോലി സമർപ്പിച്ചു: {receipt}
+	Print Layout	അച്ചടി ലേഔട്ട്
+	Print Markup	അടയാളപ്പെടുത്തലുകൾ അച്ചടിക്കുക
+	Print settings	അച്ചടി ക്രമീകരണങ്ങൾ
+	Print the page color	പേജ് നിറം അച്ചടിക്കുക
+	Print to PDF	PDF ആയി അച്ചടിക്കുക
+	Print\nLayout	അച്ചടി\nലേഔട്ട്
+	Printer default	പ്രിന്ററിന്റെ സ്വതേയുള്ളത്
+	Printer discovery failed.	പ്രിന്ററുകൾ കണ്ടെത്താനായില്ല.
+	Printing cancelled. Nothing was sent to the printer.	അച്ചടി റദ്ദാക്കി. പ്രിന്ററിലേക്ക് ഒന്നും അയച്ചിട്ടില്ല.
+	Privacy for this document	ഈ ഡോക്യുമെന്റിന്റെ സ്വകാര്യത
+	Privacy Options	സ്വകാര്യതാ ഓപ്ഷനുകൾ
+	Privacy Settings	സ്വകാര്യതാ ക്രമീകരണങ്ങൾ
+	Process	പ്രക്രിയ
+	Product	ഗുണനഫലം
+	Product of A	A-യുടെ ഗുണനഫലം
+	Product with Limits	സീമകളുള്ള ഗുണനഫലം
+	Product with Lower Limit	കീഴ്‌സീമയുള്ള ഗുണനഫലം
+	Product with Subscript-Superscript Limits	കീഴക്ഷര-മേലക്ഷര സീമകളുള്ള ഗുണനഫലം
+	Products and Coproducts	ഗുണനഫലങ്ങളും സഹഗുണനഫലങ്ങളും
+	Professional	പ്രൊഫഷണൽ
+	Promote	തലം ഉയർത്തുക
+	Promote to Heading 1	തലക്കെട്ട് 1 ആയി ഉയർത്തുക
+	Proofing	പ്രൂഫിംഗ്
+	Proofing Issues	പ്രൂഫിംഗ് പ്രശ്നങ്ങൾ
+	Proofing language	പ്രൂഫിംഗ് ഭാഷ
+	Property names are 1–{max} characters.	പ്രോപ്പർട്ടി പേരുകൾക്ക് 1–{max} അക്ഷരങ്ങൾ വേണം.
+	Property values are at most {max} bytes.	പ്രോപ്പർട്ടി മൂല്യങ്ങൾ പരമാവധി {max} ബൈറ്റ് ആകാം.
+	Protect Document	ഡോക്യുമെന്റ് പരിരക്ഷിക്കുക
+	Provider	ദാതാവ്
+	Publisher	പ്രസാധകർ
+	Puerto Rico	പ്യൂർട്ടോ റിക്കോ
+	Put the caret in a content control first.	ആദ്യം കഴ്സർ ഒരു ഉള്ളടക്ക നിയന്ത്രണത്തിൽ വയ്ക്കുക.
+	Put the caret in a table first.	ആദ്യം കഴ്സർ ഒരു പട്ടികയിൽ വയ്ക്കുക.
+	Put the default commands back on the Quick Access Toolbar?	ദ്രുത പ്രവേശന ടൂൾബാറിൽ സ്വതേയുള്ള കമാൻഡുകൾ തിരികെ വയ്ക്കണോ?
+	Qatar	ഖത്തർ
+	Quadratic Root	ദ്വിമാന സമവാക്യ മൂലം
+	Quick Access Toolbar	ദ്രുത പ്രവേശന ടൂൾബാർ
+	Quick Parts	ദ്രുത ഭാഗങ്ങൾ
+	Quick Tables	ദ്രുത പട്ടികകൾ
+	Quote	ഉദ്ധരണി
+	Radical	മൂലം
+	Radical with Degree	കൃതിയുള്ള മൂലം
+	Radicals	മൂലങ്ങൾ
+	Raised/lowered	ഉയർത്തിയത്/താഴ്ത്തിയത്
+	Rating of {name}	{name} എന്നതിന്റെ റേറ്റിംഗ്
+	Read Aloud	ഉറക്കെ വായിക്കുക
+	Read Aloud Status	ഉറക്കെ വായനയുടെ നില
+	Read Mode	വായനാ മോഡ്
+	Read\nAloud	ഉറക്കെ\nവായിക്കുക
+	Read\nMode	വായനാ\nമോഡ്
+	Reading	വായന
+	Reading Column Width	വായനാ നിര വീതി
+	Reading Highlight	വായനാ ഹൈലൈറ്റ്
+	Reading Line Spacing	വായനാ വരി അകലം
+	Reading Mode	വായനാ മോഡ്
+	Reading Page Color	വായനാ പേജ് നിറം
+	Reading Speed	വായനാ വേഗത
+	Reading Text Size	വായനാ എഴുത്ത് വലുപ്പം
+	Reads the clipboard's rich text and keeps its formatting.	ക്ലിപ്പ്ബോർഡിലെ ഫോർമാറ്റ് ചെയ്ത എഴുത്ത് വായിച്ച് അതിന്റെ ഫോർമാറ്റിംഗ് നിലനിർത്തുന്നു.
+	Reads the clipboard's web content and keeps its formatting.	ക്ലിപ്പ്ബോർഡിലെ വെബ് ഉള്ളടക്കം വായിച്ച് അതിന്റെ ഫോർമാറ്റിംഗ് നിലനിർത്തുന്നു.
+	Recent documents to show:	കാണിക്കേണ്ട സമീപകാല ഡോക്യുമെന്റുകൾ:
+	Recent file	സമീപകാല ഫയൽ
+	Recently Used Fonts	അടുത്തിടെ ഉപയോഗിച്ച അക്ഷരരൂപങ്ങൾ
+	Recently used symbols:	അടുത്തിടെ ഉപയോഗിച്ച ചിഹ്നങ്ങൾ:
+	Recipient List	സ്വീകർത്താക്കളുടെ ലിസ്റ്റ്
+	Recipient lists	സ്വീകർത്താക്കളുടെ ലിസ്റ്റുകൾ
+	Recipients	സ്വീകർത്താക്കൾ
+	Recipients: {count}	സ്വീകർത്താക്കൾ: {count}
+	Recolor a one-color picture, such as an icon	ഐക്കൺ പോലുള്ള ഒറ്റനിറ ചിത്രത്തിന്റെ നിറം മാറ്റുക
+	Recolor Selected Ink	തിരഞ്ഞെടുത്ത മഷിവരയുടെ നിറം മാറ്റുക
+	Record	റെക്കോർഡ്
+	Record Macro	മാക്രോ റെക്കോർഡ് ചെയ്യുക
+	Recording	റെക്കോർഡ് ചെയ്യുന്നു
+	Records	റെക്കോർഡുകൾ
+	Record…	റെക്കോർഡ് ചെയ്യുക…
+	Recover documents	ഡോക്യുമെന്റുകൾ വീണ്ടെടുക്കുക
+	Recover Unsaved Documents	സംരക്ഷിക്കാത്ത ഡോക്യുമെന്റുകൾ വീണ്ടെടുക്കുക
+	Recovery is disabled while this document has a password.	ഈ ഡോക്യുമെന്റിന് പാസ്‌വേഡ് ഉള്ളിടത്തോളം വീണ്ടെടുക്കൽ പ്രവർത്തനരഹിതമാണ്.
+	Red:	ചുവപ്പ്:
+	Reduce Hanging Indent	ഹാംഗിംഗ് ഇൻഡന്റ് കുറയ്ക്കുക
+	Reference type:	റഫറൻസ് തരം:
+	References	റഫറൻസുകൾ
+	reflect, flip	പ്രതിഫലിപ്പിക്കുക, മറിച്ചിടുക, ഫ്ലിപ്പ്
+	Reflection	പ്രതിഫലനം
+	Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately.	ചിത്രങ്ങൾ, പട്ടികകൾ, സമവാക്യങ്ങൾ എന്നിവയ്ക്കായി സൃഷ്ടിച്ച ക്യാപ്ഷൻ ലിസ്റ്റുകളും ഗ്രന്ഥസൂചി, സൂചിക, പ്രമാണസ്രോതസ്സുകളുടെ പട്ടിക എന്നിവയും പുതുക്കുന്നു. തലക്കെട്ടുകളെ അടിസ്ഥാനമാക്കിയ ഉള്ളടക്കപ്പട്ടികകൾ പ്രത്യേകമായാണ് അപ്ഡേറ്റ് ചെയ്യുന്നത്.
+	Region:	മേഖല:
+	Registered	രജിസ്റ്റേർഡ്
+	Registered Sign	രജിസ്റ്റേർഡ് ചിഹ്നം
+	Regular expressions	റെഗുലർ എക്സ്പ്രഷനുകൾ
+	Reject	നിരസിക്കുക
+	Reject All Changes	എല്ലാ മാറ്റങ്ങളും നിരസിക്കുക
+	Reject All Changes and Stop Tracking	എല്ലാ മാറ്റങ്ങളും നിരസിച്ച് ട്രാക്കിംഗ് നിർത്തുക
+	Reject and Move to Next	നിരസിച്ച് അടുത്തതിലേക്ക് പോകുക
+	Reject Change	മാറ്റം നിരസിക്കുക
+	Rejected	നിരസിച്ചു
+	rejected	നിരസിച്ചു
+	Relationship	ബന്ധം
+	Relative to original picture size	ചിത്രത്തിന്റെ യഥാർത്ഥ വലുപ്പത്തിന് ആപേക്ഷികം
+	Release Notes	റിലീസ് കുറിപ്പുകൾ
+	Remove Added Font	ചേർത്ത അക്ഷരരൂപം നീക്കം ചെയ്യുക
+	Remove checkmark	ശരിചിഹ്നം നീക്കം ചെയ്യുക
+	Remove Content Control	ഉള്ളടക്ക നിയന്ത്രണം നീക്കം ചെയ്യുക
+	Remove every custom tab and group and show all tabs again?	എല്ലാ ഇഷ്ടാനുസൃത ടാബുകളും ഗ്രൂപ്പുകളും നീക്കം ചെയ്ത് എല്ലാ ടാബുകളും വീണ്ടും കാണിക്കണോ?
+	Remove Extra Spaces	അധിക സ്പേസുകൾ നീക്കം ചെയ്യുക
+	Remove Extra Spaces in the Whole Document	മുഴുവൻ ഡോക്യുമെന്റിലെയും അധിക സ്പേസുകൾ നീക്കം ചെയ്യുക
+	Remove field	ഫീൽഡ് നീക്കം ചെയ്യുക
+	Remove Footer	ഫൂട്ടർ നീക്കം ചെയ്യുക
+	Remove from Quick Access Toolbar	ദ്രുത പ്രവേശന ടൂൾബാറിൽ നിന്ന് നീക്കം ചെയ്യുക
+	Remove Header	ഹെഡർ നീക്കം ചെയ്യുക
+	Remove Hyperlink	ഹൈപ്പർലിങ്ക് നീക്കം ചെയ്യുക
+	Remove Language Pack	ഭാഷാ പാക്ക് നീക്കം ചെയ്യുക
+	Remove Leading Spaces	തുടക്കത്തിലെ സ്പേസുകൾ നീക്കം ചെയ്യുക
+	Remove Leading Spaces in the Whole Document	മുഴുവൻ ഡോക്യുമെന്റിലെയും തുടക്കത്തിലെ സ്പേസുകൾ നീക്കം ചെയ്യുക
+	Remove Line Breaks	വരി വിഭജനങ്ങൾ നീക്കം ചെയ്യുക
+	Remove Link	ലിങ്ക് നീക്കം ചെയ്യുക
+	Remove my name from comments, changes and file properties when saving	സംരക്ഷിക്കുമ്പോൾ അഭിപ്രായങ്ങൾ, മാറ്റങ്ങൾ, ഫയൽ പ്രോപ്പർട്ടികൾ എന്നിവയിൽ നിന്ന് എന്റെ പേര് നീക്കം ചെയ്യുക
+	Remove Password	പാസ്‌വേഡ് നീക്കം ചെയ്യുക
+	Remove Pen	പേന നീക്കം ചെയ്യുക
+	Remove recipient	സ്വീകർത്താവിനെ നീക്കം ചെയ്യുക
+	Remove row	വരി നീക്കം ചെയ്യുക
+	Remove series	സീരീസ് നീക്കം ചെയ്യുക
+	Remove Space After Paragraph	ഖണ്ഡികയ്ക്ക് ശേഷമുള്ള അകലം നീക്കം ചെയ്യുക
+	Remove Table of Contents	ഉള്ളടക്കപ്പട്ടിക നീക്കം ചെയ്യുക
+	Remove the control once edited	തിരുത്തിക്കഴിഞ്ഞാൽ നിയന്ത്രണം നീക്കം ചെയ്യുക
+	Remove the space before the punctuation	ചിഹ്നനത്തിന് മുമ്പുള്ള സ്പേസ് നീക്കം ചെയ്യുക
+	Remove Watermark	വാട്ടർമാർക്ക് നീക്കം ചെയ്യുക
+	Remove {name} from Recent	അടുത്തിടെ ഉപയോഗിച്ചവയിൽ നിന്ന് {name} നീക്കം ചെയ്യുക
+	remove, delete, erase, clear	നീക്കം ചെയ്യുക, ഇല്ലാതാക്കുക, മായ്ക്കുക, ഡിലീറ്റ്
+	Removed {count} documents from the recent list	സമീപകാല ലിസ്റ്റിൽ നിന്ന് {count} ഡോക്യുമെന്റുകൾ നീക്കം ചെയ്തു
+	Removed {name} from the recent list	സമീപകാല ലിസ്റ്റിൽ നിന്ന് {name} നീക്കം ചെയ്തു
+	Rename Document	ഡോക്യുമെന്റിന്റെ പേര് മാറ്റുക
+	Rendering…	റെൻഡർ ചെയ്യുന്നു…
+	Reopen	വീണ്ടും തുറക്കുക
+	Reopen this comment to recover its draft.	ഇതിന്റെ ഡ്രാഫ്റ്റ് വീണ്ടെടുക്കാൻ ഈ അഭിപ്രായം വീണ്ടും തുറക്കുക.
+	Repeat as header row on each page	എല്ലാ പേജിലും ഹെഡർ വരിയായി ആവർത്തിക്കുക
+	Repeat Header Rows	ഹെഡർ വരികൾ ആവർത്തിക്കുക
+	Repeated word	ആവർത്തിച്ച വാക്ക്
+	Repeating Section Content Control	ആവർത്തിക്കുന്ന വിഭാഗ ഉള്ളടക്ക നിയന്ത്രണം
+	Replace & Find	മാറ്റിസ്ഥാപിച്ച് കണ്ടെത്തുക
+	Replace All	എല്ലാം മാറ്റിസ്ഥാപിക്കുക
+	Replace as you type	ടൈപ്പ് ചെയ്യുമ്പോൾ മാറ്റിസ്ഥാപിക്കുക
+	Replace Document Text	ഡോക്യുമെന്റിലെ എഴുത്ത് മാറ്റിസ്ഥാപിക്കുക
+	Replace Fonts	അക്ഷരരൂപങ്ങൾ മാറ്റിസ്ഥാപിക്കുക
+	Replace text as you type	ടൈപ്പ് ചെയ്യുമ്പോൾ എഴുത്ത് മാറ്റിസ്ഥാപിക്കുക
+	Replace With	പകരം വയ്ക്കേണ്ടത്
+	Replace with:	പകരം വയ്ക്കേണ്ടത്:
+	Replace…	മാറ്റിസ്ഥാപിക്കുക…
+	Replay	റീപ്ലേ
+	Research	ഗവേഷണം
+	Researcher	ഗവേഷണ സഹായി
+	Researcher needs an online service; WordCraft keeps your documents offline.	ഗവേഷണ സഹായിക്ക് ഒരു ഓൺലൈൻ സേവനം ആവശ്യമാണ്; WordCraft നിങ്ങളുടെ ഡോക്യുമെന്റുകൾ ഓഫ്‌ലൈനായി സൂക്ഷിക്കുന്നു.
+	Reset All…	എല്ലാം പുനഃസജ്ജമാക്കുക…
+	Reset bar position	ബാറിന്റെ സ്ഥാനം പുനഃസജ്ജമാക്കുക
+	Reset Character Formatting	അക്ഷര ഫോർമാറ്റിംഗ് പുനഃസജ്ജമാക്കുക
+	Reset Crop	ക്രോപ്പ് പുനഃസജ്ജമാക്കുക
+	Reset Default Formatting	സ്വതേയുള്ള ഫോർമാറ്റിംഗ് പുനഃസജ്ജമാക്കുക
+	Reset Graphic	ഗ്രാഫിക് പുനഃസജ്ജമാക്കുക
+	Reset Interface Size	ഇന്റർഫേസ് വലുപ്പം പുനഃസജ്ജമാക്കുക
+	Reset Paragraph Formatting	ഖണ്ഡികാ ഫോർമാറ്റിംഗ് പുനഃസജ്ജമാക്കുക
+	Reset Picture	ചിത്രം പുനഃസജ്ജമാക്കുക
+	Reset Section	വിഭാഗം പുനഃസജ്ജമാക്കുക
+	Reset to default	സ്വതേയുള്ളതിലേക്ക് പുനഃസജ്ജമാക്കുക
+	Reset to default: {value}	സ്വതേയുള്ളതിലേക്ക് പുനഃസജ്ജമാക്കുക: {value}
+	Reset to Normal	സാധാരണ നിലയിലാക്കുക
+	Reset\nGraphic	ഗ്രാഫിക്\nപുനഃസജ്ജമാക്കുക
+	Resize Table by Dragging	വലിച്ച് പട്ടികയുടെ വലുപ്പം മാറ്റുക
+	Resolve	പരിഹരിക്കുക
+	Resolved	പരിഹരിച്ചു
+	Restart at 1	1 മുതൽ വീണ്ടും തുടങ്ങുക
+	Restart Each Page	ഓരോ പേജിലും വീണ്ടും തുടങ്ങുക
+	Restart Each Section	ഓരോ വിഭാഗത്തിലും വീണ്ടും തുടങ്ങുക
+	Restart list after:	ഇതിന് ശേഷം ലിസ്റ്റ് വീണ്ടും തുടങ്ങുക:
+	Restart to Update	അപ്ഡേറ്റ് ചെയ്യാൻ വീണ്ടും തുടങ്ങുക
+	Restore Frame	ഫ്രെയിം പുനഃസ്ഥാപിക്കുക
+	Restore opens an unsaved copy. Your original file stays unchanged.	പുനഃസ്ഥാപിക്കുമ്പോൾ സംരക്ഷിക്കാത്ത ഒരു പകർപ്പ് തുറക്കും. നിങ്ങളുടെ യഥാർത്ഥ ഫയലിന് മാറ്റമുണ്ടാകില്ല.
+	Restrict Editing	തിരുത്തൽ നിയന്ത്രിക്കുക
+	Restrict\nEditing	തിരുത്തൽ\nനിയന്ത്രിക്കുക
+	Results	ഫലങ്ങൾ
+	Return address labels	മടക്കവിലാസ ലേബലുകൾ
+	Return address:	മടക്കവിലാസം:
+	Reviewing	അവലോകനം
+	Reviewing Pane	അവലോകന പാളി
+	Reviewing — edits become suggestions	അവലോകനം — തിരുത്തലുകൾ നിർദ്ദേശങ്ങളാകും
+	Revised document	പുനഃപരിശോധിച്ച ഡോക്യുമെന്റ്
+	Rewind	പിന്നോട്ട്
+	Ribbon	റിബൺ
+	Ribbon and Quick Access Toolbar:	റിബണും ദ്രുത പ്രവേശന ടൂൾബാറും:
+	Ribbon menu	റിബൺ മെനു
+	Ribbon tabs	റിബൺ ടാബുകൾ
+	Rich Text Content Control	ഫോർമാറ്റ് ചെയ്ത എഴുത്ത് ഉള്ളടക്ക നിയന്ത്രണം
+	Rich Text Format (*.rtf)	റിച്ച് ടെക്സ്റ്റ് ഫോർമാറ്റ് (*.rtf)
+	Right (vertical)	വലത് (ലംബം)
+	Right Arrow with Text Above	മുകളിൽ എഴുത്തുള്ള വലത് അമ്പ്
+	Right Arrow with Text Below	താഴെ എഴുത്തുള്ള വലത് അമ്പ്
+	Right Border	വലത് അതിര്
+	Right border	വലത് അതിര്
+	Right Bracket Twice	വലത് ബ്രാക്കറ്റ് രണ്ടുതവണ
+	Right indent	വലത് ഇൻഡന്റ്
+	Right Margin	വലത് മാർജിൻ
+	Right Only	വലത്ത് മാത്രം
+	Right-to-left	വലത്തുനിന്ന് ഇടത്തോട്ട്
+	Right-to-Left Section	വലത്തുനിന്ന് ഇടത്തോട്ടുള്ള വിഭാഗം
+	Right-to-Left Table	വലത്തുനിന്ന് ഇടത്തോട്ടുള്ള പട്ടിക
+	Right-to-Left Text Direction	എഴുത്തിന്റെ ദിശ വലത്തുനിന്ന് ഇടത്തോട്ട്
+	Rightwards Arrow Above	മുകളിൽ വലത്തോട്ടുള്ള അമ്പ്
+	Rightwards Harpoon Above	മുകളിൽ വലത്തോട്ടുള്ള ഹാർപൂൺ
+	Romanian	റൊമാനിയൻ
+	Roots of ax²+bx+c	ax²+bx+c-യുടെ മൂലങ്ങൾ
+	Rotate all text 270°	എല്ലാ എഴുത്തും 270° തിരിക്കുക
+	Rotate all text 90°	എല്ലാ എഴുത്തും 90° തിരിക്കുക
+	Rotate Left 90°	ഇടത്തേക്ക് 90° തിരിക്കുക
+	Rotate Right 90°	വലത്തേക്ക് 90° തിരിക്കുക
+	Rotate with shape	ആകൃതിക്കൊപ്പം തിരിക്കുക
+	rotate, turn, spin	തിരിക്കുക, കറക്കുക, റൊട്ടേറ്റ്
+	Rounded	ഉരുണ്ട മൂലകളുള്ളത്
+	Row	വരി
+	Row height is	വരിയുടെ ഉയരം
+	Row:	വരി:
+	Rows & Columns	വരികളും നിരകളും
+	Ruby text:	റൂബി എഴുത്ത്:
+	Rules	നിയമങ്ങൾ
+	Run	പ്രവർത്തിപ്പിക്കുക
+	Run-in	വരിയിൽ ചേർന്നത്
+	Russia	റഷ്യ
+	Résumé	ബയോഡാറ്റ
+	SAMPLE	മാതൃക
+	Sample	മാതൃക
+	Sample Text	മാതൃകാ എഴുത്ത്
+	Sans Serif	സാൻസ് സെരിഫ്
+	Saturation and recolor	പൂരിതതയും നിറംമാറ്റവും
+	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	മറ്റൊരു ഫോർമാറ്റിൽ ഒരു പകർപ്പ് സംരക്ഷിക്കുക. ഏത് വ്യൂവറിൽ നിന്നും അച്ചടിക്കാവുന്ന ഒരു PDF വഴിയാണ് അച്ചടി നടക്കുന്നത്.
+	Save and Update	സംരക്ഷിച്ച് അപ്ഡേറ്റ് ചെയ്യുക
+	Save as Word Template…	Word ടെംപ്ലേറ്റായി സംരക്ഷിക്കുക…
+	Save documents	ഡോക്യുമെന്റുകൾ സംരക്ഷിക്കുക
+	Save Embedded File As	ഉൾച്ചേർത്ത ഫയൽ മറ്റൊരു പേരിൽ സംരക്ഷിക്കുക
+	Save the document to turn on AutoSave	സ്വയം സംരക്ഷിക്കൽ ഓണാക്കാൻ ഡോക്യുമെന്റ് സംരക്ഷിക്കുക
+	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	സ്വയം സംരക്ഷിക്കൽ ഓണാക്കാൻ ഡോക്യുമെന്റ് സംരക്ഷിക്കുക (നിങ്ങൾ തുറക്കുക മാത്രം ചെയ്ത ഫയൽ സംരക്ഷിക്കുന്നതുവരെ വീണ്ടും എഴുതില്ല)
+	Save these pages as PDF…	ഈ പേജുകൾ PDF ആയി സംരക്ഷിക്കുക…
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	സംരക്ഷിച്ചു. ഫോർമാറ്റ് ചെയ്ത കാഴ്ചയിലെ തിരുത്തലുകൾ കാരണം Markdown വീണ്ടും എഴുതേണ്ടിവന്നു, അതിനാൽ അതിന്റെ സ്വന്തം ലേഔട്ട് നിലനിർത്തിയില്ല.
+	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	നിങ്ങളുടെ ടെംപ്ലേറ്റ് ഫോൾഡറിൽ ഒരു .dotx ടെംപ്ലേറ്റ് സംരക്ഷിക്കുന്നു. ഇത് ഫയൽ › പുതിയത് എന്നതിൽ വ്യക്തിഗതം എന്നതിന് കീഴിൽ കാണാം.
+	Saving your work…	നിങ്ങളുടെ ജോലി സംരക്ഷിക്കുന്നു…
+	Saving {name} was cancelled, so it is still open and nothing was lost.	{name} സംരക്ഷിക്കുന്നത് റദ്ദാക്കി, അതിനാൽ അത് ഇപ്പോഴും തുറന്നിരിക്കുന്നു, ഒന്നും നഷ്ടപ്പെട്ടിട്ടില്ല.
+	Scale Drawing	വരയുടെ വലുപ്പം ആനുപാതികമായി മാറ്റുക
+	Scale Font Sizes	അക്ഷരവലുപ്പങ്ങൾ ആനുപാതികമായി മാറ്റുക
+	Scale to paper size	കടലാസ് വലുപ്പത്തിനനുസരിച്ച് മാറ്റുക
+	scale, resize	സ്കെയിൽ, വലുപ്പം മാറ്റുക, റീസൈസ്
+	Scatter	ചിതറിയത്
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	സ്ക്രീനിൽ മാത്രം. ഡോക്യുമെന്റിന്റെ പശ്ചാത്തലവും അച്ചടിയും കയറ്റുമതിയും അവയുടെ നിറങ്ങൾ നിലനിർത്തും. ഇരുണ്ട പേജിനും വായനാ മോഡിൽ പ്രത്യേകം തിരഞ്ഞെടുത്ത നിറങ്ങൾക്കും മുൻഗണന ലഭിക്കും.
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	സ്ക്രീനിൽ മാത്രം. സബ്പിക്സൽ മിനുസപ്പെടുത്തൽ പേജിലെ എഴുത്തിന്റെ അരികുകൾ വശങ്ങളിലേക്ക് കൂടുതൽ സൂക്ഷ്മമാക്കുന്നു, അവയിൽ നേരിയ നിറമുണ്ടാകും, വരയ്ക്കാൻ കൂടുതൽ സമയമെടുക്കും. അച്ചടിക്കും കയറ്റുമതിക്കും മാറ്റമില്ല.
+	Screen Paper Color	സ്ക്രീനിലെ കടലാസ് നിറം
+	Screen paper color:	സ്ക്രീനിലെ കടലാസ് നിറം:
+	Screen Text Smoothing	സ്ക്രീനിലെ എഴുത്ത് മിനുസപ്പെടുത്തൽ
+	Screen text smoothing:	സ്ക്രീനിലെ എഴുത്ത് മിനുസപ്പെടുത്തൽ:
+	Screenshot	സ്ക്രീൻഷോട്ട്
+	ScreenTip:	സൂചനാവാക്യം:
+	Script	സ്ക്രിപ്റ്റ്
+	Scroll bars	സ്ക്രോൾ ബാറുകൾ
+	Scroll ribbon left	റിബൺ ഇടത്തേക്ക് സ്ക്രോൾ ചെയ്യുക
+	Scroll ribbon right	റിബൺ വലത്തേക്ക് സ്ക്രോൾ ചെയ്യുക
+	Scrolling	സ്ക്രോളിംഗ്
+	Seafoam	കടൽനുര പച്ച
+	Search and select fonts	അക്ഷരരൂപങ്ങൾ തിരഞ്ഞ് തിരഞ്ഞെടുക്കുക
+	Search Commands	കമാൻഡുകൾ തിരയുക
+	Search commands	കമാൻഡുകൾ തിരയുക
+	Search commands and help	കമാൻഡുകളും സഹായവും തിരയുക
+	Search commands, tools and panels…	കമാൻഡുകളും ഉപകരണങ്ങളും പാനലുകളും തിരയുക…
+	Search comments	അഭിപ്രായങ്ങൾ തിരയുക
+	Search document	ഡോക്യുമെന്റിൽ തിരയുക
+	Search for templates	ടെംപ്ലേറ്റുകൾ തിരയുക
+	Search icons	ഐക്കണുകൾ തിരയുക
+	Search menus	മെനുകൾ തിരയുക
+	Search Options	തിരയൽ ഓപ്ഷനുകൾ
+	Search settings	ക്രമീകരണങ്ങൾ തിരയുക
+	Search:	തിരയുക:
+	Searching… {s}/{p}	തിരയുന്നു… {s}/{p}
+	Secant Function	സീക്കന്റ് ഫംഗ്ഷൻ
+	Seconds	സെക്കൻഡ്
+	Section 1.01	വിഭാഗം 1.01
+	Section Break	വിഭാഗ വിഭജനം
+	Section Breaks	വിഭാഗ വിഭജനങ്ങൾ
+	Section Character	വിഭാഗ അക്ഷരം
+	Section direction	വിഭാഗത്തിന്റെ ദിശ
+	Section Mark	വിഭാഗ ചിഹ്നം
+	Section Properties	വിഭാഗ പ്രോപ്പർട്ടികൾ
+	Sections	വിഭാഗങ്ങൾ
+	See	കാണുക
+	select a chart first	ആദ്യം ഒരു ചാർട്ട് തിരഞ്ഞെടുക്കുക
+	select a connector first	ആദ്യം ഒരു കണക്റ്റർ തിരഞ്ഞെടുക്കുക
+	select a diagram first	ആദ്യം ഒരു രേഖാചിത്രം തിരഞ്ഞെടുക്കുക
+	select a drawing canvas first	ആദ്യം ഒരു വര ക്യാൻവാസ് തിരഞ്ഞെടുക്കുക
+	select a floating picture or shape first	ആദ്യം ഒരു ഫ്ലോട്ടിംഗ് ചിത്രമോ ആകൃതിയോ തിരഞ്ഞെടുക്കുക
+	select a group first	ആദ്യം ഒരു ഗ്രൂപ്പ് തിരഞ്ഞെടുക്കുക
+	select a picture first	ആദ്യം ഒരു ചിത്രം തിരഞ്ഞെടുക്കുക
+	select a picture or shape first	ആദ്യം ഒരു ചിത്രമോ ആകൃതിയോ തിരഞ്ഞെടുക്കുക
+	Select a picture, shape, chart or table to describe it.	വിവരണം നൽകാൻ ഒരു ചിത്രമോ ആകൃതിയോ ചാർട്ടോ പട്ടികയോ തിരഞ്ഞെടുക്കുക.
+	Select a place in this document:	ഈ ഡോക്യുമെന്റിൽ ഒരു സ്ഥാനം തിരഞ്ഞെടുക്കുക:
+	Select a printer	പ്രിന്റർ തിരഞ്ഞെടുക്കുക
+	Select a property to change.	മാറ്റാൻ ഒരു പ്രോപ്പർട്ടി തിരഞ്ഞെടുക്കുക.
+	select a shape first	ആദ്യം ഒരു ആകൃതി തിരഞ്ഞെടുക്കുക
+	select a shape or decorative text first	ആദ്യം ഒരു ആകൃതിയോ അലങ്കാര എഴുത്തോ തിരഞ്ഞെടുക്കുക
+	Select a shape, text box or drawing canvas to format it.	ഫോർമാറ്റ് ചെയ്യാൻ ഒരു ആകൃതിയോ എഴുത്ത് ബോക്സോ വര ക്യാൻവാസോ തിരഞ്ഞെടുക്കുക.
+	Select a shape, text box or drawing canvas to format its fill.	നിറയ്ക്കൽ ഫോർമാറ്റ് ചെയ്യാൻ ഒരു ആകൃതിയോ എഴുത്ത് ബോക്സോ വര ക്യാൻവാസോ തിരഞ്ഞെടുക്കുക.
+	select a text box first	ആദ്യം ഒരു എഴുത്ത് ബോക്സ് തിരഞ്ഞെടുക്കുക
+	select a text box linked to another first	ആദ്യം മറ്റൊന്നുമായി ലിങ്ക് ചെയ്ത ഒരു എഴുത്ത് ബോക്സ് തിരഞ്ഞെടുക്കുക
+	select an embedded object first	ആദ്യം ഉൾച്ചേർത്ത ഒരു ഒബ്ജക്റ്റ് തിരഞ്ഞെടുക്കുക
+	Select Canvas Member	ക്യാൻവാസ് അംഗം തിരഞ്ഞെടുക്കുക
+	Select Cell	സെൽ തിരഞ്ഞെടുക്കുക
+	Select Column	നിര തിരഞ്ഞെടുക്കുക
+	Select Heading and Content	തലക്കെട്ടും ഉള്ളടക്കവും തിരഞ്ഞെടുക്കുക
+	Select Line	എഴുത്തിന്റെ വരി തിരഞ്ഞെടുക്കുക
+	Select Paragraph	ഖണ്ഡിക തിരഞ്ഞെടുക്കുക
+	Select Range	ശ്രേണി തിരഞ്ഞെടുക്കുക
+	Select Recipients	സ്വീകർത്താക്കളെ തിരഞ്ഞെടുക്കുക
+	select recipients first	ആദ്യം സ്വീകർത്താക്കളെ തിരഞ്ഞെടുക്കുക
+	Select recipients first to choose from their fields.	സ്വീകർത്താക്കളുടെ ഫീൽഡുകളിൽ നിന്ന് തിരഞ്ഞെടുക്കാൻ ആദ്യം സ്വീകർത്താക്കളെ തിരഞ്ഞെടുക്കുക.
+	Select recipients first to match their fields.	സ്വീകർത്താക്കളുടെ ഫീൽഡുകൾ ഒത്തുനോക്കാൻ ആദ്യം സ്വീകർത്താക്കളെ തിരഞ്ഞെടുക്കുക.
+	Select Row	വരി തിരഞ്ഞെടുക്കുക
+	Select Sentence	വാക്യം തിരഞ്ഞെടുക്കുക
+	Select Table	പട്ടിക തിരഞ്ഞെടുക്കുക
+	Select Table Cells by Clicking	ക്ലിക്ക് ചെയ്ത് പട്ടികയിലെ സെല്ലുകൾ തിരഞ്ഞെടുക്കുക
+	Select Text	എഴുത്ത് തിരഞ്ഞെടുക്കുക
+	Select Text with Similar Formatting	സമാന ഫോർമാറ്റിംഗുള്ള എഴുത്ത് തിരഞ്ഞെടുക്കുക
+	Select text, then tick who can still edit it.	എഴുത്ത് തിരഞ്ഞെടുക്കുക, തുടർന്ന് അത് ആർക്കൊക്കെ തിരുത്താമെന്ന് ടിക്ക് ചെയ്യുക.
+	select two or more cells to merge	ഒന്നിപ്പിക്കാൻ രണ്ടോ അതിലധികമോ സെല്ലുകൾ തിരഞ്ഞെടുക്കുക
+	select two or more pictures or shapes first (Shift+click)	ആദ്യം രണ്ടോ അതിലധികമോ ചിത്രങ്ങളോ ആകൃതികളോ തിരഞ്ഞെടുക്കുക (Shift+ക്ലിക്ക്)
+	Select Word	വാക്ക് തിരഞ്ഞെടുക്കുക
+	Select {name}	{name} തിരഞ്ഞെടുക്കുക
+	Select\nRecipients	സ്വീകർത്താക്കളെ\nതിരഞ്ഞെടുക്കുക
+	Selected Fields	തിരഞ്ഞെടുത്ത ഫീൽഡുകൾ
+	Selected text	തിരഞ്ഞെടുത്ത എഴുത്ത്
+	Selection Pane	തിരഞ്ഞെടുക്കൽ പാളി
+	Send the document straight to the system print dialog, or save a copy in another format below.	ഡോക്യുമെന്റ് നേരിട്ട് സിസ്റ്റത്തിന്റെ അച്ചടി ഡയലോഗിലേക്ക് അയയ്ക്കുക, അല്ലെങ്കിൽ താഴെ മറ്റൊരു ഫോർമാറ്റിൽ ഒരു പകർപ്പ് സംരക്ഷിക്കുക.
+	Sentence	വാക്യം
+	Sentence case.	വാക്യരീതിയിലുള്ള അക്ഷരങ്ങൾ.
+	Separate Paragraphs	ഖണ്ഡികകൾ വേർതിരിക്കുക
+	Separate text at	എഴുത്ത് വേർതിരിക്കേണ്ട ഇടം
+	Separate text with	എഴുത്ത് വേർതിരിക്കേണ്ട ചിഹ്നം
+	Separator:	വേർതിരിക്കൽ ചിഹ്നം:
+	Sepia	സെപിയ
+	Sequence name:	ക്രമത്തിന്റെ പേര്:
+	Serbian (Cyrillic)	സെർബിയൻ (സിറിലിക്)
+	Serbian (Latin)	സെർബിയൻ (ലാറ്റിൻ)
+	Series name	സീരീസ് പേര്
+	Series {n}	സീരീസ് {n}
+	Serif	സെരിഫ്
+	Set As Default	സ്വതേയുള്ളതാക്കുക
+	Set as default	സ്വതേയുള്ളതാക്കുക
+	Set As Default (Font)	സ്വതേയുള്ളതാക്കുക (അക്ഷരരൂപം)
+	Set As Default (Page Setup)	സ്വതേയുള്ളതാക്കുക (പേജ് സജ്ജീകരണം)
+	Set As Default (Paragraph)	സ്വതേയുള്ളതാക്കുക (ഖണ്ഡിക)
+	Set as Default Language	സ്വതേയുള്ള ഭാഷയാക്കുക
+	Set Caret	കഴ്സർ വയ്ക്കുക
+	Set Character Formatting	അക്ഷര ഫോർമാറ്റിംഗ് സജ്ജമാക്കുക
+	Set Date	തീയതി സജ്ജമാക്കുക
+	Set Equation	സമവാക്യം സജ്ജമാക്കുക
+	Set left- and first-indent with tabs and backspaces	ടാബുകളും ബാക്ക്സ്പേസുകളും ഉപയോഗിച്ച് ഇടത്, ആദ്യ വരി ഇൻഡന്റുകൾ സജ്ജമാക്കുക
+	Set Numbering Value	അക്കമിടൽ മൂല്യം സജ്ജമാക്കുക
+	Set Paragraph Formatting	ഖണ്ഡികാ ഫോർമാറ്റിംഗ് സജ്ജമാക്കുക
+	Set Proofing Language…	പ്രൂഫിംഗ് ഭാഷ സജ്ജമാക്കുക…
+	Set status	നില സജ്ജമാക്കുക
+	Set the colors in the Text Pane to use custom colors.	ഇഷ്ടാനുസൃത നിറങ്ങൾ ഉപയോഗിക്കാൻ എഴുത്ത് പാളിയിൽ നിറങ്ങൾ സജ്ജമാക്കുക.
+	set your name in File › Options	ഫയൽ › ഓപ്ഷനുകൾ എന്നതിൽ നിങ്ങളുടെ പേര് സജ്ജമാക്കുക
+	Set {row} as History Brush Source	{row} ഹിസ്റ്ററി ബ്രഷിന്റെ ഉറവിടമാക്കുക
+	Setting:	ക്രമീകരണം:
+	Shading	ഷേഡിംഗ്
+	Shadow, glow and soft edges	നിഴൽ, തിളക്കം, മൃദുവായ അരികുകൾ
+	Shape color	ആകൃതിയുടെ നിറം
+	Shape Fill	ആകൃതി നിറയ്ക്കൽ
+	Shape Format	ആകൃതി ഫോർമാറ്റ്
+	Shape Outline	ആകൃതി ബാഹ്യരേഖ
+	Shape Styles	ആകൃതി ശൈലികൾ
+	Sheet {page} of {pages}	ഷീറ്റ് {page} / {pages}
+	Sheets	ഷീറ്റുകൾ
+	Shipping labels	ഷിപ്പിംഗ് ലേബലുകൾ
+	Shortcut key:	കുറുക്കുവഴി കീ:
+	Show alignment guides when moving pictures and shapes	ചിത്രങ്ങളും ആകൃതികളും നീക്കുമ്പോൾ വിന്യാസ ഗൈഡുകൾ കാണിക്കുക
+	Show all	എല്ലാം കാണിക്കുക
+	Show all formatting marks	എല്ലാ ഫോർമാറ്റിംഗ് ചിഹ്നങ്ങളും കാണിക്കുക
+	Show All Levels	എല്ലാ തലങ്ങളും കാണിക്കുക
+	Show all revisions inline	എല്ലാ പുനഃപരിശോധനകളും വരിക്കുള്ളിൽ കാണിക്കുക
+	Show changes at:	മാറ്റങ്ങൾ കാണിക്കേണ്ട തലം:
+	Show changes in:	മാറ്റങ്ങൾ കാണിക്കേണ്ട ഇടം:
+	Show Comments	അഭിപ്രായങ്ങൾ കാണിക്കുക
+	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	കാഴ്ച › മോഡ് മാറ്റുക പോലെ, ഡോക്യുമെന്റുകൾ വിപരീത നിറങ്ങളിൽ കാണിക്കുക. സംരക്ഷിക്കലിനും അച്ചടിക്കും PDF-കൾക്കും മാറ്റമില്ല.
+	Show every bibliography field	എല്ലാ ഗ്രന്ഥസൂചി ഫീൽഡുകളും കാണിക്കുക
+	Show favorite fonts	പ്രിയപ്പെട്ട അക്ഷരരൂപങ്ങൾ കാണിക്കുക
+	Show First Line Only	ആദ്യ വരി മാത്രം കാണിക്കുക
+	Show Font Classes	അക്ഷരരൂപ വിഭാഗങ്ങൾ കാണിക്കുക
+	Show fonts similar to {row}	{row} എന്നതിന് സമാനമായ അക്ഷരരൂപങ്ങൾ കാണിക്കുക
+	Show in one column	ഒരു നിരയിൽ കാണിക്കുക
+	Show in the Styles gallery	ശൈലി ഗാലറിയിൽ കാണിക്കുക
+	Show in two columns	രണ്ട് നിരകളിൽ കാണിക്കുക
+	Show its list number	ഇതിന്റെ ലിസ്റ്റ് നമ്പർ കാണിക്കുക
+	Show its number relative to this field	ഈ ഫീൽഡിന് ആപേക്ഷികമായി ഇതിന്റെ നമ്പർ കാണിക്കുക
+	Show its number with all higher levels	എല്ലാ ഉയർന്ന തലങ്ങളോടും കൂടി ഇതിന്റെ നമ്പർ കാണിക്കുക
+	Show KeyTips (Alt or F10)	കീ സൂചനകൾ കാണിക്കുക (Alt അല്ലെങ്കിൽ F10)
+	Show less	കുറച്ച് കാണിക്കുക
+	Show Level	തലം കാണിക്കുക
+	Show Level 1	തലം 1 കാണിക്കുക
+	Show Level 2	തലം 2 കാണിക്കുക
+	Show Level 3	തലം 3 കാണിക്കുക
+	Show Level 4	തലം 4 കാണിക്കുക
+	Show Level 5	തലം 5 കാണിക്കുക
+	Show Level 6	തലം 6 കാണിക്കുക
+	Show Level 7	തലം 7 കാണിക്കുക
+	Show Level 8	തലം 8 കാണിക്കുക
+	Show Level 9	തലം 9 കാണിക്കുക
+	Show Markup	അടയാളപ്പെടുത്തലുകൾ കാണിക്കുക
+	Show more	കൂടുതൽ കാണിക്കുക
+	Show Notes	കുറിപ്പുകൾ കാണിക്കുക
+	Show only comments and formatting in balloons	ബലൂണുകളിൽ അഭിപ്രായങ്ങളും ഫോർമാറ്റിംഗും മാത്രം കാണിക്കുക
+	Show only records that will be merged	മെർജ് ചെയ്യുന്ന റെക്കോർഡുകൾ മാത്രം കാണിക്കുക
+	Show or Hide Style	ശൈലി കാണിക്കുക അല്ലെങ്കിൽ മറയ്ക്കുക
+	Show Quick Access Toolbar	ദ്രുത പ്രവേശന ടൂൾബാർ കാണിക്കുക
+	Show replace	മാറ്റിസ്ഥാപിക്കൽ കാണിക്കുക
+	Show revisions in balloons	പുനഃപരിശോധനകൾ ബലൂണുകളിൽ കാണിക്കുക
+	Show similar fonts	സമാന അക്ഷരരൂപങ്ങൾ കാണിക്കുക
+	Show styles	ശൈലികൾ കാണിക്കുക
+	Show Text Formatting	എഴുത്തിന്റെ ഫോർമാറ്റിംഗ് കാണിക്കുക
+	Show the community button in the title bar	ശീർഷക ബാറിൽ കമ്മ്യൂണിറ്റി ബട്ടൺ കാണിക്കുക
+	Show the equation in the line of text	സമവാക്യം എഴുത്തിന്റെ വരിയിൽ കാണിക്കുക
+	Show the equation on a line of its own	സമവാക്യം സ്വന്തം വരിയിൽ കാണിക്കുക
+	Show the mini toolbar when text is selected	എഴുത്ത് തിരഞ്ഞെടുക്കുമ്പോൾ മിനി ടൂൾബാർ കാണിക്കുക
+	Show the ribbon	റിബൺ കാണിക്കുക
+	Show the Start screen when WordCraft starts	WordCraft തുടങ്ങുമ്പോൾ ആരംഭ സ്ക്രീൻ കാണിക്കുക
+	Show Variable Fonts	വേരിയബിൾ അക്ഷരരൂപങ്ങൾ കാണിക്കുക
+	Show variable fonts	വേരിയബിൾ അക്ഷരരൂപങ്ങൾ കാണിക്കുക
+	Show {row}	{row} കാണിക്കുക
+	Show/Hide ¶	കാണിക്കുക/മറയ്ക്കുക ¶
+	Show\nComments	അഭിപ്രായങ്ങൾ\nകാണിക്കുക
+	Showing the first {count} items.	ആദ്യത്തെ {count} ഇനങ്ങൾ കാണിക്കുന്നു.
+	Shown as {fonts} · {publisher}	{fonts} ആയി കാണിക്കുന്നു · {publisher}
+	Shown in substitute fonts. Click for details.	പകരമുള്ള അക്ഷരരൂപങ്ങളിൽ കാണിക്കുന്നു. വിശദാംശങ്ങൾക്ക് ക്ലിക്ക് ചെയ്യുക.
+	Shows a tree: each item below the item it belongs to.	ഒരു വൃക്ഷഘടന കാണിക്കുന്നു: ഓരോ ഇനവും അത് ഉൾപ്പെടുന്ന ഇനത്തിന് താഴെ.
+	Shows items around a central idea: the first item is the centre.	ഒരു കേന്ദ്ര ആശയത്തിന് ചുറ്റും ഇനങ്ങൾ കാണിക്കുന്നു: ആദ്യ ഇനമാണ് കേന്ദ്രം.
+	Shows items of equal weight as blocks in rows.	തുല്യ പ്രാധാന്യമുള്ള ഇനങ്ങൾ വരികളിലെ ബ്ലോക്കുകളായി കാണിക്കുന്നു.
+	Shows overlapping ideas as overlapping circles.	പരസ്പരം കൂടിച്ചേരുന്ന ആശയങ്ങൾ കൂടിച്ചേരുന്ന വൃത്തങ്ങളായി കാണിക്കുന്നു.
+	Shows parts of a whole as quadrants.	ഒരു പൂർണ്ണതയുടെ ഭാഗങ്ങൾ നാല് ഖണ്ഡങ്ങളായി കാണിക്കുന്നു.
+	Shows parts that build on each other, largest at the bottom.	ഒന്നിനുമേൽ ഒന്നായി പണിയുന്ന ഭാഗങ്ങൾ കാണിക്കുന്നു, ഏറ്റവും വലുത് താഴെ.
+	Shows steps in order, left to right, with arrows between them.	ഘട്ടങ്ങൾ ക്രമത്തിൽ, ഇടത്തുനിന്ന് വലത്തോട്ട്, ഇടയിൽ അമ്പുകളോടെ കാണിക്കുന്നു.
+	Shows steps that repeat, around a circle.	ആവർത്തിക്കുന്ന ഘട്ടങ്ങൾ ഒരു വൃത്തത്തിന് ചുറ്റും കാണിക്കുന്നു.
+	Shrink Font 1 Point	അക്ഷരവലുപ്പം 1 പോയിന്റ് കുറയ്ക്കുക
+	Shrink text	എഴുത്ത് ചെറുതാക്കുക
+	Side to Side	വശം വശമായി
+	Side\nto Side	വശം\nവശമായി
+	Sides of a right triangle	മട്ടത്രികോണത്തിന്റെ വശങ്ങൾ
+	Signature Line	ഒപ്പിനുള്ള വരി
+	Similar fonts	സമാന അക്ഷരരൂപങ്ങൾ
+	Simple Frame	ലളിതമായ ഫ്രെയിം
+	Sine and cosine series of f(x)	f(x)-ന്റെ സൈൻ, കൊസൈൻ ശ്രേണി
+	Sine Function	സൈൻ ഫംഗ്ഷൻ
+	Sine theta	സൈൻ തീറ്റ
+	Singapore	സിംഗപ്പൂർ
+	Single	ഒറ്റ
+	Single Brackets	ഒറ്റ ബ്രാക്കറ്റുകൾ
+	Single Closing Quote	അവസാന ഒറ്റ ഉദ്ധരണി ചിഹ്നം
+	Single label	ഒറ്റ ലേബൽ
+	Single Left Angle	ഒറ്റ ഇടത് കോൺ ബ്രാക്കറ്റ്
+	Single Left Bar	ഒറ്റ ഇടത് ലംബരേഖ
+	Single Left Brace	ഒറ്റ ഇടത് ചുരുൾ ബ്രാക്കറ്റ്
+	Single Left Bracket	ഒറ്റ ഇടത് ചതുര ബ്രാക്കറ്റ്
+	Single Left Parenthesis	ഒറ്റ ഇടത് വൃത്ത ബ്രാക്കറ്റ്
+	Single Opening Quote	ആരംഭ ഒറ്റ ഉദ്ധരണി ചിഹ്നം
+	Single Right Brace	ഒറ്റ വലത് ചുരുൾ ബ്രാക്കറ്റ്
+	Single Right Bracket	ഒറ്റ വലത് ചതുര ബ്രാക്കറ്റ്
+	Single Right Parenthesis	ഒറ്റ വലത് വൃത്ത ബ്രാക്കറ്റ്
+	Single Spacing	ഒറ്റ വരി അകലം
+	Site name	സൈറ്റിന്റെ പേര്
+	Size (pt):	വലുപ്പം (pt):
+	Size and Crop…	വലുപ്പവും ക്രോപ്പും…
+	Sketchbook	സ്കെച്ച്ബുക്ക്
+	Skewed Fraction	ചരിഞ്ഞ ഭിന്നസംഖ്യ
+	Skip citations & bibliography	അവലംബങ്ങളും ഗ്രന്ഥസൂചിയും ഒഴിവാക്കുക
+	Skip Citations and Bibliography	അവലംബങ്ങളും ഗ്രന്ഥസൂചിയും ഒഴിവാക്കുക
+	Skip Record If	റെക്കോർഡ് ഒഴിവാക്കേണ്ട വ്യവസ്ഥ
+	Skip Record If…	റെക്കോർഡ് ഒഴിവാക്കേണ്ട വ്യവസ്ഥ…
+	Skip Tour	പരിചയപ്പെടുത്തൽ ഒഴിവാക്കുക
+	Slab Serif	സ്ലാബ് സെരിഫ്
+	Slant Down	താഴേക്ക് ചരിവ്
+	Slant Up	മുകളിലേക്ക് ചരിവ്
+	Slide {label}	സ്ലൈഡ് {label}
+	Slider	സ്ലൈഡർ
+	Slovak	സ്ലോവാക്
+	Slovenian	സ്ലോവേനിയൻ
+	Slow	പതുക്കെ
+	Small caps	ചെറിയ വലിയക്ഷരം
+	Small change	ചെറിയ മാറ്റം
+	Smaller Thumbnails	ചെറിയ ലഘുചിത്രങ്ങൾ
+	Smart quotes instead of straight quotes	നേരായ ഉദ്ധരണി ചിഹ്നങ്ങൾക്ക് പകരം സ്മാർട്ട് ഉദ്ധരണി ചിഹ്നങ്ങൾ
+	SmartArt Design	SmartArt ഡിസൈൻ
+	SmartArt Styles	SmartArt ശൈലികൾ
+	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	സുഗമമായ സ്ക്രോളിംഗും സൂമിംഗും, പതുക്കെ തെളിഞ്ഞുവരുന്ന മെനുകളും ബട്ടണുകളും. ഓഫാണെങ്കിൽ എല്ലാ മാറ്റവും ഉടനടി കാണിക്കും.
+	Soft Edge	മൃദുവായ അരിക്
+	Soft Edges	മൃദുവായ അരികുകൾ
+	Soft Glow	മൃദുവായ തിളക്കം
+	Soft gray	മൃദു ചാരനിറം
+	Soft green	മൃദു പച്ച
+	Solid Accent	കട്ട ഊന്നൽ
+	Solid fill	കട്ട നിറയ്ക്കൽ
+	Solid line	തുടർച്ചയായ രേഖ
+	Some preferences were reset	ചില മുൻഗണനകൾ പുനഃസജ്ജമാക്കി
+	Sometimes	ചിലപ്പോൾ
+	Sort by:	അടുക്കൽ ക്രമം:
+	Sort by: {sort}	അടുക്കൽ ക്രമം: {sort}
+	Sort order:	ക്രമം:
+	Sort Recipients	സ്വീകർത്താക്കളെ അടുക്കുക
+	Source code: github.com/storytold/wordcraft	സോഴ്സ് കോഡ്: github.com/storytold/wordcraft
+	Source Manager	ഉറവിട മാനേജർ
+	Source type:	ഉറവിട തരം:
+	Sources in this document:	ഈ ഡോക്യുമെന്റിലെ ഉറവിടങ്ങൾ:
+	South	തെക്ക്
+	South Africa	ദക്ഷിണാഫ്രിക്ക
+	Space	സ്പേസ്
+	Space after	ശേഷമുള്ള അകലം
+	Space after: {pt} pt	ശേഷമുള്ള അകലം: {pt} pt
+	Space before	മുമ്പുള്ള അകലം
+	Space before: {pt} pt	മുമ്പുള്ള അകലം: {pt} pt
+	Spacing (pt):	അകലം (pt):
+	Spacing after	ശേഷമുള്ള അകലം
+	Spacing before	മുമ്പുള്ള അകലം
+	Spain	സ്പെയിൻ
+	Spanish (Latin America)	സ്പാനിഷ് (ലാറ്റിൻ അമേരിക്ക)
+	Spanish (Mexico)	സ്പാനിഷ് (മെക്സിക്കോ)
+	Spanish (Spain)	സ്പാനിഷ് (സ്പെയിൻ)
+	Spanish (Uruguay)	സ്പാനിഷ് (ഉറുഗ്വേ)
+	Sparse Matrices	വിരള മാട്രിക്സുകൾ
+	Special Characters	പ്രത്യേക അക്ഷരങ്ങൾ
+	Specify height	ഉയരം വ്യക്തമാക്കുക
+	Speech	സംസാരം
+	Spelling & Grammar	അക്ഷരത്തെറ്റും വ്യാകരണവും
+	Spelling &\nGrammar	അക്ഷരത്തെറ്റും\nവ്യാകരണവും
+	Spelling and grammar are checked in {language}.	അക്ഷരത്തെറ്റും വ്യാകരണവും പരിശോധിക്കുന്ന ഭാഷ: {language}.
+	Spelling Suggestions	അക്ഷരത്തെറ്റ് തിരുത്തൽ നിർദ്ദേശങ്ങൾ
+	Spike	ശേഖരം
+	Split Cells	സെല്ലുകൾ വിഭജിക്കുക
+	Split Lines into Paragraphs	വരികൾ ഖണ്ഡികകളായി വിഭജിക്കുക
+	Split Table	പട്ടിക വിഭജിക്കുക
+	Spreadsheet Table	സ്പ്രെഡ്ഷീറ്റ് പട്ടിക
+	Square Root	വർഗമൂലം
+	Square Root with Degree	കൃതിയുള്ള വർഗമൂലം
+	Square Union	ചതുര യോഗം
+	Stack Object	അടുക്കിയ ഒബ്ജക്റ്റ്
+	Stack Object (Three)	അടുക്കിയ ഒബ്ജക്റ്റ് (മൂന്ന്)
+	Stacked Bar	അടുക്കിയ ബാർ
+	Stacked Column	അടുക്കിയ സ്തംഭം
+	Stacked Fraction	അടുക്കിയ ഭിന്നസംഖ്യ
+	Stacked, no bar	അടുക്കിയത്, വരയില്ലാതെ
+	Standard Colors	അടിസ്ഥാന നിറങ്ങൾ
+	Start Enforcing Protection	പരിരക്ഷ നടപ്പാക്കിത്തുടങ്ങുക
+	Start Mail Merge	മെയിൽ മെർജ് തുടങ്ങുക
+	Start Mail\nMerge	മെയിൽ മെർജ്\nതുടങ്ങുക
+	Start-up	ആരംഭം
+	State	സംസ്ഥാനം
+	Statement	സ്റ്റേറ്റ്മെന്റ്
+	Status bar	സ്റ്റാറ്റസ് ബാർ
+	Status bar count:	സ്റ്റാറ്റസ് ബാറിലെ എണ്ണം:
+	Status count	സ്റ്റാറ്റസ് എണ്ണം
+	Still rendering…	ഇപ്പോഴും റെൻഡർ ചെയ്യുന്നു…
+	Stop color	സ്റ്റോപ്പ് നിറം
+	Stop Protection	പരിരക്ഷ നിർത്തുക
+	Stop Reading	വായന നിർത്തുക
+	Stop Recording	റെക്കോർഡിംഗ് നിർത്തുക
+	Stop recording first	ആദ്യം റെക്കോർഡിംഗ് നിർത്തുക
+	Stopped	നിർത്തി
+	Straight Arrow Connector	നേരായ അമ്പ് കണക്റ്റർ
+	Straight Connector	നേരായ കണക്റ്റർ
+	Strict Export Report	കർശന കയറ്റുമതി റിപ്പോർട്ട്
+	Stroke {n} of {total}	വര {n} / {total}
+	Strong	ശക്തം
+	Structure Actions	ഘടനാ പ്രവർത്തനങ്ങൾ
+	Structures	ഘടനകൾ
+	Studio cover	സ്റ്റുഡിയോ മുഖപേജ്
+	Studio handbook	സ്റ്റുഡിയോ കൈപ്പുസ്തകം
+	Style based on:	ശൈലിയുടെ അടിസ്ഥാനം:
+	Style Color	ശൈലി നിറം
+	Style Inspector	ശൈലി പരിശോധകം
+	Style name:	ശൈലിയുടെ പേര്:
+	Style Set	ശൈലി സെറ്റ്
+	Style Sets	ശൈലി സെറ്റുകൾ
+	Style: APA	ശൈലി: APA
+	Style: {style}	ശൈലി: {style}
+	Styles Pane	ശൈലി പാളി
+	Styles Pane Position	ശൈലി പാളിയുടെ സ്ഥാനം
+	Styles:	ശൈലികൾ:
+	Subentry:	ഉപ എൻട്രി:
+	Subject:	വിഷയം:
+	Submit print job	അച്ചടി ജോലി സമർപ്പിക്കുക
+	Submitting print job…	അച്ചടി ജോലി സമർപ്പിക്കുന്നു…
+	Subpixel (LCD)	സബ്പിക്സൽ (LCD)
+	Subscript-Superscript	കീഴക്ഷരം-മേലക്ഷരം
+	Subscripts and Superscripts	കീഴക്ഷരങ്ങളും മേലക്ഷരങ്ങളും
+	Subset:	ഉപഗണം:
+	Subtle Emphasis	നേരിയ ഊന്നൽ
+	Subtle Reference	നേരിയ റഫറൻസ്
+	Success	വിജയിച്ചു
+	Suggested	നിർദ്ദേശിച്ചവ
+	Suggestions	നിർദ്ദേശങ്ങൾ
+	Sum	തുക
+	Sum of cosines	കൊസൈനുകളുടെ തുക
+	Sum or difference of sines	സൈനുകളുടെ തുക അല്ലെങ്കിൽ വ്യത്യാസം
+	Summation	സങ്കലനം
+	Summation from 0 to n	0 മുതൽ n വരെയുള്ള സങ്കലനം
+	Summation over binomials	ദ്വിപദങ്ങളുടെ സങ്കലനം
+	Summation with Limits	സീമകളുള്ള സങ്കലനം
+	Summation with Lower Limit	കീഴ്‌സീമയുള്ള സങ്കലനം
+	Summation with Subscript Limit	കീഴക്ഷര സീമയുള്ള സങ്കലനം
+	Summation with Subscript-Superscript Limits	കീഴക്ഷര-മേലക്ഷര സീമകളുള്ള സങ്കലനം
+	Summations	സങ്കലനങ്ങൾ
+	Suppress line numbers	വരി നമ്പറുകൾ ഒഴിവാക്കുക
+	Surface Integral	ഉപരിതല സമാകലം
+	Surface Integral with Limits	സീമകളുള്ള ഉപരിതല സമാകലം
+	Surface Integral with Stacked Limits	മുകളിലും താഴെയും സീമകളുള്ള ഉപരിതല സമാകലം
+	Swahili	സ്വാഹിലി
+	Swap footnotes and endnotes	അടിക്കുറിപ്പുകളും അവസാനക്കുറിപ്പുകളും പരസ്പരം മാറ്റുക
+	swatch, palette	സ്വാച്ച്, പാലറ്റ്, നിറക്കൂട്ട്
+	Swedish	സ്വീഡിഷ്
+	Switch Modes	മോഡ് മാറ്റുക
+	Switch Windows	വിൻഡോ മാറ്റുക
+	Switch\nModes	മോഡ്\nമാറ്റുക
+	Switch\nWindows	വിൻഡോ\nമാറ്റുക
+	Switzerland	സ്വിറ്റ്സർലൻഡ്
+	Symbol…	ചിഹ്നം…
+	Synchronous Scrolling	ഒരുമിച്ചുള്ള സ്ക്രോളിംഗ്
+	Synonyms	പര്യായപദങ്ങൾ
+	Syria	സിറിയ
+numerals	System	സിസ്റ്റം
+	System dictionary	സിസ്റ്റം നിഘണ്ടു
+	Tab Character	ടാബ് അക്ഷരം
+	Tab character	ടാബ് അക്ഷരം
+	Tab characters	ടാബ് അക്ഷരങ്ങൾ
+	Tab leader:	ടാബ് ലീഡർ:
+	Tab stop position:	ടാബ് സ്റ്റോപ്പ് സ്ഥാനം:
+	Tab stops to be cleared:	മായ്ക്കേണ്ട ടാബ് സ്റ്റോപ്പുകൾ:
+	Table Column Width	പട്ടികയിലെ നിരയുടെ വീതി
+	Table Design	പട്ടിക ഡിസൈൻ
+	Table direction	പട്ടികയുടെ ദിശ
+	Table direction:	പട്ടികയുടെ ദിശ:
+	Table Grid	പട്ടിക ഗ്രിഡ്
+	Table gridlines	പട്ടിക ഗ്രിഡ്‌ലൈനുകൾ
+	Table Layout	പട്ടിക ലേഔട്ട്
+	Table of Authorities	പ്രമാണസ്രോതസ്സുകളുടെ പട്ടിക
+	Table of Contents	ഉള്ളടക്കപ്പട്ടിക
+	Table of Contents Options	ഉള്ളടക്കപ്പട്ടിക ഓപ്ഷനുകൾ
+	Table of Contents Styles	ഉള്ളടക്കപ്പട്ടിക ശൈലികൾ
+	Table of Figures	ചിത്രങ്ങളുടെ പട്ടിക
+	Table of\nContents	ഉള്ളടക്ക\nപട്ടിക
+	Table Properties	പട്ടിക പ്രോപ്പർട്ടികൾ
+	Table Properties…	പട്ടിക പ്രോപ്പർട്ടികൾ…
+	Table Row Border	പട്ടിക വരിയുടെ അതിര്
+	Table Row Height	പട്ടികയിലെ വരിയുടെ ഉയരം
+	Table size	പട്ടികയുടെ വലുപ്പം
+	Table Style Options	പട്ടിക ശൈലി ഓപ്ഷനുകൾ
+	Table style preview	പട്ടിക ശൈലി പ്രിവ്യൂ
+	Table Styles	പട്ടിക ശൈലികൾ
+	Table styles are edited from Table Design.	പട്ടിക ശൈലികൾ തിരുത്തുന്നത് പട്ടിക ഡിസൈനിൽ നിന്നാണ്.
+	Tabs…	ടാബുകൾ…
+	Tabular List	പട്ടികാരൂപ ലിസ്റ്റ്
+	Tag	ടാഗ്
+	Taiwan	തായ്‌വാൻ
+	Take the last match on the page	പേജിലെ അവസാന പൊരുത്തം എടുക്കുക
+	Tamil	തമിഴ്
+	Tangent formula	ടാൻജന്റ് സൂത്രവാക്യം
+	Tangent Function	ടാൻജന്റ് ഫംഗ്ഷൻ
+	Task Panes	ടാസ്ക് പാളികൾ
+	TC entry fields	TC എൻട്രി ഫീൽഡുകൾ
+	Teal	നീലപ്പച്ച
+	Technology	സാങ്കേതികവിദ്യ
+	Tell me when a document's missing fonts can be downloaded	ഒരു ഡോക്യുമെന്റിൽ ഇല്ലാത്ത അക്ഷരരൂപങ്ങൾ ഡൗൺലോഡ് ചെയ്യാനാകുമ്പോൾ എന്നെ അറിയിക്കുക
+	Telugu	തെലുങ്ക്
+	Template	ടെംപ്ലേറ്റ്
+	Templates and Add-ins	ടെംപ്ലേറ്റുകളും ആഡ്-ഇന്നുകളും
+	Templates you save in your templates folder show up here.	നിങ്ങളുടെ ടെംപ്ലേറ്റ് ഫോൾഡറിൽ സംരക്ഷിക്കുന്ന ടെംപ്ലേറ്റുകൾ ഇവിടെ കാണാം.
+	Text Box	എഴുത്ത് ബോക്സ്
+	Text box frame	എഴുത്ത് ബോക്സ് ഫ്രെയിം
+	Text boxes	എഴുത്ത് ബോക്സുകൾ
+	text boxes can't go inside a text box	എഴുത്ത് ബോക്സുകൾ മറ്റൊരു എഴുത്ത് ബോക്സിനുള്ളിൽ വയ്ക്കാനാവില്ല
+	Text cursor	എഴുത്ത് കഴ്സർ
+	Text Direction	എഴുത്തിന്റെ ദിശ
+	Text direction	എഴുത്തിന്റെ ദിശ
+	Text Effects	എഴുത്ത് ഇഫക്റ്റുകൾ
+	Text Effects and Typography	എഴുത്ത് ഇഫക്റ്റുകളും ടൈപ്പോഗ്രഫിയും
+	Text Fill	എഴുത്ത് നിറയ്ക്കൽ
+	Text from File	ഫയലിൽ നിന്നുള്ള എഴുത്ത്
+	Text Highlight Color	എഴുത്ത് ഹൈലൈറ്റ് നിറം
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	ഇല്ലാത്ത അക്ഷരരൂപത്തിലുള്ള എഴുത്ത് മറ്റൊരു അക്ഷരരൂപത്തിലാണ് കാണിക്കുന്നത്, അതിനാൽ അത് എഴുതിയതുപോലെ കാണണമെന്നില്ല. ഡൗൺലോഡുകൾ സൗജന്യമാണ്.
+	Text indent at:	എഴുത്തിന്റെ ഇൻഡന്റ്:
+	Text of the nearest paragraph with a given style (running headers)	നൽകിയ ശൈലിയുള്ള ഏറ്റവും അടുത്ത ഖണ്ഡികയിലെ എഴുത്ത് (തുടർ ഹെഡറുകൾ)
+	Text Outline	എഴുത്ത് ബാഹ്യരേഖ
+	Text over Colon Equal	കോളൻ സമത്തിന് മുകളിൽ എഴുത്ത്
+	Text over Equal	സമത്തിന് മുകളിൽ എഴുത്ത്
+	Text Pane	എഴുത്ത് പാളി
+	Text properties only: Word's number, date and yes-no types aren't offered.	എഴുത്ത് പ്രോപ്പർട്ടികൾ മാത്രം: Word-ലെ സംഖ്യ, തീയതി, അതെ-അല്ല തരങ്ങൾ ലഭ്യമല്ല.
+	Text Size	എഴുത്ത് വലുപ്പം
+	Text size	എഴുത്ത് വലുപ്പം
+	Text snaps to characters	എഴുത്ത് അക്ഷരങ്ങളുമായി ചേർന്നുനിൽക്കും
+	Text to display:	കാണിക്കേണ്ട എഴുത്ത്:
+	Text Wrapping	എഴുത്ത് ചുറ്റും നിരത്തൽ
+	Text wrapping	എഴുത്ത് ചുറ്റും നിരത്തൽ
+	text, type	എഴുത്ത്, ടെക്സ്റ്റ്, ടൈപ്പ്
+	Text\nBox	എഴുത്ത്\nബോക്സ്
+	Text\nDirection	എഴുത്തിന്റെ\nദിശ
+	Thai	തായ്
+	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	ആ ഫോർമാറ്റ് എല്ലാം നിലനിർത്തില്ല, അതിനാൽ ഡോക്യുമെന്റ് ഇപ്പോഴും തുറന്നിരിക്കുന്നു. തുടരാൻ അത് Word ഡോക്യുമെന്റായി (.docx) സംരക്ഷിക്കുക.
+	That password isn't right. Check it (passwords are case-sensitive) and try again.	ആ പാസ്‌വേഡ് ശരിയല്ല. അത് പരിശോധിച്ച് (പാസ്‌വേഡിൽ വലിയ-ചെറിയ അക്ഷരവ്യത്യാസം പ്രധാനമാണ്) വീണ്ടും ശ്രമിക്കുക.
+	That place is no longer in the document.	ആ സ്ഥാനം ഇപ്പോൾ ഡോക്യുമെന്റിലില്ല.
+	The app	ആപ്പ്
+	The clipboard is empty.	ക്ലിപ്പ്ബോർഡ് ശൂന്യമാണ്.
+	the Clipboard pane is empty	ക്ലിപ്പ്ബോർഡ് പാളി ശൂന്യമാണ്
+	The comment was removed. Its draft could not be saved.	അഭിപ്രായം നീക്കം ചെയ്തു. അതിന്റെ ഡ്രാഫ്റ്റ് സംരക്ഷിക്കാനായില്ല.
+	the cursor isn't in a table	കഴ്സർ പട്ടികയിലല്ല
+	The date it is today	ഇന്നത്തെ തീയതി
+	The document has no bookmarks yet.	ഡോക്യുമെന്റിൽ ഇതുവരെ ബുക്ക്‌മാർക്കുകളൊന്നുമില്ല.
+	the document is protected	ഡോക്യുമെന്റ് പരിരക്ഷിതമാണ്
+	The document is read only, except for regions marked editable.	തിരുത്താവുന്നതായി അടയാളപ്പെടുത്തിയ ഭാഗങ്ങളൊഴികെ, ഡോക്യുമെന്റ് വായിക്കാൻ മാത്രമുള്ളതാണ്.
+	The document or selection changed. Check again to continue.	ഡോക്യുമെന്റോ തിരഞ്ഞെടുത്തതോ മാറി. തുടരാൻ വീണ്ടും പരിശോധിക്കുക.
+	The document will be saved with a password. Save it to protect it.	ഡോക്യുമെന്റ് പാസ്‌വേഡോടെ സംരക്ഷിക്കും. പരിരക്ഷിക്കാൻ അത് സംരക്ഷിക്കുക.
+	The document you are editing keeps the names and dates; only the saved file leaves them out.	നിങ്ങൾ തിരുത്തുന്ന ഡോക്യുമെന്റിൽ പേരുകളും തീയതികളും നിലനിൽക്കും; സംരക്ഷിച്ച ഫയലിൽ മാത്രമാണ് അവ ഒഴിവാക്കുന്നത്.
+	The expression is too big	എക്സ്പ്രഷൻ വളരെ വലുതാണ്
+	The file is missing	ഫയൽ കാണാനില്ല
+	The Find what text is longer than {max} characters	കണ്ടെത്തേണ്ട എഴുത്തിന് {max} അക്ഷരങ്ങളിൽ കൂടുതൽ നീളമുണ്ട്
+	the first section has no section before it to link to	ആദ്യ വിഭാഗത്തിന് ലിങ്ക് ചെയ്യാൻ അതിന് മുമ്പ് മറ്റൊരു വിഭാഗമില്ല
+	The font list is ready.	അക്ഷരരൂപ ലിസ്റ്റ് തയ്യാറാണ്.
+	The margins don't fit on a page this size; make the margins smaller first.	ഈ വലുപ്പമുള്ള പേജിൽ മാർജിനുകൾ ഒതുങ്ങില്ല; ആദ്യം മാർജിനുകൾ ചെറുതാക്കുക.
+	The new style takes the formatting of the current paragraph.	പുതിയ ശൈലി നിലവിലെ ഖണ്ഡികയുടെ ഫോർമാറ്റിംഗ് എടുക്കും.
+	The newest {shown} of {total}	{total} എണ്ണത്തിൽ ഏറ്റവും പുതിയ {shown}
+	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.	Normal ടെംപ്ലേറ്റ് വായിക്കാനായില്ല, അതിനാൽ ഈ ഡോക്യുമെന്റ് WordCraft-ന്റെ അന്തർനിർമ്മിത ഫോർമാറ്റിംഗ് ഉപയോഗിക്കുന്നു.
+	The number must be a divisor of {max}.	സംഖ്യ {max}-ന്റെ ഘടകമായിരിക്കണം.
+	The number must be between 1 and {max}.	സംഖ്യ 1-നും {max}-നും ഇടയിലായിരിക്കണം.
+	the paragraph is empty	ഖണ്ഡിക ശൂന്യമാണ്
+	the paragraph starts with a space	ഖണ്ഡിക സ്പേസിൽ തുടങ്ങുന്നു
+	The password is optional; without it anyone can stop the protection.	പാസ്‌വേഡ് നിർബന്ധമല്ല; അതില്ലെങ്കിൽ ആർക്കും പരിരക്ഷ നിർത്താനാകും.
+	The password is removed. Save the document to keep the change.	പാസ്‌വേഡ് നീക്കം ചെയ്തു. മാറ്റം നിലനിർത്താൻ ഡോക്യുമെന്റ് സംരക്ഷിക്കുക.
+	The picture could not be made	ചിത്രം ഉണ്ടാക്കാനായില്ല
+	The picture could not be read	ചിത്രം വായിക്കാനായില്ല
+	The picture on the clipboard couldn't be read: {error}	ക്ലിപ്പ്ബോർഡിലെ ചിത്രം വായിക്കാനായില്ല: {error}
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	മുൻഗണനാ ഫയലിൽ {paths} എന്നിവയ്ക്ക് നൽകിയിരുന്ന മൂല്യങ്ങൾ {app}-ന് വായിക്കാനാവില്ല. ആ ക്രമീകരണങ്ങൾ സ്വതേയുള്ളവയിലേക്ക് മാറ്റി; നിങ്ങളുടെ ബാക്കി മുൻഗണനകൾ ലോഡ് ചെയ്തു.
+	The preview could not be drawn	പ്രിവ്യൂ വരയ്ക്കാനായില്ല
+	The recipient-list field that fills each part of an address block and greeting line.	വിലാസ ബ്ലോക്കിന്റെയും അഭിവാദ്യ വരിയുടെയും ഓരോ ഭാഗവും പൂരിപ്പിക്കുന്ന, സ്വീകർത്താക്കളുടെ ലിസ്റ്റിലെ ഫീൽഡ്.
+	The spelling and grammar check is complete.	അക്ഷരത്തെറ്റ്, വ്യാകരണ പരിശോധന പൂർത്തിയായി.
+	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft ഉപയോഗിക്കുന്ന അക്ഷരത്തെറ്റ് പരിശോധനാ, ഹൈഫനേഷൻ ഡാറ്റയും അവയുടെ ലൈസൻസുകളും.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} ഭാഷയുടെ അക്ഷരത്തെറ്റ് പരിശോധനാ നിഘണ്ടു വായിക്കാനായില്ല, അതിനാൽ അത് പരിശോധിക്കുന്നില്ല. ഫയൽ: {file}. കാരണം: {reason}
+	the Spike is empty	ശേഖരം ശൂന്യമാണ്
+	The text at the insertion point is marked Do not check spelling or grammar.	കഴ്സർ ഉള്ള സ്ഥാനത്തെ എഴുത്ത് അക്ഷരത്തെറ്റോ വ്യാകരണമോ പരിശോധിക്കരുത് എന്ന് അടയാളപ്പെടുത്തിയിരിക്കുന്നു.
+	The thumbnail could not be made	ലഘുചിത്രം ഉണ്ടാക്കാനായില്ല
+	The time right now	ഇപ്പോഴത്തെ സമയം
+	The update check failed.	അപ്ഡേറ്റ് പരിശോധന പരാജയപ്പെട്ടു.
+	The update could not be installed: {reason}	അപ്ഡേറ്റ് ഇൻസ്റ്റാൾ ചെയ്യാനായില്ല: {reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	അപ്ഡേറ്റ് ഇൻസ്റ്റാൾ ചെയ്തു. പൂർത്തിയാക്കാൻ {app} അടയ്ക്കുക; അത് സ്വയം വീണ്ടും തുടങ്ങും.
+	The {language} dictionary is installed.	{language} നിഘണ്ടു ഇൻസ്റ്റാൾ ചെയ്തു.
+	Theme Colors	തീം നിറങ്ങൾ
+	Theme Fonts	തീം അക്ഷരരൂപങ്ങൾ
+	Theme List	തീം ലിസ്റ്റ്
+	Themes	തീമുകൾ
+	Then add it to WordCraft	തുടർന്ന് അത് WordCraft-ൽ ചേർക്കുക
+	Then by	പിന്നെ അടുക്കേണ്ടത്
+	Then insert:	അപ്പോൾ ചേർക്കേണ്ടത്:
+	There are no macros yet. Record one to add it here.	ഇതുവരെ മാക്രോകളൊന്നുമില്ല. ഇവിടെ ചേർക്കാൻ ഒന്ന് റെക്കോർഡ് ചെയ്യുക.
+	there is no ink to replay	റീപ്ലേ ചെയ്യാൻ മഷിയില്ല
+	there is nothing to undo	പഴയപടിയാക്കാൻ ഒന്നുമില്ല
+	there's no citation after the caret	കഴ്സറിന് ശേഷം അവലംബമില്ല
+	Thesaurus	പര്യായ നിഘണ്ടു
+	These marks show even when Show/Hide ¶ is off.	കാണിക്കുക/മറയ്ക്കുക ¶ ഓഫായിരിക്കുമ്പോഴും ഈ ചിഹ്നങ്ങൾ കാണിക്കും.
+	These merge fields aren't in the recipient list:	ഈ മെർജ് ഫീൽഡുകൾ സ്വീകർത്താക്കളുടെ ലിസ്റ്റിലില്ല:
+	These settings aren't available yet.	ഈ ക്രമീകരണങ്ങൾ ഇതുവരെ ലഭ്യമല്ല.
+	These settings can't be applied yet.	ഈ ക്രമീകരണങ്ങൾ ഇതുവരെ പ്രയോഗിക്കാനാവില്ല.
+	These settings will be used for new documents.	പുതിയ ഡോക്യുമെന്റുകൾക്ക് ഈ ക്രമീകരണങ്ങൾ ഉപയോഗിക്കും.
+	Thick	കട്ടിയുള്ളത്
+	Thick Frame	കട്ടിയുള്ള ഫ്രെയിം
+	Thin	നേർത്തത്
+	This cannot be undone. Your original file stays unchanged.	ഇത് പഴയപടിയാക്കാനാവില്ല. നിങ്ങളുടെ യഥാർത്ഥ ഫയലിന് മാറ്റമുണ്ടാകില്ല.
+	this chart was made in another program: WordCraft shows it but can't edit it	ഈ ചാർട്ട് മറ്റൊരു പ്രോഗ്രാമിൽ ഉണ്ടാക്കിയതാണ്: WordCraft-ന് ഇത് കാണിക്കാനാകും, പക്ഷേ തിരുത്താനാവില്ല
+	This comment is resolved. Reopen it to save the draft.	ഈ അഭിപ്രായം പരിഹരിച്ചതാണ്. ഡ്രാഫ്റ്റ് സംരക്ഷിക്കാൻ അത് വീണ്ടും തുറക്കുക.
+	this diagram can't be edited	ഈ രേഖാചിത്രം തിരുത്താനാവില്ല
+	this diagram was made in another program: WordCraft shows it but can't edit it	ഈ രേഖാചിത്രം മറ്റൊരു പ്രോഗ്രാമിൽ ഉണ്ടാക്കിയതാണ്: WordCraft-ന് ഇത് കാണിക്കാനാകും, പക്ഷേ തിരുത്താനാവില്ല
+	This document	ഈ ഡോക്യുമെന്റ്
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Markdown-ന് ഉൾക്കൊള്ളാനാവാത്ത ഉള്ളടക്കം ഈ ഡോക്യുമെന്റിലുണ്ട്. ഇവിടെ എഴുത്ത് മാറ്റിയാൽ അത് നീക്കം ചെയ്യപ്പെടും; അതിനുശേഷം ഒരു തവണ പഴയപടിയാക്കിയാൽ അത് തിരികെ വരും.
+	This document has no custom properties.	ഈ ഡോക്യുമെന്റിന് ഇഷ്ടാനുസൃത പ്രോപ്പർട്ടികളൊന്നുമില്ല.
+	This document only?	ഈ ഡോക്യുമെന്റ് മാത്രമോ?
+	This field has no options.	ഈ ഫീൽഡിന് ഓപ്ഷനുകളൊന്നുമില്ല.
+	This flag is not supported	ഈ ഫ്ലാഗ് പിന്തുണയ്ക്കുന്നില്ല
+	This folder can't be read: {error}	ഈ ഫോൾഡർ വായിക്കാനാവില്ല: {error}
+	This font has no characters to show.	ഈ അക്ഷരരൂപത്തിൽ കാണിക്കാൻ അക്ഷരങ്ങളൊന്നുമില്ല.
+	This is not a valid regular expression	ഇത് സാധുവായ റെഗുലർ എക്സ്പ്രഷനല്ല
+	this item is already at the top level	ഈ ഇനം ഇതിനകം ഏറ്റവും മുകളിലെ തലത്തിലാണ്
+	This page	ഈ പേജ്
+	This password type isn't supported.	ഈ തരം പാസ്‌വേഡ് പിന്തുണയ്ക്കുന്നില്ല.
+	This point forward	ഇവിടം മുതൽ മുന്നോട്ട്
+	This section	ഈ വിഭാഗം
+	this session has no Normal template (headless or without preferences)	ഈ സെഷനിൽ Normal ടെംപ്ലേറ്റ് ഇല്ല (വിൻഡോയില്ലാതെ അല്ലെങ്കിൽ മുൻഗണനകളില്ലാതെ)
+	this session has no Normal template (headless or without preferences): use "scope": "document"	ഈ സെഷനിൽ Normal ടെംപ്ലേറ്റ് ഇല്ല (വിൻഡോയില്ലാതെ അല്ലെങ്കിൽ മുൻഗണനകളില്ലാതെ): "scope": "document" ഉപയോഗിക്കുക
+	this text box is already linked: break the link first	ഈ എഴുത്ത് ബോക്സ് ഇതിനകം ലിങ്ക് ചെയ്തതാണ്: ആദ്യം ലിങ്ക് വിച്ഛേദിക്കുക
+	This wildcard pattern can't be searched for	ഈ വൈൽഡ്കാർഡ് പാറ്റേൺ തിരയാനാവില്ല
+	Three	മൂന്ന്
+	Through	ഉള്ളിലൂടെ
+	Tight	ഇറുകിയത്
+	Tilde	ടിൽഡ്
+	Times	മടങ്ങ്
+	Tip	സൂചന
+	Tips ({n})	സൂചനകൾ ({n})
+preview	Title	ശീർഷകം
+	Title Bar	ശീർഷക ബാർ
+	Title from the document properties	ഡോക്യുമെന്റ് പ്രോപ്പർട്ടികളിലെ ശീർഷകം
+	Title:	ശീർഷകം:
+	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word ഡോക്യുമെന്റുകൾ സ്വതേ WordCraft-ൽ തുറക്കാൻ: Finder-ൽ ഒന്ന് തിരഞ്ഞെടുക്കുക, File › Get Info തിരഞ്ഞെടുക്കുക, Open with എന്നതിന് കീഴിൽ WordCraft തിരഞ്ഞെടുക്കുക, തുടർന്ന് Change All ക്ലിക്ക് ചെയ്യുക.
+	To:	വരെ:
+	TOA Heading	പ്രമാണസ്രോതസ്സ് പട്ടികയുടെ തലക്കെട്ട്
+	TOC Heading	ഉള്ളടക്കപ്പട്ടികയുടെ തലക്കെട്ട്
+	TOC {n}	ഉള്ളടക്കപ്പട്ടിക {n}
+	Today	ഇന്ന്
+	tOGGLE cASE	വലിയ/ചെറിയ അക്ഷരം തിരിച്ചിടുക
+	Toggle Check Box	ചെക്ക്ബോക്സ് ഓൺ/ഓഫ് ചെയ്യുക
+	Toggle Field Codes	ഫീൽഡ് കോഡുകൾ കാണിക്കുക/മറയ്ക്കുക
+	Toggle Unicode Character	അക്ഷരവും Unicode കോഡും പരസ്പരം മാറ്റുക
+	Top and Bottom	മുകളിലും താഴെയും
+	Top Border	മുകളിലെ അതിര്
+	Top left	മുകളിൽ ഇടത്
+	Top Left Cell	മുകളിൽ ഇടത് സെൽ
+	Top Margin	മുകളിലെ മാർജിൻ
+	Top of Page	പേജിന്റെ മുകളിൽ
+	Top of the Document	ഡോക്യുമെന്റിന്റെ മുകൾഭാഗം
+	Top right	മുകളിൽ വലത്
+	Top Right Cell	മുകളിൽ വലത് സെൽ
+	Total Row	ആകെത്തുക വരി
+	Touchpad scroll speed:	ടച്ച്പാഡ് സ്ക്രോൾ വേഗത:
+	trace, vectorize	ട്രേസ്, പകർത്തിവരയ്ക്കുക, വെക്റ്ററാക്കുക
+	Track Changes	മാറ്റങ്ങൾ ട്രാക്ക് ചെയ്യുക
+	Track Changes Options	മാറ്റങ്ങൾ ട്രാക്ക് ചെയ്യൽ ഓപ്ഷനുകൾ
+	Track Changes: On	മാറ്റങ്ങൾ ട്രാക്ക് ചെയ്യുക: ഓൺ
+	Track formatting	ഫോർമാറ്റിംഗ് ട്രാക്ക് ചെയ്യുക
+	Track\nChanges	മാറ്റങ്ങൾ\nട്രാക്ക് ചെയ്യുക
+	Track\nChanges ✓	മാറ്റങ്ങൾ\nട്രാക്ക് ചെയ്യുക ✓
+	Tracked changes	ട്രാക്ക് ചെയ്ത മാറ്റങ്ങൾ
+	Trademark	വ്യാപാരമുദ്ര
+	Trademark Sign	വ്യാപാരമുദ്രാ ചിഹ്നം
+	Transparency:	സുതാര്യത:
+	Transport	ഗതാഗതം
+	Triangle Down	താഴേക്ക് ത്രികോണം
+	Triangle Up	മുകളിലേക്ക് ത്രികോണം
+	Trigonometric Functions	ത്രികോണമിതി ഫംഗ്ഷനുകൾ
+	Triple	മൂന്നിരട്ടി
+	Triple Dot	മൂന്ന് കുത്ത്
+	Triple Integral	ത്രി സമാകലം
+	Triple Integral with Limits	സീമകളുള്ള ത്രി സമാകലം
+	Triple Integral with Stacked Limits	മുകളിലും താഴെയും സീമകളുള്ള ത്രി സമാകലം
+	Trust Center	വിശ്വാസ കേന്ദ്രം
+	Tue	ചൊവ്വ
+	Turkish	ടർക്കിഷ്
+	turn on View Side by Side first	ആദ്യം 'വശം വശമായി കാണുക' ഓണാക്കുക
+	Turning object	ഒബ്ജക്റ്റ് തിരിക്കുന്നു
+	Turquoise	ടർക്കോയ്സ്
+	Two	രണ്ട്
+	Two-sided printing	ഇരുവശ അച്ചടി
+	Type +2 or -1 to move from the page you are on.	നിങ്ങളുള്ള പേജിൽ നിന്ന് നീങ്ങാൻ +2 അല്ലെങ്കിൽ -1 ടൈപ്പ് ചെയ്യുക.
+	Type a New List…	പുതിയ ലിസ്റ്റ് ടൈപ്പ് ചെയ്യുക…
+	Type a page number, or +2 / -1.	പേജ് നമ്പർ അല്ലെങ്കിൽ +2 / -1 ടൈപ്പ് ചെയ്യുക.
+	Type a size in any unit, such as 3 cm or 300 px.	3 cm അല്ലെങ്കിൽ 300 px പോലെ ഏത് ഏകകത്തിലും വലുപ്പം ടൈപ്പ് ചെയ്യുക.
+	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	5 cm അല്ലെങ്കിൽ 300 px പോലെ ഏത് ഏകകത്തിലും വലുപ്പം ടൈപ്പ് ചെയ്യുക. ചിത്രത്തിന്റെ അനുപാതം നിലനിൽക്കാൻ മറ്റേ വശവും അതിനൊപ്പം മാറും.
+	Type at least one recipient.	കുറഞ്ഞത് ഒരു സ്വീകർത്താവിനെയെങ്കിലും ടൈപ്പ് ചെയ്യുക.
+	Type Character Code	അക്ഷര കോഡ് ടൈപ്പ് ചെയ്യുക
+	Type equations in LaTeX	സമവാക്യങ്ങൾ LaTeX-ൽ ടൈപ്പ് ചെയ്യുക
+	Type equations in the linear format (UnicodeMath)	സമവാക്യങ്ങൾ രേഖീയ ഫോർമാറ്റിൽ (UnicodeMath) ടൈപ്പ് ചെയ്യുക
+	Type in Equation	സമവാക്യത്തിൽ ടൈപ്പ് ചെയ്യുക
+	Type normal (non-math) text in the equation	സമവാക്യത്തിൽ സാധാരണ (ഗണിതമല്ലാത്ത) എഴുത്ത് ടൈപ്പ് ചെയ്യുക
+	Type Text	എഴുത്ത് ടൈപ്പ് ചെയ്യുക
+	Type the categories down the side and a column of values per series.	വശത്ത് താഴേക്ക് വിഭാഗങ്ങളും ഓരോ സീരീസിനും മൂല്യങ്ങളുടെ ഒരു നിരയും ടൈപ്പ് ചെയ്യുക.
+	Type the field's name and its switches, for example PAGE \\* roman.	ഫീൽഡിന്റെ പേരും അതിന്റെ സ്വിച്ചുകളും ടൈപ്പ് ചെയ്യുക, ഉദാഹരണത്തിന് PAGE \\* roman.
+	Type the password to stop the protection.	പരിരക്ഷ നിർത്താൻ പാസ്‌വേഡ് ടൈപ്പ് ചെയ്യുക.
+	Type the recipients, or load them from a file.	സ്വീകർത്താക്കളെ ടൈപ്പ് ചെയ്യുക, അല്ലെങ്കിൽ ഒരു ഫയലിൽ നിന്ന് ലോഡ് ചെയ്യുക.
+	Typing replaces selected text	ടൈപ്പ് ചെയ്യുന്നത് തിരഞ്ഞെടുത്ത എഴുത്തിന് പകരം വരും
+	U.A.E.	യു.എ.ഇ.
+	Ukraine	യുക്രെയ്ൻ
+	Ukrainian	യുക്രേനിയൻ
+	Unchecked	ശരിയിടാത്തത്
+	Unchecked symbol	ശരിയടയാളമിടാത്ത ചിഹ്നം
+	Underbar	കീഴ്‌വര
+	Underbrace	താഴെ ചുരുൾ ബ്രാക്കറ്റ്
+	Underline Color	അടിവരയുടെ നിറം
+	Underline color	അടിവരയുടെ നിറം
+	Underline Words Only	വാക്കുകൾക്ക് മാത്രം അടിവര
+	Undo Actions	പ്രവർത്തനങ്ങൾ പഴയപടിയാക്കുക
+	Undo History	പഴയപടിയാക്കൽ ചരിത്രം
+	Undo {n} Actions	{n} പ്രവർത്തനങ്ങൾ പഴയപടിയാക്കുക
+	Unformatted Text	ഫോർമാറ്റ് ചെയ്യാത്ത എഴുത്ത്
+	Union of intersections	സംഗമങ്ങളുടെ യോഗം
+	Union with Limits	സീമകളുള്ള യോഗം
+	Union with Lower Limit	കീഴ്‌സീമയുള്ള യോഗം
+	Union with Plus	അധികചിഹ്നമുള്ള യോഗം
+	Union with Subscript-Superscript Limits	കീഴക്ഷര-മേലക്ഷര സീമകളുള്ള യോഗം
+	Unions and Intersections	യോഗങ്ങളും സംഗമങ്ങളും
+	Unit	ഏകകം
+	unite, combine	യോജിപ്പിക്കുക, ഒന്നിപ്പിക്കുക, കൂട്ടിച്ചേർക്കുക
+	United Kingdom	യുണൈറ്റഡ് കിംഗ്ഡം
+	United States	യുണൈറ്റഡ് സ്റ്റേറ്റ്സ്
+	Unknown author	അജ്ഞാത രചയിതാവ്
+@msg	unknown decorative text style `{id}`	അജ്ഞാത അലങ്കാര എഴുത്ത് ശൈലി `{id}`
+	Unlink Citations	അവലംബങ്ങളുടെ ലിങ്ക് വിച്ഛേദിക്കുക
+	Unlink Fields	ഫീൽഡുകളുടെ ലിങ്ക് വിച്ഛേദിക്കുക
+	Unlink\nCitations	അവലംബങ്ങളുടെ\nലിങ്ക് വിച്ഛേദിക്കുക
+	Unlock Fields	ഫീൽഡുകൾ അൺലോക്ക് ചെയ്യുക
+	Unpin	അൺപിൻ ചെയ്യുക
+	Unpin {name}	{name} അൺപിൻ ചെയ്യുക
+	Unreadable	വായിക്കാനാവില്ല
+	Up Diagonal Dots	മുകളിലേക്ക് കോണോടുകോൺ കുത്തുകൾ
+	Update and Restart	അപ്ഡേറ്റ് ചെയ്ത് വീണ്ടും തുടങ്ങുക
+	Update automatically	സ്വയമേവ അപ്ഡേറ്റ് ചെയ്യുക
+	Update available	അപ്ഡേറ്റ് ലഭ്യമാണ്
+	Update check is not supported in the web browser.	അപ്ഡേറ്റ് പരിശോധന വെബ് ബ്രൗസറിൽ പിന്തുണയ്ക്കുന്നില്ല.
+	Update checks are turned off in {app}.	{app}-ൽ അപ്ഡേറ്റ് പരിശോധന ഓഫാക്കിയിരിക്കുന്നു.
+	Update Field	ഫീൽഡ് അപ്ഡേറ്റ് ചെയ്യുക
+	Update fields before printing	അച്ചടിക്കുന്നതിന് മുമ്പ് ഫീൽഡുകൾ അപ്ഡേറ്റ് ചെയ്യുക
+	Update Generated Lists	സൃഷ്ടിച്ച ലിസ്റ്റുകൾ അപ്ഡേറ്റ് ചെയ്യുക
+	Update Index	സൂചിക അപ്ഡേറ്റ് ചെയ്യുക
+	Update ready. Close {app} to install it.	അപ്ഡേറ്റ് തയ്യാറാണ്. ഇൻസ്റ്റാൾ ചെയ്യാൻ {app} അടയ്ക്കുക.
+	Update Style to Match Selection	തിരഞ്ഞെടുത്തതിന് അനുസരിച്ച് ശൈലി അപ്ഡേറ്റ് ചെയ്യുക
+	Update Styles from Template	ടെംപ്ലേറ്റിൽ നിന്ന് ശൈലികൾ അപ്ഡേറ്റ് ചെയ്യുക
+	Update Table	പട്ടിക അപ്ഡേറ്റ് ചെയ്യുക
+	Update to Match	പൊരുത്തപ്പെടുംവിധം അപ്ഡേറ്റ് ചെയ്യുക
+	Update to Match Selection	തിരഞ്ഞെടുത്തതിന് അനുസരിച്ച് അപ്ഡേറ്റ് ചെയ്യുക
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	ഈ വിൻഡോയിൽ അപ്ഡേറ്റുകൾ ഓഫാണ്: മറ്റൊരു പ്രോഗ്രാമിന്റെ AppImage ക്രമീകരണങ്ങളോടെയാണ് WordCraft തുടങ്ങിയത്. അപ്ഡേറ്റ് ചെയ്യാൻ WordCraft അതിന്റെ സ്വന്തം മെനു ഇനത്തിൽ നിന്ന് തുടങ്ങുക.
+	Updates have not been checked yet.	ഇതുവരെ അപ്ഡേറ്റുകൾ പരിശോധിച്ചിട്ടില്ല.
+	URGENT	അടിയന്തിരം
+	Uruguay	ഉറുഗ്വേ
+	US Business Card	യുഎസ് ബിസിനസ് കാർഡ്
+	Use "a" before a consonant sound	വ്യഞ്ജന ശബ്ദത്തിന് മുമ്പ് "a" ഉപയോഗിക്കുക
+	Use "an" before a vowel sound	സ്വര ശബ്ദത്തിന് മുമ്പ് "an" ഉപയോഗിക്കുക
+	Use a key combination with Ctrl, Alt or a function key.	Ctrl, Alt അല്ലെങ്കിൽ ഒരു ഫംഗ്ഷൻ കീ ഉൾപ്പെടുന്ന കീ സംയോജനം ഉപയോഗിക്കുക.
+	Use an Existing List…	നിലവിലുള്ള ലിസ്റ്റ് ഉപയോഗിക്കുക…
+	Use system setting	സിസ്റ്റം ക്രമീകരണം ഉപയോഗിക്കുക
+	Use the browser's full screen (F11)	ബ്രൗസറിന്റെ പൂർണ്ണ സ്ക്രീൻ ഉപയോഗിക്കുക (F11)
+	Use the current style set and theme for all new documents?	എല്ലാ പുതിയ ഡോക്യുമെന്റുകൾക്കും നിലവിലെ ശൈലി സെറ്റും തീമും ഉപയോഗിക്കണോ?
+	Use the Insert key to switch overtype on and off	മേലെഴുത്ത് ഓണാക്കാനും ഓഫാക്കാനും Insert കീ ഉപയോഗിക്കുക
+	Use this formatting as the default for:	ഈ ഫോർമാറ്റിംഗ് സ്വതേയുള്ളതായി ഉപയോഗിക്കേണ്ടത്:
+	Use wildcards	വൈൽഡ്കാർഡുകൾ ഉപയോഗിക്കുക
+	User Name	ഉപയോക്തൃനാമം
+	User name:	ഉപയോക്തൃനാമം:
+	User templates:	ഉപയോക്തൃ ടെംപ്ലേറ്റുകൾ:
+	Variable	വേരിയബിൾ
+	Variable fonts	വേരിയബിൾ അക്ഷരരൂപങ്ങൾ
+	Vector A	സദിശം A
+	Vector AB	സദിശം AB
+	Venezuela	വെനസ്വേല
+	Version History	പതിപ്പ് ചരിത്രം
+	Version {version} ({build})	പതിപ്പ് {version} ({build})
+	Vertical alignment	ലംബ വിന്യാസം
+	Vertical Bars	ലംബരേഖകൾ
+	Vertical Dots	ലംബ കുത്തുകൾ
+	Vertical guide	ലംബ ഗൈഡ്
+	Vietnamese	വിയറ്റ്നാമീസ്
+	View Alt Text…	പകര എഴുത്ത് കാണുക…
+	View and edit the document's custom properties.	ഡോക്യുമെന്റിന്റെ ഇഷ്ടാനുസൃത പ്രോപ്പർട്ടികൾ കാണുകയും തിരുത്തുകയും ചെയ്യുക.
+	View Gridlines	ഗ്രിഡ്‌ലൈനുകൾ കാണുക
+	View Side by Side	വശം വശമായി കാണുക
+	View State	കാഴ്ചയുടെ നില
+	Viewing	കാണൽ
+	Views	കാഴ്ചകൾ
+	Visibility {row}	{row} ദൃശ്യത
+	Visual effects	ദൃശ്യ ഇഫക്റ്റുകൾ
+	Vivid 200%	ഉജ്ജ്വലം 200%
+	Volume	വാല്യം
+	Volume Integral	വ്യാപ്ത സമാകലം
+	Volume Integral with Limits	സീമകളുള്ള വ്യാപ്ത സമാകലം
+	Volume Integral with Stacked Limits	മുകളിലും താഴെയും സീമകളുള്ള വ്യാപ്ത സമാകലം
+	v{running} to {version}	v{running}-ൽ നിന്ന് {version}-ലേക്ക്
+	Wait for the print job to finish submitting before closing.	അടയ്ക്കുന്നതിന് മുമ്പ് അച്ചടി ജോലി സമർപ്പിച്ചുതീരുന്നതുവരെ കാത്തിരിക്കുക.
+	Waiting for the save to finish…	സംരക്ഷിച്ചുതീരാൻ കാത്തിരിക്കുന്നു…
+	Waiting for Zotero…	Zotero-യ്ക്കായി കാത്തിരിക്കുന്നു…
+	Warm cream	ഊഷ്മള ക്രീം
+	Warm Gradient with Outline	ബാഹ്യരേഖയോടെ ഊഷ്മള ഗ്രേഡിയന്റ്
+	Warnings ({n})	മുന്നറിയിപ്പുകൾ ({n})
+	Washout	മങ്ങിച്ചത്
+	Weather	കാലാവസ്ഥ
+	Web Layout	വെബ് ലേഔട്ട്
+	Web page (*.html)	വെബ് പേജ് (*.html)
+	Web\nLayout	വെബ്\nലേഔട്ട്
+	Wed	ബുധൻ
+	Welsh	വെൽഷ്
+	West	പടിഞ്ഞാറ്
+	What's New	പുതിയതെന്ത്
+	When this document was first created	ഈ ഡോക്യുമെന്റ് ആദ്യം സൃഷ്ടിച്ച സമയം
+	When this document was most recently printed	ഈ ഡോക്യുമെന്റ് ഏറ്റവും ഒടുവിൽ അച്ചടിച്ച സമയം
+	When this document was most recently saved	ഈ ഡോക്യുമെന്റ് ഏറ്റവും ഒടുവിൽ സംരക്ഷിച്ച സമയം
+	When {app} is closed	{app} അടയ്ക്കുമ്പോൾ
+	White Space	ശൂന്യ ഇടം
+	White space	ശൂന്യ ഇടം
+	Who the document properties name as author	ഡോക്യുമെന്റ് പ്രോപ്പർട്ടികളിൽ രചയിതാവായി നൽകിയിരിക്കുന്ന ആൾ
+	Whole document	മുഴുവൻ ഡോക്യുമെന്റ്
+	Whole page	മുഴുവൻ പേജ്
+	Whole Table	മുഴുവൻ പട്ടിക
+	Whole words	മുഴുവൻ വാക്കുകൾ
+	Whole words only	മുഴുവൻ വാക്കുകൾ മാത്രം
+	Wide	വീതിയുള്ളത്
+	Widow/Orphan Control	ഒറ്റപ്പെട്ട വരി നിയന്ത്രണം
+	Widow/Orphan control	ഒറ്റപ്പെട്ട വരി നിയന്ത്രണം
+	Width and spacing	വീതിയും അകലവും
+	With:	പകരം:
+	Word 2003 XML Document (*.xml)	Word 2003 XML ഡോക്യുമെന്റ് (*.xml)
+	Word Count	വാക്കുകളുടെ എണ്ണം
+	Word document	Word ഡോക്യുമെന്റ്
+	Word document (*.docx)	Word ഡോക്യുമെന്റ് (*.docx)
+	Word Left	ഒരു വാക്ക് ഇടത്തേക്ക്
+	Word level	വാക്ക് തലം
+	Word Right	ഒരു വാക്ക് വലത്തേക്ക്
+	Word sources	Word ഉറവിടങ്ങൾ
+	Word template	Word ടെംപ്ലേറ്റ്
+	Word XML Document (*.xml)	Word XML ഡോക്യുമെന്റ് (*.xml)
+	WordArt Styles	WordArt ശൈലികൾ
+	WordCraft is now the default app for Word documents.	Word ഡോക്യുമെന്റുകൾക്ക് സ്വതേയുള്ള ആപ്പ് ഇപ്പോൾ WordCraft ആണ്.
+	Words only	വാക്കുകൾ മാത്രം
+	Work without a window	വിൻഡോയില്ലാതെ പ്രവർത്തിക്കുക
+	Wrap Text	എഴുത്ത് ചുറ്റും നിരത്തുക
+	Wrap Text Sides	എഴുത്ത് നിരത്തേണ്ട വശങ്ങൾ
+	Wrap\nText	എഴുത്ത് ചുറ്റും\nനിരത്തുക
+	Write & Insert Fields	ഫീൽഡുകൾ എഴുതി ചേർക്കുക
+	Write a reply	മറുപടി എഴുതുക
+	x bar	x ബാർ
+	Yards	യാർഡ്
+	Year	വർഷം
+	Yields	ഫലം നൽകുന്നു
+	You can also right-click the count in the status bar to change it.	ഇത് മാറ്റാൻ സ്റ്റാറ്റസ് ബാറിലെ എണ്ണത്തിൽ വലത് ക്ലിക്ക് ചെയ്യുകയുമാകാം.
+	Your languages	നിങ്ങളുടെ ഭാഷകൾ
+	Your own dictionary	നിങ്ങളുടെ സ്വന്തം നിഘണ്ടു
+	Your system has animation effects turned off.	നിങ്ങളുടെ സിസ്റ്റത്തിൽ ആനിമേഷൻ ഇഫക്റ്റുകൾ ഓഫാണ്.
+	Your system has animation effects turned on.	നിങ്ങളുടെ സിസ്റ്റത്തിൽ ആനിമേഷൻ ഇഫക്റ്റുകൾ ഓണാണ്.
+	Zoom to	സൂം ചെയ്യേണ്ട അളവ്
+	zoom, magnify	സൂം, വലുതാക്കുക
+	Zotero: cancelled	Zotero: റദ്ദാക്കി
+	Zotero: done	Zotero: പൂർത്തിയായി
+	{added}; {count} couldn't be read: {names}	{added}; വായിക്കാനാവാത്തവ: {count}: {names}
+	{added}; {n} skipped (limit {max})	{added}; ഒഴിവാക്കിയവ: {n} (പരിധി {max})
+	{app} can't find “{text}”.	{app}-ന് “{text}” കണ്ടെത്താനായില്ല.
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} വീണ്ടും ശ്രമിച്ചുകൊണ്ടിരിക്കും; സംരക്ഷിക്കൽ വിജയിക്കുന്നതുവരെ, ആപ്പ് അടയ്ക്കുമ്പോൾ മുൻഗണനകളിലെ മാറ്റങ്ങൾ നഷ്ടപ്പെടും.
+	{app} updated to {version}.	{app} {version}-ലേക്ക് അപ്ഡേറ്റ് ചെയ്തു.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} ലോഞ്ചറിൽ തിരഞ്ഞെടുത്ത പതിപ്പാണ് പിന്തുടരുന്നത്, അതിനാൽ അത് സ്വയം അപ്ഡേറ്റ് ചെയ്യുന്നില്ല.
+	{app} {running} is the newest version.	{app} {running} ഏറ്റവും പുതിയ പതിപ്പാണ്.
+	{app} {version} is available with the latest features and bug fixes.	ഏറ്റവും പുതിയ സവിശേഷതകളും പിശക് പരിഹാരങ്ങളുമായി {app} {version} ലഭ്യമാണ്.
+	{chars} characters	{chars} അക്ഷരങ്ങൾ
+	{chars} characters (no spaces)	{chars} അക്ഷരങ്ങൾ (സ്പേസുകൾ ഇല്ലാതെ)
+	{cols}×{rows} Table	{cols}×{rows} പട്ടിക
+	{columns}x{rows} Table	{columns}x{rows} പട്ടിക
+	{count} is not a valid count	{count} സാധുവായ എണ്ണമല്ല
+	{count} items highlighted	ഹൈലൈറ്റ് ചെയ്ത ഇനങ്ങൾ: {count}
+	{count} of {total} pages will print	{total} പേജുകളിൽ {count} എണ്ണം അച്ചടിക്കും
+	{count} of {total} recipients will be merged.	{total} സ്വീകർത്താക്കളിൽ {count} പേരെ മെർജ് ചെയ്യും.
+	{c} of {n}{more}	{n}{more} എണ്ണത്തിൽ {c}
+	{distance} above centre	മധ്യത്തിന് {distance} മുകളിൽ
+	{distance} below centre	മധ്യത്തിന് {distance} താഴെ
+	{distance} left of centre	മധ്യത്തിന് {distance} ഇടത്ത്
+	{distance} right of centre	മധ്യത്തിന് {distance} വലത്ത്
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	{family} ഈ കമ്പ്യൂട്ടറിൽ ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല, അതിനാൽ അതിലെ എഴുത്ത് {face} ഉപയോഗിച്ചാണ് കാണിക്കുന്നത്. വരി വിഭജനങ്ങളും പേജുകളുടെ എണ്ണവും ഡോക്യുമെന്റ് ഉണ്ടാക്കിയ ഇടത്തേതിൽ നിന്ന് വ്യത്യസ്തമാകാം.
+	{field} must be from {min} to {max}	{field} {min} മുതൽ {max} വരെയായിരിക്കണം
+	{field}, record {n}	{field}, റെക്കോർഡ് {n}
+	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} ഈ കമ്പ്യൂട്ടറിൽ ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല, അതിനാൽ അതിലെ എഴുത്ത് {shown} ഉപയോഗിച്ചാണ് കാണിക്കുന്നത്. വരി വിഭജനങ്ങളും പേജുകളുടെ എണ്ണവും ഡോക്യുമെന്റ് ഉണ്ടാക്കിയ ഇടത്തേതിൽ നിന്ന് വ്യത്യസ്തമാകാം. നിങ്ങളുടെ കൈവശം അക്ഷരരൂപ ഫയൽ ഉണ്ടെങ്കിൽ, ഈ ലിസ്റ്റിന്റെ അവസാനമുള്ള അക്ഷരരൂപം ചേർക്കുക… ഉപയോഗിച്ച് അത് ചേർക്കുക.
+	{group} settings	{group} ക്രമീകരണങ്ങൾ
+	{key}+Click to follow link	ലിങ്ക് തുറക്കാൻ {key}+ക്ലിക്ക്
+	{label} label	{label} ലേബൽ
+	{label} options	{label} ഓപ്ഷനുകൾ
+	{language} (default)	{language} (സ്വതേയുള്ളത്)
+	{language} (dictionary unreadable)	{language} (നിഘണ്ടു വായിക്കാനാവില്ല)
+	{language} (no dictionary)	{language} (നിഘണ്ടുവില്ല)
+	{language} is now the document's default language.	ഡോക്യുമെന്റിന്റെ സ്വതേയുള്ള ഭാഷ ഇപ്പോൾ {language} ആണ്.
+	{language} proofing isn't installed.	{language} പ്രൂഫിംഗ് ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല.
+	{language}: no dictionary found	{language}: നിഘണ്ടു കണ്ടെത്തിയില്ല
+	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft ഇതുവരെ ഈ ഭാഷയിൽ അക്ഷരത്തെറ്റോ വ്യാകരണമോ പരിശോധിക്കുന്നില്ല.
+	{language}: {file} (unreadable: {reason})	{language}: {file} (വായിക്കാനാവില്ല: {reason})
+	{names} and {n} more	{names}, കൂടാതെ {n} എണ്ണം കൂടി
+	{name}   {height} × {width} in	{name}   {height} × {width} ഇഞ്ച്
+	{name}   {height} × {width} mm	{name}   {height} × {width} മി.മീ.
+	{name}  {size} all	{name}  എല്ലാ വശത്തും {size}
+	{name} (missing)	{name} (കാണാനില്ല)
+	{name} in degrees	{name} ഡിഗ്രിയിൽ
+	{name} margins	{name} മാർജിനുകൾ
+	{name} opacity	{name} അതാര്യത
+	{name} options	{name} ഓപ്ഷനുകൾ
+	{name} vertical	{name} ലംബം
+	{name} wasn't found.	{name} കണ്ടെത്തിയില്ല.
+	{n} cm	{n} സെ.മീ.
+	{n} col	{n} നിര
+@plural	{n} day ago|{n} days ago	{n} ദിവസം മുമ്പ്|{n} ദിവസം മുമ്പ്
+	{n} entries marked.	അടയാളപ്പെടുത്തിയ എൻട്രികൾ: {n}.
+	{n} ft	{n} അടി
+@plural	{n} h ago|{n} h ago	{n} മണിക്കൂർ മുമ്പ്|{n} മണിക്കൂർ മുമ്പ്
+@plural	{n} hour ago|{n} hours ago	{n} മണിക്കൂർ മുമ്പ്|{n} മണിക്കൂർ മുമ്പ്
+	{n} hyphens	{n} ഹൈഫനുകൾ
+	{n} in	{n} ഇഞ്ച്
+	{n} letters	{n} അക്ഷരങ്ങൾ
+	{n} lines	{n} വരികൾ
+	{n} match	{n} പൊരുത്തം
+	{n} matches	{n} പൊരുത്തങ്ങൾ
+	{n} min	{n} മിനിറ്റ്
+@plural	{n} min ago|{n} min ago	{n} മിനിറ്റ് മുമ്പ്|{n} മിനിറ്റ് മുമ്പ്
+@plural	{n} minute ago|{n} minutes ago	{n} മിനിറ്റ് മുമ്പ്|{n} മിനിറ്റ് മുമ്പ്
+	{n} mm	{n} മി.മീ.
+@plural	{n} month ago|{n} months ago	{n} മാസം മുമ്പ്|{n} മാസം മുമ്പ്
+	{n} of {total}	{total} എണ്ണത്തിൽ {n}
+	{n} pica	{n} പൈക്ക
+@plural	{n} reply|{n} replies	{n} മറുപടി|{n} മറുപടികൾ
+	{n} yd	{n} യാർഡ്
+@plural	{n} year ago|{n} years ago	{n} വർഷം മുമ്പ്|{n} വർഷം മുമ്പ്
+	{n}/in	{n}/ഇഞ്ച്
+	{selected} of {chars} characters	{chars} അക്ഷരങ്ങളിൽ {selected} എണ്ണം
+	{selected} of {chars} characters (no spaces)	{chars} അക്ഷരങ്ങളിൽ {selected} എണ്ണം (സ്പേസുകൾ ഇല്ലാതെ)
+	{selected} of {words} words	{words} വാക്കുകളിൽ {selected} എണ്ണം
+	{shown} of {n} results. Keep typing to narrow them.	{n} ഫലങ്ങളിൽ {shown} എണ്ണം. എണ്ണം ചുരുക്കാൻ ടൈപ്പ് ചെയ്യുന്നത് തുടരുക.
+	{status} (not compared: {items})	{status} (താരതമ്യം ചെയ്യാത്തവ: {items})
+	{tab}, modified	{tab}, പരിഷ്കരിച്ചത്
+	{title} settings	{title} ക്രമീകരണങ്ങൾ
+	{title} — Edited	{title} — തിരുത്തിയത്
+	{width} × {height} at {x}, {y}	{width} × {height}, സ്ഥാനം {x}, {y}
+	{width} × {height} mm	{width} × {height} മി.മീ.
+	{width} × {height} pixels	{width} × {height} പിക്സൽ
+	{words} words	{words} വാക്കുകൾ
+	“{text}” ({row}, {series}) isn't a number.	“{text}” ({row}, {series}) ഒരു സംഖ്യയല്ല.
+	…and {n} more	…കൂടാതെ {n} എണ്ണം കൂടി
