@@ -2428,3 +2428,9 @@ review has been recorded, so the row is listed as a Draft.
 ## PdfCraft: Polish interface catalog updates (2026-12-30)
 
 @wojko6 submitted 7 additions with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in pdfcraft@82389a341c6164acfed891f352a98ed409a790fc. No other product localisation was consulted or copied. All 7 new or corrected translations are listed as Drafts; native-speaker review and in-app validation have not been performed for this batch.
+
+## PdfCraft: Polish page scaling additions (2026-12-30)
+
+22 newly translated page-scaling labels and measurement-scale messages from
+`pdfcraft@987999d2170e6913d1d0dd688ddff0c77a759177`, original AI-assisted wording with OpenAI ChatGPT.
+Reviewed by the contributor, a native Polish speaker, with Draft entries for every new row. Existing translations unchanged.
