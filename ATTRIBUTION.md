@@ -2424,3 +2424,12 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## MaterialCraft: initial Polish interface draft
+
+180 rows covering project and package management, graph creation and inspection, export,
+recovery, annotations and preferences. Written from MaterialCraft's own English strings and
+call sites at `materialcraft@02bde1ccd064f3dd856048b128cc9a522f0b89f0` with AI assistance
+(OpenAI ChatGPT); no other product's translations were consulted. The Polish wording was
+reviewed by the contributor, a native Polish speaker; every new row remains listed as Draft
+pending maintainer review.
