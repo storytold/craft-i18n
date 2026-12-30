@@ -770,7 +770,7 @@ catalogs, with the same AI-assisted origin and no native-speaker review.
 
 ## DeckCraft, FilmCraft, TextureCraft: Swedish (sv) interface catalogs
 
-@ajnadox contributed the complete Swedish interface catalogs for DeckCraft, FilmCraft, and TextureCraft. AI-assisted with Gemini and written from the plain meaning of the English, using the terminology established in the other apps. Native speaker review.
+@ajnadox contributed the complete Swedish interface catalogs for DeckCraft, FilmCraft, and TextureCraft. AI-assisted with Gemini and written from the plain meaning of the English, using the terminology established in the other apps. Spot-checked by the contributor, a native speaker, and not reviewed row by row. All 4,544 rows are listed in `drafts/sv/`.
 
 ## DeckCraft: Brazilian Portuguese rows beyond craft-i18n#816, part 1 of 2 (2026-12-24)
 
