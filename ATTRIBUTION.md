@@ -1399,6 +1399,14 @@ Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 
+## WordCraft: Polish Paragraph Tools menu
+
+@wojko6 reported eight untranslated menu labels in the running WordCraft interface.
+OpenAI ChatGPT assisted with clean-room translations from the English labels and
+command semantics at `wordcraft@1e855383662ac0822982a7bf4232044092e16f2d`.
+All eight translations were reviewed and approved line by line by @wojko6, a native
+Polish speaker. They remain listed as Drafts pending upstream review.
+
 ## WordCraft: Polish Linux app chooser diagnostics
 
 @wojko6 contributed four Polish translations of Linux app chooser errors, written from the
