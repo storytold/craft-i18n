@@ -2428,3 +2428,11 @@ review has been recorded, so the row is listed as a Draft.
 ## PhotoCraft: Polish interface catalog updates (2026-12-30)
 
 @wojko6 submitted 5 additions and one correction with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in photocraft@dd26bb63904d449da986489be00fd805a901b842. No other product localisation was consulted or copied. All 6 new or corrected translations are listed as Drafts; native-speaker review and in-app validation have not been performed for this batch. Removed two English app overrides to restore the existing shared Polish wording.
+
+## PhotoCraft: Polish preferences interface additions (2026-12-30)
+
+246 new neutral UI rows prepared for @wojko6 with OpenAI ChatGPT assistance, clean-room from the plain meaning of English call sites in photocraft@dd26bb63904d449da986489be00fd805a901b842. Existing values are unchanged. Reviewed by the contributor, a native Polish speaker, and all new entries are listed as Drafts.
+
+## PhotoCraft: Polish filter, color correction, text search and PDF dialog additions (2026-12-30)
+
+142 new neutral UI rows prepared for @wojko6 with OpenAI ChatGPT assistance, clean-room from the plain meaning of English call sites in photocraft@dd26bb63904d449da986489be00fd805a901b842. Existing values are unchanged. Reviewed by the contributor, a native Polish speaker, and all new entries are listed as Drafts.
