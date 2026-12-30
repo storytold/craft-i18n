@@ -2424,3 +2424,7 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## WordCraft: Polish interface catalog updates (2026-12-30)
+
+@wojko6 submitted 7 additions and 3 corrections with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in wordcraft@698928a4827109dd1950440645dc412356da6c59. No other product localisation was consulted or copied. All 10 new or corrected translations are listed as Drafts; native-speaker review and in-app validation have not been performed for this batch. Removed one English app override to restore the existing shared Polish wording.
