@@ -1,0 +1,258 @@
+# Polish (pl) interface catalog for FontCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	Library sidebar	Pasek boczny biblioteki
+	Resize sidebar	Zmień szerokość paska bocznego
+	Places	Miejsca
+	All Fonts	Wszystkie czcionki
+	Recently Added	Ostatnio dodane
+	Favourites	Ulubione
+	Collections	Kolekcje
+	Smart Filters	Inteligentne filtry
+	Tags	Etykiety
+	Folders	Foldery
+	Online	Online
+	Google Fonts, Noto and Craft Fonts	Google Fonts, Noto i Craft Fonts
+	Add Folder…	Dodaj folder…
+	Add a Folder of Fonts	Dodaj folder z czcionkami
+	Remove from Library…	Usuń z biblioteki…
+	Remove {folder} from the library?	Usunąć folder {folder} z biblioteki?
+	The folder and its fonts stay on your computer. Collections, tags and favourites keep their fonts, and get them back if you add the folder again.	Folder i znajdujące się w nim czcionki pozostaną na komputerze. Kolekcje, etykiety i ulubione zachowają przypisane czcionki i odzyskają do nich dostęp po ponownym dodaniu folderu.
+	Unavailable	Niedostępny
+@plural	{n} folder can't be reached. Its fonts stay in the library as they were until it is back.|{n} folders can't be reached. Their fonts stay in the library as they were until they are back.	Nie można uzyskać dostępu do {n} folderu. Jego czcionki pozostaną w bibliotece w niezmienionym stanie do chwili przywrócenia dostępu.|Nie można uzyskać dostępu do {n} folderów. Ich czcionki pozostaną w bibliotece w niezmienionym stanie do chwili przywrócenia dostępu.|Nie można uzyskać dostępu do {n} folderów. Ich czcionki pozostaną w bibliotece w niezmienionym stanie do chwili przywrócenia dostępu.
+	Reading fonts: {done} of {total}	Odczytywanie czcionek: {done} z {total}
+	Rescanning folders…	Ponowne skanowanie folderów…
+	Folders rescanned	Ponownie przeskanowano foldery
+	Your library data couldn't be read	Nie można odczytać danych biblioteki
+	Folders, collections, tags and favourites can't be changed until you choose: restore the last backup, or start over with an empty library. The current file is kept beside it.	Folderów, kolekcji, etykiet i ulubionych nie można zmieniać, dopóki nie przywrócisz ostatniej kopii zapasowej lub nie utworzysz pustej biblioteki. Bieżący plik zostanie zachowany obok.
+	Restore Backup	Przywróć kopię zapasową
+	Start Over	Zacznij od nowa
+	That didn't work: {error}	Operacja się nie powiodła: {error}
+	The library couldn't be changed: {error}	Nie można zmienić biblioteki: {error}
+	the library data can't be changed until you restore the backup or start over	nie można zmieniać danych biblioteki do czasu przywrócenia kopii zapasowej lub rozpoczęcia od nowa
+	there is no backup to restore	brak kopii zapasowej do przywrócenia
+	the backup can't be read either	nie można również odczytać kopii zapasowej
+	Only folders can be added to the library.	Do biblioteki można dodawać tylko foldery.
+	Add to the library	Dodaj do biblioteki
+	No font folders yet	Nie dodano jeszcze folderów z czcionkami
+	Add a folder of fonts, or drop one here. The fonts stay where they are.	Dodaj folder z czcionkami lub przeciągnij go tutaj. Czcionki pozostaną w dotychczasowym miejscu.
+	No fonts here	Brak czcionek w tym miejscu
+	Font families	Rodziny czcionek
+@plural	{n} style|{n} styles	{n} odmiana|{n} odmiany|{n} odmian
+	Library toolbar	Pasek narzędzi biblioteki
+	Search the library, or try -word or is:variable	Przeszukaj bibliotekę lub wpisz -słowo albo is:variable
+	Search Guide	Poradnik wyszukiwania
+	How to search: leave words out with -, pick among words with +, and filter with name:, in:, is:, has: and more	Jak wyszukiwać: wykluczaj słowa znakiem -, wybieraj spośród słów za pomocą + i filtruj przy użyciu name:, in:, is:, has: i innych filtrów
+	'{name}:' is not a search filter, so it is searched as plain text.	„{name}:” nie jest filtrem wyszukiwania, dlatego zostanie wyszukane jako zwykły tekst.
+	The filter '{filter}:' doesn't know '{value}', so it finds nothing.	Filtr „{filter}:” nie rozpoznaje wartości „{value}”, dlatego niczego nie znajdzie.
+	The filter '{filter}:' doesn't know '{value}', so that word is ignored.	Filtr „{filter}:” nie rozpoznaje wartości „{value}”, dlatego to słowo zostanie pominięte.
+	Online fonts are searched by name only. Here -, +, = and quotes, and filters such as is: and in:, are read as part of the name.	Czcionki online są wyszukiwane wyłącznie według nazwy. Znaki -, +, =, cudzysłowy i filtry takie jak is: oraz in: są w tym przypadku traktowane jako część nazwy.
+	Search online fonts by name	Wyszukaj czcionki online według nazwy
+	Name A–Z	Nazwa A–Z
+	Name Z–A	Nazwa Z–A
+	Recently added	Ostatnio dodane
+	Most styles	Najwięcej odmian
+	New Smart Filter…	Nowy inteligentny filtr…
+	Smart filter	Inteligentny filtr
+	{name} copy	Kopia {name}
+	Delete the smart filter {name}?	Usunąć inteligentny filtr {name}?
+	The fonts stay in your library.	Czcionki pozostaną w bibliotece.
+	Save Search as Smart Filter…	Zapisz wyszukiwanie jako inteligentny filtr…
+	Type something in the search field first.	Najpierw wpisz tekst w polu wyszukiwania.
+	A smart filter can't hold this search. It can't have + words beside other words, a filter for a style, a place, characters, italics, monospaced fonts, where a font comes from or problems, a - in front of added: or a styles: range, or a value a filter doesn't know.	Tego wyszukiwania nie można zapisać jako inteligentnego filtra. Nie może ono zawierać słów ze znakiem + obok innych słów, filtra odmiany, miejsca, znaków, kursywy, czcionek o stałej szerokości znaków, pochodzenia czcionki ani problemów, znaku - przed added:, zakresu styles: ani wartości nierozpoznawanej przez filtr.
+	The library data can't be changed until you restore the backup or start over.	Danych biblioteki nie można zmieniać do czasu przywrócenia kopii zapasowej lub rozpoczęcia od nowa.
+	Give the filter a name.	Nadaj filtrowi nazwę.
+	New Smart Filter	Nowy inteligentny filtr
+	Edit Smart Filter	Edytuj inteligentny filtr
+	Match	Dopasuj
+	All rules	Wszystkie reguły
+	Any rule	Dowolna reguła
+	Designer	Projektant
+	Foundry	Odlewnia czcionek
+	Class	Klasa
+	Automatic tag	Etykieta automatyczna
+	Tag	Etykieta
+	Collection	Kolekcja
+	Script	Pismo
+	File format	Format pliku
+	Variable font	Czcionka zmienna
+	Favourite	Ulubione
+	Number of styles	Liczba odmian
+	Date added	Data dodania
+	is	to
+	is not	to nie
+	contains	zawiera
+	does not contain	nie zawiera
+	is before	wcześniej niż
+	is after	później niż
+	is fewer than	mniej niż
+	is more than	więcej niż
+	Mac suitcase	Plik Suitcase (Mac)
+	a date	konkretna data
+	days ago	dni temu
+	Kind of date	Rodzaj daty
+	Add Rule	Dodaj regułę
+	Remove Rule	Usuń regułę
+	A rule this version doesn't know	Reguła nieznana w tej wersji
+	This comparison isn't known to this version.	Ta wersja nie obsługuje tego porównania.
+	This comparison doesn't apply to this field.	Tego porównania nie można użyć w tym polu.
+	This value doesn't fit the field.	Wartość nie pasuje do tego pola.
+	Nothing has that name.	Nie znaleziono elementu o tej nazwie.
+@plural	{n} family matches|{n} families match	{n} pasująca rodzina|{n} pasujące rodziny|{n} pasujących rodzin
+	Sample text	Tekst przykładowy
+	Each family's own sample	Własny tekst przykładowy każdej rodziny
+	Tiles	Kafelki
+	Too large to preview	Zbyt duża do wyświetlenia podglądu
+	Can't be previewed	Nie można wyświetlić podglądu
+	{family} styles	Odmiany rodziny {family}
+	This family has no styles.	Ta rodzina nie ma odmian.
+	An active font's file can't be moved or renamed. Deactivate it first.	Nie można przenieść pliku aktywnej czcionki ani zmienić jego nazwy. Najpierw ją dezaktywuj.
+	Can't be used: the file is damaged.	Nie można użyć: plik jest uszkodzony.
+	Details of {family}	Szczegóły rodziny {family}
+	the file header or a table directory can't be read	nie można odczytać nagłówka pliku lub katalogu tabel
+	it lists far more tables than a font has	zawiera znacznie więcej tabel, niż może mieć czcionka
+	the {table} table lies outside the file	tabela {table} wykracza poza granice pliku
+	the {first} and {second} tables share bytes	tabele {first} i {second} nakładają się na siebie
+	the {table} table is missing	brak tabeli {table}
+	the file has no glyph data	plik nie zawiera danych glifów
+	the {table} table can't be read	nie można odczytać tabeli {table}
+	the header lacks the font magic number	w nagłówku brakuje identyfikatora formatu czcionki
+	the units per em, {units}, are out of range	liczba jednostek na firet ({units}) jest poza dopuszczalnym zakresem
+	the glyph locations go backwards	położenia glifów nie są zapisane w kolejności rosnącej
+	the glyph locations point past the end of the glyph table	położenia glifów wykraczają poza koniec tabeli glifów
+	the tables disagree on how many glyphs there are	tabele podają różne liczby glifów
+	the character map points to glyphs that don't exist	mapa znaków odwołuje się do nieistniejących glifów
+	it has no PostScript name	brak nazwy PostScript
+	its PostScript name is not valid	nieprawidłowa nazwa PostScript
+	the checksum of the {table} table is wrong	suma kontrolna tabeli {table} jest nieprawidłowa
+	the file's checksum adjustment is wrong	korekta sumy kontrolnej pliku jest nieprawidłowa
+	it has no family name for Windows	brak nazwy rodziny dla systemu Windows
+	it has no version	brak numeru wersji
+	Font family	Rodzina czcionek
+	Collection or tag	Kolekcja lub etykieta
+	New Collection	Nowa kolekcja
+	New Tag	Nowa etykieta
+	Colour {n}	Kolor {n}
+	Change Colour {n}…	Zmień kolor {n}…
+	New Colour…	Nowy kolor…
+	There is no room for another colour. Change one of these instead.	Nie ma miejsca na kolejny kolor. Zmień jeden z istniejących.
+	The settings can't be saved, so a new colour would be lost.	Nie można zapisać ustawień, więc nowy kolor zostałby utracony.
+	Delete the collection {name}?	Usunąć kolekcję {name}?
+	Delete the tag {name}?	Usunąć etykietę {name}?
+@plural	It holds {n} font. The font stays in the library.|It holds {n} fonts. The fonts stay in the library.	Zawiera {n} czcionkę. Czcionka pozostanie w bibliotece.|Zawiera {n} czcionki. Czcionki pozostaną w bibliotece.|Zawiera {n} czcionek. Czcionki pozostaną w bibliotece.
+	It may hold more fonts than you see here, as its saved data can't be read. The fonts stay in the library.	Może zawierać więcej czcionek, niż widać tutaj, ponieważ nie można odczytać zapisanych danych. Czcionki pozostaną w bibliotece.
+	Add to Collection	Dodaj do kolekcji
+	New Collection…	Nowa kolekcja…
+	New Tag…	Nowa etykieta…
+	Remove from This Collection	Usuń z tej kolekcji
+	Remove from This Tag	Usuń przypisanie tej etykiety
+	Add to Favourites	Dodaj do ulubionych
+	Remove from Favourites	Usuń z ulubionych
+	Partly in this collection	Częściowo w tej kolekcji
+	Partly with this tag	Częściowo z tą etykietą
+	The library data is read-only until you restore the backup or start over.	Dane biblioteki są dostępne tylko do odczytu do czasu przywrócenia kopii zapasowej lub rozpoczęcia od nowa.
+	Serif	Szeryfowe
+	Slab	Egipcjanki
+	Sans	Bezszeryfowe
+	Handwritten	Odręczne
+	Blackletter	Gotyckie
+	Decorative	Ozdobne
+	Variable	Zmienne
+	Heavy	Bardzo grube
+	Condensed	Wąskie
+	Wide	Szerokie
+	High contrast	Duży kontrast
+	Monoline	Jednakowa grubość kresek
+	Large x-height	Duża wysokość x
+	Small x-height	Mała wysokość x
+	Add {family} to Favourites	Dodaj {family} do ulubionych
+	Remove {family} from Favourites	Usuń {family} z ulubionych
+	Matching places	Pasujące miejsca
+	Search also finds	Wyszukiwanie znajduje też
+	Collections, tags and folders	Kolekcje, etykiety i foldery
+	Collection: {name}	Kolekcja: {name}
+	Tag: {name}	Etykieta: {name}
+	Smart filter: {name}	Inteligentny filtr: {name}
+	Folder: {name}	Folder: {name}
+@plural	{n} family|{n} families	{n} rodzina|{n} rodziny|{n} rodzin
+@plural	{n} selected|{n} selected	Zaznaczono {n}|Zaznaczono {n}|Zaznaczono {n}
+	Needs Attention	Wymagają uwagi
+	Activate	Aktywuj
+	Deactivate	Dezaktywuj
+	Activate {family}	Aktywuj {family}
+	Deactivate {family}	Dezaktywuj {family}
+	{on} of {total} styles active	Aktywne odmiany: {on} z {total}
+	Installed	Zainstalowana
+	Installed on this computer	Zainstalowana na tym komputerze
+	Needs attention: some styles couldn't be activated or deactivated	Wymaga uwagi: nie udało się aktywować lub dezaktywować niektórych odmian
+	Changing activation	Zmiana stanu aktywacji
+	Another copy of FontCraft is managing activation.	Inna instancja FontCraft zarządza aktywacją.
+	Activation can't be changed: {reason}	Nie można zmienić stanu aktywacji: {reason}
+	Font activation isn't available: {reason}	Aktywacja czcionek jest niedostępna: {reason}
+@plural	{n} font activated|{n} fonts activated	Aktywowano {n} czcionkę|Aktywowano {n} czcionki|Aktywowano {n} czcionek
+@plural	{n} font deactivated|{n} fonts deactivated	Dezaktywowano {n} czcionkę|Dezaktywowano {n} czcionki|Dezaktywowano {n} czcionek
+@plural	{n} skipped|{n} skipped	Pominięto {n}|Pominięto {n}|Pominięto {n}
+	Activation	Aktywacja
+	Partly active	Częściowo aktywna
+	Inactive	Nieaktywna
+	Waiting	Oczekuje
+	Conflict	Konflikt
+	Damaged	Uszkodzona
+	Fonts Need a Decision	Czcionki wymagające decyzji
+	These fonts have the same name as a font on this computer or in this request. Choose what to do with each. The other fonts in the request are already done.	Te czcionki mają taką samą nazwę jak czcionka na tym komputerze lub w bieżącym żądaniu. Wybierz, co zrobić z każdą z nich. Operacja dotycząca pozostałych czcionek została już zakończona.
+@plural	{n} font needs a decision|{n} fonts need a decision	{n} czcionka wymaga decyzji|{n} czcionki wymagają decyzji|{n} czcionek wymaga decyzji
+	In your library: {detail}	W bibliotece: {detail}
+	Already on this system: {detail}	Już w systemie: {detail}
+	Programs ask for {name} to get this system's default font of that kind. This font could take its place.	Programy pobierają domyślną czcionkę tego rodzaju, odwołując się do nazwy {name}. Ta czcionka może ją zastąpić.
+	Active from your library: {detail}	Aktywna z biblioteki: {detail}
+	shipped with the system	dostarczona z systemem
+	font store	magazyn czcionek
+	downloaded from {source}	pobrana z {source}
+	installed by you or another app	zainstalowana przez użytkownika lub inną aplikację
+	Blocked: the system ships a font with this name, so this one can't be activated.	Zablokowana: system zawiera czcionkę o tej nazwie, dlatego nie można aktywować tej czcionki.
+	Skip	Pomiń
+	Activate anyway	Mimo to aktywuj
+	Keep the active one	Zachowaj aktywną czcionkę
+	Use this one	Użyj tej czcionki
+	Choice for {font}	Wybór dla {font}
+	Apply to all like this	Zastosuj do wszystkich podobnych przypadków
+	{font}: several files in this request have this name. Only one can be active.	{font}: kilka plików w tym żądaniu ma tę samą nazwę. Tylko jeden może być aktywny.
+	Use one of the files for {font}	Użyj jednego z plików czcionki {font}
+	Damaged files	Uszkodzone pliki
+	These files can't be activated.	Tych plików nie można aktywować.
+@plural	{n} active font is waiting for a folder that isn't connected.|{n} active fonts are waiting for a folder that isn't connected.	{n} aktywna czcionka oczekuje na niedostępny folder.|{n} aktywne czcionki oczekują na niedostępny folder.|{n} aktywnych czcionek oczekuje na niedostępny folder.
+	{folder} is connected again. Its active fonts are on.	Folder {folder} jest znów dostępny. Jego aktywne czcionki są włączone.
+@plural	{n} active font's file is gone from the library.|{n} active fonts' files are gone from the library.	Brakuje w bibliotece pliku {n} aktywnej czcionki.|Brakuje w bibliotece plików {n} aktywnych czcionek.|Brakuje w bibliotece plików {n} aktywnych czcionek.
+@plural	{n} font is blocked: its file is damaged, or it would replace a font the system ships.|{n} fonts are blocked: their files are damaged, or they would replace fonts the system ships.	{n} czcionka jest zablokowana: jej plik jest uszkodzony lub zastąpiłaby czcionkę systemową.|{n} czcionki są zablokowane: ich pliki są uszkodzone lub zastąpiłyby czcionki systemowe.|{n} czcionek jest zablokowanych: ich pliki są uszkodzone lub zastąpiłyby czcionki systemowe.
+@plural	{n} font wasn't found in the library.|{n} fonts weren't found in the library.	Nie znaleziono w bibliotece {n} czcionki.|Nie znaleziono w bibliotece {n} czcionek.|Nie znaleziono w bibliotece {n} czcionek.
+	Activate Many Fonts	Aktywuj wiele czcionek
+@plural	Activate {n} font at once?|Activate {n} fonts at once?	Aktywować naraz {n} czcionkę?|Aktywować naraz {n} czcionki?|Aktywować naraz {n} czcionek?
+	Every app that lists fonts will load them all, which can make those apps slower to start. You can deactivate them again at any time.	Każda aplikacja wyświetlająca listę czcionek załaduje je wszystkie, co może spowolnić jej uruchamianie. Czcionki można dezaktywować w dowolnym momencie.
+@plural	Activate {n} Font|Activate {n} Fonts	Aktywuj {n} czcionkę|Aktywuj {n} czcionki|Aktywuj {n} czcionek
+@plural	{n} font couldn't be activated or deactivated.|{n} fonts couldn't be activated or deactivated.	Nie udało się aktywować lub dezaktywować {n} czcionki.|Nie udało się aktywować lub dezaktywować {n} czcionek.|Nie udało się aktywować lub dezaktywować {n} czcionek.
+	Activation changes couldn't be saved: {error}	Nie można zapisać zmian stanu aktywacji: {error}
+	Fonts activated before are on the record in {folder}, which this copy leaves to an installed FontCraft. This copy can't turn them off.	Czcionki aktywowane wcześniej są zapisane w rejestrze w folderze {folder}. Ta instancja pozostawia go zainstalowanej aplikacji FontCraft i nie może ich wyłączyć.
+	Activation is read-only	Stan aktywacji dostępny tylko do odczytu
+	The record of active fonts can't be used ({reason}). Fonts can't be activated or deactivated until you restore its backup.	Nie można korzystać z rejestru aktywnych czcionek ({reason}). Czcionek nie można aktywować ani dezaktywować do czasu przywrócenia kopii zapasowej.
+	Activating fonts…	Aktywowanie czcionek…
+	Activating fonts: {done} of {total}	Aktywowanie czcionek: {done} z {total}
+	Deactivating fonts…	Dezaktywowanie czcionek…
+	Deactivating fonts: {done} of {total}	Dezaktywowanie czcionek: {done} z {total}
+	The language of the menus, buttons and messages. Automatic follows the system's language.	Język menu, przycisków i komunikatów. Wybór automatyczny odpowiada językowi systemu.
+	Active fonts stay on until you log out; the app turns them back on when it starts. Deactivating a font turns it off at once.	Czcionki pozostają aktywne do chwili wylogowania; aplikacja włącza je ponownie przy uruchomieniu. Dezaktywacja czcionki wyłącza ją natychmiast.
+	Active fonts stay on across restarts. Deactivating a font turns it off at once.	Czcionki pozostają aktywne po ponownym uruchomieniu. Dezaktywacja czcionki wyłącza ją natychmiast.
+	Deactivate all fonts when the app quits	Dezaktywuj wszystkie czcionki przy zamykaniu aplikacji
+	Deactivate All Now	Dezaktywuj teraz wszystkie
+	Library panes	Panele biblioteki
+	Resize details	Zmień rozmiar panelu szczegółów
+	Search bar	Pasek wyszukiwania
