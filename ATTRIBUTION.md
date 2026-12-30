@@ -2433,3 +2433,17 @@ call sites at `materialcraft@02bde1ccd064f3dd856048b128cc9a522f0b89f0` with AI a
 (OpenAI ChatGPT); no other product's translations were consulted. The Polish wording was
 reviewed by the contributor, a native Polish speaker; every new row remains listed as Draft
 pending maintainer review.
+
+## MaterialCraft: Polish viewport additions (2026-12-30)
+
+172 newly translated interface rows for the 2D and 3D views, checked against
+`materialcraft@29729439b0f7a36e7d367449c1f80b66ed5268db`. Original translations from the
+English source, AI-assisted with OpenAI ChatGPT; reviewed by the contributor, a native Polish speaker.
+All rows remain listed as Drafts. Existing translations are unchanged.
+
+## MaterialCraft: further Polish interface additions (2026-12-30)
+
+384 additional interface rows for properties, graphs, library and other direct UI
+lookups, checked against `materialcraft@29729439b0f7a36e7d367449c1f80b66ed5268db`.
+Original wording from English source, AI-assisted with OpenAI ChatGPT; native-speaker
+review completed by the contributor, a native Polish speaker. All new rows are listed as Drafts and previous rows are unchanged.
