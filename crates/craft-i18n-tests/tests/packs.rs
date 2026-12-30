@@ -491,7 +491,9 @@ mod fixtures {
             }
             let errors = packs::check(&Manifest { file }, &checks, &licences);
             assert!(
-                errors.iter().any(|e| e.contains(malformed)),
+                errors
+                    .iter()
+                    .any(|e| e.contains(&format!("{malformed:?} is not a BCP 47 locale"))),
                 "{malformed}: {errors:?}"
             );
         }
