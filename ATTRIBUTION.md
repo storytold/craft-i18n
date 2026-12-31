@@ -2424,3 +2424,11 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## PdfCraft: built-in stamp labels (pdfcraft#4072)
+
+23 rows with the context `stamp` in each of `ca`, `cs`, `de`, `es`, `fi`, `fr`, `hu`, `id`, `it`, `lt`, `nb`, `pl`,
+`pt-br`, `ro`, `sl`, `sq` and `tr` (`locales/<locale>/pdfcraft.tsv`): the 20 labels PdfCraft's built-in stamps write on a
+page, the two forms of the dynamic stamps' line and its date pattern. Moved from the label table @StephanePERREUX wrote with
+AI assistance (Claude Code) in [PdfCraft #4072](https://github.com/storytold/pdfcraft/pull/4072), clean-room, from the plain
+meaning of the English. No native-speaker review is recorded, so every row is listed as a Draft.
