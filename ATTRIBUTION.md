@@ -2424,3 +2424,13 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## Dutch DeckCraft catalog (2026-12-01)
+
+`locales/nl/deckcraft.tsv`, 1,473 rows by @herbkk, AI-assisted (deepseek-v4.1), clean-room from
+the plain meaning of the English text. 332 rows are reused verbatim from this repository's other
+Dutch catalogs (`wordcraft.tsv`, `pdfcraft.tsv`, `photocraft.tsv`, `filmcraft.tsv` and
+`vectorcraft.tsv`); the other 1,141 rows were written here in ordinary computing vocabulary,
+covering slides, layouts, themes, animations, transitions, photo albums, SmartArt, presenter view,
+printing, accessibility and proofing. No native speaker has reviewed the catalog, so all 1,473
+rows are listed in `drafts/nl/deckcraft.tsv`.
