@@ -1,0 +1,3249 @@
+# ଓଡ଼ିଆ (or) interface catalog for WordCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	(All)	(ସବୁ)
+	(no style)	(ଶୈଳୀ ନାହିଁ)
+	(no suggestions)	(କୌଣସି ପରାମର୍ଶ ନାହିଁ)
+	(normal text)	(ସାଧାରଣ ଟେକ୍ସଟ)
+	(not matched)	(ମେଳ ନାହିଁ)
+	(picture or object)	(ଛବି କିମ୍ବା ଅବଜେକ୍ଟ)
+	*Bold* and _italic_ as real formatting	*ବୋଲ୍ଡ* ଓ _ଇଟାଲିକ_ କୁ ପ୍ରକୃତ ଫର୍ମାଟିଂ ଭାବେ
+	0 picks a free port; AI apps find it by themselves	0 ଏକ ଖାଲି ପୋର୍ଟ ବାଛେ; AI ଆପଗୁଡ଼ିକ ଏହାକୁ ନିଜେ ଖୋଜି ନିଅନ୍ତି
+	1. Formatting restrictions	1. ଫର୍ମାଟିଂ ପ୍ରତିବନ୍ଧକ
+	1.5 Line Spacing	1.5 ଲାଇନ ବ୍ୟବଧାନ
+	1.5 lines	1.5 ଲାଇନ
+	1/4 Em Space	1/4 ଏମ ସ୍ପେସ
+	1×2 Empty Matrix	1×2 ଖାଲି ମାଟ୍ରିକ୍ସ
+	1×3 Empty Matrix	1×3 ଖାଲି ମାଟ୍ରିକ୍ସ
+	2. Editing restrictions	2. ସମ୍ପାଦନା ପ୍ରତିବନ୍ଧକ
+	2×1 Empty Matrix	2×1 ଖାଲି ମାଟ୍ରିକ୍ସ
+	2×2 Determinant	2×2 ଡିଟରମିନାଣ୍ଟ
+	2×2 Empty Matrix	2×2 ଖାଲି ମାଟ୍ରିକ୍ସ
+	2×2 Identity Matrix	2×2 ଏକକ ମାଟ୍ରିକ୍ସ
+	2×2 Identity Matrix (sparse)	2×2 ଏକକ ମାଟ୍ରିକ୍ସ (ବିରଳ)
+	2×2 Matrix in Brackets	ବର୍ଗ ବନ୍ଧନୀରେ 2×2 ମାଟ୍ରିକ୍ସ
+	2×2 Matrix in Double Bars	ଦୁଇଗୁଣ ଭୂଲମ୍ବ ରେଖାରେ 2×2 ମାଟ୍ରିକ୍ସ
+	2×2 Matrix in Parentheses	ଗୋଲ ବନ୍ଧନୀରେ 2×2 ମାଟ୍ରିକ୍ସ
+	2×3 Empty Matrix	2×3 ଖାଲି ମାଟ୍ରିକ୍ସ
+	3. Start enforcement	3. ଲାଗୁ କରିବା ଆରମ୍ଭ କରନ୍ତୁ
+	3D Models	3D ମଡେଲ
+	3×1 Empty Matrix	3×1 ଖାଲି ମାଟ୍ରିକ୍ସ
+	3×2 Empty Matrix	3×2 ଖାଲି ମାଟ୍ରିକ୍ସ
+	3×3 Empty Matrix	3×3 ଖାଲି ମାଟ୍ରିକ୍ସ
+	3×3 Identity Matrix	3×3 ଏକକ ମାଟ୍ରିକ୍ସ
+	3×3 Identity Matrix (sparse)	3×3 ଏକକ ମାଟ୍ରିକ୍ସ (ବିରଳ)
+	<< Less	<< କମ
+	<< Remove	<< ହଟାନ୍ତୁ
+	<<Selection in document>>	<<ଡକ୍ୟୁମେଣ୍ଟରେ ବଛାଯାଇଥିବା ଅଂଶ>>
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} ଲାଇନ (Δ {delta}), +{binAdded} / −{binDeleted} ବାଇନାରୀ ଫାଇଲ, {first} – {last}
+	[ ] needs at least one character	[ ] ରେ ଅତି କମରେ ଗୋଟିଏ ଅକ୍ଷର ଆବଶ୍ୟକ
+	[{from}-{to}] is not in ascending order	[{from}-{to}] ଛୋଟରୁ ବଡ଼ କ୍ରମରେ ନାହିଁ
+	A ( needs a closing )	( ପାଇଁ ବନ୍ଦ କରିବା ) ଆବଶ୍ୟକ
+	A ) has no ( before it	) ପୂର୍ବରୁ କୌଣସି ( ନାହିଁ
+	A [ needs a closing ]	[ ପାଇଁ ବନ୍ଦ କରିବା ] ଆବଶ୍ୟକ
+	A \\ must be followed by a character it can escape	\\ ପରେ ଏପରି ଅକ୍ଷର ରହିବା ଆବଶ୍ୟକ, ଯାହାକୁ ଏହା ଏସ୍କେପ କରିପାରିବ
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	ମୁଖ୍ୟ ଅଭିଧାନ ସହ ବ୍ୟବହୃତ ହେଉଥିବା କଷ୍ଟମ ଶବ୍ଦର ଅଭିଧାନ ଫାଇଲ (.dic କିମ୍ବା ସାଦା ଟେକ୍ସଟ)। ଖାଲି ଥିଲେ custom-dictionary.txt ବ୍ୟବହୃତ ହୁଏ।
+@msg	a diagram holds at most {MAX_ITEMS} items	ଏକ ରେଖାଚିତ୍ରରେ ସର୍ବାଧିକ {MAX_ITEMS} ଟି ଆଇଟମ ରହିପାରେ
+	a drawing canvas can't be ungrouped	ଅଙ୍କନ କ୍ୟାନଭାସର ଗୋଷ୍ଠୀ ଭାଙ୍ଗାଯାଇପାରିବ ନାହିଁ
+	a drawing canvas can't go inside a text box	ଅଙ୍କନ କ୍ୟାନଭାସ ଟେକ୍ସଟ ବକ୍ସ ଭିତରେ ରଖାଯାଇପାରିବ ନାହିଁ
+	A file dialog is already open.	ଏକ ଫାଇଲ ଡାଏଲଗ ପୂର୍ବରୁ ଖୋଲା ଅଛି।
+	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rust ରେ ଆରମ୍ଭରୁ ଲେଖାଯାଇଥିବା ଏକ ମାଗଣା, ଓପନ-ସୋର୍ସ ୱାର୍ଡ ପ୍ରୋସେସର।\nArtCraft ଟିମର Crafting Apps ର ଏକ ଅଂଶ।
+	a group holding Word ink can't be ungrouped yet	Word କାଳି ଥିବା ଗୋଷ୍ଠୀକୁ ଏପର୍ଯ୍ୟନ୍ତ ଭାଙ୍ଗାଯାଇପାରିବ ନାହିଁ
+	A group name must be a word, used once	ଗୋଷ୍ଠୀର ନାମ ଗୋଟିଏ ଶବ୍ଦ ହେବା ଓ ଥରେ ମାତ୍ର ବ୍ୟବହୃତ ହେବା ଆବଶ୍ୟକ
+	A mail merge field	ଏକ ମେଲ ମର୍ଜ ଫିଲ୍ଡ
+	A number between {low} and {high} is required. Closest value inserted.	{low} ଓ {high} ମଧ୍ୟରେ ଏକ ସଂଖ୍ୟା ଆବଶ୍ୟକ। ନିକଟତମ ମୂଲ୍ୟ ଦିଆଗଲା।
+	A numbered sequence (figures, tables…)	ଏକ କ୍ରମାଙ୍କିତ କ୍ରମ (ଚିତ୍ର, ସାରଣୀ…)
+	A password is required to open this document.	ଏହି ଡକ୍ୟୁମେଣ୍ଟ ଖୋଲିବା ପାଇଁ ଏକ ପାସୱାର୍ଡ ଆବଶ୍ୟକ।
+	A range of a [ ] class must go up, as in [a-z]	[ ] ଶ୍ରେଣୀର ପରିସର ଛୋଟରୁ ବଡ଼ କ୍ରମରେ ହେବା ଆବଶ୍ୟକ, ଯେପରି [a-z]
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	ପୁନରାବୃତ୍ତି ଗଣନା ହେଉଛି ଏକ ସଂଖ୍ୟା, ଏକ ସଂଖ୍ୟା ଓ କମା, କିମ୍ବା ଦୁଇଟି ସଂଖ୍ୟା ଯେଉଁଥିରେ ପ୍ରଥମଟି ଦ୍ୱିତୀୟଠାରୁ ବଡ଼ ନୁହେଁ
+	a shape inside a drawing canvas is placed by the canvas	ଅଙ୍କନ କ୍ୟାନଭାସ ଭିତରର ଆକୃତିର ସ୍ଥାନ କ୍ୟାନଭାସ ସ୍ଥିର କରେ
+	A table of contents	ଏକ ବିଷୟ ସୂଚୀ
+	A value between {low} and {high} is required. Closest value inserted.	{low} ଓ {high} ମଧ୍ୟରେ ଏକ ମୂଲ୍ୟ ଆବଶ୍ୟକ। ନିକଟତମ ମୂଲ୍ୟ ଦିଆଗଲା।
+	A window for “{name}” could not be opened, so that document has no window.	“{name}” ପାଇଁ ୱିଣ୍ଡୋ ଖୋଲାଯାଇପାରିଲା ନାହିଁ, ତେଣୁ ସେହି ଡକ୍ୟୁମେଣ୍ଟର କୌଣସି ୱିଣ୍ଡୋ ନାହିଁ।
+	About WordCraft	WordCraft ବିଷୟରେ
+	About {app}	{app} ବିଷୟରେ
+	Above Chart	ଚାର୍ଟ ଉପରେ
+	Above the item	ଆଇଟମ ଉପରେ
+	Above/below	ଉପରେ/ତଳେ
+	Absolute value cases	ପରମ ମାନର ସ୍ଥିତି
+	Accent	ଆକ୍ସେଣ୍ଟ
+	Accent Gradient	ଆକ୍ସେଣ୍ଟ ଗ୍ରାଡିଏଣ୍ଟ
+	Accent with Reflection	ପ୍ରତିଫଳନ ସହ ଆକ୍ସେଣ୍ଟ
+	Accent {n}	ଆକ୍ସେଣ୍ଟ {n}
+	Accents	ଆକ୍ସେଣ୍ଟ
+	Accept	ଗ୍ରହଣ କରନ୍ତୁ
+	Accept All Changes	ସମସ୍ତ ପରିବର୍ତ୍ତନ ଗ୍ରହଣ କରନ୍ତୁ
+	Accept All Changes and Stop Tracking	ସମସ୍ତ ପରିବର୍ତ୍ତନ ଗ୍ରହଣ କରନ୍ତୁ ଓ ଟ୍ରାକିଂ ବନ୍ଦ କରନ୍ତୁ
+	Accept and Move to Next	ଗ୍ରହଣ କରି ପରବର୍ତ୍ତୀକୁ ଯାଆନ୍ତୁ
+	Accept This Change	ଏହି ପରିବର୍ତ୍ତନ ଗ୍ରହଣ କରନ୍ତୁ
+	Accepted	ଗ୍ରହଣ ହୋଇଛି
+	Accessed on	ଦେଖାଯାଇଥିବା ତାରିଖ
+	Accessibility findings	ଅଭିଗମ୍ୟତା ସମସ୍ୟା
+	Accessibility Pane	ଅଭିଗମ୍ୟତା ଫଳକ
+	Account	ଆକାଉଣ୍ଟ
+	Acute	ଆକ୍ୟୁଟ
+	Add >>	ଯୋଡ଼ନ୍ତୁ >>
+	Add a language	ଏକ ଭାଷା ଯୋଡ଼ନ୍ତୁ
+	Add a language…	ଏକ ଭାଷା ଯୋଡ଼ନ୍ତୁ…
+	Add a period with double-space	ଦୁଇଥର ସ୍ପେସ ଦବାଇଲେ ପୂର୍ଣ୍ଣଚ୍ଛେଦ ଯୋଡ଼ନ୍ତୁ
+	Add a reply	ଏକ ଉତ୍ତର ଯୋଡ଼ନ୍ତୁ
+	Add a Table	ସାରଣୀ ଯୋଡ଼ନ୍ତୁ
+	Add at least one field.	ଅତି କମରେ ଗୋଟିଏ ଫିଲ୍ଡ ଯୋଡ଼ନ୍ତୁ।
+	Add Blank Paragraphs Between	ମଝିରେ ଖାଲି ଅନୁଚ୍ଛେଦ ଯୋଡ଼ନ୍ତୁ
+	Add Chart Element	ଚାର୍ଟ ଉପାଦାନ ଯୋଡ଼ନ୍ତୁ
+	Add Field	ଫିଲ୍ଡ ଯୋଡ଼ନ୍ତୁ
+	Add Font…	ଫଣ୍ଟ ଯୋଡ଼ନ୍ତୁ…
+	Add line numbering	ଲାଇନ କ୍ରମାଙ୍କନ ଯୋଡ଼ନ୍ତୁ
+	Add New Source…	ନୂଆ ଉତ୍ସ ଯୋଡ଼ନ୍ତୁ…
+	Add Note	ନୋଟ ଯୋଡ଼ନ୍ତୁ
+	Add Object to Selection	ଅବଜେକ୍ଟକୁ ବଛାଯାଇଥିବା ଅଂଶରେ ଯୋଡ଼ନ୍ତୁ
+	Add Pen	କଲମ ଯୋଡ଼ନ୍ତୁ
+	Add Row	ଧାଡ଼ି ଯୋଡ଼ନ୍ତୁ
+	Add Series	ସିରିଜ ଯୋଡ଼ନ୍ତୁ
+	Add Shape	ଆକୃତି ଯୋଡ଼ନ୍ତୁ
+	Add Space Before Paragraph	ଅନୁଚ୍ଛେଦ ପୂର୍ବରୁ ବ୍ୟବଧାନ ଯୋଡ଼ନ୍ତୁ
+	Add space between Asian and Latin text	ଏସୀୟ ଓ ଲାଟିନ ଟେକ୍ସଟ ମଧ୍ୟରେ ବ୍ୟବଧାନ ଯୋଡ଼ନ୍ତୁ
+	Add space between Asian text and numbers	ଏସୀୟ ଟେକ୍ସଟ ଓ ସଂଖ୍ୟା ମଧ୍ୟରେ ବ୍ୟବଧାନ ଯୋଡ଼ନ୍ତୁ
+	Add tab stop at:	ଏଠାରେ ଟ୍ୟାବ ଷ୍ଟପ ଯୋଡ଼ନ୍ତୁ:
+	Add Text	ଟେକ୍ସଟ ଯୋଡ଼ନ୍ତୁ
+	Add the chapter number	ଅଧ୍ୟାୟ ସଂଖ୍ୟା ଯୋଡ଼ନ୍ତୁ
+	Add to AutoCorrect	ସ୍ୱୟଂ ସୁଧାରରେ ଯୋଡ଼ନ୍ତୁ
+	Add to Document	ଡକ୍ୟୁମେଣ୍ଟରେ ଯୋଡ଼ନ୍ତୁ
+	Add to Quick Access Toolbar	କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାରରେ ଯୋଡ଼ନ୍ତୁ
+	Add to Style Gallery	ଶୈଳୀ ଗ୍ୟାଲେରୀରେ ଯୋଡ଼ନ୍ତୁ
+	Add whether it is above or below	ଏହା ଉପରେ ନା ତଳେ ଅଛି, ତାହା ଯୋଡ଼ନ୍ତୁ
+	Add/Edit Bibliography	ଗ୍ରନ୍ଥସୂଚୀ ଯୋଡ଼ନ୍ତୁ/ସମ୍ପାଦନା
+	Add/Edit Citation	ଉଦ୍ଧୃତି ଯୋଡ଼ନ୍ତୁ/ସମ୍ପାଦନା
+	Add/Edit\nBibliography	ଗ୍ରନ୍ଥସୂଚୀ\nଯୋଡ଼ନ୍ତୁ/ସମ୍ପାଦନା
+	Add/Edit\nCitation	ଉଦ୍ଧୃତି\nଯୋଡ଼ନ୍ତୁ/ସମ୍ପାଦନା
+	Add\nNote	ନୋଟ\nଯୋଡ଼ନ୍ତୁ
+	Add\nPen	କଲମ\nଯୋଡ଼ନ୍ତୁ
+	Add\nShape	ଆକୃତି\nଯୋଡ଼ନ୍ତୁ
+	Added 1 font	1 ଟି ଫଣ୍ଟ ଯୋଡ଼ାଗଲା
+	Added Fonts	ଯୋଡ଼ାଯାଇଥିବା ଫଣ୍ଟ
+	Added {n} fonts	{n} ଟି ଫଣ୍ଟ ଯୋଡ଼ାଗଲା
+	Address	ଠିକଣା
+	Address Block	ଠିକଣା ବ୍ଲକ
+	Address labels	ଠିକଣା ଲେବଲ
+	Address part	ଠିକଣାର ଅଂଶ
+	Address parts	ଠିକଣାର ଅଂଶଗୁଡ଼ିକ
+	Address:	ଠିକଣା:
+	Address\nBlock	ଠିକଣା\nବ୍ଲକ
+	Adjust spaces when pasting after punctuation	ବିରାମ ଚିହ୍ନ ପରେ ପେଷ୍ଟ କଲାବେଳେ ସ୍ପେସ ଠିକ କରନ୍ତୁ
+	Advanced Find	ଉନ୍ନତ ଖୋଜା
+	Advanced Find…	ଉନ୍ନତ ଖୋଜା…
+	Advanced Properties…	ଉନ୍ନତ ଗୁଣଧର୍ମ…
+	Afrikaans	ଆଫ୍ରିକାନ୍ସ
+	After	ପରେ
+	After text	ଟେକ୍ସଟ ପରେ
+	After:	ପରେ:
+	Agents	ଏଜେଣ୍ଟ
+	Agents can connect on 127.0.0.1:{port}.	ଏଜେଣ୍ଟମାନେ 127.0.0.1:{port} ରେ ସଂଯୋଗ କରିପାରିବେ।
+	Agents can't connect: Allow Agent Control is off in the preferences file.	ଏଜେଣ୍ଟମାନେ ସଂଯୋଗ କରିପାରିବେ ନାହିଁ: ପସନ୍ଦ ଫାଇଲରେ 'ଏଜେଣ୍ଟ ନିୟନ୍ତ୍ରଣକୁ ଅନୁମତି ଦିଅନ୍ତୁ' ବନ୍ଦ ଅଛି।
+	Agents can't connect: the control port {port} is outside 0 to 65535.	ଏଜେଣ୍ଟମାନେ ସଂଯୋଗ କରିପାରିବେ ନାହିଁ: ନିୟନ୍ତ୍ରଣ ପୋର୍ଟ {port} 0 ରୁ 65535 ପରିସର ବାହାରେ ଅଛି।
+	Agents can't connect: the token file could not be written: {error}	ଏଜେଣ୍ଟମାନେ ସଂଯୋଗ କରିପାରିବେ ନାହିଁ: ଟୋକେନ ଫାଇଲ ଲେଖାଯାଇପାରିଲା ନାହିଁ: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).	ଏଜେଣ୍ଟମାନେ ସଂଯୋଗ କରିପାରିବେ ନାହିଁ: {app} ର କୌଣସି ସେଟିଂସ ଫୋଲ୍ଡର ନାହିଁ (ହୋମ ଫୋଲ୍ଡର ନାହିଁ)।
+	Agents can't open or save files: there is no agent folder. Choose one below.	ଏଜେଣ୍ଟମାନେ ଫାଇଲ ଖୋଲିପାରିବେ କିମ୍ବା ସେଭ କରିପାରିବେ ନାହିଁ: କୌଣସି ଏଜେଣ୍ଟ ଫୋଲ୍ଡର ନାହିଁ। ତଳେ ଗୋଟିଏ ବାଛନ୍ତୁ।
+	Agents can't open or save files: {error}	ଏଜେଣ୍ଟମାନେ ଫାଇଲ ଖୋଲିପାରିବେ କିମ୍ବା ସେଭ କରିପାରିବେ ନାହିଁ: {error}
+	AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there.	ଏହି କମ୍ପ୍ୟୁଟରର AI ଆପଗୁଡ଼ିକ `wordcraft-cli mcp` ମାଧ୍ୟମରେ ସଂଯୋଗ କରନ୍ତି, ଯେଉଁଥିରେ WordCraft ର ଏଜେଣ୍ଟ ଫୋଲ୍ଡରଗୁଡ଼ିକ ମୂଳ ଫୋଲ୍ଡର ଭାବେ ଦିଆଯାଇଥାଏ (Documents/ArtCraft/Agents/WordCraft, ଯଦି WordCraft ର ସେଟିଂସ ଫାଇଲରେ ଅନ୍ୟ ଫୋଲ୍ଡର ଦିଆଯାଇନାହିଁ), ଏବଂ କେବଳ ସେଠାରେ ଫାଇଲ ଖୋଲନ୍ତି ଓ ସେଭ କରନ୍ତି।
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	ArtCraft Launcher › ସେଟିଂସ › AI ଏଜେଣ୍ଟ › AI ଏଜେଣ୍ଟମାନଙ୍କୁ Craft ଆପ ବ୍ୟବହାର କରିବାକୁ ଦିଅନ୍ତୁ ଚାଲୁ ଥିବା ବେଳେ Claude ପରି AI ଆପ ଏହି ୱିଣ୍ଡୋରେ ଡକ୍ୟୁମେଣ୍ଟ ଖୋଲିପାରିବ, ସମ୍ପାଦନା କରିପାରିବ ଓ ସେଭ କରିପାରିବ। କେବଳ ଏହି କମ୍ପ୍ୟୁଟରର ପ୍ରୋଗ୍ରାମ ସଂଯୋଗ କରିପାରିବ।
+	Albanian	ଆଲବାନୀୟ
+	Align Bottom Center	ତଳ କେନ୍ଦ୍ରରେ ଆଲାଇନ କରନ୍ତୁ
+	Align Bottom Left	ତଳ ବାମରେ ଆଲାଇନ କରନ୍ତୁ
+	Align Bottom Right	ତଳ ଡାହାଣରେ ଆଲାଇନ କରନ୍ତୁ
+	Align Center	କେନ୍ଦ୍ରରେ ଆଲାଇନ କରନ୍ତୁ
+	Align Center Left	ମଝି ବାମରେ ଆଲାଇନ କରନ୍ତୁ
+	Align Center Right	ମଝି ଡାହାଣରେ ଆଲାଇନ କରନ୍ତୁ
+	Align Top Center	ଉପର କେନ୍ଦ୍ରରେ ଆଲାଇନ କରନ୍ତୁ
+	Align Top Left	ଉପର ବାମରେ ଆଲାଇନ କରନ୍ତୁ
+	Align Top Right	ଉପର ଡାହାଣରେ ଆଲାଇନ କରନ୍ତୁ
+	Aligned at:	ଆଲାଇନ ସ୍ଥାନ:
+	All - Linear	ସବୁ - ରୈଖିକ
+	All - Professional	ସବୁ - ପ୍ରଫେସନାଲ
+	All Borders	ସମସ୍ତ ବର୍ଡର
+	All caps	ସବୁ ବଡ଼ ଅକ୍ଷର
+	All Classes	ସମସ୍ତ ଶ୍ରେଣୀ
+	All Commands	ସମସ୍ତ କମାଣ୍ଡ
+	All documents based on the Normal template?	Normal ଟେମ୍ପଲେଟ ଉପରେ ଆଧାରିତ ସମସ୍ତ ଡକ୍ୟୁମେଣ୍ଟ?
+	All done. We made {n} replacements.	ସବୁ ହୋଇଗଲା। {n} ଟି ପ୍ରତିସ୍ଥାପନ କରାଗଲା।
+	All Fonts	ସମସ୍ତ ଫଣ୍ଟ
+	All Levels	ସମସ୍ତ ସ୍ତର
+	All Markup	ସମସ୍ତ ମାର୍କଅପ
+	All pages in the range	ପରିସରର ସମସ୍ତ ପୃଷ୍ଠା
+	All releases are listed at	ସମସ୍ତ ସଂସ୍କରଣର ତାଲିକା ଏଠାରେ ଅଛି
+	All Scripts	ସମସ୍ତ ଲିପି
+	All symbol sets	ସମସ୍ତ ପ୍ରତୀକ ସେଟ
+	All system fonts are already available.	ସିଷ୍ଟମର ସମସ୍ତ ଫଣ୍ଟ ପୂର୍ବରୁ ଉପଲବ୍ଧ ଅଛି।
+	Allow Agent Control	ଏଜେଣ୍ଟ ନିୟନ୍ତ୍ରଣକୁ ଅନୁମତି ଦିଅନ୍ତୁ
+	Allow hanging punctuation	ଝୁଲନ୍ତା ବିରାମ ଚିହ୍ନକୁ ଅନୁମତି ଦିଅନ୍ତୁ
+	Allow Latin text to wrap in the middle of a word	ଲାଟିନ ଟେକ୍ସଟକୁ ଶବ୍ଦ ମଝିରେ ୱ୍ରାପ ହେବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ
+	Allow line breaks	ଲାଇନ ବିରାମକୁ ଅନୁମତି ଦିଅନ୍ତୁ
+	Allow row to break across pages	ଧାଡ଼ିକୁ ଦୁଇ ପୃଷ୍ଠାରେ ଭାଙ୍ଗିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ
+	Alphabetical	ବର୍ଣ୍ଣାନୁକ୍ରମିକ
+	Alt Text	ବିକଳ୍ପ ଟେକ୍ସଟ
+	Alt text	ବିକଳ୍ପ ଟେକ୍ସଟ
+	Alt Text Pane	ବିକଳ୍ପ ଟେକ୍ସଟ ଫଳକ
+	Alt:	ବିକଳ୍ପ:
+	Alt\nText	ବିକଳ୍ପ\nଟେକ୍ସଟ
+	an agent	ଏକ ଏଜେଣ୍ଟ
+	An installed Language pack is used after this folder.	ଏହି ଫୋଲ୍ଡର ପରେ ଇନଷ୍ଟଲ ହୋଇଥିବା ଭାଷା ପ୍ୟାକ ବ୍ୟବହୃତ ହୁଏ।
+	An integer between {low} and {high} is required. Closest value inserted.	{low} ଓ {high} ମଧ୍ୟରେ ଏକ ପୂର୍ଣ୍ଣ ସଂଖ୍ୟା ଆବଶ୍ୟକ। ନିକଟତମ ମୂଲ୍ୟ ଦିଆଗଲା।
+	An opening brace needs a closing brace	ଖୋଲା କୁଟିଳ ବନ୍ଧନୀ ପାଇଁ ବନ୍ଦ କରିବା କୁଟିଳ ବନ୍ଧନୀ ଆବଶ୍ୟକ
+	An opening bracket needs a closing bracket	ଖୋଲା ବନ୍ଧନୀ ପାଇଁ ବନ୍ଦ କରିବା ବନ୍ଧନୀ ଆବଶ୍ୟକ
+	And	ଏବଂ
+	Angle Brackets	କୋଣ ବନ୍ଧନୀ
+	Angle Brackets with Separator	ବିଭାଜକ ସହ କୋଣ ବନ୍ଧନୀ
+	Angle Brackets with Two Separators	ଦୁଇଟି ବିଭାଜକ ସହ କୋଣ ବନ୍ଧନୀ
+	Angola	ଆଙ୍ଗୋଲା
+	Animate the caret (it glides and fades)	କର୍ସରକୁ ଆନିମେଟ କରନ୍ତୁ (ଏହା ଖସି ଖସି ଯାଏ ଓ ଫିକା ହୁଏ)
+	Animation effects are turned off because the window is drawn using software rendering.	ୱିଣ୍ଡୋଟି ସଫ୍ଟୱେର ରେଣ୍ଡରିଂ ଦ୍ୱାରା ଅଙ୍କିତ ହେଉଥିବାରୁ ଆନିମେସନ ପ୍ରଭାବ ବନ୍ଦ ଅଛି।
+	Animation effects:	ଆନିମେସନ ପ୍ରଭାବ:
+	Annotation Reference	ଟିପ୍ପଣୀ ସନ୍ଦର୍ଭ
+	Annotation Subject	ଟିପ୍ପଣୀ ବିଷୟ
+	Annotation Text	ଟିପ୍ପଣୀ ଟେକ୍ସଟ
+	Another file	ଅନ୍ୟ ଏକ ଫାଇଲ
+	Any Character	ଯେକୌଣସି ଅକ୍ଷର
+	Any Digit	ଯେକୌଣସି ଅଙ୍କ
+	Any Kind	ଯେକୌଣସି ପ୍ରକାର
+	Any Letter	ଯେକୌଣସି ବର୍ଣ୍ଣ
+	Any Number of Characters	ଯେକୌଣସି ସଂଖ୍ୟକ ଅକ୍ଷର
+	Any Single Character	ଯେକୌଣସି ଗୋଟିଏ ଅକ୍ଷର
+	Anyone can open this document. Encrypt it with a password to keep it private.	ଯେକେହି ଏହି ଡକ୍ୟୁମେଣ୍ଟ ଖୋଲିପାରିବେ। ଏହାକୁ ଗୋପନୀୟ ରଖିବା ପାଇଁ ପାସୱାର୍ଡ ଦେଇ ଏନକ୍ରିପ୍ଟ କରନ୍ତୁ।
+	Applies the next time WordCraft starts.	WordCraft ପରବର୍ତ୍ତୀ ଥର ଆରମ୍ଭ ହେଲେ ଲାଗୁ ହେବ।
+	Apply as you type	ଟାଇପ କରିବା ସମୟରେ ପ୍ରୟୋଗ କରନ୍ତୁ
+	Apply Asian line-breaking rules (kinsoku)	ଏସୀୟ ଲାଇନ ବିରାମ ନିୟମ ପ୍ରୟୋଗ କରନ୍ତୁ (kinsoku)
+	Apply formatting to:	ଯେଉଁଥିରେ ଫର୍ମାଟିଂ ପ୍ରୟୋଗ ହେବ:
+	Apply Style	ଶୈଳୀ ପ୍ରୟୋଗ କରନ୍ତୁ
+	Apply Styles	ଶୈଳୀ ପ୍ରୟୋଗ କରନ୍ତୁ
+	Apply to the whole document	ସମଗ୍ର ଡକ୍ୟୁମେଣ୍ଟରେ ପ୍ରୟୋଗ କରନ୍ତୁ
+	Arabic	ଆରବୀ
+numerals	Arabic	ଆରବୀ
+	Arch Down	ତଳମୁହାଁ ଧନୁ
+	Arch Up	ଉପରମୁହାଁ ଧନୁ
+	Argentina	ଆର୍ଜେଣ୍ଟିନା
+	Armenian	ଆର୍ମେନୀୟ
+	Around	ଚାରିପାଖରେ
+	Arrange All	ସବୁ ସଜାଇ ରଖନ୍ତୁ
+	Arrange\nAll	ସବୁ ସଜାଇ\nରଖନ୍ତୁ
+	artboard, canvas	ଆର୍ଟବୋର୍ଡ, କ୍ୟାନଭାସ
+	Article I.	ଧାରା I.
+	Artistic Effects	କଳାତ୍ମକ ପ୍ରଭାବ
+	As Recommended	ସୁପାରିଶ ଅନୁସାରେ
+	As you type	ଟାଇପ କରିବା ସମୟରେ
+	ASAP	ଯଥାଶୀଘ୍ର
+	Asian text font:	ଏସୀୟ ଟେକ୍ସଟ ଫଣ୍ଟ:
+	Asian Typography	ଏସୀୟ ଟାଇପୋଗ୍ରାଫି
+	Ask to open {app}	{app} ଖୋଲିବାକୁ ପଚାରନ୍ତୁ
+	At	ମାନ
+	At least	ଅତି କମରେ
+	At least {n}	ଅତି କମରେ {n}
+	Atelier	ଆଟେଲିଏ
+	Atmosphere	ବାୟୁମଣ୍ଡଳ
+	Attach Template	ଟେମ୍ପଲେଟ ସଂଲଗ୍ନ କରନ୍ତୁ
+	Australia	ଅଷ୍ଟ୍ରେଲିଆ
+	Austria	ଅଷ୍ଟ୍ରିଆ
+	Auto orientation	ସ୍ୱୟଂ ଦିଗ
+	Auto-Collapse Iconic Panels	ଆଇକନ ପ୍ୟାନେଲ ସ୍ୱୟଂଚାଳିତ ଭାବେ ସଙ୍କୁଚିତ କରନ୍ତୁ
+	AutoCorrect	ସ୍ୱୟଂ ସୁଧାର
+	AutoCorrect Options	ସ୍ୱୟଂ ସୁଧାର ବିକଳ୍ପ
+	AutoCorrect Options…	ସ୍ୱୟଂ ସୁଧାର ବିକଳ୍ପ…
+	AutoFit	ସ୍ୱୟଂ ମିଳାନ୍ତୁ
+	AutoFit behavior	ସ୍ୱୟଂ ମିଳାଇବାର ଧରଣ
+	AutoFit Column by Double-Clicking	ଡବଲ-କ୍ଲିକ କରି ସ୍ତମ୍ଭ ସ୍ୱୟଂ ମିଳାନ୍ତୁ
+	AutoFit Contents	ବିଷୟବସ୍ତୁ ଅନୁସାରେ ସ୍ୱୟଂ ମିଳାନ୍ତୁ
+	AutoFit to contents	ବିଷୟବସ୍ତୁ ଅନୁସାରେ ସ୍ୱୟଂ ମିଳାନ୍ତୁ
+	AutoFit to window	ୱିଣ୍ଡୋ ଅନୁସାରେ ସ୍ୱୟଂ ମିଳାନ୍ତୁ
+	AutoFit Window	ୱିଣ୍ଡୋ ଅନୁସାରେ ସ୍ୱୟଂ ମିଳାନ୍ତୁ
+	AutoFormat As You Type	ଟାଇପ କରିବା ସମୟରେ ସ୍ୱୟଂ ଫର୍ମାଟ
+	Automatic ({language})	ସ୍ୱୟଂଚାଳିତ ({language})
+	Automatic ({region})	ସ୍ୱୟଂଚାଳିତ ({region})
+	Automatic bulleted lists	ସ୍ୱୟଂଚାଳିତ ବୁଲେଟ ତାଲିକା
+	Automatic follows your system's language. Menus and commands change; your documents don't.	ସ୍ୱୟଂଚାଳିତ ଆପଣଙ୍କ ସିଷ୍ଟମର ଭାଷାକୁ ଅନୁସରଣ କରେ। ମେନୁ ଓ କମାଣ୍ଡ ବଦଳେ; ଆପଣଙ୍କ ଡକ୍ୟୁମେଣ୍ଟ ବଦଳେ ନାହିଁ।
+	Automatic numbered lists	ସ୍ୱୟଂଚାଳିତ କ୍ରମାଙ୍କିତ ତାଲିକା
+	Automatic Table 1 (3 levels)	ସ୍ୱୟଂଚାଳିତ ସୂଚୀ 1 (3 ସ୍ତର)
+	Automatic Table 2 (2 levels)	ସ୍ୱୟଂଚାଳିତ ସୂଚୀ 2 (2 ସ୍ତର)
+	Automatically add words to list (First Letter)	ଶବ୍ଦକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ତାଲିକାରେ ଯୋଡ଼ନ୍ତୁ (ପ୍ରଥମ ଅକ୍ଷର)
+	Automatically add words to list (INitial CAps)	ଶବ୍ଦକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ତାଲିକାରେ ଯୋଡ଼ନ୍ତୁ (INitial CAps)
+	Automatically as you type	ଟାଇପ କରିବା ସମୟରେ ସ୍ୱୟଂଚାଳିତ ଭାବେ
+	Automatically hyphenate document	ଡକ୍ୟୁମେଣ୍ଟରେ ସ୍ୱୟଂଚାଳିତ ହାଇଫେନେସନ କରନ୍ତୁ
+	Automatically Update Document Styles	ଡକ୍ୟୁମେଣ୍ଟ ଶୈଳୀ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅପଡେଟ କରନ୍ତୁ
+	Automatically update document styles	ଡକ୍ୟୁମେଣ୍ଟ ଶୈଳୀ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅପଡେଟ କରନ୍ତୁ
+	AutoSave documents you have saved in WordCraft	WordCraft ରେ ସେଭ କରିଥିବା ଡକ୍ୟୁମେଣ୍ଟ ସ୍ୱୟଂ ସେଭ କରନ୍ତୁ
+	AutoSave failed: {error}. Save the document to turn AutoSave back on.	ସ୍ୱୟଂ ସେଭ ବିଫଳ ହେଲା: {error}। ସ୍ୱୟଂ ସେଭ ପୁଣି ଚାଲୁ କରିବାକୁ ଡକ୍ୟୁମେଣ୍ଟ ସେଭ କରନ୍ତୁ।
+	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	ବ୍ରାଉଜରରେ ସ୍ୱୟଂ ସେଭ ଉପଲବ୍ଧ ନାହିଁ: ଏହା ଆପଣଙ୍କ ଫାଇଲରେ ଲେଖିପାରିବ ନାହିଁ। ସେଭ କଲେ ଏକ କପି ଡାଉନଲୋଡ ହୁଏ।
+	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	ସ୍ୱୟଂ ସେଭ କେବଳ .docx, .odt ଓ .rtf ଫାଇଲ ପାଇଁ କାମ କରେ; {name} ସମସ୍ତ ଫର୍ମାଟିଂ ରଖିପାରିବ ନାହିଁ। ସ୍ୱୟଂ ସେଭ ଚାଲୁ କରିବାକୁ .docx ଭାବେ ସେଭ କରନ୍ତୁ।
+	AutoSave saves every change to the file (needs a saved document)	ସ୍ୱୟଂ ସେଭ ପ୍ରତ୍ୟେକ ପରିବର୍ତ୍ତନକୁ ଫାଇଲରେ ସେଭ କରେ (ସେଭ ହୋଇଥିବା ଡକ୍ୟୁମେଣ୍ଟ ଆବଶ୍ୟକ)
+	AutoSave writes your changes to the file a moment after you stop typing.	ଆପଣ ଟାଇପ କରିବା ବନ୍ଦ କରିବାର କିଛି ମୁହୂର୍ତ୍ତ ପରେ ସ୍ୱୟଂ ସେଭ ଆପଣଙ୍କ ପରିବର୍ତ୍ତନକୁ ଫାଇଲରେ ଲେଖେ।
+	AutoText	ସ୍ୱୟଂ ଟେକ୍ସଟ
+	Back	ପଛକୁ
+	Back-references (\\1) work in Replace with, not in Find what	ପଛ-ସନ୍ଦର୍ଭ (\\1) 'ଯାହା ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପନ କରିବେ' ରେ କାମ କରେ, 'ଯାହା ଖୋଜିବେ' ରେ ନୁହେଁ
+	Back-references and look-around are not supported	ପଛ-ସନ୍ଦର୍ଭ ଓ ଆଗ-ପଛ ଯାଞ୍ଚ ସମର୍ଥିତ ନୁହେଁ
+	background, bg	ପୃଷ୍ଠଭୂମି, ବ୍ୟାକଗ୍ରାଉଣ୍ଡ
+	Balloons	ବେଲୁନ
+	Banded Columns	ପଟିଆ ସ୍ତମ୍ଭ
+	Banded Rows	ପଟିଆ ଧାଡ଼ି
+	Base text:	ମୂଳ ଟେକ୍ସଟ:
+	Based on: {style}	ଆଧାର: {style}
+	Baseline Dots	ଆଧାର ରେଖା ବିନ୍ଦୁ
+	Basic Cycle	ମୌଳିକ ଚକ୍ର
+	Basic List	ମୌଳିକ ତାଲିକା
+	Basic Math	ମୌଳିକ ଗଣିତ
+	Basic Matrix	ମୌଳିକ ମାଟ୍ରିକ୍ସ
+	Basic Process	ମୌଳିକ ପ୍ରକ୍ରିୟା
+	Basic Pyramid	ମୌଳିକ ପିରାମିଡ
+	Basic Radial	ମୌଳିକ ରେଡିଆଲ
+	Basic Venn	ମୌଳିକ ଭେନ
+	Bayes' rule	ବେୟସଙ୍କ ନିୟମ
+	Before	ପୂର୍ବରୁ
+	Before text	ଟେକ୍ସଟ ପୂର୍ବରୁ
+	Before:	ପୂର୍ବରୁ:
+	Beginning of Word	ଶବ୍ଦର ଆରମ୍ଭ
+	Behind Text	ଟେକ୍ସଟ ପଛରେ
+	Belarus	ବେଲାରୁଷ
+	Belarusian	ବେଲାରୁଷୀୟ
+	Belgium	ବେଲଜିୟମ
+	Below text	ଟେକ୍ସଟ ତଳେ
+	Below the item	ଆଇଟମ ତଳେ
+	Bengali	ବଙ୍ଗଳା
+	Between	ମଧ୍ୟରେ
+	Bibliography	ଗ୍ରନ୍ଥସୂଚୀ
+	Binomial Coefficient	ଦ୍ୱିପଦ ଗୁଣାଙ୍କ
+	Binomial Coefficient (angle)	ଦ୍ୱିପଦ ଗୁଣାଙ୍କ (କୋଣ)
+	Binomial Coefficient with Angle Brackets	କୋଣ ବନ୍ଧନୀ ସହ ଦ୍ୱିପଦ ଗୁଣାଙ୍କ
+	Binomial expansion of (x+a)ⁿ	(x+a)ⁿ ର ଦ୍ୱିପଦ ବିସ୍ତାର
+	Blackletter	ବ୍ଲାକଲେଟର
+	Blank	ଖାଲି
+	Blank (Three Columns)	ଖାଲି (ତିନି ସ୍ତମ୍ଭ)
+	Blank document	ଖାଲି ଡକ୍ୟୁମେଣ୍ଟ
+	Blank Page	ଖାଲି ପୃଷ୍ଠା
+	Block Authors	ଲେଖକଙ୍କୁ ବ୍ଲକ କରନ୍ତୁ
+	Block\nAuthors	ଲେଖକଙ୍କୁ\nବ୍ଲକ କରନ୍ତୁ
+	Blue:	ନୀଳ:
+	Body Text	ମୁଖ୍ୟ ଟେକ୍ସଟ
+	Body text in a short paragraph to show spacing.	ବ୍ୟବଧାନ ଦେଖାଇବା ପାଇଁ ଏକ ଛୋଟ ଅନୁଚ୍ଛେଦରେ ମୁଖ୍ୟ ଟେକ୍ସଟ।
+	Bolivia	ବୋଲିଭିଆ
+	Book	ପୁସ୍ତକ
+	Book Title	ପୁସ୍ତକ ଶୀର୍ଷକ
+	Book title	ପୁସ୍ତକ ଶୀର୍ଷକ
+	Booklets: duplex on the short edge. Blank pages are added at the end.	ପୁସ୍ତିକା: ଛୋଟ ଧାରରେ ଦୁଇ ପାର୍ଶ୍ୱରେ ମୁଦ୍ରଣ। ଶେଷରେ ଖାଲି ପୃଷ୍ଠା ଯୋଡ଼ାଯାଏ।
+	Bookmark	ବୁକମାର୍କ
+	Bookmark name:	ବୁକମାର୍କ ନାମ:
+	Bookmark text	ବୁକମାର୍କ ଟେକ୍ସଟ
+	Bookmark:	ବୁକମାର୍କ:
+	Bookmarks	ବୁକମାର୍କ
+	Border lines	ବର୍ଡର ଲାଇନ
+	Border Painter	ବର୍ଡର ପେଣ୍ଟର
+	Border\nPainter	ବର୍ଡର\nପେଣ୍ଟର
+	Borders and Shading	ବର୍ଡର ଓ ସେଡିଂ
+	Borders and Shading…	ବର୍ଡର ଓ ସେଡିଂ…
+	Borders:	ବର୍ଡର:
+	Bosnia and Herzegovina	ବୋସନିଆ ଓ ହର୍ଜେଗୋଭିନା
+	Bosnian	ବୋସନୀୟ
+	Both Sides	ଉଭୟ ପାର୍ଶ୍ୱ
+	Bottom Border	ତଳ ବର୍ଡର
+	Bottom left	ତଳ ବାମ
+	Bottom Left Cell	ତଳ ବାମ ସେଲ
+	Bottom Margin	ତଳ ମାର୍ଜିନ
+	Bottom of Page	ପୃଷ୍ଠାର ତଳେ
+	Bottom right	ତଳ ଡାହାଣ
+	Bottom Right Cell	ତଳ ଡାହାଣ ସେଲ
+	Box	ବକ୍ସ
+	Boxed Formula	ବକ୍ସ ଭିତରେ ସୂତ୍ର
+	Boxed Formula (example)	ବକ୍ସ ଭିତରେ ସୂତ୍ର (ଉଦାହରଣ)
+	Boxed Formulas	ବକ୍ସ ଭିତରେ ସୂତ୍ର
+	Braces	କୁଟିଳ ବନ୍ଧନୀ
+	Braces with Separator	ବିଭାଜକ ସହ କୁଟିଳ ବନ୍ଧନୀ
+	Bracket	ବନ୍ଧନୀ
+	Brackets	ବନ୍ଧନୀ
+	Brackets with Separators	ବିଭାଜକ ସହ ବନ୍ଧନୀ
+	Brazil	ବ୍ରାଜିଲ
+	Breaks	ବିରାମ
+	Breve	ବ୍ରେଭ
+	Bright Green	ଉଜ୍ଜ୍ୱଳ ସବୁଜ
+	Brighter +20%	ଅଧିକ ଉଜ୍ଜ୍ୱଳ +20%
+	Brightness, contrast and sharpness	ଉଜ୍ଜ୍ୱଳତା, କଣ୍ଟ୍ରାଷ୍ଟ ଓ ତୀକ୍ଷ୍ଣତା
+	Browse in WordCraft…	WordCraft ରେ ବ୍ରାଉଜ କରନ୍ତୁ…
+	Building Block Gallery Content Control	ବିଲ୍ଡିଂ ବ୍ଲକ ଗ୍ୟାଲେରୀ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Built in	ବିଲ୍ଟ-ଇନ
+	Built-In	ବିଲ୍ଟ-ଇନ
+	Built-in Heading styles	ବିଲ୍ଟ-ଇନ ଶିରୋନାମା ଶୈଳୀ
+	Built-in style	ବିଲ୍ଟ-ଇନ ଶୈଳୀ
+	Built-in styles can't be deleted.	ବିଲ୍ଟ-ଇନ ଶୈଳୀ ବିଲୋପ କରାଯାଇପାରିବ ନାହିଁ।
+	Bulgarian	ବୁଲଗେରୀୟ
+	Bullet character	ବୁଲେଟ ଅକ୍ଷର
+	Bullet Library	ବୁଲେଟ ଲାଇବ୍ରେରୀ
+	Bullets	ବୁଲେଟ
+	By	ପରିମାଣ
+	By author	ଲେଖକ ଅନୁସାରେ
+	by {developer}	{developer} ଙ୍କ ଦ୍ୱାରା
+	Cabo Verde	କାବୋ ଭର୍ଡେ
+	Calendar	କ୍ୟାଲେଣ୍ଡର
+	Can't be deleted	ବିଲୋପ କରାଯାଇପାରିବ ନାହିଁ
+	can't split at the first row	ପ୍ରଥମ ଧାଡ଼ିରେ ବିଭାଜନ କରାଯାଇପାରିବ ନାହିଁ
+	Canada	କାନାଡା
+	Cancel printing	ମୁଦ୍ରଣ ବାତିଲ କରନ୍ତୁ
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	ବାତିଲ ହେବା ଏଠାରେ ନିଶ୍ଚିତ କରାଯାଇପାରିଲା ନାହିଁ। ପ୍ରିଣ୍ଟର ଡ୍ରାଇଭର ଏବେ ବି ଏହି କାର୍ଯ୍ୟ ପ୍ରକ୍ରିୟାକରଣ କରୁଥାଇପାରେ। ଯଦି ଏହା ସିଷ୍ଟମର ମୁଦ୍ରଣ ଧାଡ଼ିରେ ଦେଖାଯାଏ, ତେବେ ସେଠାରେ ବାତିଲ କରନ୍ତୁ।
+	Cancelled	ବାତିଲ ହେଲା
+	Cannot auto-update this installation type. Please download manually.	ଏହି ପ୍ରକାରର ଇନଷ୍ଟଲେସନ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅପଡେଟ ହୋଇପାରିବ ନାହିଁ। ଦୟାକରି ନିଜେ ଡାଉନଲୋଡ କରନ୍ତୁ।
+	Canvas Member	କ୍ୟାନଭାସ ସଦସ୍ୟ
+	Cap type	କ୍ୟାପ ପ୍ରକାର
+	Capitalize Each Word	ପ୍ରତ୍ୟେକ ଶବ୍ଦର ପ୍ରଥମ ଅକ୍ଷର ବଡ଼ କରନ୍ତୁ
+	Capitalize first letter of sentences	ବାକ୍ୟର ପ୍ରଥମ ଅକ୍ଷର ବଡ଼ କରନ୍ତୁ
+	Capitalize first letter of table cells	ସାରଣୀ ସେଲର ପ୍ରଥମ ଅକ୍ଷର ବଡ଼ କରନ୍ତୁ
+	Capitalize names of days	ଦିନର ନାମର ପ୍ରଥମ ଅକ୍ଷର ବଡ଼ କରନ୍ତୁ
+	Capitalize the first word of a sentence	ବାକ୍ୟର ପ୍ରଥମ ଶବ୍ଦର ପ୍ରଥମ ଅକ୍ଷର ବଡ଼ କରନ୍ତୁ
+	Caps Only	କେବଳ ବଡ଼ ଅକ୍ଷର
+	Caption Numbering	କ୍ୟାପସନ କ୍ରମାଙ୍କନ
+	Caption text	କ୍ୟାପସନ ଟେକ୍ସଟ
+	Caption:	କ୍ୟାପସନ:
+	Captions	କ୍ୟାପସନ
+	Caret Character	କ୍ୟାରେଟ ଅକ୍ଷର
+	Case	ଅକ୍ଷର କେସ
+	Case changes	ଅକ୍ଷର କେସ ପରିବର୍ତ୍ତନ
+	Case-sensitive	ଛୋଟ-ବଡ଼ ଅକ୍ଷର ଭେଦ
+	Cases (Three Conditions)	ସ୍ଥିତି (ତିନୋଟି ସର୍ତ୍ତ)
+	Cases (Two Conditions)	ସ୍ଥିତି (ଦୁଇଟି ସର୍ତ୍ତ)
+	Cases and Stacks	ସ୍ଥିତି ଓ ଥାକ
+	Catalan	କାଟାଲାନ
+	Catalan (Valencian)	କାଟାଲାନ (ଭାଲେନ୍ସୀୟ)
+	Categories	ବର୍ଗ
+	Categories:	ବର୍ଗ:
+	Category {n}	ବର୍ଗ {n}
+	Ceiling	ସିଲିଂ
+	Cell	ସେଲ
+	Cell Margins	ସେଲ ମାର୍ଜିନ
+	Cell\nMargins	ସେଲ\nମାର୍ଜିନ
+	Center Glow	କେନ୍ଦ୍ର ଆଭା
+	center, centre	କେନ୍ଦ୍ର, ମଝି, ସେଣ୍ଟର
+	Centered as Group	ଗୋଷ୍ଠୀ ଭାବେ କେନ୍ଦ୍ରରେ
+	Centimetres	ସେଣ୍ଟିମିଟର
+	Centre	କେନ୍ଦ୍ର
+	Change Chart Type	ଚାର୍ଟ ପ୍ରକାର ବଦଳାନ୍ତୁ
+	Change Colors	ରଙ୍ଗ ବଦଳାନ୍ତୁ
+	Change in y over change in x	x ର ପରିବର୍ତ୍ତନ ତୁଳନାରେ y ର ପରିବର୍ତ୍ତନ
+	Change Layout	ଲେଆଉଟ ବଦଳାନ୍ତୁ
+	Change List Level	ତାଲିକା ସ୍ତର ବଦଳାନ୍ତୁ
+	Change Password…	ପାସୱାର୍ଡ ବଦଳାନ୍ତୁ…
+	Change Picture	ଛବି ବଦଳାନ୍ତୁ
+	Change Picture…	ଛବି ବଦଳାନ୍ତୁ…
+	Change Shape	ଆକୃତି ବଦଳାନ୍ତୁ
+	Change Structure	ଗଠନ ବଦଳାନ୍ତୁ
+	Change to Display	ଅଲଗା ଲାଇନ ରୂପରେ ବଦଳାନ୍ତୁ
+	Change to Inline	ଇନଲାଇନ ରୂପରେ ବଦଳାନ୍ତୁ
+	Change to Level {n}	ସ୍ତର {n} କୁ ବଦଳାନ୍ତୁ
+	Change to:	ଏଥିରେ ବଦଳାନ୍ତୁ:
+	Change view	ଦୃଶ୍ୟ ବଦଳାନ୍ତୁ
+	Change\nChart Type	ଚାର୍ଟ ପ୍ରକାର\nବଦଳାନ୍ତୁ
+	Change\nColors	ରଙ୍ଗ\nବଦଳାନ୍ତୁ
+	Changed lines:	ବଦଳିଥିବା ଲାଇନ:
+	Changes	ପରିବର୍ତ୍ତନ
+	Change…	ବଦଳାନ୍ତୁ…
+	Chapter 1	ଅଧ୍ୟାୟ 1
+	Chapter in a book	ପୁସ୍ତକର ଏକ ଅଧ୍ୟାୟ
+	Chapters begin at:	ଯେଉଁ ଶୈଳୀରୁ ଅଧ୍ୟାୟ ଆରମ୍ଭ ହୁଏ:
+	Character Border	ଅକ୍ଷର ବର୍ଡର
+	Character code:	ଅକ୍ଷର କୋଡ:
+	Character in Range	ପରିସର ମଧ୍ୟରେ ଥିବା ଅକ୍ଷର
+	Character level	ଅକ୍ଷର ସ୍ତର
+	Character Position	ଅକ୍ଷର ଅବସ୍ଥାନ
+	Character Scale	ଅକ୍ଷର ସ୍କେଲ
+	Character Shading	ଅକ୍ଷର ସେଡିଂ
+	Character Spacing	ଅକ୍ଷର ବ୍ୟବଧାନ
+	Character spacing	ଅକ୍ଷର ବ୍ୟବଧାନ
+	Character style	ଅକ୍ଷର ଶୈଳୀ
+	Characters (no spaces)	ଅକ୍ଷର (ସ୍ପେସ ବିନା)
+	Characters (with spaces)	ଅକ୍ଷର (ସ୍ପେସ ସହ)
+	Characters per line	ପ୍ରତି ଲାଇନରେ ଅକ୍ଷର
+	Chart	ଚାର୍ଟ
+	Chart data	ଚାର୍ଟ ଡାଟା
+	Chart Design	ଚାର୍ଟ ଡିଜାଇନ
+	Chart Layouts	ଚାର୍ଟ ଲେଆଉଟ
+	Chart Title	ଚାର୍ଟ ଶୀର୍ଷକ
+	Chart types	ଚାର୍ଟ ପ୍ରକାର
+	charts and diagrams can't be moved or resized yet	ଚାର୍ଟ ଓ ରେଖାଚିତ୍ରକୁ ଏପର୍ଯ୍ୟନ୍ତ ଘୁଞ୍ଚାଯାଇ କିମ୍ବା ସେଗୁଡ଼ିକର ଆକାର ବଦଳାଯାଇପାରିବ ନାହିଁ
+	Check	ଚେକ
+	Check Accessibility	ଅଭିଗମ୍ୟତା ଯାଞ୍ଚ କରନ୍ତୁ
+	Check Again	ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ
+	Check box	ଚେକବକ୍ସ
+	Check Box Content Control	ଚେକବକ୍ସ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Check Compatibility	ସୁସଙ୍ଗତତା ଯାଞ୍ଚ କରନ୍ତୁ
+	Check for Errors	ତ୍ରୁଟି ଯାଞ୍ଚ କରନ୍ତୁ
+	Check for\nUpdates…	ଅପଡେଟ\nଯାଞ୍ଚ କରନ୍ତୁ…
+	Check Now	ଏବେ ଯାଞ୍ଚ କରନ୍ତୁ
+	Check Spelling as You Type	ଟାଇପ କରିବା ସମୟରେ ବନାନ ଯାଞ୍ଚ କରନ୍ତୁ
+	Check spelling as you type	ଟାଇପ କରିବା ସମୟରେ ବନାନ ଯାଞ୍ଚ କରନ୍ତୁ
+	Check\nAccessibility	ଅଭିଗମ୍ୟତା\nଯାଞ୍ଚ କରନ୍ତୁ
+	Checked	ଚେକ ହୋଇଛି
+	Checked styles are allowed:	ଚେକ ହୋଇଥିବା ଶୈଳୀ ଅନୁମୋଦିତ:
+	Checked symbol	ଚେକ ହୋଇଥିବା ପ୍ରତୀକ
+	Checking for updates…	ଅପଡେଟ ଯାଞ୍ଚ କରାଯାଉଛି…
+	Checkmark	ଟିକ ଚିହ୍ନ
+	Chevron Down	ତଳମୁହାଁ ଶେଭ୍ରନ
+	Chevron Up	ଉପରମୁହାଁ ଶେଭ୍ରନ
+	Chile	ଚିଲି
+	China	ଚୀନ
+	Chinese (Simplified)	ଚୀନୀ (ସରଳୀକୃତ)
+	Chinese (Traditional)	ଚୀନୀ (ପାରମ୍ପରିକ)
+	Choose a command	ଏକ କମାଣ୍ଡ ବାଛନ୍ତୁ
+	Choose a workspace	ଏକ ୱର୍କସ୍ପେସ ବାଛନ୍ତୁ
+	Choose date	ତାରିଖ ବାଛନ୍ତୁ
+	Choose item	ଆଇଟମ ବାଛନ୍ତୁ
+	Choose List Item	ତାଲିକା ଆଇଟମ ବାଛନ୍ତୁ
+	Choose the sheet that holds the recipients.	ପ୍ରାପ୍ତକର୍ତ୍ତାମାନେ ଥିବା ସିଟଟି ବାଛନ୍ତୁ।
+	Circle area from its radius	ବ୍ୟାସାର୍ଦ୍ଧରୁ ବୃତ୍ତର କ୍ଷେତ୍ରଫଳ
+	Circled Dot	ବୃତ୍ତ ଭିତରେ ବିନ୍ଦୁ
+	Circled Plus	ବୃତ୍ତ ଭିତରେ ଯୋଗ ଚିହ୍ନ
+	Circled Times	ବୃତ୍ତ ଭିତରେ ଗୁଣନ ଚିହ୍ନ
+	Citation Provider	ଉଦ୍ଧୃତି ପ୍ରଦାତା
+	Citation Style	ଉଦ୍ଧୃତି ଶୈଳୀ
+	Citations	ଉଦ୍ଧୃତି
+	Citations & Bibliography	ଉଦ୍ଧୃତି ଓ ଗ୍ରନ୍ଥସୂଚୀ
+	Clear All Formatting	ସମସ୍ତ ଫର୍ମାଟିଂ ସଫା କରନ୍ତୁ
+	Clear Character Formatting	ଅକ୍ଷର ଫର୍ମାଟିଂ ସଫା କରନ୍ତୁ
+	Clear Character Style	ଅକ୍ଷର ଶୈଳୀ ସଫା କରନ୍ତୁ
+	Clear Formatting Level	ଫର୍ମାଟିଂ ସ୍ତର ସଫା କରନ୍ତୁ
+	Clear Highlighting	ହାଇଲାଇଟ ସଫା କରନ୍ତୁ
+	Clear Paragraph Formatting	ଅନୁଚ୍ଛେଦ ଫର୍ମାଟିଂ ସଫା କରନ୍ତୁ
+	Clear search	ସନ୍ଧାନ ସଫା କରନ୍ତୁ
+	Clear Similar Fonts	ସମାନ ଫଣ୍ଟ ସଫା କରନ୍ତୁ
+	Click a border between two cells to merge them. Esc stops.	ଦୁଇଟି ସେଲ ମିଶାଇବାକୁ ସେମାନଙ୍କ ମଝିର ବର୍ଡରରେ କ୍ଲିକ କରନ୍ତୁ। Esc ଦବାଇଲେ ବନ୍ଦ ହୁଏ।
+	Click an item to paste it.	ପେଷ୍ଟ କରିବାକୁ ଏକ ଆଇଟମରେ କ୍ଲିକ କରନ୍ତୁ।
+	Click level to modify:	ସଂଶୋଧନ କରିବାକୁ ସ୍ତରରେ କ୍ଲିକ କରନ୍ତୁ:
+	Click the empty text box the text should continue in (Esc cancels)	ଯେଉଁ ଖାଲି ଟେକ୍ସଟ ବକ୍ସରେ ଟେକ୍ସଟ ଜାରି ରହିବ, ସେଥିରେ କ୍ଲିକ କରନ୍ତୁ (Esc ବାତିଲ କରେ)
+	Click to sort.	ସଜାଇବାକୁ କ୍ଲିକ କରନ୍ତୁ।
+	Click to switch back to inserting	ପୁଣି ସନ୍ନିବେଶ ମୋଡକୁ ଫେରିବାକୁ କ୍ଲିକ କରନ୍ତୁ
+	Clipboard Contents	କ୍ଲିପବୋର୍ଡ ବିଷୟବସ୍ତୁ
+	Clipboard Items	କ୍ଲିପବୋର୍ଡ ଆଇଟମ
+	Clipboard Pane	କ୍ଲିପବୋର୍ଡ ଫଳକ
+	Clipped to the layer below	ତଳ ଲେୟାର ସହ କ୍ଲିପ ହୋଇଛି
+	Close Document	ଡକ୍ୟୁମେଣ୍ଟ ବନ୍ଦ କରନ୍ତୁ
+	Close Equation	ସମୀକରଣ ବନ୍ଦ କରନ୍ତୁ
+	Close Header and Footer	ହେଡର ଓ ଫୁଟର ବନ୍ଦ କରନ୍ତୁ
+	Close Outline View	ରୂପରେଖା ଦୃଶ୍ୟ ବନ୍ଦ କରନ୍ତୁ
+	Close Outline\nView	ରୂପରେଖା ଦୃଶ୍ୟ\nବନ୍ଦ କରନ୍ତୁ
+	Close panel window	ପ୍ୟାନେଲ ୱିଣ୍ଡୋ ବନ୍ଦ କରନ୍ତୁ
+	Close Tab Group	ଟ୍ୟାବ ଗୋଷ୍ଠୀ ବନ୍ଦ କରନ୍ତୁ
+	Close {name}	{name} ବନ୍ଦ କରନ୍ତୁ
+	Close {tab}	{tab} ବନ୍ଦ କରନ୍ତୁ
+	Close\nOutline View	ରୂପରେଖା ଦୃଶ୍ୟ\nବନ୍ଦ କରନ୍ତୁ
+	Clustered Bar	ଗୁଚ୍ଛିତ ବାର
+	Clustered Column	ଗୁଚ୍ଛିତ ସ୍ତମ୍ଭ
+	Collapse (Alt-click: all groups)	ସଙ୍କୁଚିତ କରନ୍ତୁ (Alt-କ୍ଲିକ: ସମସ୍ତ ଗୋଷ୍ଠୀ)
+	Collapse all pages	ସମସ୍ତ ପୃଷ୍ଠା ସଙ୍କୁଚିତ କରନ୍ତୁ
+	Collapse Class and Tag List	ଶ୍ରେଣୀ ଓ ଟ୍ୟାଗ ତାଲିକା ସଙ୍କୁଚିତ କରନ୍ତୁ
+	Collapse column to icons	ସ୍ତମ୍ଭକୁ ଆଇକନରେ ସଙ୍କୁଚିତ କରନ୍ତୁ
+	Collapse Selection	ବଛାଯାଇଥିବା ଅଂଶ ସଙ୍କୁଚିତ କରନ୍ତୁ
+	Collapse the Ribbon	ରିବନ ସଙ୍କୁଚିତ କରନ୍ତୁ
+	Collapse to Icons	ଆଇକନରେ ସଙ୍କୁଚିତ କରନ୍ତୁ
+	Collapse {row}	{row} ସଙ୍କୁଚିତ କରନ୍ତୁ
+	Collate copies	କପି କ୍ରମରେ ସଜାନ୍ତୁ
+	Collect entries from:	ଯେଉଁଠାରୁ ଏଣ୍ଟ୍ରି ସଂଗ୍ରହ ହେବ:
+	Colombia	କଲମ୍ବିଆ
+	Colon Equal	କୋଲନ ସମାନ
+	Color model:	ରଙ୍ଗ ମଡେଲ:
+	Color only	କେବଳ ରଙ୍ଗ
+	color, colour	ରଙ୍ଗ, କଲର
+	Color: {color}	ରଙ୍ଗ: {color}
+	Colorful	ରଙ୍ଗୀନ
+	Column	ସ୍ତମ୍ଭ
+	Column Break	ସ୍ତମ୍ଭ ବିରାମ
+	Column divider	ସ୍ତମ୍ଭ ବିଭାଜକ
+	Column Selection	ସ୍ତମ୍ଭ ଚୟନ
+	Column {n}	ସ୍ତମ୍ଭ {n}
+	Column:	ସ୍ତମ୍ଭ:
+	Combine Documents	ଡକ୍ୟୁମେଣ୍ଟ ଏକତ୍ର କରନ୍ତୁ
+	Combo Box Content Control	କମ୍ବୋ ବକ୍ସ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Commands	କମାଣ୍ଡ
+	Commas	କମା
+	Comment edits paused. Reopen the comment with the draft.	ମନ୍ତବ୍ୟ ସମ୍ପାଦନା ବିରତ ଅଛି। ଡ୍ରାଫ୍ଟ ଥିବା ମନ୍ତବ୍ୟଟି ପୁଣି ଖୋଲନ୍ତୁ।
+	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	PDF, ମୁଦ୍ରଣ ଓ ଇମେଜରେ ପ୍ରତ୍ୟେକ ପୃଷ୍ଠା ପାଖରେ ମନ୍ତବ୍ୟ ଓ ଟ୍ରାକ ହୋଇଥିବା ପରିବର୍ତ୍ତନ; ୱେବ ପୃଷ୍ଠା, Markdown ଓ ଟେକ୍ସଟର ଶେଷରେ ମନ୍ତବ୍ୟ ତାଲିକା।
+	Comments Pane	ମନ୍ତବ୍ୟ ଫଳକ
+	Comments {n}	ମନ୍ତବ୍ୟ {n}
+	Common Accent Objects	ସାଧାରଣ ଆକ୍ସେଣ୍ଟ ଅବଜେକ୍ଟ
+	Common Brackets	ସାଧାରଣ ବନ୍ଧନୀ
+	Common Fractions	ସାଧାରଣ ଭଗ୍ନାଂଶ
+	Common Functions	ସାଧାରଣ ଫଙ୍କସନ
+	Common Large Operators	ସାଧାରଣ ବଡ଼ ଅପରେଟର
+	Common Operator Structures	ସାଧାରଣ ଅପରେଟର ଗଠନ
+	Common Operators	ସାଧାରଣ ଅପରେଟର
+	Common Radicals	ସାଧାରଣ ମୂଳ ଚିହ୍ନ
+	Common Subscripts and Superscripts	ସାଧାରଣ ସବସ୍କ୍ରିପ୍ଟ ଓ ସୁପରସ୍କ୍ରିପ୍ଟ
+	Communication	ଯୋଗାଯୋଗ
+	Community\nDiscord	Discord\nସମୁଦାୟ
+	Compact	ସଂକ୍ଷିପ୍ତ
+	Compare Documents	ଡକ୍ୟୁମେଣ୍ଟ ତୁଳନା କରନ୍ତୁ
+	Compare to	ଏହା ସହ ତୁଳନା କରନ୍ତୁ
+	Compared: {changes} changes	ତୁଳନା ହେଲା: {changes} ଟି ପରିବର୍ତ୍ତନ
+	Comparing with another file needs the desktop app.	ଅନ୍ୟ ଫାଇଲ ସହ ତୁଳନା କରିବା ପାଇଁ ଡେସ୍କଟପ ଆପ ଆବଶ୍ୟକ।
+	Comparison settings	ତୁଳନା ସେଟିଂସ
+	Completed	ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି
+	Compress Pictures	ଛବି ସଙ୍କୋଚନ କରନ୍ତୁ
+	Compress punctuation at the start of a line	ଲାଇନ ଆରମ୍ଭରେ ବିରାମ ଚିହ୍ନ ସଙ୍କୋଚନ କରନ୍ତୁ
+	Conference	ସମ୍ମିଳନୀ
+	Conference paper	ସମ୍ମିଳନୀ ପ୍ରବନ୍ଧ
+	CONFIDENTIAL	ଗୋପନୀୟ
+	Confirm password:	ପାସୱାର୍ଡ ନିଶ୍ଚିତ କରନ୍ତୁ:
+	Connect Shapes	ଆକୃତି ସଂଯୋଗ କରନ୍ତୁ
+	Connection sites	ସଂଯୋଗ ବିନ୍ଦୁ
+	Container Title	ମୂଳ ସଂଗ୍ରହର ଶୀର୍ଷକ
+	Content Control at Selection	ବଛାଯାଇଥିବା ଅଂଶରେ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Content Control Properties	ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ ଗୁଣଧର୍ମ
+	Content controls	ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Contents can't be edited	ବିଷୟବସ୍ତୁ ସମ୍ପାଦନା କରାଯାଇପାରିବ ନାହିଁ
+	Context	ପ୍ରସଙ୍ଗ
+numerals	Context	ପ୍ରସଙ୍ଗ ଅନୁସାରେ
+	Context Menu	ପ୍ରସଙ୍ଗ ମେନୁ
+	Contextual Tabs	ପ୍ରସଙ୍ଗ ଅନୁସାରୀ ଟ୍ୟାବ
+	Continue from previous section	ପୂର୍ବ ବିଭାଗରୁ ଜାରି ରଖନ୍ତୁ
+	Continue without restoring	ପୁନଃସ୍ଥାପନ ନକରି ଆଗକୁ ବଢ଼ନ୍ତୁ
+	Continuous	ଲଗାତାର
+	Continuous numbering	ଲଗାତାର କ୍ରମାଙ୍କନ
+	Contour Integral	କଣ୍ଟୁର ସମାକଳ
+	Contour Integral with Limits	ସୀମା ସହ କଣ୍ଟୁର ସମାକଳ
+	Contour Integral with Stacked Limits	ଉପର-ତଳ ସୀମା ସହ କଣ୍ଟୁର ସମାକଳ
+	Contour Integrals	କଣ୍ଟୁର ସମାକଳ
+	Control Port	ନିୟନ୍ତ୍ରଣ ପୋର୍ଟ
+	Controls	କଣ୍ଟ୍ରୋଲ
+	Conversions	ରୂପାନ୍ତର
+	Convert Indents to Spaces	ଇଣ୍ଡେଣ୍ଟକୁ ସ୍ପେସରେ ବଦଳାନ୍ତୁ
+	Convert Line Breaks to Paragraphs	ଲାଇନ ବିରାମକୁ ଅନୁଚ୍ଛେଦରେ ବଦଳାନ୍ତୁ
+	Convert Notes	ନୋଟ ରୂପାନ୍ତର କରନ୍ତୁ
+	Convert Spaces to Indentation	ସ୍ପେସକୁ ଇଣ୍ଡେଣ୍ଟରେ ବଦଳାନ୍ତୁ
+	Convert Text to Table	ଟେକ୍ସଟକୁ ସାରଣୀରେ ବଦଳାନ୍ତୁ
+	Convert Text to Table…	ଟେକ୍ସଟକୁ ସାରଣୀରେ ବଦଳାନ୍ତୁ…
+	Convert to Shapes	ଆକୃତିରେ ରୂପାନ୍ତର କରନ୍ତୁ
+	Convert to Text	ଟେକ୍ସଟରେ ରୂପାନ୍ତର କରନ୍ତୁ
+	Coproduct	ସହଗୁଣଫଳ
+	Coproduct with Limits	ସୀମା ସହ ସହଗୁଣଫଳ
+	Coproduct with Lower Limit	ନିମ୍ନ ସୀମା ସହ ସହଗୁଣଫଳ
+	Coproduct with Subscript-Superscript Limits	ସବସ୍କ୍ରିପ୍ଟ-ସୁପରସ୍କ୍ରିପ୍ଟ ସୀମା ସହ ସହଗୁଣଫଳ
+	Copy Formatting	ଫର୍ମାଟିଂ କପି କରନ୍ତୁ
+	Copy of the text a bookmark marks	ବୁକମାର୍କ ଚିହ୍ନିତ କରିଥିବା ଟେକ୍ସଟର କପି
+	Copy Styles	ଶୈଳୀ କପି କରନ୍ତୁ
+	Copy text	ଟେକ୍ସଟ କପି କରନ୍ତୁ
+	Copy to	ଏଠାକୁ କପି କରନ୍ତୁ
+	Copyright Sign	କପିରାଇଟ ଚିହ୍ନ
+	Corporate Author	ସଂସ୍ଥାଗତ ଲେଖକ
+	Correct accidental usage of cAPS LOCK key	cAPS LOCK କୀର ଭୁଲ ବ୍ୟବହାର ସୁଧାରନ୍ତୁ
+	Correct TWo INitial CApitals	ଆରମ୍ଭର ଦୁଇଟି ବଡ଼ ଅକ୍ଷର ସୁଧାରନ୍ତୁ (TWo INitial CApitals)
+	Corrections	ସୁଧାର
+	Cosecant Function	କୋସେକାଣ୍ଟ ଫଙ୍କସନ
+	Cosine 2x	କୋସାଇନ 2x
+	Cosine Function	କୋସାଇନ ଫଙ୍କସନ
+	Costa Rica	କୋଷ୍ଟା ରିକା
+	Cotangent Function	କୋଟାଞ୍ଜେଣ୍ଟ ଫଙ୍କସନ
+	Could not save the preferences: {error}	ପସନ୍ଦ ସେଭ କରାଯାଇପାରିଲା ନାହିଁ: {error}
+	Couldn't download {name}: {error}	{name} ଡାଉନଲୋଡ କରାଯାଇପାରିଲା ନାହିଁ: {error}
+	Couldn't get the list of languages: {error}	ଭାଷା ତାଲିକା ମିଳିପାରିଲା ନାହିଁ: {error}
+	Couldn't install: {error}	ଇନଷ୍ଟଲ କରାଯାଇପାରିଲା ନାହିଁ: {error}
+	Couldn't listen on 127.0.0.1:{port}: {error}	127.0.0.1:{port} ରେ ସଂଯୋଗ ଅପେକ୍ଷା କରାଯାଇପାରିଲା ନାହିଁ: {error}
+	Couldn't make WordCraft the default: {error}	WordCraft କୁ ଡିଫଲ୍ଟ କରାଯାଇପାରିଲା ନାହିଁ: {error}
+	Couldn't open {path}: {error}	{path} ଖୋଲାଯାଇପାରିଲା ନାହିଁ: {error}
+	Couldn't publish the agent connection: {error}	ଏଜେଣ୍ଟ ସଂଯୋଗ ପ୍ରକାଶ କରାଯାଇପାରିଲା ନାହିଁ: {error}
+	Couldn't remove: {error}	ହଟାଯାଇପାରିଲା ନାହିଁ: {error}
+	Couldn't save preferences: {error}. Retrying…	ପସନ୍ଦ ସେଭ କରାଯାଇପାରିଲା ନାହିଁ: {error}। ପୁଣି ଚେଷ୍ଟା କରାଯାଉଛି…
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	{name} ସେଭ କରାଯାଇପାରିଲା ନାହିଁ, ତେଣୁ ଏହା ଏବେ ବି ଖୋଲା ଅଛି ଓ କିଛି ହଜିନାହିଁ: {error}
+	Couldn't turn on downloading: {error}	ଡାଉନଲୋଡ ସୁବିଧା ଚାଲୁ କରାଯାଇପାରିଲା ନାହିଁ: {error}
+	Count by:	ଗଣନା ବ୍ୟବଧାନ:
+	Count words in text boxes and notes	ଟେକ୍ସଟ ବକ୍ସ ଓ ନୋଟର ଶବ୍ଦ ଗଣନ୍ତୁ
+	Counts go up to {max}	ଗଣନା ସର୍ବାଧିକ {max} ପର୍ଯ୍ୟନ୍ତ ହୋଇପାରିବ
+	Courtesy Title	ସମ୍ବୋଧନ
+	Cover Page	ମୁଖପୃଷ୍ଠା
+	Craft	କ୍ରାଫ୍ଟ
+	Create a Style	ଏକ ଶୈଳୀ ସୃଷ୍ଟି କରନ୍ତୁ
+	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	ଆପଣଙ୍କ ଡକ୍ୟୁମେଣ୍ଟର ଏକ ଇଣ୍ଟରାକ୍ଟିଭ ରୂପରେଖା ସୃଷ୍ଟି କରନ୍ତୁ।\n\nଆପଣ କେଉଁଠାରେ ଅଛନ୍ତି ତାହା ଜାଣିବା ଏବଂ ବିଷୟବସ୍ତୁକୁ ଶୀଘ୍ର ଏପଟସେପଟ କରିବା ପାଇଁ ଏହା ଏକ ଭଲ ଉପାୟ।\n\nଆରମ୍ଭ କରିବାକୁ, ମୂଳପୃଷ୍ଠା ଟ୍ୟାବକୁ ଯାଇ ଆପଣଙ୍କ ଡକ୍ୟୁମେଣ୍ଟର ଶିରୋନାମାଗୁଡ଼ିକରେ ଶିରୋନାମା ଶୈଳୀ ପ୍ରୟୋଗ କରନ୍ତୁ।
+	Create Graphic	ଗ୍ରାଫିକ ସୃଷ୍ଟି କରନ୍ତୁ
+	Create Link	ଲିଙ୍କ ସୃଷ୍ଟି କରନ୍ତୁ
+	Create New Document from Current State	ବର୍ତ୍ତମାନର ସ୍ଥିତିରୁ ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ସୃଷ୍ଟି କରନ୍ତୁ
+	Create New Snapshot	ନୂଆ ସ୍ନାପସଟ ସୃଷ୍ଟି କରନ୍ତୁ
+	Create New Style	ନୂଆ ଶୈଳୀ ସୃଷ୍ଟି କରନ୍ତୁ
+	Create Source	ଉତ୍ସ ସୃଷ୍ଟି କରନ୍ତୁ
+	Created	ସୃଷ୍ଟି ହୋଇଛି
+	Croatian	କ୍ରୋଏସୀୟ
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	ପୃଷ୍ଠାରେ କ୍ରପ କେବଳ ଘୁରାଯାଇନଥିବା ଛବିରେ କାମ କରେ: ପ୍ରଥମେ ଘୂର୍ଣ୍ଣନକୁ 0° କରନ୍ତୁ, କିମ୍ବା କ୍ରପ ବକ୍ସ ବ୍ୟବହାର କରନ୍ତୁ
+	Cross-reference	କ୍ରସ-ରେଫରେନ୍ସ
+	Cross-reference text:	କ୍ରସ-ରେଫରେନ୍ସ ଟେକ୍ସଟ:
+	Cross-reference:	କ୍ରସ-ରେଫରେନ୍ସ:
+	Cuba	କ୍ୟୁବା
+	Cube Root	ଘନମୂଳ
+	Current - Linear	ବର୍ତ୍ତମାନର - ରୈଖିକ
+	Current - Professional	ବର୍ତ୍ତମାନର - ପ୍ରଫେସନାଲ
+	Current Document	ବର୍ତ୍ତମାନର ଡକ୍ୟୁମେଣ୍ଟ
+	Current Position	ବର୍ତ୍ତମାନର ଅବସ୍ଥାନ
+	Current record	ବର୍ତ୍ତମାନର ରେକର୍ଡ
+	Current style: {style}	ବର୍ତ୍ତମାନର ଶୈଳୀ: {style}
+	Curved Arrow Connector	ବକ୍ର ତୀର ସଂଯୋଜକ
+	Curved Connector	ବକ୍ର ସଂଯୋଜକ
+	Custom dictionary	କଷ୍ଟମ ଅଭିଧାନ
+	Custom Margins…	କଷ୍ଟମ ମାର୍ଜିନ…
+	Custom mark:	କଷ୍ଟମ ଚିହ୍ନ:
+	Custom Properties	କଷ୍ଟମ ଗୁଣଧର୍ମ
+	Custom range	କଷ୍ଟମ ପରିସର
+	Custom size	କଷ୍ଟମ ଆକାର
+	Custom Table of Contents…	କଷ୍ଟମ ବିଷୟ ସୂଚୀ…
+	Custom Watermark	କଷ୍ଟମ ଜଳଚିହ୍ନ
+	Custom Watermark…	କଷ୍ଟମ ଜଳଚିହ୍ନ…
+	Customize	କଷ୍ଟମାଇଜ କରନ୍ତୁ
+	Customize Keyboard	କୀବୋର୍ଡ କଷ୍ଟମାଇଜ କରନ୍ତୁ
+	Customize Quick Access Toolbar	କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାର କଷ୍ଟମାଇଜ କରନ୍ତୁ
+	Customize Quick Access Toolbar…	କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାର କଷ୍ଟମାଇଜ କରନ୍ତୁ…
+	Customize Ribbon	ରିବନ କଷ୍ଟମାଇଜ କରନ୍ତୁ
+	Customize the Ribbon…	ରିବନ କଷ୍ଟମାଇଜ କରନ୍ତୁ…
+	Cycle	ଚକ୍ର
+	Cyprus	ସାଇପ୍ରସ
+	Czech	ଚେକ
+	Danish	ଡାନିସ
+	Dark Blue	ଗାଢ଼ ନୀଳ
+	Dark Mode	ଗାଢ଼ ମୋଡ
+	Dark page (white text on black)	ଗାଢ଼ ପୃଷ୍ଠା (କଳା ଉପରେ ଧଳା ଟେକ୍ସଟ)
+	Dark Red	ଗାଢ଼ ଲାଲ
+	Dark Variations	ଗାଢ଼ ପ୍ରକାରଭେଦ
+	Dark with Shadow	ଛାୟା ସହ ଗାଢ଼
+	Dark Yellow	ଗାଢ଼ ହଳଦିଆ
+	Darker −20%	ଅଧିକ ଗାଢ଼ −20%
+	Darkroom	ଡାର୍କରୁମ
+	Dash type	ଡ୍ୟାସ ପ୍ରକାର
+	Data Labels	ଡାଟା ଲେବଲ
+	Date & Time	ତାରିଖ ଓ ସମୟ
+	Date formats:	ତାରିଖ ଫର୍ମାଟ:
+	Date Picker Content Control	ତାରିଖ ବାଛିବା ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Day	ଦିନ
+	Decibels	ଡେସିବେଲ
+	Decimal	ଦଶମିକ
+	Decorative	ସାଜସଜ୍ଜା
+	Decorative objects only add visual interest: screen readers skip them.	ସାଜସଜ୍ଜା ଅବଜେକ୍ଟ କେବଳ ଦେଖିବାକୁ ସୁନ୍ଦର କରେ: ସ୍କ୍ରିନ ରିଡର ଏହାକୁ ଛାଡ଼ି ଦିଏ।
+	Decorative Text	ସାଜସଜ୍ଜା ଟେକ୍ସଟ
+	Decorative Text Styles	ସାଜସଜ୍ଜା ଟେକ୍ସଟ ଶୈଳୀ
+	Decrease Indent	ଇଣ୍ଡେଣ୍ଟ କମାନ୍ତୁ
+	Deep	ଗଭୀର
+	Default (field language)	ଡିଫଲ୍ଟ (ଫିଲ୍ଡର ଭାଷା)
+	Default font	ଡିଫଲ୍ଟ ଫଣ୍ଟ
+	Default format saved.	ଡିଫଲ୍ଟ ଫର୍ମାଟ ସେଭ ହେଲା।
+	Default formatting	ଡିଫଲ୍ଟ ଫର୍ମାଟିଂ
+	Default local file location:	ଡିଫଲ୍ଟ ଲୋକାଲ ଫାଇଲ ସ୍ଥାନ:
+	Default Paragraph Font	ଡିଫଲ୍ଟ ଅନୁଚ୍ଛେଦ ଫଣ୍ଟ
+	Default tab stops:	ଡିଫଲ୍ଟ ଟ୍ୟାବ ଷ୍ଟପ:
+	Define New Bullet	ନୂଆ ବୁଲେଟ ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ
+	Define New Bullet…	ନୂଆ ବୁଲେଟ ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ…
+	Define New Multilevel List	ନୂଆ ବହୁସ୍ତରୀୟ ତାଲିକା ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ
+	Define New Multilevel List…	ନୂଆ ବହୁସ୍ତରୀୟ ତାଲିକା ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ…
+	Define New Number Format	ନୂଆ ସଂଖ୍ୟା ଫର୍ମାଟ ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ
+	Deflate	ଚେପା
+	Degrees	ଡିଗ୍ରୀ
+	Delete All Comments in Document	ଡକ୍ୟୁମେଣ୍ଟର ସମସ୍ତ ମନ୍ତବ୍ୟ ବିଲୋପ କରନ୍ତୁ
+	Delete All Resolved Comments	ସମାଧାନ ହୋଇଥିବା ସମସ୍ତ ମନ୍ତବ୍ୟ ବିଲୋପ କରନ୍ତୁ
+	Delete Around Caret in Equation	ସମୀକରଣରେ କର୍ସର ଚାରିପାଖ ବିଲୋପ କରନ୍ତୁ
+	Delete Back in Equation	ସମୀକରଣରେ ପଛ ଅଂଶ ବିଲୋପ କରନ୍ତୁ
+	Delete Blank Paragraphs	ଖାଲି ଅନୁଚ୍ଛେଦ ବିଲୋପ କରନ୍ତୁ
+	Delete Blank Paragraphs in the Whole Document	ସମଗ୍ର ଡକ୍ୟୁମେଣ୍ଟର ଖାଲି ଅନୁଚ୍ଛେଦ ବିଲୋପ କରନ୍ତୁ
+	Delete Bookmark	ବୁକମାର୍କ ବିଲୋପ କରନ୍ତୁ
+	Delete Cells	ସେଲ ବିଲୋପ କରନ୍ତୁ
+	Delete Clipboard Item	କ୍ଲିପବୋର୍ଡ ଆଇଟମ ବିଲୋପ କରନ୍ତୁ
+	Delete Columns	ସ୍ତମ୍ଭ ବିଲୋପ କରନ୍ତୁ
+	Delete Comment	ମନ୍ତବ୍ୟ ବିଲୋପ କରନ୍ତୁ
+	Delete Current State	ବର୍ତ୍ତମାନର ସ୍ଥିତି ବିଲୋପ କରନ୍ତୁ
+	Delete in Equation	ସମୀକରଣରେ ବିଲୋପ କରନ୍ତୁ
+	Delete Label	ଲେବଲ ବିଲୋପ କରନ୍ତୁ
+	Delete Next Word	ପରବର୍ତ୍ତୀ ଶବ୍ଦ ବିଲୋପ କରନ୍ତୁ
+	Delete Previous Sentence	ପୂର୍ବବର୍ତ୍ତୀ ବାକ୍ୟ ବିଲୋପ କରନ୍ତୁ
+	Delete Previous Word	ପୂର୍ବବର୍ତ୍ତୀ ଶବ୍ଦ ବିଲୋପ କରନ୍ତୁ
+	Delete Rows	ଧାଡ଼ି ବିଲୋପ କରନ୍ତୁ
+	Delete Selected Ink	ବଛାଯାଇଥିବା କାଳି ବିଲୋପ କରନ୍ତୁ
+	Delete Table	ସାରଣୀ ବିଲୋପ କରନ୍ତୁ
+	Delete Table Style	ସାରଣୀ ଶୈଳୀ ବିଲୋପ କରନ୍ତୁ
+	Deletions:	ବିଲୋପ ହୋଇଥିବା ଅଂଶ:
+	Delivery address:	ବିତରଣ ଠିକଣା:
+	Delta Equal To	ଡେଲଟା ସମାନ
+	Delta over arrow	ତୀର ଉପରେ ଡେଲଟା
+	Demote	ସ୍ତର ତଳକୁ ନିଅନ୍ତୁ
+	Demote to Body Text	ମୁଖ୍ୟ ଟେକ୍ସଟ ସ୍ତରକୁ ନିଅନ୍ତୁ
+	Density:	ଘନତା:
+	Derivative as a limit	ସୀମା ରୂପେ ଅବକଳଜ
+	Describe what this object shows, for people who can't see it.	ଯେଉଁମାନେ ଦେଖିପାରନ୍ତି ନାହିଁ ସେମାନଙ୍କ ପାଇଁ ଏହି ଅବଜେକ୍ଟ କ'ଣ ଦେଖାଏ ତାହା ବର୍ଣ୍ଣନା କରନ୍ତୁ।
+	Describe what this table shows, for people who can't see it.	ଯେଉଁମାନେ ଦେଖିପାରନ୍ତି ନାହିଁ ସେମାନଙ୍କ ପାଇଁ ଏହି ସାରଣୀ କ'ଣ ଦେଖାଏ ତାହା ବର୍ଣ୍ଣନା କରନ୍ତୁ।
+	Design	ଡିଜାଇନ
+	Design Mode	ଡିଜାଇନ ମୋଡ
+	Detach Template	ଟେମ୍ପଲେଟ ଅଲଗା କରନ୍ତୁ
+	Detect language automatically	ଭାଷା ସ୍ୱୟଂଚାଳିତ ଭାବେ ଚିହ୍ନଟ କରନ୍ତୁ
+	Devanagari	ଦେବନାଗରୀ
+	Developer	ଡେଭଲପର
+	development build	ଡେଭେଲପମେଣ୍ଟ ବିଲ୍ଡ
+	Diagonal Dots	ତେରଛା ବିନ୍ଦୁ
+	Diagram	ରେଖାଚିତ୍ର
+	Diagram Design	ରେଖାଚିତ୍ର ଡିଜାଇନ
+	Diagram Styles	ରେଖାଚିତ୍ର ଶୈଳୀ
+	Dictate	କହି ଲେଖାନ୍ତୁ
+	Dictionaries	ଅଭିଧାନ
+	Dictionaries folder:	ଅଭିଧାନ ଫୋଲ୍ଡର:
+	Dictionary file:	ଅଭିଧାନ ଫାଇଲ:
+	Dictionary files	ଅଭିଧାନ ଫାଇଲ
+	Different First Page	ଭିନ୍ନ ପ୍ରଥମ ପୃଷ୍ଠା
+	Different Odd & Even Pages	ଭିନ୍ନ ଅଯୁଗ୍ମ ଓ ଯୁଗ୍ମ ପୃଷ୍ଠା
+	Differential	ଅବକଳ
+	Differential theta	ଅବକଳ ଥିଟା
+	Differential x	ଅବକଳ x
+	Differential y	ଅବକଳ y
+	Differentials	ଅବକଳ
+	Direct formatting	ସିଧାସଳଖ ଫର୍ମାଟିଂ
+	Directory	ଡିରେକ୍ଟୋରୀ
+	Discard recovery copy	ପୁନରୁଦ୍ଧାର କପି ଛାଡ଼ି ଦିଅନ୍ତୁ
+	Discard the recovery copy of {name}?	{name} ର ପୁନରୁଦ୍ଧାର କପି ଛାଡ଼ି ଦେବେ?
+	Discard…	ଛାଡ଼ି ଦିଅନ୍ତୁ…
+	Discord community	Discord ସମୁଦାୟ
+	Display for Review	ସମୀକ୍ଷା ପାଇଁ ପ୍ରଦର୍ଶନ
+	Display server:	ଡିସପ୍ଲେ ସର୍ଭର:
+	Display text	ପ୍ରଦର୍ଶିତ ଟେକ୍ସଟ
+	Distance from text	ଟେକ୍ସଟରୁ ଦୂରତା
+	Distance from text:	ଟେକ୍ସଟରୁ ଦୂରତା:
+	Distribute Columns	ସ୍ତମ୍ଭ ସମାନ ଭାବେ ବାଣ୍ଟନ୍ତୁ
+	Distribute letters	ଅକ୍ଷର ସମାନ ଭାବେ ବାଣ୍ଟନ୍ତୁ
+	Distribute Rows	ଧାଡ଼ି ସମାନ ଭାବେ ବାଣ୍ଟନ୍ତୁ
+	Distribute spacing	ବ୍ୟବଧାନ ସମାନ ଭାବେ ବାଣ୍ଟନ୍ତୁ
+	Distributed	ସମାନ ଭାବେ ବଣ୍ଟିତ
+	Do Not Check Spelling or Grammar	ବନାନ କିମ୍ବା ବ୍ୟାକରଣ ଯାଞ୍ଚ କରନ୍ତୁ ନାହିଁ
+	Do not check spelling or grammar	ବନାନ କିମ୍ବା ବ୍ୟାକରଣ ଯାଞ୍ଚ କରନ୍ତୁ ନାହିଁ
+	DO NOT COPY	କପି କରନ୍ତୁ ନାହିଁ
+	Do Not Show in TOC	ବିଷୟ ସୂଚୀରେ ଦେଖାନ୍ତୁ ନାହିଁ
+	Dock Left	ବାମରେ ଡକ କରନ୍ତୁ
+	Dock Right	ଡାହାଣରେ ଡକ କରନ୍ତୁ
+	Document background	ଡକ୍ୟୁମେଣ୍ଟ ପୃଷ୍ଠଭୂମି
+	Document End	ଡକ୍ୟୁମେଣ୍ଟର ଶେଷ
+	Document fitted to 1 page (font: -2.0 pt, spacing: 88%).	ଡକ୍ୟୁମେଣ୍ଟକୁ 1 ପୃଷ୍ଠାରେ ମିଳାଗଲା (ଫଣ୍ଟ: -2.0 pt, ବ୍ୟବଧାନ: 88%)।
+	Document Fonts	ଡକ୍ୟୁମେଣ୍ଟ ଫଣ୍ଟ
+	Document Formatting	ଡକ୍ୟୁମେଣ୍ଟ ଫର୍ମାଟିଂ
+	Document Grid	ଡକ୍ୟୁମେଣ୍ଟ ଗ୍ରିଡ
+	Document Information	ଡକ୍ୟୁମେଣ୍ଟ ସୂଚନା
+	Document name	ଡକ୍ୟୁମେଣ୍ଟ ନାମ
+	Document Preferences	ଡକ୍ୟୁମେଣ୍ଟ ପସନ୍ଦ
+	Document Property	ଡକ୍ୟୁମେଣ୍ଟ ଗୁଣଧର୍ମ
+	Document Setup	ଡକ୍ୟୁମେଣ୍ଟ ସେଟଅପ
+	Document Start	ଡକ୍ୟୁମେଣ୍ଟର ଆରମ୍ଭ
+	Document Tabs	ଡକ୍ୟୁମେଣ୍ଟ ଟ୍ୟାବ
+	Document template:	ଡକ୍ୟୁମେଣ୍ଟ ଟେମ୍ପଲେଟ:
+	Document Text	ଡକ୍ୟୁମେଣ୍ଟ ଟେକ୍ସଟ
+	Document1	ଡକ୍ୟୁମେଣ୍ଟ1
+	Document\nPreferences	ଡକ୍ୟୁମେଣ୍ଟ\nପସନ୍ଦ
+	Documents you open will show up here.	ଆପଣ ଖୋଲିଥିବା ଡକ୍ୟୁମେଣ୍ଟ ଏଠାରେ ଦେଖାଯିବ।
+	Does not contain	ଧାରଣ କରେ ନାହିଁ
+	Dominican Republic	ଡୋମିନିକାନ ରିପବ୍ଲିକ
+	Don't add space between paragraphs of the same style	ସମାନ ଶୈଳୀର ଅନୁଚ୍ଛେଦ ମଧ୍ୟରେ ବ୍ୟବଧାନ ଯୋଡ଼ନ୍ତୁ ନାହିଁ
+	Don't capitalize after:	ଏହା ପରେ ବଡ଼ ଅକ୍ଷର କରନ୍ତୁ ନାହିଁ:
+	Don't hyphenate	ହାଇଫେନେସନ କରନ୍ତୁ ନାହିଁ
+	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Zotero, Mendeley କିମ୍ବା EndNote ର ଉଦ୍ଧୃତି ଓ ଗ୍ରନ୍ଥସୂଚୀ ପଢ଼ନ୍ତୁ ନାହିଁ
+	Don't Replace	ପ୍ରତିସ୍ଥାପନ କରନ୍ତୁ ନାହିଁ
+	Don't show again	ପୁଣି ଦେଖାନ୍ତୁ ନାହିଁ
+	Don't show this again	ଏହା ପୁଣି ଦେଖାନ୍ତୁ ନାହିଁ
+	Dot dash	ବିନ୍ଦୁ ଡ୍ୟାସ
+	Dot-dash	ବିନ୍ଦୁ-ଡ୍ୟାସ
+	Dot-dot-dash	ବିନ୍ଦୁ-ବିନ୍ଦୁ-ଡ୍ୟାସ
+	Double	ଦୁଇଗୁଣ
+	Double Bar	ଦୁଇଟି ବାର
+	Double Closing Quote	ଦୁଇଗୁଣ ବନ୍ଦ ଉଦ୍ଧୃତି ଚିହ୍ନ
+	Double Dot	ଦୁଇଟି ବିନ୍ଦୁ
+	Double Integral	ଦ୍ୱି-ସମାକଳ
+	Double Integral with Limits	ସୀମା ସହ ଦ୍ୱି-ସମାକଳ
+	Double Integral with Stacked Limits	ଉପର-ତଳ ସୀମା ସହ ଦ୍ୱି-ସମାକଳ
+	Double Left Arrow with Text Above	ଉପରେ ଟେକ୍ସଟ ସହ ଦୁଇଗୁଣ ବାମ ତୀର
+	Double Left Arrow with Text Below	ତଳେ ଟେକ୍ସଟ ସହ ଦୁଇଗୁଣ ବାମ ତୀର
+	Double Left Right Arrow with Text Above	ଉପରେ ଟେକ୍ସଟ ସହ ଦୁଇଗୁଣ ବାମ-ଡାହାଣ ତୀର
+	Double Left Right Arrow with Text Below	ତଳେ ଟେକ୍ସଟ ସହ ଦୁଇଗୁଣ ବାମ-ଡାହାଣ ତୀର
+	Double Opening Quote	ଦୁଇଗୁଣ ଆରମ୍ଭ ଉଦ୍ଧୃତି ଚିହ୍ନ
+	Double Right Arrow with Text Above	ଉପରେ ଟେକ୍ସଟ ସହ ଦୁଇଗୁଣ ଡାହାଣ ତୀର
+	Double Right Arrow with Text Below	ତଳେ ଟେକ୍ସଟ ସହ ଦୁଇଗୁଣ ଡାହାଣ ତୀର
+	Double Spacing	ଦୁଇଗୁଣ ବ୍ୟବଧାନ
+	Double Square Brackets	ଦୁଇଗୁଣ ବର୍ଗ ବନ୍ଧନୀ
+	Double Strikethrough	ଦୁଇଗୁଣ ଷ୍ଟ୍ରାଇକଥ୍ରୁ
+	Double strikethrough	ଦୁଇଗୁଣ ଷ୍ଟ୍ରାଇକଥ୍ରୁ
+	Double summation	ଦୁଇଗୁଣ ସମଷ୍ଟି
+	Double Underline	ଦୁଇଗୁଣ ଅଣ୍ଡରଲାଇନ
+	Double Vertical Bars	ଦୁଇଟି ଭୂଲମ୍ବ ବାର
+	Doughnut	ଡୋନଟ
+	Download the font. If it comes as a .zip file, unpack it.	ଫଣ୍ଟଟି ଡାଉନଲୋଡ କରନ୍ତୁ। ଏହା .zip ଫାଇଲ ଭାବେ ଆସିଲେ, ତାହାକୁ ଖୋଲି ଭିତରର ଫାଇଲ ବାହାର କରନ୍ତୁ।
+	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	ଡାଉନଲୋଡ ବନ୍ଦ ଅଛି। ଏକ ଭାଷା ଯୋଡ଼ନ୍ତୁ… କିମ୍ବା ଇନଷ୍ଟଲ କରନ୍ତୁ କୁ କ୍ଲିକ କଲେ ଏହା ଚାଲୁ ହୁଏ: ତା'ପରେ WordCraft GitHub ରୁ ଭାଷା ପ୍ୟାକ ଓ ଫଣ୍ଟ ଡାଉନଲୋଡ କରେ।
+	Downloading the {language} dictionary…	{language} ଅଭିଧାନ ଡାଉନଲୋଡ ହେଉଛି…
+	DRAFT	ଡ୍ରାଫ୍ଟ
+	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	ସାରଣୀ ଆଙ୍କିବାକୁ ଏକ ଆୟତକ୍ଷେତ୍ର ଟାଣନ୍ତୁ, କିମ୍ବା ସେଲ ବିଭାଜନ କରିବାକୁ ସେଗୁଡ଼ିକ ଉପରେ ଏକ ରେଖା ଟାଣନ୍ତୁ। Esc ଦବାଇଲେ ବନ୍ଦ ହୁଏ।
+	Drag its edge to resize it.	ଆକାର ବଦଳାଇବାକୁ ଏହାର ଧାର ଟାଣନ୍ତୁ।
+	Drag to move the column.	ସ୍ତମ୍ଭ ଘୁଞ୍ଚାଇବାକୁ ଟାଣନ୍ତୁ।
+	Draw Ink	କାଳିରେ ଆଙ୍କନ୍ତୁ
+	Draw Table	ସାରଣୀ ଆଙ୍କନ୍ତୁ
+	Draw\nTable	ସାରଣୀ\nଆଙ୍କନ୍ତୁ
+	Drawing Canvas	ଅଙ୍କନ କ୍ୟାନଭାସ
+	Drawing Tools	ଅଙ୍କନ ଉପକରଣ
+	Drawing\nCanvas	ଅଙ୍କନ\nକ୍ୟାନଭାସ
+	Drop Cap	ଡ୍ରପ କ୍ୟାପ
+	Drop cap	ଡ୍ରପ କ୍ୟାପ
+	Drop Cap Options…	ଡ୍ରପ କ୍ୟାପ ବିକଳ୍ପ…
+	drop caps can't go in a table	ଡ୍ରପ କ୍ୟାପ ସାରଣୀରେ ରଖାଯାଇପାରିବ ନାହିଁ
+	Drop-Down List Content Control	ଡ୍ରପଡାଉନ ତାଲିକା ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Dropped	ଟେକ୍ସଟ ଭିତରେ
+	Drops all formatting and pastes plain text.	ସମସ୍ତ ଫର୍ମାଟିଂ ହଟାଇ ସାଦା ଟେକ୍ସଟ ପେଷ୍ଟ କରେ।
+	duplicate, clone	ନକଲ, ଡୁପ୍ଲିକେଟ, କ୍ଲୋନ
+	E-mail Address	ଇମେଲ ଠିକଣା
+	E-mail address:	ଇମେଲ ଠିକଣା:
+	E-mail Messages	ଇ-ମେଲ ସନ୍ଦେଶ
+	East	ପୂର୍ବ
+	East Asian	ପୂର୍ବ ଏସୀୟ
+	Ecuador	ଇକ୍ୱାଡୋର
+	Edit Comment	ମନ୍ତବ୍ୟ ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Data	ଡାଟା ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Document	ଡକ୍ୟୁମେଣ୍ଟ ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Equation	ସମୀକରଣ ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Field Code	ଫିଲ୍ଡ କୋଡ ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Field…	ଫିଲ୍ଡ ସମ୍ପାଦନା କରନ୍ତୁ…
+	Edit Footer	ଫୁଟର ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Header	ହେଡର ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Hyperlink	ହାଇପରଲିଙ୍କ ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Individual Documents…	ଅଲଗା ଅଲଗା ଡକ୍ୟୁମେଣ୍ଟ ସମ୍ପାଦନା କରନ୍ତୁ…
+	Edit Items	ଆଇଟମ ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Recipient List	ପ୍ରାପ୍ତକର୍ତ୍ତା ତାଲିକା ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit Source	ଉତ୍ସ ସମ୍ପାଦନା କରନ୍ତୁ
+	Edit\nData	ଡାଟା\nସମ୍ପାଦନା କରନ୍ତୁ
+	Edit\nRecipient List	ପ୍ରାପ୍ତକର୍ତ୍ତା ତାଲିକା\nସମ୍ପାଦନା କରନ୍ତୁ
+	Edited	ସମ୍ପାଦିତ
+	Editing endnote	ଶେଷଟୀକା ସମ୍ପାଦନା ହେଉଛି
+	Editing footnote	ପାଦଟୀକା ସମ୍ପାଦନା ହେଉଛି
+	Editing header/footer	ହେଡର/ଫୁଟର ସମ୍ପାଦନା ହେଉଛି
+	Editing in this document is restricted.	ଏହି ଡକ୍ୟୁମେଣ୍ଟରେ ସମ୍ପାଦନା ପ୍ରତିବନ୍ଧିତ।
+	Editing — edit the document directly	ସମ୍ପାଦନା — ଡକ୍ୟୁମେଣ୍ଟକୁ ସିଧାସଳଖ ସମ୍ପାଦନା କରନ୍ତୁ
+	Edition	ପ୍ରକାଶନ ସଂସ୍କରଣ
+	Editor	ସମ୍ପାଦକ
+	Egypt	ମିଶର
+	El Salvador	ଏଲ ସାଲଭାଡୋର
+	Elbow Arrow Connector	କୋଣଯୁକ୍ତ ତୀର ସଂଯୋଜକ
+	Elbow Connector	କୋଣଯୁକ୍ତ ସଂଯୋଜକ
+	Emphasis	ଗୁରୁତ୍ୱ
+	Emphasis Mark	ଗୁରୁତ୍ୱ ଚିହ୍ନ
+	Empty Matrices	ଖାଲି ମାଟ୍ରିକ୍ସ
+	Enclose Characters	ଅକ୍ଷରକୁ ଘେରନ୍ତୁ
+	Enclosure	ଘେର
+	Encrypt with Password	ପାସୱାର୍ଡ ସହ ଏନକ୍ରିପ୍ଟ କରନ୍ତୁ
+	Encrypt with Password…	ପାସୱାର୍ଡ ସହ ଏନକ୍ରିପ୍ଟ କରନ୍ତୁ…
+	End	ଶେଷ
+	End of document	ଡକ୍ୟୁମେଣ୍ଟର ଶେଷ
+	End of section	ବିଭାଗର ଶେଷ
+	End of Word	ଶବ୍ଦର ଶେଷ
+	Endnote Mark	ଶେଷଟୀକା ଚିହ୍ନ
+	Endnote Reference	ଶେଷଟୀକା ସନ୍ଦର୍ଭ
+	Endnote Text	ଶେଷଟୀକା ଟେକ୍ସଟ
+	Endnotes	ଶେଷଟୀକା
+	Endnotes to footnotes	ଶେଷଟୀକାରୁ ପାଦଟୀକା
+	English (Australia)	ଇଂରାଜୀ (ଅଷ୍ଟ୍ରେଲିଆ)
+	English (Canada)	ଇଂରାଜୀ (କାନାଡା)
+	English (India)	ଇଂରାଜୀ (ଭାରତ)
+	English (Ireland)	ଇଂରାଜୀ (ଆୟରଲ୍ୟାଣ୍ଡ)
+	English (New Zealand)	ଇଂରାଜୀ (ନ୍ୟୁଜିଲ୍ୟାଣ୍ଡ)
+	English (South Africa)	ଇଂରାଜୀ (ଦକ୍ଷିଣ ଆଫ୍ରିକା)
+	English (United Kingdom)	ଇଂରାଜୀ (ଯୁକ୍ତରାଜ୍ୟ)
+	English (United States)	ଇଂରାଜୀ (ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	ଇଂରାଜୀ, ଏହି ଡକ୍ୟୁମେଣ୍ଟର ଭାଷା ଏବଂ ଇନଷ୍ଟଲ ହୋଇଥିବା ପ୍ରତ୍ୟେକ ଭାଷା ପ୍ୟାକ। ଭାଷା ପ୍ୟାକ ବନାନ ଅଭିଧାନ ଓ ହାଇଫେନେସନ ଯୋଡ଼େ।
+	Engrave	ଖୋଦିତ
+	Enlarge symbol	ପ୍ରତୀକ ବଡ଼ କରନ୍ତୁ
+	Enter a number.	ଏକ ସଂଖ୍ୟା ଲେଖନ୍ତୁ।
+	Enter formatting for number:	ସଂଖ୍ୟା ପାଇଁ ଫର୍ମାଟିଂ ଲେଖନ୍ତୁ:
+	Enter in Equation	ସମୀକରଣରେ Enter ଦବାନ୍ତୁ
+	Entire caption	ସମଗ୍ର କ୍ୟାପସନ
+	Entry marked.	ଏଣ୍ଟ୍ରି ଚିହ୍ନିତ ହେଲା।
+	Envelope #10	ଲଫାପା #10
+	Envelope Address	ଲଫାପା ଠିକଣା
+	Envelope Return	ଲଫାପା ଫେରସ୍ତ ଠିକଣା
+	Envelope size:	ଲଫାପା ଆକାର:
+	Envelopes	ଲଫାପା
+	Equal by Definition	ସଂଜ୍ଞା ଅନୁସାରେ ସମାନ
+	Equal column width	ସମାନ ସ୍ତମ୍ଭ ଓସାର
+	Equal Equal	ସମାନ ସମାନ
+	Equal to	ସହିତ ସମାନ
+	Equals:	ସମାନ:
+	Equation	ସମୀକରଣ
+	Equation frame	ସମୀକରଣ ଫ୍ରେମ
+	Equation Gallery	ସମୀକରଣ ଗ୍ୟାଲେରୀ
+	Equation Info	ସମୀକରଣ ସୂଚନା
+	Equation Number	ସମୀକରଣ ସଂଖ୍ୟା
+	Equation Options	ସମୀକରଣ ବିକଳ୍ପ
+	Equation options	ସମୀକରଣ ବିକଳ୍ପ
+	Equatorial Guinea	ଇକ୍ୱାଟୋରିଆଲ ଗିନି
+	Erase Ink	କାଳି ଲିଭାନ୍ତୁ
+	Error! Bookmark not defined.	ତ୍ରୁଟି! ବୁକମାର୍କ ନିର୍ଦ୍ଧାରିତ ହୋଇନାହିଁ।
+	Error! Reference source not found.	ତ୍ରୁଟି! ସନ୍ଦର୍ଭର ଉତ୍ସ ମିଳିଲା ନାହିଁ।
+	Errors ({n})	ତ୍ରୁଟି ({n})
+	Esperanto	ଏସ୍ପେରାଣ୍ଟୋ
+	Estonian	ଏଷ୍ଟୋନୀୟ
+	Euler's identity	ଅଏଲରଙ୍କ ଅଭେଦ
+	Even Banded Columns	ଯୁଗ୍ମ ପଟିଆ ସ୍ତମ୍ଭ
+	Even Banded Rows	ଯୁଗ୍ମ ପଟିଆ ଧାଡ଼ି
+	Even Page	ଯୁଗ୍ମ ପୃଷ୍ଠା
+	Every change is recorded as a tracked change.	ପ୍ରତ୍ୟେକ ପରିବର୍ତ୍ତନ ଟ୍ରାକ ହୋଇଥିବା ପରିବର୍ତ୍ତନ ଭାବେ ରେକର୍ଡ ହୁଏ।
+	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	ପ୍ରତ୍ୟେକ କମାଣ୍ଡ ସ୍କ୍ରିପ୍ଟ ଓ AI ଏଜେଣ୍ଟ ପାଇଁ ଉପଲବ୍ଧ: MCP ସର୍ଭର ପାଇଁ `wordcraft-cli mcp` ଚଳାନ୍ତୁ, କିମ୍ବା JSON ନିୟନ୍ତ୍ରଣ ଚ୍ୟାନେଲ ପାଇଁ ଆପକୁ `--control <port>` ସହ ଆରମ୍ଭ କରନ୍ତୁ।
+	Every field needs a name.	ପ୍ରତ୍ୟେକ ଫିଲ୍ଡର ଏକ ନାମ ଆବଶ୍ୟକ।
+	Everyone	ସମସ୍ତେ
+	Exactly	ଠିକ
+	Exactly {n}	ଠିକ {n}
+	Exceptions…	ବ୍ୟତିକ୍ରମ…
+	Executive	ଏକ୍ଜିକ୍ୟୁଟିଭ
+	Existing File or Web Page	ଥିବା ଫାଇଲ କିମ୍ବା ୱେବ ପୃଷ୍ଠା
+	Exit Focus	ଫୋକସରୁ ବାହାରନ୍ତୁ
+	Exit Focus (Esc)	ଫୋକସରୁ ବାହାରନ୍ତୁ (Esc)
+	Expand (Alt-click: all groups)	ବିସ୍ତାର କରନ୍ତୁ (Alt-କ୍ଲିକ: ସମସ୍ତ ଗୋଷ୍ଠୀ)
+	Expand all pages	ସମସ୍ତ ପୃଷ୍ଠା ବିସ୍ତାର କରନ୍ତୁ
+	Expand column	ସ୍ତମ୍ଭ ବିସ୍ତାର କରନ୍ତୁ
+	Expand or Collapse Heading	ଶିରୋନାମା ବିସ୍ତାର କିମ୍ବା ସଙ୍କୁଚିତ କରନ୍ତୁ
+	Expand Panels	ପ୍ୟାନେଲ ବିସ୍ତାର କରନ୍ତୁ
+	Expand Selection	ବଛାଯାଇଥିବା ଅଂଶ ବିସ୍ତାର କରନ୍ତୁ
+	Expand {row}	{row} ବିସ୍ତାର କରନ୍ତୁ
+	Exponential	ଘାତାଙ୍କୀୟ
+	Exponential series	ଘାତାଙ୍କୀୟ ଶ୍ରେଣୀ
+	Export Page as PNG	ପୃଷ୍ଠାକୁ PNG ଭାବେ ରପ୍ତାନି କରନ୍ତୁ
+	Extend Selection	ବଛାଯାଇଥିବା ଅଂଶ ବଢ଼ାନ୍ତୁ
+	Extend Selection by Units	ବଛାଯାଇଥିବା ଅଂଶ ଏକକ ଅନୁସାରେ ବଢ଼ାନ୍ତୁ
+	Extra space	ଅତିରିକ୍ତ ସ୍ଥାନ
+	eyedropper, dropper	ଆଇଡ୍ରପର, ଡ୍ରପର, ରଙ୍ଗ ବାଛିବା
+	Facing Pages	ସାମନାସାମନି ପୃଷ୍ଠା
+	Faster: {command} is {key} on the keyboard.	ଅଧିକ ଶୀଘ୍ର: କୀବୋର୍ଡରେ {command} ପାଇଁ {key} ଦବାନ୍ତୁ।
+	Favorite {row}	{row} କୁ ପ୍ରିୟ କରନ୍ତୁ
+	Feet	ଫୁଟ
+	Feet & Inches	ଫୁଟ ଓ ଇଞ୍ଚ
+	Field Code	ଫିଲ୍ଡ କୋଡ
+	Field code:	ଫିଲ୍ଡ କୋଡ:
+	Field Codes	ଫିଲ୍ଡ କୋଡ
+	Field codes	ଫିଲ୍ଡ କୋଡ
+	Field codes:	ଫିଲ୍ଡ କୋଡ:
+	Field name	ଫିଲ୍ଡ ନାମ
+	Field name:	ଫିଲ୍ଡ ନାମ:
+	Field names must be different.	ଫିଲ୍ଡଗୁଡ଼ିକର ନାମ ଅଲଗା ହେବା ଆବଶ୍ୟକ।
+	Field names:	ଫିଲ୍ଡ ନାମ:
+	Field:	ଫିଲ୍ଡ:
+	Field…	ଫିଲ୍ଡ…
+	Figure	ଚିତ୍ର
+	Figures	ଅଙ୍କ
+	File locations	ଫାଇଲ ସ୍ଥାନ
+	File type	ଫାଇଲ ପ୍ରକାର
+	File type: {type}	ଫାଇଲ ପ୍ରକାର: {type}
+	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	ଫାଇଲ › ନୂଆ ରେ ଏଠାରେ ଥିବା .dotx ଓ .dotm ଟେମ୍ପଲେଟ ବ୍ୟକ୍ତିଗତ ତଳେ ଦେଖାଯାଏ; Word ଟେମ୍ପଲେଟ ଭାବେ ସେଭ କରିବା ଏଠାରୁ ଆରମ୍ଭ ହୁଏ।
+	Files you open show here.	ଆପଣ ଖୋଲୁଥିବା ଫାଇଲ ଏଠାରେ ଦେଖାଯାଏ।
+	Fill color:	ଭରଣ ରଙ୍ଗ:
+	Filling in forms	ଫର୍ମ ପୂରଣ
+	Film	ଫିଲ୍ମ
+	Filter and Sort	ଫିଲ୍ଟର ଓ ସଜାଣି
+	Filter by class	ଶ୍ରେଣୀ ଅନୁସାରେ ଫିଲ୍ଟର କରନ୍ତୁ
+	Filter comments	ମନ୍ତବ୍ୟ ଫିଲ୍ଟର କରନ୍ତୁ
+	Filter Recipients	ପ୍ରାପ୍ତକର୍ତ୍ତା ଫିଲ୍ଟର କରନ୍ତୁ
+	Filtering {filters}	{filters} ଫିଲ୍ଟର ହେଉଛି
+	Find in list:	ତାଲିକାରେ ଖୋଜନ୍ତୁ:
+	Find Next Editable Region	ପରବର୍ତ୍ତୀ ସମ୍ପାଦନଯୋଗ୍ୟ ଅଞ୍ଚଳ ଖୋଜନ୍ତୁ
+	Find options	ଖୋଜିବା ବିକଳ୍ପ
+	Find Previous	ପୂର୍ବବର୍ତ୍ତୀ ଖୋଜନ୍ତୁ
+	Find Recipient	ପ୍ରାପ୍ତକର୍ତ୍ତା ଖୋଜନ୍ତୁ
+	Find text	ଟେକ୍ସଟ ଖୋଜନ୍ତୁ
+	Find What Expression	ଖୋଜିବାର ଏକ୍ସପ୍ରେସନ
+	Find What Text	ଖୋଜିବାର ଟେକ୍ସଟ
+	Find what:	ଯାହା ଖୋଜିବେ:
+	Find whole words only	କେବଳ ପୂର୍ଣ୍ଣ ଶବ୍ଦ ଖୋଜନ୍ତୁ
+	Find “{text}” in the document	ଡକ୍ୟୁମେଣ୍ଟରେ “{text}” ଖୋଜନ୍ତୁ
+	Finding printers…	ପ୍ରିଣ୍ଟର ଖୋଜାଯାଉଛି…
+	Finish & Merge	ସମାପ୍ତ ଓ ମର୍ଜ କରନ୍ତୁ
+	Finish &\nMerge	ସମାପ୍ତ ଓ\nମର୍ଜ କରନ୍ତୁ
+	Finished	ସମାପ୍ତ
+	Finland	ଫିନଲ୍ୟାଣ୍ଡ
+	Finnish	ଫିନିସ
+	First Column	ପ୍ରଥମ ସ୍ତମ୍ଭ
+	First line	ପ୍ରଥମ ଲାଇନ
+	First line:	ପ୍ରଥମ ଲାଇନ:
+	First Name	ପ୍ରଥମ ନାମ
+	First Record	ପ୍ରଥମ ରେକର୍ଡ
+	First row of data contains column headers	ଡାଟାର ପ୍ରଥମ ଧାଡ଼ିରେ ସ୍ତମ୍ଭ ହେଡର ଅଛି
+	Fit One Page	ଗୋଟିଏ ପୃଷ୍ଠାରେ ମିଳାନ୍ତୁ
+	Fit\nOne Page	ଗୋଟିଏ ପୃଷ୍ଠାରେ\nମିଳାନ୍ତୁ
+	Fix Position on Page	ପୃଷ୍ଠାରେ ସ୍ଥାନ ସ୍ଥିର ରଖନ୍ତୁ
+	Fixed Column Width	ସ୍ଥିର ସ୍ତମ୍ଭ ଓସାର
+	Flat OpenDocument Text (*.fodt)	ଫ୍ଲାଟ OpenDocument ଟେକ୍ସଟ (*.fodt)
+	Float	ଭାସମାନ
+	Floor	ଫ୍ଲୋର
+	Folder agents can open from	ଯେଉଁ ଫୋଲ୍ଡରରୁ ଏଜେଣ୍ଟମାନେ ଖୋଲିପାରିବେ
+	Folder agents can save to	ଯେଉଁ ଫୋଲ୍ଡରରେ ଏଜେଣ୍ଟମାନେ ସେଭ କରିପାରିବେ
+	Folder path	ଫୋଲ୍ଡର ପଥ
+	Folder unavailable	ଫୋଲ୍ଡର ଉପଲବ୍ଧ ନାହିଁ
+	Follow number with:	ସଂଖ୍ୟା ପରେ:
+	font '{family}' is not installed; text may render using a fallback face	'{family}' ଫଣ୍ଟ ଇନଷ୍ଟଲ ହୋଇନାହିଁ; ଟେକ୍ସଟ ଏକ ବିକଳ୍ପ ଫଣ୍ଟରେ ଦେଖାଯାଇପାରେ
+	Font Color	ଫଣ୍ଟ ରଙ୍ଗ
+	Font color	ଫଣ୍ଟ ରଙ୍ଗ
+	Font color:	ଫଣ୍ଟ ରଙ୍ଗ:
+	Font Dialog	ଫଣ୍ଟ ଡାଏଲଗ
+	Font information is loading.	ଫଣ୍ଟ ସୂଚନା ଲୋଡ ହେଉଛି।
+	Font Preview Size	ଫଣ୍ଟ ପୂର୍ବାବଲୋକନ ଆକାର
+	Font preview: {family}	ଫଣ୍ଟ ପୂର୍ବାବଲୋକନ: {family}
+	Font Technology	ଫଣ୍ଟ ପ୍ରଯୁକ୍ତି
+	font, typeface	ଫଣ୍ଟ, ଅକ୍ଷରରୂପ, ଟାଇପଫେସ
+	Font: {font}	ଫଣ୍ଟ: {font}
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	ଫଣ୍ଟ ସହିତ ଲାଇସେନ୍ସ ସର୍ତ୍ତ ଆସେ। ଡାଉନଲୋଡ ପୃଷ୍ଠାରେ ପ୍ରକାଶକଙ୍କ ସର୍ତ୍ତ ପଢ଼ନ୍ତୁ: ତାହା ପାଳନ କରିବା ଆପଣଙ୍କ ଦାୟିତ୍ୱ।
+	Font…	ଫଣ୍ଟ…
+	Footer	ଫୁଟର
+	Footer Margin	ଫୁଟର ମାର୍ଜିନ
+	Footnote and Endnote	ପାଦଟୀକା ଓ ଶେଷଟୀକା
+	Footnote Mark	ପାଦଟୀକା ଚିହ୍ନ
+	Footnote Reference	ପାଦଟୀକା ସନ୍ଦର୍ଭ
+	Footnote Text	ପାଦଟୀକା ଟେକ୍ସଟ
+	Footnotes	ପାଦଟୀକା
+	Footnotes and endnotes	ପାଦଟୀକା ଓ ଶେଷଟୀକା
+	Footnotes to endnotes	ପାଦଟୀକାରୁ ଶେଷଟୀକା
+	For which item:	ଯେଉଁ ଆଇଟମ ପାଇଁ:
+	Format Page Numbers	ପୃଷ୍ଠା ସଂଖ୍ୟା ଫର୍ମାଟ କରନ୍ତୁ
+	Format Page Numbers…	ପୃଷ୍ଠା ସଂଖ୍ୟା ଫର୍ମାଟ କରନ୍ତୁ…
+	Format Painter	ଫର୍ମାଟ ପେଣ୍ଟର
+	Format Shape	ଆକୃତି ଫର୍ମାଟ କରନ୍ତୁ
+	Format Shape Pane	ଆକୃତି ଫର୍ମାଟ ଫଳକ
+	Format Shape…	ଆକୃତି ଫର୍ମାଟ କରନ୍ତୁ…
+	Formatted	ଫର୍ମାଟ ହୋଇଥିବା
+	Formatted Text	ଫର୍ମାଟ ହୋଇଥିବା ଟେକ୍ସଟ
+	Formatting	ଫର୍ମାଟିଂ
+	Formatting at Selection	ବଛାଯାଇଥିବା ଅଂଶର ଫର୍ମାଟିଂ
+	Formatting exceptions	ଫର୍ମାଟିଂ ବ୍ୟତିକ୍ରମ
+	Formatting marks	ଫର୍ମାଟିଂ ଚିହ୍ନ
+	Formatting saved for new documents:	ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ପାଇଁ ସେଭ ହୋଇଥିବା ଫର୍ମାଟିଂ:
+	Formatting, case changes, white space and tables are compared; the other settings are kept for later.	ଫର୍ମାଟିଂ, ଛୋଟ-ବଡ଼ ଅକ୍ଷର ପରିବର୍ତ୍ତନ, ଖାଲି ସ୍ଥାନ ଓ ସାରଣୀର ତୁଳନା ହୁଏ; ଅନ୍ୟ ସେଟିଂସ ପରେ ବ୍ୟବହାର ପାଇଁ ରଖାଯାଏ।
+	Formula	ସୂତ୍ର
+	Formula:	ସୂତ୍ର:
+	Forward	ଆଗକୁ
+	Fraction	ଭଗ୍ନାଂଶ
+	Fractions (1/2) as fraction characters (½)	ଭଗ୍ନାଂଶ (1/2) କୁ ଭଗ୍ନାଂଶ ଅକ୍ଷର (½) କରନ୍ତୁ
+	Frames	ଫ୍ରେମ
+	Frames and effects	ଫ୍ରେମ ଓ ପ୍ରଭାବ
+	Frames/Second	ଫ୍ରେମ/ସେକେଣ୍ଡ
+	France	ଫ୍ରାନ୍ସ
+	French (France)	ଫରାସୀ (ଫ୍ରାନ୍ସ)
+	From Bottom Left Corner	ତଳ ବାମ କୋଣରୁ
+	From Bottom Right Corner	ତଳ ଡାହାଣ କୋଣରୁ
+	From Center	କେନ୍ଦ୍ରରୁ
+	From text:	ଟେକ୍ସଟଠାରୁ:
+	From Top Left Corner	ଉପର ବାମ କୋଣରୁ
+	From Top Right Corner	ଉପର ଡାହାଣ କୋଣରୁ
+	from Unicode (hex)	Unicode ରୁ (hex)
+	From {name}	{name}ଙ୍କ ଠାରୁ
+	From:	ଠାରୁ:
+	Fuchsia	ଫୁସିଆ
+	Full page of the same label	ସମାନ ଲେବଲର ପୂର୍ଣ୍ଣ ପୃଷ୍ଠା
+	Full Saturation 100%	ପୂର୍ଣ୍ଣ ସାଚୁରେସନ 100%
+	Full Screen View	ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ ଦୃଶ୍ୟ
+	Full\nScreen	ପୂର୍ଣ୍ଣ\nସ୍କ୍ରିନ
+	Function	ଫଙ୍କସନ
+	Galician	ଗାଲିସୀୟ
+	Gallery	ଗ୍ୟାଲେରୀ
+	Georgian	ଜର୍ଜୀୟ
+	German (Germany)	ଜର୍ମାନ (ଜର୍ମାନୀ)
+	Germany	ଜର୍ମାନୀ
+	Get Add-ins	ଆଡ-ଇନ ଆଣନ୍ତୁ
+	Get the Missing Fonts	ଅନୁପସ୍ଥିତ ଫଣ୍ଟ ଆଣନ୍ତୁ
+	Get the Missing Fonts…	ଅନୁପସ୍ଥିତ ଫଣ୍ଟ ଆଣନ୍ତୁ…
+	Getting the list of languages…	ଭାଷା ତାଲିକା ଅଣାଯାଉଛି…
+	GitHub's request limit was reached. Try again later.	GitHub ର ଅନୁରୋଧ ସୀମା ପହଞ୍ଚିଗଲା। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
+	Glow Colors	ଆଭା ରଙ୍ଗ
+	Go Back	ପଛକୁ ଯାଆନ୍ତୁ
+	Go To	ଯାଆନ୍ତୁ
+	Go to	ଯାଆନ୍ତୁ
+	Go To (⌘⌥G)	ଯାଆନ୍ତୁ (⌘⌥G)
+	Go to Record	ରେକର୍ଡକୁ ଯାଆନ୍ତୁ
+	Go to what:	ଯେଉଁଠାକୁ ଯିବେ:
+	Go To…	ଯାଆନ୍ତୁ…
+	Good afternoon	ଶୁଭ ଅପରାହ୍ନ
+	Good evening	ଶୁଭ ସନ୍ଧ୍ୟା
+	Good morning	ସୁପ୍ରଭାତ
+	GOST (name sort)	GOST (ନାମ ଅନୁସାରେ କ୍ରମ)
+	GOST (title sort)	GOST (ଶୀର୍ଷକ ଅନୁସାରେ କ୍ରମ)
+	Grab bag	ମିଶ୍ରିତ ସଂଗ୍ରହ
+	Gradient fill	ଗ୍ରାଡିଏଣ୍ଟ ଭରଣ
+	Gradient stops	ଗ୍ରାଡିଏଣ୍ଟ ଷ୍ଟପ
+	Grammar built in	ବ୍ୟାକରଣ ଅନ୍ତର୍ନିର୍ମିତ
+	Grave	ଗ୍ରେଭ
+	Gray 0%	ଧୂସର 0%
+	gray, grey	ଧୂସର, ପାଉଁଶିଆ, ଗ୍ରେ
+	Gray-25%	ଧୂସର-25%
+	Gray-50%	ଧୂସର-50%
+	grayscale, greyscale	ଗ୍ରେସ୍କେଲ, ଧୂସର ମାତ୍ରା, କଳା-ଧଳା
+	Greater than	ଠାରୁ ଅଧିକ
+	Greater than or equal	ଠାରୁ ଅଧିକ କିମ୍ବା ସମାନ
+	Greek	ଗ୍ରୀକ
+	Greek Letters	ଗ୍ରୀକ ଅକ୍ଷର
+	Green:	ସବୁଜ:
+	Greeting Line	ଅଭିବାଦନ ଲାଇନ
+	Greeting\nLine	ଅଭିବାଦନ\nଲାଇନ
+	Grid Table 1 Light	ଗ୍ରିଡ ସାରଣୀ 1 ହାଲୁକା
+	Grid Table 4 – Blue	ଗ୍ରିଡ ସାରଣୀ 4 – ନୀଳ
+	Grid Table 4 – Green	ଗ୍ରିଡ ସାରଣୀ 4 – ସବୁଜ
+	Grid Table 4 – Orange	ଗ୍ରିଡ ସାରଣୀ 4 – କମଳା
+	Grid Table 4 – Purple	ଗ୍ରିଡ ସାରଣୀ 4 – ବାଇଗଣୀ
+	Gridlines	ଗ୍ରିଡଲାଇନ
+	Grouping Character Above	ଉପରେ ଗୋଷ୍ଠୀ ଚିହ୍ନ
+	Grouping Character Below	ତଳେ ଗୋଷ୍ଠୀ ଚିହ୍ନ
+	Grow Font 1 Point	ଫଣ୍ଟ 1 ପଏଣ୍ଟ ବଢ଼ାନ୍ତୁ
+	Guatemala	ଗୁଆଟେମାଲା
+	Gujarati	ଗୁଜରାଟୀ
+	Gurmukhi	ଗୁରୁମୁଖୀ
+	Gutter	ଗଟର
+	Handwritten	ହସ୍ତଲିଖିତ
+	Hanging	ହ୍ୟାଙ୍ଗିଂ
+	Hanging Indent	ହ୍ୟାଙ୍ଗିଂ ଇଣ୍ଡେଣ୍ଟ
+	Hardness:	କଠିନତା:
+	Hat	ହ୍ୟାଟ
+	Header	ହେଡର
+	Header & Footer	ହେଡର ଓ ଫୁଟର
+	Header Margin	ହେଡର ମାର୍ଜିନ
+	Header Row	ହେଡର ଧାଡ଼ି
+	Header row	ହେଡର ଧାଡ଼ି
+	Header/Footer Position	ହେଡର/ଫୁଟର ସ୍ଥାନ
+	Headers and footers	ହେଡର ଓ ଫୁଟର
+	Heading	ଶିରୋନାମା
+	Heading 1	ଶିରୋନାମା 1
+	Heading 2	ଶିରୋନାମା 2
+	Heading 3	ଶିରୋନାମା 3
+	Heading styles (levels 1–{n})	ଶିରୋନାମା ଶୈଳୀ (ସ୍ତର 1–{n})
+	Heading text	ଶିରୋନାମା ଟେକ୍ସଟ
+	Heading {n}	ଶିରୋନାମା {n}
+	Heavy	ଅତି ମୋଟା
+	Hebrew	ହିବ୍ରୁ
+	Hex color	ହେକ୍ସ ରଙ୍ଗ
+	Hidden bookmarks	ଲୁଚିଥିବା ବୁକମାର୍କ
+	Hidden text is not shown unless you display it.	ଲୁଚିଥିବା ଟେକ୍ସଟ ଆପଣ ନ ଦେଖାଇଲେ ଦେଖାଯାଏ ନାହିଁ।
+	Hide bar	ବାର ଲୁଚାନ୍ତୁ
+	Hide Codes	କୋଡ ଲୁଚାନ୍ତୁ
+	Hide Font Classes	ଫଣ୍ଟ ଶ୍ରେଣୀ ଲୁଚାନ୍ତୁ
+	Hide from style lists	ଶୈଳୀ ତାଲିକାରୁ ଲୁଚାନ୍ତୁ
+	Hide Ink	କାଳି ଲୁଚାନ୍ତୁ
+	Hide Quick Access Toolbar	କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାର ଲୁଚାନ୍ତୁ
+	Hide styles	ଶୈଳୀ ଲୁଚାନ୍ତୁ
+	Hide White Space	ଖାଲି ସ୍ଥାନ ଲୁଚାନ୍ତୁ
+	Hide\nInk	କାଳି\nଲୁଚାନ୍ତୁ
+	Hierarchy	ସ୍ତରକ୍ରମ
+	Highlight	ହାଇଲାଇଟ
+	Highlight All	ସବୁ ହାଇଲାଇଟ କରନ୍ତୁ
+	Highlight click	କ୍ଲିକ ହାଇଲାଇଟ କରନ୍ତୁ
+	Highlight Merge Fields	ମର୍ଜ ଫିଲ୍ଡ ହାଇଲାଇଟ କରନ୍ତୁ
+	Highlight\nMerge Fields	ମର୍ଜ ଫିଲ୍ଡ\nହାଇଲାଇଟ କରନ୍ତୁ
+	Highlighter	ହାଇଲାଇଟର
+numerals	Hindi	ଆରବୀ-ଭାରତୀୟ
+	History Brush Source	ଇତିହାସ ବ୍ରଶ ଉତ୍ସ
+	Hold {chord}	{chord} ଦବାଇ ରଖନ୍ତୁ
+	Honduras	ହଣ୍ଡୁରାସ
+	Hong Kong SAR	ହଂକଂ SAR
+	Horizontal guide	ଭୂସମାନ୍ତର ଗାଇଡ
+	Horizontal Line	ଭୂସମାନ୍ତର ରେଖା
+	How many pages the whole document has	ସମଗ୍ର ଡକ୍ୟୁମେଣ୍ଟରେ କେତୋଟି ପୃଷ୍ଠା ଅଛି
+	How many pages this section has	ଏହି ବିଭାଗରେ କେତୋଟି ପୃଷ୍ଠା ଅଛି
+	How many words the document holds	ଡକ୍ୟୁମେଣ୍ଟରେ କେତୋଟି ଶବ୍ଦ ଅଛି
+	HTML Format	HTML ଫର୍ମାଟ
+	Hue:	ବର୍ଣ୍ଣଛଟା:
+	Hungarian	ହଙ୍ଗେରୀୟ
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	ଏଠାରେ ଥିବା Hunspell .aff ଓ .dic ଫାଇଲ (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) ସିଷ୍ଟମର ଫାଇଲ ପୂର୍ବରୁ ବ୍ୟବହାର ହୁଏ।
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	ଏଠାରେ ଥିବା Hunspell .aff ଓ .dic ଫାଇଲ (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) ସିଷ୍ଟମର ଫାଇଲ ପୂର୍ବରୁ ବ୍ୟବହାର ହୁଏ।\nଇନଷ୍ଟଲ ହୋଇଥିବା ଭାଷା ପ୍ୟାକ ଏହି ଫୋଲ୍ଡର ପରେ ବ୍ୟବହାର ହୁଏ।
+	Hyperbolic Cosecant Function	ହାଇପରବୋଲିକ କୋସେକାଣ୍ଟ ଫଙ୍କସନ
+	Hyperbolic Cosine Function	ହାଇପରବୋଲିକ କୋସାଇନ ଫଙ୍କସନ
+	Hyperbolic Cotangent Function	ହାଇପରବୋଲିକ କୋଟାଞ୍ଜେଣ୍ଟ ଫଙ୍କସନ
+	Hyperbolic Functions	ହାଇପରବୋଲିକ ଫଙ୍କସନ
+	Hyperbolic Secant Function	ହାଇପରବୋଲିକ ସେକାଣ୍ଟ ଫଙ୍କସନ
+	Hyperbolic Sine Function	ହାଇପରବୋଲିକ ସାଇନ ଫଙ୍କସନ
+	Hyperbolic Tangent Function	ହାଇପରବୋଲିକ ଟାଞ୍ଜେଣ୍ଟ ଫଙ୍କସନ
+	Hyperlink	ହାଇପରଲିଙ୍କ
+	Hyphenate at:	ଏଠାରେ ହାଇଫେନ ଦିଅନ୍ତୁ:
+	Hyphenate words in CAPS	ବଡ଼ ଅକ୍ଷରର ଶବ୍ଦରେ ହାଇଫେନେସନ କରନ୍ତୁ
+	Hyphenation Options…	ହାଇଫେନେସନ ବିକଳ୍ପ…
+	Hyphenation zone:	ହାଇଫେନେସନ କ୍ଷେତ୍ର:
+	Hyphens	ହାଇଫେନ
+	Hyphens (--) as dashes (—)	ହାଇଫେନ (--) କୁ ଡ୍ୟାସ (—) କରନ୍ତୁ
+	Hypotenuse	କର୍ଣ୍ଣ
+	Icelandic	ଆଇସଲ୍ୟାଣ୍ଡୀୟ
+	Icon Color	ଆଇକନ ରଙ୍ଗ
+	Icons	ଆଇକନ
+	Identity Matrices	ଏକକ ମାଟ୍ରିକ୍ସ
+	If you have the font file, add it with Add Font… at the end of this list.	ଆପଣଙ୍କ ପାଖରେ ଫଣ୍ଟ ଫାଇଲ ଥିଲେ, ଏହି ତାଲିକା ଶେଷରେ ଥିବା 'ଫଣ୍ଟ ଯୋଡ଼ନ୍ତୁ…' ଦ୍ୱାରା ଏହାକୁ ଯୋଡ଼ନ୍ତୁ।
+	If…Then…Else	ଯଦି…ତେବେ…ନଚେତ
+	If…Then…Else…	ଯଦି…ତେବେ…ନଚେତ…
+	Ignore Once	ଥରେ ଅଣଦେଖା କରନ୍ତୁ
+	Ignore punctuation characters	ବିରାମ ଚିହ୍ନ ଅଣଦେଖା କରନ୍ତୁ
+	Ignore web and file addresses	ୱେବ ଓ ଫାଇଲ ଠିକଣା ଅଣଦେଖା କରନ୍ତୁ
+	Ignore white-space characters	ଖାଲି ସ୍ଥାନ ଅକ୍ଷର ଅଣଦେଖା କରନ୍ତୁ
+	Ignore words in capitals	ବଡ଼ ଅକ୍ଷରର ଶବ୍ଦ ଅଣଦେଖା କରନ୍ତୁ
+	Ignore words with numbers	ସଂଖ୍ୟା ଥିବା ଶବ୍ଦ ଅଣଦେଖା କରନ୍ତୁ
+	Illustrations	ଚିତ୍ରଣ
+	image, picture, photo, img, bitmap	ଇମେଜ, ଛବି, ଫଟୋ, ଚିତ୍ର, ବିଟମ୍ୟାପ
+	Immersive	ନିମଗ୍ନ
+	Immersive Reader	ନିମଗ୍ନ ପାଠକ
+	Immersive\nReader	ନିମଗ୍ନ\nପାଠକ
+	Imported 1 source	1 ଟି ଉତ୍ସ ଆମଦାନି ହେଲା
+	Imported {n} sources	{n} ଟି ଉତ୍ସ ଆମଦାନି ହେଲା
+	In Default apps, choose WordCraft for the document types you want it to open.	ଡିଫଲ୍ଟ ଆପରେ, ଯେଉଁ ପ୍ରକାରର ଡକ୍ୟୁମେଣ୍ଟ WordCraft ରେ ଖୋଲିବାକୁ ଚାହାଁନ୍ତି ସେଗୁଡ଼ିକ ପାଇଁ WordCraft ବାଛନ୍ତୁ।
+	In equations, typing a name after a backslash replaces it with its symbol.	ସମୀକରଣରେ, ବ୍ୟାକସ୍ଲାସ ପରେ ଏକ ନାମ ଲେଖିଲେ ତାହା ସ୍ଥାନରେ ତାହାର ପ୍ରତୀକ ଆସେ।
+	In Front of Text	ଟେକ୍ସଟ ଆଗରେ
+	In Line with Text	ଟେକ୍ସଟ ସହ ସମାନ ଲାଇନରେ
+	In margin	ମାର୍ଜିନରେ
+	In the margin	ମାର୍ଜିନରେ
+	Include label and number	ଲେବଲ ଓ ସଂଖ୍ୟା ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ
+	Include level number from:	ଯେଉଁଠାରୁ ସ୍ତର ସଂଖ୍ୟା ନେବେ:
+	Include page numbers	ପୃଷ୍ଠା ସଂଖ୍ୟା ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ
+	Increase Indent	ଇଣ୍ଡେଣ୍ଟ ବଢ଼ାନ୍ତୁ
+	Indent	ଇଣ୍ଡେଣ୍ଟ
+	Indent from left	ବାମରୁ ଇଣ୍ଡେଣ୍ଟ
+	Indent Leading Spaces	ଆରମ୍ଭର ସ୍ପେସକୁ ଇଣ୍ଡେଣ୍ଟ କରନ୍ତୁ
+	Indentation	ଇଣ୍ଡେଣ୍ଟେସନ
+	Indented	ଇଣ୍ଡେଣ୍ଟ ହୋଇଥିବା
+	Indents	ଇଣ୍ଡେଣ୍ଟ
+	Indents and Spacing	ଇଣ୍ଡେଣ୍ଟ ଓ ବ୍ୟବଧାନ
+	Indents to Leading Spaces	ଇଣ୍ଡେଣ୍ଟକୁ ଆରମ୍ଭର ସ୍ପେସ କରନ୍ତୁ
+	Index and Tables	ସୂଚକାଙ୍କ ଓ ସାରଣୀ
+	Index Heading	ସୂଚକାଙ୍କ ଶିରୋନାମା
+	Index {n}	ସୂଚକାଙ୍କ {n}
+	India	ଭାରତ
+	Indic fonts	ଭାରତୀୟ ଲିପିର ଫଣ୍ଟ
+	Indigo	ଇଣ୍ଡିଗୋ
+	Indonesian	ଇଣ୍ଡୋନେସୀୟ
+	Initial column width:	ପ୍ରାରମ୍ଭିକ ସ୍ତମ୍ଭ ଓସାର:
+	Initials:	ନାମର ଆଦ୍ୟାକ୍ଷର:
+	Ink	କାଳି
+	Ink Equation	କାଳି ସମୀକରଣ
+	Ink Replay	କାଳି ରିପ୍ଲେ
+	Ink to Math	କାଳିରୁ ଗଣିତ
+	Ink to Shape	କାଳିରୁ ଆକୃତି
+	Ink to\nMath	କାଳିରୁ\nଗଣିତ
+	Ink to\nShape	କାଳିରୁ\nଆକୃତି
+	Ink\nReplay	କାଳି\nରିପ୍ଲେ
+	Inline	ଲାଇନ ମଧ୍ୟରେ
+	Input Format	ଇନପୁଟ ଫର୍ମାଟ
+	Insert Above	ଉପରେ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Below	ତଳେ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Blank Paragraphs Between	ମଝିରେ ଖାଲି ଅନୁଚ୍ଛେଦ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Caption	କ୍ୟାପସନ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Caption…	କ୍ୟାପସନ ସନ୍ନିବେଶ କରନ୍ତୁ…
+	Insert Chart	ଚାର୍ଟ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Citation	ଉଦ୍ଧୃତି ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Columns to the Left	ବାମରେ ସ୍ତମ୍ଭ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Columns to the Right	ଡାହାଣରେ ସ୍ତମ୍ଭ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Date Field	ତାରିଖ ଫିଲ୍ଡ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Diagram	ରେଖାଚିତ୍ର ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Endnote	ଶେଷଟୀକା ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Footnote	ପାଦଟୀକା ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Hyperlink	ହାଇପରଲିଙ୍କ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Index	ସୂଚକାଙ୍କ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Left	ବାମରେ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Merge Field	ମର୍ଜ ଫିଲ୍ଡ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Merge\nField	ମର୍ଜ ଫିଲ୍ଡ\nସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert New Equation	ନୂଆ ସମୀକରଣ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert one text or another, depending on a field's value.	ଫିଲ୍ଡର ମୂଲ୍ୟ ଅନୁସାରେ ଗୋଟିଏ କିମ୍ବା ଅନ୍ୟ ଟେକ୍ସଟ ସନ୍ନିବେଶ କରନ୍ତୁ।
+	Insert Page Field	ପୃଷ୍ଠା ଫିଲ୍ଡ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert reference to:	ଯାହାର ସନ୍ଦର୍ଭ ସନ୍ନିବେଶ କରିବେ:
+	Insert Right	ଡାହାଣରେ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Row or Column by Clicking	କ୍ଲିକ କରି ଧାଡ଼ି କିମ୍ବା ସ୍ତମ୍ଭ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Rows Above	ଉପରେ ଧାଡ଼ି ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Rows Below	ତଳେ ଧାଡ଼ି ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Shapes	ଆକୃତି ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert SmartArt	SmartArt ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Spike	ସଂଗ୍ରହ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Structure	ଗଠନ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Symbol	ପ୍ରତୀକ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Table	ସାରଣୀ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Table of Authorities	ଆଇନ ଉତ୍ସ ସୂଚୀ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Table of Figures	ଚିତ୍ର ସୂଚୀ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert Table…	ସାରଣୀ ସନ୍ନିବେଶ କରନ୍ତୁ…
+	Insert Time Field	ସମୟ ଫିଲ୍ଡ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert\nAbove	ଉପରେ\nସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert\nCaption	କ୍ୟାପସନ\nସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert\nCitation	ଉଦ୍ଧୃତି\nସନ୍ନିବେଶ କରନ୍ତୁ
+	Insert\nFootnote	ପାଦଟୀକା\nସନ୍ନିବେଶ କରନ୍ତୁ
+	Inserted	ସନ୍ନିବେଶିତ
+	Insertions and Deletions	ସନ୍ନିବେଶ ଓ ବିଲୋପ
+	Insertions:	ସନ୍ନିବେଶ:
+	Inside Borders	ଭିତର ବର୍ଡର
+	Inside Horizontal Border	ଭିତର ଭୂସମାନ୍ତର ବର୍ଡର
+	Inside Vertical Border	ଭିତର ଭୂଲମ୍ବ ବର୍ଡର
+	Inside:	ଭିତର:
+	Inspect Styles at Selection	ବଛାଯାଇଥିବା ଅଂଶର ଶୈଳୀ ଯାଞ୍ଚ କରନ୍ତୁ
+	Install	ଇନଷ୍ଟଲ କରନ୍ତୁ
+	Install ({size})	ଇନଷ୍ଟଲ କରନ୍ତୁ ({size})
+	Install Language Pack	ଭାଷା ପ୍ୟାକ ଇନଷ୍ଟଲ କରନ୍ତୁ
+	Install spelling ({size})	ବନାନ ଇନଷ୍ଟଲ କରନ୍ତୁ ({size})
+	Installed	ଇନଷ୍ଟଲ ହୋଇଛି
+	Installing turns on downloading of fonts and Language packs from GitHub.	ଇନଷ୍ଟଲ କଲେ GitHub ରୁ ଫଣ୍ଟ ଓ ଭାଷା ପ୍ୟାକ ଡାଉନଲୋଡ ଚାଲୁ ହୁଏ।
+	Installing…	ଇନଷ୍ଟଲ ହେଉଛି…
+	Installing… {percent}%	ଇନଷ୍ଟଲ ହେଉଛି… {percent}%
+	Institution	ଅନୁଷ୍ଠାନ
+	Integral	ସମାକଳ
+	Integral of e^(−x²)	e^(−x²) ର ସମାକଳ
+	Integral with Limits	ସୀମା ସହ ସମାକଳ
+	Integral with Stacked Limits	ଉପର-ତଳ ସୀମା ସହ ସମାକଳ
+	Integrals	ସମାକଳ
+	Intense Emphasis	ତୀବ୍ର ଗୁରୁତ୍ୱ
+	Intense Quote	ତୀବ୍ର ଉଦ୍ଧରଣ
+	Intense Reference	ତୀବ୍ର ସନ୍ଦର୍ଭ
+	Interface language:	ଇଣ୍ଟରଫେସ ଭାଷା:
+	Interface size:	ଇଣ୍ଟରଫେସ ଆକାର:
+	Interface theme:	ଇଣ୍ଟରଫେସ ଥିମ:
+	Interface\nTheme	ଇଣ୍ଟରଫେସ\nଥିମ
+	Internet addresses as links	ଇଣ୍ଟରନେଟ ଠିକଣାକୁ ଲିଙ୍କ କରନ୍ତୁ
+	Intersection with Limits	ସୀମା ସହ ଛେଦ
+	Intersection with Lower Limit	ନିମ୍ନ ସୀମା ସହ ଛେଦ
+	Intersection with Subscript-Superscript Limits	ସବସ୍କ୍ରିପ୍ଟ-ସୁପରସ୍କ୍ରିପ୍ଟ ସୀମା ସହ ଛେଦ
+	Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted.	ଅବୈଧ ସଂଖ୍ୟା। {low} ଓ {high} ମଧ୍ୟରେ ଏକ ସଂଖ୍ୟା ଆବଶ୍ୟକ। ପୂର୍ବ ମୂଲ୍ୟ ଦିଆଗଲା।
+	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	ଅବୈଧ ସଂଖ୍ୟା। {low} ଓ {high} ମଧ୍ୟରେ ଏକ ମୂଲ୍ୟ ଆବଶ୍ୟକ। ପୂର୍ବ ମୂଲ୍ୟ ଦିଆଗଲା।
+	Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted.	ଅବୈଧ ସଂଖ୍ୟା। {low} ଓ {high} ମଧ୍ୟରେ ଏକ ପୂର୍ଣ୍ଣ ସଂଖ୍ୟା ଆବଶ୍ୟକ। ପୂର୍ବ ମୂଲ୍ୟ ଦିଆଗଲା।
+	Inverse	ବିପରୀତ
+	Inverse Cosecant Function	ପ୍ରତିଲୋମ କୋସେକାଣ୍ଟ ଫଙ୍କସନ
+	Inverse Cosine Function	ପ୍ରତିଲୋମ କୋସାଇନ ଫଙ୍କସନ
+	Inverse Cotangent Function	ପ୍ରତିଲୋମ କୋଟାଞ୍ଜେଣ୍ଟ ଫଙ୍କସନ
+	Inverse Functions	ପ୍ରତିଲୋମ ଫଙ୍କସନ
+	Inverse Hyperbolic Cosecant Function	ପ୍ରତିଲୋମ ହାଇପରବୋଲିକ କୋସେକାଣ୍ଟ ଫଙ୍କସନ
+	Inverse Hyperbolic Cosine Function	ପ୍ରତିଲୋମ ହାଇପରବୋଲିକ କୋସାଇନ ଫଙ୍କସନ
+	Inverse Hyperbolic Cotangent Function	ପ୍ରତିଲୋମ ହାଇପରବୋଲିକ କୋଟାଞ୍ଜେଣ୍ଟ ଫଙ୍କସନ
+	Inverse Hyperbolic Functions	ପ୍ରତିଲୋମ ହାଇପରବୋଲିକ ଫଙ୍କସନ
+	Inverse Hyperbolic Secant Function	ପ୍ରତିଲୋମ ହାଇପରବୋଲିକ ସେକାଣ୍ଟ ଫଙ୍କସନ
+	Inverse Hyperbolic Sine Function	ପ୍ରତିଲୋମ ହାଇପରବୋଲିକ ସାଇନ ଫଙ୍କସନ
+	Inverse Hyperbolic Tangent Function	ପ୍ରତିଲୋମ ହାଇପରବୋଲିକ ଟାଞ୍ଜେଣ୍ଟ ଫଙ୍କସନ
+	Inverse Secant Function	ପ୍ରତିଲୋମ ସେକାଣ୍ଟ ଫଙ୍କସନ
+	Inverse Sine Function	ପ୍ରତିଲୋମ ସାଇନ ଫଙ୍କସନ
+	Inverse Tangent Function	ପ୍ରତିଲୋମ ଟାଞ୍ଜେଣ୍ଟ ଫଙ୍କସନ
+	Ionosphere	ଆୟନମଣ୍ଡଳ
+	Iraq	ଇରାକ
+	Ireland	ଆୟରଲ୍ୟାଣ୍ଡ
+	Irish	ଆଇରିସ
+	Is blank	ଖାଲି ଅଛି
+	Is not blank	ଖାଲି ନାହିଁ
+	ISO 690 (author-date)	ISO 690 (ଲେଖକ-ତାରିଖ)
+	ISO 690 (numerical)	ISO 690 (ସାଂଖ୍ୟିକ)
+	Issue	ଅଙ୍କ
+	Italy	ଇଟାଲୀ
+	Item Color	ଆଇଟମ ରଙ୍ଗ
+	Its dictionary couldn't be read: {reason}	ଏହାର ଅଭିଧାନ ପଢ଼ାଯାଇପାରିଲା ନାହିଁ: {reason}
+	Its licence limits who may use it: read the terms first.	ଏହାର ଲାଇସେନ୍ସ କିଏ ବ୍ୟବହାର କରିପାରିବ ତାହା ସୀମିତ କରେ: ପ୍ରଥମେ ସର୍ତ୍ତ ପଢ଼ନ୍ତୁ।
+	Jamaica	ଜାମାଇକା
+	Join Lines	ଲାଇନ ଯୋଡ଼ନ୍ତୁ
+	Join the ArtCraft community on Discord	Discord ରେ ArtCraft ସମୁଦାୟରେ ଯୋଗ ଦିଅନ୍ତୁ
+	Join us on Discord: discord.gg/artcraft	Discord ରେ ଆମ ସହ ଯୋଗ ଦିଅନ୍ତୁ: discord.gg/artcraft
+	Jordan	ଜର୍ଡାନ
+	Journal	ଜର୍ଣ୍ଣାଲ
+	Journal article	ଜର୍ଣ୍ଣାଲ ଲେଖା
+	Just now	ଏବେ ଏବେ
+	Justification of a display equation	ଅଲଗା ଲାଇନରେ ଥିବା ସମୀକରଣର ଆଲାଇନମେଣ୍ଟ
+	Justified	ଦୁଇ ପାର୍ଶ୍ୱ ସମାନ
+	Justify low	ଅଳ୍ପ ଦୁଇ ପାର୍ଶ୍ୱ ସମାନ
+	Kannada	କନ୍ନଡ଼
+	Kazakhstan	କାଜାଖସ୍ତାନ
+	Keep Lines Together	ଲାଇନଗୁଡ଼ିକୁ ଏକାଠି ରଖନ୍ତୁ
+	Keep lines together	ଲାଇନଗୁଡ଼ିକୁ ଏକାଠି ରଖନ୍ତୁ
+	Keep Text Only	କେବଳ ଟେକ୍ସଟ ରଖନ୍ତୁ
+	Keep with Next	ପରବର୍ତ୍ତୀ ସହ ରଖନ୍ତୁ
+	Keep with next	ପରବର୍ତ୍ତୀ ସହ ରଖନ୍ତୁ
+	Keeps the fonts and formatting of the copied text.	କପି କରାଯାଇଥିବା ଟେକ୍ସଟର ଫଣ୍ଟ ଓ ଫର୍ମାଟିଂ ରଖେ।
+	Kerning for fonts:	ଯେଉଁ ଫଣ୍ଟ ପାଇଁ କର୍ଣ୍ଣିଂ:
+	Keyboard shortcuts:	କୀବୋର୍ଡ ସର୍ଟକଟ:
+	Kuwait	କୁଏତ
+	Label changes with:	ପରିବର୍ତ୍ତନକୁ ଏହି ଲେବଲ ଦିଅନ୍ତୁ:
+	Label:	ଲେବଲ:
+	Language data	ଭାଷା ଡାଟା
+	Language Packs	ଭାଷା ପ୍ୟାକ
+	Language packs	ଭାଷା ପ୍ୟାକ
+	Language packs aren't available in the browser	ବ୍ରାଉଜରରେ ଭାଷା ପ୍ୟାକ ଉପଲବ୍ଧ ନାହିଁ
+	Language packs aren't available in the browser.	ବ୍ରାଉଜରରେ ଭାଷା ପ୍ୟାକ ଉପଲବ୍ଧ ନାହିଁ।
+	Language packs come from a test source: {source}	ଭାଷା ପ୍ୟାକ ଏକ ପରୀକ୍ଷା ଉତ୍ସରୁ ଆସୁଛି: {source}
+	Language packs need the font store folder, and there is none on this computer.	ଭାଷା ପ୍ୟାକ ପାଇଁ ଫଣ୍ଟ ଷ୍ଟୋର ଫୋଲ୍ଡର ଆବଶ୍ୟକ, କିନ୍ତୁ ଏହି କମ୍ପ୍ୟୁଟରରେ ତାହା ନାହିଁ।
+	Language Preferences…	ଭାଷା ପସନ୍ଦ…
+	Languages	ଭାଷା
+	Large\nOperator	ବଡ଼\nଅପରେଟର
+	Larger Thumbnails	ବଡ଼ ଥମ୍ବନେଲ
+	Largest Only	କେବଳ ବଡ଼ ପାର୍ଶ୍ୱରେ
+	Lasso Select	ଲାସୋ ଚୟନ
+	Lasso selection	ଲାସୋ ଚୟନ
+	Last Column	ଶେଷ ସ୍ତମ୍ଭ
+	Last Modified	ଶେଷ ସଂଶୋଧନ
+	Last Name	ସାଙ୍ଗିଆ
+	Last Opened	ଶେଷଥର ଖୋଲାଯାଇଥିଲା
+	Last Record	ଶେଷ ରେକର୍ଡ
+	Last, First; Last, First	ସାଙ୍ଗିଆ, ନାମ; ସାଙ୍ଗିଆ, ନାମ
+	Latin	ଲାଟିନ
+	Latin text font:	ଲାଟିନ ଟେକ୍ସଟ ଫଣ୍ଟ:
+	Latvian	ଲାଟଭୀୟ
+	Layout & Properties	ଲେଆଉଟ ଓ ଗୁଣଧର୍ମ
+	Layout Summary	ଲେଆଉଟ ସାରାଂଶ
+	Layouts	ଲେଆଉଟ
+	Leader	ଲିଡର
+	Leave a recipient out of the merge when a field has this value.	ଫିଲ୍ଡର ମୂଲ୍ୟ ଏହା ହେଲେ ପ୍ରାପ୍ତକର୍ତ୍ତାଙ୍କୁ ମର୍ଜରୁ ବାଦ ଦିଅନ୍ତୁ।
+	Leave Equation	ସମୀକରଣରୁ ବାହାରନ୍ତୁ
+	Leave out the date and time of comments and tracked changes when saving	ସେଭ କରିବା ବେଳେ ମନ୍ତବ୍ୟ ଓ ଟ୍ରାକ ହୋଇଥିବା ପରିବର୍ତ୍ତନର ତାରିଖ ଓ ସମୟ ବାଦ ଦିଅନ୍ତୁ
+	Leave the equation (Esc)	ସମୀକରଣରୁ ବାହାରନ୍ତୁ (Esc)
+	leave the equation first	ପ୍ରଥମେ ସମୀକରଣରୁ ବାହାରନ୍ତୁ
+	Leave the label out of the caption	କ୍ୟାପସନରୁ ଲେବଲ ବାଦ ଦିଅନ୍ତୁ
+	Lebanon	ଲେବାନନ
+	Left Arrow with Text Above	ଉପରେ ଟେକ୍ସଟ ସହ ବାମ ତୀର
+	Left Arrow with Text Below	ତଳେ ଟେକ୍ସଟ ସହ ବାମ ତୀର
+	Left Border	ବାମ ବର୍ଡର
+	Left border	ବାମ ବର୍ଡର
+	Left Bracket Twice	ଦୁଇଥର ବାମ ବନ୍ଧନୀ
+	Left indent	ବାମ ଇଣ୍ଡେଣ୍ଟ
+	Left Margin	ବାମ ମାର୍ଜିନ
+	Left Only	କେବଳ ବାମରେ
+	Left Right Arrow Above	ଉପରେ ବାମ-ଡାହାଣ ତୀର
+	Left Right Arrow with Text Above	ଉପରେ ଟେକ୍ସଟ ସହ ବାମ-ଡାହାଣ ତୀର
+	Left Right Arrow with Text Below	ତଳେ ଟେକ୍ସଟ ସହ ବାମ-ଡାହାଣ ତୀର
+	Left Subscript-Superscript	ବାମ ସବସ୍କ୍ରିପ୍ଟ-ସୁପରସ୍କ୍ରିପ୍ଟ
+	Left-to-right	ବାମରୁ ଡାହାଣ
+	Left-to-Right Text Direction	ବାମରୁ ଡାହାଣ ଟେକ୍ସଟ ଦିଗ
+	Leftwards Arrow Above	ଉପରେ ବାମମୁଖୀ ତୀର
+	Leftwards Harpoon Above	ଉପରେ ବାମମୁଖୀ ହାର୍ପୁନ
+	Legal - Half	ଲିଗାଲ - ଅଧା
+	Legal style numbering	ଆଇନଗତ ଶୈଳୀର କ୍ରମାଙ୍କନ
+	Legend	ଲେଜେଣ୍ଡ
+	Less Contrast −20%	କମ କଣ୍ଟ୍ରାଷ୍ଟ −20%
+	Less than	ଠାରୁ କମ
+	Less than or equal	ଠାରୁ କମ କିମ୍ବା ସମାନ
+	Let AI agents use this window	AI ଏଜେଣ୍ଟମାନଙ୍କୁ ଏହି ୱିଣ୍ଡୋ ବ୍ୟବହାର କରିବାକୁ ଦିଅନ୍ତୁ
+template	Letter	ଚିଠି
+	Letter - Half	ଲେଟର - ଅଧା
+	Letter headings	ଅକ୍ଷର ଶିରୋନାମା
+	Letter-Like Symbols	ଅକ୍ଷର ପରି ପ୍ରତୀକ
+	Letters	ଚିଠି
+	Level 5	ସ୍ତର 5
+	Level 6	ସ୍ତର 6
+	Level 7	ସ୍ତର 7
+	Level 8	ସ୍ତର 8
+	Level 9	ସ୍ତର 9
+	Level {n}	ସ୍ତର {n}
+	Levels:	ସ୍ତର:
+	Licence: {licence}. Source: {source}	ଲାଇସେନ୍ସ: {licence}। ଉତ୍ସ: {source}
+	License	ଲାଇସେନ୍ସ
+	Licenses	ଲାଇସେନ୍ସ
+	Liechtenstein	ଲିଚେଟେନଷ୍ଟାଇନ
+	Light Variations	ହାଲୁକା ପ୍ରକାରଭେଦ
+	Light with Outline	ବାହ୍ୟରେଖା ସହ ହାଲୁକା
+	Limit	ସୀମା
+	Limit and	ସୀମା ଓ
+	Limit and\nLog	ସୀମା ଓ\nଲଗ
+	Limit consecutive hyphens to:	କ୍ରମାଗତ ହାଇଫେନର ସୀମା:
+	Limit Example	ସୀମା ଉଦାହରଣ
+	Limit formatting to a selection of styles	ଫର୍ମାଟିଂକୁ ବଛା ଶୈଳୀ ମଧ୍ୟରେ ସୀମିତ ରଖନ୍ତୁ
+	Line and Page Breaks	ଲାଇନ ଓ ପୃଷ୍ଠା ବିରାମ
+	Line and Paragraph Spacing	ଲାଇନ ଓ ଅନୁଚ୍ଛେଦ ବ୍ୟବଧାନ
+	Line between	ମଝିରେ ରେଖା
+	Line Break	ଲାଇନ ବିରାମ
+	Line breaking	ଲାଇନ ଭାଙ୍ଗିବା
+	Line End	ଲାଇନର ଶେଷ
+	Line Number	ଲାଇନ ସଂଖ୍ୟା
+	Line Numbering Options…	ଲାଇନ କ୍ରମାଙ୍କନ ବିକଳ୍ପ…
+	Line Numbers	ଲାଇନ ସଂଖ୍ୟା
+	Line Spacing	ଲାଇନ ବ୍ୟବଧାନ
+	Line Spacing Options…	ଲାଇନ ବ୍ୟବଧାନ ବିକଳ୍ପ…
+	Line spacing:	ଲାଇନ ବ୍ୟବଧାନ:
+	Line Start	ଲାଇନର ଆରମ୍ଭ
+	Linear Diagonal - Bottom Left to Top Right	ରୈଖିକ ତେରଛା - ତଳ ବାମରୁ ଉପର ଡାହାଣ
+	Linear Diagonal - Bottom Right to Top Left	ରୈଖିକ ତେରଛା - ତଳ ଡାହାଣରୁ ଉପର ବାମ
+	Linear Diagonal - Top Left to Bottom Right	ରୈଖିକ ତେରଛା - ଉପର ବାମରୁ ତଳ ଡାହାଣ
+	Linear Diagonal - Top Right to Bottom Left	ରୈଖିକ ତେରଛା - ଉପର ଡାହାଣରୁ ତଳ ବାମ
+	Linear Down	ରୈଖିକ ତଳକୁ
+	Linear Fraction	ରୈଖିକ ଭଗ୍ନାଂଶ
+	Linear Left	ରୈଖିକ ବାମକୁ
+	Linear Right	ରୈଖିକ ଡାହାଣକୁ
+	Linear Up	ରୈଖିକ ଉପରକୁ
+	Lines and characters	ଲାଇନ ଓ ଅକ୍ଷର
+	Lines only	କେବଳ ଲାଇନ
+	Lines per page	ପ୍ରତି ପୃଷ୍ଠାରେ ଲାଇନ
+	Lines to drop:	ତଳକୁ ଓହ୍ଲାଇବା ଲାଇନ ସଂଖ୍ୟା:
+	Lines/Centimetre	ଲାଇନ/ସେଣ୍ଟିମିଟର
+	Lines/Inch	ଲାଇନ/ଇଞ୍ଚ
+	Lining	ସମାନ ଉଚ୍ଚତା
+	Link entries to their headings	ଏଣ୍ଟ୍ରିକୁ ସେଗୁଡ଼ିକର ଶିରୋନାମା ସହ ଲିଙ୍କ କରନ୍ତୁ
+	Link level to style:	ସ୍ତରକୁ ଏହି ଶୈଳୀ ସହ ଲିଙ୍କ କରନ୍ତୁ:
+	Link Text Box	ଟେକ୍ସଟ ବକ୍ସ ଲିଙ୍କ କରନ୍ତୁ
+	Link to Previous	ପୂର୍ବବର୍ତ୍ତୀ ସହ ଲିଙ୍କ କରନ୍ତୁ
+	Link to:	ଯାହା ସହ ଲିଙ୍କ କରିବେ:
+	Linked style (paragraph and character)	ଲିଙ୍କ ହୋଇଥିବା ଶୈଳୀ (ଅନୁଚ୍ଛେଦ ଓ ଅକ୍ଷର)
+	Links and References	ଲିଙ୍କ ଓ ସନ୍ଦର୍ଭ
+	Link…	ଲିଙ୍କ…
+	Linux display server	Linux ଡିସପ୍ଲେ ସର୍ଭର
+	List Definition	ତାଲିକା ସଂଜ୍ଞା
+	List entries	ତାଲିକା ଏଣ୍ଟ୍ରି
+	List Paragraph	ତାଲିକା ଅନୁଚ୍ଛେଦ
+	List Table 3 – Blue	ତାଲିକା ସାରଣୀ 3 – ନୀଳ
+	List Table 3 – Green	ତାଲିକା ସାରଣୀ 3 – ସବୁଜ
+	List Table 3 – Orange	ତାଲିକା ସାରଣୀ 3 – କମଳା
+	List Table 3 – Purple	ତାଲିକା ସାରଣୀ 3 – ବାଇଗଣୀ
+	Lit from Bottom	ତଳୁ ଆଲୋକିତ
+	Lit from Top	ଉପରୁ ଆଲୋକିତ
+	Lithuanian	ଲିଥୁଆନୀୟ
+	Load System Installed Fonts…	ସିଷ୍ଟମରେ ଇନଷ୍ଟଲ ହୋଇଥିବା ଫଣ୍ଟ ଲୋଡ କରନ୍ତୁ…
+	Loaded {count} system fonts.	{count} ଟି ସିଷ୍ଟମ ଫଣ୍ଟ ଲୋଡ ହେଲା।
+	Loading fonts…	ଫଣ୍ଟ ଲୋଡ ହେଉଛି…
+	Local font access is not supported by your browser.	ଆପଣଙ୍କ ବ୍ରାଉଜର ସ୍ଥାନୀୟ ଫଣ୍ଟ ଆକ୍ସେସ ସମର୍ଥନ କରେ ନାହିଁ।
+	Local font access was denied.	ସ୍ଥାନୀୟ ଫଣ୍ଟ ଆକ୍ସେସ ପାଇଁ ଅନୁମତି ମିଳିଲା ନାହିଁ।
+	Local recovery is unavailable or still loading.	ସ୍ଥାନୀୟ ପୁନରୁଦ୍ଧାର ଉପଲବ୍ଧ ନାହିଁ କିମ୍ବା ଏବେ ବି ଲୋଡ ହେଉଛି।
+	Location: {path}	ସ୍ଥାନ: {path}
+	Lock aspect ratio	ଦୈର୍ଘ୍ୟ-ପ୍ରସ୍ଥ ଅନୁପାତ ଲକ କରନ୍ତୁ
+	Lock Fields	ଫିଲ୍ଡ ଲକ କରନ୍ତୁ
+	Lock {row}	{row} ଲକ କରନ୍ତୁ
+	Log	ଲଗ
+	Logarithm	ଲଘୁଗଣକ
+	Logarithm with Base	ଆଧାର ସହ ଲଘୁଗଣକ
+	Logical AND	ଯୁକ୍ତିମୂଳକ AND
+	Logical AND with Limits	ସୀମା ସହ ଯୁକ୍ତିମୂଳକ AND
+	Logical OR	ଯୁକ୍ତିମୂଳକ OR
+	Logical OR with Limits	ସୀମା ସହ ଯୁକ୍ତିମୂଳକ OR
+	Looking for files…	ଫାଇଲ ଖୋଜାଯାଉଛି…
+	Luxembourg	ଲକ୍ସେମବର୍ଗ
+	Macao SAR	ମାକାଓ SAR
+	Macedonian	ମାସିଡୋନୀୟ
+	Macro name:	ମାକ୍ରୋ ନାମ:
+	Macros	ମାକ୍ରୋ
+	Made from the author and year when empty	ଖାଲି ଥିଲେ ଲେଖକ ଓ ବର୍ଷରୁ ତିଆରି ହୁଏ
+	Magazine or newspaper article	ପତ୍ରିକା କିମ୍ବା ଖବରକାଗଜ ଲେଖା
+	Mail Merge	ମେଲ ମର୍ଜ
+	Mailings	ମେଲିଂ
+	Main entry:	ମୁଖ୍ୟ ଏଣ୍ଟ୍ରି:
+	Make WordCraft the default for Word documents…	Word ଡକ୍ୟୁମେଣ୍ଟ ପାଇଁ WordCraft କୁ ଡିଫଲ୍ଟ କରନ୍ତୁ…
+	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	ରିବନ, ମେନୁ ଓ ଡାଏଲଗକୁ ବଡ଼ କିମ୍ବା ଛୋଟ କରେ। ସ୍ୱୟଂ ଆପଣଙ୍କ ସିଷ୍ଟମର ଡିସପ୍ଲେ ସ୍କେଲିଂ ଅନୁସରଣ କରେ; 100% ର ଅର୍ଥ ପ୍ରତି ପଏଣ୍ଟରେ ଗୋଟିଏ ସ୍କ୍ରିନ ପିକ୍ସେଲ। ଡକ୍ୟୁମେଣ୍ଟର ଜୁମ ଅଲଗା।
+	Malayalam	ମାଲାୟାଲମ
+	Malaysia	ମାଲେସିଆ
+	Manage Sources	ଉତ୍ସ ପରିଚାଳନା କରନ୍ତୁ
+	Manage Styles	ଶୈଳୀ ପରିଚାଳନା କରନ୍ତୁ
+	Manage Styles…	ଶୈଳୀ ପରିଚାଳନା କରନ୍ତୁ…
+	Managed by the launch options (--control).	ଆରମ୍ଭ ବିକଳ୍ପ (--control) ଦ୍ୱାରା ନିୟନ୍ତ୍ରିତ।
+	Manual Hyphenation	ମାନୁଆଲ ହାଇଫେନେସନ
+	Manual hyphenation is complete.	ମାନୁଆଲ ହାଇଫେନେସନ ସମାପ୍ତ ହେଲା।
+	Manual Line Break	ମାନୁଆଲ ଲାଇନ ବିରାମ
+	Manual Page Break	ମାନୁଆଲ ପୃଷ୍ଠା ବିରାମ
+	Manual…	ମାନୁଆଲ…
+	Many pages	ଅନେକ ପୃଷ୍ଠା
+	Mark	ଚିହ୍ନିତ କରନ୍ତୁ
+	Mark All	ସବୁ ଚିହ୍ନିତ କରନ୍ତୁ
+	Mark as decorative	ସାଜସଜ୍ଜା ଭାବେ ଚିହ୍ନିତ କରନ୍ତୁ
+	Mark Citation	ଉଦ୍ଧୃତି ଚିହ୍ନିତ କରନ୍ତୁ
+	Mark Entry	ଏଣ୍ଟ୍ରି ଚିହ୍ନିତ କରନ୍ତୁ
+	Mark Entry…	ଏଣ୍ଟ୍ରି ଚିହ୍ନିତ କରନ୍ତୁ…
+	Mark grammar errors as you type	ଲେଖିବା ବେଳେ ବ୍ୟାକରଣ ତ୍ରୁଟି ଚିହ୍ନିତ କରନ୍ତୁ
+	Mark Index Entry	ସୂଚକାଙ୍କ ଏଣ୍ଟ୍ରି ଚିହ୍ନିତ କରନ୍ତୁ
+	Mark selected text as:	ବଛାଯାଇଥିବା ଟେକ୍ସଟକୁ ଏହିପରି ଚିହ୍ନିତ କରନ୍ତୁ:
+	Mark the whole document as:	ସମଗ୍ର ଡକ୍ୟୁମେଣ୍ଟକୁ ଏହିପରି ଚିହ୍ନିତ କରନ୍ତୁ:
+	Mark with checkmark	ଟିକ ଚିହ୍ନ ଦିଅନ୍ତୁ
+	Mark\nCitation	ଉଦ୍ଧୃତି\nଚିହ୍ନିତ କରନ୍ତୁ
+	Mark\nEntry	ଏଣ୍ଟ୍ରି\nଚିହ୍ନିତ କରନ୍ତୁ
+	Markdown Source	Markdown ଉତ୍ସ
+	Markdown Source takes up to 2 MB of text	Markdown ଉତ୍ସରେ 2 MB ପର୍ଯ୍ୟନ୍ତ ଟେକ୍ସଟ ରହିପାରେ
+	Markdown Source Text	Markdown ଉତ୍ସ ଟେକ୍ସଟ
+	Marked	ଚିହ୍ନିତ
+	Match case	ଛୋଟ-ବଡ଼ ଅକ୍ଷର ମିଳାନ୍ତୁ
+	Match Fields	ଫିଲ୍ଡ ମିଳାନ୍ତୁ
+	Match prefix	ଉପସର୍ଗ ମିଳାନ୍ତୁ
+	Match suffix	ପ୍ରତ୍ୟୟ ମିଳାନ୍ତୁ
+	Matches: {count}	ମେଳ: {count}
+	Math AutoCorrect	ଗଣିତ ସ୍ୱୟଂ ସଂଶୋଧନ
+	Matrices with Brackets	ବନ୍ଧନୀ ସହ ମାଟ୍ରିକ୍ସ
+	Matrix	ମାଟ୍ରିକ୍ସ
+	Maximize Frame	ଫ୍ରେମ ବଡ଼ କରନ୍ତୁ
+	Maximum Example	ସର୍ବାଧିକ ଉଦାହରଣ
+	Measured By	ଦ୍ୱାରା ମାପିତ
+	Measurement units:	ମାପ ଏକକ:
+	Menu	ମେନୁ
+	Menu bar	ମେନୁ ବାର
+	Merge cells before split	ବିଭାଜନ ପୂର୍ବରୁ ସେଲ ମିଶାନ୍ତୁ
+	Merge Formatting	ଫର୍ମାଟିଂ ମିଶାନ୍ତୁ
+	Merge Record #	ମର୍ଜ ରେକର୍ଡ #
+	Merge to New Document	ନୂଆ ଡକ୍ୟୁମେଣ୍ଟରେ ମର୍ଜ କରନ୍ତୁ
+	Merge to Printer	ପ୍ରିଣ୍ଟରକୁ ମର୍ଜ କରନ୍ତୁ
+	Mesosphere	ମଧ୍ୟମଣ୍ଡଳ
+	Metres	ମିଟର
+	Mexico	ମେକ୍ସିକୋ
+	Midline Dots	ମଧ୍ୟରେଖା ବିନ୍ଦୁ
+	Millimetres	ମିଲିମିଟର
+	Milliseconds	ମିଲିସେକେଣ୍ଡ
+	Minus Equal	ବିୟୋଗ ସମାନ
+	Minutes	ମିନିଟ
+	Mirror indents	ଦର୍ପଣ ଇଣ୍ଡେଣ୍ଟ
+	Mirror margins	ଦର୍ପଣ ମାର୍ଜିନ
+	Mirrored	ଦର୍ପଣ ପରି
+	Missing Fonts	ଅନୁପସ୍ଥିତ ଫଣ୍ଟ
+	Missing fonts	ଅନୁପସ୍ଥିତ ଫଣ୍ଟ
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team ଓ WordCraft ର ଅବଦାନକାରୀ।
+	Mixed	ମିଶ୍ରିତ
+	Moderate	ମଧ୍ୟମ
+	Modify Style	ଶୈଳୀ ସଂଶୋଧନ କରନ୍ତୁ
+	Modify Table Style	ସାରଣୀ ଶୈଳୀ ସଂଶୋଧନ କରନ୍ତୁ
+	Modify Table Style…	ସାରଣୀ ଶୈଳୀ ସଂଶୋଧନ କରନ୍ତୁ…
+	Modify…	ସଂଶୋଧନ କରନ୍ତୁ…
+	Mon	ସୋମ
+	Monaco	ମୋନାକୋ
+	Monospace	ସମାନ ଓସାର
+	Montenegro	ମଣ୍ଟେନେଗ୍ରୋ
+	Month	ମାସ
+	More ({row})	ଅଧିକ ({row})
+	More >>	ଅଧିକ >>
+	More actions	ଅଧିକ କାର୍ଯ୍ୟ
+	More Colors…	ଅଧିକ ରଙ୍ଗ…
+	More Columns…	ଅଧିକ ସ୍ତମ୍ଭ…
+	More Commands…	ଅଧିକ କମାଣ୍ଡ…
+	More Contrast +20%	ଅଧିକ କଣ୍ଟ୍ରାଷ୍ଟ +20%
+	More Gradients…	ଅଧିକ ଗ୍ରାଡିଏଣ୍ଟ…
+	More options	ଅଧିକ ବିକଳ୍ପ
+	More Paper Sizes…	ଅଧିକ କାଗଜ ଆକାର…
+	More Symbols…	ଅଧିକ ପ୍ରତୀକ…
+	More tabs	ଅଧିକ ଟ୍ୟାବ
+	More templates →	ଅଧିକ ଟେମ୍ପଲେଟ →
+	More Underlines…	ଅଧିକ ଅଣ୍ଡରଲାଇନ…
+	Morocco	ମୋରୋକ୍କୋ
+	Mouse wheel scroll speed:	ମାଉସ ହ୍ୱିଲ ସ୍କ୍ରୋଲ ବେଗ:
+	Move bar	ବାର ଘୁଞ୍ଚାନ୍ତୁ
+	Move in Equation	ସମୀକରଣରେ ଆଗପଛ ଯାଆନ୍ତୁ
+	Move or Resize	ଘୁଞ୍ଚାନ୍ତୁ କିମ୍ବା ଆକାର ବଦଳାନ୍ତୁ
+	Move panel column	ପ୍ୟାନେଲ ସ୍ତମ୍ଭ ଘୁଞ୍ଚାନ୍ତୁ
+	Move Panel To	ପ୍ୟାନେଲ ଏଠାକୁ ଘୁଞ୍ଚାନ୍ତୁ
+	Move panel window	ପ୍ୟାନେଲ ୱିଣ୍ଡୋ ଘୁଞ୍ଚାନ୍ତୁ
+	Move Paragraph Down	ଅନୁଚ୍ଛେଦ ତଳକୁ ଘୁଞ୍ଚାନ୍ତୁ
+	Move Paragraph Up	ଅନୁଚ୍ଛେଦ ଉପରକୁ ଘୁଞ୍ଚାନ୍ତୁ
+	Move Past Citation	ଉଦ୍ଧୃତି ପରକୁ ଯାଆନ୍ତୁ
+	Move Past\nCitation	ଉଦ୍ଧୃତି\nପରକୁ ଯାଆନ୍ତୁ
+	Move Selected Ink	ବଛାଯାଇଥିବା କାଳି ଘୁଞ୍ଚାନ୍ତୁ
+	Move tab group	ଟ୍ୟାବ ଗୋଷ୍ଠୀ ଘୁଞ୍ଚାନ୍ତୁ
+	Move Table by Dragging	ଟାଣି ସାରଣୀ ଘୁଞ୍ଚାନ୍ତୁ
+	Move with Text	ଟେକ୍ସଟ ସହ ଘୁଞ୍ଚେ
+	Moved from	ଏଠାରୁ ଘୁଞ୍ଚାଯାଇଛି
+	Moved from:	ଏଠାରୁ ଘୁଞ୍ଚାଯାଇଛି:
+	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	ଘୁଞ୍ଚାଯାଉଥିବା ଅବଜେକ୍ଟ ପୃଷ୍ଠାର ଧାର ଓ କେନ୍ଦ୍ର, ମାର୍ଜିନ ଏବଂ ଅନ୍ୟ ଅବଜେକ୍ଟ ସହ ଲାଗିଯାଏ। ମୁକ୍ତ ଭାବେ ଘୁଞ୍ଚାଇବାକୁ Alt ଦବାଇ ରଖନ୍ତୁ।
+	Moved to	ଏଠାକୁ ଘୁଞ୍ଚାଯାଇଛି
+	Moved to:	ଏଠାକୁ ଘୁଞ୍ଚାଯାଇଛି:
+	Moves	ସ୍ଥାନାନ୍ତର
+	Mozambique	ମୋଜାମ୍ବିକ
+	Multilevel List	ବହୁସ୍ତରୀୟ ତାଲିକା
+	Multilevel List Library	ବହୁସ୍ତରୀୟ ତାଲିକା ଲାଇବ୍ରେରୀ
+	Multiple	ଏକାଧିକ
+	Multiple Pages	ଏକାଧିକ ପୃଷ୍ଠା
+	Muted 50%	ମ୍ଳାନ 50%
+	My list has	ମୋ ତାଲିକାରେ ଅଛି
+	Name of the file this document is saved as	ଏହି ଡକ୍ୟୁମେଣ୍ଟ ଯେଉଁ ଫାଇଲ ଭାବେ ସେଭ ହୋଇଛି ତାହାର ନାମ
+	Narrow	ସଂକୀର୍ଣ୍ଣ
+	Narrow  {size} all	ସଂକୀର୍ଣ୍ଣ  ସବୁ ପାର୍ଶ୍ୱରେ {size}
+	Natural Logarithm	ପ୍ରାକୃତିକ ଲଘୁଗଣକ
+	Nature	ପ୍ରକୃତି
+	Navigation Pane	ନେଭିଗେସନ ଫଳକ
+	Navigation views	ନେଭିଗେସନ ଦୃଶ୍ୟ
+	Negated Relations	ନକାରାତ୍ମକ ସମ୍ବନ୍ଧ
+	Netherlands	ନେଦରଲ୍ୟାଣ୍ଡସ
+	New Comment	ନୂଆ ମନ୍ତବ୍ୟ
+	New comments and tracked changes are recorded under this name and these initials.	ନୂଆ ମନ୍ତବ୍ୟ ଓ ଟ୍ରାକ ହୋଇଥିବା ପରିବର୍ତ୍ତନ ଏହି ନାମ ଓ ଆଦ୍ୟାକ୍ଷରରେ ରେକର୍ଡ ହୁଏ।
+	New Documents Based on This Template	ଏହି ଟେମ୍ପଲେଟ ଆଧାରିତ ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ
+	New documents based on this template	ଏହି ଟେମ୍ପଲେଟ ଆଧାରିତ ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ
+	New documents will use this font.	ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ଏହି ଫଣ୍ଟ ବ୍ୟବହାର କରିବ।
+	New documents will use this page setup.	ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ଏହି ପୃଷ୍ଠା ସେଟଅପ ବ୍ୟବହାର କରିବ।
+	New documents will use this paragraph formatting.	ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ଏହି ଅନୁଚ୍ଛେଦ ଫର୍ମାଟିଂ ବ୍ୟବହାର କରିବ।
+	New documents will use this style.	ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ଏହି ଶୈଳୀ ବ୍ୟବହାର କରିବ।
+	New documents will use WordCraft's built-in formatting.	ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ WordCraft ର ନିଜସ୍ୱ ଫର୍ମାଟିଂ ବ୍ୟବହାର କରିବ।
+	New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?	ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ WordCraft ର ନିଜସ୍ୱ ଫର୍ମାଟିଂ ବ୍ୟବହାର କରିବ। ଆପଣ ସେଭ କରିଥିବା ଡିଫଲ୍ଟ ଆଉ ଫେରାଇ ହେବ ନାହିଁ। ରିସେଟ କରିବେ?
+	New Drawing Canvas	ନୂଆ ଅଙ୍କନ କ୍ୟାନଭାସ
+	New Entry	ନୂଆ ଏଣ୍ଟ୍ରି
+	New Label	ନୂଆ ଲେବଲ
+	New Label…	ନୂଆ ଲେବଲ…
+	New Paragraph	ନୂଆ ଅନୁଚ୍ଛେଦ
+	New shortcut:	ନୂଆ ସର୍ଟକଟ:
+	New Tab	ନୂଆ ଟ୍ୟାବ
+	New Table Style	ନୂଆ ସାରଣୀ ଶୈଳୀ
+	New Table Style…	ନୂଆ ସାରଣୀ ଶୈଳୀ…
+	New word	ନୂଆ ଶବ୍ଦ
+	New Zealand	ନ୍ୟୁଜିଲ୍ୟାଣ୍ଡ
+	New\nComment	ନୂଆ\nମନ୍ତବ୍ୟ
+	New\nWindow	ନୂଆ\nୱିଣ୍ଡୋ
+	Next Comment	ପରବର୍ତ୍ତୀ ମନ୍ତବ୍ୟ
+	Next Field	ପରବର୍ତ୍ତୀ ଫିଲ୍ଡ
+	Next Footnote	ପରବର୍ତ୍ତୀ ପାଦଟୀକା
+	Next Record	ପରବର୍ତ୍ତୀ ରେକର୍ଡ
+	Next row	ପରବର୍ତ୍ତୀ ଧାଡ଼ି
+	Next Screen	ପରବର୍ତ୍ତୀ ସ୍କ୍ରିନ
+	Next Section	ପରବର୍ତ୍ତୀ ବିଭାଗ
+	Next Sentence	ପରବର୍ତ୍ତୀ ବାକ୍ୟ
+	Next sentence	ପରବର୍ତ୍ତୀ ବାକ୍ୟ
+	Next sheet	ପରବର୍ତ୍ତୀ ସିଟ
+	Nicaragua	ନିକାରାଗୁଆ
+	No accessibility issues found.	କୌଣସି ଅଭିଗମ୍ୟତା ସମସ୍ୟା ମିଳିଲା ନାହିଁ।
+	No Border	ବର୍ଡର ନାହିଁ
+	No changes (read only)	ପରିବର୍ତ୍ତନ ନାହିଁ (କେବଳ ପଢ଼ିବା ପାଇଁ)
+	No color	ରଙ୍ଗ ନାହିଁ
+	No comments match.	କୌଣସି ମନ୍ତବ୍ୟ ମେଳ ଖାଉନାହିଁ।
+	No comments yet.	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ମନ୍ତବ୍ୟ ନାହିଁ।
+	No contributor data was built into this copy.	ଏହି କପିରେ ଅବଦାନକାରୀଙ୍କ ତଥ୍ୟ ଅନ୍ତର୍ଭୁକ୍ତ ନାହିଁ।
+	No document is open. Create a document or open one first.	କୌଣସି ଡକ୍ୟୁମେଣ୍ଟ ଖୋଲା ନାହିଁ। ପ୍ରଥମେ ଏକ ଡକ୍ୟୁମେଣ୍ଟ ସୃଷ୍ଟି କରନ୍ତୁ କିମ୍ବା ଖୋଲନ୍ତୁ।
+	no equation at the caret	କର୍ସର ସ୍ଥାନରେ କୌଣସି ସମୀକରଣ ନାହିଁ
+	No errors	କୌଣସି ତ୍ରୁଟି ନାହିଁ
+	No errors found: every merge field is in the recipient list.	କୌଣସି ତ୍ରୁଟି ମିଳିଲା ନାହିଁ: ପ୍ରତ୍ୟେକ ମର୍ଜ ଫିଲ୍ଡ ପ୍ରାପ୍ତକର୍ତ୍ତା ତାଲିକାରେ ଅଛି।
+	No favorite fonts yet: click the star beside a font to add it.	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ପ୍ରିୟ ଫଣ୍ଟ ନାହିଁ: ଯୋଡ଼ିବାକୁ ଫଣ୍ଟ ପାଖରେ ଥିବା ତାରାକୁ କ୍ଲିକ କରନ୍ତୁ।
+	No file picker is available here.	ଏଠାରେ ଫାଇଲ ବାଛିବା ସୁବିଧା ଉପଲବ୍ଧ ନାହିଁ।
+	No files	କୌଣସି ଫାଇଲ ନାହିଁ
+	No Fill	ଭରଣ ନାହିଁ
+	No fill	ଭରଣ ନାହିଁ
+	No findings	କିଛି ମିଳିଲା ନାହିଁ
+	No Glow	ଆଭା ନାହିଁ
+	No Gradient	ଗ୍ରାଡିଏଣ୍ଟ ନାହିଁ
+	No grid	ଗ୍ରିଡ ନାହିଁ
+	No header row	ହେଡର ଧାଡ଼ି ନାହିଁ
+	No history	କୌଣସି ଇତିହାସ ନାହିଁ
+	No icons match your search.	ଆପଣଙ୍କ ସନ୍ଧାନ ସହ କୌଣସି ଆଇକନ ମେଳ ଖାଉନାହିଁ।
+	No Indic preset	କୌଣସି ଭାରତୀୟ ଲିପି ପ୍ରିସେଟ ନାହିଁ
+	No items to show.	ଦେଖାଇବାକୁ କୌଣସି ଆଇଟମ ନାହିଁ।
+	No language matches your search.	ଆପଣଙ୍କ ସନ୍ଧାନ ସହ କୌଣସି ଭାଷା ମେଳ ଖାଉନାହିଁ।
+	No languages to show yet.	ଏପର୍ଯ୍ୟନ୍ତ ଦେଖାଇବାକୁ କୌଣସି ଭାଷା ନାହିଁ।
+	No line	ରେଖା ନାହିଁ
+	No Markup	ମାର୍କଅପ ନାହିଁ
+	No matches	କୌଣସି ମେଳ ନାହିଁ
+	No matches found.	କୌଣସି ମେଳ ମିଳିଲା ନାହିଁ।
+	No matching settings	ମେଳ ଖାଉଥିବା କୌଣସି ସେଟିଂସ ନାହିଁ
+	No model credits were built into this copy.	ଏହି କପିରେ ମଡେଲର ଶ୍ରେୟ ତଥ୍ୟ ଅନ୍ତର୍ଭୁକ୍ତ ନାହିଁ।
+	No new sources in that file	ସେହି ଫାଇଲରେ କୌଣସି ନୂଆ ଉତ୍ସ ନାହିଁ
+	No other WordCraft windows are open.	WordCraft ର ଅନ୍ୟ କୌଣସି ୱିଣ୍ଡୋ ଖୋଲା ନାହିଁ।
+	No Outline	ବାହ୍ୟରେଖା ନାହିଁ
+	No Paragraph Space	ଅନୁଚ୍ଛେଦ ବ୍ୟବଧାନ ନାହିଁ
+	No printers found. Configure a system printer or export a PDF.	କୌଣସି ପ୍ରିଣ୍ଟର ମିଳିଲା ନାହିଁ। ଏକ ସିଷ୍ଟମ ପ୍ରିଣ୍ଟର ସେଟ କରନ୍ତୁ କିମ୍ବା PDF ରପ୍ତାନି କରନ୍ତୁ।
+	No properties	କୌଣସି ଗୁଣଧର୍ମ ନାହିଁ
+	No recovery copies.	କୌଣସି ପୁନରୁଦ୍ଧାର କପି ନାହିଁ।
+	No Reflection	ପ୍ରତିଫଳନ ନାହିଁ
+	No Scaling	ସ୍କେଲିଂ ନାହିଁ
+	No Shadow	ଛାୟା ନାହିଁ
+	No similar fonts: the current font doesn't say what it looks like.	ସମାନ ଫଣ୍ଟ ନାହିଁ: ବର୍ତ୍ତମାନର ଫଣ୍ଟରେ ଏହା କିପରି ଦେଖାଯାଏ ସେ ସୂଚନା ନାହିଁ।
+	No Soft Edges	କୋମଳ ଧାର ନାହିଁ
+	No sources yet.	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଉତ୍ସ ନାହିଁ।
+	No Spacing	ବ୍ୟବଧାନ ନାହିଁ
+	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} ପାଇଁ କୌଣସି ବନାନ ଅଭିଧାନ ଇନଷ୍ଟଲ ହୋଇନାହିଁ, ତେଣୁ ଏହାର ଯାଞ୍ଚ ହୁଏ ନାହିଁ। WordCraft Hunspell ଅଭିଧାନ {name} କୁ WORDCRAFT_DICTIONARIES ଫୋଲ୍ଡରରେ ଓ ସିଷ୍ଟମର ସାଧାରଣ ସ୍ଥାନରେ ଖୋଜେ।
+	No templates match your search.	ଆପଣଙ୍କ ସନ୍ଧାନ ସହ କୌଣସି ଟେମ୍ପଲେଟ ମେଳ ଖାଉନାହିଁ।
+	No Transform	ରୂପାନ୍ତର ନାହିଁ
+	No words yet. Add to Dictionary on a misspelled word puts it here.	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଶବ୍ଦ ନାହିଁ। ଭୁଲ ବନାନ ଥିବା ଶବ୍ଦରେ ଅଭିଧାନରେ ଯୋଡ଼ନ୍ତୁ ବାଛିଲେ ତାହା ଏଠାକୁ ଆସେ।
+	No-Width Non Break	ଶୂନ୍ୟ-ଓସାର ନ ଭାଙ୍ଗୁଥିବା
+	No-Width Optional Break	ଶୂନ୍ୟ-ଓସାର ଇଚ୍ଛାଧୀନ ବିରାମ
+	Nonbreaking Hyphen	ନ ଭାଙ୍ଗୁଥିବା ହାଇଫେନ
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	ଏହି ଡକ୍ୟୁମେଣ୍ଟର ଅନୁପସ୍ଥିତ ଫଣ୍ଟ ମଧ୍ୟରୁ କୌଣସିଟି ତାହାର ପ୍ରକାଶକଙ୍କ ଠାରୁ ମାଗଣାରେ ଡାଉନଲୋଡ କରାଯାଇପାରିବ ନାହିଁ।
+	Normal  {size} all	ସାଧାରଣ  ସବୁ ପାର୍ଶ୍ୱରେ {size}
+	Normal Indent	ସାଧାରଣ ଇଣ୍ଡେଣ୍ଟ
+	Normal probability density	ନର୍ମାଲ ସମ୍ଭାବ୍ୟତା ଘନତ୍ୱ
+	Normal speed	ସାଧାରଣ ବେଗ
+	Normal Style	ସାଧାରଣ ଶୈଳୀ
+	Normal Table	ସାଧାରଣ ସାରଣୀ
+	Normal Text	ସାଧାରଣ ଟେକ୍ସଟ
+	Normal Word Document	ସାଧାରଣ Word ଡକ୍ୟୁମେଣ୍ଟ
+	North	ଉତ୍ତର
+	Norwegian (Bokmål)	ନରୱେଜୀୟ (ବୁକମୋଲ)
+	Norwegian (Nynorsk)	ନରୱେଜୀୟ (ନିନର୍ସ୍କ)
+	Not	ନୁହେଁ
+	Not available right now	ବର୍ତ୍ତମାନ ଉପଲବ୍ଧ ନାହିଁ
+	Not available yet	ଏପର୍ଯ୍ୟନ୍ତ ଉପଲବ୍ଧ ନାହିଁ
+	not editing an equation	କୌଣସି ସମୀକରଣ ସମ୍ପାଦନା ହେଉନାହିଁ
+	Not equal to	ସହିତ ସମାନ ନୁହେଁ
+	not in a protected document	ସୁରକ୍ଷିତ ଡକ୍ୟୁମେଣ୍ଟରେ ନୁହେଁ
+	Not in Dictionary	ଅଭିଧାନରେ ନାହିଁ
+	not in Read Mode	ପଠନ ମୋଡରେ ନୁହେଁ
+	Not installed	ଇନଷ୍ଟଲ ହୋଇନାହିଁ
+	Not installed — shown as	ଇନଷ୍ଟଲ ହୋଇନାହିଁ — ଯେପରି ଦେଖାଯାଉଛି
+	Not linked: click a text box	ଲିଙ୍କ ହୋଇନାହିଁ: ଏକ ଟେକ୍ସଟ ବକ୍ସକୁ କ୍ଲିକ କରନ୍ତୁ
+	Not saved	ସେଭ ହୋଇନାହିଁ
+	Not saved yet	ଏପର୍ଯ୍ୟନ୍ତ ସେଭ ହୋଇନାହିଁ
+	Not set	ସେଟ ହୋଇନାହିଁ
+	Not set: the system's choice	ସେଟ ହୋଇନାହିଁ: ସିଷ୍ଟମର ପସନ୍ଦ
+	Not set: the system's usual places	ସେଟ ହୋଇନାହିଁ: ସିଷ୍ଟମର ସାଧାରଣ ସ୍ଥାନ
+	Not used by any command	କୌଣସି କମାଣ୍ଡ ବ୍ୟବହାର କରେ ନାହିଁ
+	not with tracked changes	ଟ୍ରାକ ହୋଇଥିବା ପରିବର୍ତ୍ତନ ସହ ନୁହେଁ
+	Not {name}	{name} ନୁହେଁ
+	Note	ନୋଟ
+	Nothing	କିଛି ନାହିଁ
+	Nothing before the repeat (*, +, ? or a count)	ପୁନରାବୃତ୍ତି ଚିହ୍ନ (*, +, ? କିମ୍ବା ଗଣନା) ପୂର୍ବରୁ କିଛି ନାହିଁ
+	Nothing collected yet. Items you copy or cut appear here.	ଏପର୍ଯ୍ୟନ୍ତ କିଛି ସଂଗ୍ରହ ହୋଇନାହିଁ। ଆପଣ କପି କିମ୍ବା କଟ କରିଥିବା ଆଇଟମ ଏଠାରେ ଦେଖାଯାଏ।
+	nothing is selected	କିଛି ବଛାଯାଇନାହିଁ
+	Nothing of this type in the document.	ଡକ୍ୟୁମେଣ୍ଟରେ ଏହି ପ୍ରକାରର କିଛି ନାହିଁ।
+	Noto Sans - Devanagari	Noto Sans - ଦେବନାଗରୀ
+	Noto Sans - Gujarati	Noto Sans - ଗୁଜରାଟୀ
+	Noto Sans - South Indian	Noto Sans - ଦକ୍ଷିଣ ଭାରତୀୟ
+	Noto Serif - Devanagari	Noto Serif - ଦେବନାଗରୀ
+	Noto Serif - Gujarati	Noto Serif - ଗୁଜରାଟୀ
+	Noto Serif - South Indian	Noto Serif - ଦକ୍ଷିଣ ଭାରତୀୟ
+	Now used by {command}	ଏବେ {command} ବ୍ୟବହାର କରୁଛି
+	Nudge	ଅଳ୍ପ ଘୁଞ୍ଚାନ୍ତୁ
+	Num Occurrences	ପୁନରାବୃତ୍ତି ସଂଖ୍ୟା
+	Number alignment:	ସଂଖ୍ୟା ଆଲାଇନମେଣ୍ଟ:
+	Number format	ସଂଖ୍ୟା ଫର୍ମାଟ
+	Number of columns	ମୋଟ ସ୍ତମ୍ଭ ସଂଖ୍ୟା
+	Number of columns:	ମୋଟ ସ୍ତମ୍ଭ ସଂଖ୍ୟା:
+	Number of Pages	ମୋଟ ପୃଷ୍ଠା ସଂଖ୍ୟା
+	Number of rows	ମୋଟ ଧାଡ଼ି ସଂଖ୍ୟା
+	Number of rows:	ମୋଟ ଧାଡ଼ି ସଂଖ୍ୟା:
+	Number of the page the field sits on	ଫିଲ୍ଡ ଥିବା ପୃଷ୍ଠାର ସଂଖ୍ୟା
+	Number of the section the field sits in	ଫିଲ୍ଡ ଥିବା ବିଭାଗର ସଂଖ୍ୟା
+	Number only, without the label's words	କେବଳ ସଂଖ୍ୟା, ଲେବଲର ଶବ୍ଦ ବିନା
+	Number style for this level:	ଏହି ସ୍ତର ପାଇଁ ସଂଖ୍ୟା ଶୈଳୀ:
+	Number the equation; the number sits at the right margin (or type # then the number)	ସମୀକରଣକୁ ସଂଖ୍ୟା ଦିଅନ୍ତୁ; ସଂଖ୍ୟାଟି ଡାହାଣ ମାର୍ଜିନରେ ରହେ (କିମ୍ବା # ଲେଖି ତା'ପରେ ସଂଖ୍ୟା ଲେଖନ୍ତୁ)
+	Numbering	କ୍ରମାଙ୍କନ
+	Numbering:	କ୍ରମାଙ୍କନ:
+	Numbering…	କ୍ରମାଙ୍କନ…
+	Numerals	ଅଙ୍କ
+	Numerals:	ଅଙ୍କ:
+	n×n Identity Matrix	n×n ଏକକ ମାଟ୍ରିକ୍ସ
+	n×n Matrix	n×n ମାଟ୍ରିକ୍ସ
+	Object frame	ଅବଜେକ୍ଟ ଫ୍ରେମ
+	Odd Banded Columns	ଅଯୁଗ୍ମ ପଟିଆ ସ୍ତମ୍ଭ
+	Odd Banded Rows	ଅଯୁଗ୍ମ ପଟିଆ ଧାଡ଼ି
+	Odd Page	ଅଯୁଗ୍ମ ପୃଷ୍ଠା
+	Odia	ଓଡ଼ିଆ
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	ବନ୍ଦ ଅଛି: ArtCraft Launcher › ସେଟିଂସ › AI ଏଜେଣ୍ଟ ରେ AI ଏଜେଣ୍ଟ ଚାଲୁ କରନ୍ତୁ।
+	Office	ଅଫିସ
+	Office 2003 Default	Office 2003 ଡିଫଲ୍ଟ
+	Offset (pt):	ଅଫସେଟ (pt):
+	Offset: Bottom	ଅଫସେଟ: ତଳ
+	Offset: Bottom Left	ଅଫସେଟ: ତଳ ବାମ
+	Offset: Bottom Right	ଅଫସେଟ: ତଳ ଡାହାଣ
+	Offset: Center	ଅଫସେଟ: କେନ୍ଦ୍ର
+	Offset: Left	ଅଫସେଟ: ବାମ
+	Offset: Right	ଅଫସେଟ: ଡାହାଣ
+	Offset: Top	ଅଫସେଟ: ଉପର
+	Offset: Top Left	ଅଫସେଟ: ଉପର ବାମ
+	Offset: Top Right	ଅଫସେଟ: ଉପର ଡାହାଣ
+	Old menu keys	ପୁରୁଣା ମେନୁ କୀ
+	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	ପୁରୁଣା ମେନୁ କୀ: Alt, {keys}। ଲେଖି ଚାଲନ୍ତୁ, କିମ୍ବା ବାତିଲ କରିବାକୁ Esc ଦବାନ୍ତୁ।
+	Oldstyle	ପୁରୁଣା ଶୈଳୀ
+	On X11, the touchpad follows the mouse wheel speed.	X11 ରେ, ଟଚପ୍ୟାଡ ମାଉସ ହ୍ୱିଲର ବେଗ ଅନୁସରଣ କରେ।
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	ଚାଲୁ: ଆପଣ ଲେଖିଲେ କିମ୍ବା ତୀର କୀ ବ୍ୟବହାର କଲେ କର୍ସର ନୂଆ ସ୍ଥାନକୁ ଧୀରେ ଖସିଯାଏ, ଏବଂ ଏହାର ଝଲକ ଧୀରେ ମ୍ଳାନ ହୁଏ। ବନ୍ଦ: ଏହା ଡେଇଁଯାଏ ଏବଂ ଚାଲୁ-ବନ୍ଦ ହୋଇ ଝଲକେ।
+	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	ଚାଲୁ: WordCraft ଫାଇଲ › ମୂଳପୃଷ୍ଠା ରେ ଖୋଲେ, ଯେଉଁଠାରେ ଖାଲି ଡକ୍ୟୁମେଣ୍ଟ, ଟେମ୍ପଲେଟ ଓ ଆପଣଙ୍କ ସାମ୍ପ୍ରତିକ ଡକ୍ୟୁମେଣ୍ଟ ଥାଏ। ବନ୍ଦ: ଏହା ଏକ ଖାଲି ଡକ୍ୟୁମେଣ୍ଟ ଖୋଲେ।
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	ଚାଲୁ: . ! କିମ୍ବା ? ର ଠିକ ପରେ ପେଷ୍ଟ ହୋଇଥିବା ଶବ୍ଦ ଆଗରେ ଅନୁପସ୍ଥିତ ସ୍ପେସ ଯୋଡ଼ାଯାଏ। କୋଡ, ଠିକଣା କିମ୍ବା ଡାଟା ଠିକ କପି ହୋଇଥିବା ପରି ପେଷ୍ଟ କରିବାକୁ ଏହାକୁ ବନ୍ଦ କରନ୍ତୁ।
+	One	ଗୋଟିଏ
+	One half	ଅର୍ଦ୍ଧେକ
+	One label per recipient	ପ୍ରତି ପ୍ରାପ୍ତକର୍ତ୍ତାଙ୍କ ପାଇଁ ଗୋଟିଏ ଲେବଲ
+	One line per item. Enter adds an item.	ପ୍ରତି ଆଇଟମ ପାଇଁ ଗୋଟିଏ ଲାଇନ। Enter ଦବାଇଲେ ଏକ ଆଇଟମ ଯୋଡ଼ା ହୁଏ।
+	One Page	ଗୋଟିଏ ପୃଷ୍ଠା
+	One-sided	ଏକ ପାର୍ଶ୍ୱରେ
+	Online Pictures	ଅନଲାଇନ ଛବି
+	Online Video	ଅନଲାଇନ ଭିଡିଓ
+	Only allow this kind of editing:	କେବଳ ଏହି ପ୍ରକାରର ସମ୍ପାଦନାକୁ ଅନୁମତି ଦିଅନ୍ତୁ:
+	Only comments can be added, except in regions marked editable.	ସମ୍ପାଦନଯୋଗ୍ୟ ଭାବେ ଚିହ୍ନିତ ଅଞ୍ଚଳ ବ୍ୟତୀତ, କେବଳ ମନ୍ତବ୍ୟ ଯୋଡ଼ାଯାଇପାରିବ।
+	only floating connectors in the body text can be glued	କେବଳ ମୁଖ୍ୟ ଟେକ୍ସଟରେ ଥିବା ଭାସମାନ ସଂଯୋଜକକୁ ଯୋଡ଼ି ରଖାଯାଇପାରିବ
+	only for Markdown (.md) files	କେବଳ Markdown (.md) ଫାଇଲ ପାଇଁ
+	Only for the selected text	କେବଳ ବଛାଯାଇଥିବା ଟେକ୍ସଟ ପାଇଁ
+	Only form fields can be filled in.	କେବଳ ଫର୍ମ ଫିଲ୍ଡ ପୂରଣ କରାଯାଇପାରିବ।
+	only in Markdown Source	କେବଳ Markdown ଉତ୍ସରେ
+	only in Outline view	କେବଳ ରୂପରେଖା ଦୃଶ୍ୟରେ
+	Only label and number	କେବଳ ଲେବଲ ଓ ସଂଖ୍ୟା
+	Only text properties can be changed.	କେବଳ ଟେକ୍ସଟ ଗୁଣଧର୍ମ ବଦଳାଯାଇପାରିବ।
+	Only the allowed styles can be applied.	କେବଳ ଅନୁମତି ଥିବା ଶୈଳୀ ପ୍ରୟୋଗ କରାଯାଇପାରିବ।
+	only the desktop app has several windows	କେବଳ ଡେସ୍କଟପ ଆପରେ ଏକାଧିକ ୱିଣ୍ଡୋ ଥାଏ
+	Only web (http, https) and email (mailto) links can be followed	କେବଳ ୱେବ (http, https) ଓ ଇମେଲ (mailto) ଲିଙ୍କ ଖୋଲାଯାଇପାରିବ
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	କେବଳ ଆପଣ ଡାଉନଲୋଡ ଚାଲୁ କରିପାରିବେ: ବଟନକୁ ନିଜେ କ୍ଲିକ କରନ୍ତୁ। ଏହା ଚାଲୁ ହେବା ପରେ ଏଜେଣ୍ଟ ଇନଷ୍ଟଲ କରିପାରିବ।
+	opacity, transparency	ଅପାରଦର୍ଶିତା, ପାରଦର୍ଶିତା, ସ୍ୱଚ୍ଛତା
+spacing	Open	ଖୋଲା
+	Open a document first	ପ୍ରଥମେ ଏକ ଡକ୍ୟୁମେଣ୍ଟ ଖୋଲନ୍ତୁ
+	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	ସିଷ୍ଟମର ଫାଇଲ ଡାଏଲଗ ଦେଖା ନଗଲେ WordCraft ର ନିଜସ୍ୱ ବ୍ରାଉଜରରେ ଫାଇଲ ଖୋଲନ୍ତୁ।
+	Open path	ଖୋଲିବା ପଥ
+	Open {app}	{app} ଖୋଲନ୍ତୁ
+	Open, and Save As for a document you have not saved yet, start in this folder.	'ଖୋଲନ୍ତୁ' ଏବଂ ଏପର୍ଯ୍ୟନ୍ତ ସେଭ ହୋଇନଥିବା ଡକ୍ୟୁମେଣ୍ଟ ପାଇଁ 'ଏହିପରି ସେଭ କରନ୍ତୁ' ଏହି ଫୋଲ୍ଡରରୁ ଆରମ୍ଭ ହୁଏ।
+	OpenDocument Text (*.odt)	OpenDocument ଟେକ୍ସଟ (*.odt)
+	OpenDocument Text Template (*.ott)	OpenDocument ଟେକ୍ସଟ ଟେମ୍ପଲେଟ (*.ott)
+	Opening {name}…	{name} ଖୋଲୁଛି…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	ଏଣିକି .docx, .doc, .rtf ଓ .odt ଫାଇଲ ଏବଂ Word ଟେମ୍ପଲେଟ WordCraft ରେ ଖୋଲେ।
+	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	ସେଟିଂସ › ଡିଫଲ୍ଟ ଆପ ଖୋଲେ, ଯେଉଁଠାରେ ଆପଣ .docx ଓ ଅନ୍ୟ ଡକ୍ୟୁମେଣ୍ଟ ପ୍ରକାର ପାଇଁ WordCraft ବାଛନ୍ତି।
+	Operator	ଅପରେଟର
+	Operator Structures	ଅପରେଟର ଗଠନ
+	Operators	ଅପରେଟର
+	Optional Hyphen	ଇଚ୍ଛାଧୀନ ହାଇଫେନ
+	Or	କିମ୍ବା
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	କିମ୍ବା ଏହାକୁ ସମସ୍ତ ଆପ ପାଇଁ ଇନଷ୍ଟଲ କରନ୍ତୁ: ଫଣ୍ଟ ଫାଇଲଗୁଡ଼ିକୁ ଆପଣଙ୍କ ହୋମ ଫୋଲ୍ଡରରେ ଥିବା .local/share/fonts ଫୋଲ୍ଡରକୁ କପି କରନ୍ତୁ, ତା'ପରେ WordCraft ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	କିମ୍ବା ଏହାକୁ ସମସ୍ତ ଆପ ପାଇଁ ଇନଷ୍ଟଲ କରନ୍ତୁ: ପ୍ରତ୍ୟେକ ଫଣ୍ଟ ଫାଇଲକୁ ଡବଲ-କ୍ଲିକ କରି Font Book ରେ Install ବାଛନ୍ତୁ, ତା'ପରେ WordCraft ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	କିମ୍ବା ଏହାକୁ ସମସ୍ତ ଆପ ପାଇଁ ଇନଷ୍ଟଲ କରନ୍ତୁ: ଫଣ୍ଟ ଫାଇଲଗୁଡ଼ିକ ବାଛନ୍ତୁ, ଡାହାଣ-କ୍ଲିକ କରି Install ବାଛନ୍ତୁ, ତା'ପରେ WordCraft ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।
+	Or save a copy in another format:	କିମ୍ବା ଅନ୍ୟ ଫର୍ମାଟରେ ଏକ କପି ସେଭ କରନ୍ତୁ:
+	Order	କ୍ରମ
+	Ordinals (1st) as superscript	କ୍ରମସୂଚକ (1st) କୁ ସୁପରସ୍କ୍ରିପ୍ଟ କରନ୍ତୁ
+	Organizer	ଅର୍ଗାନାଇଜର
+	Organizer…	ଅର୍ଗାନାଇଜର…
+	Original document	ମୂଳ ଡକ୍ୟୁମେଣ୍ଟ
+	Original size	ମୂଳ ଆକାର
+	Other Large Operators	ଅନ୍ୟ ବଡ଼ ଅପରେଟର
+	Other styles and their TOC level:	ଅନ୍ୟ ଶୈଳୀ ଓ ସେଗୁଡ଼ିକର ବିଷୟ ସୂଚୀ ସ୍ତର:
+	Other:	ଅନ୍ୟ:
+	Otherwise insert:	ନଚେତ ଏହା ସନ୍ନିବେଶ କରନ୍ତୁ:
+	Outline edges	ବାହ୍ୟରେଖା ଧାର
+	Outline Level	ରୂପରେଖା ସ୍ତର
+	Outline level	ରୂପରେଖା ସ୍ତର
+	Outline levels	ରୂପରେଖା ସ୍ତର
+	Outline State	ରୂପରେଖା ସ୍ଥିତି
+	Outline Tools	ରୂପରେଖା ଉପକରଣ
+	Outlining	ରୂପରେଖା
+	Outside border	ବାହାର ବର୍ଡର
+	Outside Borders	ବାହାର ବର୍ଡର
+	Outside:	ବାହାର:
+	Outward Brackets	ବାହାରମୁଖୀ ବନ୍ଧନୀ
+	Overbar	ଉପର ରେଖା
+	Overbars and Underbars	ଉପର ଓ ତଳ ରେଖା
+	Overbrace	ଉପର କୁଟିଳ ବନ୍ଧନୀ
+	Overtype	ଓଭରଟାଇପ
+	Overtype (typing replaces the characters after the caret)	ଓଭରଟାଇପ (ଲେଖିଲେ କର୍ସର ପରର ଅକ୍ଷର ପ୍ରତିସ୍ଥାପିତ ହୁଏ)
+	Own name and code	ନିଜ ନାମ ଓ କୋଡ
+	Page Background	ପୃଷ୍ଠା ପୃଷ୍ଠଭୂମି
+	Page Border	ପୃଷ୍ଠା ବର୍ଡର
+	Page Borders	ପୃଷ୍ଠା ବର୍ଡର
+	Page Break	ପୃଷ୍ଠା ବିରାମ
+	Page Break Before	ପୂର୍ବରୁ ପୃଷ୍ଠା ବିରାମ
+	Page break before	ପୂର୍ବରୁ ପୃଷ୍ଠା ବିରାମ
+	Page Breaks	ପୃଷ୍ଠା ବିରାମ
+	Page Color	ପୃଷ୍ଠା ରଙ୍ଗ
+	Page color	ପୃଷ୍ଠା ରଙ୍ଗ
+	Page display	ପୃଷ୍ଠା ପ୍ରଦର୍ଶନ
+	Page Down	ଏକ ପୃଷ୍ଠା ତଳକୁ
+	Page image (*.png)	ପୃଷ୍ଠାର ଛବି (*.png)
+	Page Movement	ପୃଷ୍ଠା ଗତି
+	Page Number	ପୃଷ୍ଠା ସଂଖ୍ୟା
+	Page number	ପୃଷ୍ଠା ସଂଖ୍ୟା
+	Page Number Format	ପୃଷ୍ଠା ସଂଖ୍ୟା ଫର୍ମାଟ
+	Page number style	ପୃଷ୍ଠା ସଂଖ୍ୟା ଶୈଳୀ
+	Page numbering	ପୃଷ୍ଠା କ୍ରମାଙ୍କନ
+	Page numbers at the right margin	ଡାହାଣ ମାର୍ଜିନରେ ପୃଷ୍ଠା ସଂଖ୍ୟା
+	Page on which a bookmarked passage falls	ବୁକମାର୍କ ହୋଇଥିବା ଅଂଶ ଯେଉଁ ପୃଷ୍ଠାରେ ପଡ଼େ
+	Page Setup	ପୃଷ୍ଠା ସେଟଅପ
+	Page text	ପୃଷ୍ଠା ଟେକ୍ସଟ
+	Page title	ପୃଷ୍ଠା ଶୀର୍ଷକ
+	Page Up	ଏକ ପୃଷ୍ଠା ଉପରକୁ
+	Page Width	ପୃଷ୍ଠା ଓସାର
+	Page width	ପୃଷ୍ଠା ଓସାର
+	Page X of Y	ପୃଷ୍ଠା X / Y
+	Page {label}	ପୃଷ୍ଠା {label}
+	Page {page}	ପୃଷ୍ଠା {page}
+	Page {page} of {count}	ପୃଷ୍ଠା {page} / {count}
+	Page\nBorders	ପୃଷ୍ଠା\nବର୍ଡର
+	Page\nColor	ପୃଷ୍ଠା\nରଙ୍ଗ
+	Page\nNumber	ପୃଷ୍ଠା\nସଂଖ୍ୟା
+	Pages in the range	ପରିସରର ପୃଷ୍ଠା
+	Pages like 1-3, 5	ପୃଷ୍ଠା, ଯେପରି 1-3, 5
+	Pages of bookmark:	ବୁକମାର୍କର ପୃଷ୍ଠା:
+	Pages per sheet	ପ୍ରତି ସିଟରେ ପୃଷ୍ଠା
+	Panama	ପାନାମା
+	Pane options	ଫଳକ ବିକଳ୍ପ
+	Panel Menu	ପ୍ୟାନେଲ ମେନୁ
+	Paper size	କାଗଜ ଆକାର
+	Paper size:	କାଗଜ ଆକାର:
+	Paragraph Character	ଅନୁଚ୍ଛେଦ ଅକ୍ଷର
+	Paragraph Details	ଅନୁଚ୍ଛେଦ ବିବରଣୀ
+	Paragraph Down	ଏକ ଅନୁଚ୍ଛେଦ ତଳକୁ
+	Paragraph Mark	ଅନୁଚ୍ଛେଦ ଚିହ୍ନ
+	Paragraph marks	ଅନୁଚ୍ଛେଦ ଚିହ୍ନ
+	Paragraph Settings	ଅନୁଚ୍ଛେଦ ସେଟିଂସ
+	Paragraph Spacing	ଅନୁଚ୍ଛେଦ ବ୍ୟବଧାନ
+	Paragraph style	ଅନୁଚ୍ଛେଦ ଶୈଳୀ
+	Paragraph Tools	ଅନୁଚ୍ଛେଦ ଉପକରଣ
+	Paragraph Up	ଏକ ଅନୁଚ୍ଛେଦ ଉପରକୁ
+	Paragraph\nTools	ଅନୁଚ୍ଛେଦ\nଉପକରଣ
+	Paragraphs	ଅନୁଚ୍ଛେଦ
+	Paragraph…	ଅନୁଚ୍ଛେଦ…
+	Paraguay	ପାରାଗୁଏ
+	Parentheses	ଗୋଲ ବନ୍ଧନୀ
+	Parentheses with Separator	ବିଭାଜକ ସହ ଗୋଲ ବନ୍ଧନୀ
+	Part of	ଯାହାର ଅଂଶ
+	Partial Differential	ଆଂଶିକ ଅବକଳ
+	Password:	ପାସୱାର୍ଡ:
+	Paste (⌘V)	ପେଷ୍ଟ କରନ୍ତୁ (⌘V)
+	Paste All	ସବୁ ପେଷ୍ଟ କରନ୍ତୁ
+	Paste as Nested Table	ଭିତର ସାରଣୀ ଭାବେ ପେଷ୍ଟ କରନ୍ତୁ
+	Paste as:	ଏହିପରି ପେଷ୍ଟ କରନ୍ତୁ:
+	Paste Clipboard Item	କ୍ଲିପବୋର୍ଡ ଆଇଟମ ପେଷ୍ଟ କରନ୍ତୁ
+	Paste Formatting	ଫର୍ମାଟିଂ ପେଷ୍ଟ କରନ୍ତୁ
+	Paste function:	ଫଙ୍କସନ ପେଷ୍ଟ କରନ୍ତୁ:
+	Paste Special…	ବିଶେଷ ପେଷ୍ଟ…
+	Paste: Keep Text Only	ପେଷ୍ଟ: କେବଳ ଟେକ୍ସଟ ରଖନ୍ତୁ
+	Paste: Merge Formatting	ପେଷ୍ଟ: ଫର୍ମାଟିଂ ମିଶାନ୍ତୁ
+	Pasteboard	ପେଷ୍ଟବୋର୍ଡ
+	Pastes the clipboard's picture.	କ୍ଲିପବୋର୍ଡର ଛବି ପେଷ୍ଟ କରେ।
+	Paused	ବିରତ
+	PDF document (*.pdf)	PDF ଡକ୍ୟୁମେଣ୍ଟ (*.pdf)
+	Pens	କଲମ
+	People	ଲୋକ
+	Per Inch	ପ୍ରତି ଇଞ୍ଚ
+	Periodical	ପତ୍ରପତ୍ରିକା
+	Persian	ଫାର୍ସୀ
+	Personal	ବ୍ୟକ୍ତିଗତ
+	Personal Templates	ବ୍ୟକ୍ତିଗତ ଟେମ୍ପଲେଟ
+	Personalize	ନିଜ ପସନ୍ଦରେ ସଜାନ୍ତୁ
+	Peru	ପେରୁ
+	Philippines	ଫିଲିପାଇନସ
+	Phonetic Guide	ଉଚ୍ଚାରଣ ସୂଚକ
+	Pi Over 2	ପାଇ ଭାଗ 2
+	Pick a date	ଏକ ତାରିଖ ବାଛନ୍ତୁ
+	Pick a field from the list	ତାଲିକାରୁ ଏକ ଫିଲ୍ଡ ବାଛନ୍ତୁ
+	Pick a template on the desktop app	ଡେସ୍କଟପ ଆପରେ ଏକ ଟେମ୍ପଲେଟ ବାଛନ୍ତୁ
+	Pick an annotation tool, or type above.	ଏକ ଟିପ୍ପଣୀ ଟୁଲ ବାଛନ୍ତୁ, କିମ୍ବା ଉପରେ ଟାଇପ କରନ୍ତୁ।
+	Pick by	ଯାହା ଅନୁସାରେ ବାଛିବେ
+	Pick the font files:	ଫଣ୍ଟ ଫାଇଲ ବାଛନ୍ତୁ:
+	picked	ବଛାଯାଇଛି
+	Picked objects	ବଛାଯାଇଥିବା ଅବଜେକ୍ଟ
+	Picture	ଛବି
+	Picture Border	ଛବି ବର୍ଡର
+	Picture border	ଛବି ବର୍ଡର
+	Picture Content Control	ଛବି ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Picture Format	ଛବି ଫର୍ମାଟ
+	Picture right-click menu	ଛବିର ଡାହାଣ-କ୍ଲିକ ମେନୁ
+	Picture source	ଛବି ଉତ୍ସ
+	Picture Styles	ଛବି ଶୈଳୀ
+	Picture transparency	ଛବି ପାରଦର୍ଶିତା
+	Pictures	ଛବି
+	Pie	ପାଇ
+	Pin bar position	ବାରର ସ୍ଥାନ ପିନ କରନ୍ତୁ
+	Pin Folder…	ଫୋଲ୍ଡର ପିନ କରନ୍ତୁ…
+	Pin the folders you open often.	ଆପଣ ବାରମ୍ବାର ଖୋଲୁଥିବା ଫୋଲ୍ଡରଗୁଡ଼ିକୁ ପିନ କରନ୍ତୁ।
+	Pinned folder	ପିନ ହୋଇଥିବା ଫୋଲ୍ଡର
+	Pinned Folders	ପିନ ହୋଇଥିବା ଫୋଲ୍ଡରଗୁଡ଼ିକ
+	Pixels/Centimetre	ପିକ୍ସେଲ/ସେଣ୍ଟିମିଟର
+	Pixels/Inch	ପିକ୍ସେଲ/ଇଞ୍ଚ
+	Place in This Document	ଏହି ଡକ୍ୟୁମେଣ୍ଟରେ ସ୍ଥାନ
+	Placeholder text	ପ୍ଲେସହୋଲ୍ଡର ଟେକ୍ସଟ
+	Plain Table 1	ସାଦା ସାରଣୀ 1
+	Plain text (*.txt)	ସାଦା ଟେକ୍ସଟ (*.txt)
+	Plain Text Content Control	ସାଦା ଟେକ୍ସଟ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Play/Pause	ଚଳାନ୍ତୁ/ବିରତ କରନ୍ତୁ
+	Plus Equal	ଯୋଗ ସମାନ
+	Points and above	ପଏଣ୍ଟ ଓ ଅଧିକ
+	Polish	ପୋଲିସ
+	Portugal	ପର୍ତ୍ତୁଗାଲ
+	Portuguese (Brazil)	ପର୍ତ୍ତୁଗୀଜ (ବ୍ରାଜିଲ)
+	Portuguese (Portugal)	ପର୍ତ୍ତୁଗୀଜ (ପର୍ତ୍ତୁଗାଲ)
+	Possible spelling mistake	ସମ୍ଭାବ୍ୟ ବନାନ ଭୁଲ
+	Post	ପୋଷ୍ଟ କରନ୍ତୁ
+	Postal Code	ଡାକ କୋଡ
+	Power series of (1+x)ⁿ	(1+x)ⁿ ର ଘାତ ଶ୍ରେଣୀ
+	Preferences can't be saved	ପସନ୍ଦ ସେଭ କରାଯାଇପାରୁନାହିଁ
+	Preferences saved	ପସନ୍ଦ ସେଭ ହେଲା
+	Preferences were reset; the unreadable file was kept as {path}.	ପସନ୍ଦ ରିସେଟ ହେଲା; ପଢ଼ିହେଉନଥିବା ଫାଇଲଟି {path} ଭାବେ ରଖାଯାଇଛି।
+	Preferences won't be saved: {reason}	ପସନ୍ଦ ସେଭ ହେବ ନାହିଁ: {reason}
+	preferences, settings, prefs	ପସନ୍ଦ, ସେଟିଂସ, ପ୍ରେଫରେନ୍ସ
+	Preferred width	ପସନ୍ଦର ଓସାର
+	Preferred width:	ପସନ୍ଦର ଓସାର:
+	Preserve formatting during updates	ଅପଡେଟ ବେଳେ ଫର୍ମାଟିଂ ବଜାୟ ରଖନ୍ତୁ
+	Preset gradients	ପ୍ରସ୍ତୁତ ଗ୍ରାଡିଏଣ୍ଟ
+	Prev	ପୂର୍ବବର୍ତ୍ତୀ
+	Preview failed	ପୂର୍ବାବଲୋକନ ବିଫଳ ହେଲା
+	Preview Results	ଫଳାଫଳର ପୂର୍ବାବଲୋକନ
+	Preview\nResults	ଫଳାଫଳର\nପୂର୍ବାବଲୋକନ
+	Previous 1 or More	ପୂର୍ବବର୍ତ୍ତୀ 1 କିମ୍ବା ଅଧିକ
+	Previous Comment	ପୂର୍ବବର୍ତ୍ତୀ ମନ୍ତବ୍ୟ
+	Previous Field	ପୂର୍ବବର୍ତ୍ତୀ ଫିଲ୍ଡ
+	Previous Record	ପୂର୍ବବର୍ତ୍ତୀ ରେକର୍ଡ
+	Previous row	ପୂର୍ବବର୍ତ୍ତୀ ଧାଡ଼ି
+	Previous Screen	ପୂର୍ବବର୍ତ୍ତୀ ସ୍କ୍ରିନ
+	Previous Section	ପୂର୍ବବର୍ତ୍ତୀ ବିଭାଗ
+	Previous Sentence	ପୂର୍ବବର୍ତ୍ତୀ ବାକ୍ୟ
+	Previous sentence	ପୂର୍ବବର୍ତ୍ତୀ ବାକ୍ୟ
+	Previous sheet	ପୂର୍ବବର୍ତ୍ତୀ ସିଟ
+	Print Documents	ଡକ୍ୟୁମେଣ୍ଟ ମୁଦ୍ରଣ କରନ୍ତୁ
+	Print Documents…	ଡକ୍ୟୁମେଣ୍ଟ ମୁଦ୍ରଣ କରନ୍ତୁ…
+	Print failed: the printing worker stopped.	ମୁଦ୍ରଣ ବିଫଳ ହେଲା: ମୁଦ୍ରଣ ପ୍ରକ୍ରିୟା ବନ୍ଦ ହୋଇଗଲା।
+	Print failed: {error}	ମୁଦ୍ରଣ ବିଫଳ ହେଲା: {error}
+	Print job submitted.	ମୁଦ୍ରଣ କାର୍ଯ୍ୟ ପଠାଗଲା।
+	Print job submitted: spooled {count} sheet(s)	ମୁଦ୍ରଣ କାର୍ଯ୍ୟ ପଠାଗଲା: {count} ଟି ସିଟ ଧାଡ଼ିରେ ରଖାଗଲା
+	Print job submitted: {receipt}	ମୁଦ୍ରଣ କାର୍ଯ୍ୟ ପଠାଗଲା: {receipt}
+	Print Layout	ମୁଦ୍ରଣ ଲେଆଉଟ
+	Print Markup	ମାର୍କଅପ ମୁଦ୍ରଣ କରନ୍ତୁ
+	Print settings	ମୁଦ୍ରଣ ସେଟିଂସ
+	Print the page color	ପୃଷ୍ଠା ରଙ୍ଗ ମୁଦ୍ରଣ କରନ୍ତୁ
+	Print to PDF	PDF ରେ ମୁଦ୍ରଣ କରନ୍ତୁ
+	Print\nLayout	ମୁଦ୍ରଣ\nଲେଆଉଟ
+	Printer default	ପ୍ରିଣ୍ଟର ଡିଫଲ୍ଟ
+	Printer discovery failed.	ପ୍ରିଣ୍ଟର ଖୋଜିବା ବିଫଳ ହେଲା।
+	Printing cancelled. Nothing was sent to the printer.	ମୁଦ୍ରଣ ବାତିଲ ହେଲା। ପ୍ରିଣ୍ଟରକୁ କିଛି ପଠାଯାଇନାହିଁ।
+	Privacy for this document	ଏହି ଡକ୍ୟୁମେଣ୍ଟ ପାଇଁ ଗୋପନୀୟତା
+	Privacy Options	ଗୋପନୀୟତା ବିକଳ୍ପ
+	Privacy Settings	ଗୋପନୀୟତା ସେଟିଂସ
+	Process	ପ୍ରକ୍ରିୟା
+	Product	ଗୁଣଫଳ
+	Product of A	A ର ଗୁଣଫଳ
+	Product with Limits	ସୀମା ସହ ଗୁଣଫଳ
+	Product with Lower Limit	ନିମ୍ନ ସୀମା ସହ ଗୁଣଫଳ
+	Product with Subscript-Superscript Limits	ସବସ୍କ୍ରିପ୍ଟ-ସୁପରସ୍କ୍ରିପ୍ଟ ସୀମା ସହ ଗୁଣଫଳ
+	Products and Coproducts	ଗୁଣଫଳ ଓ ସହଗୁଣଫଳ
+	Professional	ବୃତ୍ତିଗତ
+	Promote	ଉପର ସ୍ତରକୁ ନିଅନ୍ତୁ
+	Promote to Heading 1	ଶିରୋନାମା 1 କୁ ଉନ୍ନୀତ କରନ୍ତୁ
+	Proofing	ପ୍ରୁଫିଂ
+	Proofing Issues	ପ୍ରୁଫିଂ ସମସ୍ୟା
+	Proofing language	ପ୍ରୁଫିଂ ଭାଷା
+	Property names are 1–{max} characters.	ଗୁଣଧର୍ମ ନାମ 1–{max} ଅକ୍ଷରର ହୋଇଥାଏ।
+	Property values are at most {max} bytes.	ଗୁଣଧର୍ମ ମୂଲ୍ୟ ସର୍ବାଧିକ {max} ବାଇଟର ହୋଇଥାଏ।
+	Protect Document	ଡକ୍ୟୁମେଣ୍ଟ ସୁରକ୍ଷିତ କରନ୍ତୁ
+	Provider	ପ୍ରଦାତା
+	Publisher	ପ୍ରକାଶକ
+	Puerto Rico	ପୁଏର୍ତ୍ତୋ ରିକୋ
+	Put the caret in a content control first.	ପ୍ରଥମେ କର୍ସରକୁ ଏକ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲରେ ରଖନ୍ତୁ।
+	Put the caret in a table first.	ପ୍ରଥମେ କର୍ସରକୁ ଏକ ସାରଣୀରେ ରଖନ୍ତୁ।
+	Put the default commands back on the Quick Access Toolbar?	କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାରରେ ଡିଫଲ୍ଟ କମାଣ୍ଡଗୁଡ଼ିକ ଫେରାଇ ଆଣିବେ?
+	Qatar	କତାର
+	Quadratic Root	ଦ୍ୱିଘାତ ମୂଳ
+	Quick Access Toolbar	କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାର
+	Quick Parts	କ୍ୱିକ ପାର୍ଟସ
+	Quick Tables	କ୍ୱିକ ସାରଣୀ
+	Quote	ଉଦ୍ଧରଣ
+	Radical	କରଣୀ
+	Radical with Degree	ଘାତ ସହ କରଣୀ
+	Radicals	କରଣୀ
+	Raised/lowered	ଉପରକୁ/ତଳକୁ
+	Rating of {name}	{name} ର ରେଟିଂ
+	Read Aloud	ବଡ଼ ପାଟିରେ ପଢ଼ନ୍ତୁ
+	Read Aloud Status	ବଡ଼ ପାଟିରେ ପଢ଼ିବା ସ୍ଥିତି
+	Read Mode	ପଠନ ମୋଡ
+	Read\nAloud	ବଡ଼ ପାଟିରେ\nପଢ଼ନ୍ତୁ
+	Read\nMode	ପଠନ\nମୋଡ
+	Reading	ପଠନ
+	Reading Column Width	ପଠନ ସ୍ତମ୍ଭ ଓସାର
+	Reading Highlight	ପଠନ ହାଇଲାଇଟ
+	Reading Line Spacing	ପଠନ ଲାଇନ ବ୍ୟବଧାନ
+	Reading Mode	ପଠନ ମୋଡ
+	Reading Page Color	ପଠନ ପୃଷ୍ଠା ରଙ୍ଗ
+	Reading Speed	ପଠନ ବେଗ
+	Reading Text Size	ପଠନ ଟେକ୍ସଟ ଆକାର
+	Reads the clipboard's rich text and keeps its formatting.	କ୍ଲିପବୋର୍ଡର ଫର୍ମାଟଯୁକ୍ତ ଟେକ୍ସଟ ପଢ଼େ ଏବଂ ତାହାର ଫର୍ମାଟିଂ ରଖେ।
+	Reads the clipboard's web content and keeps its formatting.	କ୍ଲିପବୋର୍ଡର ୱେବ ବିଷୟବସ୍ତୁ ପଢ଼େ ଏବଂ ତାହାର ଫର୍ମାଟିଂ ରଖେ।
+	Recent documents to show:	ଦେଖାଇବାକୁ ଥିବା ସାମ୍ପ୍ରତିକ ଡକ୍ୟୁମେଣ୍ଟ:
+	Recent file	ସାମ୍ପ୍ରତିକ ଫାଇଲ
+	Recently Used Fonts	ସମ୍ପ୍ରତି ବ୍ୟବହୃତ ଫଣ୍ଟ
+	Recently used symbols:	ସମ୍ପ୍ରତି ବ୍ୟବହୃତ ପ୍ରତୀକ:
+	Recipient List	ପ୍ରାପ୍ତକର୍ତ୍ତା ତାଲିକା
+	Recipient lists	ପ୍ରାପ୍ତକର୍ତ୍ତା ତାଲିକା
+	Recipients	ପ୍ରାପ୍ତକର୍ତ୍ତା
+	Recipients: {count}	ପ୍ରାପ୍ତକର୍ତ୍ତା: {count}
+	Recolor a one-color picture, such as an icon	ଏକ ରଙ୍ଗର ଛବିର ରଙ୍ଗ ବଦଳାନ୍ତୁ, ଯେପରି ଆଇକନ
+	Recolor Selected Ink	ବଛାଯାଇଥିବା କାଳିର ରଙ୍ଗ ବଦଳାନ୍ତୁ
+	Record	ରେକର୍ଡ
+	Record Macro	ମାକ୍ରୋ ରେକର୍ଡ କରନ୍ତୁ
+	Recording	ରେକର୍ଡିଂ
+	Records	ରେକର୍ଡ
+	Record…	ରେକର୍ଡ କରନ୍ତୁ…
+	Recover documents	ଡକ୍ୟୁମେଣ୍ଟ ପୁନରୁଦ୍ଧାର କରନ୍ତୁ
+	Recover Unsaved Documents	ସେଭ ହୋଇନଥିବା ଡକ୍ୟୁମେଣ୍ଟ ପୁନରୁଦ୍ଧାର କରନ୍ତୁ
+	Recovery is disabled while this document has a password.	ଏହି ଡକ୍ୟୁମେଣ୍ଟରେ ପାସୱାର୍ଡ ଥିବା ପର୍ଯ୍ୟନ୍ତ ପୁନରୁଦ୍ଧାର ବନ୍ଦ ଅଛି।
+	Red:	ଲାଲ:
+	Reduce Hanging Indent	ହ୍ୟାଙ୍ଗିଂ ଇଣ୍ଡେଣ୍ଟ କମାନ୍ତୁ
+	Reference type:	ସନ୍ଦର୍ଭ ପ୍ରକାର:
+	References	ସନ୍ଦର୍ଭ
+	reflect, flip	ପ୍ରତିଫଳନ, ଓଲଟାନ୍ତୁ, ଫ୍ଲିପ
+	Reflection	ପ୍ରତିଫଳନ
+	Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately.	ଚିତ୍ର, ସାରଣୀ ଓ ସମୀକରଣର ପ୍ରସ୍ତୁତ କ୍ୟାପସନ ତାଲିକା ସହ ଗ୍ରନ୍ଥସୂଚୀ, ସୂଚକାଙ୍କ ଓ ଆଇନ ଉତ୍ସ ସୂଚୀକୁ ରିଫ୍ରେସ କରେ। ଶିରୋନାମା ଆଧାରିତ ବିଷୟ ସୂଚୀ ଅଲଗା ଭାବେ ଅପଡେଟ ହୁଏ।
+	Region:	ଅଞ୍ଚଳ:
+	Registered	ପଞ୍ଜିକୃତ
+	Registered Sign	ପଞ୍ଜିକୃତ ଚିହ୍ନ
+	Regular expressions	ରେଗୁଲାର ଏକ୍ସପ୍ରେସନ
+	Reject	ଅଗ୍ରାହ୍ୟ କରନ୍ତୁ
+	Reject All Changes	ସମସ୍ତ ପରିବର୍ତ୍ତନ ଅଗ୍ରାହ୍ୟ କରନ୍ତୁ
+	Reject All Changes and Stop Tracking	ସମସ୍ତ ପରିବର୍ତ୍ତନ ଅଗ୍ରାହ୍ୟ କରି ଟ୍ରାକିଂ ବନ୍ଦ କରନ୍ତୁ
+	Reject and Move to Next	ଅଗ୍ରାହ୍ୟ କରି ପରବର୍ତ୍ତୀକୁ ଯାଆନ୍ତୁ
+	Reject Change	ପରିବର୍ତ୍ତନ ଅଗ୍ରାହ୍ୟ କରନ୍ତୁ
+	Rejected	ଅଗ୍ରାହ୍ୟ ହୋଇଛି
+	rejected	ଅଗ୍ରାହ୍ୟ ହୋଇଛି
+	Relationship	ସମ୍ପର୍କ
+	Relative to original picture size	ମୂଳ ଛବି ଆକାର ତୁଳନାରେ
+	Release Notes	ସଂସ୍କରଣ ବିବରଣୀ
+	Remove Added Font	ଯୋଡ଼ାଯାଇଥିବା ଫଣ୍ଟ ହଟାନ୍ତୁ
+	Remove checkmark	ଟିକ ଚିହ୍ନ ହଟାନ୍ତୁ
+	Remove Content Control	ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ ହଟାନ୍ତୁ
+	Remove every custom tab and group and show all tabs again?	ସମସ୍ତ କଷ୍ଟମ ଟ୍ୟାବ ଓ ଗୋଷ୍ଠୀ ହଟାଇ ପୁଣି ସବୁ ଟ୍ୟାବ ଦେଖାଇବେ?
+	Remove Extra Spaces	ଅତିରିକ୍ତ ସ୍ପେସ ହଟାନ୍ତୁ
+	Remove Extra Spaces in the Whole Document	ସମଗ୍ର ଡକ୍ୟୁମେଣ୍ଟର ଅତିରିକ୍ତ ସ୍ପେସ ହଟାନ୍ତୁ
+	Remove field	ଫିଲ୍ଡ ହଟାନ୍ତୁ
+	Remove Footer	ଫୁଟର ହଟାନ୍ତୁ
+	Remove from Quick Access Toolbar	କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାରରୁ ହଟାନ୍ତୁ
+	Remove Header	ହେଡର ହଟାନ୍ତୁ
+	Remove Hyperlink	ହାଇପରଲିଙ୍କ ହଟାନ୍ତୁ
+	Remove Language Pack	ଭାଷା ପ୍ୟାକ ହଟାନ୍ତୁ
+	Remove Leading Spaces	ଆରମ୍ଭର ସ୍ପେସ ହଟାନ୍ତୁ
+	Remove Leading Spaces in the Whole Document	ସମଗ୍ର ଡକ୍ୟୁମେଣ୍ଟର ଆରମ୍ଭର ସ୍ପେସ ହଟାନ୍ତୁ
+	Remove Line Breaks	ଲାଇନ ବିରାମ ହଟାନ୍ତୁ
+	Remove Link	ଲିଙ୍କ ହଟାନ୍ତୁ
+	Remove my name from comments, changes and file properties when saving	ସେଭ କରିବା ବେଳେ ମନ୍ତବ୍ୟ, ପରିବର୍ତ୍ତନ ଓ ଫାଇଲ ଗୁଣଧର୍ମରୁ ମୋ ନାମ ହଟାନ୍ତୁ
+	Remove Password	ପାସୱାର୍ଡ ହଟାନ୍ତୁ
+	Remove Pen	କଲମ ହଟାନ୍ତୁ
+	Remove recipient	ପ୍ରାପ୍ତକର୍ତ୍ତା ହଟାନ୍ତୁ
+	Remove row	ଧାଡ଼ି ହଟାନ୍ତୁ
+	Remove series	ସିରିଜ ହଟାନ୍ତୁ
+	Remove Space After Paragraph	ଅନୁଚ୍ଛେଦ ପରର ବ୍ୟବଧାନ ହଟାନ୍ତୁ
+	Remove Table of Contents	ବିଷୟ ସୂଚୀ ହଟାନ୍ତୁ
+	Remove the control once edited	ସମ୍ପାଦନା ପରେ କଣ୍ଟ୍ରୋଲ ହଟାନ୍ତୁ
+	Remove the space before the punctuation	ବିରାମ ଚିହ୍ନ ପୂର୍ବର ସ୍ପେସ ହଟାନ୍ତୁ
+	Remove Watermark	ଜଳଚିହ୍ନ ହଟାନ୍ତୁ
+	Remove {name} from Recent	ସାମ୍ପ୍ରତିକ ତାଲିକାରୁ {name} ହଟାନ୍ତୁ
+	remove, delete, erase, clear	ହଟାନ୍ତୁ, ବିଲୋପ, ଡିଲିଟ, ଲିଭାନ୍ତୁ, ସଫା
+	Removed {count} documents from the recent list	ସାମ୍ପ୍ରତିକ ତାଲିକାରୁ {count} ଟି ଡକ୍ୟୁମେଣ୍ଟ ହଟାଗଲା
+	Removed {name} from the recent list	ସାମ୍ପ୍ରତିକ ତାଲିକାରୁ {name} ହଟାଗଲା
+	Rename Document	ଡକ୍ୟୁମେଣ୍ଟର ନାମ ବଦଳାନ୍ତୁ
+	Rendering…	ରେଣ୍ଡର ହେଉଛି…
+	Reopen	ପୁଣି ଖୋଲନ୍ତୁ
+	Reopen this comment to recover its draft.	ଏହି ମନ୍ତବ୍ୟର ଡ୍ରାଫ୍ଟ ଫେରାଇବାକୁ ଏହାକୁ ପୁଣି ଖୋଲନ୍ତୁ।
+	Repeat as header row on each page	ପ୍ରତ୍ୟେକ ପୃଷ୍ଠାରେ ହେଡର ଧାଡ଼ି ଭାବେ ପୁନରାବୃତ୍ତି କରନ୍ତୁ
+	Repeat Header Rows	ହେଡର ଧାଡ଼ି ପୁନରାବୃତ୍ତି କରନ୍ତୁ
+	Repeated word	ପୁନରାବୃତ୍ତ ଶବ୍ଦ
+	Repeating Section Content Control	ପୁନରାବୃତ୍ତ ବିଭାଗ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Replace & Find	ପ୍ରତିସ୍ଥାପନ କରି ଖୋଜନ୍ତୁ
+	Replace All	ସବୁ ପ୍ରତିସ୍ଥାପନ କରନ୍ତୁ
+	Replace as you type	ଲେଖିବା ବେଳେ ପ୍ରତିସ୍ଥାପନ କରନ୍ତୁ
+	Replace Document Text	ଡକ୍ୟୁମେଣ୍ଟ ଟେକ୍ସଟ ପ୍ରତିସ୍ଥାପନ କରନ୍ତୁ
+	Replace Fonts	ଫଣ୍ଟ ପ୍ରତିସ୍ଥାପନ କରନ୍ତୁ
+	Replace text as you type	ଲେଖିବା ବେଳେ ଟେକ୍ସଟ ପ୍ରତିସ୍ଥାପନ କରନ୍ତୁ
+	Replace With	ଯାହା ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପନ କରିବେ
+	Replace with:	ଯାହା ଦ୍ୱାରା ପ୍ରତିସ୍ଥାପନ କରିବେ:
+	Replace…	ପ୍ରତିସ୍ଥାପନ କରନ୍ତୁ…
+	Replay	ରିପ୍ଲେ
+	Research	ଗବେଷଣା
+	Researcher	ଗବେଷକ
+	Researcher needs an online service; WordCraft keeps your documents offline.	ଗବେଷକ ପାଇଁ ଏକ ଅନଲାଇନ ସେବା ଆବଶ୍ୟକ; WordCraft ଆପଣଙ୍କ ଡକ୍ୟୁମେଣ୍ଟକୁ ଅଫଲାଇନ ରଖେ।
+	Reset All…	ସବୁ ରିସେଟ କରନ୍ତୁ…
+	Reset bar position	ବାରର ସ୍ଥାନ ରିସେଟ କରନ୍ତୁ
+	Reset Character Formatting	ଅକ୍ଷର ଫର୍ମାଟିଂ ରିସେଟ କରନ୍ତୁ
+	Reset Crop	କ୍ରପ ରିସେଟ କରନ୍ତୁ
+	Reset Default Formatting	ଡିଫଲ୍ଟ ଫର୍ମାଟିଂ ରିସେଟ କରନ୍ତୁ
+	Reset Graphic	ଗ୍ରାଫିକ ରିସେଟ କରନ୍ତୁ
+	Reset Interface Size	ଇଣ୍ଟରଫେସ ଆକାର ରିସେଟ କରନ୍ତୁ
+	Reset Paragraph Formatting	ଅନୁଚ୍ଛେଦ ଫର୍ମାଟିଂ ରିସେଟ କରନ୍ତୁ
+	Reset Picture	ଛବି ରିସେଟ କରନ୍ତୁ
+	Reset Section	ବିଭାଗ ରିସେଟ କରନ୍ତୁ
+	Reset to default	ଡିଫଲ୍ଟକୁ ରିସେଟ କରନ୍ତୁ
+	Reset to default: {value}	ଡିଫଲ୍ଟକୁ ରିସେଟ କରନ୍ତୁ: {value}
+	Reset to Normal	ସାଧାରଣକୁ ରିସେଟ କରନ୍ତୁ
+	Reset\nGraphic	ଗ୍ରାଫିକ\nରିସେଟ କରନ୍ତୁ
+	Resize Table by Dragging	ଟାଣି ସାରଣୀର ଆକାର ବଦଳାନ୍ତୁ
+	Resolve	ସମାଧାନ କରନ୍ତୁ
+	Resolved	ସମାଧାନ ହୋଇଛି
+	Restart at 1	1 ରୁ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ
+	Restart Each Page	ପ୍ରତ୍ୟେକ ପୃଷ୍ଠାରେ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ
+	Restart Each Section	ପ୍ରତ୍ୟେକ ବିଭାଗରେ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ
+	Restart list after:	ଏହା ପରେ ତାଲିକା ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ:
+	Restart to Update	ଅପଡେଟ ପାଇଁ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ
+	Restore Frame	ଫ୍ରେମ ପୁନଃସ୍ଥାପନ କରନ୍ତୁ
+	Restore opens an unsaved copy. Your original file stays unchanged.	ପୁନଃସ୍ଥାପନ କଲେ ଏକ ସେଭ ହୋଇନଥିବା କପି ଖୋଲେ। ଆପଣଙ୍କ ମୂଳ ଫାଇଲ ଅପରିବର୍ତ୍ତିତ ରହେ।
+	Restrict Editing	ସମ୍ପାଦନା ପ୍ରତିବନ୍ଧିତ କରନ୍ତୁ
+	Restrict\nEditing	ସମ୍ପାଦନା\nପ୍ରତିବନ୍ଧିତ କରନ୍ତୁ
+	Results	ଫଳାଫଳ
+	Return address labels	ଫେରସ୍ତ ଠିକଣା ଲେବଲ
+	Return address:	ଫେରସ୍ତ ଠିକଣା:
+	Reviewing	ସମୀକ୍ଷା
+	Reviewing Pane	ସମୀକ୍ଷା ଫଳକ
+	Reviewing — edits become suggestions	ସମୀକ୍ଷା — ସମ୍ପାଦନା ପରାମର୍ଶରେ ପରିଣତ ହୁଏ
+	Revised document	ସଂଶୋଧିତ ଡକ୍ୟୁମେଣ୍ଟ
+	Rewind	ପଛକୁ ନିଅନ୍ତୁ
+	Ribbon	ରିବନ
+	Ribbon and Quick Access Toolbar:	ରିବନ ଓ କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାର:
+	Ribbon menu	ରିବନ ମେନୁ
+	Ribbon tabs	ରିବନ ଟ୍ୟାବ
+	Rich Text Content Control	ଫର୍ମାଟଯୁକ୍ତ ଟେକ୍ସଟ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ
+	Rich Text Format (*.rtf)	ରିଚ ଟେକ୍ସଟ ଫର୍ମାଟ (*.rtf)
+	Right (vertical)	ଡାହାଣ (ଭୂଲମ୍ବ)
+	Right Arrow with Text Above	ଉପରେ ଟେକ୍ସଟ ସହ ଡାହାଣ ତୀର
+	Right Arrow with Text Below	ତଳେ ଟେକ୍ସଟ ସହ ଡାହାଣ ତୀର
+	Right Border	ଡାହାଣ ବର୍ଡର
+	Right border	ଡାହାଣ ବର୍ଡର
+	Right Bracket Twice	ଦୁଇଥର ଡାହାଣ ବନ୍ଧନୀ
+	Right indent	ଡାହାଣ ଇଣ୍ଡେଣ୍ଟ
+	Right Margin	ଡାହାଣ ମାର୍ଜିନ
+	Right Only	କେବଳ ଡାହାଣରେ
+	Right-to-left	ଡାହାଣରୁ ବାମ
+	Right-to-Left Section	ଡାହାଣରୁ ବାମ ବିଭାଗ
+	Right-to-Left Table	ଡାହାଣରୁ ବାମ ସାରଣୀ
+	Right-to-Left Text Direction	ଡାହାଣରୁ ବାମ ଟେକ୍ସଟ ଦିଗ
+	Rightwards Arrow Above	ଉପରେ ଡାହାଣମୁଖୀ ତୀର
+	Rightwards Harpoon Above	ଉପରେ ଡାହାଣମୁଖୀ ହାର୍ପୁନ
+	Romanian	ରୋମାନୀୟ
+	Roots of ax²+bx+c	ax²+bx+c ର ମୂଳ
+	Rotate all text 270°	ସମସ୍ତ ଟେକ୍ସଟ 270° ଘୁରାନ୍ତୁ
+	Rotate all text 90°	ସମସ୍ତ ଟେକ୍ସଟ 90° ଘୁରାନ୍ତୁ
+	Rotate Left 90°	ବାମକୁ 90° ଘୁରାନ୍ତୁ
+	Rotate Right 90°	ଡାହାଣକୁ 90° ଘୁରାନ୍ତୁ
+	Rotate with shape	ଆକୃତି ସହ ଘୁରାନ୍ତୁ
+	rotate, turn, spin	ଘୁରାନ୍ତୁ, ବୁଲାନ୍ତୁ, ରୋଟେଟ
+	Rounded	ଗୋଲ କୋଣ
+	Row	ଧାଡ଼ି
+	Row height is	ଧାଡ଼ି ଉଚ୍ଚତା
+	Row:	ଧାଡ଼ି:
+	Rows & Columns	ଧାଡ଼ି ଓ ସ୍ତମ୍ଭ
+	Ruby text:	ରୁବି ଟେକ୍ସଟ:
+	Rules	ନିୟମ
+	Run	ଚଳାନ୍ତୁ
+	Run-in	ସମାନ ଲାଇନରେ
+	Russia	ରୁଷିଆ
+	Résumé	ଜୀବନବୃତ୍ତାନ୍ତ
+	SAMPLE	ନମୁନା
+	Sample	ନମୁନା
+	Sample Text	ନମୁନା ଟେକ୍ସଟ
+	Sans Serif	ସାନ ସେରିଫ
+	Saturation and recolor	ସାଚୁରେସନ ଓ ରଙ୍ଗ ବଦଳ
+	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	ଅନ୍ୟ ଫର୍ମାଟରେ ଏକ କପି ସେଭ କରନ୍ତୁ। ମୁଦ୍ରଣ ଏକ PDF ମାଧ୍ୟମରେ ହୁଏ, ଯାହାକୁ ଆପଣ ଯେକୌଣସି ଭ୍ୟୁଅରରୁ ମୁଦ୍ରଣ କରିପାରିବେ।
+	Save and Update	ସେଭ ଓ ଅପଡେଟ କରନ୍ତୁ
+	Save as Word Template…	Word ଟେମ୍ପଲେଟ ଭାବେ ସେଭ କରନ୍ତୁ…
+	Save documents	ଡକ୍ୟୁମେଣ୍ଟ ସେଭ କରନ୍ତୁ
+	Save Embedded File As	ଏମ୍ବେଡ ହୋଇଥିବା ଫାଇଲ ଏହିପରି ସେଭ କରନ୍ତୁ
+	Save the document to turn on AutoSave	ସ୍ୱୟଂ ସେଭ ଚାଲୁ କରିବାକୁ ଡକ୍ୟୁମେଣ୍ଟ ସେଭ କରନ୍ତୁ
+	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	ସ୍ୱୟଂ ସେଭ ଚାଲୁ କରିବାକୁ ଡକ୍ୟୁମେଣ୍ଟ ସେଭ କରନ୍ତୁ (ଆପଣ କେବଳ ଖୋଲିଥିବା ଫାଇଲ ଆପଣ ସେଭ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ପୁଣି ଲେଖାଯାଏ ନାହିଁ)
+	Save these pages as PDF…	ଏହି ପୃଷ୍ଠାଗୁଡ଼ିକୁ PDF ଭାବେ ସେଭ କରନ୍ତୁ…
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	ସେଭ ହେଲା। ଫର୍ମାଟ ହୋଇଥିବା ଦୃଶ୍ୟରେ ସମ୍ପାଦନା ଯୋଗୁଁ Markdown ପୁଣି ଲେଖିବାକୁ ପଡ଼ିଲା, ତେଣୁ ତାହାର ନିଜସ୍ୱ ଲେଆଉଟ ରହିଲା ନାହିଁ।
+	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	ଆପଣଙ୍କ ଟେମ୍ପଲେଟ ଫୋଲ୍ଡରରେ ଏକ .dotx ଟେମ୍ପଲେଟ ସେଭ କରେ। ଏହା ଫାଇଲ › ନୂଆ ରେ ବ୍ୟକ୍ତିଗତ ତଳେ ଦେଖାଯାଏ।
+	Saving your work…	ଆପଣଙ୍କ କାମ ସେଭ ହେଉଛି…
+	Saving {name} was cancelled, so it is still open and nothing was lost.	{name} ସେଭ କରିବା ବାତିଲ ହେଲା, ତେଣୁ ଏହା ଏବେ ବି ଖୋଲା ଅଛି ଏବଂ କିଛି ହଜିନାହିଁ।
+	Scale Drawing	ଅଙ୍କନ ସ୍କେଲ କରନ୍ତୁ
+	Scale Font Sizes	ଫଣ୍ଟ ଆକାର ସ୍କେଲ କରନ୍ତୁ
+	Scale to paper size	କାଗଜ ଆକାରକୁ ସ୍କେଲ କରନ୍ତୁ
+	scale, resize	ସ୍କେଲ, ଆକାର ବଦଳାନ୍ତୁ, ରିସାଇଜ
+	Scatter	ସ୍କାଟର
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	କେବଳ ସ୍କ୍ରିନ ପାଇଁ। ଡକ୍ୟୁମେଣ୍ଟର ପୃଷ୍ଠଭୂମି, ମୁଦ୍ରଣ ଓ ରପ୍ତାନିର ରଙ୍ଗ ବଦଳେ ନାହିଁ। ଗାଢ଼ ପୃଷ୍ଠା ଓ ପଠନ ମୋଡରେ ସ୍ପଷ୍ଟ ଭାବେ ବଛାଯାଇଥିବା ରଙ୍ଗକୁ ପ୍ରାଥମିକତା ମିଳେ।
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	କେବଳ ସ୍କ୍ରିନ ପାଇଁ। ସବପିକ୍ସେଲ ମସୃଣୀକରଣ ପୃଷ୍ଠା ଟେକ୍ସଟର ଧାରକୁ ଆଡ଼କୁ ଅଧିକ ସୂକ୍ଷ୍ମ କରେ, ସେଥିରେ ସାମାନ୍ୟ ରଙ୍ଗ ଆସେ, ଏବଂ ଆଙ୍କିବାକୁ ଅଧିକ ସମୟ ନିଏ। ମୁଦ୍ରଣ ଓ ରପ୍ତାନି ଅପରିବର୍ତ୍ତିତ ରହେ।
+	Screen Paper Color	ସ୍କ୍ରିନ କାଗଜ ରଙ୍ଗ
+	Screen paper color:	ସ୍କ୍ରିନ କାଗଜ ରଙ୍ଗ:
+	Screen Text Smoothing	ସ୍କ୍ରିନ ଟେକ୍ସଟ ମସୃଣୀକରଣ
+	Screen text smoothing:	ସ୍କ୍ରିନ ଟେକ୍ସଟ ମସୃଣୀକରଣ:
+	Screenshot	ସ୍କ୍ରିନସଟ
+	ScreenTip:	ସ୍କ୍ରିନ ଟିପ:
+	Script	ସ୍କ୍ରିପ୍ଟ
+	Scroll bars	ସ୍କ୍ରୋଲ ବାର
+	Scroll ribbon left	ରିବନ ବାମକୁ ସ୍କ୍ରୋଲ କରନ୍ତୁ
+	Scroll ribbon right	ରିବନ ଡାହାଣକୁ ସ୍କ୍ରୋଲ କରନ୍ତୁ
+	Scrolling	ସ୍କ୍ରୋଲିଂ
+	Seafoam	ସମୁଦ୍ର ଫେନ ରଙ୍ଗ
+	Search and select fonts	ଫଣ୍ଟ ଖୋଜନ୍ତୁ ଓ ବାଛନ୍ତୁ
+	Search Commands	କମାଣ୍ଡ ଖୋଜନ୍ତୁ
+	Search commands	କମାଣ୍ଡ ଖୋଜନ୍ତୁ
+	Search commands and help	କମାଣ୍ଡ ଓ ସହାୟତା ଖୋଜନ୍ତୁ
+	Search commands, tools and panels…	କମାଣ୍ଡ, ଟୁଲ ଓ ପ୍ୟାନେଲ ଖୋଜନ୍ତୁ…
+	Search comments	ମନ୍ତବ୍ୟ ଖୋଜନ୍ତୁ
+	Search document	ଡକ୍ୟୁମେଣ୍ଟରେ ଖୋଜନ୍ତୁ
+	Search for templates	ଟେମ୍ପଲେଟ ଖୋଜନ୍ତୁ
+	Search icons	ଆଇକନ ଖୋଜନ୍ତୁ
+	Search menus	ମେନୁ ଖୋଜନ୍ତୁ
+	Search Options	ସନ୍ଧାନ ବିକଳ୍ପ
+	Search settings	ସେଟିଂସ ଖୋଜନ୍ତୁ
+	Search:	ଖୋଜନ୍ତୁ:
+	Searching… {s}/{p}	ଖୋଜାଯାଉଛି… {s}/{p}
+	Secant Function	ସେକାଣ୍ଟ ଫଙ୍କସନ
+	Seconds	ସେକେଣ୍ଡ
+	Section 1.01	ବିଭାଗ 1.01
+	Section Break	ବିଭାଗ ବିରାମ
+	Section Breaks	ବିଭାଗ ବିରାମ
+	Section Character	ବିଭାଗ ଅକ୍ଷର
+	Section direction	ବିଭାଗର ଦିଗ
+	Section Mark	ବିଭାଗ ଚିହ୍ନ
+	Section Properties	ବିଭାଗ ଗୁଣଧର୍ମ
+	Sections	ବିଭାଗ
+	See	ଦେଖନ୍ତୁ
+	select a chart first	ପ୍ରଥମେ ଏକ ଚାର୍ଟ ବାଛନ୍ତୁ
+	select a connector first	ପ୍ରଥମେ ଏକ ସଂଯୋଜକ ବାଛନ୍ତୁ
+	select a diagram first	ପ୍ରଥମେ ଏକ ରେଖାଚିତ୍ର ବାଛନ୍ତୁ
+	select a drawing canvas first	ପ୍ରଥମେ ଏକ ଅଙ୍କନ କ୍ୟାନଭାସ ବାଛନ୍ତୁ
+	select a floating picture or shape first	ପ୍ରଥମେ ଏକ ଭାସମାନ ଛବି କିମ୍ବା ଆକୃତି ବାଛନ୍ତୁ
+	select a group first	ପ୍ରଥମେ ଏକ ଗୋଷ୍ଠୀ ବାଛନ୍ତୁ
+	select a picture first	ପ୍ରଥମେ ଏକ ଛବି ବାଛନ୍ତୁ
+	select a picture or shape first	ପ୍ରଥମେ ଏକ ଛବି କିମ୍ବା ଆକୃତି ବାଛନ୍ତୁ
+	Select a picture, shape, chart or table to describe it.	ବର୍ଣ୍ଣନା କରିବାକୁ ଏକ ଛବି, ଆକୃତି, ଚାର୍ଟ କିମ୍ବା ସାରଣୀ ବାଛନ୍ତୁ।
+	Select a place in this document:	ଏହି ଡକ୍ୟୁମେଣ୍ଟରେ ଏକ ସ୍ଥାନ ବାଛନ୍ତୁ:
+	Select a printer	ଏକ ପ୍ରିଣ୍ଟର ବାଛନ୍ତୁ
+	Select a property to change.	ବଦଳାଇବାକୁ ଏକ ଗୁଣଧର୍ମ ବାଛନ୍ତୁ।
+	select a shape first	ପ୍ରଥମେ ଏକ ଆକୃତି ବାଛନ୍ତୁ
+	select a shape or decorative text first	ପ୍ରଥମେ ଏକ ଆକୃତି କିମ୍ବା ସାଜସଜ୍ଜା ଟେକ୍ସଟ ବାଛନ୍ତୁ
+	Select a shape, text box or drawing canvas to format it.	ଫର୍ମାଟ କରିବାକୁ ଏକ ଆକୃତି, ଟେକ୍ସଟ ବକ୍ସ କିମ୍ବା ଅଙ୍କନ କ୍ୟାନଭାସ ବାଛନ୍ତୁ।
+	Select a shape, text box or drawing canvas to format its fill.	ଭରଣ ଫର୍ମାଟ କରିବାକୁ ଏକ ଆକୃତି, ଟେକ୍ସଟ ବକ୍ସ କିମ୍ବା ଅଙ୍କନ କ୍ୟାନଭାସ ବାଛନ୍ତୁ।
+	select a text box first	ପ୍ରଥମେ ଏକ ଟେକ୍ସଟ ବକ୍ସ ବାଛନ୍ତୁ
+	select a text box linked to another first	ପ୍ରଥମେ ଅନ୍ୟ ସହ ଲିଙ୍କ ହୋଇଥିବା ଏକ ଟେକ୍ସଟ ବକ୍ସ ବାଛନ୍ତୁ
+	select an embedded object first	ପ୍ରଥମେ ଏକ ଏମ୍ବେଡ ହୋଇଥିବା ଅବଜେକ୍ଟ ବାଛନ୍ତୁ
+	Select Canvas Member	କ୍ୟାନଭାସର ଅଂଶ ବାଛନ୍ତୁ
+	Select Cell	ସେଲ ବାଛନ୍ତୁ
+	Select Column	ସ୍ତମ୍ଭ ବାଛନ୍ତୁ
+	Select Heading and Content	ଶିରୋନାମା ଓ ବିଷୟବସ୍ତୁ ବାଛନ୍ତୁ
+	Select Line	ଲାଇନ ବାଛନ୍ତୁ
+	Select Paragraph	ଅନୁଚ୍ଛେଦ ବାଛନ୍ତୁ
+	Select Range	ପରିସର ବାଛନ୍ତୁ
+	Select Recipients	ପ୍ରାପ୍ତକର୍ତ୍ତା ବାଛନ୍ତୁ
+	select recipients first	ପ୍ରଥମେ ପ୍ରାପ୍ତକର୍ତ୍ତା ବାଛନ୍ତୁ
+	Select recipients first to choose from their fields.	ପ୍ରାପ୍ତକର୍ତ୍ତାଙ୍କ ଫିଲ୍ଡରୁ ବାଛିବାକୁ ପ୍ରଥମେ ପ୍ରାପ୍ତକର୍ତ୍ତା ବାଛନ୍ତୁ।
+	Select recipients first to match their fields.	ପ୍ରାପ୍ତକର୍ତ୍ତାଙ୍କ ଫିଲ୍ଡ ମିଳାଇବାକୁ ପ୍ରଥମେ ପ୍ରାପ୍ତକର୍ତ୍ତା ବାଛନ୍ତୁ।
+	Select Row	ଧାଡ଼ି ବାଛନ୍ତୁ
+	Select Sentence	ବାକ୍ୟ ବାଛନ୍ତୁ
+	Select Table	ସାରଣୀ ବାଛନ୍ତୁ
+	Select Table Cells by Clicking	କ୍ଲିକ କରି ସାରଣୀ ସେଲ ବାଛନ୍ତୁ
+	Select Text	ଟେକ୍ସଟ ବାଛନ୍ତୁ
+	Select Text with Similar Formatting	ସମାନ ଫର୍ମାଟିଂ ଥିବା ଟେକ୍ସଟ ବାଛନ୍ତୁ
+	Select text, then tick who can still edit it.	ଟେକ୍ସଟ ବାଛନ୍ତୁ, ତା'ପରେ ଯେଉଁମାନେ ତଥାପି ଏହାକୁ ସମ୍ପାଦନା କରିପାରିବେ ସେମାନଙ୍କୁ ଟିକ କରନ୍ତୁ।
+	select two or more cells to merge	ମିଶାଇବାକୁ ଦୁଇ କିମ୍ବା ଅଧିକ ସେଲ ବାଛନ୍ତୁ
+	select two or more pictures or shapes first (Shift+click)	ପ୍ରଥମେ ଦୁଇ କିମ୍ବା ଅଧିକ ଛବି କିମ୍ବା ଆକୃତି ବାଛନ୍ତୁ (Shift+କ୍ଲିକ)
+	Select Word	ଶବ୍ଦ ବାଛନ୍ତୁ
+	Select {name}	{name} ବାଛନ୍ତୁ
+	Select\nRecipients	ପ୍ରାପ୍ତକର୍ତ୍ତା\nବାଛନ୍ତୁ
+	Selected Fields	ବଛାଯାଇଥିବା ଫିଲ୍ଡ
+	Selected text	ବଛାଯାଇଥିବା ଟେକ୍ସଟ
+	Selection Pane	ଚୟନ ଫଳକ
+	Send the document straight to the system print dialog, or save a copy in another format below.	ଡକ୍ୟୁମେଣ୍ଟକୁ ସିଧା ସିଷ୍ଟମର ମୁଦ୍ରଣ ଡାଏଲଗକୁ ପଠାନ୍ତୁ, କିମ୍ବା ତଳେ ଅନ୍ୟ ଫର୍ମାଟରେ ଏକ କପି ସେଭ କରନ୍ତୁ।
+	Sentence	ବାକ୍ୟ
+	Sentence case.	ବାକ୍ୟ ଅନୁସାରେ ବଡ଼ ଅକ୍ଷର।
+	Separate Paragraphs	ଅନୁଚ୍ଛେଦ ଅଲଗା କରନ୍ତୁ
+	Separate text at	ଯେଉଁଠାରେ ଟେକ୍ସଟ ଅଲଗା କରିବେ
+	Separate text with	ଯାହା ଦ୍ୱାରା ଟେକ୍ସଟ ଅଲଗା କରିବେ
+	Separator:	ବିଭାଜକ:
+	Sepia	ସେପିଆ
+	Sequence name:	କ୍ରମର ନାମ:
+	Serbian (Cyrillic)	ସର୍ବୀୟ (ସିରିଲିକ)
+	Serbian (Latin)	ସର୍ବୀୟ (ଲାଟିନ)
+	Series name	ସିରିଜ ନାମ
+	Series {n}	ସିରିଜ {n}
+	Serif	ସେରିଫ
+	Set As Default	ଡିଫଲ୍ଟ ଭାବେ ସେଟ କରନ୍ତୁ
+	Set as default	ଡିଫଲ୍ଟ ଭାବେ ସେଟ କରନ୍ତୁ
+	Set As Default (Font)	ଡିଫଲ୍ଟ ଭାବେ ସେଟ କରନ୍ତୁ (ଫଣ୍ଟ)
+	Set As Default (Page Setup)	ଡିଫଲ୍ଟ ଭାବେ ସେଟ କରନ୍ତୁ (ପୃଷ୍ଠା ସେଟଅପ)
+	Set As Default (Paragraph)	ଡିଫଲ୍ଟ ଭାବେ ସେଟ କରନ୍ତୁ (ଅନୁଚ୍ଛେଦ)
+	Set as Default Language	ଡିଫଲ୍ଟ ଭାଷା ଭାବେ ସେଟ କରନ୍ତୁ
+	Set Caret	କର୍ସର ରଖନ୍ତୁ
+	Set Character Formatting	ଅକ୍ଷର ଫର୍ମାଟିଂ ସେଟ କରନ୍ତୁ
+	Set Date	ତାରିଖ ସେଟ କରନ୍ତୁ
+	Set Equation	ସମୀକରଣ ସେଟ କରନ୍ତୁ
+	Set left- and first-indent with tabs and backspaces	ଟ୍ୟାବ ଓ ବ୍ୟାକସ୍ପେସ ଦ୍ୱାରା ବାମ ଓ ପ୍ରଥମ ଲାଇନ ଇଣ୍ଡେଣ୍ଟ ସେଟ କରନ୍ତୁ
+	Set Numbering Value	କ୍ରମାଙ୍କନ ମୂଲ୍ୟ ସେଟ କରନ୍ତୁ
+	Set Paragraph Formatting	ଅନୁଚ୍ଛେଦ ଫର୍ମାଟିଂ ସେଟ କରନ୍ତୁ
+	Set Proofing Language…	ପ୍ରୁଫିଂ ଭାଷା ସେଟ କରନ୍ତୁ…
+	Set status	ସ୍ଥିତି ସେଟ କରନ୍ତୁ
+	Set the colors in the Text Pane to use custom colors.	କଷ୍ଟମ ରଙ୍ଗ ବ୍ୟବହାର କରିବାକୁ ଟେକ୍ସଟ ଫଳକରେ ରଙ୍ଗ ସେଟ କରନ୍ତୁ।
+	set your name in File › Options	ଫାଇଲ › ବିକଳ୍ପ ରେ ଆପଣଙ୍କ ନାମ ସେଟ କରନ୍ତୁ
+	Set {row} as History Brush Source	{row} କୁ ଇତିହାସ ବ୍ରଶ ଉତ୍ସ କରନ୍ତୁ
+	Setting:	ସେଟିଂ:
+	Shading	ସେଡିଂ
+	Shadow, glow and soft edges	ଛାୟା, ଆଭା ଓ କୋମଳ ଧାର
+	Shape color	ଆକୃତି ରଙ୍ଗ
+	Shape Fill	ଆକୃତି ଭରଣ
+	Shape Format	ଆକୃତି ଫର୍ମାଟ
+	Shape Outline	ଆକୃତି ବାହ୍ୟରେଖା
+	Shape Styles	ଆକୃତି ଶୈଳୀ
+	Sheet {page} of {pages}	ସିଟ {page} / {pages}
+	Sheets	ସିଟ
+	Shipping labels	ପଠାଇବା ଲେବଲ
+	Shortcut key:	ସର୍ଟକଟ କୀ:
+	Show alignment guides when moving pictures and shapes	ଛବି ଓ ଆକୃତି ଘୁଞ୍ଚାଇବା ବେଳେ ଆଲାଇନମେଣ୍ଟ ଗାଇଡ ଦେଖାନ୍ତୁ
+	Show all	ସବୁ ଦେଖାନ୍ତୁ
+	Show all formatting marks	ସମସ୍ତ ଫର୍ମାଟିଂ ଚିହ୍ନ ଦେଖାନ୍ତୁ
+	Show All Levels	ସମସ୍ତ ସ୍ତର ଦେଖାନ୍ତୁ
+	Show all revisions inline	ସମସ୍ତ ସଂଶୋଧନ ଲାଇନ ମଧ୍ୟରେ ଦେଖାନ୍ତୁ
+	Show changes at:	ଯେଉଁ ସ୍ତରରେ ପରିବର୍ତ୍ତନ ଦେଖାଇବେ:
+	Show changes in:	ଯେଉଁଠାରେ ପରିବର୍ତ୍ତନ ଦେଖାଇବେ:
+	Show Comments	ମନ୍ତବ୍ୟ ଦେଖାନ୍ତୁ
+	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	ଦୃଶ୍ୟ › ମୋଡ ବଦଳାନ୍ତୁ ପରି, ଡକ୍ୟୁମେଣ୍ଟକୁ ଓଲଟା ରଙ୍ଗରେ ଦେଖାନ୍ତୁ। ସେଭ, ମୁଦ୍ରଣ ଓ PDF ଅପରିବର୍ତ୍ତିତ ରହେ।
+	Show every bibliography field	ଗ୍ରନ୍ଥସୂଚୀର ପ୍ରତ୍ୟେକ ଫିଲ୍ଡ ଦେଖାନ୍ତୁ
+	Show favorite fonts	ପ୍ରିୟ ଫଣ୍ଟ ଦେଖାନ୍ତୁ
+	Show First Line Only	କେବଳ ପ୍ରଥମ ଲାଇନ ଦେଖାନ୍ତୁ
+	Show Font Classes	ଫଣ୍ଟ ଶ୍ରେଣୀ ଦେଖାନ୍ତୁ
+	Show fonts similar to {row}	{row} ସହ ସମାନ ଫଣ୍ଟ ଦେଖାନ୍ତୁ
+	Show in one column	ଗୋଟିଏ ସ୍ତମ୍ଭରେ ଦେଖାନ୍ତୁ
+	Show in the Styles gallery	ଶୈଳୀ ଗ୍ୟାଲେରୀରେ ଦେଖାନ୍ତୁ
+	Show in two columns	ଦୁଇଟି ସ୍ତମ୍ଭରେ ଦେଖାନ୍ତୁ
+	Show its list number	ଏହାର ତାଲିକା ସଂଖ୍ୟା ଦେଖାନ୍ତୁ
+	Show its number relative to this field	ଏହି ଫିଲ୍ଡ ତୁଳନାରେ ଏହାର ସଂଖ୍ୟା ଦେଖାନ୍ତୁ
+	Show its number with all higher levels	ସମସ୍ତ ଉପର ସ୍ତର ସହ ଏହାର ସଂଖ୍ୟା ଦେଖାନ୍ତୁ
+	Show KeyTips (Alt or F10)	କୀ-ଟିପ ଦେଖାନ୍ତୁ (Alt କିମ୍ବା F10)
+	Show less	କମ ଦେଖାନ୍ତୁ
+	Show Level	ସ୍ତର ଦେଖାନ୍ତୁ
+	Show Level 1	ସ୍ତର 1 ଦେଖାନ୍ତୁ
+	Show Level 2	ସ୍ତର 2 ଦେଖାନ୍ତୁ
+	Show Level 3	ସ୍ତର 3 ଦେଖାନ୍ତୁ
+	Show Level 4	ସ୍ତର 4 ଦେଖାନ୍ତୁ
+	Show Level 5	ସ୍ତର 5 ଦେଖାନ୍ତୁ
+	Show Level 6	ସ୍ତର 6 ଦେଖାନ୍ତୁ
+	Show Level 7	ସ୍ତର 7 ଦେଖାନ୍ତୁ
+	Show Level 8	ସ୍ତର 8 ଦେଖାନ୍ତୁ
+	Show Level 9	ସ୍ତର 9 ଦେଖାନ୍ତୁ
+	Show Markup	ମାର୍କଅପ ଦେଖାନ୍ତୁ
+	Show more	ଅଧିକ ଦେଖାନ୍ତୁ
+	Show Notes	ନୋଟ ଦେଖାନ୍ତୁ
+	Show only comments and formatting in balloons	ବେଲୁନରେ କେବଳ ମନ୍ତବ୍ୟ ଓ ଫର୍ମାଟିଂ ଦେଖାନ୍ତୁ
+	Show only records that will be merged	କେବଳ ମର୍ଜ ହେବାକୁ ଥିବା ରେକର୍ଡ ଦେଖାନ୍ତୁ
+	Show or Hide Style	ଶୈଳୀ ଦେଖାନ୍ତୁ କିମ୍ବା ଲୁଚାନ୍ତୁ
+	Show Quick Access Toolbar	କ୍ୱିକ ଆକ୍ସେସ ଟୁଲବାର ଦେଖାନ୍ତୁ
+	Show replace	ପ୍ରତିସ୍ଥାପନ ଦେଖାନ୍ତୁ
+	Show revisions in balloons	ସଂଶୋଧନ ବେଲୁନରେ ଦେଖାନ୍ତୁ
+	Show similar fonts	ସମାନ ଫଣ୍ଟ ଦେଖାନ୍ତୁ
+	Show styles	ଶୈଳୀ ଦେଖାନ୍ତୁ
+	Show Text Formatting	ଟେକ୍ସଟ ଫର୍ମାଟିଂ ଦେଖାନ୍ତୁ
+	Show the community button in the title bar	ଶୀର୍ଷକ ବାରରେ ସମୁଦାୟ ବଟନ ଦେଖାନ୍ତୁ
+	Show the equation in the line of text	ସମୀକରଣକୁ ଟେକ୍ସଟ ଲାଇନ ମଧ୍ୟରେ ଦେଖାନ୍ତୁ
+	Show the equation on a line of its own	ସମୀକରଣକୁ ଅଲଗା ଲାଇନରେ ଦେଖାନ୍ତୁ
+	Show the mini toolbar when text is selected	ଟେକ୍ସଟ ବଛାଗଲେ ମିନି ଟୁଲବାର ଦେଖାନ୍ତୁ
+	Show the ribbon	ରିବନ ଦେଖାନ୍ତୁ
+	Show the Start screen when WordCraft starts	WordCraft ଆରମ୍ଭ ହେଲେ ଆରମ୍ଭ ସ୍କ୍ରିନ ଦେଖାନ୍ତୁ
+	Show Variable Fonts	ଭେରିଏବଲ ଫଣ୍ଟ ଦେଖାନ୍ତୁ
+	Show variable fonts	ଭେରିଏବଲ ଫଣ୍ଟ ଦେଖାନ୍ତୁ
+	Show {row}	{row} ଦେଖାନ୍ତୁ
+	Show/Hide ¶	ଦେଖାନ୍ତୁ/ଲୁଚାନ୍ତୁ ¶
+	Show\nComments	ମନ୍ତବ୍ୟ\nଦେଖାନ୍ତୁ
+	Showing the first {count} items.	ପ୍ରଥମ {count} ଟି ଆଇଟମ ଦେଖାଯାଉଛି।
+	Shown as {fonts} · {publisher}	{fonts} ଭାବେ ଦେଖାଯାଉଛି · {publisher}
+	Shown in substitute fonts. Click for details.	ବିକଳ୍ପ ଫଣ୍ଟରେ ଦେଖାଯାଉଛି। ବିବରଣୀ ପାଇଁ କ୍ଲିକ କରନ୍ତୁ।
+	Shows a tree: each item below the item it belongs to.	ଏକ ବୃକ୍ଷ ଦେଖାଏ: ପ୍ରତ୍ୟେକ ଆଇଟମ ଯାହାର ଅନ୍ତର୍ଗତ, ତାହାର ତଳେ ଥାଏ।
+	Shows items around a central idea: the first item is the centre.	ଏକ କେନ୍ଦ୍ରୀୟ ଧାରଣା ଚାରିପଟେ ଆଇଟମ ଦେଖାଏ: ପ୍ରଥମ ଆଇଟମଟି କେନ୍ଦ୍ରରେ ଥାଏ।
+	Shows items of equal weight as blocks in rows.	ସମାନ ଗୁରୁତ୍ୱର ଆଇଟମକୁ ଧାଡ଼ିରେ ବ୍ଲକ ଭାବେ ଦେଖାଏ।
+	Shows overlapping ideas as overlapping circles.	ପରସ୍ପର ସହ ମିଶୁଥିବା ଧାରଣାକୁ ପରସ୍ପର ଉପରେ ପଡ଼ୁଥିବା ବୃତ୍ତ ଭାବେ ଦେଖାଏ।
+	Shows parts of a whole as quadrants.	ସମଗ୍ରର ଅଂଶଗୁଡ଼ିକୁ ଚତୁର୍ଥାଂଶ ଭାବେ ଦେଖାଏ।
+	Shows parts that build on each other, largest at the bottom.	ପରସ୍ପର ଉପରେ ଆଧାରିତ ଅଂଶ ଦେଖାଏ, ସବୁଠାରୁ ବଡ଼ଟି ତଳେ।
+	Shows steps in order, left to right, with arrows between them.	ଧାପଗୁଡ଼ିକୁ କ୍ରମରେ, ବାମରୁ ଡାହାଣକୁ, ମଝିରେ ତୀର ସହ ଦେଖାଏ।
+	Shows steps that repeat, around a circle.	ବାରମ୍ବାର ହେଉଥିବା ଧାପକୁ ଏକ ବୃତ୍ତ ଚାରିପଟେ ଦେଖାଏ।
+	Shrink Font 1 Point	ଫଣ୍ଟ 1 ପଏଣ୍ଟ କମାନ୍ତୁ
+	Shrink text	ଟେକ୍ସଟ ଛୋଟ କରନ୍ତୁ
+	Side to Side	ପାଖକୁ ପାଖ
+	Side\nto Side	ପାଖକୁ\nପାଖ
+	Sides of a right triangle	ସମକୋଣୀ ତ୍ରିଭୁଜର ବାହୁ
+	Signature Line	ଦସ୍ତଖତ ଲାଇନ
+	Similar fonts	ସମାନ ଫଣ୍ଟ
+	Simple Frame	ସରଳ ଫ୍ରେମ
+	Sine and cosine series of f(x)	f(x) ର ସାଇନ ଓ କୋସାଇନ ଶ୍ରେଣୀ
+	Sine Function	ସାଇନ ଫଙ୍କସନ
+	Sine theta	ସାଇନ ଥିଟା
+	Singapore	ସିଙ୍ଗାପୁର
+	Single	ଏକକ
+	Single Brackets	ଏକକ ବନ୍ଧନୀ
+	Single Closing Quote	ଏକକ ବନ୍ଦ ଉଦ୍ଧୃତି ଚିହ୍ନ
+	Single label	ଗୋଟିଏ ଲେବଲ
+	Single Left Angle	ଏକକ ବାମ କୋଣ ବନ୍ଧନୀ
+	Single Left Bar	ଏକକ ବାମ ବାର
+	Single Left Brace	ଏକକ ବାମ କୁଟିଳ ବନ୍ଧନୀ
+	Single Left Bracket	ଏକକ ବାମ ବର୍ଗ ବନ୍ଧନୀ
+	Single Left Parenthesis	ଏକକ ବାମ ଗୋଲ ବନ୍ଧନୀ
+	Single Opening Quote	ଏକକ ଆରମ୍ଭ ଉଦ୍ଧୃତି ଚିହ୍ନ
+	Single Right Brace	ଏକକ ଡାହାଣ କୁଟିଳ ବନ୍ଧନୀ
+	Single Right Bracket	ଏକକ ଡାହାଣ ବର୍ଗ ବନ୍ଧନୀ
+	Single Right Parenthesis	ଏକକ ଡାହାଣ ଗୋଲ ବନ୍ଧନୀ
+	Single Spacing	ଏକକ ବ୍ୟବଧାନ
+	Site name	ସାଇଟ ନାମ
+	Size (pt):	ଆକାର (pt):
+	Size and Crop…	ଆକାର ଓ କ୍ରପ…
+	Sketchbook	ସ୍କେଚବୁକ
+	Skewed Fraction	ତେରଛା ଭଗ୍ନାଂଶ
+	Skip citations & bibliography	ଉଦ୍ଧୃତି ଓ ଗ୍ରନ୍ଥସୂଚୀ ଛାଡ଼ନ୍ତୁ
+	Skip Citations and Bibliography	ଉଦ୍ଧୃତି ଓ ଗ୍ରନ୍ଥସୂଚୀ ଛାଡ଼ନ୍ତୁ
+	Skip Record If	ଏହି ସର୍ତ୍ତରେ ରେକର୍ଡ ଛାଡ଼ନ୍ତୁ
+	Skip Record If…	ଏହି ସର୍ତ୍ତରେ ରେକର୍ଡ ଛାଡ଼ନ୍ତୁ…
+	Skip Tour	ପରିଚୟ ଛାଡ଼ନ୍ତୁ
+	Slab Serif	ସ୍ଲାବ ସେରିଫ
+	Slant Down	ତଳକୁ ଢାଲୁ
+	Slant Up	ଉପରକୁ ଢାଲୁ
+	Slide {label}	ସ୍ଲାଇଡ {label}
+	Slider	ସ୍ଲାଇଡର
+	Slovak	ସ୍ଲୋଭାକ
+	Slovenian	ସ୍ଲୋଭେନୀୟ
+	Slow	ଧୀର
+	Small caps	ସାନ ଆକାରର ବଡ଼ ଅକ୍ଷର
+	Small change	ଛୋଟ ପରିବର୍ତ୍ତନ
+	Smaller Thumbnails	ଛୋଟ ଥମ୍ବନେଲ
+	Smart quotes instead of straight quotes	ସିଧା ଉଦ୍ଧୃତି ଚିହ୍ନ ବଦଳରେ ସ୍ମାର୍ଟ ଉଦ୍ଧୃତି ଚିହ୍ନ
+	SmartArt Design	SmartArt ଡିଜାଇନ
+	SmartArt Styles	SmartArt ଶୈଳୀ
+	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	ମସୃଣ ସ୍କ୍ରୋଲିଂ ଓ ଜୁମିଂ, ଏବଂ ଧୀରେ ଧୀରେ ଦେଖାଯାଉଥିବା ମେନୁ ଓ ବଟନ। ବନ୍ଦ ଥିଲେ ପ୍ରତ୍ୟେକ ପରିବର୍ତ୍ତନ ତୁରନ୍ତ ଦେଖାଯାଏ।
+	Soft Edge	କୋମଳ ଧାର
+	Soft Edges	କୋମଳ ଧାର
+	Soft Glow	କୋମଳ ଆଭା
+	Soft gray	ହାଲୁକା ଧୂସର
+	Soft green	ହାଲୁକା ସବୁଜ
+	Solid Accent	ଘନ ଆକ୍ସେଣ୍ଟ
+	Solid fill	ଘନ ଭରଣ
+	Solid line	ଅଖଣ୍ଡ ରେଖା
+	Some preferences were reset	କିଛି ପସନ୍ଦ ରିସେଟ ହେଲା
+	Sometimes	ବେଳେବେଳେ
+	Sort by:	ଯାହା ଅନୁସାରେ ସଜାଇବେ:
+	Sort by: {sort}	ଯାହା ଅନୁସାରେ ସଜାଇବେ: {sort}
+	Sort order:	ସଜାଇବା କ୍ରମ:
+	Sort Recipients	ପ୍ରାପ୍ତକର୍ତ୍ତା ସଜାନ୍ତୁ
+	Source code: github.com/storytold/wordcraft	ଉତ୍ସ କୋଡ: github.com/storytold/wordcraft
+	Source Manager	ଉତ୍ସ ପରିଚାଳକ
+	Source type:	ଉତ୍ସ ପ୍ରକାର:
+	Sources in this document:	ଏହି ଡକ୍ୟୁମେଣ୍ଟର ଉତ୍ସ:
+	South	ଦକ୍ଷିଣ
+	South Africa	ଦକ୍ଷିଣ ଆଫ୍ରିକା
+	Space	ସ୍ପେସ
+	Space after	ପରେ ବ୍ୟବଧାନ
+	Space after: {pt} pt	ପରେ ବ୍ୟବଧାନ: {pt} pt
+	Space before	ପୂର୍ବରୁ ବ୍ୟବଧାନ
+	Space before: {pt} pt	ପୂର୍ବରୁ ବ୍ୟବଧାନ: {pt} pt
+	Spacing (pt):	ବ୍ୟବଧାନ (pt):
+	Spacing after	ପରେ ବ୍ୟବଧାନ
+	Spacing before	ପୂର୍ବରୁ ବ୍ୟବଧାନ
+	Spain	ସ୍ପେନ
+	Spanish (Latin America)	ସ୍ପାନିସ (ଲାଟିନ ଆମେରିକା)
+	Spanish (Mexico)	ସ୍ପାନିସ (ମେକ୍ସିକୋ)
+	Spanish (Spain)	ସ୍ପାନିସ (ସ୍ପେନ)
+	Spanish (Uruguay)	ସ୍ପାନିସ (ଉରୁଗୁଏ)
+	Sparse Matrices	ବିରଳ ମାଟ୍ରିକ୍ସ
+	Special Characters	ବିଶେଷ ଅକ୍ଷର
+	Specify height	ଉଚ୍ଚତା ନିର୍ଦ୍ଦିଷ୍ଟ କରନ୍ତୁ
+	Speech	ବାଣୀ
+	Spelling & Grammar	ବନାନ ଓ ବ୍ୟାକରଣ
+	Spelling &\nGrammar	ବନାନ ଓ\nବ୍ୟାକରଣ
+	Spelling and grammar are checked in {language}.	ବନାନ ଓ ବ୍ୟାକରଣ {language} ରେ ଯାଞ୍ଚ ହୁଏ।
+	Spelling Suggestions	ବନାନ ପରାମର୍ଶ
+	Spike	ସଂଗ୍ରହ
+	Split Cells	ସେଲ ବିଭାଜନ କରନ୍ତୁ
+	Split Lines into Paragraphs	ଲାଇନଗୁଡ଼ିକୁ ଅନୁଚ୍ଛେଦରେ ବିଭାଜନ କରନ୍ତୁ
+	Split Table	ସାରଣୀ ବିଭାଜନ କରନ୍ତୁ
+	Spreadsheet Table	ସ୍ପ୍ରେଡସିଟ ସାରଣୀ
+	Square Root	ବର୍ଗମୂଳ
+	Square Root with Degree	ଘାତ ସହ ବର୍ଗମୂଳ
+	Square Union	ବର୍ଗାକାର ସଂଯୋଗ
+	Stack Object	ଉପର-ତଳ ଅବଜେକ୍ଟ
+	Stack Object (Three)	ଉପର-ତଳ ଅବଜେକ୍ଟ (ତିନୋଟି)
+	Stacked Bar	ସ୍ତରିତ ବାର
+	Stacked Column	ସ୍ତରିତ ସ୍ତମ୍ଭ
+	Stacked Fraction	ଉପର-ତଳ ଭଗ୍ନାଂଶ
+	Stacked, no bar	ଉପର-ତଳ, ରେଖା ବିନା
+	Standard Colors	ମାନକ ରଙ୍ଗ
+	Start Enforcing Protection	ସୁରକ୍ଷା ଲାଗୁ କରିବା ଆରମ୍ଭ କରନ୍ତୁ
+	Start Mail Merge	ମେଲ ମର୍ଜ ଆରମ୍ଭ କରନ୍ତୁ
+	Start Mail\nMerge	ମେଲ ମର୍ଜ\nଆରମ୍ଭ କରନ୍ତୁ
+	Start-up	ଆରମ୍ଭ
+	State	ରାଜ୍ୟ
+	Statement	ଷ୍ଟେଟମେଣ୍ଟ
+	Status bar	ସ୍ଥିତି ବାର
+	Status bar count:	ସ୍ଥିତି ବାର ଗଣନା:
+	Status count	ସ୍ଥିତି ଗଣନା
+	Still rendering…	ଏବେ ବି ରେଣ୍ଡର ହେଉଛି…
+	Stop color	ଷ୍ଟପ ରଙ୍ଗ
+	Stop Protection	ସୁରକ୍ଷା ବନ୍ଦ କରନ୍ତୁ
+	Stop Reading	ପଢ଼ିବା ବନ୍ଦ କରନ୍ତୁ
+	Stop Recording	ରେକର୍ଡିଂ ବନ୍ଦ କରନ୍ତୁ
+	Stop recording first	ପ୍ରଥମେ ରେକର୍ଡିଂ ବନ୍ଦ କରନ୍ତୁ
+	Stopped	ବନ୍ଦ ହୋଇଛି
+	Straight Arrow Connector	ସିଧା ତୀର ସଂଯୋଜକ
+	Straight Connector	ସିଧା ସଂଯୋଜକ
+	Strict Export Report	କଠୋର ରପ୍ତାନି ରିପୋର୍ଟ
+	Stroke {n} of {total}	ଗାର {n} / {total}
+	Strong	ଦୃଢ଼
+	Structure Actions	ଗଠନ କାର୍ଯ୍ୟ
+	Structures	ଗଠନ
+	Studio cover	ଷ୍ଟୁଡିଓ ପ୍ରଚ୍ଛଦ
+	Studio handbook	ଷ୍ଟୁଡିଓ ହ୍ୟାଣ୍ଡବୁକ
+	Style based on:	ଯାହା ଉପରେ ଶୈଳୀ ଆଧାରିତ:
+	Style Color	ଶୈଳୀ ରଙ୍ଗ
+	Style Inspector	ଶୈଳୀ ନିରୀକ୍ଷକ
+	Style name:	ଶୈଳୀ ନାମ:
+	Style Set	ଶୈଳୀ ସେଟ
+	Style Sets	ଶୈଳୀ ସେଟ
+	Style: APA	ଶୈଳୀ: APA
+	Style: {style}	ଶୈଳୀ: {style}
+	Styles Pane	ଶୈଳୀ ଫଳକ
+	Styles Pane Position	ଶୈଳୀ ଫଳକର ସ୍ଥାନ
+	Styles:	ଶୈଳୀ:
+	Subentry:	ଉପ-ଏଣ୍ଟ୍ରି:
+	Subject:	ବିଷୟ:
+	Submit print job	ମୁଦ୍ରଣ କାର୍ଯ୍ୟ ପଠାନ୍ତୁ
+	Submitting print job…	ମୁଦ୍ରଣ କାର୍ଯ୍ୟ ପଠାଯାଉଛି…
+	Subpixel (LCD)	ସବପିକ୍ସେଲ (LCD)
+	Subscript-Superscript	ସବସ୍କ୍ରିପ୍ଟ-ସୁପରସ୍କ୍ରିପ୍ଟ
+	Subscripts and Superscripts	ସବସ୍କ୍ରିପ୍ଟ ଓ ସୁପରସ୍କ୍ରିପ୍ଟ
+	Subset:	ଉପସେଟ:
+	Subtle Emphasis	ମୃଦୁ ଗୁରୁତ୍ୱ
+	Subtle Reference	ମୃଦୁ ସନ୍ଦର୍ଭ
+	Success	ସଫଳ
+	Suggested	ପରାମର୍ଶିତ
+	Suggestions	ପରାମର୍ଶ
+	Sum	ଯୋଗଫଳ
+	Sum of cosines	କୋସାଇନର ଯୋଗଫଳ
+	Sum or difference of sines	ସାଇନର ଯୋଗଫଳ କିମ୍ବା ଅନ୍ତର
+	Summation	ସମଷ୍ଟି
+	Summation from 0 to n	0 ରୁ n ପର୍ଯ୍ୟନ୍ତ ସମଷ୍ଟି
+	Summation over binomials	ଦ୍ୱିପଦ ଉପରେ ସମଷ୍ଟି
+	Summation with Limits	ସୀମା ସହ ସମଷ୍ଟି
+	Summation with Lower Limit	ନିମ୍ନ ସୀମା ସହ ସମଷ୍ଟି
+	Summation with Subscript Limit	ସବସ୍କ୍ରିପ୍ଟ ସୀମା ସହ ସମଷ୍ଟି
+	Summation with Subscript-Superscript Limits	ସବସ୍କ୍ରିପ୍ଟ-ସୁପରସ୍କ୍ରିପ୍ଟ ସୀମା ସହ ସମଷ୍ଟି
+	Summations	ସମଷ୍ଟି
+	Suppress line numbers	ଲାଇନ ସଂଖ୍ୟା ଲୁଚାନ୍ତୁ
+	Surface Integral	ପୃଷ୍ଠତଳ ସମାକଳ
+	Surface Integral with Limits	ସୀମା ସହ ପୃଷ୍ଠତଳ ସମାକଳ
+	Surface Integral with Stacked Limits	ଉପର-ତଳ ସୀମା ସହ ପୃଷ୍ଠତଳ ସମାକଳ
+	Swahili	ସ୍ୱାହିଲି
+	Swap footnotes and endnotes	ପାଦଟୀକା ଓ ଶେଷଟୀକା ଅଦଳବଦଳ କରନ୍ତୁ
+	swatch, palette	ସ୍ୱାଚ, ପ୍ୟାଲେଟ, ରଙ୍ଗ ନମୁନା
+	Swedish	ସ୍ୱିଡିସ
+	Switch Modes	ମୋଡ ବଦଳାନ୍ତୁ
+	Switch Windows	ୱିଣ୍ଡୋ ବଦଳାନ୍ତୁ
+	Switch\nModes	ମୋଡ\nବଦଳାନ୍ତୁ
+	Switch\nWindows	ୱିଣ୍ଡୋ\nବଦଳାନ୍ତୁ
+	Switzerland	ସ୍ୱିଜରଲ୍ୟାଣ୍ଡ
+	Symbol…	ପ୍ରତୀକ…
+	Synchronous Scrolling	ଏକକାଳୀନ ସ୍କ୍ରୋଲିଂ
+	Synonyms	ସମାର୍ଥକ ଶବ୍ଦ
+	Syria	ସିରିଆ
+numerals	System	ସିଷ୍ଟମ
+	System dictionary	ସିଷ୍ଟମ ଅଭିଧାନ
+	Tab Character	ଟ୍ୟାବ ଅକ୍ଷର
+	Tab character	ଟ୍ୟାବ ଅକ୍ଷର
+	Tab characters	ଟ୍ୟାବ ଅକ୍ଷର
+	Tab leader:	ଟ୍ୟାବ ଲିଡର:
+	Tab stop position:	ଟ୍ୟାବ ଷ୍ଟପ ସ୍ଥାନ:
+	Tab stops to be cleared:	ସଫା କରିବାକୁ ଥିବା ଟ୍ୟାବ ଷ୍ଟପ:
+	Table Column Width	ସାରଣୀ ସ୍ତମ୍ଭ ଓସାର
+	Table Design	ସାରଣୀ ଡିଜାଇନ
+	Table direction	ସାରଣୀ ଦିଗ
+	Table direction:	ସାରଣୀ ଦିଗ:
+	Table Grid	ସାରଣୀ ଗ୍ରିଡ
+	Table gridlines	ସାରଣୀ ଗ୍ରିଡଲାଇନ
+	Table Layout	ସାରଣୀ ଲେଆଉଟ
+	Table of Authorities	ଆଇନ ଉତ୍ସ ସୂଚୀ
+	Table of Contents	ବିଷୟ ସୂଚୀ
+	Table of Contents Options	ବିଷୟ ସୂଚୀ ବିକଳ୍ପ
+	Table of Contents Styles	ବିଷୟ ସୂଚୀ ଶୈଳୀ
+	Table of Figures	ଚିତ୍ର ସୂଚୀ
+	Table of\nContents	ବିଷୟ\nସୂଚୀ
+	Table Properties	ସାରଣୀ ଗୁଣଧର୍ମ
+	Table Properties…	ସାରଣୀ ଗୁଣଧର୍ମ…
+	Table Row Border	ସାରଣୀ ଧାଡ଼ି ବର୍ଡର
+	Table Row Height	ସାରଣୀ ଧାଡ଼ି ଉଚ୍ଚତା
+	Table size	ସାରଣୀ ଆକାର
+	Table Style Options	ସାରଣୀ ଶୈଳୀ ବିକଳ୍ପ
+	Table style preview	ସାରଣୀ ଶୈଳୀ ପୂର୍ବାବଲୋକନ
+	Table Styles	ସାରଣୀ ଶୈଳୀ
+	Table styles are edited from Table Design.	ସାରଣୀ ଶୈଳୀ ସାରଣୀ ଡିଜାଇନରୁ ସମ୍ପାଦନା କରାଯାଏ।
+	Tabs…	ଟ୍ୟାବ…
+	Tabular List	ସାରଣୀଯୁକ୍ତ ତାଲିକା
+	Tag	ଟ୍ୟାଗ
+	Taiwan	ତାଇୱାନ
+	Take the last match on the page	ପୃଷ୍ଠାର ଶେଷ ମେଳ ନିଅନ୍ତୁ
+	Tamil	ତାମିଲ
+	Tangent formula	ଟାଞ୍ଜେଣ୍ଟ ସୂତ୍ର
+	Tangent Function	ଟାଞ୍ଜେଣ୍ଟ ଫଙ୍କସନ
+	Task Panes	କାର୍ଯ୍ୟ ଫଳକ
+	TC entry fields	TC ଏଣ୍ଟ୍ରି ଫିଲ୍ଡ
+	Teal	ଟିଲ
+	Technology	ପ୍ରଯୁକ୍ତି
+	Tell me when a document's missing fonts can be downloaded	ଡକ୍ୟୁମେଣ୍ଟର ଅନୁପସ୍ଥିତ ଫଣ୍ଟ ଡାଉନଲୋଡ କରାଯାଇପାରିଲେ ମୋତେ ଜଣାନ୍ତୁ
+	Telugu	ତେଲୁଗୁ
+	Template	ଟେମ୍ପଲେଟ
+	Templates and Add-ins	ଟେମ୍ପଲେଟ ଓ ଆଡ-ଇନ
+	Templates you save in your templates folder show up here.	ଆପଣଙ୍କ ଟେମ୍ପଲେଟ ଫୋଲ୍ଡରରେ ସେଭ କରିଥିବା ଟେମ୍ପଲେଟ ଏଠାରେ ଦେଖାଯାଏ।
+	Text Box	ଟେକ୍ସଟ ବକ୍ସ
+	Text box frame	ଟେକ୍ସଟ ବକ୍ସ ଫ୍ରେମ
+	Text boxes	ଟେକ୍ସଟ ବକ୍ସ
+	text boxes can't go inside a text box	ଟେକ୍ସଟ ବକ୍ସ ଅନ୍ୟ ଟେକ୍ସଟ ବକ୍ସ ଭିତରେ ରଖାଯାଇପାରିବ ନାହିଁ
+	Text cursor	ଟେକ୍ସଟ କର୍ସର
+	Text Direction	ଟେକ୍ସଟ ଦିଗ
+	Text direction	ଟେକ୍ସଟ ଦିଗ
+	Text Effects	ଟେକ୍ସଟ ପ୍ରଭାବ
+	Text Effects and Typography	ଟେକ୍ସଟ ପ୍ରଭାବ ଓ ଟାଇପୋଗ୍ରାଫି
+	Text Fill	ଟେକ୍ସଟ ଭରଣ
+	Text from File	ଫାଇଲରୁ ଟେକ୍ସଟ
+	Text Highlight Color	ଟେକ୍ସଟ ହାଇଲାଇଟ ରଙ୍ଗ
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	ଅନୁପସ୍ଥିତ ଫଣ୍ଟର ଟେକ୍ସଟ ଅନ୍ୟ ଫଣ୍ଟରେ ଦେଖାଯାଏ, ତେଣୁ ଏହା ଲେଖାଯାଇଥିବା ରୂପରେ ଦେଖା ନଯାଇପାରେ। ଡାଉନଲୋଡ ମାଗଣା।
+	Text indent at:	ଟେକ୍ସଟ ଇଣ୍ଡେଣ୍ଟ:
+	Text of the nearest paragraph with a given style (running headers)	ଦିଆଯାଇଥିବା ଶୈଳୀର ନିକଟତମ ଅନୁଚ୍ଛେଦର ଟେକ୍ସଟ (ଚଳନ୍ତି ହେଡର)
+	Text Outline	ଟେକ୍ସଟ ବାହ୍ୟରେଖା
+	Text over Colon Equal	କୋଲନ ସମାନ ଉପରେ ଟେକ୍ସଟ
+	Text over Equal	ସମାନ ଉପରେ ଟେକ୍ସଟ
+	Text Pane	ଟେକ୍ସଟ ଫଳକ
+	Text properties only: Word's number, date and yes-no types aren't offered.	କେବଳ ଟେକ୍ସଟ ଗୁଣଧର୍ମ: Word ର ସଂଖ୍ୟା, ତାରିଖ ଓ ହଁ-ନା ପ୍ରକାର ଉପଲବ୍ଧ ନାହିଁ।
+	Text Size	ଟେକ୍ସଟ ଆକାର
+	Text size	ଟେକ୍ସଟ ଆକାର
+	Text snaps to characters	ଟେକ୍ସଟ ଅକ୍ଷର ଗ୍ରିଡ ସହ ମିଳିଯାଏ
+	Text to display:	ଦେଖାଇବାକୁ ଥିବା ଟେକ୍ସଟ:
+	Text Wrapping	ଟେକ୍ସଟ ୱ୍ରାପିଂ
+	Text wrapping	ଟେକ୍ସଟ ୱ୍ରାପିଂ
+	text, type	ଟେକ୍ସଟ, ଲେଖା, ଟାଇପ
+	Text\nBox	ଟେକ୍ସଟ\nବକ୍ସ
+	Text\nDirection	ଟେକ୍ସଟ\nଦିଗ
+	Thai	ଥାଇ
+	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	ସେହି ଫର୍ମାଟ ସବୁକିଛି ରଖେ ନାହିଁ, ତେଣୁ ଡକ୍ୟୁମେଣ୍ଟଟି ଏବେ ବି ଖୋଲା ଅଛି। ଆଗକୁ ବଢ଼ିବାକୁ ଏହାକୁ Word ଡକ୍ୟୁମେଣ୍ଟ (.docx) ଭାବେ ସେଭ କରନ୍ତୁ।
+	That password isn't right. Check it (passwords are case-sensitive) and try again.	ସେହି ପାସୱାର୍ଡ ଠିକ ନୁହେଁ। ଯାଞ୍ଚ କରନ୍ତୁ (ପାସୱାର୍ଡରେ ଛୋଟ-ବଡ଼ ଅକ୍ଷରର ପାର୍ଥକ୍ୟ ଥାଏ) ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
+	That place is no longer in the document.	ସେହି ସ୍ଥାନ ଆଉ ଡକ୍ୟୁମେଣ୍ଟରେ ନାହିଁ।
+	The app	ଆପ
+	The clipboard is empty.	କ୍ଲିପବୋର୍ଡ ଖାଲି ଅଛି।
+	the Clipboard pane is empty	କ୍ଲିପବୋର୍ଡ ଫଳକ ଖାଲି ଅଛି
+	The comment was removed. Its draft could not be saved.	ମନ୍ତବ୍ୟଟି ହଟାଗଲା। ଏହାର ଡ୍ରାଫ୍ଟ ସେଭ କରାଯାଇପାରିଲା ନାହିଁ।
+	the cursor isn't in a table	କର୍ସର ସାରଣୀରେ ନାହିଁ
+	The date it is today	ଆଜିର ତାରିଖ
+	The document has no bookmarks yet.	ଡକ୍ୟୁମେଣ୍ଟରେ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ବୁକମାର୍କ ନାହିଁ।
+	the document is protected	ଡକ୍ୟୁମେଣ୍ଟଟି ସୁରକ୍ଷିତ ଅଛି
+	The document is read only, except for regions marked editable.	ସମ୍ପାଦନଯୋଗ୍ୟ ଭାବେ ଚିହ୍ନିତ ଅଞ୍ଚଳ ବ୍ୟତୀତ, ଡକ୍ୟୁମେଣ୍ଟଟି କେବଳ ପଢ଼ିବା ପାଇଁ।
+	The document or selection changed. Check again to continue.	ଡକ୍ୟୁମେଣ୍ଟ କିମ୍ବା ବଛାଯାଇଥିବା ଅଂଶ ବଦଳିଗଲା। ଆଗକୁ ବଢ଼ିବାକୁ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ।
+	The document will be saved with a password. Save it to protect it.	ଡକ୍ୟୁମେଣ୍ଟଟି ପାସୱାର୍ଡ ସହ ସେଭ ହେବ। ଏହାକୁ ସୁରକ୍ଷିତ କରିବାକୁ ସେଭ କରନ୍ତୁ।
+	The document you are editing keeps the names and dates; only the saved file leaves them out.	ଆପଣ ସମ୍ପାଦନା କରୁଥିବା ଡକ୍ୟୁମେଣ୍ଟରେ ନାମ ଓ ତାରିଖ ରହେ; କେବଳ ସେଭ ହୋଇଥିବା ଫାଇଲରୁ ସେଗୁଡ଼ିକ ବାଦ ଯାଏ।
+	The expression is too big	ଏକ୍ସପ୍ରେସନଟି ଅତି ବଡ଼
+	The file is missing	ଫାଇଲଟି ଅନୁପସ୍ଥିତ
+	The Find what text is longer than {max} characters	'ଯାହା ଖୋଜିବେ' ଟେକ୍ସଟ {max} ଅକ୍ଷରରୁ ଅଧିକ ଲମ୍ବା
+	the first section has no section before it to link to	ପ୍ରଥମ ବିଭାଗ ପୂର୍ବରୁ ଲିଙ୍କ କରିବାକୁ କୌଣସି ବିଭାଗ ନାହିଁ
+	The font list is ready.	ଫଣ୍ଟ ତାଲିକା ପ୍ରସ୍ତୁତ।
+	The margins don't fit on a page this size; make the margins smaller first.	ଏହି ଆକାରର ପୃଷ୍ଠାରେ ମାର୍ଜିନ ଧରୁନାହିଁ; ପ୍ରଥମେ ମାର୍ଜିନ ଛୋଟ କରନ୍ତୁ।
+	The new style takes the formatting of the current paragraph.	ନୂଆ ଶୈଳୀ ବର୍ତ୍ତମାନର ଅନୁଚ୍ଛେଦର ଫର୍ମାଟିଂ ନିଏ।
+	The newest {shown} of {total}	{total} ରୁ ନୂତନତମ {shown} ଟି
+	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.	Normal ଟେମ୍ପଲେଟ ପଢ଼ାଯାଇପାରିଲା ନାହିଁ, ତେଣୁ ଏହି ଡକ୍ୟୁମେଣ୍ଟ WordCraft ର ନିଜସ୍ୱ ଫର୍ମାଟିଂ ବ୍ୟବହାର କରେ।
+	The number must be a divisor of {max}.	ସଂଖ୍ୟାଟି {max} ର ଏକ ଭାଜକ ହେବା ଆବଶ୍ୟକ।
+	The number must be between 1 and {max}.	ସଂଖ୍ୟାଟି 1 ଓ {max} ମଧ୍ୟରେ ହେବା ଆବଶ୍ୟକ।
+	the paragraph is empty	ଅନୁଚ୍ଛେଦଟି ଖାଲି ଅଛି
+	the paragraph starts with a space	ଅନୁଚ୍ଛେଦଟି ସ୍ପେସରୁ ଆରମ୍ଭ ହୁଏ
+	The password is optional; without it anyone can stop the protection.	ପାସୱାର୍ଡ ଇଚ୍ଛାଧୀନ; ଏହା ବିନା ଯେକେହି ସୁରକ୍ଷା ବନ୍ଦ କରିପାରିବେ।
+	The password is removed. Save the document to keep the change.	ପାସୱାର୍ଡ ହଟାଗଲା। ଏହି ପରିବର୍ତ୍ତନ ରଖିବାକୁ ଡକ୍ୟୁମେଣ୍ଟ ସେଭ କରନ୍ତୁ।
+	The picture could not be made	ଛବିଟି ତିଆରି କରାଯାଇପାରିଲା ନାହିଁ
+	The picture could not be read	ଛବିଟି ପଢ଼ାଯାଇପାରିଲା ନାହିଁ
+	The picture on the clipboard couldn't be read: {error}	କ୍ଲିପବୋର୍ଡର ଛବି ପଢ଼ାଯାଇପାରିଲା ନାହିଁ: {error}
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	ପସନ୍ଦ ଫାଇଲରେ {paths} ପାଇଁ ଏପରି ମୂଲ୍ୟ ଥିଲା ଯାହା {app} ପଢ଼ିପାରିବ ନାହିଁ। ସେହି ସେଟିଂସଗୁଡ଼ିକ ଡିଫଲ୍ଟକୁ ଫେରିଛି; ଆପଣଙ୍କ ଅନ୍ୟ ସବୁ ପସନ୍ଦ ଲୋଡ ହେଲା।
+	The preview could not be drawn	ପୂର୍ବାବଲୋକନ ଆଙ୍କାଯାଇପାରିଲା ନାହିଁ
+	The recipient-list field that fills each part of an address block and greeting line.	ପ୍ରାପ୍ତକର୍ତ୍ତା ତାଲିକାର ଯେଉଁ ଫିଲ୍ଡ ଠିକଣା ବ୍ଲକ ଓ ଅଭିବାଦନ ଲାଇନର ପ୍ରତ୍ୟେକ ଅଂଶ ପୂରଣ କରେ।
+	The spelling and grammar check is complete.	ବନାନ ଓ ବ୍ୟାକରଣ ଯାଞ୍ଚ ସମାପ୍ତ ହେଲା।
+	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft ବ୍ୟବହାର କରୁଥିବା ବନାନ ଓ ହାଇଫେନେସନ ଡାଟା, ଏବଂ ସେଗୁଡ଼ିକର ଲାଇସେନ୍ସ।
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} ର ବନାନ ଅଭିଧାନ ପଢ଼ାଯାଇପାରିଲା ନାହିଁ, ତେଣୁ ଏହାର ଯାଞ୍ଚ ହୁଏ ନାହିଁ। ଫାଇଲ: {file}। କାରଣ: {reason}
+	the Spike is empty	ସଂଗ୍ରହ ଖାଲି ଅଛି
+	The text at the insertion point is marked Do not check spelling or grammar.	ସନ୍ନିବେଶ ସ୍ଥାନର ଟେକ୍ସଟ "ବନାନ କିମ୍ବା ବ୍ୟାକରଣ ଯାଞ୍ଚ କରନ୍ତୁ ନାହିଁ" ଭାବେ ଚିହ୍ନିତ।
+	The thumbnail could not be made	ଥମ୍ବନେଲଟି ତିଆରି କରାଯାଇପାରିଲା ନାହିଁ
+	The time right now	ବର୍ତ୍ତମାନର ସମୟ
+	The update check failed.	ଅପଡେଟ ଯାଞ୍ଚ ବିଫଳ ହେଲା।
+	The update could not be installed: {reason}	ଅପଡେଟ ଇନଷ୍ଟଲ କରାଯାଇପାରିଲା ନାହିଁ: {reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	ଅପଡେଟ ଇନଷ୍ଟଲ ହୋଇଛି। ଶେଷ କରିବାକୁ {app} ବନ୍ଦ କରନ୍ତୁ; ଏହା ନିଜେ ପୁଣି ଆରମ୍ଭ ହେବ।
+	The {language} dictionary is installed.	{language} ଅଭିଧାନ ଇନଷ୍ଟଲ ହୋଇଛି।
+	Theme Colors	ଥିମ ରଙ୍ଗ
+	Theme Fonts	ଥିମ ଫଣ୍ଟ
+	Theme List	ଥିମ ତାଲିକା
+	Themes	ଥିମ
+	Then add it to WordCraft	ତା'ପରେ ଏହାକୁ WordCraft ରେ ଯୋଡ଼ନ୍ତୁ
+	Then by	ତା'ପରେ ଯାହା ଅନୁସାରେ
+	Then insert:	ତେବେ ଏହା ସନ୍ନିବେଶ କରନ୍ତୁ:
+	There are no macros yet. Record one to add it here.	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ମାକ୍ରୋ ନାହିଁ। ଏଠାରେ ଯୋଡ଼ିବାକୁ ଗୋଟିଏ ରେକର୍ଡ କରନ୍ତୁ।
+	there is no ink to replay	ରିପ୍ଲେ କରିବାକୁ କୌଣସି କାଳି ନାହିଁ
+	there is nothing to undo	ପୂର୍ବବତ କରିବାକୁ କିଛି ନାହିଁ
+	there's no citation after the caret	କର୍ସର ପରେ କୌଣସି ଉଦ୍ଧୃତି ନାହିଁ
+	Thesaurus	ସମାର୍ଥକ ଶବ୍ଦକୋଷ
+	These marks show even when Show/Hide ¶ is off.	ଦେଖାନ୍ତୁ/ଲୁଚାନ୍ତୁ ¶ ବନ୍ଦ ଥିଲେ ମଧ୍ୟ ଏହି ଚିହ୍ନଗୁଡ଼ିକ ଦେଖାଯାଏ।
+	These merge fields aren't in the recipient list:	ଏହି ମର୍ଜ ଫିଲ୍ଡଗୁଡ଼ିକ ପ୍ରାପ୍ତକର୍ତ୍ତା ତାଲିକାରେ ନାହିଁ:
+	These settings aren't available yet.	ଏହି ସେଟିଂସ ଏପର୍ଯ୍ୟନ୍ତ ଉପଲବ୍ଧ ନାହିଁ।
+	These settings can't be applied yet.	ଏହି ସେଟିଂସ ଏପର୍ଯ୍ୟନ୍ତ ପ୍ରୟୋଗ କରାଯାଇପାରିବ ନାହିଁ।
+	These settings will be used for new documents.	ଏହି ସେଟିଂସ ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ପାଇଁ ବ୍ୟବହାର ହେବ।
+	Thick	ମୋଟା
+	Thick Frame	ମୋଟା ଫ୍ରେମ
+	Thin	ପତଳା
+	This cannot be undone. Your original file stays unchanged.	ଏହାକୁ ପୂର୍ବବତ କରାଯାଇପାରିବ ନାହିଁ। ଆପଣଙ୍କ ମୂଳ ଫାଇଲ ଅପରିବର୍ତ୍ତିତ ରହେ।
+	this chart was made in another program: WordCraft shows it but can't edit it	ଏହି ଚାର୍ଟ ଅନ୍ୟ ପ୍ରୋଗ୍ରାମରେ ତିଆରି ହୋଇଛି: WordCraft ଏହାକୁ ଦେଖାଏ କିନ୍ତୁ ସମ୍ପାଦନା କରିପାରେ ନାହିଁ
+	This comment is resolved. Reopen it to save the draft.	ଏହି ମନ୍ତବ୍ୟର ସମାଧାନ ହୋଇଛି। ଡ୍ରାଫ୍ଟ ସେଭ କରିବାକୁ ଏହାକୁ ପୁଣି ଖୋଲନ୍ତୁ।
+	this diagram can't be edited	ଏହି ରେଖାଚିତ୍ର ସମ୍ପାଦନା କରାଯାଇପାରିବ ନାହିଁ
+	this diagram was made in another program: WordCraft shows it but can't edit it	ଏହି ରେଖାଚିତ୍ର ଅନ୍ୟ ପ୍ରୋଗ୍ରାମରେ ତିଆରି ହୋଇଛି: WordCraft ଏହାକୁ ଦେଖାଏ କିନ୍ତୁ ସମ୍ପାଦନା କରିପାରେ ନାହିଁ
+	This document	ଏହି ଡକ୍ୟୁମେଣ୍ଟ
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	ଏହି ଡକ୍ୟୁମେଣ୍ଟରେ ଏପରି ବିଷୟବସ୍ତୁ ଅଛି ଯାହା Markdown ରଖିପାରେ ନାହିଁ। ଏଠାରେ ଟେକ୍ସଟ ବଦଳାଇଲେ ତାହା ହଟିଯାଏ; ପରେ ଥରେ ପୂର୍ବବତ କଲେ ତାହା ଫେରିଆସେ।
+	This document has no custom properties.	ଏହି ଡକ୍ୟୁମେଣ୍ଟରେ କୌଣସି କଷ୍ଟମ ଗୁଣଧର୍ମ ନାହିଁ।
+	This document only?	କେବଳ ଏହି ଡକ୍ୟୁମେଣ୍ଟ?
+	This field has no options.	ଏହି ଫିଲ୍ଡର କୌଣସି ବିକଳ୍ପ ନାହିଁ।
+	This flag is not supported	ଏହି ଫ୍ଲାଗ ସମର୍ଥିତ ନୁହେଁ
+	This folder can't be read: {error}	ଏହି ଫୋଲ୍ଡର ପଢ଼ାଯାଇପାରୁନାହିଁ: {error}
+	This font has no characters to show.	ଏହି ଫଣ୍ଟରେ ଦେଖାଇବାକୁ କୌଣସି ଅକ୍ଷର ନାହିଁ।
+	This is not a valid regular expression	ଏହା ଏକ ବୈଧ ରେଗୁଲାର ଏକ୍ସପ୍ରେସନ ନୁହେଁ
+	this item is already at the top level	ଏହି ଆଇଟମ ପୂର୍ବରୁ ସର୍ବୋଚ୍ଚ ସ୍ତରରେ ଅଛି
+	This page	ଏହି ପୃଷ୍ଠା
+	This password type isn't supported.	ଏହି ପ୍ରକାରର ପାସୱାର୍ଡ ସମର୍ଥିତ ନୁହେଁ।
+	This point forward	ଏଠାରୁ ଆଗକୁ
+	This section	ଏହି ବିଭାଗ
+	this session has no Normal template (headless or without preferences)	ଏହି ସେସନରେ କୌଣସି Normal ଟେମ୍ପଲେଟ ନାହିଁ (ହେଡଲେସ କିମ୍ବା ପସନ୍ଦ ସେଟିଂସ ବିନା)
+	this session has no Normal template (headless or without preferences): use "scope": "document"	ଏହି ସେସନରେ କୌଣସି Normal ଟେମ୍ପଲେଟ ନାହିଁ (ହେଡଲେସ କିମ୍ବା ପସନ୍ଦ ସେଟିଂସ ବିନା): "scope": "document" ବ୍ୟବହାର କରନ୍ତୁ
+	this text box is already linked: break the link first	ଏହି ଟେକ୍ସଟ ବକ୍ସ ପୂର୍ବରୁ ଲିଙ୍କ ହୋଇଛି: ପ୍ରଥମେ ଲିଙ୍କ ଭାଙ୍ଗନ୍ତୁ
+	This wildcard pattern can't be searched for	ଏହି ୱାଇଲ୍ଡକାର୍ଡ ପ୍ୟାଟର୍ନ ଖୋଜାଯାଇପାରିବ ନାହିଁ
+	Three	ତିନି
+	Through	ଆରପାର
+	Tight	ନିବିଡ଼
+	Tilde	ଟିଲ୍ଡ
+	Times	ଗୁଣ
+	Tip	ଟିପ
+	Tips ({n})	ଟିପ ({n})
+preview	Title	ଶୀର୍ଷକ
+	Title Bar	ଶୀର୍ଷକ ବାର
+	Title from the document properties	ଡକ୍ୟୁମେଣ୍ଟ ଗୁଣଧର୍ମରୁ ଶୀର୍ଷକ
+	Title:	ଶୀର୍ଷକ:
+	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word ଡକ୍ୟୁମେଣ୍ଟକୁ ଡିଫଲ୍ଟ ଭାବେ WordCraft ରେ ଖୋଲିବାକୁ: Finder ରେ ଗୋଟିଏ ବାଛନ୍ତୁ, File › Get Info ବାଛନ୍ତୁ, Open with ତଳେ WordCraft ବାଛନ୍ତୁ, ତା'ପରେ Change All କୁ କ୍ଲିକ କରନ୍ତୁ।
+	To:	ପର୍ଯ୍ୟନ୍ତ:
+	TOA Heading	ଆଇନ ଉତ୍ସ ସୂଚୀ ଶିରୋନାମା
+	TOC Heading	ବିଷୟ ସୂଚୀ ଶିରୋନାମା
+	TOC {n}	ବିଷୟ ସୂଚୀ {n}
+	Today	ଆଜି
+	tOGGLE cASE	ଛୋଟ-ବଡ଼ ଅକ୍ଷର ଓଲଟାନ୍ତୁ
+	Toggle Check Box	ଚେକବକ୍ସ ଚାଲୁ/ବନ୍ଦ କରନ୍ତୁ
+	Toggle Field Codes	ଫିଲ୍ଡ କୋଡ ଦେଖାନ୍ତୁ/ଲୁଚାନ୍ତୁ
+	Toggle Unicode Character	ଅକ୍ଷର ଓ Unicode କୋଡ ମଧ୍ୟରେ ବଦଳାନ୍ତୁ
+	Top and Bottom	ଉପର ଓ ତଳ
+	Top Border	ଉପର ବର୍ଡର
+	Top left	ଉପର ବାମ
+	Top Left Cell	ଉପର ବାମ ସେଲ
+	Top Margin	ଉପର ମାର୍ଜିନ
+	Top of Page	ପୃଷ୍ଠାର ଉପର
+	Top of the Document	ଡକ୍ୟୁମେଣ୍ଟର ଆରମ୍ଭ
+	Top right	ଉପର ଡାହାଣ
+	Top Right Cell	ଉପର ଡାହାଣ ସେଲ
+	Total Row	ମୋଟ ଧାଡ଼ି
+	Touchpad scroll speed:	ଟଚପ୍ୟାଡ ସ୍କ୍ରୋଲ ବେଗ:
+	trace, vectorize	ଟ୍ରେସ, ଭେକ୍ଟରରେ ବଦଳାନ୍ତୁ, ଭେକ୍ଟର
+	Track Changes	ପରିବର୍ତ୍ତନ ଟ୍ରାକ କରନ୍ତୁ
+	Track Changes Options	ପରିବର୍ତ୍ତନ ଟ୍ରାକିଂ ବିକଳ୍ପ
+	Track Changes: On	ପରିବର୍ତ୍ତନ ଟ୍ରାକ କରନ୍ତୁ: ଚାଲୁ
+	Track formatting	ଫର୍ମାଟିଂ ଟ୍ରାକ କରନ୍ତୁ
+	Track\nChanges	ପରିବର୍ତ୍ତନ\nଟ୍ରାକ କରନ୍ତୁ
+	Track\nChanges ✓	ପରିବର୍ତ୍ତନ\nଟ୍ରାକ କରନ୍ତୁ ✓
+	Tracked changes	ଟ୍ରାକ ହୋଇଥିବା ପରିବର୍ତ୍ତନ
+	Trademark	ଟ୍ରେଡମାର୍କ
+	Trademark Sign	ଟ୍ରେଡମାର୍କ ଚିହ୍ନ
+	Transparency:	ପାରଦର୍ଶିତା:
+	Transport	ପରିବହନ
+	Triangle Down	ତଳମୁଖୀ ତ୍ରିଭୁଜ
+	Triangle Up	ଉପରମୁଖୀ ତ୍ରିଭୁଜ
+	Trigonometric Functions	ତ୍ରିକୋଣମିତିକ ଫଙ୍କସନ
+	Triple	ତିନିଗୁଣ
+	Triple Dot	ତିନୋଟି ବିନ୍ଦୁ
+	Triple Integral	ତ୍ରି-ସମାକଳ
+	Triple Integral with Limits	ସୀମା ସହ ତ୍ରି-ସମାକଳ
+	Triple Integral with Stacked Limits	ଉପର-ତଳ ସୀମା ସହ ତ୍ରି-ସମାକଳ
+	Trust Center	ବିଶ୍ୱାସ କେନ୍ଦ୍ର
+	Tue	ମଙ୍ଗଳ
+	Turkish	ତୁର୍କୀ
+	turn on View Side by Side first	ପ୍ରଥମେ ପାଖାପାଖି ଦେଖନ୍ତୁ ଚାଲୁ କରନ୍ତୁ
+	Turning object	ଘୁରୁଥିବା ଅବଜେକ୍ଟ
+	Turquoise	ଫିରୋଜା
+	Two	ଦୁଇ
+	Two-sided printing	ଦୁଇ ପାର୍ଶ୍ୱରେ ମୁଦ୍ରଣ
+	Type +2 or -1 to move from the page you are on.	ଆପଣ ଥିବା ପୃଷ୍ଠାରୁ ଘୁଞ୍ଚିବାକୁ +2 କିମ୍ବା -1 ଲେଖନ୍ତୁ।
+	Type a New List…	ଏକ ନୂଆ ତାଲିକା ଲେଖନ୍ତୁ…
+	Type a page number, or +2 / -1.	ଏକ ପୃଷ୍ଠା ସଂଖ୍ୟା ଲେଖନ୍ତୁ, କିମ୍ବା +2 / -1।
+	Type a size in any unit, such as 3 cm or 300 px.	ଯେକୌଣସି ଏକକରେ ଆକାର ଲେଖନ୍ତୁ, ଯେପରି 3 cm କିମ୍ବା 300 px।
+	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	ଯେକୌଣସି ଏକକରେ ଆକାର ଲେଖନ୍ତୁ, ଯେପରି 5 cm କିମ୍ବା 300 px। ଅନ୍ୟ ପାର୍ଶ୍ୱ ନିଜେ ବଦଳେ, ତେଣୁ ଛବିର ଅନୁପାତ ଠିକ ରହେ।
+	Type at least one recipient.	ଅତିକମରେ ଜଣେ ପ୍ରାପ୍ତକର୍ତ୍ତା ଲେଖନ୍ତୁ।
+	Type Character Code	ଅକ୍ଷର କୋଡ ଲେଖନ୍ତୁ
+	Type equations in LaTeX	LaTeX ରେ ସମୀକରଣ ଲେଖନ୍ତୁ
+	Type equations in the linear format (UnicodeMath)	ରୈଖିକ ଫର୍ମାଟରେ (UnicodeMath) ସମୀକରଣ ଲେଖନ୍ତୁ
+	Type in Equation	ସମୀକରଣରେ ଲେଖନ୍ତୁ
+	Type normal (non-math) text in the equation	ସମୀକରଣରେ ସାଧାରଣ (ଗଣିତ ନଥିବା) ଟେକ୍ସଟ ଲେଖନ୍ତୁ
+	Type Text	ଟେକ୍ସଟ ଲେଖନ୍ତୁ
+	Type the categories down the side and a column of values per series.	ବର୍ଗଗୁଡ଼ିକୁ ପାର୍ଶ୍ୱରେ ତଳକୁ ତଳ ଲେଖନ୍ତୁ ଏବଂ ପ୍ରତି ସିରିଜ ପାଇଁ ମୂଲ୍ୟର ଏକ ସ୍ତମ୍ଭ ଲେଖନ୍ତୁ।
+	Type the field's name and its switches, for example PAGE \\* roman.	ଫିଲ୍ଡର ନାମ ଓ ତାହାର ସ୍ୱିଚ ଲେଖନ୍ତୁ, ଉଦାହରଣ ସ୍ୱରୂପ PAGE \\* roman।
+	Type the password to stop the protection.	ସୁରକ୍ଷା ବନ୍ଦ କରିବାକୁ ପାସୱାର୍ଡ ଲେଖନ୍ତୁ।
+	Type the recipients, or load them from a file.	ପ୍ରାପ୍ତକର୍ତ୍ତା ଲେଖନ୍ତୁ, କିମ୍ବା ଏକ ଫାଇଲରୁ ଲୋଡ କରନ୍ତୁ।
+	Typing replaces selected text	ଲେଖିଲେ ବଛାଯାଇଥିବା ଟେକ୍ସଟ ପ୍ରତିସ୍ଥାପିତ ହୁଏ
+	U.A.E.	ସଂଯୁକ୍ତ ଆରବ ଏମିରେଟ୍ସ
+	Ukraine	ୟୁକ୍ରେନ
+	Ukrainian	ୟୁକ୍ରେନୀୟ
+	Unchecked	ଚେକ ହୋଇନାହିଁ
+	Unchecked symbol	ଚେକ ହୋଇନଥିବା ପ୍ରତୀକ
+	Underbar	ତଳ ରେଖା
+	Underbrace	ତଳ କୁଟିଳ ବନ୍ଧନୀ
+	Underline Color	ଅଣ୍ଡରଲାଇନ ରଙ୍ଗ
+	Underline color	ଅଣ୍ଡରଲାଇନ ରଙ୍ଗ
+	Underline Words Only	କେବଳ ଶବ୍ଦ ଅଣ୍ଡରଲାଇନ କରନ୍ତୁ
+	Undo Actions	କାର୍ଯ୍ୟ ପୂର୍ବବତ କରନ୍ତୁ
+	Undo History	ପୂର୍ବବତ ଇତିହାସ
+	Undo {n} Actions	{n} ଟି କାର୍ଯ୍ୟ ପୂର୍ବବତ କରନ୍ତୁ
+	Unformatted Text	ଫର୍ମାଟ ବିହୀନ ଟେକ୍ସଟ
+	Union of intersections	ଛେଦର ସଂଯୋଗ
+	Union with Limits	ସୀମା ସହ ସଂଯୋଗ
+	Union with Lower Limit	ନିମ୍ନ ସୀମା ସହ ସଂଯୋଗ
+	Union with Plus	ଯୋଗ ଚିହ୍ନ ସହ ସଂଯୋଗ
+	Union with Subscript-Superscript Limits	ସବସ୍କ୍ରିପ୍ଟ-ସୁପରସ୍କ୍ରିପ୍ଟ ସୀମା ସହ ସଂଯୋଗ
+	Unions and Intersections	ସଂଯୋଗ ଓ ଛେଦ
+	Unit	ଏକକ
+	unite, combine	ଏକତ୍ର କରନ୍ତୁ, ଯୋଡ଼ନ୍ତୁ, ମିଶାନ୍ତୁ
+	United Kingdom	ଯୁକ୍ତରାଜ୍ୟ
+	United States	ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା
+	Unknown author	ଅଜଣା ଲେଖକ
+@msg	unknown decorative text style `{id}`	ଅଜଣା ସାଜସଜ୍ଜା ଟେକ୍ସଟ ଶୈଳୀ `{id}`
+	Unlink Citations	ଉଦ୍ଧୃତିର ଲିଙ୍କ ଭାଙ୍ଗନ୍ତୁ
+	Unlink Fields	ଫିଲ୍ଡର ଲିଙ୍କ ଭାଙ୍ଗନ୍ତୁ
+	Unlink\nCitations	ଉଦ୍ଧୃତିର\nଲିଙ୍କ ଭାଙ୍ଗନ୍ତୁ
+	Unlock Fields	ଫିଲ୍ଡ ଅନଲକ କରନ୍ତୁ
+	Unpin	ଅନପିନ କରନ୍ତୁ
+	Unpin {name}	{name} ଅନପିନ କରନ୍ତୁ
+	Unreadable	ପଢ଼ିହେଉନାହିଁ
+	Up Diagonal Dots	ଉପରମୁଖୀ ତେରଛା ବିନ୍ଦୁ
+	Update and Restart	ଅପଡେଟ କରି ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ
+	Update automatically	ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅପଡେଟ କରନ୍ତୁ
+	Update available	ଅପଡେଟ ଉପଲବ୍ଧ
+	Update check is not supported in the web browser.	ୱେବ ବ୍ରାଉଜରରେ ଅପଡେଟ ଯାଞ୍ଚ ସମର୍ଥିତ ନୁହେଁ।
+	Update checks are turned off in {app}.	{app} ରେ ଅପଡେଟ ଯାଞ୍ଚ ବନ୍ଦ ଅଛି।
+	Update Field	ଫିଲ୍ଡ ଅପଡେଟ କରନ୍ତୁ
+	Update fields before printing	ମୁଦ୍ରଣ ପୂର୍ବରୁ ଫିଲ୍ଡ ଅପଡେଟ କରନ୍ତୁ
+	Update Generated Lists	ପ୍ରସ୍ତୁତ ତାଲିକାଗୁଡ଼ିକ ଅପଡେଟ କରନ୍ତୁ
+	Update Index	ସୂଚକାଙ୍କ ଅପଡେଟ କରନ୍ତୁ
+	Update ready. Close {app} to install it.	ଅପଡେଟ ପ୍ରସ୍ତୁତ। ଏହାକୁ ଇନଷ୍ଟଲ କରିବାକୁ {app} ବନ୍ଦ କରନ୍ତୁ।
+	Update Style to Match Selection	ବଛାଯାଇଥିବା ଅଂଶ ଅନୁସାରେ ଶୈଳୀ ଅପଡେଟ କରନ୍ତୁ
+	Update Styles from Template	ଟେମ୍ପଲେଟରୁ ଶୈଳୀ ଅପଡେଟ କରନ୍ତୁ
+	Update Table	ସାରଣୀ ଅପଡେଟ କରନ୍ତୁ
+	Update to Match	ମେଳ ଖାଇବା ପରି ଅପଡେଟ କରନ୍ତୁ
+	Update to Match Selection	ବଛାଯାଇଥିବା ଅଂଶ ସହ ମେଳ ଖାଇବା ପରି ଅପଡେଟ କରନ୍ତୁ
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	ଏହି ୱିଣ୍ଡୋରେ ଅପଡେଟ ବନ୍ଦ ଅଛି: WordCraft ଅନ୍ୟ ଏକ ପ୍ରୋଗ୍ରାମର AppImage ସେଟିଂସ ସହ ଆରମ୍ଭ ହୋଇଥିଲା। ଅପଡେଟ କରିବାକୁ WordCraft କୁ ତାହାର ନିଜ ମେନୁ ଏଣ୍ଟ୍ରିରୁ ଆରମ୍ଭ କରନ୍ତୁ।
+	Updates have not been checked yet.	ଏପର୍ଯ୍ୟନ୍ତ ଅପଡେଟ ଯାଞ୍ଚ ହୋଇନାହିଁ।
+	URGENT	ଜରୁରୀ
+	Uruguay	ଉରୁଗୁଏ
+	US Business Card	US ବିଜନେସ କାର୍ଡ
+	Use "a" before a consonant sound	ବ୍ୟଞ୍ଜନ ଧ୍ୱନି ପୂର୍ବରୁ "a" ବ୍ୟବହାର କରନ୍ତୁ
+	Use "an" before a vowel sound	ସ୍ୱର ଧ୍ୱନି ପୂର୍ବରୁ "an" ବ୍ୟବହାର କରନ୍ତୁ
+	Use a key combination with Ctrl, Alt or a function key.	Ctrl, Alt କିମ୍ବା ଏକ ଫଙ୍କସନ କୀ ସହ କୀ ମିଶ୍ରଣ ବ୍ୟବହାର କରନ୍ତୁ।
+	Use an Existing List…	ଥିବା ତାଲିକା ବ୍ୟବହାର କରନ୍ତୁ…
+	Use system setting	ସିଷ୍ଟମ ସେଟିଂ ବ୍ୟବହାର କରନ୍ତୁ
+	Use the browser's full screen (F11)	ବ୍ରାଉଜରର ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ ବ୍ୟବହାର କରନ୍ତୁ (F11)
+	Use the current style set and theme for all new documents?	ସମସ୍ତ ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ପାଇଁ ବର୍ତ୍ତମାନର ଶୈଳୀ ସେଟ ଓ ଥିମ ବ୍ୟବହାର କରିବେ?
+	Use the Insert key to switch overtype on and off	ଓଭରଟାଇପ ଚାଲୁ ଓ ବନ୍ଦ କରିବାକୁ Insert କୀ ବ୍ୟବହାର କରନ୍ତୁ
+	Use this formatting as the default for:	ଏହି ଫର୍ମାଟିଂକୁ ଯାହା ପାଇଁ ଡିଫଲ୍ଟ କରିବେ:
+	Use wildcards	ୱାଇଲ୍ଡକାର୍ଡ ବ୍ୟବହାର କରନ୍ତୁ
+	User Name	ବ୍ୟବହାରକାରୀ ନାମ
+	User name:	ବ୍ୟବହାରକାରୀ ନାମ:
+	User templates:	ବ୍ୟବହାରକାରୀ ଟେମ୍ପଲେଟ:
+	Variable	ଭେରିଏବଲ
+	Variable fonts	ଭେରିଏବଲ ଫଣ୍ଟ
+	Vector A	ଭେକ୍ଟର A
+	Vector AB	ଭେକ୍ଟର AB
+	Venezuela	ଭେନେଜୁଏଲା
+	Version History	ସଂସ୍କରଣ ଇତିହାସ
+	Version {version} ({build})	ସଂସ୍କରଣ {version} ({build})
+	Vertical alignment	ଭୂଲମ୍ବ ଆଲାଇନମେଣ୍ଟ
+	Vertical Bars	ଭୂଲମ୍ବ ବାର
+	Vertical Dots	ଭୂଲମ୍ବ ବିନ୍ଦୁ
+	Vertical guide	ଭୂଲମ୍ବ ଗାଇଡ
+	Vietnamese	ଭିଏତନାମୀ
+	View Alt Text…	ବିକଳ୍ପ ଟେକ୍ସଟ ଦେଖନ୍ତୁ…
+	View and edit the document's custom properties.	ଡକ୍ୟୁମେଣ୍ଟର କଷ୍ଟମ ଗୁଣଧର୍ମ ଦେଖନ୍ତୁ ଓ ସମ୍ପାଦନା କରନ୍ତୁ।
+	View Gridlines	ଗ୍ରିଡଲାଇନ ଦେଖନ୍ତୁ
+	View Side by Side	ପାଖାପାଖି ଦେଖନ୍ତୁ
+	View State	ଦୃଶ୍ୟ ସ୍ଥିତି
+	Viewing	ଦେଖିବା
+	Views	ଦୃଶ୍ୟ
+	Visibility {row}	ଦୃଶ୍ୟମାନତା {row}
+	Visual effects	ଦୃଶ୍ୟ ପ୍ରଭାବ
+	Vivid 200%	ଉଜ୍ଜ୍ୱଳ 200%
+	Volume	ଖଣ୍ଡ
+	Volume Integral	ଆୟତନ ସମାକଳ
+	Volume Integral with Limits	ସୀମା ସହ ଆୟତନ ସମାକଳ
+	Volume Integral with Stacked Limits	ଉପର-ତଳ ସୀମା ସହ ଆୟତନ ସମାକଳ
+	v{running} to {version}	v{running} ରୁ {version}
+	Wait for the print job to finish submitting before closing.	ବନ୍ଦ କରିବା ପୂର୍ବରୁ ମୁଦ୍ରଣ କାର୍ଯ୍ୟ ପଠାଇବା ଶେଷ ହେବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରନ୍ତୁ।
+	Waiting for the save to finish…	ସେଭ ଶେଷ ହେବାକୁ ଅପେକ୍ଷା କରାଯାଉଛି…
+	Waiting for Zotero…	Zotero ପାଇଁ ଅପେକ୍ଷା କରାଯାଉଛି…
+	Warm cream	ଉଷ୍ମ କ୍ରିମ
+	Warm Gradient with Outline	ବାହ୍ୟରେଖା ସହ ଉଷ୍ମ ଗ୍ରାଡିଏଣ୍ଟ
+	Warnings ({n})	ଚେତାବନୀ ({n})
+	Washout	ଫିକା
+	Weather	ପାଣିପାଗ
+	Web Layout	ୱେବ ଲେଆଉଟ
+	Web page (*.html)	ୱେବ ପୃଷ୍ଠା (*.html)
+	Web\nLayout	ୱେବ\nଲେଆଉଟ
+	Wed	ବୁଧ
+	Welsh	ୱେଲସ
+	West	ପଶ୍ଚିମ
+	What's New	ନୂଆ କ'ଣ ଅଛି
+	When this document was first created	ଏହି ଡକ୍ୟୁମେଣ୍ଟ ପ୍ରଥମେ କେବେ ସୃଷ୍ଟି ହୋଇଥିଲା
+	When this document was most recently printed	ଏହି ଡକ୍ୟୁମେଣ୍ଟ ଶେଷଥର କେବେ ମୁଦ୍ରଣ ହୋଇଥିଲା
+	When this document was most recently saved	ଏହି ଡକ୍ୟୁମେଣ୍ଟ ଶେଷଥର କେବେ ସେଭ ହୋଇଥିଲା
+	When {app} is closed	{app} ବନ୍ଦ ହେବା ବେଳେ
+	White Space	ଖାଲି ସ୍ଥାନ
+	White space	ଖାଲି ସ୍ଥାନ
+	Who the document properties name as author	ଡକ୍ୟୁମେଣ୍ଟ ଗୁଣଧର୍ମରେ ଲେଖକ ଭାବେ କାହାର ନାମ ଅଛି
+	Whole document	ସମଗ୍ର ଡକ୍ୟୁମେଣ୍ଟ
+	Whole page	ସମଗ୍ର ପୃଷ୍ଠା
+	Whole Table	ସମଗ୍ର ସାରଣୀ
+	Whole words	ପୂର୍ଣ୍ଣ ଶବ୍ଦ
+	Whole words only	କେବଳ ପୂର୍ଣ୍ଣ ଶବ୍ଦ
+	Wide	ଚଉଡ଼ା
+	Widow/Orphan Control	ଏକୁଟିଆ ଲାଇନ ନିୟନ୍ତ୍ରଣ
+	Widow/Orphan control	ଏକୁଟିଆ ଲାଇନ ନିୟନ୍ତ୍ରଣ
+	Width and spacing	ଓସାର ଓ ବ୍ୟବଧାନ
+	With:	ଏହା ଦ୍ୱାରା:
+	Word 2003 XML Document (*.xml)	Word 2003 XML ଡକ୍ୟୁମେଣ୍ଟ (*.xml)
+	Word Count	ଶବ୍ଦ ସଂଖ୍ୟା
+	Word document	Word ଡକ୍ୟୁମେଣ୍ଟ
+	Word document (*.docx)	Word ଡକ୍ୟୁମେଣ୍ଟ (*.docx)
+	Word Left	ଏକ ଶବ୍ଦ ବାମକୁ
+	Word level	ଶବ୍ଦ ସ୍ତର
+	Word Right	ଏକ ଶବ୍ଦ ଡାହାଣକୁ
+	Word sources	Word ଉତ୍ସ
+	Word template	Word ଟେମ୍ପଲେଟ
+	Word XML Document (*.xml)	Word XML ଡକ୍ୟୁମେଣ୍ଟ (*.xml)
+	WordArt Styles	WordArt ଶୈଳୀ
+	WordCraft is now the default app for Word documents.	WordCraft ଏବେ Word ଡକ୍ୟୁମେଣ୍ଟ ପାଇଁ ଡିଫଲ୍ଟ ଆପ।
+	Words only	କେବଳ ଶବ୍ଦ
+	Work without a window	ୱିଣ୍ଡୋ ବିନା କାମ କରନ୍ତୁ
+	Wrap Text	ଟେକ୍ସଟ ୱ୍ରାପ କରନ୍ତୁ
+	Wrap Text Sides	ଟେକ୍ସଟ ୱ୍ରାପ ପାର୍ଶ୍ୱ
+	Wrap\nText	ଟେକ୍ସଟ\nୱ୍ରାପ କରନ୍ତୁ
+	Write & Insert Fields	ଫିଲ୍ଡ ଲେଖନ୍ତୁ ଓ ସନ୍ନିବେଶ କରନ୍ତୁ
+	Write a reply	ଏକ ଉତ୍ତର ଲେଖନ୍ତୁ
+	x bar	x ବାର
+	Yards	ଗଜ
+	Year	ବର୍ଷ
+	Yields	ଫଳ ଦିଏ
+	You can also right-click the count in the status bar to change it.	ଏହାକୁ ବଦଳାଇବାକୁ ଆପଣ ସ୍ଥିତି ବାରର ଗଣନାକୁ ଡାହାଣ-କ୍ଲିକ ମଧ୍ୟ କରିପାରିବେ।
+	Your languages	ଆପଣଙ୍କ ଭାଷା
+	Your own dictionary	ଆପଣଙ୍କ ନିଜ ଅଭିଧାନ
+	Your system has animation effects turned off.	ଆପଣଙ୍କ ସିଷ୍ଟମରେ ଆନିମେସନ ପ୍ରଭାବ ବନ୍ଦ ଅଛି।
+	Your system has animation effects turned on.	ଆପଣଙ୍କ ସିଷ୍ଟମରେ ଆନିମେସନ ପ୍ରଭାବ ଚାଲୁ ଅଛି।
+	Zoom to	ଏତିକି ଜୁମ କରନ୍ତୁ
+	zoom, magnify	ଜୁମ, ବଡ଼ କରି ଦେଖନ୍ତୁ
+	Zotero: cancelled	Zotero: ବାତିଲ ହେଲା
+	Zotero: done	Zotero: ସମାପ୍ତ
+	{added}; {count} couldn't be read: {names}	{added}; {count} ଟି ପଢ଼ାଯାଇପାରିଲା ନାହିଁ: {names}
+	{added}; {n} skipped (limit {max})	{added}; {n} ଟି ଛଡ଼ାଗଲା (ସୀମା {max})
+	{app} can't find “{text}”.	{app} “{text}” ଖୋଜି ପାଇଲା ନାହିଁ।
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} ବାରମ୍ବାର ଚେଷ୍ଟା କରୁଛି; ସେଭ ସଫଳ ନହେବା ପର୍ଯ୍ୟନ୍ତ, ଏହା ବନ୍ଦ ହେଲେ ପସନ୍ଦର ପରିବର୍ତ୍ତନ ହଜିଯିବ।
+	{app} updated to {version}.	{app} {version} କୁ ଅପଡେଟ ହେଲା।
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} ଲଞ୍ଚରରେ ବଛାଯାଇଥିବା ସଂସ୍କରଣ ଅନୁସରଣ କରେ, ତେଣୁ ଏହା ନିଜକୁ ଅପଡେଟ କରେ ନାହିଁ।
+	{app} {running} is the newest version.	{app} {running} ହେଉଛି ନୂତନତମ ସଂସ୍କରଣ।
+	{app} {version} is available with the latest features and bug fixes.	ନୂତନତମ ସୁବିଧା ଓ ତ୍ରୁଟି ସଂଶୋଧନ ସହ {app} {version} ଉପଲବ୍ଧ।
+	{chars} characters	{chars} ଅକ୍ଷର
+	{chars} characters (no spaces)	{chars} ଅକ୍ଷର (ସ୍ପେସ ବିନା)
+	{cols}×{rows} Table	{cols}×{rows} ସାରଣୀ
+	{columns}x{rows} Table	{columns}x{rows} ସାରଣୀ
+	{count} is not a valid count	{count} ଏକ ବୈଧ ଗଣନା ନୁହେଁ
+	{count} items highlighted	{count} ଟି ଆଇଟମ ହାଇଲାଇଟ ହେଲା
+	{count} of {total} pages will print	{total} ରୁ {count} ଟି ପୃଷ୍ଠା ମୁଦ୍ରଣ ହେବ
+	{count} of {total} recipients will be merged.	{total} ରୁ {count} ଜଣ ପ୍ରାପ୍ତକର୍ତ୍ତା ମର୍ଜ ହେବେ।
+	{c} of {n}{more}	{c} / {n}{more}
+	{distance} above centre	କେନ୍ଦ୍ରରୁ {distance} ଉପରେ
+	{distance} below centre	କେନ୍ଦ୍ରରୁ {distance} ତଳେ
+	{distance} left of centre	କେନ୍ଦ୍ରରୁ {distance} ବାମରେ
+	{distance} right of centre	କେନ୍ଦ୍ରରୁ {distance} ଡାହାଣରେ
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	{family} ଏହି କମ୍ପ୍ୟୁଟରରେ ଇନଷ୍ଟଲ ହୋଇନାହିଁ, ତେଣୁ ଏହାର ଟେକ୍ସଟ {face} ରେ ଦେଖାଯାଉଛି। ଲାଇନ ବିରାମ ଓ ପୃଷ୍ଠା ସଂଖ୍ୟା ଡକ୍ୟୁମେଣ୍ଟ ତିଆରି ହୋଇଥିବା ସ୍ଥାନଠାରୁ ଅଲଗା ହୋଇପାରେ।
+	{field} must be from {min} to {max}	{field} {min} ରୁ {max} ମଧ୍ୟରେ ହେବା ଆବଶ୍ୟକ
+	{field}, record {n}	{field}, ରେକର୍ଡ {n}
+	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} ଏହି କମ୍ପ୍ୟୁଟରରେ ଇନଷ୍ଟଲ ହୋଇନାହିଁ, ତେଣୁ ଏହାର ଟେକ୍ସଟ {shown} ରେ ଦେଖାଯାଏ। ଡକ୍ୟୁମେଣ୍ଟ ଯେଉଁଠାରେ ତିଆରି ହୋଇଥିଲା ସେଠାଠାରୁ ଲାଇନ ବିରାମ ଓ ପୃଷ୍ଠା ସଂଖ୍ୟା ଅଲଗା ହୋଇପାରେ। ଆପଣଙ୍କ ପାଖରେ ଫଣ୍ଟ ଫାଇଲ ଥିଲେ, ଏହି ତାଲିକାର ଶେଷରେ ଥିବା ଫଣ୍ଟ ଯୋଡ଼ନ୍ତୁ… ଦ୍ୱାରା ଏହାକୁ ଯୋଡ଼ନ୍ତୁ।
+	{group} settings	{group} ସେଟିଂସ
+	{key}+Click to follow link	ଲିଙ୍କ ଖୋଲିବାକୁ {key}+କ୍ଲିକ କରନ୍ତୁ
+	{label} label	{label} ଲେବଲ
+	{label} options	{label} ବିକଳ୍ପ
+	{language} (default)	{language} (ଡିଫଲ୍ଟ)
+	{language} (dictionary unreadable)	{language} (ଅଭିଧାନ ପଢ଼ାଯାଇପାରୁନାହିଁ)
+	{language} (no dictionary)	{language} (ଅଭିଧାନ ନାହିଁ)
+	{language} is now the document's default language.	{language} ଏବେ ଡକ୍ୟୁମେଣ୍ଟର ଡିଫଲ୍ଟ ଭାଷା।
+	{language} proofing isn't installed.	{language} ପ୍ରୁଫିଂ ଇନଷ୍ଟଲ ହୋଇନାହିଁ।
+	{language}: no dictionary found	{language}: କୌଣସି ଅଭିଧାନ ମିଳିଲା ନାହିଁ
+	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft ଏପର୍ଯ୍ୟନ୍ତ ଏହି ଭାଷାରେ ବନାନ କିମ୍ବା ବ୍ୟାକରଣ ଯାଞ୍ଚ କରେ ନାହିଁ।
+	{language}: {file} (unreadable: {reason})	{language}: {file} (ପଢ଼ାଯାଇପାରୁନାହିଁ: {reason})
+	{names} and {n} more	{names} ଓ ଆଉ {n} ଟି
+	{name}   {height} × {width} in	{name}   {height} × {width} ଇଞ୍ଚ
+	{name}   {height} × {width} mm	{name}   {height} × {width} ମିମି
+	{name}  {size} all	{name}  {size} ସବୁ
+	{name} (missing)	{name} (ଅନୁପସ୍ଥିତ)
+	{name} in degrees	{name} ଡିଗ୍ରୀରେ
+	{name} margins	{name} ମାର୍ଜିନ
+	{name} opacity	{name} ଅପାରଦର୍ଶିତା
+	{name} options	{name} ବିକଳ୍ପ
+	{name} vertical	{name} ଭୂଲମ୍ବ
+	{name} wasn't found.	{name} ମିଳିଲା ନାହିଁ।
+	{n} cm	{n} ସେମି
+	{n} col	{n} ସ୍ତମ୍ଭ
+@plural	{n} day ago|{n} days ago	{n} ଦିନ ପୂର୍ବେ|{n} ଦିନ ପୂର୍ବେ
+	{n} entries marked.	{n} ଟି ଏଣ୍ଟ୍ରି ଚିହ୍ନିତ ହେଲା।
+	{n} ft	{n} ଫୁଟ
+@plural	{n} h ago|{n} h ago	{n} ଘଣ୍ଟା ପୂର୍ବେ|{n} ଘଣ୍ଟା ପୂର୍ବେ
+@plural	{n} hour ago|{n} hours ago	{n} ଘଣ୍ଟା ପୂର୍ବେ|{n} ଘଣ୍ଟା ପୂର୍ବେ
+	{n} hyphens	{n} ଟି ହାଇଫେନ
+	{n} in	{n} ଇଞ୍ଚ
+	{n} letters	{n} ଟି ଅକ୍ଷର
+	{n} lines	{n} ଲାଇନ
+	{n} match	{n} ଟି ମେଳ
+	{n} matches	{n} ଟି ମେଳ
+	{n} min	{n} ମିନିଟ
+@plural	{n} min ago|{n} min ago	{n} ମିନିଟ ପୂର୍ବେ|{n} ମିନିଟ ପୂର୍ବେ
+@plural	{n} minute ago|{n} minutes ago	{n} ମିନିଟ ପୂର୍ବେ|{n} ମିନିଟ ପୂର୍ବେ
+	{n} mm	{n} ମିମି
+@plural	{n} month ago|{n} months ago	{n} ମାସ ପୂର୍ବେ|{n} ମାସ ପୂର୍ବେ
+	{n} of {total}	{n} / {total}
+	{n} pica	{n} ପାଇକା
+@plural	{n} reply|{n} replies	{n} ଟି ଉତ୍ତର|{n} ଟି ଉତ୍ତର
+	{n} yd	{n} ଗଜ
+@plural	{n} year ago|{n} years ago	{n} ବର୍ଷ ପୂର୍ବେ|{n} ବର୍ଷ ପୂର୍ବେ
+	{n}/in	{n}/ଇଞ୍ଚ
+	{selected} of {chars} characters	{chars} ରୁ {selected} ଅକ୍ଷର
+	{selected} of {chars} characters (no spaces)	{chars} ରୁ {selected} ଅକ୍ଷର (ସ୍ପେସ ବିନା)
+	{selected} of {words} words	{words} ରୁ {selected} ଶବ୍ଦ
+	{shown} of {n} results. Keep typing to narrow them.	{n} ଟି ଫଳାଫଳରୁ {shown} ଟି। କମାଇବାକୁ ଟାଇପ କରିବା ଜାରି ରଖନ୍ତୁ।
+	{status} (not compared: {items})	{status} (ତୁଳନା ହୋଇନାହିଁ: {items})
+	{tab}, modified	{tab}, ସଂଶୋଧିତ
+	{title} settings	{title} ସେଟିଂସ
+	{title} — Edited	{title} — ସମ୍ପାଦିତ
+	{width} × {height} at {x}, {y}	{x}, {y} ରେ {width} × {height}
+	{width} × {height} mm	{width} × {height} ମିମି
+	{width} × {height} pixels	{width} × {height} ପିକ୍ସେଲ
+	{words} words	{words} ଶବ୍ଦ
+	“{text}” ({row}, {series}) isn't a number.	“{text}” ({row}, {series}) ଏକ ସଂଖ୍ୟା ନୁହେଁ।
+	…and {n} more	…ଓ ଆଉ {n} ଟି

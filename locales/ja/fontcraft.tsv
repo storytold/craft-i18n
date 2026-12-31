@@ -1,0 +1,981 @@
+# Japanese (ja) interface catalog for FontCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+	Library sidebar	ライブラリのサイドバー
+	Resize sidebar	サイドバーの幅を変更
+	Library actions	ライブラリの操作
+	Places	場所
+	All Fonts	すべてのフォント
+	Recently Added	最近追加
+	Favourites	お気に入り
+	Collections	コレクション
+	Smart Filters	スマートフィルター
+	Tags	タグ
+	Folders	フォルダー
+	Online	オンライン
+	Google Fonts and Noto	Google Fonts と Noto
+	Add Folder…	フォルダーを追加…
+	Add a Folder of Fonts	フォントのフォルダーを追加
+	Remove from Library…	ライブラリから削除…
+	Remove {folder} from the library?	{folder} をライブラリから削除しますか？
+	The folder and its fonts stay on your computer. Collections, tags and favourites keep their fonts, and get them back if you add the folder again.	フォルダーとそのフォントはコンピューターに残ります。コレクション、タグ、お気に入りはフォントを保持し、フォルダーを再び追加すると元に戻ります。
+	Unavailable	利用不可
+@plural	{n} folder can't be reached. Its fonts stay in the library as they were until it is back.|{n} folders can't be reached. Their fonts stay in the library as they were until they are back.	{n} 個のフォルダーにアクセスできません。そのフォントは、フォルダーが戻るまでライブラリにそのまま残ります。
+	Reading fonts: {done} of {total}	フォントを読み込み中: {done} / {total}
+	Your library data couldn't be read	ライブラリのデータを読み込めませんでした
+	Folders, collections, tags and favourites can't be changed until you choose: restore the last backup, or start over with an empty library. The current file is kept beside it.	選択するまで、フォルダー、コレクション、タグ、お気に入りは変更できません。最後のバックアップを復元するか、空のライブラリで最初からやり直してください。現在のファイルはその横に残されます。
+	Restore Backup	バックアップを復元
+	Start Over	最初からやり直す
+	That didn't work: {error}	うまくいきませんでした: {error}
+	The library couldn't be changed: {error}	ライブラリを変更できませんでした: {error}
+	the library data can't be changed until you restore the backup or start over	バックアップを復元するか最初からやり直すまで、ライブラリのデータは変更できません
+	there is no backup to restore	復元できるバックアップがありません
+	the backup can't be read either	バックアップも読み込めません
+	Only folders can be added to the library.	ライブラリに追加できるのはフォルダーだけです。
+	Add to the library	ライブラリに追加
+	No font folders yet	フォントのフォルダーがまだありません
+	Add a folder of fonts, or drop one here. The fonts stay where they are.	フォントのフォルダーを追加するか、ここにドロップしてください。フォントは元の場所に残ります。
+	No fonts here	フォントがありません
+	Font families	フォントファミリー
+@plural	{n} style|{n} styles	{n} スタイル
+	Library toolbar	ライブラリのツールバー
+	Search the library	ライブラリを検索
+	Name A–Z	名前 A–Z
+	Name Z–A	名前 Z–A
+	Recently added	最近追加
+	Most styles	スタイル数順
+	New Smart Filter…	新規スマートフィルター…
+	Smart filter	スマートフィルター
+	{name} copy	{name} のコピー
+	Delete the smart filter {name}?	スマートフィルター「{name}」を削除しますか？
+	The fonts stay in your library.	フォントはライブラリに残ります。
+	Save Search as Smart Filter…	検索をスマートフィルターとして保存…
+	Type something in the search field first.	先に検索フィールドに入力してください。
+	The library data can't be changed until you restore the backup or start over.	バックアップを復元するか最初からやり直すまで、ライブラリのデータは変更できません。
+	Give the filter a name.	フィルターに名前を付けてください。
+	New Smart Filter	新規スマートフィルター
+	Edit Smart Filter	スマートフィルターを編集
+	Match	条件
+	All rules	すべての条件
+	Any rule	いずれかの条件
+	Designer	デザイナー
+	Foundry	ファウンドリ
+	Class	分類
+	Automatic tag	自動タグ
+	Tag	タグ
+	Collection	コレクション
+	Script	文字体系
+	File format	ファイル形式
+	Variable font	バリアブルフォント
+	Favourite	お気に入り
+	Number of styles	スタイル数
+	Date added	追加日
+	is	次と一致
+	is not	次と一致しない
+	contains	次を含む
+	does not contain	次を含まない
+	is before	次より前
+	is after	次より後
+	is fewer than	次より少ない
+	is more than	次より多い
+	Mac suitcase	Mac スーツケース
+	a date	日付
+	days ago	日前
+	Kind of date	日付の種類
+	YYYY-MM-DD	YYYY-MM-DD
+	Add Rule	条件を追加
+	Remove Rule	条件を削除
+	A rule this version doesn't know	このバージョンでは扱えない条件です
+	This comparison isn't known to this version.	この比較方法はこのバージョンでは扱えません。
+	This comparison doesn't apply to this field.	この比較方法はこのフィールドには使えません。
+	This value doesn't fit the field.	この値はフィールドに合いません。
+	Nothing has that name.	その名前のものはありません。
+@plural	{n} family matches|{n} families match	{n} 件のファミリーが一致
+	Sample text	サンプルテキスト
+	Each family's own sample	ファミリーごとのサンプル
+	Tiles	タイル
+	Too large to preview	大きすぎてプレビューできません
+	Can't be previewed	プレビューできません
+	{family} styles	{family} のスタイル
+	This family has no styles.	このファミリーにはスタイルがありません。
+	An active font's file can't be moved or renamed. Deactivate it first.	有効なフォントのファイルは移動も名前の変更もできません。先に無効にしてください。
+	Can't be used: the file is damaged.	使用できません: ファイルが破損しています。
+	Details of {family}	{family} の詳細
+	the file header or a table directory can't be read	ファイルのヘッダーまたはテーブルディレクトリを読み込めません
+	it lists far more tables than a font has	フォントとしてはテーブルの数が多すぎます
+	the {table} table lies outside the file	{table} テーブルがファイルの範囲外にあります
+	the {first} and {second} tables share bytes	{first} テーブルと {second} テーブルがバイトを共有しています
+	the {table} table is missing	{table} テーブルがありません
+	the file has no glyph data	ファイルにグリフデータがありません
+	the {table} table can't be read	{table} テーブルを読み込めません
+	the header lacks the font magic number	ヘッダーにフォントのマジックナンバーがありません
+	the units per em, {units}, are out of range	ユニット/em の値 {units} が範囲外です
+	the glyph locations go backwards	グリフの位置が逆順になっています
+	the glyph locations point past the end of the glyph table	グリフの位置がグリフテーブルの末尾を超えています
+	the tables disagree on how many glyphs there are	テーブル間でグリフ数が一致しません
+	the character map points to glyphs that don't exist	文字マップが存在しないグリフを指しています
+	it has no PostScript name	PostScript 名がありません
+	its PostScript name is not valid	PostScript 名が正しくありません
+	the checksum of the {table} table is wrong	{table} テーブルのチェックサムが正しくありません
+	the file's checksum adjustment is wrong	ファイルのチェックサム調整値が正しくありません
+	it has no family name for Windows	Windows 用のファミリー名がありません
+	it has no version	バージョンがありません
+	Font family	フォントファミリー
+	Collection or tag	コレクションまたはタグ
+	New Collection	新規コレクション
+	New Tag	新規タグ
+	Colour {n}	カラー {n}
+	Delete the collection {name}?	コレクション「{name}」を削除しますか？
+	Delete the tag {name}?	タグ「{name}」を削除しますか？
+@plural	It holds {n} font. The font stays in the library.|It holds {n} fonts. The fonts stay in the library.	{n} 個のフォントが含まれています。フォントはライブラリに残ります。
+	Add to Collection	コレクションに追加
+	New Collection…	新規コレクション…
+	New Tag…	新規タグ…
+	Remove from This Collection	このコレクションから削除
+	Remove from This Tag	このタグから削除
+	Add to Favourites	お気に入りに追加
+	Remove from Favourites	お気に入りから削除
+	Partly in this collection	一部がこのコレクションに含まれています
+	Partly with this tag	一部にこのタグが付いています
+	The library data is read-only until you restore the backup or start over.	バックアップを復元するか最初からやり直すまで、ライブラリのデータは読み取り専用です。
+	Serif	セリフ
+	Slab	スラブ
+	Sans	サンセリフ
+	Handwritten	手書き
+	Blackletter	ブラックレター
+	Decorative	装飾
+	Variable	バリアブル
+	Heavy	ヘビー
+	Condensed	コンデンスド
+	Wide	ワイド
+	High contrast	ハイコントラスト
+	Monoline	モノライン
+	Large x-height	大きい x ハイト
+	Small x-height	小さい x ハイト
+	Add {family} to Favourites	{family} をお気に入りに追加
+	Remove {family} from Favourites	{family} をお気に入りから削除
+	Matching places	一致する場所
+	Search also finds	検索対象
+	Collections, tags and folders	コレクション、タグ、フォルダー
+	{name} {count}	{name} {count}
+	Collection: {name}	コレクション: {name}
+	Tag: {name}	タグ: {name}
+	Smart filter: {name}	スマートフィルター: {name}
+	Folder: {name}	フォルダー: {name}
+	 · 	 · 
+@plural	{n} family|{n} families	{n} ファミリー
+@plural	{n} selected|{n} selected	{n} 件選択
+	Needs Attention	要確認
+	Activate	有効にする
+	Deactivate	無効にする
+	Activate {family}	{family} を有効にする
+	Deactivate {family}	{family} を無効にする
+	{on}/{total}	{on}/{total}
+	{on} of {total} styles active	{total} スタイル中 {on} が有効
+	Installed	インストール済み
+	Installed on this computer	このコンピューターにインストール済み
+	Needs attention: some wanted styles aren't active	要確認: 必要なスタイルの一部が有効になっていません
+	Changing activation	有効状態を変更中
+	Another copy of FontCraft is managing activation.	別の FontCraft が有効化を管理しています。
+	Activation can't be changed: {reason}	有効状態を変更できません: {reason}
+	Font activation isn't available: {reason}	フォントの有効化は利用できません: {reason}
+@plural	{n} font activated|{n} fonts activated	{n} 個のフォントを有効にしました
+@plural	{n} font deactivated|{n} fonts deactivated	{n} 個のフォントを無効にしました
+@plural	{n} skipped|{n} skipped	{n} 件スキップ
+	, 	、
+	Activation	有効化
+	Partly active	一部が有効
+	Inactive	無効
+	Waiting	待機中
+	Conflict	競合
+	Damaged	破損
+	Fonts Need a Decision	フォントの扱いを選択
+	These fonts have the same name as a font on this computer or in this request. Choose what to do with each. The other fonts in the request are already done.	これらのフォントは、このコンピューターまたはこの操作内のフォントと同じ名前です。それぞれの扱いを選んでください。この操作内のほかのフォントは処理済みです。
+@plural	{n} font needs a decision|{n} fonts need a decision	{n} 個のフォントの扱いを選択してください
+	In your library: {detail}	ライブラリ内: {detail}
+	Already on this system: {detail}	このシステムに既にあります: {detail}
+	Active from your library: {detail}	ライブラリから有効: {detail}
+	shipped with the system	システムに付属
+	font store	フォントストア
+	installed by you or another app	ユーザーまたは別のアプリがインストール
+	Blocked: the system ships a font with this name, so this one can't be activated.	ブロック: システムに同じ名前のフォントが付属しているため、このフォントは有効にできません。
+	Skip	スキップ
+	Activate anyway	それでも有効にする
+	Keep the active one	有効なほうを残す
+	Use this one	こちらを使う
+	Choice for {font}	{font} の選択
+	Apply to all like this	同様のものすべてに適用
+	{font}: several files in this request have this name. Only one can be active.	{font}: この操作内の複数のファイルが同じ名前です。有効にできるのは 1 つだけです。
+	Use one of the files for {font}	{font} に使うファイルを 1 つ選択
+	Damaged files	破損したファイル
+	These files can't be activated.	これらのファイルは有効にできません。
+@plural	{n} active font is waiting for a folder that isn't connected.|{n} active fonts are waiting for a folder that isn't connected.	{n} 個の有効なフォントが、接続されていないフォルダーを待っています。
+	{folder} is connected again. Its active fonts are on.	{folder} が再び接続されました。有効なフォントはオンになっています。
+@plural	{n} active font's file is gone from the library.|{n} active fonts' files are gone from the library.	{n} 個の有効なフォントのファイルがライブラリから失われました。
+@plural	{n} font is blocked: its file is damaged, or it would replace a font the system ships.|{n} fonts are blocked: their files are damaged, or they would replace fonts the system ships.	{n} 個のフォントがブロックされました。ファイルが破損しているか、システムに付属するフォントを置き換えてしまうためです。
+@plural	{n} font wasn't found in the library.|{n} fonts weren't found in the library.	{n} 個のフォントがライブラリに見つかりませんでした。
+@plural	{n} font couldn't be activated.|{n} fonts couldn't be activated.	{n} 個のフォントを有効にできませんでした。
+	Activation changes couldn't be saved: {error}	有効状態の変更を保存できませんでした: {error}
+	Activation is read-only	有効化は読み取り専用です
+	The record of active fonts can't be used ({reason}). Fonts can't be activated or deactivated until you restore its backup.	有効なフォントの記録を使用できません ({reason})。バックアップを復元するまで、フォントの有効化と無効化はできません。
+	Active fonts stay on until you log out; the app turns them back on when it starts. Deactivating a font turns it off at once.	有効なフォントは、ログアウトするまでオンのままです。アプリは起動時にそれらを再びオンにします。フォントを無効にすると、すぐにオフになります。
+	Active fonts stay on across restarts. Deactivating a font turns it off at once.	有効なフォントは、再起動してもオンのままです。フォントを無効にすると、すぐにオフになります。
+	Deactivate all fonts when the app quits	アプリの終了時にすべてのフォントを無効にする
+	Deactivate All Now	今すぐすべて無効にする
+	Library panes	ライブラリのペイン
+	Resize details	詳細の幅を変更
+	Search bar	検索バー
+	The fonts of the Craft App Suite, and the font collections to add to them.	Craft App Suite のフォントと、追加できるフォントコレクション。
+	Sort and Filter	並べ替えと絞り込み
+	Samples	サンプル
+@plural	{n} active font in this folder will be deactivated.|{n} active fonts in this folder will be deactivated.	このフォルダー内の {n} 個の有効なフォントが無効になります。
+	Swap Colours	カラーを入れ替え
+	Start	先頭
+	Centre	中央
+	End	末尾
+	Add › New Collection	追加 › 新規コレクション
+	Saved searches go here	保存した検索がここに入ります
+	Drag fonts onto a tag	フォントをタグにドラッグ
+	Add › Add Folder	追加 › フォルダーを追加
+	Details tabs	詳細のタブ
+	Family	ファミリー
+	Collections and tags	コレクションとタグ
+	Active in all apps	すべてのアプリで有効
+	Not active	無効
+	Installed — always available	インストール済み — 常に利用可能
+@plural	Waiting: {n} wanted style isn't active|Waiting: {n} wanted styles aren't active	待機中: 必要な {n} スタイルが有効になっていません
+	Added	追加
+	Looks	外観
+	PostScript name	PostScript 名
+	File size	ファイルサイズ
+	Copy PostScript Name	PostScript 名をコピー
+	Integrity	整合性
+	Technical notes	技術情報
+	No problems found	問題は見つかりませんでした
+	No fonts in this collection yet	このコレクションにはまだフォントがありません
+	No fonts have this tag yet	このタグが付いたフォントはまだありません
+	Drag fonts onto it in the sidebar.	サイドバーからフォントをここにドラッグしてください。
+	No favourites yet	お気に入りはまだありません
+	Mark a family with the star to find it here.	ファミリーに星を付けると、ここに表示されます。
+	No active fonts	有効なフォントがありません
+	Activate a family with its circle.	ファミリーの丸印で有効にします。
+	Latin	ラテン文字
+	Greek	ギリシャ文字
+	Cyrillic	キリル文字
+	Armenian	アルメニア文字
+	Georgian	ジョージア文字
+	Hebrew	ヘブライ文字
+	Arabic	アラビア文字
+	Devanagari	デーヴァナーガリー
+	Bengali	ベンガル文字
+	Gurmukhi	グルムキー文字
+	Gujarati	グジャラーティー文字
+	Odia	オディア文字
+	Tamil	タミル文字
+	Telugu	テルグ文字
+	Kannada	カンナダ文字
+	Malayalam	マラヤーラム文字
+	Thai	タイ文字
+	Lao	ラオ文字
+	Tibetan	チベット文字
+	Myanmar	ミャンマー文字
+	Khmer	クメール文字
+	Sinhala	シンハラ文字
+	Ethiopic	エチオピア文字
+	Hangul	ハングル
+	Hiragana	ひらがな
+	Katakana	カタカナ
+	Han	漢字
+	Math	数学記号
+	Emoji	絵文字
+	Features	機能
+	{size} pt: {text}	{size} pt: {text}
+	Axes	軸
+	Reading the axes	軸の読み取り
+	The axes of this style could not be read.	このスタイルの軸を読み取れませんでした。
+	COLR v{version}	COLR v{version}
+@plural	{n} palette|{n} palettes	{n} パレット
+	Bitmap (sbix)	ビットマップ (sbix)
+	Bitmap (CBDT)	ビットマップ (CBDT)
+	SVG (not shown)	SVG (非表示)
+	{name} ({count})	{name} ({count})
+	By Script	文字体系別
+	This font has no features to turn on	このフォントにはオンにできる機能がありません
+	Lining figures	ライニング数字
+	Oldstyle figures	オールドスタイル数字
+	Proportional figures	プロポーショナル数字
+	Tabular figures	等幅数字
+	Slashed zero	スラッシュ付きゼロ
+	Small capitals	スモールキャップ
+	Capitals to small capitals	大文字をスモールキャップに
+	Petite capitals	プチキャップ
+	Capitals to petite capitals	大文字をプチキャップに
+	Case-sensitive forms	大文字用字形
+	Titling	タイトル用字形
+	Standard ligatures	標準合字
+	Discretionary ligatures	任意合字
+	Historical ligatures	歴史的合字
+	Contextual alternates	文脈依存の代替字形
+	Stylistic alternates	スタイル代替字形
+	Swashes	スワッシュ
+	Contextual swashes	文脈スワッシュ
+	Historical forms	歴史的字形
+	Alternate annotation forms	注釈用代替字形
+	Stylistic set {number}	スタイルセット {number}
+	Character variant {number}	字体バリアント {number}
+	Reset Text	テキストをリセット
+	Comparison controls	比較のコントロール
+	{family}, {style}	{family}、{style}
+	Style of {family}	{family} のスタイル
+	Remove {family} from the comparison	{family} を比較から外す
+	A comparison holds at most {most} families.	比較できるファミリーは最大 {most} 件です。
+@plural	Comparing {n} family|Comparing {n} families	{n} ファミリーを比較中
+@plural	{n} family added to the comparison|{n} families added to the comparison	{n} ファミリーを比較に追加しました
+@plural	{n} family removed from the comparison|{n} families removed from the comparison	{n} ファミリーを比較から外しました
+	{family} moved to place {at} of {total}	{family} を {total} 件中 {at} 番目に移動しました
+	Comparison cleared	比較をクリアしました
+	Find a glyph	グリフを探す
+	Character, U+0026 or name	文字、U+0026、または名前
+	Extra glyphs	追加のグリフ
+	Matches for “{query}”	「{query}」の一致
+	No glyphs in this category	このカテゴリーにグリフはありません
+	This font's glyphs can't be shown: its file can't be read or is too large.	このフォントのグリフを表示できません: ファイルを読み込めないか、大きすぎます。
+	This glyph has no character of its own, so it can't be copied as text.	このグリフには専用の文字がないため、テキストとしてコピーできません。
+	Copied “{text}”	「{text}」をコピーしました
+	Glyph	グリフ
+	Comparison layout	比較のレイアウト
+	No {feature}	{feature} なし
+	{family}, {style}, {note}	{family}、{style}、{note}
+	Web Download	Web ダウンロード
+	Installed fonts are always available	インストール済みのフォントは常に利用できます
+	No installed fonts here	インストール済みのフォントはここにありません
+	Fonts installed on this computer show here.	このコンピューターにインストールしたフォントがここに表示されます。
+	{folder} ({parent})	{folder} ({parent})
+	{installed}/{total}	{installed}/{total}
+	{installed} of {total} families installed	{total} ファミリー中 {installed} がインストール済み
+	Sans serif	サンセリフ
+	Script & handwriting	スクリプトと手書き
+	Symbols & icons	シンボルとアイコン
+	Maths	数学
+	Chinese	中国語
+	No main script	主要な文字体系なし
+	Clear Filters	絞り込みを解除
+@plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden	シンボル、数学、絵文字のフォント {n} 個を非表示
+@plural	{n} family shown|{n} families shown	{n} ファミリーを表示中
+	Main script	主要な文字体系
+	Compare mode on: click a family to add it or take it out	比較モードがオン: ファミリーをクリックして追加または除外します
+	Compare mode off	比較モードがオフ
+	Click families in the list to compare them.	一覧のファミリーをクリックして比較します。
+	In the comparison, {at} of {total}	比較内の位置: {total} 件中 {at}
+	Filters	絞り込み
+	Sample bar	サンプルバー
+	Type to preview…	入力してプレビュー…
+	{shown} of {families}	{families} 中 {shown}
+	Copy Name	名前をコピー
+	Google Fonts	Google Fonts
+	Symbols, maths & emoji	シンボル、数学、絵文字
+	Any language	すべての言語
+	Monospaced	等幅
+	Has italics	イタリックあり
+	Filters set	絞り込み中
+@plural	{n} font can't show this text|{n} fonts can't show this text	{n} 個のフォントはこのテキストを表示できません
+	Show them	表示
+	Hide them	非表示
+@plural	Missing {n} character|Missing {n} characters	{n} 文字が不足
+	Only fonts with every character	すべての文字があるフォントのみ
+	Widen	広げる
+	Back to list	一覧に戻る
+@plural	{n} character|{n} characters	{n} 文字
+@plural	{n} extra glyph|{n} extra glyphs	追加のグリフ {n} 個
+	Glyph {gid}	グリフ {gid}
+	Selected glyph	選択したグリフ
+	Copy Character	文字をコピー
+	Copy Code Point	コードポイントをコピー
+	Copy HTML Entity	HTML 実体参照をコピー
+	Copy Glyph Name	グリフ名をコピー
+	Sample	サンプル
+	Your text	テキスト
+	Contextual ligatures	文脈依存合字
+	Numerators	分子
+	Denominators	分母
+	Scientific inferiors	科学用下付き
+	Test	テスト
+	Waterfall	ウォーターフォール
+	Show default below	下に既定を表示
+@plural	{n} feature in {family}|{n} features in {family}	{family} の {n} 機能
+	Features are switches built into the font file. Select one to learn what it does, then tick it to see the change.	機能は、フォントファイルに組み込まれたスイッチです。選ぶと働きが分かり、チェックを入れると変化を確認できます。
+	Ligatures & contextual	合字と文脈
+	Numerals	数字
+	Capitals & case	大文字と大小文字
+	Stylistic sets & variants	スタイルセットとバリアント
+	Use {row}	{row} を使う
+	On by default	既定でオン
+	Use it for:	用途:
+	Feature sample	機能のサンプル
+	Without {tag}	{tag} なし
+	With {tag}	{tag} あり
+	CSS for the ticked features	チェックした機能の CSS
+	Reset to defaults	既定に戻す
+	Copy CSS	CSS をコピー
+	Sets figures at the height of capitals, all standing on the baseline.	数字を大文字と同じ高さにし、すべてベースライン上に揃えます。
+	Tables, forms and text in capitals, where figures should line up with the letters around them.	表、書式、大文字のテキストなど、数字を周囲の文字と揃えたい場面。
+	Sets figures with rising and falling strokes, like lowercase letters, so they blend into running text.	小文字のように上下に突き出す数字にし、本文になじませます。
+	Body text with dates and numbers, where lining figures would stand out.	日付や数字を含む本文。ライニング数字だと目立ってしまう場合。
+	Gives each figure its own width, so a narrow 1 takes less room than a wide 0.	数字ごとに異なる幅にします。細い 1 は幅広の 0 より狭くなります。
+	Numbers in running text, where even spacing reads better than aligned columns.	本文中の数字。桁を揃えるより均等な間隔のほうが読みやすい場合。
+	Gives every figure the same width, so digits line up in columns.	すべての数字を同じ幅にし、桁が縦にそろうようにします。
+	Tables, prices, timers and any numbers that change in place or must align.	表、価格、タイマーなど、その場で変わる数字や桁を揃えたい数字。
+	Draws zero with a slash or a dot, so it can't be taken for the capital O.	ゼロにスラッシュまたは点を付け、大文字の O と区別できるようにします。
+	Codes, serial numbers and data where 0 and O must be told apart.	コード、シリアル番号、データなど、0 と O を区別したい場面。
+	Turns figures around a slash, such as 1/2, into one fraction with a small numerator and denominator.	3/4 のようにスラッシュで区切られた数字を、小さな分子と分母による 1 つの分数にします。
+	Recipes, measurements and any text that writes fractions with a slash.	レシピ、寸法など、スラッシュで分数を書くテキスト。
+	Sets figures as the small figures that stand above a fraction bar.	分数線の上に置く小さな数字にします。
+	Building fractions by hand, together with denominators.	分母と組み合わせて分数を手作業で組むとき。
+	Sets figures as the small figures that stand below a fraction bar.	分数線の下に置く小さな数字にします。
+	Building fractions by hand, together with numerators.	分子と組み合わせて分数を手作業で組むとき。
+	Sets figures small and lowered below the baseline.	数字を小さくし、ベースラインより下げます。
+	Chemical formulas such as H2O and scientific notation.	H2O などの化学式や科学表記。
+	Swaps characters for small raised forms the designer drew for the purpose.	文字を、デザイナーがその用途のために描いた小さな上付き字形に置き換えます。
+	Footnote marks and exponents: they keep the weight of the text, where shrunk and raised text looks thin.	脚注記号や指数。縮小して上げた文字より、本文と同じ太さを保てます。
+	Swaps characters for small lowered forms the designer drew for the purpose.	文字を、デザイナーがその用途のために描いた小さな下付き字形に置き換えます。
+	Chemical formulas and indices, in place of shrunk and lowered text.	化学式や添字。縮小して下げた文字の代わりに使います。
+	Raises the letters after a number, as in 1st or 2º, into small ordinal forms.	1st や 2º のように、数字の後ろの文字を小さな上付きの序数字形にします。
+	Dates and rankings, above all in languages that write ordinals with raised letters.	日付や順位。特に、序数を上付き文字で書く言語。
+	Turns lowercase letters into capitals drawn about as tall as lowercase.	小文字を、小文字とほぼ同じ高さの大文字にします。
+	Acronyms in running text, headings and the first words of a chapter.	本文中の略語、見出し、章の書き出しの語。
+	Turns capital letters into small capitals.	大文字をスモールキャップにします。
+	Together with small capitals, to set a word or an acronym all in small capitals.	スモールキャップと併用し、単語や略語をすべてスモールキャップで組みます。
+	Turns lowercase letters into capitals smaller still than small capitals, close to the height of lowercase.	小文字を、スモールキャップよりさらに小さく、小文字に近い高さの大文字にします。
+	Fonts with short lowercase, where small capitals still look too large.	小文字が低く、スモールキャップでもまだ大きすぎるフォント。
+	Turns capital letters into petite capitals.	大文字をプチキャップにします。
+	Together with petite capitals, to set a word all in petite capitals.	プチキャップと併用し、単語をすべてプチキャップで組みます。
+	Moves brackets, hyphens, colons and similar marks up to suit capitals.	括弧、ハイフン、コロンなどの記号を、大文字に合う位置まで上げます。
+	Text in capitals and figures among capitals, such as (NEW) or 10:30.	大文字のテキストや、(NEW) や 10:30 のように大文字に囲まれた数字。
+	Swaps in capitals drawn for large sizes, often finer than the text capitals.	大きなサイズ用に描かれた大文字に置き換えます。本文用の大文字より繊細なことが多い字形です。
+	Headlines and display lines set large in capitals.	大きく組む大文字の見出しやディスプレイ行。
+	Joins letters that would collide, such as fi and fl, into one shape.	fi や fl のように衝突しそうな文字を 1 つの形につなぎます。
+	Leave on for text. Turn off for letter-spaced text, or where each character must stay separate.	本文ではオンにします。字間を空けたテキストや、1 文字ずつ分けたい場合はオフにします。
+	Joins letters into one shape only where the letters around them call for it.	前後の文字から必要な場合にだけ、文字を 1 つの形につなぎます。
+	Leave on for text. Turn off where a join looks wrong in a word.	本文ではオンにします。単語内のつながりが不自然な場合はオフにします。
+	Joins letters into decorative ligatures, such as ct or st, that the font offers as an extra.	フォントが追加で用意している ct や st などの装飾合字に文字をつなぎます。
+	Display type, invitations and period styles, used sparingly.	ディスプレイ用書体、招待状、時代の雰囲気を出したい組版。控えめに使います。
+	Joins letters into ligatures from older printing.	古い印刷に見られる合字に文字をつなぎます。
+	Period settings and reproductions of historical texts.	時代設定のある組版や、歴史的な文章の復刻。
+	Swaps a shape for another depending on the letters around it: joining script letters, or building arrows from -> and =>.	前後の文字に応じて字形を別のものに置き換えます。文字をつなぐ書体や、-> や => からの矢印などに使われます。
+	Leave on in most cases. Turn off where every character must show as typed, as in source code.	ほとんどの場合オンのままにします。ソースコードのように入力どおりに表示したい場合はオフにします。
+	Swaps in alternate shapes the designer drew for some characters.	一部の文字に対してデザイナーが描いた代替字形に置き換えます。
+	Changing the tone of a headline or a logo without changing the font.	フォントを変えずに、見出しやロゴの雰囲気を変えたいとき。
+	Swaps in letters with long, flourished strokes.	長く装飾的な線のある文字に置き換えます。
+	The first or last letter of a display line, an initial or a monogram.	ディスプレイ行の最初または最後の文字、イニシャルやモノグラム。
+	Swaps in flourished letters only where the letters around them leave room.	前後の文字に余白があるときだけ、装飾的な文字に置き換えます。
+	Script display type, where flourishes should show at word ends without colliding.	語末の装飾線が衝突せずに見えてほしいスクリプト系のディスプレイ書体。
+	Swaps in letter shapes from older printing, such as the long s.	ロングエスなど、古い印刷に見られる字形に置き換えます。
+	Swaps characters for forms in circles, boxes or other frames.	文字を、円や四角などの枠で囲んだ形に置き換えます。
+	Numbered callouts, steps and labels in diagrams.	番号付きの吹き出し、手順、図のラベル。
+	Moves particular pairs of letters, such as AV or To, closer or apart so the spacing looks even.	AV や To など特定の文字の組み合わせを寄せたり離したりして、間隔が均等に見えるようにします。
+	Leave on for almost everything. Turn off only to check the spacing itself.	ほぼすべての場面でオンにします。間隔そのものを確認するときだけオフにします。
+	Swaps in a group of alternate shapes the designer made into one set.	デザイナーが 1 つのセットにまとめた代替字形のグループに置き換えます。
+	Giving text a different character, such as rounder letters or simpler figures. Tick it and compare to see what changes.	丸みのある文字やシンプルな数字など、テキストの印象を変えます。チェックして比較すると変化が分かります。
+	Swaps in an alternate shape for one character or a few related ones.	1 つまたは関連する数文字を、代替字形に置き換えます。
+	Picking the form of a single letter, such as a single-storey a, without changing the rest.	ほかを変えずに、1 階建ての a など単独の文字の形を選ぶとき。
+	A feature the font's designer added. Its tag doesn't say what it does here.	フォントのデザイナーが追加した機能です。タグだけでは、ここでの働きは分かりません。
+	Tick it and compare Without and With to see what it changes.	チェックして「なし」と「あり」を比べると、変化を確認できます。
+@plural	{n} axis in {family}|{n} axes in {family}	{family} の {n} 軸
+	CSS for the axis values	軸の値の CSS
+	These are the fonts on this computer	このコンピューターにあるフォントです
+	Add your own fonts from a folder, or find free fonts to download.	自分のフォントをフォルダーから追加するか、無料のフォントを探してダウンロードします。
+	Add a folder of your fonts	自分のフォントのフォルダーを追加
+	Browse free fonts	無料フォントを探す
+	No fonts match these rules	これらの条件に一致するフォントはありません
+	Change the rules to find more fonts.	条件を変更して、より多くのフォントを探してください。
+	No fonts match these filters	これらの絞り込みに一致するフォントはありません
+	Clear them to see every font here.	解除すると、ここにあるすべてのフォントが表示されます。
+	No fonts match “{search}”	「{search}」に一致するフォントはありません
+	Check the spelling, or try other words.	つづりを確認するか、別の言葉を試してください。
+	No font can draw this text	このテキストを表示できるフォントがありません
+	Show the fonts anyway, dimmed, or change the sample text.	フォントを薄く表示したまま見るか、サンプルテキストを変更してください。
+	This folder can't be reached	このフォルダーにアクセスできません
+	Its fonts come back when it can.	アクセスできるようになると、フォントも戻ります。
+	Allow font downloads	フォントのダウンロードを許可
+	Every Craft app shares this setting. Installing fonts from Google Fonts and Noto needs it.	この設定はすべての Craft アプリで共通です。Google Fonts と Noto からのインストールに必要です。
+	Show font previews	フォントのプレビューを表示
+	Fonts you haven't installed show a sample from the font preview server.	インストールしていないフォントは、フォントプレビューサーバーからサンプルを表示します。
+	Font preview server	フォントプレビューサーバー
+	Leave it empty to use the suite's server. Previews come from this server, and installs try it first.	空欄にするとスイートのサーバーを使います。プレビューはこのサーバーから取得し、インストールでも最初に試します。
+	Set by the {name} environment variable.	環境変数 {name} で設定されています。
+	The {name} environment variable names an address that can't be used: {address}. No previews show until it is changed or removed.	環境変数 {name} に、使用できないアドレスが指定されています: {address}。変更または削除するまで、プレビューは表示されません。
+	No font preview server is set, so fonts you haven't installed show no previews.	フォントプレビューサーバーが設定されていないため、インストールしていないフォントのプレビューは表示されません。
+	The address wasn't saved: {error}	アドレスを保存できませんでした: {error}
+	The setting couldn't be changed: {error}	設定を変更できませんでした: {error}
+	All alternates	すべての代替字形
+	Stacked fractions	積み重ね分数
+	Kerning for proportional East Asian widths	プロポーショナル東アジア幅のカーニング
+	Punctuation spacing in context	文脈に応じた約物の間隔
+	Centred East Asian punctuation	東アジア約物の中央寄せ
+	Capital spacing	大文字の間隔
+	Dotless forms	ドットなし字形
+	Expert forms	エキスパート字形
+	Line-end alternates	行末の代替字形
+	Flattened accents	平らなアクセント
+	Full-width forms	全角字形
+	Half-width punctuation	半角約物
+	Kana for horizontal text	横組み用仮名
+	Hanja to Hangul	漢字からハングルへ
+	Hojo kanji forms	補助漢字字形
+	Half-width forms	半角字形
+	Italic forms	イタリック字形
+	Justification alternates	両端揃え用の代替字形
+	JIS 1978 forms	JIS78 字形
+	JIS 1983 forms	JIS83 字形
+	JIS 1990 forms	JIS90 字形
+	JIS 2004 forms	JIS2004 字形
+	Optical left edge	光学的な左端
+	Optical right edge	光学的な右端
+	Optical edges	光学的な端
+	Mathematical Greek	数学用ギリシャ文字
+	NLC kanji forms	NLC 字形
+	Ornaments	オーナメント
+	Proportional East Asian spacing	プロポーショナル東アジア間隔
+	Proportional kana	プロポーショナル仮名
+	Proportional widths	プロポーショナル幅
+	Quarter-width forms	四分角字形
+	Random alternates	ランダム代替字形
+	Ruby forms	ルビ用字形
+	Optical size range	オプティカルサイズの範囲
+	Simplified forms	簡体字
+	Maths script sizes	数式の添字サイズ
+	Traditional name forms	人名用字形
+	Traditional forms	旧字体
+	Third-width forms	三分角字形
+	Unicase	ユニケース
+	Alternate vertical spacing	縦組み用の代替間隔
+	Vertical kerning for proportional forms	プロポーショナル字形の縦組みカーニング
+	Vertical punctuation spacing in context	文脈に応じた縦組み約物の間隔
+	Vertical forms	縦組み用字形
+	Half-height vertical punctuation	縦組み約物の半角高さ
+	Kana for vertical text	縦組み用仮名
+	Vertical kerning	縦組みカーニング
+	Proportional vertical spacing	プロポーショナル縦組み間隔
+	Vertical forms and rotation	縦組み用字形と回転
+	Vertical forms for rotation	回転用の縦組み字形
+	Unnamed feature	名前のない機能
+	Gathers every alternate shape the font has for a character, so a layout app can offer them one by one.	文字に対してフォントが持つすべての代替字形をまとめ、レイアウトアプリが 1 つずつ提示できるようにします。
+	Picking one alternate by hand in a layout app. Ticked here, it shows the first alternate of each character.	レイアウトアプリで代替字形を 1 つ手動で選ぶとき。ここでチェックすると、各文字の最初の代替字形を表示します。
+	Turns figures around a slash, such as 3/4, into a fraction with the figures stacked over a level bar.	3/4 のようにスラッシュで区切られた数字を、水平の線の上下に数字を積み重ねた分数にします。
+	Recipes and measurements set large, where a stacked fraction reads better than a slanted one.	大きく組むレシピや寸法など、斜め分数より積み重ね分数のほうが読みやすい場面。
+	Adds a little space around capital letters, so words in capitals don't look cramped.	大文字の周りに少し余白を加え、大文字だけの単語が窮屈に見えないようにします。
+	Headings, labels and acronyms set all in capitals.	すべて大文字で組む見出し、ラベル、略語。
+	Swaps i and j for forms without their dot, so an accent can sit in its place.	i と j をドットのない形に置き換え、その位置にアクセントを置けるようにします。
+	Mathematical notation, and text that puts accents over i and j.	数式表記や、i と j の上にアクセントを付けるテキスト。
+	Swaps in a different form for the last letter of a line.	行の最後の文字を別の形に置き換えます。
+	Justified display text, and scripts with their own shapes for the end of a line.	両端揃えのディスプレイテキストや、行末専用の字形を持つ文字体系。
+	Swaps in flatter accents for capital letters, so accented capitals fit under the line above.	大文字用に平らなアクセントに置き換え、アクセント付きの大文字が上の行の下に収まるようにします。
+	Tightly spaced headlines in capitals with accented letters.	アクセント付きの文字を含む、行間を詰めた大文字の見出し。
+	Swaps characters for italic forms kept in the same font.	同じフォント内にあるイタリック字形に文字を置き換えます。
+	Fonts, often for East Asian text, that carry italic Latin letters inside the upright font.	直立体のフォントの中にイタリックのラテン文字を持つフォント。東アジア向けのフォントに多く見られます。
+	Swaps in wider or narrower forms of some letters, so a justified line fills its width more evenly.	一部の文字を幅広または幅狭の形に置き換え、両端揃えの行をより均等に埋めます。
+	Justified text, above all in scripts such as Arabic whose letters can stretch.	両端揃えのテキスト。特にアラビア文字のように文字を引き伸ばせる文字体系。
+	Moves characters at the edge of a line a little past the margin, so the edge looks straight to the eye.	行の端の文字を余白の外に少しはみ出させ、端が目に直線に見えるようにします。
+	Display text and pull quotes, where quotation marks and hyphens at the margin make the edge look ragged.	ディスプレイテキストやプルクォート。余白にある引用符やハイフンのせいで端がそろって見えない場合。
+	Swaps Greek letters for the forms used in mathematics.	ギリシャ文字を数学で使う形に置き換えます。
+	Formulas and scientific text.	数式や科学的な文章。
+	Swaps characters for decorative ornaments the font carries.	文字を、フォントが持つ装飾的なオーナメントに置き換えます。
+	Borders, dividers and decoration in display and invitation work.	ディスプレイ用や招待状などの罫線、区切り、装飾。
+	Picks one of several forms of a letter at random, so repeated letters don't look identical.	文字の複数の形からランダムに 1 つを選び、同じ文字が並んでも同一に見えないようにします。
+	Script and handwriting fonts, to make text look written by hand.	手書き風にしたいスクリプト系や手書き系のフォント。
+	Swaps in forms of maths symbols drawn for small raised and lowered positions.	小さな上付き・下付きの位置用に描かれた数学記号の形に置き換えます。
+	Exponents and indices in mathematical formulas.	数式の指数と添字。
+	Draws capitals and lowercase at one height, mixing the two into a single case.	大文字と小文字を同じ高さで描き、1 つの大小文字に混ぜます。
+	Logos, headlines and display lines with a playful, even look.	遊び心のある均一な印象のロゴ、見出し、ディスプレイ行。
+	Swaps in forms used in Chinese, Japanese or Korean typesetting, such as other widths, other spacing or shapes for vertical text.	中国語、日本語、韓国語の組版で使われる、別の幅や間隔、縦組み用の形などに置き換えます。
+	East Asian text that calls for these forms. Tick it and compare Without and With to see what it changes.	これらの字形が必要な東アジアのテキスト。チェックして「なし」と「あり」を比べると、変化を確認できます。
+	The rest are installed on this computer.	残りはこのコンピューターにインストールされています。
+	Remove Folder	フォルダーを削除
+	Leave it empty to use the suite's server, {address}. Previews come from this server, and installs try it first.	空欄にするとスイートのサーバー {address} を使います。プレビューはこのサーバーから取得し、インストールでも最初に試します。
+	More actions for {family}	{family} のその他の操作
+@plural	{n} style couldn't be activated|{n} styles couldn't be activated	{n} スタイルを有効にできませんでした
+	Activate {style}	{style} を有効にする
+	Deactivate {style}	{style} を無効にする
+	Couldn't be activated. {reason}	有効にできませんでした。{reason}
+	Not active yet: its file can't be reached.	まだ有効ではありません: ファイルにアクセスできません。
+	Another font with the same name is already in use.	同じ名前の別のフォントが既に使われています。
+	The system has its own font with this name.	システムにこの名前のフォントが付属しています。
+	The system says the font file is damaged.	システムがフォントファイルを破損していると判断しました。
+	The system couldn't use the font file: {reason}	システムがフォントファイルを使用できませんでした: {reason}
+	Can't show {file} in its folder: the file is gone.	{file} をフォルダーに表示できません: ファイルがありません。
+	Removing a folder leaves its files where they are.	フォルダーを削除しても、ファイルは元の場所に残ります。
+	No folders yet.	フォルダーはまだありません。
+	Remove {folder}	{folder} を削除
+	Show hidden fonts	非表示のフォントを表示
+	Fonts in files and folders whose names start with a dot.	名前がドットで始まるファイルやフォルダー内のフォント。
+	Show fonts installed on this computer	このコンピューターにインストールされたフォントを表示
+	Off leaves them out of All Fonts and the counts. The fonts in your folders still show.	オフにすると、「すべてのフォント」と件数から除外されます。自分のフォルダーのフォントは引き続き表示されます。
+	Show symbol, maths and emoji fonts	シンボル、数学、絵文字のフォントを表示
+	Off keeps them out of All Fonts and Recently Added unless you pick their category in the filters.	オフにすると、絞り込みでそのカテゴリーを選ばない限り、「すべてのフォント」と「最近追加」から除外されます。
+	Import folder	読み込み先フォルダー
+	Fonts you import or drop on the window are copied into this folder. A folder outside the library is added to it. With none chosen, FontCraft uses its own folder, shown here.	読み込んだフォントやウィンドウにドロップしたフォントは、このフォルダーにコピーされます。ライブラリ外のフォルダーはライブラリに追加されます。何も選んでいない場合、FontCraft はここに表示される専用のフォルダーを使います。
+	(FontCraft’s own folder)	(FontCraft 専用のフォルダー)
+	Choose the Standard Font Folder	標準のフォントフォルダーを選択
+	Use as Standard Folder	標準フォルダーとして使う
+	Stop Using as Standard Folder	標準フォルダーとして使わない
+	Standard folder	標準フォルダー
+	Upper-Case Alphabet	大文字のアルファベット
+	Lower-Case Alphabet	小文字のアルファベット
+	Numerals and Punctuation	数字と句読点
+	Right to Left	右から左
+	Persian	ペルシア語
+	Urdu	ウルドゥー語
+	Arabic and Latin	アラビア語とラテン文字
+	Justify, Last Line at Start	両端揃え、最終行は先頭揃え
+	Justify, Last Line Centred	両端揃え、最終行は中央揃え
+	Justify, Last Line at End	両端揃え、最終行は末尾揃え
+	Start-up	起動
+	Start at sign-in	サインイン時に起動
+	FontCraft opens when you log in and turns your active fonts back on.	ログインすると FontCraft が開き、有効なフォントを再びオンにします。
+	FontCraft opens when you sign in to this computer.	このコンピューターにサインインすると FontCraft が開きます。
+	This installation of FontCraft can't start at sign-in.	この FontCraft はサインイン時に起動できません。
+	Start at sign-in couldn't be changed: {error}	サインイン時の起動を変更できませんでした: {error}
+	Look	外観
+	x-height	x ハイト
+	Thin	Thin
+	Extra Light	Extra Light
+	Semibold	Semibold
+	Extra Bold	Extra Bold
+	Ultra Condensed	Ultra Condensed
+	Extra Condensed	Extra Condensed
+	Semi Condensed	Semi Condensed
+	Semi Expanded	Semi Expanded
+	Expanded	Expanded
+	Extra Expanded	Extra Expanded
+	Ultra Expanded	Ultra Expanded
+	Very small	非常に小さい
+	Very large	非常に大きい
+	Very high	非常に高い
+	{from} to {to}	{from} ～ {to}
+	{measure}: {range}	{measure}: {range}
+@plural	{n} font can't be measured|{n} fonts can't be measured	{n} 個のフォントは計測できません
+	is below	次より下
+	is above	次より上
+	Copy CSS @font-face	CSS @font-face をコピー
+	Copied the CSS @font-face rules	CSS @font-face ルールをコピーしました
+	Export to Folder…	フォルダーに書き出し…
+	Export Web Font Kit…	Web フォントキットを書き出し…
+	Export the Collection to a Folder	コレクションをフォルダーに書き出す
+	Make a Web Font Kit in a Folder	フォルダーに Web フォントキットを作成
+	Exporting fonts: {done} of {total}…	フォントを書き出し中: {done} / {total}…
+@plural	{n} font file|{n} font files	フォントファイル {n} 個
+@plural	{n} licence file|{n} licence files	ライセンスファイル {n} 個
+	Copied {fonts} of {collection} to {folder}.	{collection} の {fonts} を {folder} にコピーしました。
+	Copied {fonts} and {licences} of {collection} to {folder}.	{collection} の {fonts} と {licences} を {folder} にコピーしました。
+	Made a web font kit of {collection} in {folder}: {fonts} as WOFF2 and their @font-face rules in fonts.css.	{collection} の Web フォントキットを {folder} に作成しました: {fonts} を WOFF2 で、@font-face ルールを fonts.css に書き出しました。
+	Nothing of {collection} could be exported to {folder}.	{collection} のものは {folder} に何も書き出せませんでした。
+@plural	{n} font of the collection is missing from the library.|{n} fonts of the collection are missing from the library.	コレクションのフォント {n} 個がライブラリにありません。
+	Not exported: {file} ({why})	書き出されませんでした: {file} ({why})
+	a font collection file, which WOFF2 can't hold	WOFF2 に収められないフォントコレクションファイル
+	a WOFF file, which can't be turned into WOFF2 here	ここでは WOFF2 に変換できない WOFF ファイル
+	System fonts and the font store's fonts can't be moved: only fonts in the library's folders can.	システムフォントとフォントストアのフォントは移動できません。移動できるのは、ライブラリのフォルダー内のフォントだけです。
+	Move to Trash	ゴミ箱に入れる
+	Move to Recycle Bin	ごみ箱に入れる
+	Move {what} ({files}) to the Trash?	{what} ({files}) をゴミ箱に入れますか？
+	Move {what} ({files}) to the Recycle Bin?	{what} ({files}) をごみ箱に入れますか？
+@plural	{n} file|{n} files	{n} 個のファイル
+	Some of these files also hold other families' fonts, which go with them.	これらのファイルの一部には、ほかのファミリーのフォントも含まれており、一緒に移動されます。
+@plural	{n} active font will be deactivated first.|{n} active fonts will be deactivated first.	有効な {n} 個のフォントを先に無効にします。
+	Their system fonts and the font store's fonts stay where they are.	それらのシステムフォントとフォントストアのフォントは元の場所に残ります。
+	Some of these fonts are active and can't be deactivated now, so nothing was moved: {reason}	これらのフォントの一部は有効で、今は無効にできないため、何も移動していません: {reason}
+@plural	Moved {n} file to the Trash.|Moved {n} files to the Trash.	{n} 個のファイルをゴミ箱に入れました。
+@plural	Moved {n} file to the Recycle Bin.|Moved {n} files to the Recycle Bin.	{n} 個のファイルをごみ箱に入れました。
+	Some Files Were Not Moved	一部のファイルは移動されませんでした
+@plural	{n} file stayed where it was:|{n} files stayed where they were:	{n} 個のファイルは元の場所に残りました:
+	{file}: {reason}	{file}: {reason}
+	it is still active	まだ有効です
+	Hidden copies	非表示のコピー
+	In use	使用中
+	Not in use	未使用
+	Use This Copy	このコピーを使う
+	Hide This Copy	このコピーを非表示にする
+	Copy in {folder}	{folder} 内のコピー
+	Hidden copy in {folder}	{folder} 内の非表示のコピー
+@plural	{n} copy|{n} copies	{n} 個のコピー
+	Import Fonts	フォントを読み込む
+	Choose a Standard Font Folder	標準のフォントフォルダーを選択
+	Where should imported fonts go?	読み込んだフォントの保存先はどこにしますか？
+	Imported fonts are copied into the standard font folder. Choose one now and it becomes the standard folder; you can change it in Settings › Library.	読み込んだフォントは標準のフォントフォルダーにコピーされます。今選ぶとそれが標準フォルダーになり、設定 › ライブラリで変更できます。
+	Choose Folder…	フォルダーを選択…
+	Fonts Already in the Library	ライブラリに既にあるフォント
+@plural	{n} font you are importing is already in the library.|{n} fonts you are importing are already in the library.	読み込もうとしている {n} 個のフォントは、既にライブラリにあります。
+	{file}: in the library at {existing}	{file}: ライブラリの {existing} にあります
+	What to do with them	扱いを選択
+	Keep both: copy the new one with a number after its name	両方残す: 新しいほうは名前の後ろに番号を付けてコピーします
+	Copy it into this folder too	このフォルダーにもコピーする
+	Use the font already in the library	ライブラリにあるフォントを使う
+	Replace the file in the import folder	読み込み先フォルダーのファイルを置き換える
+	Skip them	スキップ
+@plural	Imported {n} font into {folder}.|Imported {n} fonts into {folder}.	{n} 個のフォントを {folder} に読み込みました。
+	No fonts were imported.	フォントは読み込まれませんでした。
+@plural	{n} font skipped.|{n} fonts skipped.	{n} 個のフォントをスキップしました。
+@plural	{n} font was already in the library.|{n} fonts were already in the library.	{n} 個のフォントは既にライブラリにありました。
+@plural	{n} file couldn't be read as a font.|{n} files couldn't be read as fonts.	{n} 個のファイルをフォントとして読み込めませんでした。
+@plural	{n} file isn't a font and was left out.|{n} files aren't fonts and were left out.	{n} 個のファイルはフォントではないため除外しました。
+	{file} couldn't be copied: {error}	{file} をコピーできませんでした: {error}
+	The folder {folder} is missing, so nothing was imported.	フォルダー {folder} がないため、何も読み込まれませんでした。
+	Fonts you import or drop on the window are copied into your import folder ({folder}). Fonts dropped on a folder in the sidebar are copied into that folder. Folders you add with “Add Folder” stay where they are. You can choose another import folder in Settings › Library.	読み込んだフォントやウィンドウにドロップしたフォントは、読み込み先フォルダー ({folder}) にコピーされます。サイドバーのフォルダーにドロップしたフォントは、そのフォルダーにコピーされます。「フォルダーを追加」で追加したフォルダーは元の場所に残ります。読み込み先フォルダーは設定 › ライブラリで変更できます。
+	Fonts you import or drop on the window are copied into the import folder, which you can choose in Settings › Library. Fonts dropped on a folder in the sidebar are copied into that folder.	読み込んだフォントやウィンドウにドロップしたフォントは読み込み先フォルダーにコピーされます。読み込み先フォルダーは設定 › ライブラリで選べます。サイドバーのフォルダーにドロップしたフォントは、そのフォルダーにコピーされます。
+	After importing	読み込み後
+	Activate imported fonts	読み込んだフォントを有効にする
+	Show a report after importing	読み込み後にレポートを表示
+	Off, the report shows only when something went wrong.	オフの場合、レポートは問題があったときだけ表示されます。
+	Put imported fonts into a new collection (“Imported” with the date)	読み込んだフォントを新しいコレクションに入れる (「読み込み」と日付の名前)
+	When importing folders	フォルダーを読み込むとき
+	Add the folder to the library where it is (nothing is copied)	フォルダーを元の場所のままライブラリに追加する (コピーしません)
+	Copy all its fonts into the import folder, together	すべてのフォントを読み込み先フォルダーにまとめてコピーする
+	Copy its fonts into the import folder and keep its folder structure	フォントを読み込み先フォルダーにコピーし、フォルダー構成を保つ
+	Fonts already in the library	ライブラリに既にあるフォント
+	Don't ask if a font is already in the library from the same place	同じ場所から既にライブラリにあるフォントは確認しない
+	Don't ask if a font is already in the library	既にライブラリにあるフォントは確認しない
+	Read the font again (it may have changed)	フォントを再読み込みする (変更されている可能性があります)
+	Import the font as a duplicate	フォントを重複として読み込む
+	Replace the font in the import folder with the new one	読み込み先フォルダーのフォントを新しいもので置き換える
+	Skip the font	フォントをスキップする
+	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen FontCraft asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.	「同じ場所から」とは、読み込むファイルが、ライブラリのフォルダーや読み込み先フォルダー内のフォントなど、ライブラリが既に読み込んでいるファイルそのものであることを指します。「既にライブラリにある」とは、ライブラリに同じフォントが別のファイルとしてあることを指します。内容が同じか、PostScript 名とバージョンが同じ場合です。\n FontCraft が確認するとき、上の選択が質問に既定として表示されます。置き換えで上書きされるのは読み込み先フォルダー内のファイルだけで、ほかの場所にあるフォントファイルは変更されません。
+	Imported {date}	{date} に読み込み
+@plural	{n} font you are importing is already in the library from the same place.|{n} fonts you are importing are already in the library from the same place.	読み込もうとしている {n} 個のフォントは、同じ場所から既にライブラリにあります。
+	What to do with the fonts from the same place	同じ場所のフォントの扱い
+	Group styles into families	スタイルをファミリーにまとめる
+	Off lists each style on its own, named by family and style.	オフにすると、各スタイルを、ファミリー名とスタイル名で個別に一覧表示します。
+	Font list	フォント一覧
+	Text alignment	テキストの配置
+	Preview size	プレビューのサイズ
+	Scrolling	スクロール
+	Font list scroll speed	フォント一覧のスクロール速度
+	Slow	遅い
+	The buttons over the font list change these too.	フォント一覧の上にあるボタンでも、これらを変更できます。
+	Families	ファミリー
+	Missing letters	欠けている文字
+	Mark letters a font doesn't have	フォントにない文字に印を付ける
+	When your sample text has letters a font lacks, they show as a crossed box and the font's row says how many are missing. Off draws them in another font, with no mark.	サンプルテキストにフォントにない文字があると、バツ印の付いた枠で表示され、フォントの行に不足している数が表示されます。オフにすると、別のフォントで描画し、印は付けません。
+	System fonts	システムフォント
+	Clean Font Caches	フォントキャッシュを消去
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Trash, and your fonts stay as they are.	アプリは、お使いのフォントの一覧を独自に保持しています。アプリのフォントメニューにフォントが表示されない、二重に表示される、見た目がおかしいといった場合は、そのアプリのフォントキャッシュを消去すると改善することが多くあります。キャッシュファイルはゴミ箱に入り、フォントはそのまま残ります。
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Recycle Bin, and your fonts stay as they are.	アプリは、お使いのフォントの一覧を独自に保持しています。アプリのフォントメニューにフォントが表示されない、二重に表示される、見た目がおかしいといった場合は、そのアプリのフォントキャッシュを消去すると改善することが多くあります。キャッシュファイルはごみ箱に入り、フォントはそのまま残ります。
+	Looking for font caches…	フォントキャッシュを探しています…
+	No app font caches were found on this computer.	このコンピューターにアプリのフォントキャッシュは見つかりませんでした。
+	Adobe apps	Adobe アプリ
+	The font lists of Photoshop, Illustrator, InDesign, Acrobat and other Adobe apps. Adobe Fonts stay as they are.	Photoshop、Illustrator、InDesign、Acrobat などの Adobe アプリのフォント一覧。Adobe Fonts はそのまま残ります。
+	Microsoft Office	Microsoft Office
+	The font cache of Word, Excel, PowerPoint and Outlook, with the cloud fonts Office downloaded. Office downloads them again when they are used.	Word、Excel、PowerPoint、Outlook のフォントキャッシュと、Office がダウンロードしたクラウドフォント。クラウドフォントは使うときに再びダウンロードされます。
+	QuarkXPress	QuarkXPress
+	QuarkXPress's font cache.	QuarkXPress のフォントキャッシュ。
+	Affinity	Affinity
+	Affinity's font caches. The fonts Affinity added and your font substitutions stay as they are.	Affinity のフォントキャッシュ。Affinity が追加したフォントとフォントの置換設定はそのまま残ります。
+	Fontconfig cache	Fontconfig キャッシュ
+	The font cache most apps on this computer share for your user.	このコンピューター上のほとんどのアプリがユーザーごとに共有するフォントキャッシュ。
+	Quit {apps} first: an app that is open writes its cache again.	先に {apps} を終了してください。開いているアプリはキャッシュを再び書き込みます。
+	macOS font database	macOS のフォントデータベース
+	Windows Font Cache service	Windows フォントキャッシュサービス
+	System fontconfig cache	システムの fontconfig キャッシュ
+	Needs administrator rights: not cleaned here.	管理者権限が必要です。ここでは消去しません。
+	Clean	消去
+	Tick the caches to clean.	消去するキャッシュにチェックを入れてください。
+	Moved the font caches of {apps} to the Trash.	{apps} のフォントキャッシュをゴミ箱に入れました。
+	Moved the font caches of {apps} to the Recycle Bin.	{apps} のフォントキャッシュをごみ箱に入れました。
+	No font caches were moved.	フォントキャッシュは移動されませんでした。
+	Each app builds its font list again the next time it starts.	各アプリは、次に起動するときにフォント一覧を作り直します。
+@plural	Undo can put back {n} of them.|Undo can put back {n} of them.	取り消しで {n} 個を元に戻せます。
+@plural	Put back {n} file.|Put back {n} files.	{n} 個のファイルを元に戻しました。
+	Undo Move to Trash	ゴミ箱への移動を取り消す
+@plural	{n} file was not put back:|{n} files were not put back:	{n} 個のファイルは元に戻されませんでした:
+	it is no longer in the Trash	ゴミ箱にもうありません
+	it is no longer in the Recycle Bin	ごみ箱にもうありません
+	Bottom bar	下部バー
+	Resize sample bar	サンプルバーの高さを変更
+	Print Specimen	見本を印刷
+	Print Glyphs	グリフを印刷
+	Sheet	シート
+	This style	このスタイル
+	Every style	すべてのスタイル
+	A4	A4
+@plural	{n} page|{n} pages	{n} ページ
+	{paper}, {pages}	{paper}、{pages}
+	Laying out the pages…	ページをレイアウト中…
+	No printers were found. Save as PDF still works.	プリンターが見つかりません。PDF として保存は引き続き使えます。
+	PDF	PDF
+	Sent {pages} to {printer}.	{pages} を {printer} に送信しました。
+	Saved {pages} as {file}.	{pages} を {file} として保存しました。
+	Couldn't print: {error}	印刷できませんでした: {error}
+	Couldn't save the PDF: {error}	PDF を保存できませんでした: {error}
+	The font of {style} couldn't be read.	{style} のフォントを読み込めませんでした。
+	Page {n} of {count}	{n} / {count} ページ
+	{size} pt	{size} pt
+	Designer: {name}	デザイナー: {name}
+	Foundry: {name}	ファウンドリ: {name}
+	Print all glyphs at	すべてのグリフを印刷するサイズ
+	Save as PDF…	PDF として保存…
+	All blocks	すべてのブロック
+@plural	Displaying {shown} of {n} glyph|Displaying {shown} of {n} glyphs	{n} 個のグリフのうち {shown} 個を表示中
+	Glyph name in the font: {name}	フォント内のグリフ名: {name}
+	{at} of {total} characters	{total} 文字中 {at}
+	{at} of {total} glyphs	{total} グリフ中 {at}
+	Glyph overview	グリフの概要
+	{name} · glyphs	{name} · グリフ
+	{n} / {count}	{n} / {count}
+	Activate All	すべて有効にする
+	Deactivate All	すべて無効にする
+	Handwriting	手書き
+	Monospace	等幅
+	Font store	フォントストア
+	The download setting couldn't be saved: {error}	ダウンロードの設定を保存できませんでした: {error}
+	The Craft apps only setting couldn't be applied: {error}	「Craft アプリのみ」の設定を適用できませんでした: {error}
+	Your system's fonts folder couldn't be updated: {error}	システムのフォントフォルダーを更新できませんでした: {error}
+	Download from {source}?	{source} からダウンロードしますか？
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager は {source} から {family} ({size}) をダウンロードし、使う前にすべてのファイルを確認します。
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager は、追加したソースである {source} のサーバー {host} から {family} ({size}) をダウンロードし、使う前にすべてのファイルを確認します。
+	Downloads stay allowed until you turn them off.	ダウンロードは、オフにするまで許可されたままです。
+	Search fonts by name	フォントを名前で検索
+	Search installed fonts	インストール済みのフォントを検索
+	Downloads	ダウンロード
+	Allow downloads	ダウンロードを許可
+	From each font's source, only when you install or preview a font.	各フォントの入手元から、フォントをインストールまたはプレビューするときだけ行います。
+	Keep fonts in Craft apps only	フォントを Craft アプリ内だけに保つ
+	Off: Install also copies fonts to your system's fonts folder, for all apps. Fonts already installed keep their own setting.	オフ: インストールすると、フォントをシステムのフォントフォルダーにもコピーし、すべてのアプリで使えるようにします。インストール済みのフォントは、それぞれの設定のままです。
+	All categories	すべてのカテゴリ
+	Name in English or in the language	英語名またはその言語での名前
+	Find a language	言語を検索
+	Any script	すべての文字体系
+	All sources	すべての入手元
+	All fonts	すべてのフォント
+	Not installed	未インストール
+	Clear filters	絞り込みを解除
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	フォントストアのフォントはすべての Craft アプリで使えます。システムフォントの追加と削除は、システムのフォント管理ツールで行います。
+	Sentence	文
+	Alphabet	アルファベット
+	Downloads are off	ダウンロードはオフです
+	Nothing is installed until you allow downloads.	ダウンロードを許可するまで、何もインストールされません。
+	Font previews are unavailable	フォントのプレビューを利用できません
+	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	プレビューサーバー {server} に接続できません: {error}。設定 → 詳細設定でアドレスを確認してください。
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	インストールしていないフォントは、プレビューするとサンプルが表示されます。許可するまで何もダウンロードされません。
+	No fonts match	一致するフォントはありません
+	Try another name, or fewer filters.	別の名前を試すか、絞り込みを減らしてください。
+	Clear search and filters	検索と絞り込みを解除
+	The font indexes can't be read: {error}	フォントの一覧を読み込めません: {error}
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	{n} 件のフォントソースを読み込めませんでした
+	{source}: {error}	{source}: {error}
+	Try again	もう一度試す
+	Looking for installed fonts…	インストール済みのフォントを探しています…
+	No installed fonts match	一致するインストール済みフォントはありません
+	Fonts you install from Browse go here, for every Craft app.	「探す」からインストールしたフォントがここに表示され、すべての Craft アプリで使えます。
+	Try another name.	別の名前を試してください。
+	Installing	インストール中
+	Removing	削除中
+	Downloading	ダウンロード中
+	Updating system fonts	システムフォントを更新中
+	{what} {percent} %	{what} {percent} %
+	{what}…	{what}…
+	Retry	再試行
+	Couldn't install	インストールできませんでした
+	Couldn't remove	削除できませんでした
+	Couldn't download	ダウンロードできませんでした
+	Couldn't update system fonts	システムフォントを更新できませんでした
+	Install	インストール
+	Install {family}	{family} をインストール
+	More install options	その他のインストールオプション
+	Install for all apps	すべてのアプリ用にインストール
+	Install for Craft apps only	Craft アプリ専用にインストール
+	Preview {family}	{family} をプレビュー
+	Remove {family}	{family} を削除
+	Not curated	未審査
+	This family comes from a source you added. Craft doesn't review it.	このファミリーは追加したソースのものです。Craft は審査していません。
+	Designed by {designer}	デザイン: {designer}
+	Installed on this system	このシステムにインストール済み
+	Install all	すべてインストール
+	More install all options	その他のすべてインストールのオプション
+	Only in Craft apps: {reason}	Craft アプリ内のみ: {reason}
+	Available to all apps	すべてのアプリで利用可能
+	Kept in Craft apps only	Craft アプリ内のみに保持
+	Make available to all apps	すべてのアプリで使えるようにする
+	Keep in Craft apps only	Craft アプリ内のみに保つ
+	Couldn't copy to your system's fonts folder: {error}	システムのフォントフォルダーにコピーできませんでした: {error}
+	Not copied to your system's fonts folder: {file} already has the font name {name}	システムのフォントフォルダーにコピーしませんでした: {file} は既にフォント名 {name} を持っています
+	Not copied to your system's fonts folder: {file} is in the way	システムのフォントフォルダーにコピーしませんでした: {file} が妨げになっています
+	Remove all	すべて削除
+	Upstream: {url}	配布元: {url}
+	Show licence text	ライセンス文を表示
+	Show notice	通知を表示
+	Licence text	ライセンス文
+	Notice	通知
+	Loading…	読み込み中…
+	Install {style}	{style} をインストール
+	Remove {style}	{style} を削除
+	{size} download	ダウンロード {size}
+	Preview downloads this font ({size}) for this session without installing it.	プレビューでは、このフォント ({size}) をこのセッションの間だけダウンロードし、インストールはしません。
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licences.	このファミリーは追加したソース ({url}) のものです。Craft はフォントもライセンスも審査していません。
+	System fonts are removed with your system's own font tools.	システムフォントは、システムのフォント管理ツールで削除します。
+	Remove it with your system's font tools	システムのフォントツールで削除します
+	Licence	ライセンス
+	Download size	ダウンロードサイズ
+@plural	{n} style installed|{n} styles installed	インストール済み {n} スタイル
+	No styles	スタイルなし
+	Languages · {n}	言語 · {n}
+	{list} and {n} more	{list} ほか {n} 言語
+	{what} {percent}	{what} {percent}
+	List	一覧
+	Mono	等幅
+	Italic	イタリック
+	Active	有効
+	Scripts	文字体系
+	Glyphs	グリフ
+	Display	ディスプレイ
+	Source	入手元
+	Weight	ウェイト
+	Regular	Regular
+	Medium	Medium
+	Bold	Bold
+	Black	Black
+	Copies	コピー
+	Browse	探す
+@id	fontsPanel.sansSerif	サンセリフ
+@id	fontsPanel.serif	セリフ
+@id	fontsPanel.display	ディスプレイ
+@id	fontsPanel.system	システム
+@id	fontsBrowse.tabInstalled	インストール済み
+@id	fontsBrowse.search	検索
+@id	fontsBrowse.category	カテゴリ
+@id	fontsBrowse.language	言語
+@id	fontsBrowse.anyLanguage	すべての言語
+@id	fontsBrowse.script	文字体系
+@id	fontsBrowse.source	入手元
+@id	fontsBrowse.show	表示
+@id	fontsBrowse.installed	インストール済み
+@id	fontsBrowse.sample	サンプル
+@id	fontsBrowse.numerals	数字と記号
+@id	fontsBrowse.sampleText	サンプルテキスト
+@id	fontsBrowse.size	サイズ
+@id	fontsBrowse.remove	削除
+@id	fontsBrowse.cardSample	サンプル
+@id	fontDetails.installing	インストール中
+@id	fontDetails.removing	削除中
+@id	fontDetails.downloading	ダウンロード中
+@id	fontDetails.installed	インストール済み
+@id	fontDetails.preview	プレビュー
+@id	fontDetails.install	インストール
+@id	fontDetails.remove	削除
+@id	fontDetails.notCurated	未審査
+@id	fontDetails.couldntInstall	インストールできませんでした
+@id	fontDetails.couldntRemove	削除できませんでした
+@id	fontDetails.couldntDownload	ダウンロードできませんでした
+@id	fontDetails.retry	再試行
+@id	fontDetails.source	入手元
+@id	fontDetails.designer	デザイナー
+@id	fontDetails.stylesFact	スタイル
+@id	fontDetails.scripts	文字体系
+@id	common.cancel	キャンセル
+@id	common.close	閉じる
