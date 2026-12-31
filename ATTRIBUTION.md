@@ -2395,7 +2395,3 @@ The eight German rows use the wording suggested by the reporter in
 [PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance,
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
-
-## DeckCraft zh-Hant catalog consolidation into craft-i18n#642 (2026-12-31)
-
-Per FredApps' maintainer decision in [craft-i18n#887](https://github.com/storytold/craft-i18n/pull/887) (2026-12-30), [craft-i18n#642](https://github.com/storytold/craft-i18n/pull/642) is the integration base for the three open zh-Hant DeckCraft catalogs (#228, #642 and #887). This update carries every key missing from #642 that the other two contain: 6 keys from #887 (head `30c790fc30e53cd979aaea6bfe2ddadc8b1f6153`, @wuwaefine-sketch, Muse AI-assisted) and 77 keys from #228 (head `05c12e227518adaa891a4f4448dc26735eb5123d`, @nowind202308, Claude Code Opus 5.5 AI-assisted, derived from the zh-Hans catalog craft-i18n#75). Two keys ("No glow" and "No soft edges") occur in both sets; the union adds 81 rows (1,599 to 1,680). The overlapping rows keep the wording already established in #642's catalog (無光暈 and 無柔化邊緣). The merged rows are AI-assisted and have not had a line-by-line native-speaker review; the craft-i18n catalog checker (`cargo test -p craft-i18n-tests`) passes.
