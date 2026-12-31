@@ -2429,5 +2429,6 @@ review has been recorded, so the row is listed as a Draft.
 
 Two Polish close and quit prompts drafted for review with OpenAI ChatGPT assistance
 on behalf of @wojko6 from the English templates in `craft-libs@d1b37acb`.
-The quit wording follows the contributor-approved WordCraft proposal. Native-speaker
-review of these two VectorCraft rows is pending. Both are listed as Drafts.
+The quit wording follows the contributor-approved WordCraft proposal. @wojko6 personally
+reviewed both Polish VectorCraft prompts as a native Polish speaker. Both remain Drafts
+pending upstream review.
