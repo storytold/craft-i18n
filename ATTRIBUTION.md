@@ -1408,7 +1408,8 @@ English source with OpenAI ChatGPT assistance. Independent native-speaker review
 
 @wojko6 supplied and approved the Polish wording for the shared unsaved-document quit prompt
 with OpenAI ChatGPT assistance in locating the missing catalog row and preserving the name
-placeholder. The English template is from `craft-libs@c09cc994`; the row remains a Draft
+placeholder. @wojko6 personally reviewed the Polish wording as a native Polish speaker.
+The English template is from `craft-libs@c09cc994`; the row remains a Draft
 pending upstream review.
 
 ## VectorCraft: Brazilian Portuguese rows, part 20 of 48 (2026-12-24)
