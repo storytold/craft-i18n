@@ -2424,3 +2424,10 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## VectorCraft: Polish unsaved document prompts
+
+Two Polish close and quit prompts drafted for review with OpenAI ChatGPT assistance
+on behalf of @wojko6 from the English templates in `craft-libs@d1b37acb`.
+The quit wording follows the contributor-approved WordCraft proposal. Native-speaker
+review of these two VectorCraft rows is pending. Both are listed as Drafts.
