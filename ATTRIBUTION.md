@@ -114,6 +114,16 @@ with Claude Code for Lucas Batista (@batistalucasv) from the plain meaning of th
 AI-assisted. 2 older rows that still held the English text are translated the same way. No native-speaker review
 of these rows is recorded. 81 are listed in `drafts/pt-br/cadcraft.tsv`.
 
+## CADCraft: Traditional Chinese rows (2027-01-01)
+
+165 rows of `locales/zh-hant/cadcraft.tsv`, from `(select)` to `{selected}/{total} selected`: command prompts,
+plot style tables, Attribute Editor, Import PDF, page setup and file messages that CADCraft's own `zh_tw.tsv`
+lacked. The English was checked against `cadcraft@635a6fcd`. 164 come from @icec8c8's branch for
+[cadcraft#529](https://github.com/storytold/cadcraft/pull/529) (`icec8c8/cadcraft@399716a6`), written with AI
+assistance from the plain meaning of the English (clean-room); 53 of them were reworded with Claude Code to match
+the terms this catalog already uses. `{name} options` is new, and replaces 13 labels the app no longer looks up. No
+native-speaker review of these rows is recorded. All 165 are listed in `drafts/zh-hant/cadcraft.tsv`.
+
 ## WordCraft: the language name "Romanian"
 
 @vioreltus contributed the `Romanian` row (the language name, for WordCraft's Romanian proofing,
