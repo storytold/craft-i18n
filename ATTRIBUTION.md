@@ -2434,3 +2434,7 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## Persian DesignCraft catalog
+
+OpenAI Codex drafted 2,862 clean-room Persian rows in `locales/fa/designcraft.tsv`, using the plain meaning of the English keys exported from `storytold/designcraft@ef2f45da59c7aa351a439111449a892928490ba0` and reusing this repository's Persian terminology. The inventory combines English keys from the app's Rust translation tables with literal production translation lookups, preserving the exported contexts for typography, tables, grids, articles and dictionaries. All 3,361 exported keys resolve through 2,862 app rows and 499 shared fallback rows. Four domain-specific shared-key overrides give Fill, Screen, Stroke and the Type menu their publishing meanings. The 2,858 eligible rows are listed in `drafts/fa/designcraft.tsv`; the four shared-key overrides are ineligible for app Draft lists and likewise await native-speaker review. No other product's localisation, string table or translated UI was consulted or copied. Product names, format identifiers and keyboard symbols retain their original spelling where appropriate. Native-speaker review and live Persian/RTL UI verification remain pending; this change supplies catalog data and does not enable Persian in the app's runtime.
