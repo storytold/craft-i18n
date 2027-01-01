@@ -2434,3 +2434,15 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## Italian: WordCraft, PdfCraft, DeckCraft and GridCraft rows
+
+@Nai-ITA with Claude Code added Italian (`it`) rows for interface strings that had none: 149 in
+`locales/it/wordcraft.tsv`, 390 in `locales/it/pdfcraft.tsv`, 7 in `locales/it/deckcraft.tsv`, and a first
+partial `locales/it/gridcraft.tsv` with 572 rows (mostly function descriptions; GridCraft's other Italian
+labels are still in its own repository). The English is that of `wordcraft@4967264a`,
+`pdfcraft@82d2a941`, `deckcraft@28d8cb94` and `gridcraft@2811faa2`. The same change corrects existing rows:
+PdfCraft rows that still held the English text or called a redaction "redazione", and WordCraft's
+"Grafico Design" and "Tabella Design". Every row was written from the plain meaning of the English; no
+other product's localisation was consulted. AI-assisted, not yet reviewed row by row by a native speaker, so
+the rows are listed in `drafts/it/`.

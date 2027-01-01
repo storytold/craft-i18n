@@ -1,0 +1,585 @@
+# Italiano (it) interface catalog for GridCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	% Total	% totale
+	0 or left out: exact match. -1: exact match or the next smaller value. 1: exact match or the next larger value. 2: wildcards *, ? and ~.	0 o omesso: corrispondenza esatta. -1: corrispondenza esatta o il valore immediatamente inferiore. 1: corrispondenza esatta o il valore immediatamente superiore. 2: caratteri jolly *, ? e ~.
+	1 or left out: first to last. -1: last to first. 2: binary search of ascending values. -2: binary search of descending values.	1 o omesso: dal primo all'ultimo. -1: dall'ultimo al primo. 2: ricerca binaria su valori crescenti. -2: ricerca binaria su valori decrescenti.
+	1 or left out: the largest value up to the lookup value (sorted ascending). 0: an exact match. -1: the smallest value from the lookup value up (sorted descending).	1 o omesso: il valore più grande non superiore a quello cercato (ordine crescente). 0: una corrispondenza esatta. -1: il valore più piccolo non inferiore a quello cercato (ordine decrescente).
+	A clean-room, open-source, Rust-native spreadsheet. Part of ArtCraft.	Un foglio di calcolo open source, sviluppato in clean room e nativo in Rust. Fa parte di ArtCraft.
+	A condition that is TRUE or FALSE; the first one that is TRUE gives the result.	Una condizione che è TRUE o FALSE; la prima che è TRUE dà il risultato.
+	A condition, value or range that is TRUE or FALSE. AND is TRUE when all of them are.	Una condizione, un valore o un intervallo che è TRUE o FALSE. AND è TRUE quando lo sono tutti.
+	A condition, value or range that is TRUE or FALSE. OR is TRUE when any of them is.	Una condizione, un valore o un intervallo che è TRUE o FALSE. OR è TRUE quando lo è almeno uno.
+	A number format as text, such as "0.00", "#,##0" or "yyyy-mm-dd".	Un formato numero come testo, ad esempio "0.00", "#,##0" o "yyyy-mm-dd".
+	A number, cell or range among which to find the largest number.	Un numero, una cella o un intervallo tra cui trovare il numero più grande.
+	A number, cell or range among which to find the smallest number.	Un numero, una cella o un intervallo tra cui trovare il numero più piccolo.
+	A number, cell or range to average. Text, logical values and blank cells in ranges are skipped.	Un numero, una cella o un intervallo di cui calcolare la media. Testo, valori logici e celle vuote negli intervalli vengono ignorati.
+	A number, cell, range or expression to add. Text and logical values in ranges are skipped.	Un numero, una cella, un intervallo o un'espressione da sommare. Testo e valori logici negli intervalli vengono ignorati.
+	A range or array whose items are multiplied with those of the others at the same position, then added.	Un intervallo o una matrice i cui elementi vengono moltiplicati per quelli degli altri nella stessa posizione e poi sommati.
+	A range whose cells are tested against the criteria that follows it.	Un intervallo le cui celle vengono confrontate con il criterio che segue.
+	A text, number or cell to join.	Un testo, un numero o una cella da unire.
+	A text, number, cell or range to join.	Un testo, un numero, una cella o un intervallo da unire.
+	A value or expression that is TRUE or FALSE, to turn the other way round.	Un valore o un'espressione che è TRUE o FALSE, da invertire.
+	A value, cell or range whose non-blank entries are counted.	Un valore, una cella o un intervallo di cui contare gli elementi non vuoti.
+	A value, cell or range whose numbers are counted.	Un valore, una cella o un intervallo di cui contare i numeri.
+	A value, reference or expression to choose from.	Un valore, un riferimento o un'espressione tra cui scegliere.
+	AutoSave: save after every change (workbooks saved to a file)	Salvataggio automatico: salva dopo ogni modifica (cartelle di lavoro salvate su file)
+	Blue-White-Red Scale	Scala blu-bianco-rosso
+	Charts	Grafici
+	Color Scale	Scala di colori
+	Drag to fill cells. Drag from inside a cell to select a range.	Trascina per riempire le celle. Trascina dall'interno di una cella per selezionare un intervallo.
+	Duplicate Values	Valori duplicati
+	FALSE finds an exact match. TRUE or left out finds the closest smaller value, which needs the first column sorted ascending.	FALSE trova una corrispondenza esatta. TRUE o omesso trova il valore inferiore più vicino e richiede che la prima colonna sia in ordine crescente.
+	FALSE finds an exact match. TRUE or left out finds the closest smaller value, which needs the first row sorted ascending.	FALSE trova una corrispondenza esatta. TRUE o omesso trova il valore inferiore più vicino e richiede che la prima riga sia in ordine crescente.
+	For a reference made of several areas, which area to use; the first is 1.	Per un riferimento composto da più aree, quale area usare; la prima è 1.
+	Forecast start (a date or number in the history; blank: after the last point):	Inizio previsione (una data o un numero nei dati storici; vuoto: dopo l'ultimo punto):
+	Formatting	Formattazione
+	GRG Nonlinear: a local optimum of a smooth model, from the current values.	GRG non lineare: un ottimo locale di un modello continuo, a partire dai valori attuali.
+	Green Data Bars	Barre dei dati verdi
+	GridCraft is fully drivable by agents. Every menu item, button and gesture is a command:	GridCraft può essere controllato interamente da agenti. Ogni voce di menu, pulsante e gesto è un comando:
+	Header (&L left, &C center, &R right; &P page, &N pages, &D date, &A sheet):	Intestazione (&L sinistra, &C centro, &R destra; &P pagina, &N pagine, &D data, &A foglio):
+	How many characters to take from the end. Left out, 1.	Quanti caratteri prendere dalla fine. Se omesso, 1.
+	How many characters to take from the start. Left out, 1.	Quanti caratteri prendere dall'inizio. Se omesso, 1.
+	How many characters to take.	Quanti caratteri prendere.
+	How many decimal places to round to: 0 rounds to a whole number, a negative number to tens, hundreds and so on.	A quante cifre decimali arrotondare: 0 arrotonda a un numero intero, un numero negativo alle decine, alle centinaia e così via.
+	Icon Set	Set di icone
+	Locking cells or hiding formulas has no effect until you protect the worksheet (Review › Protect Sheet).	Bloccare le celle o nascondere le formule non ha effetto finché non proteggi il foglio di lavoro (Revisione › Proteggi foglio).
+	Protect workbook for: Structure (sheets can't be added, moved, renamed, hidden or deleted).	Proteggi la cartella di lavoro per: Struttura (i fogli non possono essere aggiunti, spostati, rinominati, nascosti o eliminati).
+	Return to the original worksheet to insert this picture, or cancel and choose another cell.	Torna al foglio di lavoro originale per inserire questa immagine, oppure annulla e scegli un'altra cella.
+	Running Total	Totale parziale
+	Simplex LP: for linear models; integer and binary constraints by branch and bound.	Simplex LP: per modelli lineari; vincoli interi e binari tramite branch and bound.
+	TRUE leaves empty cells out; FALSE joins them too.	TRUE esclude le celle vuote; FALSE unisce anche quelle.
+	The cells tested against the criteria.	Le celle confrontate con il criterio.
+	The cells to add.	Le celle da sommare.
+	The cells to add. Left out, the cells of the range are added.	Le celle da sommare. Se omesso, vengono sommate le celle dell'intervallo.
+	The cells to average.	Le celle di cui calcolare la media.
+	The cells to average. Left out, the cells of the range are averaged.	Le celle di cui calcolare la media. Se omesso, si usano le celle dell'intervallo.
+	The cells to count in.	Le celle in cui contare.
+	The condition a cell must meet: a number, an expression or text, such as 32, ">32", B4 or "apples".	La condizione che una cella deve soddisfare: un numero, un'espressione o un testo, ad esempio 32, ">32", B4 o "mele".
+	The condition to check: any value or expression that is TRUE or FALSE.	La condizione da verificare: qualsiasi valore o espressione che è TRUE o FALSE.
+	The day of the month. Days beyond the month carry into the months after or before.	Il giorno del mese. I giorni oltre la fine del mese passano ai mesi successivi o precedenti.
+	The month, 1 to 12. Months beyond that carry into the years after or before.	Il mese, da 1 a 12. I mesi oltre questi limiti passano agli anni successivi o precedenti.
+	The number to round away from zero.	Il numero da arrotondare allontanandosi da zero.
+	The number to round toward zero.	Il numero da arrotondare verso zero.
+	The number to round.	Il numero da arrotondare.
+	The number, date or time to format.	Il numero, la data o l'ora da formattare.
+	The position of the first character to take; the text starts at 1.	La posizione del primo carattere da prendere; il testo inizia da 1.
+	The range or array to return a value from, as long as the lookup array.	L'intervallo o la matrice da cui restituire un valore, della stessa lunghezza della matrice di ricerca.
+	The range or array to take a value from.	L'intervallo o la matrice da cui prendere un valore.
+	The result when the condition before it is the first that is TRUE.	Il risultato quando la condizione che lo precede è la prima a essere TRUE.
+	The result when the condition is FALSE. Left out, IF returns FALSE.	Il risultato quando la condizione è FALSE. Se omesso, IF restituisce FALSE.
+	The result when the condition is TRUE.	Il risultato quando la condizione è TRUE.
+	The result when the value is #N/A.	Il risultato quando il valore è #N/A.
+	The result when the value is an error, such as #N/A, #VALUE! or #DIV/0!.	Il risultato quando il valore è un errore, ad esempio #N/A, #VALUE! o #DIV/0!.
+	The row, column or array to search.	La riga, la colonna o la matrice in cui cercare.
+	The single row or column to search.	La singola riga o colonna in cui cercare.
+	The table to search, with the values looked up in its first column.	La tabella in cui cercare, con i valori cercati nella prima colonna.
+	The table to search, with the values looked up in its first row.	La tabella in cui cercare, con i valori cercati nella prima riga.
+	The text put between the joined values; it may be empty.	Il testo da mettere tra i valori uniti; può essere vuoto.
+	The text to remove extra spaces from.	Il testo da cui rimuovere gli spazi in più.
+	The text to take characters from.	Il testo da cui prendere i caratteri.
+	The text whose characters are counted.	Il testo di cui contare i caratteri.
+	The value to find in the first column of the table.	Il valore da trovare nella prima colonna della tabella.
+	The value to find in the first row of the table.	Il valore da trovare nella prima riga della tabella.
+	The value to find.	Il valore da trovare.
+	The value to search for.	Il valore da cercare.
+	The value, reference or expression to check for #N/A.	Il valore, il riferimento o l'espressione in cui verificare la presenza di #N/A.
+	The value, reference or expression to check for an error.	Il valore, il riferimento o l'espressione in cui verificare la presenza di un errore.
+	The year. A year from 0 to 1899 is counted from 1900.	L'anno. Un anno da 0 a 1899 viene contato a partire dal 1900.
+	Totals	Totali
+	What to return when nothing matches. Left out, the result is #N/A.	Che cosa restituire quando non c'è alcuna corrispondenza. Se omesso, il risultato è #N/A.
+	Which column of the table to return a value from; its first column is 1.	Da quale colonna della tabella restituire un valore; la prima colonna è 1.
+	Which column to return, counting from 1; 0 returns the whole row.	Quale colonna restituire, contando da 1; 0 restituisce l'intera riga.
+	Which row of the table to return a value from; its first row is 1.	Da quale riga della tabella restituire un valore; la prima riga è 1.
+	Which row to return, counting from 1; 0 returns the whole column.	Quale riga restituire, contando da 1; 0 restituisce l'intera colonna.
+	Which value to return, counting from 1.	Quale valore restituire, contando da 1.
+	White-Green Scale	Scala bianco-verde
+functionDescription	1 for positive, -1 for negative and 0 for zero.	1 se positivo, -1 se negativo e 0 se zero.
+functionDescription	A random integer between two bounds, inclusive.	Un numero intero casuale tra due limiti, inclusi.
+functionDescription	A random number between 0 and 1, recalculated every time.	Un numero casuale tra 0 e 1, ricalcolato ogni volta.
+functionDescription	A range or array without its blank outer rows and columns.	Un intervallo o una matrice senza le righe e colonne esterne vuote.
+functionDescription	A reference shifted from a starting point.	Un riferimento spostato rispetto a un punto di partenza.
+functionDescription	A statistic of the FORECAST.ETS model: 1 alpha, 2 beta, 3 gamma, 4 MASE, 5 SMAPE, 6 MAE, 7 RMSE, 8 step size.	Una statistica del modello FORECAST.ETS: 1 alfa, 2 beta, 3 gamma, 4 MASE, 5 SMAPE, 6 MAE, 7 RMSE, 8 ampiezza del passo.
+functionDescription	A subtotal that can skip hidden rows.	Un subtotale che può ignorare le righe nascoste.
+functionDescription	A value from a PivotTable report, by value field and items.	Un valore di un rapporto di tabella pivot, per campo valore ed elementi.
+functionDescription	Absolute value (modulus) of a complex number.	Valore assoluto (modulo) di un numero complesso.
+functionDescription	Absolute value of a number.	Valore assoluto di un numero.
+functionDescription	Accrued interest of a security paying interest at maturity.	Interessi maturati di un titolo che paga gli interessi alla scadenza.
+functionDescription	Accrued interest of a security paying periodic interest.	Interessi maturati di un titolo che paga interessi periodici.
+functionDescription	Accumulates an array into one value.	Accumula una matrice in un unico valore.
+functionDescription	Adds all the numbers in the arguments.	Somma tutti i numeri degli argomenti.
+functionDescription	Adds the cells that meet a condition.	Somma le celle che soddisfano una condizione.
+functionDescription	Adds the cells that meet every condition.	Somma le celle che soddisfano tutte le condizioni.
+functionDescription	Adds the numbers in a field of the records that meet the criteria.	Somma i numeri di un campo dei record che soddisfano i criteri.
+functionDescription	Adds the squares of the numbers.	Somma i quadrati dei numeri.
+functionDescription	Amount received at maturity for a fully invested security.	Importo ricevuto alla scadenza per un titolo interamente investito.
+functionDescription	An aggregate that can skip hidden rows and errors.	Un'aggregazione che può ignorare righe nascoste ed errori.
+functionDescription	Angle of a complex number in radians.	Angolo di un numero complesso in radianti.
+functionDescription	Angle of the point (x, y) from the x-axis in radians.	Angolo del punto (x, y) rispetto all'asse x, in radianti.
+functionDescription	Annual yield of a discounted security.	Rendimento annuo di un titolo scontato.
+functionDescription	Annual yield of a security paying interest at maturity.	Rendimento annuo di un titolo che paga gli interessi alla scadenza.
+functionDescription	Applies a LAMBDA to each column.	Applica una LAMBDA a ogni colonna.
+functionDescription	Applies a LAMBDA to each row.	Applica una LAMBDA a ogni riga.
+functionDescription	Applies a LAMBDA to each value.	Applica una LAMBDA a ogni valore.
+functionDescription	Approximate lookup in a sorted vector or the first row/column of an array.	Ricerca approssimata in un vettore ordinato o nella prima riga/colonna di una matrice.
+functionDescription	Arccosine in radians.	Arcocoseno in radianti.
+functionDescription	Arccotangent in radians (0 to pi).	Arcocotangente in radianti (da 0 a pi greco).
+functionDescription	Arcsine in radians.	Arcoseno in radianti.
+functionDescription	Arctangent in radians.	Arcotangente in radianti.
+functionDescription	Arithmetic mean of the numbers.	Media aritmetica dei numeri.
+functionDescription	Average absolute deviation from the mean.	Scarto medio assoluto dalla media.
+functionDescription	Average of the cells that meet a condition.	Media delle celle che soddisfano una condizione.
+functionDescription	Average of the cells that meet every condition.	Media delle celle che soddisfano tutte le condizioni.
+functionDescription	Averages the numbers in a field of the records that meet the criteria.	Media dei numeri di un campo dei record che soddisfano i criteri.
+functionDescription	Base-10 logarithm of a complex number.	Logaritmo in base 10 di un numero complesso.
+functionDescription	Base-10 logarithm.	Logaritmo in base 10.
+functionDescription	Base-2 logarithm of a complex number.	Logaritmo in base 2 di un numero complesso.
+functionDescription	Bessel function of the first kind, J_n(x).	Funzione di Bessel di prima specie, J_n(x).
+functionDescription	Bessel function of the second kind, Y_n(x).	Funzione di Bessel di seconda specie, Y_n(x).
+functionDescription	Beta distribution density or probability.	Densità o probabilità della distribuzione beta.
+functionDescription	Binomial probability.	Probabilità binomiale.
+functionDescription	Bitwise AND of two non-negative integers.	AND bit per bit di due interi non negativi.
+functionDescription	Bitwise OR of two non-negative integers.	OR bit per bit di due interi non negativi.
+functionDescription	Bitwise exclusive OR of two non-negative integers.	OR esclusivo bit per bit di due interi non negativi.
+functionDescription	Bond-equivalent yield of a Treasury bill.	Rendimento equivalente a un'obbligazione di un buono del Tesoro.
+functionDescription	Breaks a row or column into columns of the given length.	Divide una riga o una colonna in colonne della lunghezza indicata.
+functionDescription	Breaks a row or column into rows of the given length.	Divide una riga o una colonna in righe della lunghezza indicata.
+functionDescription	Builds a cell address as text from row and column numbers.	Crea un indirizzo di cella come testo da numeri di riga e colonna.
+functionDescription	Builds a complex number as text from real and imaginary parts.	Crea un numero complesso come testo da parte reale e immaginaria.
+functionDescription	Builds a date serial number from a year, month and day.	Crea un numero seriale di data da anno, mese e giorno.
+functionDescription	Builds a summary table grouping values by row and column fields.	Crea una tabella di riepilogo che raggruppa i valori per campi di riga e di colonna.
+functionDescription	Builds a time (a fraction of a day) from hours, minutes and seconds.	Crea un'ora (una frazione di giorno) da ore, minuti e secondi.
+functionDescription	Builds an array from a LAMBDA.	Crea una matrice da una LAMBDA.
+functionDescription	Builds an array of evenly stepped numbers.	Crea una matrice di numeri a intervalli regolari.
+functionDescription	Builds an array of random numbers in a range.	Crea una matrice di numeri casuali in un intervallo.
+functionDescription	Byte version of FIND.	Versione in byte di FIND.
+functionDescription	Byte version of LEFT (same as LEFT for single-byte text).	Versione in byte di LEFT (uguale a LEFT per il testo a byte singolo).
+functionDescription	Byte version of LEN (same as LEN for single-byte text).	Versione in byte di LEN (uguale a LEN per il testo a byte singolo).
+functionDescription	Byte version of MID (same as MID for single-byte text).	Versione in byte di MID (uguale a MID per il testo a byte singolo).
+functionDescription	Byte version of REPLACE.	Versione in byte di REPLACE.
+functionDescription	Byte version of RIGHT (same as RIGHT for single-byte text).	Versione in byte di RIGHT (uguale a RIGHT per il testo a byte singolo).
+functionDescription	Byte version of SEARCH.	Versione in byte di SEARCH.
+functionDescription	Capitalises the first letter of each word and lower-cases the rest.	Mette in maiuscolo la prima lettera di ogni parola e in minuscolo le altre.
+functionDescription	Chi-squared density or left-tailed probability.	Densità o probabilità a una coda sinistra della distribuzione chi quadrato.
+functionDescription	Chi-squared test of independence.	Test chi quadrato di indipendenza.
+functionDescription	Column number of a reference.	Numero di colonna di un riferimento.
+functionDescription	Compares an expression with a list of values and returns the result paired with the first match.	Confronta un'espressione con un elenco di valori e restituisce il risultato abbinato alla prima corrispondenza.
+functionDescription	Complementary error function, 1 - ERF(x).	Funzione di errore complementare, 1 - ERF(x).
+functionDescription	Complex conjugate of a complex number.	Complesso coniugato di un numero complesso.
+functionDescription	Confidence interval half-width using Student's t distribution.	Semiampiezza dell'intervallo di confidenza con la distribuzione t di Student.
+functionDescription	Confidence interval half-width using the normal distribution.	Semiampiezza dell'intervallo di confidenza con la distribuzione normale.
+functionDescription	Converts Roman numerals to a number.	Converte i numeri romani in un numero.
+functionDescription	Converts a binary number to decimal.	Converte un numero binario in decimale.
+functionDescription	Converts a binary number to hexadecimal.	Converte un numero binario in esadecimale.
+functionDescription	Converts a binary number to octal.	Converte un numero binario in ottale.
+functionDescription	Converts a date written as text into a date serial number.	Converte una data scritta come testo in un numero seriale di data.
+functionDescription	Converts a decimal number to binary.	Converte un numero decimale in binario.
+functionDescription	Converts a decimal number to hexadecimal.	Converte un numero decimale in esadecimale.
+functionDescription	Converts a decimal number to octal.	Converte un numero decimale in ottale.
+functionDescription	Converts a decimal price to fractional notation.	Converte un prezzo decimale in notazione frazionaria.
+functionDescription	Converts a fractional price notation to a decimal number.	Converte un prezzo in notazione frazionaria in un numero decimale.
+functionDescription	Converts a hexadecimal number to binary.	Converte un numero esadecimale in binario.
+functionDescription	Converts a hexadecimal number to decimal.	Converte un numero esadecimale in decimale.
+functionDescription	Converts a hexadecimal number to octal.	Converte un numero esadecimale in ottale.
+functionDescription	Converts a measurement from one unit to another.	Converte una misura da un'unità a un'altra.
+functionDescription	Converts a number to Roman numerals in one of five styles.	Converte un numero in numeri romani in uno di cinque stili.
+functionDescription	Converts a time written as text into a fraction of a day.	Converte un'ora scritta come testo in una frazione di giorno.
+functionDescription	Converts a value to a number: numbers stay, TRUE is 1, everything else is 0.	Converte un valore in numero: i numeri restano, TRUE vale 1, tutto il resto vale 0.
+functionDescription	Converts an array to text, either as a comma list or as a strict array constant.	Converte una matrice in testo, come elenco separato da virgole o come costante di matrice rigorosa.
+functionDescription	Converts an octal number to binary.	Converte un numero ottale in binario.
+functionDescription	Converts an octal number to decimal.	Converte un numero ottale in decimale.
+functionDescription	Converts an octal number to hexadecimal.	Converte un numero ottale in esadecimale.
+functionDescription	Converts any value to text, optionally in strict (quoted) form.	Converte qualsiasi valore in testo, facoltativamente in forma rigorosa (tra virgolette).
+functionDescription	Converts between the euro and the former euro member currencies at the fixed rates.	Converte tra l'euro e le valute precedenti dei Paesi dell'area euro ai tassi fissi.
+functionDescription	Converts degrees to radians.	Converte i gradi in radianti.
+functionDescription	Converts full-width characters to half-width (no change for single-byte text).	Converte i caratteri a larghezza intera in mezza larghezza (nessuna modifica per il testo a byte singolo).
+functionDescription	Converts half-width characters to full-width (no change in this locale).	Converte i caratteri a mezza larghezza in larghezza intera (nessuna modifica in questa lingua).
+functionDescription	Converts radians to degrees.	Converte i radianti in gradi.
+functionDescription	Converts text that looks like a number, date or time into a number.	Converte in numero un testo che sembra un numero, una data o un'ora.
+functionDescription	Converts text to a number using the given decimal and group separators.	Converte un testo in numero usando i separatori decimale e delle migliaia indicati.
+functionDescription	Converts text to lower case.	Converte il testo in minuscolo.
+functionDescription	Converts text to upper case.	Converte il testo in maiuscolo.
+functionDescription	Correlation coefficient of two data sets.	Coefficiente di correlazione tra due insiemi di dati.
+functionDescription	Cosecant of a complex number.	Cosecante di un numero complesso.
+functionDescription	Cosecant of an angle in radians.	Cosecante di un angolo in radianti.
+functionDescription	Cosine of a complex number.	Coseno di un numero complesso.
+functionDescription	Cosine of an angle in radians.	Coseno di un angolo in radianti.
+functionDescription	Cotangent of a complex number.	Cotangente di un numero complesso.
+functionDescription	Cotangent of an angle in radians.	Cotangente di un angolo in radianti.
+functionDescription	Counts days between two dates on a 360-day year (US or European method).	Conta i giorni tra due date su un anno di 360 giorni (metodo USA o europeo).
+functionDescription	Counts empty cells and empty text in a range.	Conta le celle vuote e il testo vuoto in un intervallo.
+functionDescription	Counts how many values fall into each bin, as a vertical array.	Conta quanti valori ricadono in ogni classe, come matrice verticale.
+functionDescription	Counts non-blank cells in a field of the matching records (or the matching records).	Conta le celle non vuote in un campo dei record corrispondenti (o i record corrispondenti).
+functionDescription	Counts numeric cells in a field of the matching records (or the matching records).	Conta le celle numeriche in un campo dei record corrispondenti (o i record corrispondenti).
+functionDescription	Counts the cells that meet a condition.	Conta le celle che soddisfano una condizione.
+functionDescription	Counts the cells that meet every condition.	Conta le celle che soddisfano tutte le condizioni.
+functionDescription	Counts the characters in a text.	Conta i caratteri di un testo.
+functionDescription	Counts the columns in an array or range.	Conta le colonne di una matrice o di un intervallo.
+functionDescription	Counts the items in a cube set (no cube connections; #N/A).	Conta gli elementi di un set del cubo (nessuna connessione a cubi; #N/A).
+functionDescription	Counts the non-empty values.	Conta i valori non vuoti.
+functionDescription	Counts the numbers.	Conta i numeri.
+functionDescription	Counts the rows in an array or range.	Conta le righe di una matrice o di un intervallo.
+functionDescription	Counts whole years, months or days between two dates. unit: Y, M, D, MD, YM or YD.	Conta gli anni, i mesi o i giorni interi tra due date. unit: Y, M, D, MD, YM o YD.
+functionDescription	Counts working days (Monday to Friday) between two dates, excluding holidays.	Conta i giorni lavorativi (da lunedì a venerdì) tra due date, escluse le festività.
+functionDescription	Counts working days between two dates with a custom weekend, excluding holidays.	Conta i giorni lavorativi tra due date con un fine settimana personalizzato, escluse le festività.
+functionDescription	Creates a link; the cell shows the friendly name, or the link itself.	Crea un collegamento; la cella mostra il nome descrittivo o il collegamento stesso.
+functionDescription	Creates a reusable custom function.	Crea una funzione personalizzata riutilizzabile.
+functionDescription	Cumulative beta probability.	Probabilità beta cumulativa.
+functionDescription	Cumulative lognormal probability.	Probabilità lognormale cumulativa.
+functionDescription	Cuts off the fractional part of a number at the given digits.	Tronca la parte frazionaria di un numero alle cifre indicate.
+functionDescription	Days from settlement to the next coupon date.	Giorni dalla liquidazione alla data della cedola successiva.
+functionDescription	Days from the start of the coupon period to settlement.	Giorni dall'inizio del periodo della cedola alla liquidazione.
+functionDescription	Days in the coupon period that contains settlement.	Giorni del periodo della cedola che contiene la liquidazione.
+functionDescription	Declining-balance depreciation over any span of periods, switching to straight line.	Ammortamento a quote decrescenti su qualsiasi numero di periodi, con passaggio a quote costanti.
+functionDescription	Defines a set of cube members (no cube connections; #N/A).	Definisce un set di membri del cubo (nessuna connessione a cubi; #N/A).
+functionDescription	Determinant of a square matrix.	Determinante di una matrice quadrata.
+functionDescription	Difference of two complex numbers.	Differenza di due numeri complessi.
+functionDescription	Discount rate of a security.	Tasso di sconto di un titolo.
+functionDescription	Double factorial of a number.	Doppio fattoriale di un numero.
+functionDescription	Double-declining-balance (or other factor) depreciation for a period.	Ammortamento a doppie quote decrescenti (o con altro fattore) per un periodo.
+functionDescription	Effective annual rate from a nominal rate and compounding periods.	Tasso annuo effettivo da un tasso nominale e dai periodi di capitalizzazione.
+functionDescription	Equivalent interest rate for the growth of an investment.	Tasso di interesse equivalente per la crescita di un investimento.
+functionDescription	Error function integrated from 0 to a limit, or between two limits.	Funzione di errore integrata da 0 a un limite, o tra due limiti.
+functionDescription	Error function integrated from 0 to x.	Funzione di errore integrata da 0 a x.
+functionDescription	Excess kurtosis of a sample.	Curtosi in eccesso di un campione.
+functionDescription	Exponential curve coefficients and optional regression statistics.	Coefficienti di una curva esponenziale e statistiche di regressione facoltative.
+functionDescription	Exponential distribution density or probability.	Densità o probabilità della distribuzione esponenziale.
+functionDescription	Exponential of a complex number.	Esponenziale di un numero complesso.
+functionDescription	Extracts data from XML with an XPath (not available; returns #VALUE!).	Estrae dati da XML con un XPath (non disponibile; restituisce #VALUE!).
+functionDescription	Extracts the first match, all matches or the capture groups of a regular expression.	Estrae la prima corrispondenza, tutte le corrispondenze o i gruppi di acquisizione di un'espressione regolare.
+functionDescription	F distribution density or left-tailed probability.	Densità o probabilità a una coda sinistra della distribuzione F.
+functionDescription	Factorial of a number.	Fattoriale di un numero.
+functionDescription	Fetches data from a web service (not available; returns #VALUE!).	Recupera dati da un servizio Web (non disponibile; restituisce #VALUE!).
+functionDescription	Finds a value in the first column of a table and returns the value in the same row of another column.	Trova un valore nella prima colonna di una tabella e restituisce il valore nella stessa riga di un'altra colonna.
+functionDescription	Finds a value in the first row of a table and returns the value in the same column of another row.	Trova un valore nella prima riga di una tabella e restituisce il valore nella stessa colonna di un'altra riga.
+functionDescription	Finds the position of one text in another (case-sensitive).	Trova la posizione di un testo in un altro (con distinzione tra maiuscole e minuscole).
+functionDescription	Finds the position of one text in another, ignoring case and allowing wildcards.	Trova la posizione di un testo in un altro, senza distinguere maiuscole e minuscole e con caratteri jolly.
+functionDescription	Fisher transformation.	Trasformazione di Fisher.
+functionDescription	Fixed-declining-balance depreciation for a period.	Ammortamento a quote decrescenti fisse per un periodo.
+functionDescription	Flattens an array into a single column, optionally skipping blanks or errors.	Riduce una matrice a una sola colonna, ignorando facoltativamente celle vuote o errori.
+functionDescription	Flattens an array into a single row, optionally skipping blanks or errors.	Riduce una matrice a una sola riga, ignorando facoltativamente celle vuote o errori.
+functionDescription	Forecasts a value by additive (AAA) exponential smoothing.	Prevede un valore con lo smorzamento esponenziale additivo (AAA).
+functionDescription	Formats a number as currency text, like DOLLAR.	Formatta un numero come testo in valuta, come DOLLAR.
+functionDescription	Formats a number as currency text.	Formatta un numero come testo in valuta.
+functionDescription	Formats a number as text.	Formatta un numero come testo.
+functionDescription	French degressive depreciation with a life-based coefficient.	Ammortamento decrescente francese con un coefficiente basato sulla durata.
+functionDescription	French linear depreciation prorated for the first period.	Ammortamento lineare francese con primo periodo proporzionale.
+functionDescription	Future value of a principal after a series of compound rates.	Valore futuro di un capitale dopo una serie di tassi composti.
+functionDescription	Future value of an investment with constant payments and rate.	Valore futuro di un investimento con pagamenti e tasso costanti.
+functionDescription	Gamma distribution density or probability.	Densità o probabilità della distribuzione gamma.
+functionDescription	Geometric mean of positive numbers.	Media geometrica di numeri positivi.
+functionDescription	Greatest common divisor of integers.	Massimo comune divisore di numeri interi.
+functionDescription	Groups rows by key fields and aggregates the values of each group.	Raggruppa le righe per campi chiave e aggrega i valori di ogni gruppo.
+functionDescription	Grows an array to the given size, filling new cells with a pad value.	Estende una matrice alla dimensione indicata, riempiendo le nuove celle con un valore.
+functionDescription	Half-width of the confidence interval around a FORECAST.ETS value.	Semiampiezza dell'intervallo di confidenza attorno a un valore FORECAST.ETS.
+functionDescription	Harmonic mean of positive numbers.	Media armonica di numeri positivi.
+functionDescription	Hyperbolic cosecant of a complex number.	Cosecante iperbolica di un numero complesso.
+functionDescription	Hyperbolic cosecant.	Cosecante iperbolica.
+functionDescription	Hyperbolic cosine of a complex number.	Coseno iperbolico di un numero complesso.
+functionDescription	Hyperbolic cosine.	Coseno iperbolico.
+functionDescription	Hyperbolic cotangent.	Cotangente iperbolica.
+functionDescription	Hyperbolic secant of a complex number.	Secante iperbolica di un numero complesso.
+functionDescription	Hyperbolic secant.	Secante iperbolica.
+functionDescription	Hyperbolic sine of a complex number.	Seno iperbolico di un numero complesso.
+functionDescription	Hyperbolic sine.	Seno iperbolico.
+functionDescription	Hyperbolic tangent.	Tangente iperbolica.
+functionDescription	Hypergeometric probability of an exact count.	Probabilità ipergeometrica di un numero esatto di successi.
+functionDescription	Hypergeometric probability.	Probabilità ipergeometrica.
+functionDescription	Identity matrix of the given size.	Matrice identità della dimensione indicata.
+functionDescription	Imaginary coefficient of a complex number.	Coefficiente immaginario di un numero complesso.
+functionDescription	Information about a cell.	Informazioni su una cella.
+functionDescription	Integer part of a division.	Parte intera di una divisione.
+functionDescription	Interest paid in a period of a loan with even principal payments.	Interessi pagati in un periodo di un prestito con quote capitale costanti.
+functionDescription	Interest part of a given period's payment.	Quota interessi del pagamento di un periodo.
+functionDescription	Interest rate of a fully invested security.	Tasso di interesse di un titolo interamente investito.
+functionDescription	Interest rate per period of an annuity, found iteratively.	Tasso di interesse per periodo di una rendita, calcolato per iterazione.
+functionDescription	Internal rate of return of cash flows on specific dates.	Tasso di rendimento interno di flussi di cassa in date specifiche.
+functionDescription	Internal rate of return of periodic cash flows.	Tasso di rendimento interno di flussi di cassa periodici.
+functionDescription	Inverse hyperbolic cosine.	Coseno iperbolico inverso.
+functionDescription	Inverse hyperbolic cotangent.	Cotangente iperbolica inversa.
+functionDescription	Inverse hyperbolic sine.	Seno iperbolico inverso.
+functionDescription	Inverse hyperbolic tangent.	Tangente iperbolica inversa.
+functionDescription	Inverse of a square matrix.	Inversa di una matrice quadrata.
+functionDescription	Inverse of the Fisher transformation.	Inversa della trasformazione di Fisher.
+functionDescription	Inverse of the cumulative beta distribution.	Inversa della distribuzione beta cumulativa.
+functionDescription	Inverse of the cumulative lognormal distribution.	Inversa della distribuzione lognormale cumulativa.
+functionDescription	Inverse of the gamma cumulative distribution.	Inversa della distribuzione gamma cumulativa.
+functionDescription	Inverse of the left-tailed F distribution.	Inversa della distribuzione F a una coda sinistra.
+functionDescription	Inverse of the left-tailed chi-squared distribution.	Inversa della distribuzione chi quadrato a una coda sinistra.
+functionDescription	Inverse of the normal cumulative distribution.	Inversa della distribuzione normale cumulativa.
+functionDescription	Inverse of the right-tailed F distribution.	Inversa della distribuzione F a una coda destra.
+functionDescription	Inverse of the right-tailed chi-squared distribution.	Inversa della distribuzione chi quadrato a una coda destra.
+functionDescription	Inverse of the standard normal cumulative distribution.	Inversa della distribuzione normale standard cumulativa.
+functionDescription	Joins several text values into one.	Unisce più valori di testo in uno.
+functionDescription	Joins text from values and every cell of ranges, without a separator.	Unisce il testo dei valori e di tutte le celle degli intervalli, senza separatore.
+functionDescription	Joins text from values and ranges with a delimiter, optionally skipping empty items.	Unisce il testo di valori e intervalli con un delimitatore, ignorando facoltativamente gli elementi vuoti.
+functionDescription	Keeps rows or columns from the start (or end) of an array.	Mantiene righe o colonne dall'inizio (o dalla fine) di una matrice.
+functionDescription	Keeps the rows or columns of an array whose include flag is TRUE.	Mantiene le righe o le colonne di una matrice il cui indicatore di inclusione è TRUE.
+functionDescription	Largest number (0 when there are none).	Numero più grande (0 se non ce ne sono).
+functionDescription	Largest number in a field of the matching records.	Numero più grande in un campo dei record corrispondenti.
+functionDescription	Largest value among cells that meet every condition.	Valore più grande tra le celle che soddisfano tutte le condizioni.
+functionDescription	Largest value counting text as 0 and logicals as 1/0.	Valore più grande, contando il testo come 0 e i valori logici come 1/0.
+functionDescription	Least common multiple of integers.	Minimo comune multiplo di numeri interi.
+functionDescription	Least-squares line coefficients and optional regression statistics.	Coefficienti della retta dei minimi quadrati e statistiche di regressione facoltative.
+functionDescription	Left-tailed inverse of Student's t distribution.	Inversa a una coda sinistra della distribuzione t di Student.
+functionDescription	Length of the repeating pattern detected in a time series.	Lunghezza dello schema ripetuto rilevato in una serie temporale.
+functionDescription	Logarithm to the given base (10 by default).	Logaritmo nella base indicata (10 per impostazione predefinita).
+functionDescription	Lognormal density or probability.	Densità o probabilità lognormale.
+functionDescription	Macaulay duration of a security with periodic interest.	Durata di Macaulay di un titolo con interessi periodici.
+functionDescription	Matrix product of two arrays.	Prodotto di due matrici.
+functionDescription	Mean after trimming a fraction of points from both ends.	Media dopo aver escluso una frazione dei punti da entrambe le estremità.
+functionDescription	Mean counting text as 0 and logical values as 1 or 0.	Media che conta il testo come 0 e i valori logici come 1 o 0.
+functionDescription	Middle value of the numbers.	Valore centrale dei numeri.
+functionDescription	Modified Bessel function of the first kind, I_n(x).	Funzione di Bessel modificata di prima specie, I_n(x).
+functionDescription	Modified Bessel function of the second kind, K_n(x).	Funzione di Bessel modificata di seconda specie, K_n(x).
+functionDescription	Modified duration of a security with periodic interest.	Durata modificata di un titolo con interessi periodici.
+functionDescription	Modified internal rate of return using separate borrow and reinvest rates.	Tasso di rendimento interno modificato con tassi distinti di finanziamento e di reinvestimento.
+functionDescription	Most frequently occurring number.	Numero che ricorre più spesso.
+functionDescription	Multiplies all the numbers in the arguments.	Moltiplica tutti i numeri degli argomenti.
+functionDescription	Multiplies matching elements of equally sized arrays and adds the products.	Moltiplica gli elementi corrispondenti di matrici della stessa dimensione e somma i prodotti.
+functionDescription	Multiplies the numbers in a field of the matching records.	Moltiplica i numeri di un campo dei record corrispondenti.
+functionDescription	Names intermediate results.	Assegna un nome ai risultati intermedi.
+functionDescription	Natural log of the gamma function.	Logaritmo naturale della funzione gamma.
+functionDescription	Natural logarithm of a complex number.	Logaritmo naturale di un numero complesso.
+functionDescription	Natural logarithm.	Logaritmo naturale.
+functionDescription	Negative binomial probability.	Probabilità binomiale negativa.
+functionDescription	Net present value of cash flows on specific dates.	Valore attuale netto di flussi di cassa in date specifiche.
+functionDescription	Net present value of periodic cash flows at a discount rate.	Valore attuale netto di flussi di cassa periodici a un tasso di sconto.
+functionDescription	Next coupon date after settlement.	Data della cedola successiva alla liquidazione.
+functionDescription	Nominal annual rate from an effective rate and compounding periods.	Tasso annuo nominale da un tasso effettivo e dai periodi di capitalizzazione.
+functionDescription	Normal distribution density or cumulative probability.	Densità o probabilità cumulativa della distribuzione normale.
+functionDescription	Number of areas in a reference.	Numero di aree in un riferimento.
+functionDescription	Number of combinations with repetition.	Numero di combinazioni con ripetizione.
+functionDescription	Number of combinations without repetition.	Numero di combinazioni senza ripetizione.
+functionDescription	Number of coupons payable between settlement and maturity.	Numero di cedole pagabili tra la liquidazione e la scadenza.
+functionDescription	Number of ordered selections with repetition.	Numero di disposizioni con ripetizione.
+functionDescription	Number of ordered selections without repetition.	Numero di disposizioni senza ripetizione.
+functionDescription	Number of periods needed to pay off or accumulate an amount.	Numero di periodi necessari per estinguere o accumulare un importo.
+functionDescription	Number of sheets.	Numero di fogli.
+functionDescription	One- or two-tailed Student's t probability.	Probabilità t di Student a una o due code.
+functionDescription	One-tailed probability of a z-test.	Probabilità a una coda di un test z.
+functionDescription	Pearson product-moment correlation coefficient.	Coefficiente di correlazione lineare di Pearson.
+functionDescription	Percent-encodes text for use in a URL.	Codifica il testo con il simbolo di percentuale per usarlo in un URL.
+functionDescription	Periodic payment for a loan or annuity with constant payments and rate.	Pagamento periodico di un prestito o di una rendita con pagamenti e tasso costanti.
+functionDescription	Periods needed for an investment to grow to a target value.	Periodi necessari perché un investimento raggiunga un valore obiettivo.
+functionDescription	Picks a value from the list by its position.	Sceglie un valore dall'elenco in base alla posizione.
+functionDescription	Picks columns of an array by position (negative counts from the end).	Sceglie le colonne di una matrice in base alla posizione (i numeri negativi contano dalla fine).
+functionDescription	Picks rows of an array by position (negative counts from the end).	Sceglie le righe di una matrice in base alla posizione (i numeri negativi contano dalla fine).
+functionDescription	Places arrays side by side.	Affianca le matrici.
+functionDescription	Poisson probability.	Probabilità di Poisson.
+functionDescription	Population covariance of paired values.	Covarianza della popolazione di valori a coppie.
+functionDescription	Population skewness.	Asimmetria della popolazione.
+functionDescription	Population standard deviation counting text as 0 and logicals as 1/0.	Deviazione standard della popolazione, contando il testo come 0 e i valori logici come 1/0.
+functionDescription	Population standard deviation of a field over the matching records.	Deviazione standard della popolazione di un campo nei record corrispondenti.
+functionDescription	Population standard deviation.	Deviazione standard della popolazione.
+functionDescription	Population variance counting text as 0 and logicals as 1/0.	Varianza della popolazione, contando il testo come 0 e i valori logici come 1/0.
+functionDescription	Population variance of a field over the matching records.	Varianza della popolazione di un campo nei record corrispondenti.
+functionDescription	Population variance.	Varianza della popolazione.
+functionDescription	Positive square root.	Radice quadrata positiva.
+functionDescription	Predicts a value along a linear trend.	Prevede un valore lungo una tendenza lineare.
+functionDescription	Present value of a series of equal future payments.	Valore attuale di una serie di pagamenti futuri uguali.
+functionDescription	Previous coupon date on or before settlement.	Data della cedola precedente, fino alla liquidazione inclusa.
+functionDescription	Price per 100 face value of a Treasury bill.	Prezzo per 100 di valore nominale di un buono del Tesoro.
+functionDescription	Price per 100 face value of a discounted security.	Prezzo per 100 di valore nominale di un titolo scontato.
+functionDescription	Price per 100 face value of a security paying interest at maturity.	Prezzo per 100 di valore nominale di un titolo che paga gli interessi alla scadenza.
+functionDescription	Price per 100 face value of a security paying periodic interest.	Prezzo per 100 di valore nominale di un titolo che paga interessi periodici.
+functionDescription	Price per 100 face value of a security with an odd first period.	Prezzo per 100 di valore nominale di un titolo con primo periodo irregolare.
+functionDescription	Price per 100 face value of a security with an odd last period.	Prezzo per 100 di valore nominale di un titolo con ultimo periodo irregolare.
+functionDescription	Principal part of a given period's payment.	Quota capitale del pagamento di un periodo.
+functionDescription	Probability from Student's t-test.	Probabilità del test t di Student.
+functionDescription	Probability of a number of successes falling in a range.	Probabilità che il numero di successi ricada in un intervallo.
+functionDescription	Probability that a standard normal value falls between the mean and z.	Probabilità che un valore normale standard sia compreso tra la media e z.
+functionDescription	Probability that values fall between two limits.	Probabilità che i valori siano compresi tra due limiti.
+functionDescription	Product of complex numbers.	Prodotto di numeri complessi.
+functionDescription	Quartile (0–4) of a data set, inclusive method.	Quartile (0–4) di un insieme di dati, metodo inclusivo.
+functionDescription	Quartile (0–4) of a data set.	Quartile (0–4) di un insieme di dati.
+functionDescription	Quartile (1–3) of a data set, exclusive method.	Quartile (1–3) di un insieme di dati, metodo esclusivo.
+functionDescription	Quotient of two complex numbers.	Quoziente di due numeri complessi.
+functionDescription	Raises a complex number to a power.	Eleva un numero complesso a potenza.
+functionDescription	Raises a number to a power.	Eleva un numero a potenza.
+functionDescription	Rank of a number within a list.	Rango di un numero in un elenco.
+functionDescription	Rank of a number within a list; ties get the average rank.	Rango di un numero in un elenco; a parità si assegna il rango medio.
+functionDescription	Rank of a number within a list; ties share the top rank.	Rango di un numero in un elenco; a parità si assegna il rango più alto.
+functionDescription	Ratio of the factorial of a sum to the product of factorials.	Rapporto tra il fattoriale di una somma e il prodotto dei fattoriali.
+functionDescription	Reads text in a given base as a number.	Legge come numero un testo in una base indicata.
+functionDescription	Real coefficient of a complex number.	Coefficiente reale di un numero complesso.
+functionDescription	Relative standing of a value as a fraction of the data set.	Posizione relativa di un valore come frazione dell'insieme di dati.
+functionDescription	Relative standing of a value from 0 to 1 inclusive.	Posizione relativa di un valore da 0 a 1 inclusi.
+functionDescription	Relative standing of a value strictly between 0 and 1.	Posizione relativa di un valore strettamente compresa tra 0 e 1.
+functionDescription	Remainder of a division, with the sign of the divisor.	Resto di una divisione, con il segno del divisore.
+functionDescription	Removes leading and trailing spaces and collapses runs of spaces to one.	Rimuove gli spazi iniziali e finali e riduce a uno gli spazi consecutivi.
+functionDescription	Removes non-printable control characters from text.	Rimuove dal testo i caratteri di controllo non stampabili.
+functionDescription	Removes rows or columns from the start (or end) of an array.	Rimuove righe o colonne dall'inizio (o dalla fine) di una matrice.
+functionDescription	Repeats a text a given number of times.	Ripete un testo un numero indicato di volte.
+functionDescription	Replaces matches of a regular expression, all of them or a chosen occurrence.	Sostituisce le corrispondenze di un'espressione regolare: tutte o un'occorrenza scelta.
+functionDescription	Replaces occurrences of one text with another, optionally only a given occurrence.	Sostituisce le occorrenze di un testo con un altro, facoltativamente solo una determinata occorrenza.
+functionDescription	Replaces part of a text by position.	Sostituisce una parte di un testo in base alla posizione.
+functionDescription	Returns 1 when a number is at least the step, otherwise 0.	Restituisce 1 quando un numero è almeno pari alla soglia, altrimenti 0.
+functionDescription	Returns 1 when two numbers are equal, otherwise 0.	Restituisce 1 quando due numeri sono uguali, altrimenti 0.
+functionDescription	Returns a code for the kind of value: 1 number, 2 text, 4 logical, 16 error, 64 array.	Restituisce un codice per il tipo di valore: 1 numero, 2 testo, 4 logico, 16 errore, 64 matrice.
+functionDescription	Returns a fallback when the value is #N/A, otherwise the value.	Restituisce un valore alternativo quando il valore è #N/A, altrimenti il valore.
+functionDescription	Returns a fallback when the value is an error, otherwise the value.	Restituisce un valore alternativo quando il valore è un errore, altrimenti il valore.
+functionDescription	Returns a key performance indicator property from a cube (no cube connections; #N/A).	Restituisce una proprietà di un indicatore di prestazioni chiave di un cubo (nessuna connessione a cubi; #N/A).
+functionDescription	Returns a member or tuple from a cube (no cube connections; #N/A).	Restituisce un membro o una tupla di un cubo (nessuna connessione a cubi; #N/A).
+functionDescription	Returns a property of a cube member (no cube connections; #N/A).	Restituisce una proprietà di un membro del cubo (nessuna connessione a cubi; #N/A).
+functionDescription	Returns an aggregated value from a cube (no cube connections; #N/A).	Restituisce un valore aggregato di un cubo (nessuna connessione a cubi; #N/A).
+functionDescription	Returns characters from the middle of a text.	Restituisce caratteri dal centro di un testo.
+functionDescription	Returns information about the operating environment.	Restituisce informazioni sull'ambiente operativo.
+functionDescription	Returns one value when a condition is TRUE and another when it is FALSE.	Restituisce un valore quando una condizione è TRUE e un altro quando è FALSE.
+functionDescription	Returns the #N/A error value.	Restituisce il valore di errore #N/A.
+functionDescription	Returns the 1-based position of a value in a row or column.	Restituisce la posizione, a partire da 1, di un valore in una riga o colonna.
+functionDescription	Returns the ISO 8601 week number of a date.	Restituisce il numero di settimana ISO 8601 di una data.
+functionDescription	Returns the Unicode code point of the first character of a text.	Restituisce il punto di codice Unicode del primo carattere di un testo.
+functionDescription	Returns the Windows-1252 code of the first character of a text.	Restituisce il codice Windows-1252 del primo carattere di un testo.
+functionDescription	Returns the character for a Unicode code point.	Restituisce il carattere di un punto di codice Unicode.
+functionDescription	Returns the character for a code from the Windows-1252 character set.	Restituisce il carattere di un codice del set di caratteri Windows-1252.
+functionDescription	Returns the current date and time.	Restituisce la data e l'ora correnti.
+functionDescription	Returns the current date.	Restituisce la data corrente.
+functionDescription	Returns the date a number of months before or after a date.	Restituisce la data che precede o segue una data di un certo numero di mesi.
+functionDescription	Returns the date a number of working days away with a custom weekend.	Restituisce la data distante un certo numero di giorni lavorativi, con un fine settimana personalizzato.
+functionDescription	Returns the date a number of working days before or after a date.	Restituisce la data che precede o segue una data di un certo numero di giorni lavorativi.
+functionDescription	Returns the day of the month of a date.	Restituisce il giorno del mese di una data.
+functionDescription	Returns the day of the week of a date as a number.	Restituisce il giorno della settimana di una data come numero.
+functionDescription	Returns the distinct rows or columns of an array.	Restituisce le righe o le colonne distinte di una matrice.
+functionDescription	Returns the element, row or column of an array at the given position.	Restituisce l'elemento, la riga o la colonna di una matrice nella posizione indicata.
+functionDescription	Returns the field value of the single record that meets the criteria.	Restituisce il valore del campo dell'unico record che soddisfa i criteri.
+functionDescription	Returns the first characters of a text.	Restituisce i primi caratteri di un testo.
+functionDescription	Returns the fraction of a year between two dates under a day-count basis.	Restituisce la frazione di anno tra due date secondo una base di conteggio dei giorni.
+functionDescription	Returns the hour (0-23) of a time.	Restituisce l'ora (0-23) di un orario.
+functionDescription	Returns the last characters of a text.	Restituisce gli ultimi caratteri di un testo.
+functionDescription	Returns the last day of the month a number of months away.	Restituisce l'ultimo giorno del mese distante un certo numero di mesi.
+functionDescription	Returns the logical value FALSE.	Restituisce il valore logico FALSE.
+functionDescription	Returns the logical value TRUE.	Restituisce il valore logico TRUE.
+functionDescription	Returns the minute (0-59) of a time.	Restituisce i minuti (0-59) di un orario.
+functionDescription	Returns the month (1-12) of a date.	Restituisce il mese (1-12) di una data.
+functionDescription	Returns the nth member of a cube set (no cube connections; #N/A).	Restituisce l'n-esimo membro di un set del cubo (nessuna connessione a cubi; #N/A).
+functionDescription	Returns the number identifying an error value, or #N/A if it is not an error.	Restituisce il numero che identifica un valore di errore, o #N/A se non è un errore.
+functionDescription	Returns the number of days between two dates.	Restituisce il numero di giorni tra due date.
+functionDescription	Returns the phonetic (furigana) text; here the text itself.	Restituisce il testo fonetico (furigana); qui il testo stesso.
+functionDescription	Returns the position of a value in a row or column with flexible match and search modes.	Restituisce la posizione di un valore in una riga o colonna, con modalità flessibili di corrispondenza e di ricerca.
+functionDescription	Returns the second (0-59) of a time.	Restituisce i secondi (0-59) di un orario.
+functionDescription	Returns the text that comes after a delimiter.	Restituisce il testo che segue un delimitatore.
+functionDescription	Returns the text that comes before a delimiter.	Restituisce il testo che precede un delimitatore.
+functionDescription	Returns the value if it is text, otherwise empty text.	Restituisce il valore se è testo, altrimenti un testo vuoto.
+functionDescription	Returns the value paired with the first condition that is TRUE.	Restituisce il valore abbinato alla prima condizione che è TRUE.
+functionDescription	Returns the week number of a date within its year.	Restituisce il numero di settimana di una data nel suo anno.
+functionDescription	Returns the year of a date.	Restituisce l'anno di una data.
+functionDescription	Reverses a logical value.	Inverte un valore logico.
+functionDescription	Right-tailed F probability.	Probabilità F a una coda destra.
+functionDescription	Right-tailed Student's t probability.	Probabilità t di Student a una coda destra.
+functionDescription	Right-tailed chi-squared probability.	Probabilità chi quadrato a una coda destra.
+functionDescription	Rounds a number and formats it as text with fixed decimals and optional thousands separators.	Arrotonda un numero e lo formatta come testo con decimali fissi e separatori delle migliaia facoltativi.
+functionDescription	Rounds a number away from zero to a given number of digits.	Arrotonda un numero, allontanandosi da zero, alle cifre indicate.
+functionDescription	Rounds a number down to a multiple of significance.	Arrotonda un numero per difetto a un multiplo del valore indicato.
+functionDescription	Rounds a number down to the nearest integer or multiple.	Arrotonda un numero per difetto all'intero o al multiplo più vicino.
+functionDescription	Rounds a number down to the nearest integer.	Arrotonda un numero per difetto all'intero più vicino.
+functionDescription	Rounds a number to a given number of digits, halves away from zero.	Arrotonda un numero alle cifre indicate, con le metà lontano da zero.
+functionDescription	Rounds a number to the nearest multiple.	Arrotonda un numero al multiplo più vicino.
+functionDescription	Rounds a number toward negative infinity to a multiple.	Arrotonda un numero a un multiplo verso l'infinito negativo.
+functionDescription	Rounds a number toward positive infinity to a multiple.	Arrotonda un numero a un multiplo verso l'infinito positivo.
+functionDescription	Rounds a number toward zero to a given number of digits.	Arrotonda un numero, verso zero, alle cifre indicate.
+functionDescription	Rounds a number up to a multiple of significance.	Arrotonda un numero per eccesso a un multiplo del valore indicato.
+functionDescription	Rounds a number up to the nearest integer or multiple.	Arrotonda un numero per eccesso all'intero o al multiplo più vicino.
+functionDescription	Rounds away from zero to the nearest even integer.	Arrotonda, allontanandosi da zero, all'intero pari più vicino.
+functionDescription	Rounds away from zero to the nearest odd integer.	Arrotonda, allontanandosi da zero, all'intero dispari più vicino.
+functionDescription	Row number of a reference.	Numero di riga di un riferimento.
+functionDescription	Running accumulation of an array.	Accumulo progressivo di una matrice.
+functionDescription	Sample covariance of paired values.	Covarianza campionaria di valori a coppie.
+functionDescription	Sample skewness.	Asimmetria campionaria.
+functionDescription	Sample standard deviation counting text as 0 and logicals as 1/0.	Deviazione standard campionaria, contando il testo come 0 e i valori logici come 1/0.
+functionDescription	Sample standard deviation of a field over the matching records.	Deviazione standard campionaria di un campo nei record corrispondenti.
+functionDescription	Sample standard deviation.	Deviazione standard campionaria.
+functionDescription	Sample variance counting text as 0 and logicals as 1/0.	Varianza campionaria, contando il testo come 0 e i valori logici come 1/0.
+functionDescription	Sample variance of a field over the matching records.	Varianza campionaria di un campo nei record corrispondenti.
+functionDescription	Sample variance.	Varianza campionaria.
+functionDescription	Searches a row or column and returns the matching item, row or column from another array.	Cerca in una riga o colonna e restituisce l'elemento, la riga o la colonna corrispondente di un'altra matrice.
+functionDescription	Secant of a complex number.	Secante di un numero complesso.
+functionDescription	Secant of an angle in radians.	Secante di un angolo in radianti.
+functionDescription	Sheet number.	Numero del foglio.
+functionDescription	Shifts the bits of a number left (right for negative shifts).	Sposta i bit di un numero a sinistra (a destra per spostamenti negativi).
+functionDescription	Shifts the bits of a number right (left for negative shifts).	Sposta i bit di un numero a destra (a sinistra per spostamenti negativi).
+functionDescription	Sine of a complex number.	Seno di un numero complesso.
+functionDescription	Sine of an angle in radians.	Seno di un angolo in radianti.
+functionDescription	Slope of the least-squares regression line.	Pendenza della retta di regressione dei minimi quadrati.
+functionDescription	Smallest number (0 when there are none).	Numero più piccolo (0 se non ce ne sono).
+functionDescription	Smallest number in a field of the matching records.	Numero più piccolo in un campo dei record corrispondenti.
+functionDescription	Smallest success count whose cumulative binomial probability reaches alpha.	Numero minimo di successi la cui probabilità binomiale cumulativa raggiunge alfa.
+functionDescription	Smallest value among cells that meet every condition.	Valore più piccolo tra le celle che soddisfano tutte le condizioni.
+functionDescription	Smallest value counting text as 0 and logicals as 1/0.	Valore più piccolo, contando il testo come 0 e i valori logici come 1/0.
+functionDescription	Sorts an array by the values of other arrays of matching size.	Ordina una matrice in base ai valori di altre matrici di dimensione corrispondente.
+functionDescription	Sorts the rows (or columns) of an array by one or more of its columns.	Ordina le righe (o le colonne) di una matrice in base a una o più delle sue colonne.
+functionDescription	Spells out a number in Thai words with Baht.	Scrive un numero in parole thailandesi con Baht.
+functionDescription	Splits text into a grid of columns and rows at the given delimiters.	Divide un testo in una griglia di colonne e righe in base ai delimitatori indicati.
+functionDescription	Square of the correlation coefficient.	Quadrato del coefficiente di correlazione.
+functionDescription	Square root of a complex number.	Radice quadrata di un numero complesso.
+functionDescription	Square root of the number times pi.	Radice quadrata del numero moltiplicato per pi greco.
+functionDescription	Stacks arrays on top of each other.	Sovrappone le matrici una sotto l'altra.
+functionDescription	Standard error of predicted y values in a regression.	Errore standard dei valori y previsti in una regressione.
+functionDescription	Standard normal cumulative probability.	Probabilità cumulativa normale standard.
+functionDescription	Standard normal density or cumulative probability.	Densità o probabilità cumulativa normale standard.
+functionDescription	Standard normal density.	Densità normale standard.
+functionDescription	Straight-line depreciation for one period.	Ammortamento a quote costanti per un periodo.
+functionDescription	Student's t density or left-tailed probability.	Densità o probabilità a una coda sinistra della t di Student.
+functionDescription	Sum of a power series.	Somma di una serie di potenze.
+functionDescription	Sum of complex numbers.	Somma di numeri complessi.
+functionDescription	Sum of squared deviations from the mean.	Somma dei quadrati degli scarti dalla media.
+functionDescription	Sum-of-years'-digits depreciation for a period.	Ammortamento con il metodo della somma degli anni per un periodo.
+functionDescription	Sums the differences of squares of matching elements.	Somma le differenze dei quadrati degli elementi corrispondenti.
+functionDescription	Sums the squared differences of matching elements.	Somma i quadrati delle differenze degli elementi corrispondenti.
+functionDescription	Sums the sums of squares of matching elements.	Somma le somme dei quadrati degli elementi corrispondenti.
+functionDescription	Swaps the rows and columns of an array.	Scambia le righe e le colonne di una matrice.
+functionDescription	TRUE for references.	TRUE per i riferimenti.
+functionDescription	TRUE when a LAMBDA argument was left out.	TRUE quando un argomento di LAMBDA è stato omesso.
+functionDescription	TRUE when a regular expression matches somewhere in the text.	TRUE quando un'espressione regolare trova una corrispondenza in qualsiasi punto del testo.
+functionDescription	TRUE when an odd number of arguments are TRUE.	TRUE quando un numero dispari di argomenti è TRUE.
+functionDescription	TRUE when at least one argument is TRUE.	TRUE quando almeno un argomento è TRUE.
+functionDescription	TRUE when every argument is TRUE.	TRUE quando tutti gli argomenti sono TRUE.
+functionDescription	TRUE when the cell has a formula.	TRUE quando la cella contiene una formula.
+functionDescription	TRUE when the integer part of a number is even.	TRUE quando la parte intera di un numero è pari.
+functionDescription	TRUE when the integer part of a number is odd.	TRUE quando la parte intera di un numero è dispari.
+functionDescription	TRUE when the value is TRUE or FALSE.	TRUE quando il valore è TRUE o FALSE.
+functionDescription	TRUE when the value is a number.	TRUE quando il valore è un numero.
+functionDescription	TRUE when the value is any error other than #N/A.	TRUE quando il valore è un errore diverso da #N/A.
+functionDescription	TRUE when the value is any error.	TRUE quando il valore è un errore qualsiasi.
+functionDescription	TRUE when the value is anything other than text.	TRUE quando il valore non è un testo.
+functionDescription	TRUE when the value is text.	TRUE quando il valore è un testo.
+functionDescription	TRUE when the value is the #N/A error.	TRUE quando il valore è l'errore #N/A.
+functionDescription	TRUE when the value refers to an empty cell.	TRUE quando il valore si riferisce a una cella vuota.
+functionDescription	TRUE when two texts are identical, including case.	TRUE quando due testi sono identici, comprese maiuscole e minuscole.
+functionDescription	Tangent of a complex number.	Tangente di un numero complesso.
+functionDescription	Tangent of an angle in radians.	Tangente di un angolo in radianti.
+functionDescription	The constant pi to 15 digits.	La costante pi greco con 15 cifre.
+functionDescription	The formula of a cell as text.	La formula di una cella come testo.
+functionDescription	The gamma function.	La funzione gamma.
+functionDescription	The k-th largest number in a data set.	Il k-esimo numero più grande di un insieme di dati.
+functionDescription	The k-th smallest number in a data set.	Il k-esimo numero più piccolo di un insieme di dati.
+functionDescription	The reference named by a text string.	Il riferimento indicato da una stringa di testo.
+functionDescription	The sum of a subset as a fraction of the sum of all the values.	La somma di un sottoinsieme come frazione della somma di tutti i valori.
+functionDescription	Total interest paid between two periods.	Interessi totali pagati tra due periodi.
+functionDescription	Total principal repaid between two periods.	Capitale totale rimborsato tra due periodi.
+functionDescription	Two-tailed Student's t probability.	Probabilità t di Student a due code.
+functionDescription	Two-tailed inverse of Student's t distribution.	Inversa a due code della distribuzione t di Student.
+functionDescription	Two-tailed probability that two variances do not differ.	Probabilità a due code che due varianze non siano diverse.
+functionDescription	Values along a fitted exponential growth curve.	Valori lungo una curva di crescita esponenziale stimata.
+functionDescription	Values along a least-squares linear fit.	Valori lungo una retta stimata con i minimi quadrati.
+functionDescription	Vertical array of all the most frequent numbers.	Matrice verticale di tutti i numeri più frequenti.
+functionDescription	Weibull density or probability.	Densità o probabilità di Weibull.
+functionDescription	Writes a number in another base, padded with zeros.	Scrive un numero in un'altra base, completato con zeri.
+functionDescription	Y-intercept of the least-squares regression line.	Intercetta sull'asse y della retta di regressione dei minimi quadrati.
+functionDescription	Yield of a Treasury bill.	Rendimento di un buono del Tesoro.
+functionDescription	Yield of a security paying periodic interest.	Rendimento di un titolo che paga interessi periodici.
+functionDescription	Yield of a security with an odd first period.	Rendimento di un titolo con primo periodo irregolare.
+functionDescription	Yield of a security with an odd last period.	Rendimento di un titolo con ultimo periodo irregolare.
+functionDescription	Z-score of a value.	Punteggio z di un valore.
+functionDescription	e raised to the given power.	e elevato alla potenza indicata.
+functionDescription	k-th percentile, k from 0 to 1 inclusive.	k-esimo percentile, con k da 0 a 1 inclusi.
+functionDescription	k-th percentile, k strictly between 0 and 1.	k-esimo percentile, con k strettamente compreso tra 0 e 1.
