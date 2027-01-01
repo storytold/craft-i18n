@@ -2421,6 +2421,7 @@ OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv`
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
 the PhotoCraft and AniCraft catalogs here already use. Corrected with Claude Code, clean-room; no native speaker has
 reviewed them, so they are listed in `drafts/pt-br/vectorcraft.tsv`.
+
 ## PdfCraft: German print and keyboard-shortcut labels (pdfcraft#8948)
 
 The eight German rows use the wording suggested by the reporter in
@@ -2434,3 +2435,7 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## PDFCraft: Swedish rows kept up to date
+
+@kler adds and updates PDFCraft's `sv` rows as PDFCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `pdfcraft@58b865115`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/pdfcraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.
