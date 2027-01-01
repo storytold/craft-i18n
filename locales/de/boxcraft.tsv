@@ -1,0 +1,588 @@
+# Deutsch (de) interface catalog for BoxCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	0 is off. Otherwise QEMU holds this adapter's packets in both directions and releases them together every so many milliseconds, up to 1000. A reply from another computer takes between one and two intervals longer, and transfers slow down sharply. This is not a fixed latency, a bandwidth limit or packet loss.	0 ist aus. Andernfalls hält QEMU die Pakete dieses Adapters in beiden Richtungen zurück und gibt sie alle so vielen Millisekunden gemeinsam frei, bis zu 1000. Eine Antwort eines anderen Computers dauert ein bis zwei Intervalle länger, und Übertragungen werden deutlich langsamer. Dies ist keine feste Latenz, Bandbreitenbegrenzung oder Paketverlustrate.
+	3D acceleration	3D-Beschleunigung
+	3D gives the guest close access to this computer's GPU: use it only for guests you trust. A Linux guest needs Mesa's virgl driver for OpenGL and its Venus driver for Vulkan, which current desktop distributions include. Windows has no driver for it, so Windows guests are refused. Saving a 3D guest's state to disk is not expected to work.	3D ermöglicht dem Gast engen Zugriff auf die GPU dieses Computers: Verwenden Sie es nur für Gäste, denen Sie vertrauen. Ein Linux-Gast benötigt Mesas virgl-Treiber für OpenGL und den Venus-Treiber für Vulkan, die aktuelle Desktop-Distributionen enthalten. Windows hat dafür keinen Treiber, daher werden Windows-Gäste abgelehnt. Das Speichern des Zustands eines 3D-Gasts auf dem Datenträger wird voraussichtlich nicht funktionieren.
+	A 32-bit machine always has its disk and CD on IDE ports, so it has no disk controller choice.	Eine 32-Bit-Maschine hat Datenträger und CD stets an IDE-Anschlüssen und daher keine Wahl des Datenträgercontrollers.
+	A guest watchdog is available only for x86 QEMU disk guests.	Ein Gast-Watchdog ist nur für x86-QEMU-Datenträgergäste verfügbar.
+	A second monitor needs a 64-bit guest on the VirtIO adapter with a VirtIO display driver, such as a Linux desktop. It applies at the next start from disk. The console shows one monitor at a time: choose View → Monitor 2. The pointer lands correctly while the guest keeps monitor 2 to the right of monitor 1, which is where a Linux desktop puts it. Guided installs, starts from the installer disc and live ISO sessions have one monitor.	Ein zweiter Monitor benötigt einen 64-Bit-Gast am VirtIO-Adapter mit VirtIO-Anzeigetreiber, etwa einen Linux-Desktop. Dies gilt beim nächsten Start vom Datenträger. Die Konsole zeigt jeweils einen Monitor: Wählen Sie Ansicht → Monitor 2. Der Zeiger trifft richtig, solange der Gast Monitor 2 rechts von Monitor 1 hält, wie es ein Linux-Desktop tut. Geführte Installationen, Starts vom Installationsmedium und Live-ISO-Sitzungen haben einen Monitor.
+	AI models	KI-Modelle
+	About BoxCraft	Über BoxCraft
+	About BoxCraft Nightly	Über BoxCraft Nightly
+	Activity overview	Aktivitätsübersicht
+	Actual size	Tatsächliche Größe
+	Add Existing Machine or Disk…	Vorhandene Maschine oder Platte hinzufügen…
+	Add a TPM 2.0 device	TPM-2.0-Gerät hinzufügen
+	Add a folder…	Ordner hinzufügen…
+	Add a guest watchdog	Gast-Watchdog hinzufügen
+	Add a memory balloon	Speicher-Balloon hinzufügen
+	Add a random number generator	Zufallszahlengenerator hinzufügen
+	Add an existing machine or disk	Vorhandene Maschine oder Platte hinzufügen
+	Add data disk	Datenträger hinzufügen
+	Add existing	Vorhandenes hinzufügen
+	Add folder…	Ordner hinzufügen…
+	Add rule	Regel hinzufügen
+	Add the guest agent channel	Gast-Agent-Kanal hinzufügen
+	All off by default. The two directions allow the console's Devices commands, and without the automatic box text moves only when you choose one of them. With it ticked, while the console is shown, text you copy on this computer can be pasted in the guest and text copied in the guest replaces this computer's clipboard, in each direction allowed above. The guest must run spice-vdagent, otherwise nothing is shared. Text only, up to 64 KiB. The automatic box needs a direction allowed; on its own it is not kept. The choices apply after the next disk boot.	Standardmäßig ist alles aus. Die beiden Richtungen erlauben die entsprechenden Konsolenbefehle unter Geräte. Ohne das Kontrollkästchen für Automatik wird Text nur bei Auswahl eines Befehls übertragen. Ist es aktiviert, kann bei angezeigter Konsole auf diesem Computer kopierter Text im Gast eingefügt werden und im Gast kopierter Text ersetzt die Zwischenablage dieses Computers, jeweils in der erlaubten Richtung. Der Gast muss spice-vdagent ausführen, sonst wird nichts geteilt. Nur Text bis 64 KiB. Automatik benötigt eine erlaubte Richtung und wird allein nicht gespeichert. Die Auswahl gilt nach dem nächsten Start vom Datenträger.
+	Allow copying guest clipboard text to the host	Gast-Zwischenablagetext auf den Host kopieren erlauben
+	Allow power controls for this host	Energieverwaltung für diesen Host erlauben
+	Allow sending host clipboard text to the guest	Host-Zwischenablagetext an den Gast senden erlauben
+	Allow starting without enough free host memory	Start ohne ausreichend freien Host-Speicher erlauben
+	Also not carried over	Ebenfalls nicht übernommen
+	Also used for a machine made with no installer. A recognised installer suggests its own hardware, and you can change all of it before the machine is created.	Auch für eine Maschine ohne Installationsprogramm. Ein erkanntes Installationsprogramm schlägt seine eigene Hardware vor, die Sie vor dem Erstellen der Maschine vollständig ändern können.
+	Always is the default. When the display is not fitted, it shows at actual size. The console's View menu can override the preference for that machine until BoxCraft closes or you change the preference.	Standard ist „Immer“. Wird die Anzeige nicht angepasst, erscheint sie in Originalgröße. Das Menü „Ansicht“ der Konsole kann die Einstellung für diese Maschine bis zum Schließen von BoxCraft oder bis zur nächsten Änderung überschreiben.
+	An Arm64 machine has its disks on VirtIO block, or on NVMe for Windows, so it has no disk controller choice.	Eine Arm64-Maschine verwendet für ihre Datenträger VirtIO block oder bei Windows NVMe und bietet daher keine Wahl des Datenträgercontrollers.
+	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	Eine frühere Datenträgererstellung wurde unterbrochen. Stellen Sie den vorhandenen Datenträger wieder her, um ihn ohne Start der Maschine erneut anzuhängen.
+	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	Ein leerer Datenträger, den der Gast selbst partitioniert und formatiert. Hinzufügen oder Entfernen erfolgt sofort bei ausgeschalteter Maschine. Beim Entfernen wird seine Datei endgültig gelöscht, zuvor müssen enthaltene Snapshots gelöscht werden. Eine 64-Bit-Maschine unterstützt 3 Datendatenträger, eine 32-Bit-Maschine oder eine mit IDE-Datenträgercontroller 1. Offline-Snapshots und Klone umfassen angehängte Datendatenträger, Appliance-Exporte nicht.
+	Answer the question above first.	Beantworten Sie zuerst die obige Frage.
+	App bundle ID (for example com.apple.TextEdit)	App-Bundle-ID (zum Beispiel com.apple.TextEdit)
+	App client closed.	Anwendungsclient geschlossen.
+	App client exited ({status}). Check the guest address, sign-in and application name.	Anwendungsclient beendet ({status}). Prüfen Sie Gastadresse, Anmeldung und Anwendungsnamen.
+	App windows	Anwendungsfenster
+	Apple's installer reads this file. BoxCraft cannot check its digest: use a file you got from Apple.	Apples Installationsprogramm liest diese Datei. BoxCraft kann ihren Hashwert nicht prüfen: Verwenden Sie eine Datei direkt von Apple.
+	Apple's paravirtualized GPU: macOS in the guest draws with Metal, accelerated by this Mac's GPU. One display of 1920 × 1200.	Apples paravirtualisierte GPU: macOS im Gast zeichnet mit Metal, beschleunigt durch die GPU dieses Macs. Eine Anzeige mit 1920 × 1200.
+	Appliance descriptor and disk (.ovf)	Appliance-Deskriptor und Datenträger (.ovf)
+	Appliance in one file (.ova)	Appliance in einer Datei (.ova)
+	Appliance preview	Appliance-Vorschau
+	Application (for example xterm)	Anwendung (zum Beispiel xterm)
+	Applies to the selected running machine's overview. Three seconds is the default; a longer interval asks the guest less often.	Gilt für die Übersicht der ausgewählten laufenden Maschine. Standard sind drei Sekunden. Bei längeren Intervallen wird der Gast seltener abgefragt.
+	Architecture	Architektur
+	Architecture and firmware are fixed for the attached virtual disk.	Architektur und Firmware sind für den verbundenen virtuellen Datenträger festgelegt.
+	Ask before cutting a guest's power	Vor dem Ausschalten eines Gasts nachfragen
+	Ask before resetting a guest	Vor dem Zurücksetzen eines Gasts nachfragen
+	Ask by default: closing the window asks whether to keep such a guest running or cut its power. Keep running leaves it running in the background without the question. A machine set to keep running in its own Settings always does. A guest that lives in this window still asks, because closing it cuts its power.	Standardmäßig wird beim Schließen gefragt, ob der Gast weiterlaufen oder ausgeschaltet werden soll. „Weiterlaufen lassen“ lässt ihn ohne Rückfrage im Hintergrund laufen. Eine entsprechend eingestellte Maschine läuft immer weiter. Bei Gästen in diesem Fenster wird weiterhin gefragt, da das Schließen sie ausschaltet.
+	Asking Apple's framework about the restore image…	Apple-Framework wird zum Wiederherstellungsabbild befragt…
+	Attach to session	Mit Sitzung verbinden
+	Attached machines:	Verbundene Maschinen:
+	Automatic snapshots	Automatische Momentaufnahmen
+	Back	Zurück
+	Back to console	Zurück zur Konsole
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	„Zurück zur Konsole“ blendet die Anwendungsansicht aus. Wählen Sie „Anwendungsfenster“, um sie erneut anzuzeigen. Beim Schließen des separaten Fensters wird die Verbindung zum Hilfsprogramm getrennt.
+	Back to this computer	Zurück zu diesem Computer
+	Before updates	Vor Updates
+	Boot installer uses the attached ISO and writable disk.	Der Installationsstart nutzt die eingelegte ISO und den beschreibbaren Datenträger.
+	BoxCraft library	BoxCraft-Bibliothek
+	BoxCraft on a Linux computer uses these settings. For this machine, this computer keeps them as saved and does not read them. They can be changed under Advanced.	BoxCraft auf einem Linux-Computer verwendet diese Einstellungen. Für diese Maschine behält dieser Computer sie wie gespeichert bei und liest sie nicht. Sie können unter Erweitert geändert werden.
+	BoxCraft portable archive (.boxcraft)	Portables BoxCraft-Archiv (.boxcraft)
+	BoxCraft sets these once. They cannot be changed.	BoxCraft legt diese einmalig fest. Sie können nicht geändert werden.
+	CPU, memory and network changes apply at the next disk boot.	CPU-, Speicher- und Netzwerkänderungen gelten beim nächsten Start vom Datenträger.
+	Cancel download	Download abbrechen
+	Cancel edit	Bearbeitung abbrechen
+	Cancellation requested. Waiting for the current step.	Abbruch angefordert. Warten auf den aktuellen Schritt.
+	Center display	Anzeige zentrieren
+	Change passphrase	Passphrase ändern
+	Check again	Erneut prüfen
+	Check for Updates…	Nach Updates suchen…
+	Check for updates when BoxCraft starts	Beim Start von BoxCraft nach Updates suchen
+	Check status	Status prüfen
+	Check the destination before connecting. Use the guest address or a forwarded port on this computer.	Prüfen Sie vor dem Verbinden das Ziel. Verwenden Sie die Gastadresse oder einen weitergeleiteten Port auf diesem Computer.
+	Choose ISO	ISO auswählen
+	Choose ISO…	ISO auswählen…
+	Choose a BoxCraft library file	BoxCraft-Bibliotheksdatei auswählen
+	Choose a host folder to share	Freizugebenden Host-Ordner auswählen
+	Choose a name that isn’t already in your library.	Wählen Sie einen Namen, der noch nicht in Ihrer Bibliothek vorkommt.
+	Choose a named virtual network. A guest set to Named network without one does not start.	Wählen Sie ein benanntes virtuelles Netzwerk. Ein Gast mit „Benanntes Netzwerk“ startet ohne Auswahl nicht.
+	Choose a trusted floppy image	Vertrauenswürdiges Diskettenabbild auswählen
+	Choose a trusted installer image	Vertrauenswürdiges Installationsabbild auswählen
+	Choose an ISO first.	Wählen Sie zuerst eine ISO-Datei aus.
+	Choose an ISO to install a guest or start a live session.	Wählen Sie eine ISO, um einen Gast zu installieren oder eine Live-Sitzung zu starten.
+	Choose an operating system	Betriebssystem auswählen
+	Choose file…	Datei auswählen…
+	Choose floppy image…	Diskettenabbild auswählen…
+	Choose for a machine	Für eine Maschine auswählen
+	Choose parent folder for guest folder	Übergeordneten Ordner für Gastordner auswählen
+	Choose the firmware the disk was installed with. The other will not find its boot loader.	Wählen Sie die Firmware, mit der der Datenträger installiert wurde. Die andere findet seinen Bootloader nicht.
+	Choose the hardware and an installer yourself.	Wählen Sie Hardware und Installationsmedium selbst aus.
+	Choose this disc for a machine	Dieses Medium für eine Maschine auswählen
+	Choose what the guest joins. A Bridged guest without one does not start.	Wählen Sie, welchem Netzwerk der Gast beitritt. Ohne dieses startet ein Gast im Bridge-Modus nicht.
+	Choose where the new library file goes	Speicherort der neuen Bibliotheksdatei auswählen
+	Clear ISO	ISO-Auswahl löschen
+	Click the guest display to send it input	Auf die Gastanzeige klicken, um Eingaben zu senden
+	Clock	Uhr
+	Clone…	Klonen…
+	Close preview	Vorschau schließen
+	Closing the window	Fenster schließen
+	Components	Komponenten
+	Configuration…	Konfiguration…
+	Configure SSH and verify the host key before connecting.	Richten Sie SSH ein und prüfen Sie vor dem Verbinden den Host-Schlüssel.
+	Connecting to the display…	Verbindung zur Anzeige wird hergestellt…
+	Connecting to the serial port…	Verbindung zum seriellen Anschluss wird hergestellt…
+	Console	Konsole
+	Continue without it	Ohne sie fortfahren
+	Contributor names	Namen der Mitwirkenden
+	Copy GPU driver to guest	GPU-Treiber in den Gast kopieren
+	Copy command	Befehl kopieren
+	Copy commands	Befehle kopieren
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.	Kopieren Sie eine VirtualBox- oder VMware-Maschine oder einen VDI-, VHD- oder VMDK-Datenträger. Das Original bleibt unverändert.
+	Copy install command	Installationsbefehl kopieren
+	Copy log	Protokoll kopieren
+	Copy the remaining commands	Verbleibende Befehle kopieren
+	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	Kopiert virtuelle Datenträger und Maschineneinstellungen in eine unabhängige Maschine. Portweiterleitungsregeln, freigegebene Ordner und TPM-Zustand bleiben beim Original.
+	Copying the virtual disk…	Virtueller Datenträger wird kopiert…
+	Could not open the guest app window.	Das Gast-Anwendungsfenster konnte nicht geöffnet werden.
+	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	Erstellen Sie eine Maschine, laden Sie ein Betriebssystem herunter oder übernehmen Sie eine Maschine aus VirtualBox oder VMware.
+	Create an empty disk now and attach an installer later. The machine will stay powered off.	Erstellen Sie jetzt einen leeren Datenträger und fügen Sie später ein Installationsmedium hinzu. Die Maschine bleibt ausgeschaltet.
+	Create an encrypted disk	Verschlüsselten Datenträger erstellen
+	Create and Install…	Erstellen und installieren…
+	Create and Preview	Erstellen und ansehen
+	Create encrypted disk	Verschlüsselten Datenträger erstellen
+	Create full clone	Vollständigen Klon erstellen
+	Create pre-change checkpoint	Checkpoint vor der Änderung erstellen
+	Current state	Aktueller Zustand
+	Customize hardware	Hardware anpassen
+	DHCP start (optional)	DHCP-Beginn (optional)
+	DNS domain (optional)	DNS-Domäne (optional)
+	Data disk	Datenträger
+	Data disks	Datenträger
+	Data disks and the floppy drive are offered once this machine has a disk.	Datenträger und Diskettenlaufwerk sind verfügbar, sobald die Maschine einen Datenträger hat.
+	Data disks are offered once this machine has a disk.	Datenträger lassen sich hinzufügen, sobald diese Maschine einen Datenträger hat.
+	Declared resources	Angegebene Ressourcen
+	Default keeps the menu available. This does not change the boot device order.	Standard hält das Menü verfügbar. Die Startreihenfolge bleibt unverändert.
+	Delete disk	Datenträger löschen
+	Delete for good	Endgültig löschen
+	Delete network	Netzwerk löschen
+	Delete this disk and everything on it?	Diesen Datenträger und seinen gesamten Inhalt löschen?
+	Delete…	Löschen…
+	Devices	Geräte
+	Discard JSON changes	JSON-Änderungen verwerfen
+	Discard saved state	Gespeicherten Zustand verwerfen
+	Discard saved state…	Gespeicherten Zustand verwerfen…
+	Disconnect	Verbindung trennen
+	Disconnected	Getrennt
+	Disk activity	Datenträgeraktivität
+	Disk encryption	Datenträgerverschlüsselung
+	Disk encryption…	Datenträgerverschlüsselung…
+	Disk engine	Datenträger-Engine
+	Disk snapshots to preserve	Zu erhaltende Datenträger-Momentaufnahmen
+	Disks and Media…	Datenträger und Medien…
+	Disks and media	Datenträger und Medien
+	Download ISO	ISO herunterladen
+	Download ISO…	ISO herunterladen…
+	Download an OS	Betriebssystem herunterladen
+	Download an operating system	Betriebssystem herunterladen
+	Downloaded only	Nur heruntergeladene
+	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.	Laufwerk A: für Installations- und Startdisketten. Ein Rohabbild in Standardgröße von 160 KB bis 2,88 MB. Ohne Schreibfreigabe schreibgeschützt. Gilt beim Speichern und wird auf diesem Computer gemerkt. Eine Diskette startet vor dem Datenträger, entfernen Sie sie nach der Installation. Während der Gast läuft, wechseln oder werfen Sie die Diskette im Menü Geräte der Konsole aus.
+	Driver and guest-tools rollback	Treiber und Gastwerkzeuge zurücksetzen
+	Each protocol needs a unique host port. For example, forward TCP port 2222 to guest port 22 for SSH.	Jedes Protokoll benötigt einen eindeutigen Host-Port. Leiten Sie etwa TCP-Port 2222 für SSH an Gast-Port 22 weiter.
+	Each snapshot sits below the one it was taken from, and “Current state” below the snapshot it is based on. Restoring a snapshot replaces the current state: the current state is discarded unless you snapshot it first.	Jeder Snapshot liegt unter dem, von dem er erstellt wurde, und „Aktueller Zustand“ unter seinem zugrunde liegenden Snapshot. Die Wiederherstellung ersetzt den aktuellen Zustand: Er wird verworfen, sofern Sie ihn nicht zuvor als Snapshot sichern.
+	Edit description	Beschreibung bearbeiten
+	Eject installer ISO	Installations-ISO auswerfen
+	Encrypt disk	Datenträger verschlüsseln
+	Encrypted disks are refused. Machines with attached data disks can be exported as a .boxcraft archive (OVA/OVF holds one disk only; bare disk files write the system disk only).	Verschlüsselte Datenträger werden abgelehnt. Maschinen mit Datendatenträgern können als .boxcraft-Archiv exportiert werden (OVA/OVF enthält nur einen Datenträger; einzelne Datenträgerdateien enthalten nur den Systemdatenträger).
+	End or detach the running session before importing.	Beenden oder trennen Sie die laufende Sitzung vor dem Import.
+	Enter a path	Pfad eingeben
+	Enter a port from 1 to 65535.	Geben Sie einen Port zwischen 1 und 65535 ein.
+	Enter the current passphrase above as well. The disk keeps its encryption key. Someone who copied the file earlier and knows the old passphrase can still read that copy.	Geben Sie oben auch die aktuelle Passphrase ein. Der Datenträger behält seinen Verschlüsselungsschlüssel. Wer die Datei früher kopiert hat und die alte Passphrase kennt, kann diese Kopie weiterhin lesen.
+	Every computer that can reach this address can watch the unencrypted traffic and try passwords for as long as the guest runs. BoxCraft does not check or change your firewall. BoxCraft asks for this agreement again each time it opens the listener.	Jeder Computer, der diese Adresse erreichen kann, kann den unverschlüsselten Verkehr beobachten und während der Gast läuft Passwörter ausprobieren. BoxCraft prüft oder ändert Ihre Firewall nicht. BoxCraft fragt bei jedem Öffnen des Listeners erneut nach dieser Zustimmung.
+	Everything BoxCraft has saved for this machine, in plain words. Each group has a button that opens the place to change it.	Alles, was BoxCraft für diese Maschine gespeichert hat, in einfachen Worten. Jede Gruppe hat eine Schaltfläche, die den passenden Änderungsbereich öffnet.
+	Export without the TPM and its state	Ohne TPM und dessen Zustand exportieren
+	Favorite, listed first in its group	Favorit, zuerst in seiner Gruppe aufgeführt
+	Filters	Filter
+	Find an installer for your virtual machine.	Installationsmedium für Ihre virtuelle Maschine suchen.
+	Firmware	Firmware
+	First boot	Erster Start
+	Fit guest display to the window	Gastanzeige an Fenster anpassen
+	Fit to window	An Fenster anpassen
+	Floppy drive	Diskettenlaufwerk
+	Floppy image	Diskettenabbild
+	Folders are read-only unless you clear the box. A writable folder lets the guest create, change and delete files there as your host account.	Ordner sind schreibgeschützt, sofern Sie das Kontrollkästchen nicht deaktivieren. In einem beschreibbaren Ordner kann der Gast als Ihr Host-Konto Dateien erstellen, ändern und löschen.
+	Follow the installer in the console. It can write to the virtual disk.	Folgen Sie dem Installationsprogramm in der Konsole. Es kann auf den virtuellen Datenträger schreiben.
+	For every machine and library you use on this computer. A machine's own choices are in its Settings. A change is saved as you make it.	Für jede Maschine und jede Bibliothek auf diesem Computer. Die eigenen Optionen einer Maschine stehen in ihren Einstellungen. Änderungen werden sofort gespeichert.
+	Formats	Formate
+	Found	Gefunden
+	Full clone	Vollständiger Klon
+	GPU partition	GPU-Partition
+	Get Started	Erste Schritte
+	Get started with BoxCraft	Erste Schritte mit BoxCraft
+	Give the guest a partition of this computer's GPU	Dem Gast eine Partition der GPU dieses Computers zuweisen
+	Guest CPU activity	CPU-Aktivität des Gasts
+	Guest account	Gastkonto
+	Guest agent	Gast-Agent
+	Guest app	Gastanwendung
+	Guest app windows	Gast-Anwendungsfenster
+	Guest host or IPv4 address	Gast-Host oder IPv4-Adresse
+	Guest label	Gastbezeichnung
+	Guest label, such as Windows 11 or Debian	Gastbezeichnung, etwa Windows 11 oder Debian
+	Guest memory	Gast-Arbeitsspeicher
+	Guest path	Gastpfad
+	Guest tools	Gastwerkzeuge
+	Guest tools commands	Befehle für Gastwerkzeuge
+	Guest user	Gastbenutzer
+	Guest watchdog	Gast-Watchdog
+	Guests on this host run offline. The saved configuration is unchanged.	Gäste auf diesem Host laufen offline. Die gespeicherte Konfiguration bleibt unverändert.
+	Guests that can run without the window	Gäste, die ohne Fenster laufen können
+	Guided setup is available on Linux x86-64 hosts.	Die geführte Einrichtung ist auf Linux-x86-64-Hosts verfügbar.
+	Hard disk	Festplatte
+	Hardware	Hardware
+	Hardware for an installer BoxCraft does not recognise	Hardware für ein von BoxCraft nicht erkanntes Installationsmedium
+	Hold these keys together to take the keyboard and pointer back from the guest, or to return from the serial terminal.	Halten Sie diese Tasten gemeinsam gedrückt, um Tastatur und Zeiger vom Gast zurückzunehmen oder das serielle Terminal zu verlassen.
+	Host folder and guest tag	Host-Ordner und Gast-Tag
+	Host memory	Host-Arbeitsspeicher
+	Host port to guest port	Host-Port zu Gast-Port
+	I accept Apple's software licence agreement for macOS	Ich akzeptiere Apples Softwarelizenzvertrag für macOS
+	I accept the Microsoft Software License Terms	Ich akzeptiere die Microsoft-Software-Lizenzbedingungen
+	I compared this SHA-256 with the value Microsoft publishes and I trust this file	Ich habe diesen SHA-256-Wert mit dem von Microsoft veröffentlichten Wert verglichen und vertraue dieser Datei
+	I trust this appliance’s source	Ich vertraue der Quelle dieser Appliance
+	ISO image	ISO-Abbild
+	Import a copy	Kopie importieren
+	Import appliance	Appliance importieren
+	Import copies the disk and creates a powered-off machine with the processor count, memory and guest label the appliance states. Network devices and other appliance settings are not applied.	Der Import kopiert den Datenträger und erstellt eine ausgeschaltete Maschine mit der angegebenen Prozessorzahl, dem Arbeitsspeicher und der Gastbezeichnung. Netzwerkgeräte und andere Appliance-Einstellungen werden nicht übernommen.
+	Import disk checkpoints with fresh firmware variables	Datenträger-Checkpoints mit neuen Firmware-Variablen importieren
+	Import requires one virtual machine and one disk.	Der Import erfordert eine virtuelle Maschine und einen Datenträger.
+	In use: no QEMU was found.	In Gebrauch: QEMU wurde nicht gefunden.
+	Include UEFI variables (boot entries and keys)	UEFI-Variablen einschließen (Starteinträge und Schlüssel)
+	Include offline snapshot history	Offline-Momentaufnahmeverlauf einschließen
+	Include whole library	Gesamte Bibliothek einschließen
+	Inspect Appliance…	Appliance untersuchen…
+	Inspect a virtual appliance	Virtuelle Appliance untersuchen
+	Inspect appliance	Appliance untersuchen
+	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	Installieren Sie Xpra auf beiden Computern. Prüfen Sie zuerst den SSH-Host-Schlüssel und richten Sie die Schlüsselauthentifizierung ein. Lassen Sie die Anwendung leer, um sich mit einer einzelnen vorhandenen Sitzung zu verbinden.
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	Installieren Sie boxcraft-window im Gast und prüfen Sie die SSH-Schlüsselauthentifizierung. Verwenden Sie denselben Gast wie in dieser Konsole. Das vorderste Fenster wird vom Hauptbildschirm angezeigt, einschließlich aller darüberliegenden Inhalte.
+	Install command	Installationsbefehl
+	Installation	Installation
+	Installer file	Installationsdatei
+	Installer filters	Installationsfilter
+	Intel e1000 by default. AMD PCnet is for DOS and other systems from before about 2001, which have no e1000 driver. It applies at the next start from disk. Guided Ubuntu setup prepares the network for the e1000 only.	Standardmäßig Intel e1000. AMD PCnet ist für DOS und andere Systeme vor etwa 2001 ohne e1000-Treiber. Gilt beim nächsten Start vom Datenträger. Die geführte Ubuntu-Installation richtet das Netzwerk nur für e1000 ein.
+	It had no disk folder. External ISOs were kept.	Es hatte keinen Datenträgerordner. Externe ISO-Dateien blieben erhalten.
+	It has no disk. External ISOs are kept.	Es hat keinen Datenträger. Externe ISO-Dateien bleiben erhalten.
+	Keep	Beibehalten
+	Keep running	Weiterlaufen lassen
+	Keep running by default. Pause pauses this running guest when boxcraft-cli host-sleep prepare runs and resumes it on host-sleep resume without touching manually paused guests. Never forces power off.	Standardmäßig weiterlaufen. Pause hält diesen laufenden Gast bei boxcraft-cli host-sleep prepare an und setzt ihn bei host-sleep resume fort, ohne manuell angehaltene Gäste zu berühren. Never erzwingt das Ausschalten.
+	Keep running when the BoxCraft window closes	Beim Schließen des BoxCraft-Fensters weiterlaufen
+	Keep the clipboards in step automatically	Zwischenablagen automatisch synchronisieren
+	Keyboard shortcuts	Tastenkürzel
+	Keys	Tasten
+	Kind of storage	Speicherart
+	Large disks can take a few minutes. The source files will not be changed.	Große Datenträger können einige Minuten dauern. Die Quelldateien bleiben unverändert.
+	Large disks take a few minutes. The disk is replaced only after the encrypted copy is verified.	Große Datenträger benötigen einige Minuten. Der Datenträger wird erst nach Prüfung der verschlüsselten Kopie ersetzt.
+	Left unticked, Setup shows the terms in the console and waits for you.	Ohne Häkchen zeigt Setup die Bedingungen in der Konsole und wartet auf Sie.
+	Let other computers reach this guest's screen and keyboard at this address	Anderen Computern über diese Adresse Zugriff auf Bildschirm und Tastatur des Gasts erlauben
+	Let the guest write to this image	Gast in dieses Abbild schreiben lassen
+	Lets another VNC client see this guest's screen and use its keyboard and mouse while it runs from disk. Off unless you turn it on here. Guided setup and live ISO sessions never listen.	Erlaubt einem anderen VNC-Client, den Bildschirm dieses Gasts zu sehen und Tastatur und Maus zu verwenden, während er vom Datenträger läuft. Nur aktiv, wenn Sie es hier einschalten. Geführte Einrichtung und Live-ISO-Sitzungen lauschen nie.
+	Libvirt / QEMU domain (.xml)	Libvirt-/QEMU-Domäne (.xml)
+	Licence texts	Lizenztexte
+	Linux guest	Linux-Gast
+	Listener	Listener
+	Live boot has no writable disk or network. Changes are discarded.	Der Live-Start hat keinen beschreibbaren Datenträger und kein Netzwerk. Änderungen werden verworfen.
+	Live session	Live-Sitzung
+	Local client running	Lokaler Client läuft
+	Log in automatically	Automatisch anmelden
+	Machine	Maschine
+	Machine definition (JSON)	Maschinendefinition (JSON)
+	Machine name	Maschinenname
+	Machine removed. It had no files to delete.	Maschine entfernt. Es gab keine Dateien zu löschen.
+	Machine settings	Maschineneinstellungen
+	Machines	Maschinen
+	Machines and disks	Maschinen und Datenträger
+	Machines with the same group name are listed under one heading. Type a new name to start a group. Group, notes and favorite only organize the list and never touch the disk.	Maschinen mit gleichem Gruppennamen stehen unter einer Überschrift. Geben Sie zum Erstellen einer Gruppe einen neuen Namen ein. Gruppe, Notizen und Favorit ordnen nur die Liste und berühren nie den Datenträger.
+	Make this disk a machine again?	Diesen Datenträger wieder zu einer Maschine machen?
+	Memory management	Arbeitsspeicherverwaltung
+	Microphone shared	Mikrofon freigegeben
+	Minimize BoxCraft	BoxCraft minimieren
+	More downloads	Weitere Downloads
+	NAT	NAT
+	NAT attaches the guest to the Hyper-V Default Switch. Port forwarding is not available on Windows: this computer reaches the guest at the guest's own address.	NAT verbindet den Gast mit dem Hyper-V Default Switch. Portweiterleitung ist unter Windows nicht verfügbar: Dieser Computer erreicht den Gast über dessen eigene Adresse.
+	NAT by default: the guest is online through this computer without any setup. Disconnected gives a new machine no network until you choose one in its Settings.	Standardmäßig NAT: Der Gast ist ohne Einrichtung über diesen Computer online. Bei „Getrennt“ hat eine neue Maschine kein Netzwerk, bis Sie eines in ihren Einstellungen auswählen.
+	Name of copy	Name der Kopie
+	Named in the Co-Authored-By lines of commits.	In den Co-Authored-By-Zeilen der Commits genannt.
+	Network	Netzwerk
+	Network install	Netzwerkinstallation
+	Network is disconnected. For a network installer, select NAT in machine settings.	Das Netzwerk ist getrennt. Wählen Sie für einen Netzwerk-Installer NAT in den Maschineneinstellungen.
+	Network mode	Netzwerkmodus
+	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.	Wird nie gespeichert. BoxCraft fragt nach jedem Start erneut danach. Verwenden Sie eine sonst ungenutzte Passphrase.
+	New Machine…	Neue Maschine…
+	New library…	Neue Bibliothek…
+	New machine	Neue Maschine
+	New machine name	Neuer Maschinenname
+	New machines	Neue Maschinen
+	New snapshot	Neue Momentaufnahme
+	New snapshot name	Name der neuen Momentaufnahme
+	New virtual disk	Neuer virtueller Datenträger
+	New virtual machine	Neue virtuelle Maschine
+	No BoxCraft provider answered on this host. It answered pvesh, the command line of Proxmox VE, so BoxCraft reads its virtual machines through that command.	Kein BoxCraft-Anbieter antwortete auf diesem Host. pvesh, die Befehlszeile von Proxmox VE, antwortete, daher liest BoxCraft dessen virtuelle Maschinen über diesen Befehl.
+	No ISO is chosen.	Es wurde keine ISO-Datei ausgewählt.
+	No captures yet.	Noch keine Mitschnitte.
+	No contributor data was built into this copy.	Diese Ausgabe enthält keine Mitwirkendendaten.
+	No devices found.	Keine Geräte gefunden.
+	No engine on this computer can run this machine from a disk.	Keine Engine auf diesem Computer kann diese Maschine vom Datenträger starten.
+	No file chosen yet. The file name's ending chooses the format.	Noch keine Datei ausgewählt. Die Dateiendung bestimmt das Format.
+	No folders shared.	Keine Ordner freigegeben.
+	No guest display preview for this snapshot.	Keine Vorschau der Gastanzeige für diese Momentaufnahme.
+	No guest runs in this window.	In diesem Fenster läuft kein Gast.
+	No machines attached.	Keine Maschinen verbunden.
+	No matching installers. Change the search or the filters.	Keine passenden Installationsmedien. Ändern Sie die Suche oder die Filter.
+	No matching machines	Keine passenden Maschinen
+	No model credits were built into this copy.	Diese Ausgabe enthält keine Modellnachweise.
+	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.	Diese Bibliothek enthält noch keine benannten virtuellen Netzwerke. Öffnen Sie Datei → Virtuelle Netzwerke…, um eines zu erstellen.
+	No ports forwarded.	Keine Ports weitergeleitet.
+	No remote machines.	Keine entfernten Maschinen.
+	No screenshot was saved with this snapshot.	Zu dieser Momentaufnahme wurde kein Bildschirmfoto gespeichert.
+	No snapshots yet.	Noch keine Momentaufnahmen.
+	Not carried over	Nicht übernommen
+	Not exported	Nicht exportiert
+	Not listening.	Wartet nicht auf Verbindungen.
+	Not this computer only	Nicht nur dieser Computer
+	Notes	Notizen
+	Nothing recorded yet. Entries appear after the next start.	Noch nichts aufgezeichnet. Einträge erscheinen nach dem nächsten Start.
+	Off by default. A start is refused when the memory above exceeds what this computer has available, because the computer would swap or the kernel would stop programs.	Standardmäßig aus. Ein Start wird abgelehnt, wenn der oben angegebene Speicher den verfügbaren Speicher dieses Computers übersteigt, da er sonst auslagern oder der Kernel Programme beenden würde.
+	Off by default. Applies at the next start from disk. Its keys stay unencrypted in the machine folder. Removing the machine and choosing to delete its files deletes the keys for good. While it is on, snapshots and exports are refused, and a clone starts with a new, empty TPM.	Standardmäßig aus. Gilt beim nächsten Start vom Datenträger. Die Schlüssel bleiben unverschlüsselt im Maschinenordner. Wenn Sie die Maschine entfernen und ihre Dateien löschen, werden die Schlüssel endgültig gelöscht. Solange es aktiv ist, werden Snapshots und Exporte abgelehnt, und ein Klon startet mit einem neuen, leeren TPM.
+	Off by default. At the next disk boot the console's Devices menu can lower the running guest's memory to as little as a quarter, 256 MiB at least, and give it back. The guest needs the virtio balloon driver, which Linux includes; a guest without it keeps all its memory.	Standardmäßig aus. Beim nächsten Start vom Datenträger kann das Menü Geräte der Konsole den Arbeitsspeicher des laufenden Gasts auf ein Viertel, mindestens 256 MiB, reduzieren und wieder freigeben. Der Gast benötigt den virtio-balloon-Treiber, den Linux enthält; ohne ihn behält er seinen gesamten Speicher.
+	Off by default. Includes vars.fd and per-snapshot firmware variables so custom boot entries travel with the archive.	Standardmäßig aus. Enthält vars.fd und Firmwarevariablen je Snapshot, damit benutzerdefinierte Starteinträge mit dem Archiv übertragen werden.
+	Off by default. Log file keeps what the guest writes to its first serial port in the VM's folder, up to 2 MiB, shown from the troubleshooting log page. Socket gives one program at a time a private Unix socket in the VM's folder, such as the console's serial terminal or boxcraft-cli serial-send; boxcraft-cli serial-socket prints its path for others. It keeps the same log of what the guest writes. Nothing listens on the network. Serial output can contain anything the guest prints, including passwords. Applies at the next start from disk, never during guided setup.	Standardmäßig aus. Logdatei speichert bis zu 2 MiB dessen, was der Gast an seinen ersten seriellen Port schreibt, im VM-Ordner; sichtbar auf der Fehlerbehebungsprotokoll-Seite. Socket gibt jeweils einem Programm einen privaten Unix-Socket im VM-Ordner, etwa dem seriellen Terminal der Konsole oder boxcraft-cli serial-send; boxcraft-cli serial-socket gibt den Pfad für andere aus. Dasselbe Protokoll wird gespeichert. Im Netzwerk lauscht nichts. Serielle Ausgabe kann alles enthalten, was der Gast ausgibt, auch Passwörter. Gilt beim nächsten Start vom Datenträger, nie bei geführter Einrichtung.
+	Off by default. Pauses this running persistent guest after the chosen console inactivity and resumes it automatically when you interact with or reopen its console. Manually paused guests stay paused. Never forces power off.	Standardmäßig aus. Hält diesen laufenden persistenten Gast nach der gewählten Konsoleninaktivität an und setzt ihn bei Interaktion mit seiner Konsole oder beim erneuten Öffnen automatisch fort. Manuell angehaltene Gäste bleiben angehalten. Es wird nie ein Ausschalten erzwungen.
+	Off by default. Requires Sound above. Exposes a virtual microphone to the guest at the next disk boot and opens one host capture stream. Turn off and restart the guest to revoke access. Guided installs and live ISO sessions never receive microphone input.	Standardmäßig aus. Benötigt die obige Sound-Option. Stellt dem Gast beim nächsten Start vom Datenträger ein virtuelles Mikrofon bereit und öffnet einen Aufnahme-Stream auf dem Host. Zum Entziehen des Zugriffs ausschalten und den Gast neu starten. Geführte Installationen und Live-ISO-Sitzungen erhalten nie Mikrofoneingaben.
+	Off by default. When the BoxCraft desktop opens, powered-off machines with this setting start from disk in the background, one after another, and the status line names them. Nothing starts before you log in or while BoxCraft is closed: there is no system service. To start them without the desktop, run boxcraft-cli autostart from your own login script.	Standardmäßig aus. Beim Öffnen des BoxCraft-Desktops starten ausgeschaltete Maschinen mit dieser Einstellung nacheinander im Hintergrund vom Datenträger, und die Statuszeile nennt sie. Vor der Anmeldung oder bei geschlossenem BoxCraft startet nichts: Es gibt keinen Systemdienst. Ohne Desktop führen Sie boxcraft-cli autostart aus Ihrem eigenen Anmeldeskript aus.
+	Off by default. While the guest runs in BoxCraft's console after the next disk boot, macOS keeps this Mac's clipboard and the guest's in step by itself, in both directions. Everything you copy on this Mac is offered to the guest, and what the guest copies replaces your clipboard. macOS cannot limit this to one direction or to a size. The guest must run spice-vdagent, otherwise nothing is shared.	Standardmäßig aus. Während der Gast nach dem nächsten Start vom Datenträger in der BoxCraft-Konsole läuft, hält macOS die Zwischenablage dieses Macs und des Gasts automatisch in beiden Richtungen synchron. Alles, was Sie auf diesem Mac kopieren, wird dem Gast angeboten, und was der Gast kopiert, ersetzt Ihre Zwischenablage. macOS kann dies weder auf eine Richtung noch auf eine Größe beschränken. Der Gast muss spice-vdagent ausführen, sonst wird nichts geteilt.
+	Off by default: BoxCraft contacts no service unless you ask. With this on, every start asks GitHub for the newest release and says nothing unless there is one. Help → Check for Updates… works either way.	Standardmäßig aus: BoxCraft kontaktiert ohne Ihre Aufforderung keinen Dienst. Ist dies aktiv, fragt jeder Start GitHub nach der neuesten Version und meldet nur etwas, wenn es eine gibt. Hilfe → Nach Updates suchen… funktioniert in beiden Fällen.
+	Off by default: closing the window while this machine's console is open asks whether to keep it running or cut power. With this on, the guest keeps running in the background without the question.	Standardmäßig aus: Beim Schließen des Fensters mit geöffneter Konsole dieser Maschine wird gefragt, ob sie weiterlaufen oder ausgeschaltet werden soll. Ist dies aktiv, läuft der Gast ohne Rückfrage im Hintergrund weiter.
+	Off until you turn it on, and off again after Refresh or leaving this page. The node’s own permissions for the SSH account still apply.	Aus bis zur Aktivierung und nach Aktualisieren oder Verlassen dieser Seite wieder aus. Die eigenen Berechtigungen des Knotens für das SSH-Konto gelten weiterhin.
+	On a Mac, guided setup installs Windows 11 on Arm from Microsoft's English (United States) Arm64 image and the Arm64 images of Debian, Ubuntu Server and Fedora Server from Download ISO.	Auf einem Mac installiert die geführte Einrichtung Windows 11 auf Arm aus Microsofts englischem (USA) Arm64-Abbild sowie die Arm64-Abbilder von Debian, Ubuntu Server und Fedora Server aus ISO herunterladen.
+	On by default, except for guests labelled DOS, OS/2, ReactOS or a Windows before 10: they have no agent and ask for a driver for the channel's device. Guest details, sending and fetching files, time sync and guest commands need the channel and qemu-guest-agent running in the guest. It applies at the next start from disk and moves the machine's other devices by one slot, which an installed system notices. A machine that shares its clipboard keeps the channel's controller.	Standardmäßig an, außer für Gäste mit der Bezeichnung DOS, OS/2, ReactOS oder Windows vor 10: Sie haben keinen Agenten und verlangen einen Treiber für das Kanalgerät. Gastdetails, Dateiübertragung in beide Richtungen, Zeitsynchronisierung und Gastbefehle benötigen den Kanal und einen im Gast laufenden qemu-guest-agent. Dies gilt beim nächsten Start vom Datenträger und verschiebt die anderen Geräte um einen Steckplatz, was ein installiertes System bemerkt. Eine Maschine mit freigegebener Zwischenablage behält den Controller des Kanals.
+	On by default. Both lose the guest's unsaved work, and a power cut can damage its disk. Removing a machine, discarding a saved state and closing the window always ask.	Standardmäßig an. Beides verliert ungespeicherte Arbeit des Gasts, und Stromabschaltung kann seine Platte beschädigen. Entfernen einer Maschine, Verwerfen eines gespeicherten Zustands und Schließen des Fensters fragen immer nach.
+	On for new machines. A VirtIO device on PCI slot 4 gives the guest random numbers from this computer, so it need not wait for its own when it starts. A guest without its driver ignores it. It applies at the next start from disk, and turning it on in a machine saved without it can move devices that have no fixed slot by one, which an installed system notices.	Für neue Maschinen an. Ein VirtIO-Gerät auf PCI-Steckplatz 4 gibt dem Gast beim Start Zufallszahlen dieses Computers, sodass er nicht auf eigene warten muss. Ein Gast ohne passenden Treiber ignoriert es. Gilt beim nächsten Start vom Datenträger, und Aktivieren bei einer ohne diese Option gespeicherten Maschine kann Geräte ohne festen Steckplatz um einen verschieben, was ein installiertes System bemerkt.
+	On the first boot you answer Setup Assistant in BoxCraft's console: language, Apple's licence and your account.	Beim ersten Start beantworten Sie den Einrichtungsassistenten in der BoxCraft-Konsole: Sprache, Apple-Lizenz und Ihr Konto.
+	On this computer every guest runs inside the window, so closing it always asks before a guest loses power.	Auf diesem Computer läuft jeder Gast im Fenster, daher wird beim Schließen immer nachgefragt, bevor ein Gast ausgeschaltet wird.
+	Only QEMU disks keep a troubleshooting log.	Nur QEMU-Datenträger führen ein Fehlerbehebungsprotokoll.
+	Only a guest that runs from a disk can be suspended.	Nur ein von einem Datenträger gestarteter Gast kann angehalten werden.
+	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.	Nur dieser Computer kann den Gast über diese Ports erreichen. Live-ISO und geführte Einrichtung verwenden sie nie.
+	Open Microsoft's download page	Microsoft-Downloadseite öffnen
+	Open another library…	Andere Bibliothek öffnen…
+	Open appliance	Appliance öffnen
+	Open application	Anwendung öffnen
+	Open the setup guide	Einrichtungsanleitung öffnen
+	Optical drive	Optisches Laufwerk
+	Optical first tries the attached ISO before the system disk. With no ISO, the disk starts as usual. Floppy and installer starts are unchanged.	Optisch zuerst versucht die eingelegte ISO vor dem Systemdatenträger. Ohne ISO startet der Datenträger wie üblich. Disketten- und Installationsstarts bleiben unverändert.
+	Optional for this boot only. Selected devices leave the host and become accessible to the guest.	Optional nur für diesen Start. Ausgewählte Geräte verlassen den Host und werden für den Gast zugänglich.
+	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.	Optional. Auf Arm64 wählt die Bezeichnung die Datenträgergeräte: Beginnt sie mit Windows, erhält die Maschine einen NVMe-Datenträger und ein USB-Laufwerk, für die Windows Treiber hat, sonst VirtIO.
+	Persistent storage	Dauerhafter Speicher
+	Pick an installer from the catalog. Pinned images are verified.	Wählen Sie ein Installationsmedium aus dem Katalog. Festgelegte Abbilder werden überprüft.
+	Play guest sound on this computer	Gastton auf diesem Computer wiedergeben
+	Popular only	Nur beliebte
+	Port	Port
+	Port forwarding	Portweiterleitung
+	Port forwarding…	Portweiterleitung…
+	Power is cut first: unsaved work is lost. The files are deleted once the guest has stopped and released its disk. If it still holds the disk after 30 seconds, nothing is removed and the status line says why.	Zuerst wird der Strom abgeschaltet: Ungespeicherte Arbeit geht verloren. Die Dateien werden gelöscht, sobald der Gast gestoppt ist und seinen Datenträger freigegeben hat. Hält er ihn nach 30 Sekunden noch, wird nichts entfernt und die Statuszeile nennt den Grund.
+	Power off ends a QEMU disk session when the guest resets. Installer restarts are unchanged.	Ausschalten beendet eine QEMU-Datenträgersitzung, wenn der Gast zurückgesetzt wird. Neustarts des Installationsprogramms bleiben unverändert.
+	Power off now	Jetzt ausschalten
+	Power off the guest to change a snapshot description.	Schalten Sie den Gast aus, um die Beschreibung einer Momentaufnahme zu ändern.
+	Power off…	Ausschalten…
+	Preferences category	Einstellungskategorie
+	Preferences file	Einstellungsdatei
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.	Sehen Sie sich ein aus VirtualBox oder VMware exportiertes OVF- oder OVA-Paket vor dem Import an.
+	Preview only. Files and signatures have not been verified.	Nur Vorschau. Dateien und Signaturen wurden nicht geprüft.
+	Published application alias	Alias der veröffentlichten Anwendung
+	Put every preference back to its default?	Alle Einstellungen auf Standardwerte zurücksetzen?
+	QEMU command (preview, read-only)	QEMU-Befehl (Vorschau, schreibgeschützt)
+	QEMU command preview	Vorschau des QEMU-Befehls
+	QEMU path	QEMU-Pfad
+	Questions	Fragen
+	Random number generator	Zufallszahlengenerator
+	Raw disk (.img, .raw)	RAW-Datenträger (.img, .raw)
+	Read from the file only: nothing was started, mounted, copied or changed. An import copies the disk into a new QEMU disk in your library and leaves the source as it is.	Nur aus der Datei gelesen: Es wurde nichts gestartet, eingebunden, kopiert oder geändert. Ein Import kopiert den Datenträger in einen neuen QEMU-Datenträger Ihrer Bibliothek und lässt die Quelle unverändert.
+	Read-only	Schreibgeschützt
+	Read-only ISO. No writable guest disk or network. Changes are lost at power off.	Schreibgeschützte ISO. Kein beschreibbarer Gast-Datenträger und kein Netzwerk. Beim Ausschalten gehen Änderungen verloren.
+	Reading the capture…	Mitschnitt wird gelesen…
+	Reconnect	Erneut verbinden
+	Release input shortcut	Tastenkürzel zur Eingabefreigabe
+	Reload Library	Bibliothek neu laden
+	Remote display	Remoteanzeige
+	Remote display…	Remoteanzeige…
+	Remote host	Entfernter Host
+	Remote host…	Entfernter Host…
+	Remote machines	Entfernte Maschinen
+	Remote node	Entfernter Knoten
+	Remote provider	Entfernter Anbieter
+	Remove disc	Medium entfernen
+	Remove encryption	Verschlüsselung entfernen
+	Remove floppy	Diskette entfernen
+	Remove…	Entfernen…
+	Removing encryption writes the disk contents to this computer unencrypted.	Beim Entfernen der Verschlüsselung wird der Inhalt unverschlüsselt auf diesen Computer geschrieben.
+	Rename snapshot	Momentaufnahme umbenennen
+	Replace this machine's UEFI variables file	UEFI-Variablendatei dieser Maschine ersetzen
+	Requires xfreerdp3 and an app published by the guest. Use its alias without the leading bars.	Erfordert xfreerdp3 und eine vom Gast veröffentlichte Anwendung. Verwenden Sie ihren Alias ohne die vorangestellten Schrägstriche.
+	Reset filters	Filter zurücksetzen
+	Reset now	Jetzt zurücksetzen
+	Resize guest to window	Gast an Fenstergröße anpassen
+	Restarts a guest if its watchdog service stops responding. The guest needs a watchdog driver and service. Set On guest reset to Restart. This applies at the next start from disk, not during installation or a live ISO session.	Startet den Gast neu, wenn sein Watchdog-Dienst nicht mehr antwortet. Der Gast benötigt Watchdog-Treiber und -Dienst. Stellen Sie Bei Gast-Reset auf Neustart. Dies gilt beim nächsten Start vom Datenträger, nicht während Installation oder Live-ISO-Sitzung.
+	Restore as a machine…	Als Maschine wiederherstellen…
+	Restore defaults	Standardwerte wiederherstellen
+	Restore defaults…	Standardwerte wiederherstellen…
+	Restore image	Abbild wiederherstellen
+	Restore machine	Maschine wiederherstellen
+	Resume guest	Gast fortsetzen
+	Resume in background	Im Hintergrund fortsetzen
+	Resume the guest first.	Setzen Sie den Gast zuerst fort.
+	Reveal	Anzeigen
+	Rules are inactive. Choose NAT, Host-only or a Named NAT/Isolated network in Settings to enable them on the next disk boot.	Regeln sind inaktiv. Wählen Sie in den Einstellungen NAT, Host-only oder ein benanntes NAT-/isoliertes Netzwerk, um sie beim nächsten Start vom Datenträger zu aktivieren.
+	Run these yourself, then choose USB & GPU again. BoxCraft does not change host drivers.	Führen Sie diese selbst aus und wählen Sie danach erneut USB & GPU. BoxCraft ändert keine Host-Treiber.
+	Running from this disk. Changes are kept.	Start von diesem Datenträger. Änderungen bleiben erhalten.
+	Running guests	Laufende Gäste
+	SATA by default. IDE gives a 64-bit guest the legacy PC that 32-bit guests always have, for systems that look for their disk and CD on IDE ports only, such as TempleOS. It leaves room for 1 data disk. VirtIO block and NVMe put the disk and data disks on PCI slots 5 to 8 of an x86-64 guest, which then needs a driver for them, and leave the CD on SATA. A choice applies at the next start. A system installed on one controller may not start on another.	Standardmäßig SATA. IDE gibt einem 64-Bit-Gast den alten PC, den 32-Bit-Gäste stets haben, für Systeme, die Datenträger und CD nur an IDE suchen, etwa TempleOS. Es bleibt Platz für 1 Datendatenträger. VirtIO block und NVMe legen System- und Datendatenträger auf PCI-Steckplätze 5 bis 8 eines x86-64-Gasts, der dafür einen Treiber benötigt, und lassen die CD an SATA. Die Auswahl gilt beim nächsten Start. Ein auf einem Controller installiertes System startet möglicherweise auf einem anderen nicht.
+	SHA-256   ·   Reading the file…	SHA-256   ·   Datei wird gelesen…
+	SSH host or alias	SSH-Host oder Alias
+	Sample activity every	Aktivität erfassen alle
+	Save JSON	JSON speichern
+	Save bundle…	Paket speichern…
+	Save description	Beschreibung speichern
+	Save file from guest	Datei aus Gast speichern
+	Save folders	Ordner speichern
+	Save log…	Protokoll speichern…
+	Save rules	Regeln speichern
+	Save support bundle	Support-Paket speichern
+	Save your work before disconnecting. Guest applications may keep running.	Speichern Sie Ihre Arbeit vor dem Trennen. Gastanwendungen können weiterlaufen.
+	Saving will change:	Das Speichern ändert Folgendes:
+	Search machines	Maschinen suchen
+	Secure Boot	Sicherer Start
+	Select a machine first.	Wählen Sie zuerst eine Maschine aus.
+	Select a machine in the list to see its details and start it.	Wählen Sie eine Maschine in der Liste, um Details zu sehen und sie zu starten.
+	Select a machine that has a disk.	Wählen Sie eine Maschine mit Datenträger aus.
+	Select a machine that is running.	Wählen Sie eine laufende Maschine aus.
+	Select a machine that runs in the background.	Wählen Sie eine im Hintergrund laufende Maschine aus.
+	Select a powered-off machine first.	Wählen Sie zuerst eine ausgeschaltete Maschine aus.
+	Select a row to see where it is and what can be done with it.	Wählen Sie eine Zeile, um den Speicherort und mögliche Aktionen zu sehen.
+	Send input to guest	Eingabe an Gast senden
+	Serial log	Serielles Protokoll
+	Serial terminal	Serielles Terminal
+	Sets per-VM display memory (`vgamem_mb` on Standard VGA; `max_hostmem` on VirtIO 2D; `max_hostmem` and blob `hostmem` on VirtIO 3D with blob support). Automatic keeps QEMU's adapter default.	Legt den Anzeigespeicher je VM fest (`vgamem_mb` bei Standard VGA, `max_hostmem` bei VirtIO 2D, `max_hostmem` und Blob-`hostmem` bei VirtIO 3D mit Blob-Unterstützung). Automatisch behält den QEMU-Standard des Adapters bei.
+	Setup Assistant	Einrichtungsassistent
+	Share host microphone with guest	Host-Mikrofon mit Gast teilen
+	Share the clipboard with the guest	Zwischenablage mit Gast teilen
+	Shared folders…	Freigegebene Ordner…
+	Show console	Konsole anzeigen
+	Show disk folder	Datenträgerordner anzeigen
+	Show display	Anzeige zeigen
+	Show folder	Ordner anzeigen
+	Show in file manager	Im Dateimanager anzeigen
+	Show monitor 1	Monitor 1 anzeigen
+	Show monitor 2	Monitor 2 anzeigen
+	Showing the first 128 systems. Use the CLI to list all systems.	Die ersten 128 Systeme werden angezeigt. Nutzen Sie die CLI für die vollständige Liste.
+	Snapshot description	Beschreibung der Momentaufnahme
+	Snapshot name	Name der Momentaufnahme
+	Snapshot tree	Momentaufnahmen-Baum
+	Snapshots	Momentaufnahmen
+	Snapshots…	Momentaufnahmen…
+	Sort machines	Maschinen sortieren
+	Source code	Quellcode
+	Source code offer	Quellcode-Angebot
+	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	Standard VGA ist die kompatible Wahl für Gäste ohne VirtIO-Anzeigetreiber. Gast an Fenster anpassen benötigt VirtIO. Automatisch weist 64-Bit-Gästen VirtIO und 32-Bit-Gästen Standard VGA zu. VirtIO 3D zeichnet OpenGL des Gasts und mit der zweiten 3D-Auswahl Vulkan auf einer GPU dieses Computers. Die Einstellung gilt beim nächsten Start.
+	Start VM boots from this disk and keeps changes.	„VM starten“ startet von diesem Datenträger und speichert Änderungen.
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	Starten Sie XQuartz und installieren Sie FreeRDP 3 über Homebrew. Geben Sie den Alias der veröffentlichten Anwendung ohne die vorangestellten Schrägstriche ein.
+	Start from ISO	Von ISO starten
+	Start in background	Im Hintergrund starten
+	Start in background (no console)	Im Hintergrund starten (ohne Konsole)
+	Start when BoxCraft opens	Beim Öffnen von BoxCraft starten
+	Start with a letter. Use up to 64 letters, numbers, spaces, dots, dashes or underscores.	Beginnen Sie mit einem Buchstaben. Verwenden Sie bis zu 64 Buchstaben, Zahlen, Leerzeichen, Punkte, Bindestriche oder Unterstriche.
+	Starting and closing	Starten und Schließen
+	Stop typing	Texteingabe stoppen
+	Support Bundle…	Support-Paket…
+	Support bundle contents	Inhalt des Support-Pakets
+	Support for this platform is planned.	Unterstützung für diese Plattform ist geplant.
+	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.	Unterstützte Datenträger: unkomprimiertes RAW oder ein einzelnes eigenständiges stream-optimiertes VMDK.
+	Suspend	Suspendieren
+	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.	Angehalten: Der Arbeitsspeicher des Gasts ist in seinem Ordner gespeichert. Fortsetzen setzt ihn an derselben Stelle fort. Änderungen an Einstellungen und Datenträgern warten, bis er fortgesetzt und heruntergefahren oder sein gespeicherter Zustand verworfen wurde.
+	System follows the computer's preferred language. Text without a translation is shown in English.	Das System verwendet die bevorzugte Sprache des Computers. Texte ohne Übersetzung werden auf Englisch angezeigt.
+	TPM state is never exported, so this machine is exported only with this ticked. The copy arrives with the TPM off and its guest loses what is listed above. This machine keeps its TPM.	Der TPM-Zustand wird nie exportiert, deshalb wird diese Maschine nur mit aktiviertem Kästchen exportiert. Die Kopie kommt mit ausgeschaltetem TPM an und ihr Gast verliert die oben aufgeführten Inhalte. Diese Maschine behält ihr TPM.
+	That page saves on its own. Changes made here are kept, unsaved, until you come back.	Diese Seite speichert selbstständig. Änderungen hier bleiben bis zur Rückkehr ungespeichert erhalten.
+	The adapter and the monitors are offered here for QEMU guests on Linux x86-64. Hyper-V and Virtualization.framework guests get their own display and ignore both. For a QEMU guest on this computer, set the adapter with boxcraft-cli edit --display.	Adapter und Monitore werden hier für QEMU-Gäste auf Linux x86-64 angeboten. Hyper-V- und Virtualization.framework-Gäste erhalten ihre eigene Anzeige und ignorieren beides. Für einen QEMU-Gast auf diesem Computer legen Sie den Adapter mit boxcraft-cli edit --display fest.
+	The copy receives a new machine ID and fresh disk IDs. Guest accounts, passwords and hostnames are copied with the disk.	Die Kopie erhält eine neue Maschinen-ID und neue Datenträger-IDs. Gastkonten, Passwörter und Hostnamen werden mit dem Datenträger kopiert.
+	The disk controller choice is offered for QEMU disk guests.	Die Auswahl des Datenträgercontrollers ist für QEMU-Datenträgergäste verfügbar.
+	The edited JSON means the same as the saved settings.	Das bearbeitete JSON entspricht den gespeicherten Einstellungen.
+	The engine is fixed once the disk exists. BoxCraft never converts a disk to the other engine.	Sobald der Datenträger existiert, steht die Engine fest. BoxCraft konvertiert einen Datenträger nie zur anderen Engine.
+	The guest has not drawn anything yet.	Der Gast hat noch nichts angezeigt.
+	The guest has written nothing to its serial port yet.	Der Gast hat noch nichts an seinen seriellen Anschluss geschrieben.
+	The guest is still starting.	Der Gast wird noch gestartet.
+	The installer can overwrite this machine’s existing disk. Back up important files first.	Das Installationsprogramm kann den vorhandenen Datenträger dieser Maschine überschreiben. Sichern Sie zuerst wichtige Dateien.
+	The library is the file that lists your machines. Their disks are kept in the folder beside it. Another library opens the next time BoxCraft starts, and boxcraft-cli uses it too unless --library names one. Nothing is moved or copied.	Die Bibliothek ist die Datei, die Ihre Maschinen auflistet. Ihre Datenträger liegen im Ordner daneben. Eine andere Bibliothek wird beim nächsten BoxCraft-Start geöffnet und auch von boxcraft-cli verwendet, sofern --library keine angibt. Nichts wird verschoben oder kopiert.
+	The machine is off. After the next start from disk BoxCraft asks for the password, and nothing listens before you give it.	Die Maschine ist ausgeschaltet. Nach dem nächsten Start vom Datenträger fragt BoxCraft nach dem Passwort, und vor dessen Eingabe lauscht nichts.
+	The managed disk capacity rounds up to a whole GiB.	Die verwaltete Datenträgerkapazität wird auf ganze GiB aufgerundet.
+	The native console opens separately. Close it to end the session.	Die native Konsole öffnet sich separat. Schließen Sie sie, um die Sitzung zu beenden.
+	The native console opens separately. Shut down the guest from its window.	Die native Konsole öffnet sich separat. Fahren Sie den Gast in dessen Fenster herunter.
+	The previous connection is closing. You can enter a different host now.	Die vorherige Verbindung wird geschlossen. Sie können jetzt einen anderen Host eingeben.
+	The same settings as this machine's entry in the BoxCraft library. Saving applies the same checks as Settings. The ID, the disk entry, data disks, the creation time and shared folders cannot be changed here, and an attached disk fixes capacity, architecture and firmware.	Dieselben Einstellungen wie beim Eintrag dieser Maschine in der BoxCraft-Bibliothek. Speichern führt dieselben Prüfungen wie Einstellungen durch. ID, Datenträgereintrag, Datendatenträger, Erstellungszeit und freigegebene Ordner lassen sich hier nicht ändern, und ein angehängter Datenträger legt Kapazität, Architektur und Firmware fest.
+	The snapshot records the current state and becomes its parent. Start with a letter. Use up to 64 letters, numbers, spaces, dots, dashes or underscores.	Der Snapshot zeichnet den aktuellen Zustand auf und wird dessen übergeordneter Snapshot. Beginnen Sie mit einem Buchstaben. Verwenden Sie bis zu 64 Buchstaben, Zahlen, Leerzeichen, Punkte, Bindestriche oder Unterstriche.
+	These preferences are not saved: this window keeps them only while it is open.	Diese Einstellungen werden nicht gespeichert. Das Fenster behält sie nur, solange es geöffnet ist.
+	Third-party software	Drittsoftware
+	This computer	Dieser Computer
+	This disk is encrypted	Dieser Datenträger ist verschlüsselt
+	This disk is not encrypted	Dieser Datenträger ist nicht verschlüsselt
+	This guest has one monitor.	Dieser Gast hat einen Monitor.
+	This guest runs in this window. Use its console.	Dieser Gast läuft in diesem Fenster. Verwenden Sie seine Konsole.
+	This host cannot boot a VM with a writable disk yet.	Dieser Host kann noch keine VM mit beschreibbarem Datenträger starten.
+	This is weakly protected	Dies ist nur schwach geschützt
+	This machine already runs in the background.	Diese Maschine läuft bereits im Hintergrund.
+	This machine has a TPM, which Apple Virtualization does not provide. With this disk it will not start until the TPM is turned off (boxcraft-cli edit --tpm false).	Diese Maschine hat ein TPM, das Apple Virtualization nicht bereitstellt. Mit diesem Datenträger startet sie erst, wenn das TPM ausgeschaltet ist (boxcraft-cli edit --tpm false).
+	This machine has no saved state.	Diese Maschine hat keinen gespeicherten Zustand.
+	This machine is running in a separate native console.	Diese Maschine läuft in einer separaten nativen Konsole.
+	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.	Diese Maschine läuft. Beim Entfernen wird zuerst der Strom abgeschaltet: Ungespeicherte Arbeit geht verloren und der Gastdatenträger kann beschädigt werden.
+	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.	Die Remoteanzeige dieser Maschine ist gespeichert. Geben Sie das Passwort ein, um sie für diese Sitzung zu öffnen, oder fahren Sie ohne sie fort und nichts lauscht.
+	This platform is not supported.	Diese Plattform wird nicht unterstützt.
+	This provider reports definitions but not live VM state.	Dieser Anbieter meldet Definitionen, aber keinen aktuellen VM-Zustand.
+	This removes the network definition from this library and cannot be undone.	Dadurch wird die Netzwerkdefinition aus dieser Bibliothek entfernt. Dies kann nicht rückgängig gemacht werden.
+	This setting takes effect on the next disk boot. Live ISO sessions are offline.	Diese Einstellung gilt beim nächsten Datenträgerstart. Live-ISO-Sitzungen laufen offline.
+	This was written from the published documentation and has not been run against a real node yet.	Dies wurde anhand der veröffentlichten Dokumentation geschrieben und noch nicht an einem echten Knoten ausgeführt.
+	Traffic captures…	Verkehrsmitschnitte…
+	Troubleshooting log…	Fehlerbehebungsprotokoll…
+	Trusted Platform Module	Trusted Platform Module
+	Try again	Erneut versuchen
+	Turn off	Ausschalten
+	Turn off Hold pointer in guest to use a Mac app window.	Deaktivieren Sie „Zeiger im Gast halten“, um ein Mac-Anwendungsfenster zu verwenden.
+	Turn on Remote Login (SSH) in the guest	Remote-Anmeldung (SSH) im Gast aktivieren
+	Type clipboard text	Zwischenablagetext eingeben
+	Type text	Text eingeben
+	UEFI boot entries, enrolled firmware keys and TPM state are not imported. Every imported snapshot will start with fresh QEMU firmware variables. You may need to repair the boot loader or provide a recovery key.	UEFI-Starteinträge, eingeschriebene Firmware-Schlüssel und TPM-Zustand werden nicht importiert. Jeder importierte Snapshot startet mit neuen QEMU-Firmwarevariablen. Möglicherweise müssen Sie den Bootloader reparieren oder einen Wiederherstellungsschlüssel angeben.
+	UEFI variables	UEFI-Variablen
+	USB and GPU devices of this computer	USB- und GPU-Geräte dieses Computers
+	Unattended setup	Unbeaufsichtigte Einrichtung
+	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.	Update-Prüfungen und Selbstupdates sind in BoxCraft Nightly deaktiviert, sodass es stabile Update-Festlegungen weder liest noch ändert.
+	Use BoxCraft on another computer over SSH.	Verwenden Sie BoxCraft auf einem anderen Computer über SSH.
+	Use Linux guest	Linux-Gast verwenden
+	Use Windows guest	Windows-Gast verwenden
+	Use macOS guest	macOS-Gast verwenden
+	Use the default library	Standardbibliothek verwenden
+	Use up to 256 characters on one line. Leave it empty to clear the description.	Verwenden Sie höchstens 256 Zeichen in einer Zeile. Leer lassen, um die Beschreibung zu löschen.
+	VDI disk (.vdi)	VDI-Datenträger (.vdi)
+	VHD disk (.vhd)	VHD-Datenträger (.vhd)
+	VMDK disk (.vmdk)	VMDK-Datenträger (.vmdk)
+	VMware machine (.vmx)	VMware-Maschine (.vmx)
+	VNC's password check is old and weak: only 8 characters count, a recorded sign-in can be cracked offline and nothing slows down guessing. The screen, keystrokes and pointer travel unencrypted. Keep the address 127.0.0.1, which only programs on this computer can reach, and connect from another computer through an SSH tunnel, for example ssh -L 5901:127.0.0.1:5901 you@this-computer.	Die Passwortprüfung von VNC ist alt und schwach: Nur 8 Zeichen zählen, eine aufgezeichnete Anmeldung kann offline geknackt werden und nichts bremst das Raten. Bildschirm, Tastenanschläge und Zeiger werden unverschlüsselt übertragen. Behalten Sie die Adresse 127.0.0.1 bei, die nur Programme auf diesem Computer erreichen können, und verbinden Sie sich von einem anderen Computer über einen SSH-Tunnel, etwa ssh -L 5901:127.0.0.1:5901 you@this-computer.
+	View another computer’s machines over SSH: a BoxCraft library, or a node that answers pvesh. Local machines are unchanged.	Zeigen Sie über SSH die Maschinen eines anderen Computers an: eine BoxCraft-Bibliothek oder einen Knoten, der auf pvesh antwortet. Lokale Maschinen bleiben unverändert.
+	Virtual Networks…	Virtuelle Netzwerke…
+	Virtual appliance	Virtuelle Appliance
+	Virtual disk (.qcow2, .vdi, .vhd, .vmdk)	Virtueller Datenträger (.qcow2, .vdi, .vhd, .vmdk)
+	Virtual network fields	Felder des virtuellen Netzwerks
+	Virtual networks	Virtuelle Netzwerke
+	Virtual networks…	Virtuelle Netzwerke…
+	Virtual systems	Virtuelle Systeme
+	VirtualBox machine (.vbox)	VirtualBox-Maschine (.vbox)
+	Virtualization available	Virtualisierung verfügbar
+	Virtualization unavailable	Virtualisierung nicht verfügbar
+	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	Warten Sie, bis die Gastfenster erscheinen. Sie können BoxCraft minimieren oder zur Konsole zurückkehren und weiterarbeiten.
+	Waiting for a matching guest display size.	Warten auf eine passende Größe der Gastanzeige.
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	Warten auf die Mac-Anwendung. Prüfen Sie das Hilfsprogramm im Gast und bringen Sie die Anwendung in der Konsole in den Vordergrund.
+	Waiting for the SSH host… Returning to this computer does not cancel a request.	Warten auf den SSH-Host… Die Rückkehr zu diesem Computer bricht eine Anfrage nicht ab.
+	What an import does	Was beim Import geschieht
+	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	Der Wert der Hardwareuhr des Gasts beim nächsten Start vom Datenträger. UTC eignet sich für Linux-Gäste. Windows-Gäste erwarten lokale Host-Zeit. Beim Fortsetzen eines angehaltenen Gasts stellt BoxCraft dessen Uhr nach diesem Computer, wenn qemu-guest-agent läuft, und meldet es andernfalls. Host-Ruhezustand wird nicht erkannt: Führen Sie danach boxcraft-cli sync-time aus.
+	What this machine is for	Wofür diese Maschine dient
+	When on, BoxCraft saves the powered-off disk before each start from disk, named “Auto” with the date and time in UTC, and deletes the oldest automatic snapshots beyond the number kept. Snapshots you create or rename are never deleted. If space is low or the snapshot fails, the guest still starts and the troubleshooting log says why. Nothing is saved while the guest runs. Change this while the guest is powered off.	Wenn aktiv, speichert BoxCraft vor jedem Start vom Datenträger die ausgeschaltete Platte als „Auto“ mit Datum und Uhrzeit in UTC und löscht die ältesten automatischen Snapshots über der Aufbewahrungszahl. Selbst erstellte oder umbenannte Snapshots werden nie gelöscht. Bei wenig Platz oder einem Fehler startet der Gast trotzdem und das Fehlerbehebungsprotokoll nennt den Grund. Während der Gast läuft, wird nichts gespeichert. Ändern Sie dies bei ausgeschaltetem Gast.
+	Windows from a file BoxCraft cannot verify. English (United States), one local administrator, the whole new disk.	Windows aus einer Datei, die BoxCraft nicht prüfen kann. Englisch (USA), ein lokaler Administrator, der gesamte neue Datenträger.
+	Windows guest	Windows-Gast
+	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.	Schreibt eine Kopie dieser ausgeschalteten Maschine für ein anderes Programm oder einen anderen Computer. Die Maschine und ihr Datenträger bleiben unverändert.
+	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.	Sie können diese Appliance hier prüfen. Der Desktop importiert Appliances unter Linux x86-64 und auf Apple-silicon-Macs. Wo QEMU Datenträger ausführt, importiert boxcraft-cli import-appliance sie auf diesem Computer.
+	Your machines will appear here.	Ihre Maschinen erscheinen hier.
+	ZIP archive	ZIP-Archiv
+	lab-a	lab-a
+	macOS from Apple	macOS von Apple
+	macOS guest	macOS-Gast
+	macOS restore image	macOS-Wiederherstellungsabbild
+	user@host or SSH alias	user@host oder SSH-Alias

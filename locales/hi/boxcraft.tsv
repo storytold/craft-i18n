@@ -1,0 +1,588 @@
+# हिन्दी (hi) interface catalog for BoxCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	0 is off. Otherwise QEMU holds this adapter's packets in both directions and releases them together every so many milliseconds, up to 1000. A reply from another computer takes between one and two intervals longer, and transfers slow down sharply. This is not a fixed latency, a bandwidth limit or packet loss.	0 से यह बंद रहता है। अन्यथा QEMU इस अडैप्टर के पैकेट दोनों दिशाओं में रोकता है और हर इतनी मिलीसेकंड में उन्हें एक साथ छोड़ता है, अधिकतम 1000 तक। दूसरे कंप्यूटर का जवाब एक से दो अंतराल अधिक लेता है और ट्रांसफ़र बहुत धीमे हो जाते हैं। यह स्थिर विलंब, बैंडविड्थ सीमा या पैकेट हानि नहीं है।
+	3D acceleration	3D त्वरण
+	3D gives the guest close access to this computer's GPU: use it only for guests you trust. A Linux guest needs Mesa's virgl driver for OpenGL and its Venus driver for Vulkan, which current desktop distributions include. Windows has no driver for it, so Windows guests are refused. Saving a 3D guest's state to disk is not expected to work.	3D से अतिथि को इस कंप्यूटर के GPU तक निकट पहुँच मिलती है। इसका उपयोग केवल भरोसेमंद अतिथियों के लिए करें। Linux अतिथि को OpenGL के लिए Mesa का virgl और Vulkan के लिए Venus ड्राइवर चाहिए, जो मौजूदा डेस्कटॉप वितरणों में शामिल हैं। Windows में इसके लिए ड्राइवर नहीं है, इसलिए Windows अतिथि अस्वीकार किए जाते हैं। 3D अतिथि की स्थिति डिस्क पर सहेजना काम करने की उम्मीद नहीं है।
+	A 32-bit machine always has its disk and CD on IDE ports, so it has no disk controller choice.	32-बिट मशीन की डिस्क और CD हमेशा IDE पोर्ट पर होती हैं, इसलिए डिस्क कंट्रोलर का विकल्प नहीं है।
+	A guest watchdog is available only for x86 QEMU disk guests.	गेस्ट वॉचडॉग केवल x86 QEMU डिस्क गेस्ट के लिए उपलब्ध है।
+	A second monitor needs a 64-bit guest on the VirtIO adapter with a VirtIO display driver, such as a Linux desktop. It applies at the next start from disk. The console shows one monitor at a time: choose View → Monitor 2. The pointer lands correctly while the guest keeps monitor 2 to the right of monitor 1, which is where a Linux desktop puts it. Guided installs, starts from the installer disc and live ISO sessions have one monitor.	दूसरे मॉनिटर के लिए VirtIO अडैप्टर पर 64-बिट अतिथि और VirtIO डिस्प्ले ड्राइवर चाहिए, जैसे Linux डेस्कटॉप में। यह अगली बार डिस्क से शुरू होने पर लागू होता है। कंसोल एक समय में एक मॉनिटर दिखाता है: View → Monitor 2 चुनें। पॉइंटर सही रहता है जब अतिथि मॉनिटर 2 को मॉनिटर 1 के दाईं ओर रखता है, जैसा Linux डेस्कटॉप करता है। निर्देशित इंस्टॉल, इंस्टॉलर डिस्क से शुरू होने और लाइव ISO सत्रों में एक मॉनिटर होता है।
+	AI models	एआई मॉडल
+	About BoxCraft	BoxCraft के बारे में
+	About BoxCraft Nightly	BoxCraft Nightly के बारे में
+	Activity overview	गतिविधि का सारांश
+	Actual size	वास्तविक आकार
+	Add Existing Machine or Disk…	मौजूदा मशीन या डिस्क जोड़ें…
+	Add a TPM 2.0 device	TPM 2.0 डिवाइस जोड़ें
+	Add a folder…	फ़ोल्डर जोड़ें…
+	Add a guest watchdog	गेस्ट वॉचडॉग जोड़ें
+	Add a memory balloon	मेमोरी बैलून जोड़ें
+	Add a random number generator	यादृच्छिक संख्या जनरेटर जोड़ें
+	Add an existing machine or disk	मौजूदा मशीन या डिस्क जोड़ें
+	Add data disk	डेटा डिस्क जोड़ें
+	Add existing	मौजूदा जोड़ें
+	Add folder…	फ़ोल्डर जोड़ें…
+	Add rule	नियम जोड़ें
+	Add the guest agent channel	गेस्ट एजेंट चैनल जोड़ें
+	All off by default. The two directions allow the console's Devices commands, and without the automatic box text moves only when you choose one of them. With it ticked, while the console is shown, text you copy on this computer can be pasted in the guest and text copied in the guest replaces this computer's clipboard, in each direction allowed above. The guest must run spice-vdagent, otherwise nothing is shared. Text only, up to 64 KiB. The automatic box needs a direction allowed; on its own it is not kept. The choices apply after the next disk boot.	डिफ़ॉल्ट रूप से सब बंद है। दोनों दिशाएँ कंसोल के Devices आदेशों की अनुमति देती हैं और स्वचालित बॉक्स के बिना टेक्स्ट तभी जाता है जब आप कोई आदेश चुनते हैं। इसे चुनने पर कंसोल दिखते समय इस कंप्यूटर पर कॉपी किया टेक्स्ट अतिथि में चिपकाया जा सकता है और अतिथि में कॉपी किया टेक्स्ट इस कंप्यूटर के क्लिपबोर्ड को बदल देता है, हर अनुमत दिशा में। अतिथि में spice-vdagent चलना चाहिए, अन्यथा कुछ साझा नहीं होगा। केवल टेक्स्ट, अधिकतम 64 KiB। स्वचालित बॉक्स के लिए एक दिशा अनुमत होनी चाहिए; अकेले इसे सहेजा नहीं जाता। विकल्प अगली डिस्क बूट के बाद लागू होते हैं।
+	Allow copying guest clipboard text to the host	गेस्ट का क्लिपबोर्ड टेक्स्ट होस्ट में कॉपी करने दें
+	Allow power controls for this host	इस होस्ट के लिए पावर नियंत्रण की अनुमति दें
+	Allow sending host clipboard text to the guest	होस्ट का क्लिपबोर्ड टेक्स्ट गेस्ट को भेजने दें
+	Allow starting without enough free host memory	पर्याप्त खाली होस्ट मेमोरी के बिना शुरू करने दें
+	Also not carried over	यह भी आगे नहीं ले जाया गया
+	Also used for a machine made with no installer. A recognised installer suggests its own hardware, and you can change all of it before the machine is created.	बिना इंस्टॉलर बनाई गई मशीन के लिए भी उपयोग होता है। पहचाना गया इंस्टॉलर अपने हार्डवेयर का सुझाव देता है और मशीन बनने से पहले आप उसे पूरा बदल सकते हैं।
+	Always is the default. When the display is not fitted, it shows at actual size. The console's View menu can override the preference for that machine until BoxCraft closes or you change the preference.	डिफ़ॉल्ट हमेशा है। डिस्प्ले फ़िट न होने पर वास्तविक आकार में दिखता है। कंसोल का दृश्य मेनू BoxCraft बंद होने या सेटिंग बदलने तक उस मशीन की प्राथमिकता बदल सकता है।
+	An Arm64 machine has its disks on VirtIO block, or on NVMe for Windows, so it has no disk controller choice.	Arm64 मशीन अपनी डिस्क के लिए VirtIO block या Windows के लिए NVMe उपयोग करती है, इसलिए डिस्क कंट्रोलर का विकल्प नहीं है।
+	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	पहले डिस्क बनाना बाधित हुआ था। मौजूदा डिस्क पुनर्प्राप्त करके मशीन शुरू किए बिना फिर जोड़ें।
+	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	खाली डिस्क जिसे अतिथि स्वयं विभाजित और फ़ॉर्मैट करता है। मशीन बंद होने पर जोड़ना या हटाना तुरंत होता है। डिस्क हटाने से उसकी फ़ाइल स्थायी रूप से मिटती है और पहले उसे शामिल करने वाले स्नैपशॉट हटाने होते हैं। 64-बिट मशीन 3 डेटा डिस्क लेती है और 32-बिट या IDE डिस्क कंट्रोलर वाली मशीन 1 लेती है। ऑफ़लाइन स्नैपशॉट और क्लोन जुड़ी डेटा डिस्क शामिल करते हैं, अप्लायंस निर्यात नहीं।
+	Answer the question above first.	पहले ऊपर दिए प्रश्न का उत्तर दें।
+	App bundle ID (for example com.apple.TextEdit)	ऐप बंडल ID (जैसे com.apple.TextEdit)
+	App client closed.	ऐप क्लाइंट बंद हुआ।
+	App client exited ({status}). Check the guest address, sign-in and application name.	ऐप क्लाइंट बंद हुआ ({status})। गेस्ट का पता, साइन-इन और ऐप का नाम जाँचें।
+	App windows	ऐप विंडो
+	Apple's installer reads this file. BoxCraft cannot check its digest: use a file you got from Apple.	Apple का इंस्टॉलर यह फ़ाइल पढ़ता है। BoxCraft इसका डाइजेस्ट जाँच नहीं सकता: Apple से प्राप्त फ़ाइल उपयोग करें।
+	Apple's paravirtualized GPU: macOS in the guest draws with Metal, accelerated by this Mac's GPU. One display of 1920 × 1200.	Apple का पैरावर्चुअलाइज़्ड GPU: अतिथि में macOS, Metal से चित्र बनाता है, जिसे इस Mac का GPU त्वरित करता है। एक 1920 × 1200 डिस्प्ले।
+	Appliance descriptor and disk (.ovf)	अप्लायंस विवरण और डिस्क (.ovf)
+	Appliance in one file (.ova)	एक फ़ाइल में अप्लायंस (.ova)
+	Appliance preview	वर्चुअल अप्लायंस पूर्वावलोकन
+	Application (for example xterm)	ऐप (जैसे xterm)
+	Applies to the selected running machine's overview. Three seconds is the default; a longer interval asks the guest less often.	चुनी गई चल रही मशीन के ओवरव्यू पर लागू होता है। डिफ़ॉल्ट तीन सेकंड है। लंबा अंतराल गेस्ट से कम बार पूछता है।
+	Architecture	आर्किटेक्चर
+	Architecture and firmware are fixed for the attached virtual disk.	जुड़ी वर्चुअल डिस्क की आर्किटेक्चर और फ़र्मवेयर तय हैं।
+	Ask before cutting a guest's power	गेस्ट की बिजली बंद करने से पहले पूछें
+	Ask before resetting a guest	गेस्ट को रीसेट करने से पहले पूछें
+	Ask by default: closing the window asks whether to keep such a guest running or cut its power. Keep running leaves it running in the background without the question. A machine set to keep running in its own Settings always does. A guest that lives in this window still asks, because closing it cuts its power.	डिफ़ॉल्ट रूप से विंडो बंद करने पर पूछा जाता है कि गेस्ट चलता रहे या बंद हो। चलते रहने का विकल्प उसे बिना पूछे बैकग्राउंड में रखता है। अपनी सेटिंग्स में ऐसा चुनी मशीन हमेशा चलती है। इस विंडो का गेस्ट फिर भी पूछता है, क्योंकि विंडो बंद करने से उसकी बिजली बंद होती है।
+	Asking Apple's framework about the restore image…	रीस्टोर इमेज के बारे में Apple फ़्रेमवर्क से पूछा जा रहा है…
+	Attach to session	सेशन से जुड़ें
+	Attached machines:	जुड़ी मशीनें:
+	Automatic snapshots	स्वचालित स्नैपशॉट
+	Back	वापस
+	Back to console	कंसोल पर लौटें
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	कंसोल पर लौटने से ऐप दृश्य छिपता है। फिर दिखाने के लिए ऐप विंडो चुनें। अलग विंडो बंद करने से हेल्पर डिस्कनेक्ट होता है।
+	Back to this computer	इस कंप्यूटर पर लौटें
+	Before updates	अपडेट से पहले
+	Boot installer uses the attached ISO and writable disk.	इंस्टॉलर जुड़ी ISO और लिखने योग्य डिस्क इस्तेमाल करता है।
+	BoxCraft library	BoxCraft लाइब्रेरी
+	BoxCraft on a Linux computer uses these settings. For this machine, this computer keeps them as saved and does not read them. They can be changed under Advanced.	Linux कंप्यूटर पर BoxCraft इन सेटिंग्स का उपयोग करता है। इस मशीन के लिए यह कंप्यूटर इन्हें सहेजे हुए रूप में रखता है और पढ़ता नहीं है। इन्हें Advanced में बदला जा सकता है।
+	BoxCraft portable archive (.boxcraft)	BoxCraft पोर्टेबल आर्काइव (.boxcraft)
+	BoxCraft sets these once. They cannot be changed.	BoxCraft इन्हें एक बार तय करता है। इन्हें बदला नहीं जा सकता।
+	CPU, memory and network changes apply at the next disk boot.	CPU, मेमोरी और नेटवर्क बदलाव अगले डिस्क बूट पर लागू होंगे।
+	Cancel download	डाउनलोड रद्द करें
+	Cancel edit	संपादन रद्द करें
+	Cancellation requested. Waiting for the current step.	रद्द करने का अनुरोध किया गया। मौजूदा चरण की प्रतीक्षा है।
+	Center display	डिस्प्ले केंद्रित करें
+	Change passphrase	पासफ़्रेज़ बदलें
+	Check again	फिर जाँचें
+	Check for Updates…	अपडेट जाँचें…
+	Check for updates when BoxCraft starts	BoxCraft शुरू होने पर अपडेट जाँचें
+	Check status	स्थिति जाँचें
+	Check the destination before connecting. Use the guest address or a forwarded port on this computer.	कनेक्ट करने से पहले गंतव्य जाँचें। गेस्ट का पता या इस कंप्यूटर का फ़ॉरवर्ड किया गया पोर्ट इस्तेमाल करें।
+	Choose ISO	ISO चुनें
+	Choose ISO…	ISO चुनें…
+	Choose a BoxCraft library file	BoxCraft लाइब्रेरी फ़ाइल चुनें
+	Choose a host folder to share	साझा करने के लिए होस्ट फ़ोल्डर चुनें
+	Choose a name that isn’t already in your library.	ऐसा नाम चुनें जो लाइब्रेरी में पहले से न हो।
+	Choose a named virtual network. A guest set to Named network without one does not start.	नाम वाला वर्चुअल नेटवर्क चुनें। इसके बिना Named network पर सेट गेस्ट शुरू नहीं होता।
+	Choose a trusted floppy image	विश्वसनीय फ़्लॉपी इमेज चुनें
+	Choose a trusted installer image	विश्वसनीय इंस्टॉलर इमेज चुनें
+	Choose an ISO first.	पहले एक ISO चुनें।
+	Choose an ISO to install a guest or start a live session.	गेस्ट इंस्टॉल करने या लाइव सेशन शुरू करने के लिए ISO चुनें।
+	Choose an operating system	ऑपरेटिंग सिस्टम चुनें
+	Choose file…	फ़ाइल चुनें…
+	Choose floppy image…	फ़्लॉपी इमेज चुनें…
+	Choose for a machine	मशीन के लिए चुनें
+	Choose parent folder for guest folder	गेस्ट फ़ोल्डर के लिए मूल फ़ोल्डर चुनें
+	Choose the firmware the disk was installed with. The other will not find its boot loader.	वही फ़र्मवेयर चुनें जिससे डिस्क इंस्टॉल हुई थी। दूसरा उसका बूटलोडर नहीं ढूँढ पाएगा।
+	Choose the hardware and an installer yourself.	हार्डवेयर और इंस्टॉलर स्वयं चुनें।
+	Choose this disc for a machine	मशीन के लिए यह डिस्क चुनें
+	Choose what the guest joins. A Bridged guest without one does not start.	चुनें कि गेस्ट किससे जुड़े। इसके बिना ब्रिज मोड में गेस्ट शुरू नहीं होता।
+	Choose where the new library file goes	नई लाइब्रेरी फ़ाइल का स्थान चुनें
+	Clear ISO	ISO का चयन हटाएँ
+	Click the guest display to send it input	इनपुट भेजने के लिए गेस्ट डिस्प्ले पर क्लिक करें
+	Clock	घड़ी
+	Clone…	क्लोन बनाएँ…
+	Close preview	पूर्वावलोकन बंद करें
+	Closing the window	विंडो बंद करना
+	Components	घटक
+	Configuration…	कॉन्फ़िगरेशन…
+	Configure SSH and verify the host key before connecting.	कनेक्ट करने से पहले SSH सेट करें और होस्ट कुंजी जाँचें।
+	Connecting to the display…	डिस्प्ले से कनेक्ट हो रहा है…
+	Connecting to the serial port…	सीरियल पोर्ट से कनेक्ट हो रहा है…
+	Console	कंसोल
+	Continue without it	इसके बिना जारी रखें
+	Contributor names	योगदानकर्ताओं के नाम
+	Copy GPU driver to guest	GPU ड्राइवर गेस्ट में कॉपी करें
+	Copy command	कमांड कॉपी करें
+	Copy commands	कमांड कॉपी करें
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.	VirtualBox या VMware मशीन, या VDI, VHD या VMDK डिस्क कॉपी करें। मूल फ़ाइल नहीं बदलेगी।
+	Copy install command	इंस्टॉल कमांड कॉपी करें
+	Copy log	लॉग कॉपी करें
+	Copy the remaining commands	बाकी कमांड कॉपी करें
+	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	वर्चुअल डिस्क और मशीन सेटिंग्स को स्वतंत्र मशीन में कॉपी करता है। पोर्ट फ़ॉरवर्डिंग नियम, साझा फ़ोल्डर और TPM स्थिति मूल मशीन के साथ रहते हैं।
+	Copying the virtual disk…	वर्चुअल डिस्क कॉपी हो रही है…
+	Could not open the guest app window.	गेस्ट ऐप विंडो नहीं खुल सकी।
+	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	मशीन बनाएँ, ऑपरेटिंग सिस्टम डाउनलोड करें या VirtualBox या VMware से मशीन लाएँ।
+	Create an empty disk now and attach an installer later. The machine will stay powered off.	अभी खाली डिस्क बनाएँ और बाद में इंस्टॉलर जोड़ें। मशीन बंद रहेगी।
+	Create an encrypted disk	एन्क्रिप्टेड डिस्क बनाएँ
+	Create and Install…	बनाएँ और इंस्टॉल करें…
+	Create and Preview	बनाएँ और पूर्वावलोकन करें
+	Create encrypted disk	एन्क्रिप्टेड डिस्क बनाएँ
+	Create full clone	पूर्ण क्लोन बनाएँ
+	Create pre-change checkpoint	बदलाव से पहले चेकपॉइंट बनाएँ
+	Current state	वर्तमान स्थिति
+	Customize hardware	हार्डवेयर अनुकूलित करें
+	DHCP start (optional)	DHCP आरंभ (वैकल्पिक)
+	DNS domain (optional)	DNS डोमेन (वैकल्पिक)
+	Data disk	डेटा डिस्क
+	Data disks	डेटा डिस्क
+	Data disks and the floppy drive are offered once this machine has a disk.	मशीन में डिस्क होने के बाद डेटा डिस्क और फ़्लॉपी ड्राइव उपलब्ध होंगे।
+	Data disks are offered once this machine has a disk.	इस मशीन में डिस्क होने के बाद डेटा डिस्क उपलब्ध होंगी।
+	Declared resources	घोषित संसाधन
+	Default keeps the menu available. This does not change the boot device order.	डिफ़ॉल्ट से मेनू उपलब्ध रहता है। बूट क्रम नहीं बदलता।
+	Delete disk	डिस्क मिटाएँ
+	Delete for good	स्थायी रूप से मिटाएँ
+	Delete network	नेटवर्क मिटाएँ
+	Delete this disk and everything on it?	यह डिस्क और इसका पूरा डेटा मिटाएँ?
+	Delete…	मिटाएँ…
+	Devices	डिवाइस
+	Discard JSON changes	JSON बदलाव त्यागें
+	Discard saved state	सहेजी गई स्थिति त्यागें
+	Discard saved state…	सहेजी गई स्थिति त्यागें…
+	Disconnect	डिस्कनेक्ट करें
+	Disconnected	डिस्कनेक्ट किया गया
+	Disk activity	डिस्क गतिविधि
+	Disk encryption	डिस्क एन्क्रिप्शन
+	Disk encryption…	डिस्क एन्क्रिप्शन…
+	Disk engine	डिस्क इंजन
+	Disk snapshots to preserve	सुरक्षित रखने वाले डिस्क स्नैपशॉट
+	Disks and Media…	डिस्क और मीडिया…
+	Disks and media	डिस्क और मीडिया
+	Download ISO	ISO डाउनलोड करें
+	Download ISO…	ISO डाउनलोड करें…
+	Download an OS	ऑपरेटिंग सिस्टम डाउनलोड करें
+	Download an operating system	ऑपरेटिंग सिस्टम डाउनलोड करें
+	Downloaded only	केवल डाउनलोड किए गए
+	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.	ड्राइव A: फ़्लॉपी पर इंस्टॉलर और बूट डिस्क के लिए। 160 KB से 2.88 MB तक मानक आकार की रॉ इमेज। लिखने की अनुमति न देने तक सुरक्षित। सहेजने पर लागू होता है और इस कंप्यूटर पर याद रखा जाता है। फ़्लॉपी डिस्क से पहले बूट होती है, इसलिए इंस्टॉल के बाद निकालें। अतिथि चलते समय कंसोल के Devices मेन्यू से फ़्लॉपी बदलें या निकालें।
+	Driver and guest-tools rollback	ड्राइवर और गेस्ट टूल्स रोलबैक
+	Each protocol needs a unique host port. For example, forward TCP port 2222 to guest port 22 for SSH.	हर प्रोटोकॉल को अलग होस्ट पोर्ट चाहिए। उदाहरण के लिए SSH हेतु TCP पोर्ट 2222 को अतिथि पोर्ट 22 पर फ़ॉरवर्ड करें।
+	Each snapshot sits below the one it was taken from, and “Current state” below the snapshot it is based on. Restoring a snapshot replaces the current state: the current state is discarded unless you snapshot it first.	हर स्नैपशॉट उस स्नैपशॉट के नीचे है जिससे वह लिया गया था और “वर्तमान स्थिति” अपने आधार स्नैपशॉट के नीचे है। स्नैपशॉट बहाल करने पर वर्तमान स्थिति बदल जाती है और पहले उसका स्नैपशॉट न लेने पर वह मिट जाती है।
+	Edit description	विवरण संपादित करें
+	Eject installer ISO	इंस्टॉलर ISO निकालें
+	Encrypt disk	डिस्क एन्क्रिप्ट करें
+	Encrypted disks are refused. Machines with attached data disks can be exported as a .boxcraft archive (OVA/OVF holds one disk only; bare disk files write the system disk only).	एन्क्रिप्टेड डिस्क अस्वीकार की जाती हैं। जुड़ी डेटा डिस्क वाली मशीनें .boxcraft आर्काइव में निर्यात हो सकती हैं (OVA/OVF में केवल एक डिस्क रहती है; अलग डिस्क फ़ाइलों में केवल सिस्टम डिस्क लिखी जाती है)।
+	End or detach the running session before importing.	आयात से पहले चल रहे सेशन को बंद या अलग करें।
+	Enter a path	पथ दर्ज करें
+	Enter a port from 1 to 65535.	1 से 65535 तक का पोर्ट दर्ज करें।
+	Enter the current passphrase above as well. The disk keeps its encryption key. Someone who copied the file earlier and knows the old passphrase can still read that copy.	ऊपर वर्तमान पासफ़्रेज़ भी दर्ज करें। डिस्क अपनी एन्क्रिप्शन कुंजी रखती है। जिसने पहले फ़ाइल कॉपी की थी और पुराना पासफ़्रेज़ जानता है, वह अब भी उस प्रति को पढ़ सकता है।
+	Every computer that can reach this address can watch the unencrypted traffic and try passwords for as long as the guest runs. BoxCraft does not check or change your firewall. BoxCraft asks for this agreement again each time it opens the listener.	इस पते तक पहुँच सकने वाला हर कंप्यूटर अतिथि चलने तक बिना एन्क्रिप्शन का ट्रैफ़िक देख सकता है और पासवर्ड आज़मा सकता है। BoxCraft फ़ायरवॉल की जाँच या बदलाव नहीं करता। लिसनर खोलते समय BoxCraft हर बार यह सहमति माँगता है।
+	Everything BoxCraft has saved for this machine, in plain words. Each group has a button that opens the place to change it.	इस मशीन के लिए BoxCraft में सहेजी गई हर चीज़ सरल शब्दों में। हर समूह में उसे बदलने की जगह खोलने वाला बटन है।
+	Export without the TPM and its state	TPM और उसकी स्थिति के बिना निर्यात करें
+	Favorite, listed first in its group	पसंदीदा, अपने समूह में सबसे पहले
+	Filters	फ़िल्टर
+	Find an installer for your virtual machine.	अपनी वर्चुअल मशीन के लिए इंस्टॉलर खोजें।
+	Firmware	फ़र्मवेयर
+	First boot	पहला बूट
+	Fit guest display to the window	गेस्ट डिस्प्ले को विंडो में फ़िट करें
+	Fit to window	विंडो में फ़िट करें
+	Floppy drive	फ़्लॉपी ड्राइव
+	Floppy image	फ़्लॉपी इमेज
+	Folders are read-only unless you clear the box. A writable folder lets the guest create, change and delete files there as your host account.	बॉक्स का चयन हटाने तक फ़ोल्डर केवल पढ़ने योग्य हैं। लिखने योग्य फ़ोल्डर में अतिथि आपके होस्ट खाते के रूप में फ़ाइलें बना, बदल और मिटा सकता है।
+	Follow the installer in the console. It can write to the virtual disk.	कंसोल में इंस्टॉलर के निर्देश मानें। यह वर्चुअल डिस्क में लिख सकता है।
+	For every machine and library you use on this computer. A machine's own choices are in its Settings. A change is saved as you make it.	इस कंप्यूटर की हर मशीन और लाइब्रेरी के लिए। मशीन के अपने विकल्प उसकी Settings में हैं। बदलाव करते ही सहेजे जाते हैं।
+	Formats	फ़ॉर्मैट
+	Found	मिला
+	Full clone	पूर्ण क्लोन
+	GPU partition	GPU विभाजन
+	Get Started	शुरू करें
+	Get started with BoxCraft	BoxCraft के साथ शुरू करें
+	Give the guest a partition of this computer's GPU	गेस्ट को इस कंप्यूटर के GPU का एक विभाजन दें
+	Guest CPU activity	गेस्ट CPU गतिविधि
+	Guest account	गेस्ट खाता
+	Guest agent	गेस्ट एजेंट
+	Guest app	गेस्ट ऐप
+	Guest app windows	गेस्ट ऐप विंडो
+	Guest host or IPv4 address	गेस्ट होस्ट या IPv4 पता
+	Guest label	गेस्ट लेबल
+	Guest label, such as Windows 11 or Debian	गेस्ट लेबल, जैसे Windows 11 या Debian
+	Guest memory	गेस्ट मेमोरी
+	Guest path	गेस्ट पथ
+	Guest tools	गेस्ट टूल्स
+	Guest tools commands	गेस्ट टूल्स कमांड
+	Guest user	गेस्ट उपयोगकर्ता
+	Guest watchdog	गेस्ट वॉचडॉग
+	Guests on this host run offline. The saved configuration is unchanged.	इस होस्ट के गेस्ट ऑफ़लाइन चलते हैं। सहेजा कॉन्फ़िगरेशन नहीं बदलता।
+	Guests that can run without the window	वे गेस्ट जो विंडो के बिना चल सकते हैं
+	Guided setup is available on Linux x86-64 hosts.	निर्देशित सेटअप Linux x86-64 होस्ट पर उपलब्ध है।
+	Hard disk	हार्ड डिस्क
+	Hardware	हार्डवेयर
+	Hardware for an installer BoxCraft does not recognise	उस इंस्टॉलर के लिए हार्डवेयर जिसे BoxCraft नहीं पहचानता
+	Hold these keys together to take the keyboard and pointer back from the guest, or to return from the serial terminal.	कीबोर्ड और पॉइंटर गेस्ट से वापस लेने या सीरियल टर्मिनल से लौटने के लिए ये कुंजियाँ साथ दबाएँ।
+	Host folder and guest tag	होस्ट फ़ोल्डर और गेस्ट टैग
+	Host memory	होस्ट मेमोरी
+	Host port to guest port	होस्ट पोर्ट से गेस्ट पोर्ट
+	I accept Apple's software licence agreement for macOS	मैं macOS के लिए Apple का सॉफ़्टवेयर लाइसेंस समझौता स्वीकार करता हूँ
+	I accept the Microsoft Software License Terms	मैं Microsoft सॉफ़्टवेयर लाइसेंस की शर्तें स्वीकार करता हूँ
+	I compared this SHA-256 with the value Microsoft publishes and I trust this file	मैंने इस SHA-256 की तुलना Microsoft के प्रकाशित मान से की है और मुझे इस फ़ाइल पर भरोसा है
+	I trust this appliance’s source	मुझे इस अप्लायंस के स्रोत पर भरोसा है
+	ISO image	ISO इमेज
+	Import a copy	कॉपी आयात करें
+	Import appliance	वर्चुअल अप्लायंस आयात करें
+	Import copies the disk and creates a powered-off machine with the processor count, memory and guest label the appliance states. Network devices and other appliance settings are not applied.	आयात डिस्क कॉपी करके बताए गए प्रोसेसर की संख्या, मेमोरी और अतिथि लेबल वाली बंद मशीन बनाता है। नेटवर्क डिवाइस और अन्य अप्लायंस सेटिंग्स लागू नहीं होतीं।
+	Import disk checkpoints with fresh firmware variables	नए फ़र्मवेयर वेरिएबल के साथ डिस्क चेकपॉइंट आयात करें
+	Import requires one virtual machine and one disk.	आयात के लिए एक वर्चुअल मशीन और एक डिस्क चाहिए।
+	In use: no QEMU was found.	उपयोग में है: QEMU नहीं मिला।
+	Include UEFI variables (boot entries and keys)	UEFI वेरिएबल शामिल करें (बूट प्रविष्टियाँ और कुंजियाँ)
+	Include offline snapshot history	ऑफ़लाइन स्नैपशॉट इतिहास शामिल करें
+	Include whole library	पूरी लाइब्रेरी शामिल करें
+	Inspect Appliance…	वर्चुअल अप्लायंस जाँचें…
+	Inspect a virtual appliance	वर्चुअल अप्लायंस जाँचें
+	Inspect appliance	वर्चुअल अप्लायंस जाँचें
+	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	दोनों कंप्यूटरों पर Xpra इंस्टॉल करें। पहले SSH होस्ट कुंजी जाँचें और कुंजी से साइन-इन कॉन्फ़िगर करें। किसी एक मौजूदा सेशन से जुड़ने के लिए ऐप खाली छोड़ें।
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	गेस्ट में boxcraft-window इंस्टॉल करें और SSH कुंजी से साइन-इन जाँचें। इसी कंसोल वाला गेस्ट इस्तेमाल करें। मुख्य डिस्प्ले की सामने वाली विंडो और उसे ढकने वाली चीज़ें भी दिखाई जाती हैं।
+	Install command	इंस्टॉल कमांड
+	Installation	इंस्टॉलेशन
+	Installer file	इंस्टॉलर फ़ाइल
+	Installer filters	इंस्टॉलर फ़िल्टर
+	Intel e1000 by default. AMD PCnet is for DOS and other systems from before about 2001, which have no e1000 driver. It applies at the next start from disk. Guided Ubuntu setup prepares the network for the e1000 only.	डिफ़ॉल्ट Intel e1000 है। AMD PCnet DOS और लगभग 2001 से पहले के अन्य सिस्टम के लिए है जिनमें e1000 ड्राइवर नहीं है। अगली डिस्क बूट पर लागू होता है। निर्देशित Ubuntu सेटअप केवल e1000 के लिए नेटवर्क तैयार करता है।
+	It had no disk folder. External ISOs were kept.	इसका कोई डिस्क फ़ोल्डर नहीं था। बाहरी ISO सुरक्षित रखी गईं।
+	It has no disk. External ISOs are kept.	इसकी कोई डिस्क नहीं है। बाहरी ISO सुरक्षित रहेंगी।
+	Keep	रखें
+	Keep running	चलता रहने दें
+	Keep running by default. Pause pauses this running guest when boxcraft-cli host-sleep prepare runs and resumes it on host-sleep resume without touching manually paused guests. Never forces power off.	डिफ़ॉल्ट रूप से चलता रहे। Pause, boxcraft-cli host-sleep prepare पर इस चल रहे अतिथि को रोकता है और host-sleep resume पर फिर चलाता है। मैन्युअल रूप से रोके गए अतिथि अप्रभावित रहते हैं। Never जबरन बिजली बंद करता है।
+	Keep running when the BoxCraft window closes	BoxCraft विंडो बंद होने पर चलते रहें
+	Keep the clipboards in step automatically	क्लिपबोर्ड अपने आप सिंक करें
+	Keyboard shortcuts	कीबोर्ड शॉर्टकट
+	Keys	कुंजियाँ
+	Kind of storage	स्टोरेज का प्रकार
+	Large disks can take a few minutes. The source files will not be changed.	बड़ी डिस्क में कुछ मिनट लग सकते हैं। स्रोत फ़ाइलें नहीं बदलेंगी।
+	Large disks take a few minutes. The disk is replaced only after the encrypted copy is verified.	बड़ी डिस्क में कुछ मिनट लगते हैं। एन्क्रिप्टेड प्रति सत्यापित होने के बाद ही डिस्क बदली जाती है।
+	Left unticked, Setup shows the terms in the console and waits for you.	चेक न करने पर सेटअप कंसोल में शर्तें दिखाकर प्रतीक्षा करता है।
+	Let other computers reach this guest's screen and keyboard at this address	दूसरे कंप्यूटरों को इस पते पर गेस्ट की स्क्रीन और कीबोर्ड तक पहुँचने दें
+	Let the guest write to this image	गेस्ट को इस इमेज में लिखने दें
+	Lets another VNC client see this guest's screen and use its keyboard and mouse while it runs from disk. Off unless you turn it on here. Guided setup and live ISO sessions never listen.	दूसरे VNC क्लाइंट को डिस्क से चल रहे इस अतिथि की स्क्रीन देखने और कीबोर्ड व माउस उपयोग करने देता है। यहाँ चालू करने तक बंद। निर्देशित सेटअप और लाइव ISO सत्र कभी नहीं सुनते।
+	Libvirt / QEMU domain (.xml)	Libvirt / QEMU डोमेन (.xml)
+	Licence texts	लाइसेंस पाठ
+	Linux guest	Linux गेस्ट
+	Listener	लिसनर
+	Live boot has no writable disk or network. Changes are discarded.	लाइव बूट में लिखने योग्य डिस्क या नेटवर्क नहीं है। बदलाव त्याग दिए जाते हैं।
+	Live session	लाइव सेशन
+	Local client running	स्थानीय क्लाइंट चल रहा है
+	Log in automatically	अपने आप लॉग इन करें
+	Machine	मशीन
+	Machine definition (JSON)	मशीन परिभाषा (JSON)
+	Machine name	मशीन का नाम
+	Machine removed. It had no files to delete.	मशीन हटा दी गई। मिटाने के लिए कोई फ़ाइल नहीं थी।
+	Machine settings	मशीन सेटिंग्स
+	Machines	मशीनें
+	Machines and disks	मशीनें और डिस्क
+	Machines with the same group name are listed under one heading. Type a new name to start a group. Group, notes and favorite only organize the list and never touch the disk.	एक ही समूह नाम वाली मशीनें एक शीर्षक के नीचे दिखती हैं। समूह बनाने के लिए नया नाम लिखें। समूह, नोट्स और पसंदीदा केवल सूची व्यवस्थित करते हैं और डिस्क को नहीं छूते।
+	Make this disk a machine again?	इस डिस्क को फिर मशीन बनाएँ?
+	Memory management	मेमोरी प्रबंधन
+	Microphone shared	माइक्रोफ़ोन साझा है
+	Minimize BoxCraft	BoxCraft छोटा करें
+	More downloads	और डाउनलोड
+	NAT	NAT
+	NAT attaches the guest to the Hyper-V Default Switch. Port forwarding is not available on Windows: this computer reaches the guest at the guest's own address.	NAT अतिथि को Hyper-V Default Switch से जोड़ता है। Windows पर पोर्ट फ़ॉरवर्डिंग उपलब्ध नहीं है: यह कंप्यूटर अतिथि तक उसके अपने पते से पहुँचता है।
+	NAT by default: the guest is online through this computer without any setup. Disconnected gives a new machine no network until you choose one in its Settings.	डिफ़ॉल्ट NAT से गेस्ट बिना सेटअप इस कंप्यूटर के ज़रिए ऑनलाइन होता है। डिस्कनेक्ट करने पर नई मशीन में नेटवर्क तब तक नहीं होगा जब तक आप सेटिंग्स में न चुनें।
+	Name of copy	कॉपी का नाम
+	Named in the Co-Authored-By lines of commits.	कमिट की Co-Authored-By पंक्तियों में नामित।
+	Network	नेटवर्क
+	Network install	नेटवर्क इंस्टॉलेशन
+	Network is disconnected. For a network installer, select NAT in machine settings.	नेटवर्क डिस्कनेक्ट है। नेटवर्क इंस्टॉलर के लिए मशीन सेटिंग्स में NAT चुनें।
+	Network mode	नेटवर्क मोड
+	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.	कभी सहेजा नहीं जाता। BoxCraft हर शुरुआत के बाद फिर पूछता है। ऐसा पासफ़्रेज़ चुनें जो कहीं और इस्तेमाल न हो।
+	New Machine…	नई मशीन…
+	New library…	नई लाइब्रेरी…
+	New machine	नई मशीन
+	New machine name	नई मशीन का नाम
+	New machines	नई मशीनें
+	New snapshot	नया स्नैपशॉट
+	New snapshot name	नए स्नैपशॉट का नाम
+	New virtual disk	नई वर्चुअल डिस्क
+	New virtual machine	नई वर्चुअल मशीन
+	No BoxCraft provider answered on this host. It answered pvesh, the command line of Proxmox VE, so BoxCraft reads its virtual machines through that command.	इस होस्ट पर किसी BoxCraft प्रदाता ने जवाब नहीं दिया। Proxmox VE की कमांड लाइन pvesh ने जवाब दिया, इसलिए BoxCraft उससे वर्चुअल मशीनें पढ़ता है।
+	No ISO is chosen.	कोई ISO नहीं चुनी गई है।
+	No captures yet.	अभी कोई कैप्चर नहीं है।
+	No contributor data was built into this copy.	इस कॉपी में योगदानकर्ता डेटा शामिल नहीं है।
+	No devices found.	कोई डिवाइस नहीं मिला।
+	No engine on this computer can run this machine from a disk.	इस कंप्यूटर का कोई इंजन इस मशीन को डिस्क से नहीं चला सकता।
+	No file chosen yet. The file name's ending chooses the format.	अभी कोई फ़ाइल नहीं चुनी गई। फ़ाइल का एक्सटेंशन फ़ॉर्मैट तय करता है।
+	No folders shared.	कोई फ़ोल्डर साझा नहीं है।
+	No guest display preview for this snapshot.	इस स्नैपशॉट का गेस्ट डिस्प्ले पूर्वावलोकन नहीं है।
+	No guest runs in this window.	इस विंडो में कोई गेस्ट नहीं चल रहा है।
+	No machines attached.	कोई मशीन जुड़ी नहीं है।
+	No matching installers. Change the search or the filters.	कोई मेल खाता इंस्टॉलर नहीं है। खोज या फ़िल्टर बदलें।
+	No matching machines	कोई मेल खाती मशीन नहीं
+	No model credits were built into this copy.	इस कॉपी में मॉडल क्रेडिट शामिल नहीं हैं।
+	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.	इस लाइब्रेरी में अभी नामित वर्चुअल नेटवर्क नहीं हैं। एक बनाने के लिए File → Virtual networks… खोलें।
+	No ports forwarded.	कोई पोर्ट फ़ॉरवर्ड नहीं है।
+	No remote machines.	कोई रिमोट मशीन नहीं है।
+	No screenshot was saved with this snapshot.	इस स्नैपशॉट के साथ स्क्रीनशॉट नहीं सहेजा गया।
+	No snapshots yet.	अभी कोई स्नैपशॉट नहीं है।
+	Not carried over	आगे नहीं ले जाया गया
+	Not exported	निर्यात नहीं किया गया
+	Not listening.	कनेक्शन की प्रतीक्षा नहीं है।
+	Not this computer only	केवल यह कंप्यूटर नहीं
+	Notes	नोट्स
+	Nothing recorded yet. Entries appear after the next start.	अभी कुछ दर्ज नहीं है। अगली बार शुरू होने पर प्रविष्टियाँ दिखेंगी।
+	Off by default. A start is refused when the memory above exceeds what this computer has available, because the computer would swap or the kernel would stop programs.	डिफ़ॉल्ट रूप से बंद। ऊपर की मेमोरी इस कंप्यूटर पर उपलब्ध मेमोरी से अधिक होने पर शुरुआत अस्वीकार होती है, क्योंकि कंप्यूटर स्वैप करेगा या कर्नेल प्रोग्राम रोक देगा।
+	Off by default. Applies at the next start from disk. Its keys stay unencrypted in the machine folder. Removing the machine and choosing to delete its files deletes the keys for good. While it is on, snapshots and exports are refused, and a clone starts with a new, empty TPM.	डिफ़ॉल्ट रूप से बंद। अगली डिस्क बूट पर लागू होता है। इसकी कुंजियाँ मशीन फ़ोल्डर में बिना एन्क्रिप्शन रहती हैं। मशीन हटाकर उसकी फ़ाइलें मिटाने से कुंजियाँ हमेशा के लिए मिटती हैं। चालू होने पर स्नैपशॉट और निर्यात अस्वीकार होते हैं और क्लोन नए, खाली TPM से शुरू होता है।
+	Off by default. At the next disk boot the console's Devices menu can lower the running guest's memory to as little as a quarter, 256 MiB at least, and give it back. The guest needs the virtio balloon driver, which Linux includes; a guest without it keeps all its memory.	डिफ़ॉल्ट रूप से बंद। अगली डिस्क बूट पर कंसोल का Devices मेन्यू चल रहे अतिथि की मेमोरी घटाकर चौथाई तक, कम से कम 256 MiB, कर सकता है और वापस दे सकता है। अतिथि को virtio balloon ड्राइवर चाहिए, जो Linux में है; उसके बिना पूरी मेमोरी बनी रहती है।
+	Off by default. Includes vars.fd and per-snapshot firmware variables so custom boot entries travel with the archive.	डिफ़ॉल्ट रूप से बंद। इसमें vars.fd और हर स्नैपशॉट के फ़र्मवेयर वेरिएबल शामिल हैं, ताकि कस्टम बूट एंट्री आर्काइव के साथ जाएँ।
+	Off by default. Log file keeps what the guest writes to its first serial port in the VM's folder, up to 2 MiB, shown from the troubleshooting log page. Socket gives one program at a time a private Unix socket in the VM's folder, such as the console's serial terminal or boxcraft-cli serial-send; boxcraft-cli serial-socket prints its path for others. It keeps the same log of what the guest writes. Nothing listens on the network. Serial output can contain anything the guest prints, including passwords. Applies at the next start from disk, never during guided setup.	डिफ़ॉल्ट रूप से बंद। Log file अतिथि के पहले सीरियल पोर्ट पर लिखे अधिकतम 2 MiB को VM फ़ोल्डर में रखती है, जिसे समस्या निवारण लॉग पेज पर देखा जा सकता है। Socket एक समय में एक प्रोग्राम को VM फ़ोल्डर में निजी Unix सॉकेट देता है, जैसे कंसोल का सीरियल टर्मिनल या boxcraft-cli serial-send; boxcraft-cli serial-socket दूसरों के लिए उसका पथ छापता है। वही लॉग रखा जाता है। नेटवर्क पर कुछ नहीं सुनता। सीरियल आउटपुट में पासवर्ड सहित अतिथि द्वारा छापी कोई भी चीज़ हो सकती है। अगली डिस्क बूट पर लागू होता है, निर्देशित सेटअप में कभी नहीं।
+	Off by default. Pauses this running persistent guest after the chosen console inactivity and resumes it automatically when you interact with or reopen its console. Manually paused guests stay paused. Never forces power off.	डिफ़ॉल्ट रूप से बंद। चुनी गई कंसोल निष्क्रियता के बाद इस चल रहे स्थायी अतिथि को रोकता है और कंसोल से इंटरैक्ट करने या उसे फिर खोलने पर स्वतः चलाता है। मैन्युअल रूप से रोके गए अतिथि रुके रहते हैं। Never जबरन बिजली बंद नहीं करता।
+	Off by default. Requires Sound above. Exposes a virtual microphone to the guest at the next disk boot and opens one host capture stream. Turn off and restart the guest to revoke access. Guided installs and live ISO sessions never receive microphone input.	डिफ़ॉल्ट रूप से बंद। ऊपर Sound आवश्यक है। अगली डिस्क बूट पर अतिथि को वर्चुअल माइक्रोफ़ोन देता है और एक होस्ट कैप्चर स्ट्रीम खोलता है। पहुँच हटाने के लिए बंद करें और अतिथि रीस्टार्ट करें। निर्देशित इंस्टॉल और लाइव ISO सत्रों को कभी माइक्रोफ़ोन इनपुट नहीं मिलता।
+	Off by default. When the BoxCraft desktop opens, powered-off machines with this setting start from disk in the background, one after another, and the status line names them. Nothing starts before you log in or while BoxCraft is closed: there is no system service. To start them without the desktop, run boxcraft-cli autostart from your own login script.	डिफ़ॉल्ट रूप से बंद। BoxCraft डेस्कटॉप खुलने पर इस सेटिंग वाली बंद मशीनें डिस्क से पृष्ठभूमि में एक के बाद एक शुरू होती हैं और स्टेटस लाइन उनके नाम दिखाती है। लॉगिन से पहले या BoxCraft बंद होने पर कुछ नहीं शुरू होता: कोई सिस्टम सेवा नहीं है। डेस्कटॉप के बिना शुरू करने के लिए अपनी लॉगिन स्क्रिप्ट से boxcraft-cli autostart चलाएँ।
+	Off by default. While the guest runs in BoxCraft's console after the next disk boot, macOS keeps this Mac's clipboard and the guest's in step by itself, in both directions. Everything you copy on this Mac is offered to the guest, and what the guest copies replaces your clipboard. macOS cannot limit this to one direction or to a size. The guest must run spice-vdagent, otherwise nothing is shared.	डिफ़ॉल्ट रूप से बंद। अगली डिस्क बूट के बाद BoxCraft कंसोल में अतिथि चलने पर macOS इस Mac और अतिथि के क्लिपबोर्ड को दोनों दिशाओं में स्वतः समकालिक रखता है। इस Mac पर कॉपी की गई हर चीज़ अतिथि को उपलब्ध होती है और अतिथि द्वारा कॉपी की गई चीज़ आपका क्लिपबोर्ड बदल देती है। macOS इसे एक दिशा या आकार तक सीमित नहीं कर सकता। अतिथि में spice-vdagent चलना चाहिए, अन्यथा कुछ साझा नहीं होगा।
+	Off by default: BoxCraft contacts no service unless you ask. With this on, every start asks GitHub for the newest release and says nothing unless there is one. Help → Check for Updates… works either way.	डिफ़ॉल्ट रूप से बंद: पूछे बिना BoxCraft किसी सेवा से संपर्क नहीं करता। इसे चालू करने पर हर शुरुआत में GitHub से नवीनतम रिलीज़ पूछी जाती है और उपलब्ध होने पर ही बताया जाता है। Help → Check for Updates… दोनों स्थितियों में काम करता है।
+	Off by default: closing the window while this machine's console is open asks whether to keep it running or cut power. With this on, the guest keeps running in the background without the question.	डिफ़ॉल्ट रूप से बंद: इस मशीन का कंसोल खुला होने पर विंडो बंद करने से पूछा जाता है कि इसे चलने दें या बिजली काटें। इसे चालू करने पर अतिथि बिना पूछे पृष्ठभूमि में चलता रहता है।
+	Off until you turn it on, and off again after Refresh or leaving this page. The node’s own permissions for the SSH account still apply.	चालू करने तक बंद और Refresh करने या पेज छोड़ने के बाद फिर बंद। SSH खाते के लिए नोड की अपनी अनुमतियाँ अब भी लागू होती हैं।
+	On a Mac, guided setup installs Windows 11 on Arm from Microsoft's English (United States) Arm64 image and the Arm64 images of Debian, Ubuntu Server and Fedora Server from Download ISO.	Mac पर निर्देशित सेटअप Microsoft की अंग्रेज़ी (अमेरिका) Arm64 इमेज से Windows 11 on Arm और Download ISO से Debian, Ubuntu Server तथा Fedora Server की Arm64 इमेज इंस्टॉल करता है।
+	On by default, except for guests labelled DOS, OS/2, ReactOS or a Windows before 10: they have no agent and ask for a driver for the channel's device. Guest details, sending and fetching files, time sync and guest commands need the channel and qemu-guest-agent running in the guest. It applies at the next start from disk and moves the machine's other devices by one slot, which an installed system notices. A machine that shares its clipboard keeps the channel's controller.	डिफ़ॉल्ट रूप से चालू, DOS, OS/2, ReactOS या Windows 10 से पुराने लेबल वाले अतिथियों को छोड़कर। उनमें एजेंट नहीं है और वे चैनल डिवाइस के लिए ड्राइवर माँगते हैं। अतिथि विवरण, फ़ाइल भेजने और लेने, समय समन्वय और अतिथि आदेशों के लिए चैनल और अतिथि में चल रहा qemu-guest-agent चाहिए। अगली डिस्क बूट पर लागू होता है और दूसरे डिवाइस एक स्लॉट खिसकाता है, जिसे इंस्टॉल सिस्टम नोट करता है। क्लिपबोर्ड साझा करने वाली मशीन चैनल का कंट्रोलर रखती है।
+	On by default. Both lose the guest's unsaved work, and a power cut can damage its disk. Removing a machine, discarding a saved state and closing the window always ask.	डिफ़ॉल्ट रूप से चालू। दोनों से अतिथि का बिना सहेजा काम खो जाता है और बिजली काटने से उसकी डिस्क क्षतिग्रस्त हो सकती है। मशीन हटाने, सहेजी स्थिति छोड़ने और विंडो बंद करने पर हमेशा पूछा जाता है।
+	On for new machines. A VirtIO device on PCI slot 4 gives the guest random numbers from this computer, so it need not wait for its own when it starts. A guest without its driver ignores it. It applies at the next start from disk, and turning it on in a machine saved without it can move devices that have no fixed slot by one, which an installed system notices.	नई मशीनों पर चालू। PCI स्लॉट 4 का VirtIO डिवाइस अतिथि को इस कंप्यूटर से रैंडम नंबर देता है, ताकि शुरू होते समय उसे अपने नंबरों का इंतज़ार न करना पड़े। ड्राइवर के बिना अतिथि इसे अनदेखा करता है। अगली डिस्क बूट पर लागू होता है और इसके बिना सहेजी मशीन में चालू करने से बिना निश्चित स्लॉट वाले डिवाइस एक स्थान खिसक सकते हैं, जिसे इंस्टॉल सिस्टम नोट करता है।
+	On the first boot you answer Setup Assistant in BoxCraft's console: language, Apple's licence and your account.	पहली बूट पर BoxCraft कंसोल में Setup Assistant के प्रश्नों के उत्तर दें: भाषा, Apple लाइसेंस और आपका खाता।
+	On this computer every guest runs inside the window, so closing it always asks before a guest loses power.	इस कंप्यूटर पर हर अतिथि विंडो के अंदर चलता है, इसलिए किसी अतिथि की बिजली काटने से पहले विंडो बंद करने पर हमेशा पूछा जाता है।
+	Only QEMU disks keep a troubleshooting log.	केवल QEMU डिस्क समस्या-निवारण लॉग रखती हैं।
+	Only a guest that runs from a disk can be suspended.	केवल डिस्क से चल रहे गेस्ट को निलंबित किया जा सकता है।
+	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.	केवल यह कंप्यूटर इन पोर्ट से अतिथि तक पहुँच सकता है। लाइव ISO और निर्देशित सेटअप इनका उपयोग कभी नहीं करते।
+	Open Microsoft's download page	Microsoft का डाउनलोड पेज खोलें
+	Open another library…	दूसरी लाइब्रेरी खोलें…
+	Open appliance	वर्चुअल अप्लायंस खोलें
+	Open application	ऐप खोलें
+	Open the setup guide	सेटअप गाइड खोलें
+	Optical drive	ऑप्टिकल ड्राइव
+	Optical first tries the attached ISO before the system disk. With no ISO, the disk starts as usual. Floppy and installer starts are unchanged.	Optical first पहले जुड़ी ISO को सिस्टम डिस्क से पहले आज़माता है। ISO न होने पर डिस्क सामान्य रूप से शुरू होती है। फ़्लॉपी और इंस्टॉलर बूट नहीं बदलते।
+	Optional for this boot only. Selected devices leave the host and become accessible to the guest.	केवल इस बूट के लिए वैकल्पिक। चुने गए डिवाइस होस्ट से हटकर अतिथि के लिए सुलभ होते हैं।
+	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.	वैकल्पिक। Arm64 पर लेबल डिस्क डिवाइस चुनता है: Windows से शुरू होने पर NVMe डिस्क और USB डिस्क ड्राइव मिलती है, जिनके ड्राइवर Windows में हैं, अन्यथा VirtIO मिलता है।
+	Persistent storage	स्थायी स्टोरेज
+	Pick an installer from the catalog. Pinned images are verified.	कैटलॉग से इंस्टॉलर चुनें। निर्धारित इमेज सत्यापित की जाती हैं।
+	Play guest sound on this computer	गेस्ट की ध्वनि इस कंप्यूटर पर चलाएँ
+	Popular only	केवल लोकप्रिय
+	Port	पोर्ट
+	Port forwarding	पोर्ट फ़ॉरवर्डिंग
+	Port forwarding…	पोर्ट फ़ॉरवर्डिंग…
+	Power is cut first: unsaved work is lost. The files are deleted once the guest has stopped and released its disk. If it still holds the disk after 30 seconds, nothing is removed and the status line says why.	पहले बिजली कटती है: बिना सहेजा काम खो जाता है। अतिथि रुककर डिस्क छोड़ दे तब फ़ाइलें मिटती हैं। यदि 30 सेकंड बाद भी वह डिस्क पकड़े रखता है, कुछ नहीं हटता और स्टेटस लाइन कारण बताती है।
+	Power off ends a QEMU disk session when the guest resets. Installer restarts are unchanged.	Power off से अतिथि रीसेट होने पर QEMU डिस्क सत्र समाप्त होता है। इंस्टॉलर के रीस्टार्ट नहीं बदलते।
+	Power off now	अभी बंद करें
+	Power off the guest to change a snapshot description.	स्नैपशॉट का विवरण बदलने के लिए गेस्ट बंद करें।
+	Power off…	बंद करें…
+	Preferences category	सेटिंग्स श्रेणी
+	Preferences file	सेटिंग्स फ़ाइल
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.	आयात से पहले VirtualBox या VMware से निर्यात किए गए OVF या OVA का पूर्वावलोकन देखें।
+	Preview only. Files and signatures have not been verified.	केवल पूर्वावलोकन। फ़ाइलें और हस्ताक्षर सत्यापित नहीं किए गए हैं।
+	Published application alias	प्रकाशित ऐप का उपनाम
+	Put every preference back to its default?	सभी सेटिंग्स डिफ़ॉल्ट पर लौटाएँ?
+	QEMU command (preview, read-only)	QEMU कमांड (पूर्वावलोकन, केवल पढ़ने योग्य)
+	QEMU command preview	QEMU कमांड पूर्वावलोकन
+	QEMU path	QEMU पथ
+	Questions	प्रश्न
+	Random number generator	यादृच्छिक संख्या जनरेटर
+	Raw disk (.img, .raw)	रॉ डिस्क (.img, .raw)
+	Read from the file only: nothing was started, mounted, copied or changed. An import copies the disk into a new QEMU disk in your library and leaves the source as it is.	केवल फ़ाइल से पढ़ा गया: कुछ शुरू, माउंट, कॉपी या बदला नहीं गया। आयात डिस्क को आपकी लाइब्रेरी में नई QEMU डिस्क में कॉपी करता है और स्रोत वैसा ही छोड़ता है।
+	Read-only	केवल पढ़ने योग्य
+	Read-only ISO. No writable guest disk or network. Changes are lost at power off.	केवल पढ़ने योग्य ISO। लिखने योग्य गेस्ट डिस्क या नेटवर्क नहीं है। बंद होने पर बदलाव खो जाएँगे।
+	Reading the capture…	कैप्चर पढ़ा जा रहा है…
+	Reconnect	फिर कनेक्ट करें
+	Release input shortcut	इनपुट छोड़ने का शॉर्टकट
+	Reload Library	लाइब्रेरी फिर लोड करें
+	Remote display	रिमोट डिस्प्ले
+	Remote display…	रिमोट डिस्प्ले…
+	Remote host	रिमोट होस्ट
+	Remote host…	रिमोट होस्ट…
+	Remote machines	रिमोट मशीनें
+	Remote node	रिमोट नोड
+	Remote provider	रिमोट प्रदाता
+	Remove disc	डिस्क निकालें
+	Remove encryption	एन्क्रिप्शन हटाएँ
+	Remove floppy	फ़्लॉपी निकालें
+	Remove…	हटाएँ…
+	Removing encryption writes the disk contents to this computer unencrypted.	एन्क्रिप्शन हटाने पर डिस्क की सामग्री इस कंप्यूटर पर बिना एन्क्रिप्शन लिखी जाती है।
+	Rename snapshot	स्नैपशॉट का नाम बदलें
+	Replace this machine's UEFI variables file	इस मशीन की UEFI वेरिएबल फ़ाइल बदलें
+	Requires xfreerdp3 and an app published by the guest. Use its alias without the leading bars.	xfreerdp3 और गेस्ट द्वारा प्रकाशित ऐप चाहिए। शुरुआती स्लैश के बिना उसका उपनाम इस्तेमाल करें।
+	Reset filters	फ़िल्टर रीसेट करें
+	Reset now	अभी रीसेट करें
+	Resize guest to window	गेस्ट को विंडो के अनुसार आकार दें
+	Restarts a guest if its watchdog service stops responding. The guest needs a watchdog driver and service. Set On guest reset to Restart. This applies at the next start from disk, not during installation or a live ISO session.	Watchdog सेवा जवाब देना बंद करे तो अतिथि को रीस्टार्ट करता है। अतिथि को watchdog ड्राइवर और सेवा चाहिए। On guest reset को Restart पर रखें। यह अगली डिस्क बूट पर लागू होता है, इंस्टॉल या लाइव ISO सत्र में नहीं।
+	Restore as a machine…	मशीन के रूप में पुनर्स्थापित करें…
+	Restore defaults	डिफ़ॉल्ट पुनर्स्थापित करें
+	Restore defaults…	डिफ़ॉल्ट पुनर्स्थापित करें…
+	Restore image	इमेज पुनर्स्थापित करें
+	Restore machine	मशीन पुनर्स्थापित करें
+	Resume guest	गेस्ट फिर शुरू करें
+	Resume in background	बैकग्राउंड में फिर शुरू करें
+	Resume the guest first.	पहले गेस्ट को फिर शुरू करें।
+	Reveal	दिखाएँ
+	Rules are inactive. Choose NAT, Host-only or a Named NAT/Isolated network in Settings to enable them on the next disk boot.	नियम निष्क्रिय हैं। अगली डिस्क बूट पर उन्हें सक्षम करने के लिए Settings में NAT, Host-only या नामित NAT/Isolated नेटवर्क चुनें।
+	Run these yourself, then choose USB & GPU again. BoxCraft does not change host drivers.	इन्हें स्वयं चलाएँ, फिर USB और GPU दोबारा चुनें। BoxCraft होस्ट ड्राइवर नहीं बदलता।
+	Running from this disk. Changes are kept.	इस डिस्क से चल रहा है। बदलाव सुरक्षित रहेंगे।
+	Running guests	चल रहे गेस्ट
+	SATA by default. IDE gives a 64-bit guest the legacy PC that 32-bit guests always have, for systems that look for their disk and CD on IDE ports only, such as TempleOS. It leaves room for 1 data disk. VirtIO block and NVMe put the disk and data disks on PCI slots 5 to 8 of an x86-64 guest, which then needs a driver for them, and leave the CD on SATA. A choice applies at the next start. A system installed on one controller may not start on another.	डिफ़ॉल्ट SATA है। IDE, 64-बिट अतिथि को वही पुराना PC देता है जो 32-बिट में हमेशा होता है, उन सिस्टम के लिए जो डिस्क और CD केवल IDE पर खोजते हैं, जैसे TempleOS। इसमें 1 डेटा डिस्क की जगह रहती है। VirtIO block और NVMe डिस्क तथा डेटा डिस्क को x86-64 अतिथि के PCI स्लॉट 5 से 8 पर रखते हैं, जिनके लिए ड्राइवर चाहिए, और CD को SATA पर रखते हैं। विकल्प अगली बूट पर लागू होता है। एक कंट्रोलर पर इंस्टॉल सिस्टम दूसरे पर शायद शुरू न हो।
+	SHA-256   ·   Reading the file…	SHA-256   ·   फ़ाइल पढ़ी जा रही है…
+	SSH host or alias	SSH होस्ट या उपनाम
+	Sample activity every	गतिविधि का नमूना हर
+	Save JSON	JSON सहेजें
+	Save bundle…	बंडल सहेजें…
+	Save description	विवरण सहेजें
+	Save file from guest	गेस्ट से फ़ाइल सहेजें
+	Save folders	फ़ोल्डर सहेजें
+	Save log…	लॉग सहेजें…
+	Save rules	नियम सहेजें
+	Save support bundle	सहायता बंडल सहेजें
+	Save your work before disconnecting. Guest applications may keep running.	डिस्कनेक्ट करने से पहले अपना काम सहेजें। गेस्ट ऐप चलते रह सकते हैं।
+	Saving will change:	सहेजने से यह बदलेगा:
+	Search machines	मशीनें खोजें
+	Secure Boot	सिक्योर बूट
+	Select a machine first.	पहले एक मशीन चुनें।
+	Select a machine in the list to see its details and start it.	विवरण देखने और शुरू करने के लिए सूची में मशीन चुनें।
+	Select a machine that has a disk.	डिस्क वाली मशीन चुनें।
+	Select a machine that is running.	चल रही मशीन चुनें।
+	Select a machine that runs in the background.	बैकग्राउंड में चल रही मशीन चुनें।
+	Select a powered-off machine first.	पहले बंद मशीन चुनें।
+	Select a row to see where it is and what can be done with it.	स्थान और उपलब्ध कार्रवाइयाँ देखने के लिए पंक्ति चुनें।
+	Send input to guest	गेस्ट को इनपुट भेजें
+	Serial log	सीरियल लॉग
+	Serial terminal	सीरियल टर्मिनल
+	Sets per-VM display memory (`vgamem_mb` on Standard VGA; `max_hostmem` on VirtIO 2D; `max_hostmem` and blob `hostmem` on VirtIO 3D with blob support). Automatic keeps QEMU's adapter default.	प्रति VM डिस्प्ले मेमोरी सेट करता है (Standard VGA पर `vgamem_mb`; VirtIO 2D पर `max_hostmem`; blob समर्थन वाले VirtIO 3D पर `max_hostmem` और blob `hostmem`)। Automatic से QEMU का अडैप्टर डिफ़ॉल्ट रहता है।
+	Setup Assistant	सेटअप सहायक
+	Share host microphone with guest	होस्ट माइक्रोफ़ोन गेस्ट से साझा करें
+	Share the clipboard with the guest	क्लिपबोर्ड गेस्ट से साझा करें
+	Shared folders…	साझा फ़ोल्डर…
+	Show console	कंसोल दिखाएँ
+	Show disk folder	डिस्क फ़ोल्डर दिखाएँ
+	Show display	डिस्प्ले दिखाएँ
+	Show folder	फ़ोल्डर दिखाएँ
+	Show in file manager	फ़ाइल मैनेजर में दिखाएँ
+	Show monitor 1	मॉनिटर 1 दिखाएँ
+	Show monitor 2	मॉनिटर 2 दिखाएँ
+	Showing the first 128 systems. Use the CLI to list all systems.	पहले 128 सिस्टम दिख रहे हैं। सभी के लिए CLI इस्तेमाल करें।
+	Snapshot description	स्नैपशॉट का विवरण
+	Snapshot name	स्नैपशॉट का नाम
+	Snapshot tree	स्नैपशॉट ट्री
+	Snapshots	स्नैपशॉट
+	Snapshots…	स्नैपशॉट…
+	Sort machines	मशीनें क्रमबद्ध करें
+	Source code	स्रोत कोड
+	Source code offer	स्रोत कोड प्रस्ताव
+	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	VirtIO डिस्प्ले ड्राइवर के बिना अतिथियों के लिए Standard VGA संगत विकल्प है। अतिथि को विंडो के अनुसार बदलने के लिए VirtIO चाहिए। Automatic में 64-बिट अतिथि को VirtIO और 32-बिट को Standard VGA मिलता है। VirtIO 3D इस कंप्यूटर के GPU पर अतिथि का OpenGL और दूसरे 3D विकल्प से Vulkan बनाता है। सेटिंग अगली शुरुआत पर लागू होती है।
+	Start VM boots from this disk and keeps changes.	VM शुरू करने पर यह डिस्क बूट होती है और बदलाव सुरक्षित रहते हैं।
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	XQuartz शुरू करें और Homebrew से FreeRDP 3 इंस्टॉल करें। प्रकाशित ऐप का उपनाम शुरुआती स्लैश के बिना दर्ज करें।
+	Start from ISO	ISO से शुरू करें
+	Start in background	बैकग्राउंड में शुरू करें
+	Start in background (no console)	बैकग्राउंड में शुरू करें (बिना कंसोल)
+	Start when BoxCraft opens	BoxCraft खुलने पर शुरू करें
+	Start with a letter. Use up to 64 letters, numbers, spaces, dots, dashes or underscores.	अक्षर से शुरू करें। अधिकतम 64 अक्षर, अंक, स्पेस, डॉट, डैश या अंडरस्कोर इस्तेमाल करें।
+	Starting and closing	शुरू करना और बंद करना
+	Stop typing	टाइप करना रोकें
+	Support Bundle…	सहायता बंडल…
+	Support bundle contents	सहायता बंडल की सामग्री
+	Support for this platform is planned.	इस प्लेटफ़ॉर्म के लिए समर्थन की योजना है।
+	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.	समर्थित डिस्क: असंपीड़ित raw या एक स्वतंत्र स्ट्रीम-अनुकूलित VMDK।
+	Suspend	निलंबित करें
+	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.	निलंबित: अतिथि की मेमोरी उसके फ़ोल्डर में सहेजी गई है। Resume वहीं से जारी रखता है जहाँ रुका था। सेटिंग और डिस्क बदलाव तब तक प्रतीक्षा करते हैं जब तक उसे फिर चलाकर बंद न किया जाए या सहेजी स्थिति छोड़ न दी जाए।
+	System follows the computer's preferred language. Text without a translation is shown in English.	सिस्टम कंप्यूटर की पसंदीदा भाषा इस्तेमाल करता है। बिना अनुवाद का टेक्स्ट अंग्रेज़ी में दिखता है।
+	TPM state is never exported, so this machine is exported only with this ticked. The copy arrives with the TPM off and its guest loses what is listed above. This machine keeps its TPM.	TPM स्थिति कभी निर्यात नहीं होती, इसलिए यह बॉक्स चुनने पर ही मशीन निर्यात होती है। प्रति में TPM बंद रहता है और उसका अतिथि ऊपर बताई चीज़ें खो देता है। इस मशीन का TPM बना रहता है।
+	That page saves on its own. Changes made here are kept, unsaved, until you come back.	वह पेज अपने आप सहेजता है। यहाँ के बदलाव लौटने तक बिना सहेजे रखे जाते हैं।
+	The adapter and the monitors are offered here for QEMU guests on Linux x86-64. Hyper-V and Virtualization.framework guests get their own display and ignore both. For a QEMU guest on this computer, set the adapter with boxcraft-cli edit --display.	अडैप्टर और मॉनिटर यहाँ Linux x86-64 के QEMU अतिथियों के लिए उपलब्ध हैं। Hyper-V और Virtualization.framework अतिथियों को अपना डिस्प्ले मिलता है और वे दोनों अनदेखे करते हैं। इस कंप्यूटर पर QEMU अतिथि का अडैप्टर boxcraft-cli edit --display से सेट करें।
+	The copy receives a new machine ID and fresh disk IDs. Guest accounts, passwords and hostnames are copied with the disk.	कॉपी को नया मशीन ID और नए डिस्क ID मिलते हैं। अतिथि खाते, पासवर्ड और होस्टनाम डिस्क के साथ कॉपी होते हैं।
+	The disk controller choice is offered for QEMU disk guests.	डिस्क कंट्रोलर का विकल्प QEMU डिस्क गेस्ट के लिए है।
+	The edited JSON means the same as the saved settings.	संपादित JSON का अर्थ सहेजी गई सेटिंग्स जैसा ही है।
+	The engine is fixed once the disk exists. BoxCraft never converts a disk to the other engine.	डिस्क बन जाने पर इंजन तय हो जाता है। BoxCraft डिस्क को दूसरे इंजन में कभी नहीं बदलता।
+	The guest has not drawn anything yet.	गेस्ट ने अभी कुछ नहीं दिखाया है।
+	The guest has written nothing to its serial port yet.	गेस्ट ने अभी सीरियल पोर्ट पर कुछ नहीं लिखा है।
+	The guest is still starting.	गेस्ट अभी शुरू हो रहा है।
+	The installer can overwrite this machine’s existing disk. Back up important files first.	इंस्टॉलर इस मशीन की मौजूदा डिस्क पर लिख सकता है। पहले महत्वपूर्ण फ़ाइलों का बैकअप लें।
+	The library is the file that lists your machines. Their disks are kept in the folder beside it. Another library opens the next time BoxCraft starts, and boxcraft-cli uses it too unless --library names one. Nothing is moved or copied.	लाइब्रेरी वह फ़ाइल है जिसमें आपकी मशीनें सूचीबद्ध हैं। उनकी डिस्क साथ के फ़ोल्डर में रहती हैं। अगली BoxCraft शुरुआत पर दूसरी लाइब्रेरी खुलती है और boxcraft-cli भी उसे उपयोग करता है, जब तक --library किसी को न बताए। कुछ स्थानांतरित या कॉपी नहीं होता।
+	The machine is off. After the next start from disk BoxCraft asks for the password, and nothing listens before you give it.	मशीन बंद है। अगली डिस्क बूट के बाद BoxCraft पासवर्ड माँगता है और उसे देने से पहले कुछ नहीं सुनता।
+	The managed disk capacity rounds up to a whole GiB.	प्रबंधित डिस्क क्षमता अगले पूरे GiB तक बढ़ाई जाती है।
+	The native console opens separately. Close it to end the session.	नेटिव कंसोल अलग खुलता है। सेशन समाप्त करने के लिए उसे बंद करें।
+	The native console opens separately. Shut down the guest from its window.	नेटिव कंसोल अलग खुलता है। गेस्ट को उसकी विंडो से बंद करें।
+	The previous connection is closing. You can enter a different host now.	पिछला कनेक्शन बंद हो रहा है। अब आप दूसरा होस्ट दर्ज कर सकते हैं।
+	The same settings as this machine's entry in the BoxCraft library. Saving applies the same checks as Settings. The ID, the disk entry, data disks, the creation time and shared folders cannot be changed here, and an attached disk fixes capacity, architecture and firmware.	ये वही सेटिंग्स हैं जो BoxCraft लाइब्रेरी में इस मशीन की एंट्री में हैं। सहेजने पर Settings जैसी जाँच होती है। ID, डिस्क एंट्री, डेटा डिस्क, बनाने का समय और साझा फ़ोल्डर यहाँ नहीं बदल सकते और जुड़ी डिस्क क्षमता, आर्किटेक्चर तथा फ़र्मवेयर तय करती है।
+	The snapshot records the current state and becomes its parent. Start with a letter. Use up to 64 letters, numbers, spaces, dots, dashes or underscores.	स्नैपशॉट वर्तमान स्थिति दर्ज करके उसका जनक बन जाता है। अक्षर से शुरू करें। अधिकतम 64 अक्षर, अंक, स्पेस, बिंदु, डैश या अंडरस्कोर उपयोग करें।
+	These preferences are not saved: this window keeps them only while it is open.	ये सेटिंग्स सहेजी नहीं जातीं। विंडो इन्हें खुली रहने तक ही रखती है।
+	Third-party software	तृतीय-पक्ष सॉफ़्टवेयर
+	This computer	यह कंप्यूटर
+	This disk is encrypted	यह डिस्क एन्क्रिप्टेड है
+	This disk is not encrypted	यह डिस्क एन्क्रिप्टेड नहीं है
+	This guest has one monitor.	इस गेस्ट का एक मॉनिटर है।
+	This guest runs in this window. Use its console.	यह गेस्ट इस विंडो में चल रहा है। इसका कंसोल इस्तेमाल करें।
+	This host cannot boot a VM with a writable disk yet.	यह होस्ट अभी लिखने योग्य डिस्क वाली VM बूट नहीं कर सकता।
+	This is weakly protected	यह कमज़ोर रूप से सुरक्षित है
+	This machine already runs in the background.	यह मशीन पहले से बैकग्राउंड में चल रही है।
+	This machine has a TPM, which Apple Virtualization does not provide. With this disk it will not start until the TPM is turned off (boxcraft-cli edit --tpm false).	इस मशीन में TPM है, जो Apple Virtualization नहीं देता। इस डिस्क के साथ TPM बंद होने तक यह शुरू नहीं होगी (boxcraft-cli edit --tpm false)।
+	This machine has no saved state.	इस मशीन की कोई सहेजी गई स्थिति नहीं है।
+	This machine is running in a separate native console.	यह मशीन अलग नेटिव कंसोल में चल रही है।
+	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.	यह मशीन चल रही है। हटाने पर पहले बिजली कटती है: बिना सहेजा काम खो जाएगा और अतिथि डिस्क क्षतिग्रस्त हो सकती है।
+	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.	इस मशीन का रिमोट डिस्प्ले सहेजा गया है। इस सत्र के लिए खोलने हेतु पासवर्ड दें या इसके बिना जारी रखें और कुछ नहीं सुनेगा।
+	This platform is not supported.	यह प्लेटफ़ॉर्म समर्थित नहीं है।
+	This provider reports definitions but not live VM state.	यह प्रदाता परिभाषाएँ बताता है, पर लाइव VM स्थिति नहीं।
+	This removes the network definition from this library and cannot be undone.	इससे नेटवर्क परिभाषा लाइब्रेरी से हटेगी और इसे पूर्ववत नहीं किया जा सकता।
+	This setting takes effect on the next disk boot. Live ISO sessions are offline.	यह सेटिंग अगले डिस्क बूट पर लागू होगी। लाइव ISO सेशन ऑफ़लाइन हैं।
+	This was written from the published documentation and has not been run against a real node yet.	यह प्रकाशित दस्तावेज़ों से लिखा गया है और अभी किसी वास्तविक नोड पर नहीं चलाया गया है।
+	Traffic captures…	ट्रैफ़िक कैप्चर…
+	Troubleshooting log…	समस्या-निवारण लॉग…
+	Trusted Platform Module	ट्रस्टेड प्लेटफ़ॉर्म मॉड्यूल
+	Try again	फिर कोशिश करें
+	Turn off	बंद करें
+	Turn off Hold pointer in guest to use a Mac app window.	Mac ऐप विंडो इस्तेमाल करने के लिए गेस्ट में पॉइंटर रखने का विकल्प बंद करें।
+	Turn on Remote Login (SSH) in the guest	गेस्ट में रिमोट लॉगिन (SSH) चालू करें
+	Type clipboard text	क्लिपबोर्ड टेक्स्ट टाइप करें
+	Type text	टेक्स्ट टाइप करें
+	UEFI boot entries, enrolled firmware keys and TPM state are not imported. Every imported snapshot will start with fresh QEMU firmware variables. You may need to repair the boot loader or provide a recovery key.	UEFI बूट एंट्री, पंजीकृत फ़र्मवेयर कुंजियाँ और TPM स्थिति आयात नहीं होतीं। हर आयातित स्नैपशॉट नई QEMU फ़र्मवेयर वेरिएबल से शुरू होगा। आपको बूटलोडर सुधारना या रिकवरी कुंजी देनी पड़ सकती है।
+	UEFI variables	UEFI वेरिएबल
+	USB and GPU devices of this computer	इस कंप्यूटर के USB और GPU डिवाइस
+	Unattended setup	स्वचालित सेटअप
+	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.	BoxCraft Nightly में अपडेट जाँच और स्वचालित अपडेट बंद हैं, इसलिए यह स्थिर अपडेट पिन कभी पढ़ता या बदलता नहीं।
+	Use BoxCraft on another computer over SSH.	SSH से दूसरे कंप्यूटर पर BoxCraft इस्तेमाल करें।
+	Use Linux guest	Linux गेस्ट इस्तेमाल करें
+	Use Windows guest	Windows गेस्ट इस्तेमाल करें
+	Use macOS guest	macOS गेस्ट इस्तेमाल करें
+	Use the default library	डिफ़ॉल्ट लाइब्रेरी इस्तेमाल करें
+	Use up to 256 characters on one line. Leave it empty to clear the description.	एक पंक्ति में अधिकतम 256 वर्ण रखें। विवरण मिटाने के लिए खाली छोड़ें।
+	VDI disk (.vdi)	VDI डिस्क (.vdi)
+	VHD disk (.vhd)	VHD डिस्क (.vhd)
+	VMDK disk (.vmdk)	VMDK डिस्क (.vmdk)
+	VMware machine (.vmx)	VMware मशीन (.vmx)
+	VNC's password check is old and weak: only 8 characters count, a recorded sign-in can be cracked offline and nothing slows down guessing. The screen, keystrokes and pointer travel unencrypted. Keep the address 127.0.0.1, which only programs on this computer can reach, and connect from another computer through an SSH tunnel, for example ssh -L 5901:127.0.0.1:5901 you@this-computer.	VNC की पासवर्ड जाँच पुरानी और कमजोर है: केवल 8 अक्षर गिने जाते हैं, रिकॉर्ड किया गया साइन-इन ऑफ़लाइन तोड़ा जा सकता है और अनुमान लगाने की गति पर रोक नहीं है। स्क्रीन, कीस्ट्रोक और पॉइंटर बिना एन्क्रिप्शन जाते हैं। पता 127.0.0.1 रखें, जिस तक केवल इस कंप्यूटर के प्रोग्राम पहुँच सकते हैं, और दूसरे कंप्यूटर से SSH टनल द्वारा जुड़ें, जैसे ssh -L 5901:127.0.0.1:5901 you@this-computer।
+	View another computer’s machines over SSH: a BoxCraft library, or a node that answers pvesh. Local machines are unchanged.	SSH से दूसरे कंप्यूटर की मशीनें देखें: BoxCraft लाइब्रेरी या pvesh का जवाब देने वाला नोड। स्थानीय मशीनें अपरिवर्तित रहती हैं।
+	Virtual Networks…	वर्चुअल नेटवर्क…
+	Virtual appliance	वर्चुअल अप्लायंस
+	Virtual disk (.qcow2, .vdi, .vhd, .vmdk)	वर्चुअल डिस्क (.qcow2, .vdi, .vhd, .vmdk)
+	Virtual network fields	वर्चुअल नेटवर्क फ़ील्ड
+	Virtual networks	वर्चुअल नेटवर्क
+	Virtual networks…	वर्चुअल नेटवर्क…
+	Virtual systems	वर्चुअल सिस्टम
+	VirtualBox machine (.vbox)	VirtualBox मशीन (.vbox)
+	Virtualization available	वर्चुअलाइज़ेशन उपलब्ध है
+	Virtualization unavailable	वर्चुअलाइज़ेशन उपलब्ध नहीं है
+	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	गेस्ट की विंडो दिखने तक प्रतीक्षा करें। आप BoxCraft को छोटा कर सकते हैं या कंसोल पर लौटकर काम जारी रख सकते हैं।
+	Waiting for a matching guest display size.	मेल खाते गेस्ट डिस्प्ले आकार की प्रतीक्षा है।
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	Mac ऐप की प्रतीक्षा है। गेस्ट हेल्पर जाँचें और कंसोल में ऐप को सामने लाएँ।
+	Waiting for the SSH host… Returning to this computer does not cancel a request.	SSH होस्ट की प्रतीक्षा है… इस कंप्यूटर पर लौटने से अनुरोध रद्द नहीं होता।
+	What an import does	आयात क्या करता है
+	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	अगली डिस्क बूट पर अतिथि की हार्डवेयर घड़ी का समय। UTC Linux के लिए उपयुक्त है। Windows अतिथि होस्ट का स्थानीय समय अपेक्षित करते हैं। रोके गए अतिथि को फिर चलाने पर BoxCraft उसकी घड़ी इस कंप्यूटर से सेट करता है यदि qemu-guest-agent चलता है और नहीं होने पर बताता है। होस्ट स्लीप का पता नहीं चलता: बाद में boxcraft-cli sync-time चलाएँ।
+	What this machine is for	यह मशीन किसलिए है
+	When on, BoxCraft saves the powered-off disk before each start from disk, named “Auto” with the date and time in UTC, and deletes the oldest automatic snapshots beyond the number kept. Snapshots you create or rename are never deleted. If space is low or the snapshot fails, the guest still starts and the troubleshooting log says why. Nothing is saved while the guest runs. Change this while the guest is powered off.	चालू होने पर BoxCraft हर डिस्क बूट से पहले बंद डिस्क को UTC तारीख और समय के साथ “Auto” नाम से सहेजता है और रखी जाने वाली संख्या से अधिक पुराने स्वचालित स्नैपशॉट मिटाता है। आपके बनाए या नाम बदले स्नैपशॉट कभी नहीं मिटते। जगह कम हो या स्नैपशॉट विफल हो तो भी अतिथि शुरू होता है और समस्या निवारण लॉग कारण बताता है। अतिथि चलते समय कुछ नहीं सहेजा जाता। इसे अतिथि बंद होने पर बदलें।
+	Windows from a file BoxCraft cannot verify. English (United States), one local administrator, the whole new disk.	ऐसी फ़ाइल से Windows जिसे BoxCraft सत्यापित नहीं कर सकता। अंग्रेज़ी (संयुक्त राज्य), एक स्थानीय व्यवस्थापक, पूरी नई डिस्क।
+	Windows guest	Windows गेस्ट
+	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.	इस बंद मशीन की प्रति दूसरे प्रोग्राम या कंप्यूटर के लिए लिखता है। मशीन और उसकी डिस्क वैसी ही रहती हैं।
+	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.	आप इस अप्लायंस को यहाँ जाँच सकते हैं। डेस्कटॉप Linux x86-64 और Apple silicon Mac पर अप्लायंस आयात करता है। जहाँ QEMU डिस्क चलाता है, वहाँ boxcraft-cli import-appliance इसे इस कंप्यूटर पर आयात करता है।
+	Your machines will appear here.	आपकी मशीनें यहाँ दिखाई देंगी।
+	ZIP archive	ZIP आर्काइव
+	lab-a	lab-a
+	macOS from Apple	Apple का macOS
+	macOS guest	macOS गेस्ट
+	macOS restore image	macOS रीस्टोर इमेज
+	user@host or SSH alias	user@host या SSH उपनाम
