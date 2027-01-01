@@ -14,6 +14,7 @@
 pub mod catalog;
 pub mod locale;
 pub mod packs;
+pub mod terminology;
 pub mod tree;
 
 /// The repository root (where `locales/` lives).
