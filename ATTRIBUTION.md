@@ -2434,3 +2434,11 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## EffectCraft appearance presets
+
+The Studio Dark, Studio Light and Classic labels for cs, es, fr, ja, ka, pl, pt-br, sv, uk,
+zh-hans and zh-hant were prepared with AI assistance from the English labels in
+[EffectCraft #5836](https://github.com/storytold/effectcraft/pull/5836). The new translations
+are listed as Drafts pending native-speaker review. Existing shared translations are reused.
+The Georgian Classic row reuses the existing AniCraft Georgian translation verbatim.
