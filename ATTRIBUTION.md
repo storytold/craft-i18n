@@ -2434,3 +2434,10 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## PdfCraft: French rows missing since #602 (pdfcraft#9097)
+
+392 rows in `locales/fr/pdfcraft.tsv`, for strings PdfCraft shows at `pdfcraft@949704342`, as its translation gaps
+report lists them. Drafted with Claude Code (Opus 5.6) from the plain meaning of the English and the call sites, in the
+wording of the existing French rows. No other product's localisation was consulted. @Wilboc85, a French speaker, read and
+accepted them; no line-by-line review is recorded, so all are listed in `drafts/fr/pdfcraft.tsv`.
