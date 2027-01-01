@@ -2412,6 +2412,22 @@ Five new AI-assisted Hebrew camera tool labels by @nocturney (ChatGPT), written 
 
 OpenAI Codex added 1,347 rows to `locales/fa/vectorcraft.tsv`, using the plain meaning of the English keys already present in the corresponding catalogs across locales in this repository and following existing Persian terminology. This clean-room comparison excludes keys covered by the Persian shared catalog and is not a fresh extraction from the latest app source. No native speaker has reviewed these additions or corrections. The 1,345 eligible additions are listed in `drafts/fa/vectorcraft.tsv` for review. The two remaining additions are `@id` labels (`object.pathfinder.outline` and `pathfinder.outline`); Weblate does not offer them for review and they likewise await native-speaker review.
 
+## Hebrew catalogs for AniCraft, Craft Anything, DeckCraft, LightCraft, MaterialCraft, SoundCraft, StencilCraft, TextureCraft, ToonCraft and GridCraft (2026-12-27)
+
+AI-assisted (Muse) clean-room Hebrew translations, written from the plain meaning of the
+English keys in the corresponding catalogs across locales in this repository and following the
+existing Hebrew terminology in `locales/he/`. Rows already translated in other Hebrew catalogs
+were reused verbatim; keys covered by `locales/he/common.tsv` were not duplicated. New rows:
+AniCraft 2,992; Craft Anything 363; DeckCraft 1,601; LightCraft 3,074; MaterialCraft 1,426;
+SoundCraft 1,921; StencilCraft 24; TextureCraft 2,623; ToonCraft 1,112; GridCraft 1,775
+(plus reused rows). No other product's localisation was consulted or copied. No native-speaker
+review has been recorded yet; the new rows are listed in `drafts/he/<app>.tsv` for review.
+Catalog-only; no runtime wiring, language registration or RTL changes in the apps.
+Update (2026-12-28): 261 additional StencilCraft rows for strings the current app shows,
+taken from craft-i18n#552 by Hagai Baram (@hrb9), AI-assisted clean-room translations from
+the English source (`stencilcraft@e6f8f3f`), credited to @hrb9 and listed as Drafts;
+DeckCraft `Volume`/`Set Zoom` and `Discard` wording corrected following review in #565.
+
 ## Persian GridCraft catalog
 
 OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv` from the plain meaning of GridCraft's English keys, reusing and adapting this repository's existing Persian terminology. The source is `storytold/gridcraft@d72108677929c225ff39fa6aee0a36da84a64563`: the interface catalogs under `crates/ui-egui/src/i18n/`, function-argument help in `crates/functions/src/params.rs`, and the live function registry exposed by `gridcraft_engine::cmd::formulas::function_list`. The inventory contains 2,198 distinct context/source keys, including 480 function descriptions and 286 argument names; every one resolves through the Persian app or shared catalog. The earlier Quick Analysis entries held here are retained. No other product's translation was consulted or copied. No native speaker has reviewed these additions. The 1,992 eligible app rows are listed in `drafts/fa/gridcraft.tsv`; the 3 shared-key overrides are ineligible for Weblate draft lists and likewise await native-speaker review.
