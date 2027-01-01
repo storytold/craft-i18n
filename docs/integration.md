@@ -119,3 +119,13 @@ identical shared rows and verifies that every original translation still resolve
 `ATTRIBUTION.md`. This is an initial import, not an incremental merge: do not run
 write mode over independently edited catalogs. After cutover, edit the TSV files
 here directly. Coordination: storytold/texturecraft#419.
+
+## Initial import from DesignCraft Rust tables
+
+DesignCraft's built-in tables are Rust too, some of them one table shared by five languages.
+`python tools/export_designcraft.py ../designcraft --ref <SHA> ja` writes one locale's rows and
+keeps the wording of rows already here; `--check` lists the rows an app commit shows differently.
+Record the full source SHA in `ATTRIBUTION.md`. Each language moves on its own: import its rows, then
+add it to `LAYERED` in the app's `crates/ui-egui/src/i18n.rs`, then delete its Rust table. The app
+reads the rows here before its own table from the second step on, so `--check` comes first. The tool
+knows `ja`, `ko`, `zh-hans` (the app's `zh`) and `zh-hant`.
