@@ -2434,3 +2434,9 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## PdfCraft: Scan and OCR German labels from pdfcraft#7864
+
+Adds five German labels to `locales/de/pdfcraft.tsv`. The translations were drafted with AI
+assistance from the plain meaning of the English and approved by the issue contributor.
+Reviewed by @T-Speirs, a native German speaker.
