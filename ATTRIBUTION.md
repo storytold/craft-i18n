@@ -2454,3 +2454,7 @@ German, Spanish, French and Japanese, drafted from the English source in
 `storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
 messages in these catalogs. No native speaker has reviewed the eight additions, which are
 listed as Drafts.
+
+## PhotoCraft: Swedish rows kept up to date
+
+@kler adds and updates PhotoCraft's `sv` rows as PhotoCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `photocraft@5b8931c25f`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/photocraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.
