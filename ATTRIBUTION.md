@@ -477,6 +477,20 @@ translated with Claude Code for Lucas Batista (@batistalucasv) from the plain me
 
 Migrated 1,010 previously missing rows for `ar`, `az`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `he`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ro`, `ru`, `sr-latn`, `sv`, `ta`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-hans`, `zh-hant` from PhotoCraft's clean-room catalog additions between `photocraft@988044fe73dce2c97b680f5f707baf174b68ebb9` and `photocraft@0ec85da20bddb896f8832226c001cf30872882a7`. Existing shared/app translations were preserved. The migration was AI-assisted; individual translators and native-speaker review of these additions were not recorded in the source, and native-speaker review remains pending. The migration mapped `sr` to `sr-latn`. Of the 29 added Serbian values, 23 were transliterated from Cyrillic to Latin using standard Serbian letter mappings (including Lj, Nj and Dž). The other six were unchanged. Placeholders and punctuation were preserved.
 
+## EffectCraft: Brazilian Portuguese rows missing from the earlier parts (2026-12-26)
+
+262 rows of `locales/pt-br/effectcraft.tsv`, from `Convert Guides to Percentage` to `Ligatures` (sitting between
+the ranges of parts 1 and 2 of the five-part 2026-12-24 sections above; English keys matched against the initial
+EffectCraft catalog from `#485` / `effectcraft@1b24e85`, originally split as part 2 of 4 in `#560`): Lucas Batista
+(@batistalucasv), clean-room rows written from the plain meaning of the English strings, AI-assisted (Gemini;
+review fixes with Antigravity/Gemini). Native-speaker review is pending; the rows are listed in
+`drafts/pt-br/effectcraft.tsv`.
+
+In the same change, Lucas Batista (@batistalucasv) reworded five existing rows (`Adapt Feature`,
+`Adapt Feature On Every Frame`, `Link Focus Distance to Layer`, `Link Focus Distance to Point of Interest`, and
+`Set Focus Distance to Layer`) to use `característica` and `distância de foco`, with the same AI-assistance and
+pending native-speaker review status; all five remain listed in `drafts/pt-br/effectcraft.tsv`.
+
 ## LightCraft Preview sizing
 
 - cs, de, es, fi, fr, id, it, ja, ka, pl, pt-br, ru, sv, uk, vi, zh-hans, zh-hant: carried from storytold/lightcraft#2434 (branch snapshot 953a13c8). Submitted by @tylerphotos with OpenAI Codex. AI-assisted, with native-speaker review pending.
