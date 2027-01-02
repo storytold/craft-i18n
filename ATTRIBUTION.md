@@ -2475,6 +2475,24 @@ Five corrected rows of `locales/uk/vectorcraft.tsv` by @dotCooCoo, AI-assisted. 
 had the same name, also in their stacked forms. All graph tools now have the names that VectorCraft's own
 Ukrainian catalog gives to these graphs. No native speaker has reviewed the rows, and all five are listed as Drafts.
 
+## Korean shared labels, DesignCraft and ArtCraft Launcher (2027-01-02)
+
+@arksky1 with OpenAI Codex, AI-assisted. Based on the English strings in this
+repository and the apps, using the existing Korean catalogs for terminology.
+No independent native-speaker review of these additions. MIT OR Apache-2.0.
+
+- Shared controls, comments and docking. Identical Korean rows previously in
+  app catalogs now resolve through common.tsv. The original credits still apply.
+- DesignCraft, from the contributor's Korean table in storytold/designcraft#1454
+  (c0352d89), checked against the app at 1ce3dd9 and extended for the shared
+  catalog. Includes the typography meaning of Type and the column count context.
+- ArtCraft Launcher, from the contributor's work in storytold/craft-launcher#714
+  (6ee76765), extended for the interface at 69f6f0a and earlier shared keys.
+
+New AI-assisted translations eligible for Weblate are listed in drafts/ko.
+The language names, product names and units that use their original spelling
+do not imply that other applications already offer these catalogs.
+
 ## VectorCraft: Tamil menu labels and the word for a script (2027-01-01)
 
 335 rows of `locales/ta/vectorcraft.tsv`, 307 of them new. 334 are by @newsbaba24x7 (NewsBaba), from
