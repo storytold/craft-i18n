@@ -41,6 +41,12 @@ A correction also reaches the regional locales that fall back to the row. Any ov
 row identical to the corrected text is redundant, and the checker rejects it, so the same PR removes
 it. Apps see the correction when they move their pin.
 
+## Amendment: a one-time exception for German *Sie* (2026-12-27)
+
+[ADR 0010](0010-german-addresses-the-user-as-du.md) decides that German uses *du*. It lets the 15
+Fonts panel rows of `locales/de/common.tsv` that use the formal address be reworded in place so that
+they address no one. The exception covers only those rows; the form of address stays a preference.
+
 ## Considered options
 
 - **Re-seed `common.tsv` from every migrated app at each migration**: rejected, winners can flip,
