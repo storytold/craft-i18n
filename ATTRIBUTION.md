@@ -78,6 +78,14 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 | --- | --- | --- |
 | `ar`, `bg`, `bn`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `uk`, `vi`, `zh-hans`, `zh-hant` | Existing Craft translators credited above for reused, equivalent English-key rows; additional core StencilCraft labels drafted with OpenAI Codex (AI-assisted, no human translator inferred) | Initial partial catalogs from StencilCraft English interface at `66076d33bac03a29d7182c892d9d5ad1698e6682`; reused same-meaning rows in this repository, prioritizing VectorCraft, and English source keys from craft-i18n#552 as an additional inventory. Newly drafted translations and cross-app reuse have not been separately native-reviewed. Missing keys fall back to English. |
 
+## AniCraft: Korean animation tools and interface (2027-01-02)
+
+@arksky1 translated the English catalog keys and the interface messages in
+storytold/anicraft at `6bd6fa6`, including timeline editing, animation curves,
+drawing tools, audio and export. The overrides use animation terms for drawing
+and rigging. AI-assisted, no independent native-speaker review. Reviewable
+rows are in `drafts/ko/anicraft.tsv`. MIT OR Apache-2.0.
+
 ## AniCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
 
 514 rows of `locales/pt-br/anicraft.tsv`: in the order of the draft file, `px/turn` to `Follows`, then `and {n} more`
