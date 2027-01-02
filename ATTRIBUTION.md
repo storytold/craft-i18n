@@ -2424,3 +2424,11 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## TextureCraft: Polish wording corrections (2027-01-02)
+
+Five Polish TextureCraft wording corrections by @wojko6 with AI assistance (OpenAI ChatGPT),
+checked against `texturecraft@b9d93a47dbfa95af802b4e07023566c6f231a714`: import-queue counts,
+clone-source wording and map, channel and mesh-point labels. The contributor's earlier
+native-speaker review covers the earlier wording; a new native-speaker review of these
+five revised values is pending. All 842 rows remain listed as Drafts. No in-app test was run.
