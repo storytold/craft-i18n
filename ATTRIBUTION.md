@@ -603,6 +603,13 @@ in 22 catalogs, preserving the existing translations and their credits above.
 Synced from `photocraft@7c64653` to `photocraft@2772ac1` with
 `tools/sync_app.py`; no translations were newly authored in this top-up.
 
+## PhotoCraft: Korean styles, libraries and editing controls (2027-01-02)
+
+@arksky1 translated the outstanding brush, library, text and layer
+messages and additional command and preset labels from the English
+source at storytold/photocraft@abc26de. AI-assisted, no independent
+native-speaker review. See `drafts/ko/photocraft.tsv`. MIT OR Apache-2.0.
+
 ## PhotoCraft: Hebrew preferences (2026-12-07)
 
 Adds 74 original Hebrew translations for active PhotoCraft Preferences UI:
