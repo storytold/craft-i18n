@@ -507,6 +507,13 @@ English was checked against `deckcraft@cf4aeb02` and craft-libs. They were trans
 Batista (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker
 review of these rows is recorded. 32 are listed in `drafts/pt-br/`.
 
+## encoderCraft Korean interface (2027-01-02)
+
+@arksky1 translated the English keys from the encoderCraft catalogs
+in this repository, MIT OR Apache-2.0. AI-assisted, no independent
+native-speaker review. See `drafts/ko/encodercraft.tsv`. The two
+media-specific overrides also need review.
+
 ## encoderCraft: Brazilian Portuguese rows, part 1 of 5 (2026-12-24)
 
 125 rows of `locales/pt-br/encodercraft.tsv`, from `% width` to `Channels:`. The English was checked against
