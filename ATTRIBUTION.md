@@ -2500,3 +2500,8 @@ that are new here and come from the older rows of that pull request are listed a
 
 No native speaker has reviewed the rows. All are listed as Drafts except `Crop`, an override of a shared string,
 which a draft list cannot name.
+
+## DeckCraft: missing Korean rows (2027-01)
+
+735 rows in `locales/ko/deckcraft.tsv`, written from the plain meaning of
+the English by Claude Code (Opus 5.6). AI-written, not reviewed by a native speaker; the rows are listed as Drafts.
