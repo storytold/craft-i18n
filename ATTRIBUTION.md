@@ -2353,6 +2353,14 @@ Two clean-room Hebrew translations authored by ChatGPT for contributor nocturney
 51 FilmCraft strings from English and correct the FilmCraft Script panel name. The contributor
 is a native Slovak speaker. These changes have not had manual native-speaker review.
 
+## StencilCraft: Korean menus, preparation and export (2027-01-02)
+
+@arksky1 translated menu and tool names, cutter setup and completion
+messages, and file format notes from the English keys in the catalogs
+and storytold/stencilcraft at `cc18353`. AI-assisted, no independent
+native-speaker review. Reviewable rows are in `drafts/ko/stencilcraft.tsv`.
+MIT OR Apache-2.0.
+
 ## StencilCraft and TextureCraft: French rows other locales had (2026-12-11)
 
 13 rows: 12 in `locales/fr/stencilcraft.tsv` (Action, Character spacing, Contour, Delete Points,
