@@ -457,7 +457,9 @@ consulted. **No native speaker has reviewed these rows.**
 
 ## LightCraft Korean photo library and editing tools (2027-01-02)
 
-The Korean translations in [storytold/lightcraft#3222](https://github.com/storytold/lightcraft/pull/3222)
+The starting catalogs came from @sksdl in [storytold/lightcraft#1728](https://github.com/storytold/lightcraft/pull/1728)
+(`7f2624dc`). The Korean translations in
+[storytold/lightcraft#3222](https://github.com/storytold/lightcraft/pull/3222)
 by @FriOct (`8b5e80357d6c74691122725a16bb70381e8e9189`) and the
 earlier proposal by @arksky1 in storytold/lightcraft#2435 informed
 this catalog. Source files are `crates/ui-egui/locales/ko.json` and
