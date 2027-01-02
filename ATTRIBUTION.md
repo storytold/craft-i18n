@@ -125,7 +125,7 @@ speaker; no native-speaker review is recorded for the other 25.
 ## SoundCraft: Korean interface (2027-01-02)
 
 Korean menus, recording, MIDI and mixing controls, recovery messages and
-engine errors. Based on the English strings in SoundCraft at `5c62940`
+engine errors. Based on the English strings in SoundCraft at `5c62940` and `f68e52d`
 and on the earlier Korean translations in storytold/soundcraft#835
 (@arksky1, `7b5a038`) and storytold/soundcraft#952 (@ydking0911, `720e6fd`).
 The latter contributor reviewed their own AI-assisted translation as a
