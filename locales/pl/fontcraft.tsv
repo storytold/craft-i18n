@@ -1,0 +1,942 @@
+# Polish (pl) interface catalog for FontCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	Library sidebar	Pasek boczny biblioteki
+	Resize sidebar	Zmień szerokość paska bocznego
+	Places	Miejsca
+	All Fonts	Wszystkie czcionki
+	Recently Added	Ostatnio dodane
+	Favourites	Ulubione
+	Collections	Kolekcje
+	Smart Filters	Inteligentne filtry
+	Tags	Etykiety
+	Folders	Foldery
+	Online	Online
+	Google Fonts, Noto and Craft Fonts	Google Fonts, Noto i Craft Fonts
+	Add Folder…	Dodaj folder…
+	Add a Folder of Fonts	Dodaj folder z czcionkami
+	Remove from Library…	Usuń z biblioteki…
+	Remove {folder} from the library?	Usunąć folder {folder} z biblioteki?
+	The folder and its fonts stay on your computer. Collections, tags and favourites keep their fonts, and get them back if you add the folder again.	Folder i znajdujące się w nim czcionki pozostaną na komputerze. Kolekcje, etykiety i ulubione zachowają przypisane czcionki i odzyskają do nich dostęp po ponownym dodaniu folderu.
+	Unavailable	Niedostępny
+@plural	{n} folder can't be reached. Its fonts stay in the library as they were until it is back.|{n} folders can't be reached. Their fonts stay in the library as they were until they are back.	Nie można uzyskać dostępu do {n} folderu. Jego czcionki pozostaną w bibliotece w niezmienionym stanie do chwili przywrócenia dostępu.|Nie można uzyskać dostępu do {n} folderów. Ich czcionki pozostaną w bibliotece w niezmienionym stanie do chwili przywrócenia dostępu.|Nie można uzyskać dostępu do {n} folderów. Ich czcionki pozostaną w bibliotece w niezmienionym stanie do chwili przywrócenia dostępu.
+	Reading fonts: {done} of {total}	Odczytywanie czcionek: {done} z {total}
+	Rescanning folders…	Ponowne skanowanie folderów…
+	Folders rescanned	Ponownie przeskanowano foldery
+	Your library data couldn't be read	Nie można odczytać danych biblioteki
+	Folders, collections, tags and favourites can't be changed until you choose: restore the last backup, or start over with an empty library. The current file is kept beside it.	Folderów, kolekcji, etykiet i ulubionych nie można zmieniać, dopóki nie przywrócisz ostatniej kopii zapasowej lub nie utworzysz pustej biblioteki. Bieżący plik zostanie zachowany obok.
+	Restore Backup	Przywróć kopię zapasową
+	Start Over	Zacznij od nowa
+	That didn't work: {error}	Operacja się nie powiodła: {error}
+	The library couldn't be changed: {error}	Nie można zmienić biblioteki: {error}
+	the library data can't be changed until you restore the backup or start over	nie można zmieniać danych biblioteki do czasu przywrócenia kopii zapasowej lub rozpoczęcia od nowa
+	there is no backup to restore	brak kopii zapasowej do przywrócenia
+	the backup can't be read either	nie można również odczytać kopii zapasowej
+	Only folders can be added to the library.	Do biblioteki można dodawać tylko foldery.
+	Add to the library	Dodaj do biblioteki
+	No font folders yet	Nie dodano jeszcze folderów z czcionkami
+	Add a folder of fonts, or drop one here. The fonts stay where they are.	Dodaj folder z czcionkami lub przeciągnij go tutaj. Czcionki pozostaną w dotychczasowym miejscu.
+	No fonts here	Brak czcionek w tym miejscu
+	Font families	Rodziny czcionek
+@plural	{n} style|{n} styles	{n} odmiana|{n} odmiany|{n} odmian
+	Library toolbar	Pasek narzędzi biblioteki
+	Search the library, or try -word or is:variable	Przeszukaj bibliotekę lub wpisz -słowo albo is:variable
+	Search Guide	Poradnik wyszukiwania
+	How to search: leave words out with -, pick among words with +, and filter with name:, in:, is:, has: and more	Jak wyszukiwać: wykluczaj słowa znakiem -, wybieraj spośród słów za pomocą + i filtruj przy użyciu name:, in:, is:, has: i innych filtrów
+	'{name}:' is not a search filter, so it is searched as plain text.	„{name}:” nie jest filtrem wyszukiwania, dlatego zostanie wyszukane jako zwykły tekst.
+	The filter '{filter}:' doesn't know '{value}', so it finds nothing.	Filtr „{filter}:” nie rozpoznaje wartości „{value}”, dlatego niczego nie znajdzie.
+	The filter '{filter}:' doesn't know '{value}', so that word is ignored.	Filtr „{filter}:” nie rozpoznaje wartości „{value}”, dlatego to słowo zostanie pominięte.
+	Online fonts are searched by name only. Here -, +, = and quotes, and filters such as is: and in:, are read as part of the name.	Czcionki online są wyszukiwane wyłącznie według nazwy. Znaki -, +, =, cudzysłowy i filtry takie jak is: oraz in: są w tym przypadku traktowane jako część nazwy.
+	Search online fonts by name	Wyszukaj czcionki online według nazwy
+	Name A–Z	Nazwa A–Z
+	Name Z–A	Nazwa Z–A
+	Recently added	Ostatnio dodane
+	Most styles	Najwięcej odmian
+	New Smart Filter…	Nowy inteligentny filtr…
+	Smart filter	Inteligentny filtr
+	{name} copy	Kopia {name}
+	Delete the smart filter {name}?	Usunąć inteligentny filtr {name}?
+	The fonts stay in your library.	Czcionki pozostaną w bibliotece.
+	Save Search as Smart Filter…	Zapisz wyszukiwanie jako inteligentny filtr…
+	Type something in the search field first.	Najpierw wpisz tekst w polu wyszukiwania.
+	A smart filter can't hold this search. It can't have + words beside other words, a filter for a style, a place, characters, italics, monospaced fonts, where a font comes from or problems, a - in front of added: or a styles: range, or a value a filter doesn't know.	Tego wyszukiwania nie można zapisać jako inteligentnego filtra. Nie może ono zawierać słów ze znakiem + obok innych słów, filtra odmiany, miejsca, znaków, kursywy, czcionek o stałej szerokości znaków, pochodzenia czcionki ani problemów, znaku - przed added:, zakresu styles: ani wartości nierozpoznawanej przez filtr.
+	The library data can't be changed until you restore the backup or start over.	Danych biblioteki nie można zmieniać do czasu przywrócenia kopii zapasowej lub rozpoczęcia od nowa.
+	Give the filter a name.	Nadaj filtrowi nazwę.
+	New Smart Filter	Nowy inteligentny filtr
+	Edit Smart Filter	Edytuj inteligentny filtr
+	Match	Dopasuj
+	All rules	Wszystkie reguły
+	Any rule	Dowolna reguła
+	Designer	Projektant
+	Foundry	Odlewnia czcionek
+	Class	Klasa
+	Automatic tag	Etykieta automatyczna
+	Tag	Etykieta
+	Collection	Kolekcja
+	Script	Pismo
+	File format	Format pliku
+	Variable font	Czcionka zmienna
+	Favourite	Ulubione
+	Number of styles	Liczba odmian
+	Date added	Data dodania
+	is	to
+	is not	to nie
+	contains	zawiera
+	does not contain	nie zawiera
+	is before	wcześniej niż
+	is after	później niż
+	is fewer than	mniej niż
+	is more than	więcej niż
+	Mac suitcase	Plik Suitcase (Mac)
+	a date	konkretna data
+	days ago	dni temu
+	Kind of date	Rodzaj daty
+	Add Rule	Dodaj regułę
+	Remove Rule	Usuń regułę
+	A rule this version doesn't know	Reguła nieznana w tej wersji
+	This comparison isn't known to this version.	Ta wersja nie obsługuje tego porównania.
+	This comparison doesn't apply to this field.	Tego porównania nie można użyć w tym polu.
+	This value doesn't fit the field.	Wartość nie pasuje do tego pola.
+	Nothing has that name.	Nie znaleziono elementu o tej nazwie.
+@plural	{n} family matches|{n} families match	{n} pasująca rodzina|{n} pasujące rodziny|{n} pasujących rodzin
+	Sample text	Tekst przykładowy
+	Each family's own sample	Własny tekst przykładowy każdej rodziny
+	Tiles	Kafelki
+	Too large to preview	Zbyt duża do wyświetlenia podglądu
+	Can't be previewed	Nie można wyświetlić podglądu
+	{family} styles	Odmiany rodziny {family}
+	This family has no styles.	Ta rodzina nie ma odmian.
+	An active font's file can't be moved or renamed. Deactivate it first.	Nie można przenieść pliku aktywnej czcionki ani zmienić jego nazwy. Najpierw ją dezaktywuj.
+	Can't be used: the file is damaged.	Nie można użyć: plik jest uszkodzony.
+	Details of {family}	Szczegóły rodziny {family}
+	the file header or a table directory can't be read	nie można odczytać nagłówka pliku lub katalogu tabel
+	it lists far more tables than a font has	zawiera znacznie więcej tabel, niż może mieć czcionka
+	the {table} table lies outside the file	tabela {table} wykracza poza granice pliku
+	the {first} and {second} tables share bytes	tabele {first} i {second} nakładają się na siebie
+	the {table} table is missing	brak tabeli {table}
+	the file has no glyph data	plik nie zawiera danych glifów
+	the {table} table can't be read	nie można odczytać tabeli {table}
+	the header lacks the font magic number	w nagłówku brakuje identyfikatora formatu czcionki
+	the units per em, {units}, are out of range	liczba jednostek na firet ({units}) jest poza dopuszczalnym zakresem
+	the glyph locations go backwards	położenia glifów nie są zapisane w kolejności rosnącej
+	the glyph locations point past the end of the glyph table	położenia glifów wykraczają poza koniec tabeli glifów
+	the tables disagree on how many glyphs there are	tabele podają różne liczby glifów
+	the character map points to glyphs that don't exist	mapa znaków odwołuje się do nieistniejących glifów
+	it has no PostScript name	brak nazwy PostScript
+	its PostScript name is not valid	nieprawidłowa nazwa PostScript
+	the checksum of the {table} table is wrong	suma kontrolna tabeli {table} jest nieprawidłowa
+	the file's checksum adjustment is wrong	korekta sumy kontrolnej pliku jest nieprawidłowa
+	it has no family name for Windows	brak nazwy rodziny dla systemu Windows
+	it has no version	brak numeru wersji
+	Font family	Rodzina czcionek
+	Collection or tag	Kolekcja lub etykieta
+	New Collection	Nowa kolekcja
+	New Tag	Nowa etykieta
+	Colour {n}	Kolor {n}
+	Change Colour {n}…	Zmień kolor {n}…
+	New Colour…	Nowy kolor…
+	There is no room for another colour. Change one of these instead.	Nie ma miejsca na kolejny kolor. Zmień jeden z istniejących.
+	The settings can't be saved, so a new colour would be lost.	Nie można zapisać ustawień, więc nowy kolor zostałby utracony.
+	Delete the collection {name}?	Usunąć kolekcję {name}?
+	Delete the tag {name}?	Usunąć etykietę {name}?
+@plural	It holds {n} font. The font stays in the library.|It holds {n} fonts. The fonts stay in the library.	Zawiera {n} czcionkę. Czcionka pozostanie w bibliotece.|Zawiera {n} czcionki. Czcionki pozostaną w bibliotece.|Zawiera {n} czcionek. Czcionki pozostaną w bibliotece.
+	It may hold more fonts than you see here, as its saved data can't be read. The fonts stay in the library.	Może zawierać więcej czcionek, niż widać tutaj, ponieważ nie można odczytać zapisanych danych. Czcionki pozostaną w bibliotece.
+	Add to Collection	Dodaj do kolekcji
+	New Collection…	Nowa kolekcja…
+	New Tag…	Nowa etykieta…
+	Remove from This Collection	Usuń z tej kolekcji
+	Remove from This Tag	Usuń przypisanie tej etykiety
+	Add to Favourites	Dodaj do ulubionych
+	Remove from Favourites	Usuń z ulubionych
+	Partly in this collection	Częściowo w tej kolekcji
+	Partly with this tag	Częściowo z tą etykietą
+	The library data is read-only until you restore the backup or start over.	Dane biblioteki są dostępne tylko do odczytu do czasu przywrócenia kopii zapasowej lub rozpoczęcia od nowa.
+	Serif	Szeryfowe
+	Slab	Egipcjanki
+	Sans	Bezszeryfowe
+	Handwritten	Odręczne
+	Blackletter	Gotyckie
+	Decorative	Ozdobne
+	Variable	Zmienne
+	Heavy	Bardzo grube
+	Condensed	Wąskie
+	Wide	Szerokie
+	High contrast	Duży kontrast
+	Monoline	Jednakowa grubość kresek
+	Large x-height	Duża wysokość x
+	Small x-height	Mała wysokość x
+	Add {family} to Favourites	Dodaj {family} do ulubionych
+	Remove {family} from Favourites	Usuń {family} z ulubionych
+	Matching places	Pasujące miejsca
+	Search also finds	Wyszukiwanie znajduje też
+	Collections, tags and folders	Kolekcje, etykiety i foldery
+	Collection: {name}	Kolekcja: {name}
+	Tag: {name}	Etykieta: {name}
+	Smart filter: {name}	Inteligentny filtr: {name}
+	Folder: {name}	Folder: {name}
+@plural	{n} family|{n} families	{n} rodzina|{n} rodziny|{n} rodzin
+@plural	{n} selected|{n} selected	Zaznaczono {n}|Zaznaczono {n}|Zaznaczono {n}
+	Needs Attention	Wymagają uwagi
+	Activate	Aktywuj
+	Deactivate	Dezaktywuj
+	Activate {family}	Aktywuj {family}
+	Deactivate {family}	Dezaktywuj {family}
+	{on} of {total} styles active	Aktywne odmiany: {on} z {total}
+	Installed	Zainstalowana
+	Installed on this computer	Zainstalowana na tym komputerze
+	Needs attention: some styles couldn't be activated or deactivated	Wymaga uwagi: nie udało się aktywować lub dezaktywować niektórych odmian
+	Changing activation	Zmiana stanu aktywacji
+	Another copy of FontCraft is managing activation.	Inna instancja FontCraft zarządza aktywacją.
+	Activation can't be changed: {reason}	Nie można zmienić stanu aktywacji: {reason}
+	Font activation isn't available: {reason}	Aktywacja czcionek jest niedostępna: {reason}
+@plural	{n} font activated|{n} fonts activated	Aktywowano {n} czcionkę|Aktywowano {n} czcionki|Aktywowano {n} czcionek
+@plural	{n} font deactivated|{n} fonts deactivated	Dezaktywowano {n} czcionkę|Dezaktywowano {n} czcionki|Dezaktywowano {n} czcionek
+@plural	{n} skipped|{n} skipped	Pominięto {n}|Pominięto {n}|Pominięto {n}
+	Activation	Aktywacja
+	Partly active	Częściowo aktywna
+	Inactive	Nieaktywna
+	Waiting	Oczekuje
+	Conflict	Konflikt
+	Damaged	Uszkodzona
+	Fonts Need a Decision	Czcionki wymagające decyzji
+	These fonts have the same name as a font on this computer or in this request. Choose what to do with each. The other fonts in the request are already done.	Te czcionki mają taką samą nazwę jak czcionka na tym komputerze lub w bieżącym żądaniu. Wybierz, co zrobić z każdą z nich. Operacja dotycząca pozostałych czcionek została już zakończona.
+@plural	{n} font needs a decision|{n} fonts need a decision	{n} czcionka wymaga decyzji|{n} czcionki wymagają decyzji|{n} czcionek wymaga decyzji
+	In your library: {detail}	W bibliotece: {detail}
+	Already on this system: {detail}	Już w systemie: {detail}
+	Programs ask for {name} to get this system's default font of that kind. This font could take its place.	Programy pobierają domyślną czcionkę tego rodzaju, odwołując się do nazwy {name}. Ta czcionka może ją zastąpić.
+	Active from your library: {detail}	Aktywna z biblioteki: {detail}
+	shipped with the system	dostarczona z systemem
+	font store	magazyn czcionek
+	downloaded from {source}	pobrana z {source}
+	installed by you or another app	zainstalowana przez użytkownika lub inną aplikację
+	Blocked: the system ships a font with this name, so this one can't be activated.	Zablokowana: system zawiera czcionkę o tej nazwie, dlatego nie można aktywować tej czcionki.
+	Skip	Pomiń
+	Activate anyway	Mimo to aktywuj
+	Keep the active one	Zachowaj aktywną czcionkę
+	Use this one	Użyj tej czcionki
+	Choice for {font}	Wybór dla {font}
+	Apply to all like this	Zastosuj do wszystkich podobnych przypadków
+	{font}: several files in this request have this name. Only one can be active.	{font}: kilka plików w tym żądaniu ma tę samą nazwę. Tylko jeden może być aktywny.
+	Use one of the files for {font}	Użyj jednego z plików czcionki {font}
+	Damaged files	Uszkodzone pliki
+	These files can't be activated.	Tych plików nie można aktywować.
+@plural	{n} active font is waiting for a folder that isn't connected.|{n} active fonts are waiting for a folder that isn't connected.	{n} aktywna czcionka oczekuje na niedostępny folder.|{n} aktywne czcionki oczekują na niedostępny folder.|{n} aktywnych czcionek oczekuje na niedostępny folder.
+	{folder} is connected again. Its active fonts are on.	Folder {folder} jest znów dostępny. Jego aktywne czcionki są włączone.
+@plural	{n} active font's file is gone from the library.|{n} active fonts' files are gone from the library.	Brakuje w bibliotece pliku {n} aktywnej czcionki.|Brakuje w bibliotece plików {n} aktywnych czcionek.|Brakuje w bibliotece plików {n} aktywnych czcionek.
+@plural	{n} font is blocked: its file is damaged, or it would replace a font the system ships.|{n} fonts are blocked: their files are damaged, or they would replace fonts the system ships.	{n} czcionka jest zablokowana: jej plik jest uszkodzony lub zastąpiłaby czcionkę systemową.|{n} czcionki są zablokowane: ich pliki są uszkodzone lub zastąpiłyby czcionki systemowe.|{n} czcionek jest zablokowanych: ich pliki są uszkodzone lub zastąpiłyby czcionki systemowe.
+@plural	{n} font wasn't found in the library.|{n} fonts weren't found in the library.	Nie znaleziono w bibliotece {n} czcionki.|Nie znaleziono w bibliotece {n} czcionek.|Nie znaleziono w bibliotece {n} czcionek.
+	Activate Many Fonts	Aktywuj wiele czcionek
+@plural	Activate {n} font at once?|Activate {n} fonts at once?	Aktywować naraz {n} czcionkę?|Aktywować naraz {n} czcionki?|Aktywować naraz {n} czcionek?
+	Every app that lists fonts will load them all, which can make those apps slower to start. You can deactivate them again at any time.	Każda aplikacja wyświetlająca listę czcionek załaduje je wszystkie, co może spowolnić jej uruchamianie. Czcionki można dezaktywować w dowolnym momencie.
+@plural	Activate {n} Font|Activate {n} Fonts	Aktywuj {n} czcionkę|Aktywuj {n} czcionki|Aktywuj {n} czcionek
+@plural	{n} font couldn't be activated or deactivated.|{n} fonts couldn't be activated or deactivated.	Nie udało się aktywować lub dezaktywować {n} czcionki.|Nie udało się aktywować lub dezaktywować {n} czcionek.|Nie udało się aktywować lub dezaktywować {n} czcionek.
+	Activation changes couldn't be saved: {error}	Nie można zapisać zmian stanu aktywacji: {error}
+	Fonts activated before are on the record in {folder}, which this copy leaves to an installed FontCraft. This copy can't turn them off.	Czcionki aktywowane wcześniej są zapisane w rejestrze w folderze {folder}. Ta instancja pozostawia go zainstalowanej aplikacji FontCraft i nie może ich wyłączyć.
+	Activation is read-only	Stan aktywacji dostępny tylko do odczytu
+	The record of active fonts can't be used ({reason}). Fonts can't be activated or deactivated until you restore its backup.	Nie można korzystać z rejestru aktywnych czcionek ({reason}). Czcionek nie można aktywować ani dezaktywować do czasu przywrócenia kopii zapasowej.
+	Activating fonts…	Aktywowanie czcionek…
+	Activating fonts: {done} of {total}	Aktywowanie czcionek: {done} z {total}
+	Deactivating fonts…	Dezaktywowanie czcionek…
+	Deactivating fonts: {done} of {total}	Dezaktywowanie czcionek: {done} z {total}
+	The language of the menus, buttons and messages. Automatic follows the system's language.	Język menu, przycisków i komunikatów. Wybór automatyczny odpowiada językowi systemu.
+	Active fonts stay on until you log out; the app turns them back on when it starts. Deactivating a font turns it off at once.	Czcionki pozostają aktywne do chwili wylogowania; aplikacja włącza je ponownie przy uruchomieniu. Dezaktywacja czcionki wyłącza ją natychmiast.
+	Active fonts stay on across restarts. Deactivating a font turns it off at once.	Czcionki pozostają aktywne po ponownym uruchomieniu. Dezaktywacja czcionki wyłącza ją natychmiast.
+	Deactivate all fonts when the app quits	Dezaktywuj wszystkie czcionki przy zamykaniu aplikacji
+	Deactivate All Now	Dezaktywuj teraz wszystkie
+	Library panes	Panele biblioteki
+	Resize details	Zmień rozmiar panelu szczegółów
+	Search bar	Pasek wyszukiwania
+	YYYY-MM-DD	RRRR-MM-DD
+	The fonts of the Craft App Suite, and the font collections to add to them.	Czcionki pakietu aplikacji Craft oraz kolekcje, które można do nich dodać.
+	Sort and Filter	Sortowanie i filtrowanie
+	Samples	Próbki
+@plural	{n} active font in this folder will be deactivated.|{n} active fonts in this folder will be deactivated.	{n} aktywna czcionka w tym folderze zostanie dezaktywowana.|{n} aktywne czcionki w tym folderze zostaną dezaktywowane.|{n} aktywnych czcionek w tym folderze zostanie dezaktywowanych.
+	Swap Colours	Zamień kolory
+	Right to left: fonts for Arabic, Hebrew and other right-to-left scripts show a sample in their own script, from the right	Od prawej do lewej: próbki czcionek pisma arabskiego, hebrajskiego i innych pism zapisywanych od prawej do lewej są wyświetlane w ich własnym piśmie, od prawej strony
+	Start	Początek
+	Centre	Środek
+	End	Koniec
+	Details tabs	Karty szczegółów
+	Family	Rodzina
+	Collections and tags	Kolekcje i etykiety
+	Active in all apps	Aktywne we wszystkich aplikacjach
+	Not active	Nieaktywne
+	Installed — always available	Zainstalowana — zawsze dostępna
+@plural	Waiting: {n} wanted style isn't active|Waiting: {n} wanted styles aren't active	Oczekiwanie: {n} wybrana odmiana nie jest aktywna|Oczekiwanie: {n} wybrane odmiany nie są aktywne|Oczekiwanie: {n} wybranych odmian nie jest aktywnych
+	Added	Dodano
+	Looks	Wygląd
+	PostScript name	Nazwa PostScript
+	Active from another folder	Aktywna z innego folderu
+	In this folder	W tym folderze
+	File size	Rozmiar pliku
+	Copy PostScript Name	Kopiuj nazwę PostScript
+	Integrity	Integralność
+	Technical notes	Uwagi techniczne
+	No problems found	Nie wykryto problemów
+	The font has no family name inside. It is activated under its file name.	Czcionka nie zawiera nazwy rodziny. Jest aktywowana pod nazwą pliku.
+	A font in this file lacks a valid name for programs to find it by. It gets one when it is activated.	Czcionka w tym pliku nie ma prawidłowej nazwy, po której programy mogłyby ją odnaleźć. Nazwa zostanie nadana podczas aktywacji.
+	No fonts in this collection yet	W tej kolekcji nie ma jeszcze czcionek
+	No fonts have this tag yet	Żadna czcionka nie ma jeszcze tej etykiety
+	Drag fonts onto it in the sidebar.	Przeciągnij czcionki na odpowiedni element paska bocznego.
+	No favourites yet	Nie ma jeszcze ulubionych
+	Mark a family with the star to find it here.	Oznacz rodzinę gwiazdką, aby móc ją tu znaleźć.
+	No active fonts	Brak aktywnych czcionek
+	Activate a family with its circle.	Aktywuj rodzinę za pomocą jej kółka.
+	Latin	Łacińskie
+	Greek	Greckie
+	Cyrillic	Cyrylica
+	Armenian	Ormiańskie
+	Georgian	Gruzińskie
+	Hebrew	Hebrajskie
+	Arabic	Arabskie
+	Devanagari	Dewanagari
+	Bengali	Bengalskie
+	Gujarati	Gudźarati
+	Tamil	Tamilskie
+	Thai	Tajskie
+	Lao	Laotańskie
+	Tibetan	Tybetańskie
+	Myanmar	Birmańskie
+	Khmer	Khmerskie
+	Sinhala	Syngaleskie
+	Ethiopic	Etiopskie
+	Han	Chińskie (Han)
+	Math	Matematyczne
+	Features	Funkcje
+	{size} pt: {text}	{size} pkt: {text}
+	Axes	Osie
+	Reading the axes	Odczytywanie osi
+	The axes of this style could not be read.	Nie udało się odczytać osi tej odmiany.
+@plural	{n} palette|{n} palettes	{n} paleta|{n} palety|{n} palet
+	Bitmap (sbix)	Mapa bitowa (sbix)
+	Bitmap (CBDT)	Mapa bitowa (CBDT)
+	SVG (not shown)	SVG (niewyświetlane)
+	By Script	Według pisma
+	This font has no features to turn on	Ta czcionka nie ma funkcji, które można włączyć
+	Lining figures	Cyfry wersalikowe
+	Oldstyle figures	Cyfry nautyczne
+	Proportional figures	Cyfry proporcjonalne
+	Tabular figures	Cyfry tabelaryczne
+	Slashed zero	Zero przekreślone
+	Small capitals	Kapitaliki
+	Capitals to small capitals	Wersaliki na kapitaliki
+	Petite capitals	Małe kapitaliki
+	Capitals to petite capitals	Wersaliki na małe kapitaliki
+	Case-sensitive forms	Formy uwzględniające wielkość liter
+	Titling	Wersaliki tytułowe
+	Standard ligatures	Ligatury standardowe
+	Discretionary ligatures	Ligatury ozdobne
+	Historical ligatures	Ligatury historyczne
+	Contextual alternates	Warianty kontekstowe
+	Stylistic alternates	Warianty stylistyczne
+	Swashes	Ozdobne warianty liter
+	Contextual swashes	Kontekstowe ozdobne warianty liter
+	Historical forms	Formy historyczne
+	Alternate annotation forms	Alternatywne formy oznaczeń
+	Stylistic set {number}	Zestaw stylistyczny {number}
+	Character variant {number}	Wariant znaku {number}
+	Reset Text	Przywróć tekst
+	Comparison controls	Elementy sterujące porównaniem
+	Style of {family}	Odmiana rodziny {family}
+	Remove {family} from the comparison	Usuń rodzinę {family} z porównania
+	A comparison holds at most {most} families.	W porównaniu może być maksymalnie {most} rodzin.
+@plural	Comparing {n} family|Comparing {n} families	Porównywanie: {n} rodzina|Porównywanie: {n} rodziny|Porównywanie: {n} rodzin
+@plural	{n} family added to the comparison|{n} families added to the comparison	Dodano do porównania {n} rodzinę|Dodano do porównania {n} rodziny|Dodano do porównania {n} rodzin
+@plural	{n} family removed from the comparison|{n} families removed from the comparison	Usunięto z porównania {n} rodzinę|Usunięto z porównania {n} rodziny|Usunięto z porównania {n} rodzin
+	{family} moved to place {at} of {total}	Rodzina {family} przeniesiona na pozycję {at} z {total}
+	Comparison cleared	Wyczyszczono porównanie
+	Find a glyph	Znajdź glif
+	Character, U+0026 or name	Znak, U+0026 lub nazwa
+	Extra glyphs	Dodatkowe glify
+	Matches for “{query}”	Wyniki dla „{query}”
+	No glyphs in this category	Brak glifów w tej kategorii
+	This font's glyphs can't be shown: its file can't be read or is too large.	Nie można wyświetlić glifów tej czcionki: nie da się odczytać jej pliku lub jest on za duży.
+	This glyph has no character of its own, so it can't be copied as text.	Ten glif nie ma własnego znaku, więc nie można go skopiować jako tekstu.
+	Copied “{text}”	Skopiowano „{text}”
+	Glyph	Glif
+	Comparison layout	Układ porównania
+	No {feature}	Bez funkcji {feature}
+	Web Download	Pobierz z internetu
+	Also in {sources}	Także w: {sources}
+	{source} (same build)	{source} (ta sama kompilacja)
+	{source} (different build)	{source} (inna kompilacja)
+	Installed fonts are always available	Zainstalowane czcionki są zawsze dostępne
+	Select a font first	Najpierw wybierz czcionkę
+	Nothing here can be activated or deactivated	Nie ma tu nic do aktywowania ani dezaktywowania
+	No installed fonts here	Brak zainstalowanych czcionek
+	Fonts installed on this computer show here.	Tutaj są wyświetlane czcionki zainstalowane na tym komputerze.
+	{installed} of {total} families installed	Zainstalowano {installed} z {total} rodzin
+	Sans serif	Bezszeryfowe
+	Script & handwriting	Kaligraficzne i odręczne
+	Symbols & icons	Symbole i ikony
+	Maths	Matematyczne
+	Chinese	Chińskie
+	No main script	Brak pisma podstawowego
+	Clear Filters	Wyczyść filtry
+@plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden	Ukryto {n} czcionkę symboli, matematyczną lub emoji|Ukryto {n} czcionki symboli, matematyczne lub emoji|Ukryto {n} czcionek symboli, matematycznych lub emoji
+@plural	{n} family shown|{n} families shown	Wyświetlono {n} rodzinę|Wyświetlono {n} rodziny|Wyświetlono {n} rodzin
+	Main script	Pismo podstawowe
+	Compare mode on: click a family to add it or take it out	Tryb porównania włączony: kliknij rodzinę, aby ją dodać lub usunąć
+	Compare mode off	Tryb porównania wyłączony
+	Click families in the list to compare them.	Kliknij rodziny na liście, aby je porównać.
+	In the comparison, {at} of {total}	W porównaniu: {at} z {total}
+	Filters	Filtry
+	Sample bar	Pasek próbki
+	Type to preview…	Wpisz tekst do podglądu…
+	{shown} of {families}	{shown} z {families}
+	Copy Name	Kopiuj nazwę
+	Symbols, maths & emoji	Symbole, matematyka i emoji
+	Any language	Dowolny język
+	Monospaced	O stałej szerokości znaków
+	Has italics	Ma kursywę
+	Filters set	Ustawiono filtry
+@plural	{n} font can't show this text fully|{n} fonts can't show this text fully	{n} czcionka nie może wyświetlić całego tekstu|{n} czcionki nie mogą wyświetlić całego tekstu|{n} czcionek nie może wyświetlić całego tekstu
+	Show them	Pokaż je
+	Hide them	Ukryj je
+@plural	Missing {n} character|Missing {n} characters	Brakuje {n} znaku|Brakuje {n} znaków|Brakuje {n} znaków
+	Only fonts with every character	Tylko czcionki ze wszystkimi znakami
+	Widen	Poszerz
+	Back to list	Wróć do listy
+@plural	{n} character|{n} characters	{n} znak|{n} znaki|{n} znaków
+@plural	{n} extra glyph|{n} extra glyphs	{n} dodatkowy glif|{n} dodatkowe glify|{n} dodatkowych glifów
+	Glyph {gid}	Glif {gid}
+	Selected glyph	Wybrany glif
+	Copy Character	Kopiuj znak
+	Copy Code Point	Kopiuj punkt kodowy
+	Copy HTML Entity	Kopiuj encję HTML
+	Copy Glyph Name	Kopiuj nazwę glifu
+	Sample	Próbka
+	Your text	Twój tekst
+	Contextual ligatures	Ligatury kontekstowe
+	Numerators	Liczniki
+	Denominators	Mianowniki
+	Scientific inferiors	Indeksy dolne naukowe
+	Waterfall	Stopniowanie rozmiaru
+	Show default below	Pokaż poniżej ustawienie domyślne
+@plural	{n} feature in {family}|{n} features in {family}	{n} funkcja w rodzinie {family}|{n} funkcje w rodzinie {family}|{n} funkcji w rodzinie {family}
+	Features are switches built into the font file. Select one to learn what it does, then tick it to see the change.	Funkcje to przełączniki wbudowane w plik czcionki. Wybierz funkcję, aby dowiedzieć się, co robi, a następnie zaznacz ją, aby zobaczyć zmianę.
+	Ligatures & contextual	Ligatury i warianty kontekstowe
+	Numerals	Cyfry
+	Capitals & case	Wersaliki i wielkość liter
+	Stylistic sets & variants	Zestawy stylistyczne i warianty
+	Use {row}	Użyj {row}
+	On by default	Domyślnie włączona
+	Use it for:	Zastosowanie:
+	Feature sample	Próbka funkcji
+	Without {tag}	Bez {tag}
+	With {tag}	Z {tag}
+	CSS for the ticked features	CSS zaznaczonych funkcji
+	Reset to defaults	Przywróć ustawienia domyślne
+	Copy CSS	Kopiuj CSS
+	Sets figures at the height of capitals, all standing on the baseline.	Ustawia cyfry na wysokości wersalików, tak by wszystkie stały na linii bazowej.
+	Tables, forms and text in capitals, where figures should line up with the letters around them.	Tabele, formularze i tekst pisany wersalikami, w których cyfry powinny być wyrównane do otaczających liter.
+	Sets figures with rising and falling strokes, like lowercase letters, so they blend into running text.	Ustawia cyfry z wydłużeniami górnymi i dolnymi, podobnie jak małe litery, dzięki czemu wtapiają się w tekst ciągły.
+	Body text with dates and numbers, where lining figures would stand out.	Tekst główny z datami i liczbami, w którym cyfry wersalikowe wyróżniałyby się zbyt mocno.
+	Gives each figure its own width, so a narrow 1 takes less room than a wide 0.	Nadaje każdej cyfrze własną szerokość, tak że wąska jedynka zajmuje mniej miejsca niż szerokie zero.
+	Numbers in running text, where even spacing reads better than aligned columns.	Liczby w tekście ciągłym, gdzie równomierne odstępy są ważniejsze niż wyrównane kolumny.
+	Gives every figure the same width, so digits line up in columns.	Nadaje wszystkim cyfrom tę samą szerokość, dzięki czemu wyrównują się w kolumnach.
+	Tables, prices, timers and any numbers that change in place or must align.	Tabele, ceny, czasomierze i wszelkie liczby, które zmieniają się w miejscu lub muszą być wyrównane.
+	Draws zero with a slash or a dot, so it can't be taken for the capital O.	Rysuje zero z ukośnikiem lub kropką, aby nie pomylić go z wielką literą O.
+	Codes, serial numbers and data where 0 and O must be told apart.	Kody, numery seryjne i dane, w których trzeba rozróżniać 0 od O.
+	Turns figures around a slash, such as 1/2, into one fraction with a small numerator and denominator.	Łączy cyfry przy ukośniku, np. 1/2, w jeden ułamek z małym licznikiem i mianownikiem.
+	Recipes, measurements and any text that writes fractions with a slash.	Przepisy, wymiary i każdy tekst zapisujący ułamki z ukośnikiem.
+	Sets figures as the small figures that stand above a fraction bar.	Ustawia cyfry jako małe cyfry nad kreską ułamkową.
+	Building fractions by hand, together with denominators.	Ręczne składanie ułamków wraz z mianownikami.
+	Sets figures as the small figures that stand below a fraction bar.	Ustawia cyfry jako małe cyfry pod kreską ułamkową.
+	Building fractions by hand, together with numerators.	Ręczne składanie ułamków wraz z licznikami.
+	Sets figures small and lowered below the baseline.	Zmniejsza cyfry i opuszcza je poniżej linii bazowej.
+	Chemical formulas such as H2O and scientific notation.	Wzory chemiczne, np. H2O, i notacja naukowa.
+	Swaps characters for small raised forms the designer drew for the purpose.	Zastępuje znaki małymi podniesionymi formami, które projektant narysował do tego celu.
+	Footnote marks and exponents: they keep the weight of the text, where shrunk and raised text looks thin.	Odnośniki do przypisów i wykładniki: zachowują grubość tekstu tam, gdzie pomniejszone i podniesione znaki wyglądałyby na cienkie.
+	Swaps characters for small lowered forms the designer drew for the purpose.	Zastępuje znaki małymi opuszczonymi formami, które projektant narysował do tego celu.
+	Chemical formulas and indices, in place of shrunk and lowered text.	Wzory chemiczne i indeksy zamiast pomniejszonego i opuszczonego tekstu.
+	Raises the letters after a number, as in 1st or 2º, into small ordinal forms.	Podnosi litery po liczbie, np. 1st lub 2º, do małych form porządkowych.
+	Dates and rankings, above all in languages that write ordinals with raised letters.	Daty i miejsca w rankingach, zwłaszcza w językach zapisujących liczebniki porządkowe z podniesionymi literami.
+	Turns lowercase letters into capitals drawn about as tall as lowercase.	Zmienia małe litery w wersaliki o wysokości zbliżonej do małych liter.
+	Acronyms in running text, headings and the first words of a chapter.	Skrótowce w tekście ciągłym, nagłówki i pierwsze słowa rozdziału.
+	Turns capital letters into small capitals.	Zmienia wielkie litery w kapitaliki.
+	Together with small capitals, to set a word or an acronym all in small capitals.	Razem z kapitalikami pozwala zapisać całe słowo lub skrótowiec kapitalikami.
+	Turns lowercase letters into capitals smaller still than small capitals, close to the height of lowercase.	Zmienia małe litery w wersaliki jeszcze mniejsze od kapitalików, zbliżone do wysokości małych liter.
+	Fonts with short lowercase, where small capitals still look too large.	Czcionki o niskich małych literach, w których zwykłe kapitaliki nadal wyglądają na zbyt duże.
+	Turns capital letters into petite capitals.	Zmienia wielkie litery w małe kapitaliki.
+	Together with petite capitals, to set a word all in petite capitals.	Razem z małymi kapitalikami pozwala zapisać nimi całe słowo.
+	Moves brackets, hyphens, colons and similar marks up to suit capitals.	Przesuwa nawiasy, łączniki, dwukropki i podobne znaki w górę, aby pasowały do wersalików.
+	Text in capitals and figures among capitals, such as (NEW) or 10:30.	Tekst wersalikami i cyfry wśród wersalików, np. (NEW) lub 10:30.
+	Swaps in capitals drawn for large sizes, often finer than the text capitals.	Podstawia wersaliki zaprojektowane do dużych rozmiarów, często subtelniejsze od wersalików tekstowych.
+	Headlines and display lines set large in capitals.	Nagłówki i duże napisy ozdobne składane wersalikami.
+	Joins letters that would collide, such as fi and fl, into one shape.	Łączy w jeden kształt litery, które mogłyby na siebie zachodzić, np. fi i fl.
+	Leave on for text. Turn off for letter-spaced text, or where each character must stay separate.	Pozostaw włączone dla tekstu. Wyłącz przy zwiększonych odstępach między literami lub gdy każdy znak musi pozostać oddzielny.
+	Joins letters into one shape only where the letters around them call for it.	Łączy litery w jeden kształt tylko wtedy, gdy wymagają tego otaczające je litery.
+	Leave on for text. Turn off where a join looks wrong in a word.	Pozostaw włączone dla tekstu. Wyłącz, gdy połączenie źle wygląda w wyrazie.
+	Joins letters into decorative ligatures, such as ct or st, that the font offers as an extra.	Łączy litery w ozdobne ligatury, np. ct lub st, oferowane przez czcionkę jako dodatek.
+	Display type, invitations and period styles, used sparingly.	Typografia ozdobna, zaproszenia i style historyczne; stosuj oszczędnie.
+	Joins letters into ligatures from older printing.	Łączy litery w ligatury używane dawniej w drukarstwie.
+	Period settings and reproductions of historical texts.	Skład w stylu epokowym i reprodukcje tekstów historycznych.
+	Swaps a shape for another depending on the letters around it: joining script letters, or building arrows from -> and =>.	Zastępuje kształt innym zależnie od otaczających liter, np. łączy litery pisma odręcznego lub tworzy strzałki z -> i =>.
+	Leave on in most cases. Turn off where every character must show as typed, as in source code.	Pozostaw włączone w większości przypadków. Wyłącz tam, gdzie każdy znak musi wyglądać tak, jak go wpisano, np. w kodzie źródłowym.
+	Swaps in alternate shapes the designer drew for some characters.	Podstawia alternatywne kształty zaprojektowane dla niektórych znaków.
+	Changing the tone of a headline or a logo without changing the font.	Zmiana charakteru nagłówka lub logo bez zmiany czcionki.
+	Swaps in letters with long, flourished strokes.	Podstawia litery z długimi ozdobnymi pociągnięciami.
+	The first or last letter of a display line, an initial or a monogram.	Pierwsza lub ostatnia litera ozdobnego napisu, inicjał lub monogram.
+	Swaps in flourished letters only where the letters around them leave room.	Podstawia ozdobne litery tylko tam, gdzie otaczające je litery pozostawiają wystarczająco dużo miejsca.
+	Script display type, where flourishes should show at word ends without colliding.	Ozdobne pismo odręczne, w którym zakończenia wyrazów powinny mieć zdobienia bez nakładania się.
+	Swaps in letter shapes from older printing, such as the long s.	Podstawia kształty liter ze starego drukarstwa, np. długie s.
+	Swaps characters for forms in circles, boxes or other frames.	Zastępuje znaki formami w kółkach, ramkach lub innych obramowaniach.
+	Numbered callouts, steps and labels in diagrams.	Numerowane odsyłacze, kroki i etykiety na schematach.
+	Moves particular pairs of letters, such as AV or To, closer or apart so the spacing looks even.	Zbliża lub oddala wybrane pary liter, np. AV lub To, aby odstępy wyglądały równomiernie.
+	Leave on for almost everything. Turn off only to check the spacing itself.	Pozostaw włączone niemal zawsze. Wyłącz tylko po to, aby sprawdzić same odstępy.
+	Swaps in a group of alternate shapes the designer made into one set.	Podstawia grupę alternatywnych kształtów, które projektant połączył w jeden zestaw.
+	Giving text a different character, such as rounder letters or simpler figures. Tick it and compare to see what changes.	Nadawanie tekstowi innego charakteru, np. bardziej zaokrąglonych liter lub prostszych cyfr. Zaznacz i porównaj, aby zobaczyć różnicę.
+	Swaps in an alternate shape for one character or a few related ones.	Podstawia alternatywny kształt pojedynczego znaku lub kilku powiązanych znaków.
+	Picking the form of a single letter, such as a single-storey a, without changing the rest.	Wybór formy pojedynczej litery, np. jednopiętrowego a, bez zmieniania pozostałych.
+	A feature the font's designer added. Its tag doesn't say what it does here.	Funkcja dodana przez projektanta czcionki. Jej tag nie opisuje tutaj jej działania.
+	Tick it and compare Without and With to see what it changes.	Zaznacz ją i porównaj warianty bez funkcji i z funkcją, aby zobaczyć różnicę.
+@plural	{n} axis in {family}|{n} axes in {family}	{n} oś w rodzinie {family}|{n} osie w rodzinie {family}|{n} osi w rodzinie {family}
+	CSS for the axis values	CSS wartości osi
+	These are the fonts on this computer	To czcionki na tym komputerze
+	Add your own fonts from a folder, or find free fonts to download.	Dodaj własne czcionki z folderu lub znajdź bezpłatne czcionki do pobrania.
+	Add a folder of your fonts	Dodaj folder z własnymi czcionkami
+	Browse free fonts	Przeglądaj bezpłatne czcionki
+	No fonts match these rules	Żadna czcionka nie spełnia tych reguł
+	Change the rules to find more fonts.	Zmień reguły, aby znaleźć więcej czcionek.
+	No fonts match these filters	Żadna czcionka nie pasuje do tych filtrów
+	Clear them to see every font here.	Wyczyść filtry, aby zobaczyć wszystkie czcionki.
+	No fonts match “{search}”	Brak czcionek pasujących do „{search}”
+	Check the spelling, or try other words.	Sprawdź pisownię lub spróbuj innych słów.
+@plural	{n} symbol, maths or emoji font is hidden here. You can show such fonts in Settings › Library.|{n} symbol, maths and emoji fonts are hidden here. You can show such fonts in Settings › Library.	Ukryto tutaj {n} czcionkę symboli, matematyczną lub emoji. Możesz wyświetlić takie czcionki w Ustawienia › Biblioteka.|Ukryto tutaj {n} czcionki symboli, matematyczne lub emoji. Możesz wyświetlić takie czcionki w Ustawienia › Biblioteka.|Ukryto tutaj {n} czcionek symboli, matematycznych lub emoji. Możesz wyświetlić takie czcionki w Ustawienia › Biblioteka.
+	No font can draw this text	Żadna czcionka nie może wyświetlić tego tekstu
+	Show the fonts anyway, dimmed, or change the sample text.	Mimo to pokaż czcionki w przyciemnieniu lub zmień tekst próbki.
+	This folder can't be reached	Ten folder jest niedostępny
+	Its fonts come back when it can.	Jego czcionki powrócą, gdy znów będzie dostępny.
+	Allow font downloads	Zezwalaj na pobieranie czcionek
+	Every Craft app shares this setting. Installing fonts from Google Fonts, Noto and Craft Fonts needs it.	Wszystkie aplikacje Craft współdzielą to ustawienie. Jest ono wymagane do instalowania czcionek z Google Fonts, Noto i Craft Fonts.
+	This copy of FontCraft keeps the setting in its own folder. Installing fonts from Google Fonts, Noto and Craft Fonts needs it.	Ta kopia FontCraft przechowuje ustawienie we własnym folderze. Jest ono wymagane do instalowania czcionek z Google Fonts, Noto i Craft Fonts.
+	Show font previews	Pokaż podgląd czcionek
+	Fonts you haven't installed show a sample from the font preview server. To show your own sample text in them, FontCraft can send the server the characters in that text.	Czcionki, których nie zainstalowano, wyświetlają próbkę z serwera podglądu czcionek. Aby pokazać w nich własny tekst próbki, FontCraft może wysłać znaki z tego tekstu na serwer.
+	Font preview server	Serwer podglądu czcionek
+	Leave it empty to use the suite's server. Previews come from this server, and installs try it first.	Pozostaw puste, aby użyć serwera pakietu. Z tego serwera pochodzą podglądy, a podczas instalacji jest on sprawdzany w pierwszej kolejności.
+	Set by the {name} environment variable.	Ustawiono przez zmienną środowiskową {name}.
+	The {name} environment variable names an address that can't be used: {address}. No previews show until it is changed or removed.	Zmienna środowiskowa {name} wskazuje adres, którego nie można użyć: {address}. Podglądy nie będą wyświetlane, dopóki adres nie zostanie zmieniony lub usunięty.
+	No font preview server is set, so fonts you haven't installed show no previews.	Nie ustawiono serwera podglądu czcionek, więc niezainstalowane czcionki nie mają podglądu.
+	The address wasn't saved: {error}	Nie zapisano adresu: {error}
+	The setting couldn't be changed: {error}	Nie udało się zmienić ustawienia: {error}
+	All alternates	Wszystkie warianty
+	Stacked fractions	Ułamki piętrowe
+	Kerning for proportional East Asian widths	Kerning proporcjonalnych znaków wschodnioazjatyckich
+	Punctuation spacing in context	Kontekstowe odstępy interpunkcyjne
+	Centred East Asian punctuation	Wyśrodkowana interpunkcja wschodnioazjatycka
+	Capital spacing	Odstępy wersalików
+	Dotless forms	Formy bez kropek
+	Expert forms	Formy specjalistyczne
+	Line-end alternates	Warianty końca wiersza
+	Flattened accents	Spłaszczone znaki diakrytyczne
+	Full-width forms	Formy pełnoszerokie
+	Half-width punctuation	Interpunkcja o połowie szerokości
+	Kana for horizontal text	Kana do tekstu poziomego
+	Hanja to Hangul	Hanja na hangul
+	Hojo kanji forms	Formy kanji Hojo
+	Half-width forms	Formy o połowie szerokości
+	Italic forms	Formy kursywne
+	Justification alternates	Warianty do justowania
+	JIS 1978 forms	Formy JIS 1978
+	JIS 1983 forms	Formy JIS 1983
+	JIS 1990 forms	Formy JIS 1990
+	JIS 2004 forms	Formy JIS 2004
+	Optical left edge	Optyczna lewa krawędź
+	Optical right edge	Optyczna prawa krawędź
+	Optical edges	Krawędzie optyczne
+	Mathematical Greek	Greckie znaki matematyczne
+	NLC kanji forms	Formy kanji NLC
+	Ornaments	Ornamenty
+	Proportional East Asian spacing	Proporcjonalne odstępy wschodnioazjatyckie
+	Proportional kana	Proporcjonalna kana
+	Proportional widths	Szerokości proporcjonalne
+	Quarter-width forms	Formy o ćwierci szerokości
+	Random alternates	Warianty losowe
+	Ruby forms	Formy zapisu ruby
+	Optical size range	Zakres rozmiaru optycznego
+	Simplified forms	Formy uproszczone
+	Maths script sizes	Rozmiary indeksów matematycznych
+	Traditional name forms	Tradycyjne formy nazw
+	Traditional forms	Formy tradycyjne
+	Third-width forms	Formy o jednej trzeciej szerokości
+	Unicase	Jednolita wielkość liter
+	Alternate vertical spacing	Alternatywne odstępy pionowe
+	Vertical kerning for proportional forms	Kerning pionowy form proporcjonalnych
+	Vertical punctuation spacing in context	Kontekstowe odstępy interpunkcyjne w pionie
+	Vertical forms	Formy pionowe
+	Half-height vertical punctuation	Interpunkcja pionowa o połowie wysokości
+	Kana for vertical text	Kana do tekstu pionowego
+	Vertical kerning	Kerning pionowy
+	Proportional vertical spacing	Proporcjonalne odstępy pionowe
+	Vertical forms and rotation	Formy pionowe i obrót
+	Vertical forms for rotation	Formy pionowe do obracania
+	Unnamed feature	Funkcja bez nazwy
+	Gathers every alternate shape the font has for a character, so a layout app can offer them one by one.	Zbiera wszystkie alternatywne kształty danego znaku dostępne w czcionce, tak aby aplikacja do składu mogła je oferować pojedynczo.
+	Picking one alternate by hand in a layout app. Ticked here, it shows the first alternate of each character.	Ręczny wybór wariantu w aplikacji do składu. Po zaznaczeniu tutaj pokazuje pierwszy wariant każdego znaku.
+	Turns figures around a slash, such as 3/4, into a fraction with the figures stacked over a level bar.	Zamienia liczbę zapisaną z ukośnikiem, np. 3/4, na ułamek, w którym licznik i mianownik są umieszczone nad i pod poziomą kreską.
+	Recipes and measurements set large, where a stacked fraction reads better than a slanted one.	Przepisy i wymiary zapisane dużą czcionką, w których ułamek piętrowy jest czytelniejszy od ułamka ukośnego.
+	Adds a little space around capital letters, so words in capitals don't look cramped.	Dodaje nieco odstępu wokół wielkich liter, dzięki czemu wyrazy zapisane wersalikami nie wyglądają na zbyt ścieśnione.
+	Headings, labels and acronyms set all in capitals.	Nagłówki, etykiety i skrótowce zapisane w całości wersalikami.
+	Swaps i and j for forms without their dot, so an accent can sit in its place.	Zamienia i oraz j na formy bez kropek, dzięki czemu na miejscu kropki może znaleźć się znak diakrytyczny.
+	Mathematical notation, and text that puts accents over i and j.	Notacja matematyczna i tekst ze znakami diakrytycznymi nad i oraz j.
+	Swaps in a different form for the last letter of a line.	Podstawia inną formę ostatniej litery w wierszu.
+	Justified display text, and scripts with their own shapes for the end of a line.	Justowany tekst ozdobny i pisma z własnymi kształtami znaków na końcu wiersza.
+	Swaps in flatter accents for capital letters, so accented capitals fit under the line above.	Podstawia bardziej płaskie znaki diakrytyczne dla wielkich liter, tak aby mieściły się pod tekstem w poprzednim wierszu.
+	Tightly spaced headlines in capitals with accented letters.	Ciasno rozmieszczone nagłówki wersalikami z literami ze znakami diakrytycznymi.
+	Swaps characters for italic forms kept in the same font.	Zastępuje znaki formami kursywnymi zapisanymi w tej samej czcionce.
+	Fonts, often for East Asian text, that carry italic Latin letters inside the upright font.	Czcionki, często do tekstu wschodnioazjatyckiego, zawierające łacińskie litery kursywne wewnątrz czcionki prostej.
+	Swaps in wider or narrower forms of some letters, so a justified line fills its width more evenly.	Podstawia szersze lub węższe formy niektórych liter, tak aby justowany wiersz równomierniej wypełniał dostępną szerokość.
+	Justified text, above all in scripts such as Arabic whose letters can stretch.	Tekst justowany, przede wszystkim w pismach takich jak arabskie, których litery można wydłużać.
+	Moves characters at the edge of a line a little past the margin, so the edge looks straight to the eye.	Przesuwa znaki na brzegu wiersza nieco poza margines, tak aby krawędź wydawała się optycznie prosta.
+	Display text and pull quotes, where quotation marks and hyphens at the margin make the edge look ragged.	Tekst ozdobny i cytaty wyróżnione, w których cudzysłowy i łączniki na marginesie sprawiają wrażenie nierównej krawędzi.
+	Swaps Greek letters for the forms used in mathematics.	Zastępuje greckie litery formami stosowanymi w matematyce.
+	Formulas and scientific text.	Wzory i tekst naukowy.
+	Swaps characters for decorative ornaments the font carries.	Zastępuje znaki dekoracyjnymi ornamentami zawartymi w czcionce.
+	Borders, dividers and decoration in display and invitation work.	Obramowania, separatory i zdobienia w typografii ozdobnej i zaproszeniach.
+	Picks one of several forms of a letter at random, so repeated letters don't look identical.	Losowo wybiera jedną z kilku form litery, aby powtarzające się litery nie wyglądały identycznie.
+	Script and handwriting fonts, to make text look written by hand.	Czcionki pisma odręcznego i kaligraficznego, dzięki którym tekst wygląda jak napisany ręcznie.
+	Swaps in forms of maths symbols drawn for small raised and lowered positions.	Podstawia formy symboli matematycznych zaprojektowane do małych indeksów górnych i dolnych.
+	Exponents and indices in mathematical formulas.	Wykładniki i indeksy we wzorach matematycznych.
+	Draws capitals and lowercase at one height, mixing the two into a single case.	Rysuje wersaliki i małe litery na jednej wysokości, łącząc je w jednolity zestaw.
+	Logos, headlines and display lines with a playful, even look.	Logo, nagłówki i napisy ozdobne o swobodnym i równym wyglądzie.
+	Swaps in forms used in Chinese, Japanese or Korean typesetting, such as other widths, other spacing or shapes for vertical text.	Podstawia formy używane w składzie chińskim, japońskim lub koreańskim, np. inne szerokości, odstępy lub kształty do tekstu pionowego.
+	East Asian text that calls for these forms. Tick it and compare Without and With to see what it changes.	Tekst wschodnioazjatycki wymagający tych form. Zaznacz funkcję i porównaj warianty bez funkcji i z funkcją, aby zobaczyć różnicę.
+	The rest are installed on this computer.	Pozostałe są zainstalowane na tym komputerze.
+	Remove Folder	Usuń folder
+	Leave it empty to use the suite's server, {address}. Previews come from this server, and installs try it first.	Pozostaw puste, aby użyć serwera pakietu ({address}). Z tego serwera pochodzą podglądy, a podczas instalacji jest on sprawdzany w pierwszej kolejności.
+	More actions for {family}	Więcej działań dla rodziny {family}
+@plural	{n} style couldn't be activated or deactivated|{n} styles couldn't be activated or deactivated	Nie udało się aktywować lub dezaktywować {n} odmiany|Nie udało się aktywować lub dezaktywować {n} odmian|Nie udało się aktywować lub dezaktywować {n} odmian
+	Activate {style}	Aktywuj odmianę {style}
+	Deactivate {style}	Dezaktywuj odmianę {style}
+	Couldn't be activated or deactivated. {reason}	Nie udało się aktywować lub dezaktywować. {reason}
+	Not active yet: its file can't be reached.	Jeszcze nieaktywna: jej plik jest niedostępny.
+	Another font with the same name is already in use.	Inna czcionka o tej samej nazwie jest już używana.
+	The system has its own font with this name.	System ma własną czcionkę o tej nazwie.
+	The system says the font file is damaged.	System zgłasza, że plik czcionki jest uszkodzony.
+	The system couldn't use the font file: {reason}	System nie mógł użyć pliku czcionki: {reason}
+	Can't show {file} in its folder: the file is gone.	Nie można pokazać pliku {file} w jego folderze: plik już nie istnieje.
+	Removing a folder leaves its files where they are.	Usunięcie folderu z biblioteki pozostawia jego pliki na miejscu.
+	No folders yet.	Brak folderów.
+	Remove {folder}	Usuń {folder}
+	Show hidden fonts	Pokaż ukryte czcionki
+	Fonts in files and folders whose names start with a dot.	Czcionki w plikach i folderach, których nazwy zaczynają się kropką.
+	Show fonts installed on this computer	Pokaż czcionki zainstalowane na tym komputerze
+	Off leaves them out of All Fonts and the counts. The fonts in your folders still show.	Wyłączenie pomija je w widoku Wszystkie czcionki i w licznikach. Czcionki w Twoich folderach są nadal wyświetlane.
+	Show symbol, maths and emoji fonts	Pokaż czcionki symboli, matematyczne i emoji
+	Off keeps them out of All Fonts and Recently Added unless you pick their category in the filters or search for it, as in category:emoji.	Wyłączenie pomija je w widokach Wszystkie czcionki i Ostatnio dodane, chyba że wybierzesz ich kategorię w filtrach lub ją wyszukasz, np. category:emoji.
+	Import folder	Folder importu
+	Fonts you import or drop on the window are copied into this folder. A folder outside the library is added to it. With none chosen, FontCraft uses its own folder, shown here.	Czcionki importowane lub upuszczane na okno są kopiowane do tego folderu. Jeśli wybrany folder nie należy jeszcze do biblioteki, FontCraft go do niej doda. Jeśli nie wybrano folderu, FontCraft używa własnego, pokazanego tutaj.
+	(FontCraft’s own folder)	(własny folder FontCraft)
+	Choose the Standard Font Folder	Wybierz standardowy folder czcionek
+	Use as Standard Folder	Użyj jako folderu standardowego
+	Stop Using as Standard Folder	Przestań używać jako folderu standardowego
+	Standard folder	Folder standardowy
+	Upper-Case Alphabet	Alfabet wielkimi literami
+	Lower-Case Alphabet	Alfabet małymi literami
+	Numerals and Punctuation	Cyfry i interpunkcja
+	Right to Left	Od prawej do lewej
+	Persian	Perskie
+	Arabic and Latin	Arabskie i łacińskie
+	Justify, Last Line at Start	Wyjustuj, ostatni wiersz od początku
+	Justify, Last Line Centred	Wyjustuj, ostatni wiersz wyśrodkowany
+	Justify, Last Line at End	Wyjustuj, ostatni wiersz na końcu
+	Start-up	Uruchamianie
+	Start at sign-in	Uruchamiaj przy logowaniu
+	FontCraft opens when you log in and turns your active fonts back on.	FontCraft otwiera się przy logowaniu i ponownie włącza aktywne czcionki.
+	FontCraft opens when you sign in to this computer.	FontCraft otwiera się przy logowaniu do tego komputera.
+	FontCraft starts in the system tray when you sign in to this computer.	FontCraft uruchamia się w zasobniku systemowym przy logowaniu do tego komputera.
+	Close to system tray	Zamykaj do zasobnika systemowego
+	Closing the window keeps FontCraft running. To quit, right-click its icon in the system tray, or use File › Quit.	Zamknięcie okna pozostawia FontCraft uruchomiony. Aby zakończyć działanie, kliknij prawym przyciskiem jego ikonę w zasobniku systemowym lub wybierz Plik › Zakończ.
+	FontCraft starts in the menu bar when you log in and turns your active fonts back on.	FontCraft uruchamia się na pasku menu po zalogowaniu i ponownie włącza aktywne czcionki.
+	Close to menu bar	Zamykaj do paska menu
+	Closing the window keeps FontCraft running, with its icon in the menu bar and not in the Dock. To quit, click that icon and choose Quit FontCraft, or press ⌘Q.	Zamknięcie okna pozostawia FontCraft uruchomiony, z ikoną na pasku menu zamiast w Docku. Aby zakończyć działanie, kliknij tę ikonę i wybierz Zakończ FontCraft lub naciśnij ⌘Q.
+	Show FontCraft	Pokaż FontCraft
+	Quit FontCraft	Zakończ FontCraft
+	Deactivate All Fonts	Dezaktywuj wszystkie czcionki
+	This installation of FontCraft can't start at sign-in.	Ta instalacja FontCraft nie może uruchamiać się przy logowaniu.
+	Start at sign-in couldn't be changed: {error}	Nie udało się zmienić ustawienia uruchamiania przy logowaniu: {error}
+	Look	Wygląd
+	x-height	Wysokość x
+	Thin	Bardzo cienka
+	Extra Light	Wyjątkowo lekka
+	Semibold	Półgruba
+	Extra Bold	Wyjątkowo gruba
+	Ultra Condensed	Ultrawąska
+	Extra Condensed	Wyjątkowo wąska
+	Semi Condensed	Półwąska
+	Semi Expanded	Półszeroka
+	Expanded	Szeroka
+	Extra Expanded	Wyjątkowo szeroka
+	Ultra Expanded	Ultraszeroka
+	Very small	Bardzo mała
+	Very large	Bardzo duża
+	Very high	Bardzo wysoka
+	{from} to {to}	Od {from} do {to}
+@plural	{n} font can't be measured|{n} fonts can't be measured	Nie można zmierzyć {n} czcionki|Nie można zmierzyć {n} czcionek|Nie można zmierzyć {n} czcionek
+	is below	jest poniżej
+	is above	jest powyżej
+	Copy CSS @font-face	Kopiuj CSS @font-face
+	Copied the CSS @font-face rules	Skopiowano reguły CSS @font-face
+	Export to Folder…	Eksportuj do folderu…
+	Export Web Font Kit…	Eksportuj zestaw czcionek internetowych…
+	Export the Collection to a Folder	Eksportuj kolekcję do folderu
+	Make a Web Font Kit in a Folder	Utwórz zestaw czcionek internetowych w folderze
+	Exporting fonts: {done} of {total}…	Eksportowanie czcionek: {done} z {total}…
+@plural	{n} font file|{n} font files	{n} plik czcionki|{n} pliki czcionek|{n} plików czcionek
+@plural	{n} licence file|{n} licence files	{n} plik licencji|{n} pliki licencji|{n} plików licencji
+	Copied {fonts} of {collection} to {folder}.	Skopiowano {fonts} z kolekcji {collection} do folderu {folder}.
+	Copied {fonts} and {licences} of {collection} to {folder}.	Skopiowano {fonts} i {licences} z kolekcji {collection} do folderu {folder}.
+	Made a web font kit of {collection} in {folder}: {fonts} as WOFF2 and their @font-face rules in fonts.css.	Utworzono zestaw czcionek internetowych kolekcji {collection} w folderze {folder}: {fonts} w formacie WOFF2 oraz ich reguły @font-face w pliku fonts.css.
+	Nothing of {collection} could be exported to {folder}.	Nie udało się wyeksportować niczego z kolekcji {collection} do folderu {folder}.
+@plural	{n} font of the collection is missing from the library.|{n} fonts of the collection are missing from the library.	W bibliotece brakuje {n} czcionki z kolekcji.|W bibliotece brakuje {n} czcionek z kolekcji.|W bibliotece brakuje {n} czcionek z kolekcji.
+	Not exported: {file} ({why})	Nie wyeksportowano: {file} ({why})
+	a font collection file, which WOFF2 can't hold	plik kolekcji czcionek, którego format WOFF2 nie obsługuje
+	a WOFF file, which can't be turned into WOFF2 here	plik WOFF, którego nie można tutaj przekonwertować na WOFF2
+	System fonts and the font store's fonts can't be moved: only fonts in the library's folders can.	Czcionek systemowych ani czcionek ze sklepu nie można przenosić. Można przenosić jedynie czcionki z folderów biblioteki.
+	Move to Trash	Przenieś do Kosza
+	Move to Recycle Bin	Przenieś do Kosza systemu Windows
+	Move {what} ({files}) to the Trash?	Przenieść {what} ({files}) do Kosza?
+	Move {what} ({files}) to the Recycle Bin?	Przenieść {what} ({files}) do Kosza systemu Windows?
+@plural	{n} file|{n} files	{n} plik|{n} pliki|{n} plików
+	Some of these files also hold other families' fonts, which go with them.	Niektóre z tych plików zawierają też czcionki innych rodzin, które zostaną przeniesione wraz z nimi.
+@plural	{n} active font will be deactivated first.|{n} active fonts will be deactivated first.	Najpierw zdezaktywowana zostanie {n} aktywna czcionka.|Najpierw zdezaktywowane zostaną {n} aktywne czcionki.|Najpierw zdezaktywowanych zostanie {n} aktywnych czcionek.
+	Their system fonts and the font store's fonts stay where they are.	Ich czcionki systemowe i czcionki ze sklepu pozostają na miejscu.
+	Their files in other folders stay where they are.	Ich pliki w innych folderach pozostają na miejscu.
+	None of these fonts has a file in this folder, so there is nothing to move.	Żadna z tych czcionek nie ma pliku w tym folderze, więc nie ma czego przenieść.
+@plural	{n} file stays where it is: it is installed in the system.|{n} files stay where they are: they are installed in the system.	{n} plik pozostaje na miejscu: jest zainstalowany w systemie.|{n} pliki pozostają na miejscu: są zainstalowane w systemie.|{n} plików pozostaje na miejscu: są zainstalowane w systemie.
+@plural	{n} file stays where it is: a font in it is also active from a file that stays.|{n} files stay where they are: fonts in them are also active from files that stay.	{n} plik pozostaje na miejscu: zawarta w nim czcionka jest też aktywna z pliku, który pozostaje na miejscu.|{n} pliki pozostają na miejscu: zawarte w nich czcionki są też aktywne z plików, które pozostają na miejscu.|{n} plików pozostaje na miejscu: zawarte w nich czcionki są też aktywne z plików, które pozostają na miejscu.
+@plural	{n} file stays where it is: its folder can't be reached now.|{n} files stay where they are: their folders can't be reached now.	{n} plik pozostaje na miejscu: jego folder jest teraz niedostępny.|{n} pliki pozostają na miejscu: ich foldery są teraz niedostępne.|{n} plików pozostaje na miejscu: ich foldery są teraz niedostępne.
+	Files that can't be reached	Pliki niedostępne
+@plural	{n} file is already being moved.|{n} files are already being moved.	{n} plik jest już przenoszony.|{n} pliki są już przenoszone.|{n} plików jest już przenoszonych.
+	Files that move, by folder:	Pliki do przeniesienia według folderów:
+	Nothing was moved, because the system may still be using these files. {reason}	Niczego nie przeniesiono, ponieważ system może nadal używać tych plików. {reason}
+	Some of these fonts are active and can't be deactivated now, so nothing was moved: {reason}	Niektóre z tych czcionek są aktywne i nie można ich teraz dezaktywować, więc niczego nie przeniesiono: {reason}
+@plural	Moved {n} file to the Trash.|Moved {n} files to the Trash.	Przeniesiono {n} plik do Kosza.|Przeniesiono {n} pliki do Kosza.|Przeniesiono {n} plików do Kosza.
+@plural	Moved {n} file to the Recycle Bin.|Moved {n} files to the Recycle Bin.	Przeniesiono {n} plik do Kosza systemu Windows.|Przeniesiono {n} pliki do Kosza systemu Windows.|Przeniesiono {n} plików do Kosza systemu Windows.
+	Some Files Were Not Moved	Nie przeniesiono niektórych plików
+@plural	{n} file stayed where it was:|{n} files stayed where they were:	{n} plik pozostał na miejscu:|{n} pliki pozostały na miejscu:|{n} plików pozostało na miejscu:
+	it is still active	nadal jest aktywny
+	it is installed in the system	jest zainstalowany w systemie
+	it has changed since you were asked	zmienił się od chwili potwierdzenia
+	the move ended early	przenoszenie zakończyło się przedwcześnie
+	FontCraft can't tell yet which fonts are active.	FontCraft nie może jeszcze określić, które czcionki są aktywne.
+	Font activation has stopped working. Start FontCraft again.	Aktywacja czcionek przestała działać. Uruchom ponownie FontCraft.
+@plural	{n} font in these files was deactivated for the move and is still off.|{n} fonts in these files were deactivated for the move and are still off.	{n} czcionka w tych plikach została zdezaktywowana na czas przenoszenia i nadal jest nieaktywna.|{n} czcionki w tych plikach zostały zdezaktywowane na czas przenoszenia i nadal są nieaktywne.|{n} czcionek w tych plikach zostało zdezaktywowanych na czas przenoszenia i nadal są nieaktywne.
+	Hidden copies	Ukryte kopie
+	In use	W użyciu
+	Not in use	Nieużywana
+	Use This Copy	Użyj tej kopii
+	Hide This Copy	Ukryj tę kopię
+@plural	{n} font wasn't activated: its file is gone.|{n} fonts weren't activated: their files are gone.	Nie aktywowano {n} czcionki: jej plik nie istnieje.|Nie aktywowano {n} czcionek: ich pliki nie istnieją.|Nie aktywowano {n} czcionek: ich pliki nie istnieją.
+@plural	{n} font is active from another of its files: the one asked for couldn't be used.|{n} fonts are active from another of their files: the ones asked for couldn't be used.	{n} czcionka jest aktywna z innego pliku: nie można było użyć żądanego pliku.|{n} czcionki są aktywne z innych plików: nie można było użyć żądanych plików.|{n} czcionek jest aktywnych z innych plików: nie można było użyć żądanych plików.
+	Copy in {folder}	Kopia w folderze {folder}
+	Hidden copy in {folder}	Ukryta kopia w folderze {folder}
+@plural	{n} wanted style is held back: its font file is damaged.|{n} wanted styles are held back: their font files are damaged.	{n} wybrana odmiana jest wstrzymana: jej plik czcionki jest uszkodzony.|{n} wybrane odmiany są wstrzymane: ich pliki czcionek są uszkodzone.|{n} wybranych odmian jest wstrzymanych: ich pliki czcionek są uszkodzone.
+	Activation error	Błąd aktywacji
+@plural	{n} style couldn't be activated or deactivated.|{n} styles couldn't be activated or deactivated.	Nie udało się aktywować lub dezaktywować {n} odmiany.|Nie udało się aktywować lub dezaktywować {n} odmian.|Nie udało się aktywować lub dezaktywować {n} odmian.
+@plural	{n} wanted style is held back: it would replace a font that comes with the system.|{n} wanted styles are held back: they would replace fonts that come with the system.	{n} wybrana odmiana jest wstrzymana: zastąpiłaby czcionkę dostarczaną z systemem.|{n} wybrane odmiany są wstrzymane: zastąpiłyby czcionki dostarczane z systemem.|{n} wybranych odmian jest wstrzymanych: zastąpiłyby czcionki dostarczane z systemem.
+	File missing	Brak pliku
+@plural	{n} wanted style can't be activated: its file can't be reached. Reconnect its drive or folder, or deactivate it.|{n} wanted styles can't be activated: their files can't be reached. Reconnect their drive or folder, or deactivate them.	Nie można aktywować {n} wybranej odmiany: jej plik jest niedostępny. Podłącz ponownie dysk lub folder albo zdezaktywuj ją.|Nie można aktywować {n} wybranych odmian: ich pliki są niedostępne. Podłącz ponownie ich dyski lub foldery albo zdezaktywuj je.|Nie można aktywować {n} wybranych odmian: ich pliki są niedostępne. Podłącz ponownie ich dyski lub foldery albo zdezaktywuj je.
+	Duplicates	Duplikaty
+@plural	The same font is in {n} file of the library. Keep one copy and remove the others.|The same font is in {n} files of the library. Keep one copy and remove the others.	Ta sama czcionka znajduje się w {n} pliku biblioteki. Zachowaj jedną kopię, a pozostałe usuń.|Ta sama czcionka znajduje się w {n} plikach biblioteki. Zachowaj jedną kopię, a pozostałe usuń.|Ta sama czcionka znajduje się w {n} plikach biblioteki. Zachowaj jedną kopię, a pozostałe usuń.
+	Import Fonts	Importuj czcionki
+	Choose a Standard Font Folder	Wybierz standardowy folder czcionek
+	Where should imported fonts go?	Gdzie umieścić importowane czcionki?
+	Imported fonts are copied into the standard font folder. Choose one now and it becomes the standard folder; you can change it in Settings › Library.	Importowane czcionki są kopiowane do standardowego folderu czcionek. Wybierz teraz folder, aby stał się standardowym; możesz go zmienić w Ustawienia › Biblioteka.
+	Choose Folder…	Wybierz folder…
+	Fonts Already in the Library	Czcionki już w bibliotece
+@plural	{n} font you are importing is already in the library.|{n} fonts you are importing are already in the library.	{n} importowana czcionka jest już w bibliotece.|{n} importowane czcionki są już w bibliotece.|{n} importowanych czcionek jest już w bibliotece.
+	{file}: in the library at {existing}	{file}: w bibliotece pod adresem {existing}
+	What to do with them	Co z nimi zrobić
+	Keep both: copy the new one with a number after its name	Zachowaj obie: skopiuj nową z numerem na końcu nazwy
+	Copy it into this folder too	Skopiuj także do tego folderu
+	Use the font already in the library	Użyj czcionki z biblioteki
+	Replace the file in the import folder	Zastąp plik w folderze importu
+	Skip them	Pomiń je
+@plural	Imported {n} font into {folder}.|Imported {n} fonts into {folder}.	Zaimportowano {n} czcionkę do folderu {folder}.|Zaimportowano {n} czcionki do folderu {folder}.|Zaimportowano {n} czcionek do folderu {folder}.
+	No fonts were imported.	Nie zaimportowano żadnych czcionek.
+@plural	{n} font skipped.|{n} fonts skipped.	Pominięto {n} czcionkę.|Pominięto {n} czcionki.|Pominięto {n} czcionek.
+@plural	{n} font was already in the library.|{n} fonts were already in the library.	{n} czcionka była już w bibliotece.|{n} czcionki były już w bibliotece.|{n} czcionek było już w bibliotece.
+@plural	{n} file couldn't be read as a font.|{n} files couldn't be read as fonts.	Nie udało się odczytać {n} pliku jako czcionki.|Nie udało się odczytać {n} plików jako czcionek.|Nie udało się odczytać {n} plików jako czcionek.
+@plural	{n} file isn't a font and was left out.|{n} files aren't fonts and were left out.	Pominięto {n} plik, ponieważ nie jest czcionką.|Pominięto {n} pliki, ponieważ nie są czcionkami.|Pominięto {n} plików, ponieważ nie są czcionkami.
+	{file} couldn't be copied: {error}	Nie udało się skopiować pliku {file}: {error}
+	The folder {folder} is missing, so nothing was imported.	Brak folderu {folder}, więc niczego nie zaimportowano.
+	Fonts you import or drop on the window are copied into your import folder ({folder}). Fonts dropped on a folder in the sidebar are copied into that folder. Folders you add with “Add Folder” stay where they are. You can choose another import folder in Settings › Library.	Czcionki importowane lub upuszczane na okno są kopiowane do folderu importu ({folder}). Czcionki upuszczone na folder na pasku bocznym są kopiowane do tego folderu. Foldery dodane poleceniem „Dodaj folder” pozostają na miejscu. Inny folder importu można wybrać w Ustawienia › Biblioteka.
+	Fonts you import or drop on the window are copied into the import folder, which you can choose in Settings › Library. Fonts dropped on a folder in the sidebar are copied into that folder.	Czcionki importowane lub upuszczane na okno są kopiowane do folderu importu, który można wybrać w Ustawienia › Biblioteka. Czcionki upuszczone na folder na pasku bocznym są kopiowane do tego folderu.
+	After importing	Po imporcie
+	Activate imported fonts	Aktywuj zaimportowane czcionki
+	Show a report after importing	Pokaż raport po imporcie
+	Off, the report shows only when something went wrong.	Po wyłączeniu raport pojawia się tylko w przypadku błędu.
+	Put imported fonts into a new collection (“Imported” with the date)	Umieść zaimportowane czcionki w nowej kolekcji („Zaimportowane” z datą)
+	When importing folders	Podczas importowania folderów
+	Add the folder to the library where it is (nothing is copied)	Dodaj folder do biblioteki w jego obecnym położeniu (bez kopiowania)
+	Copy all its fonts into the import folder, together	Skopiuj wszystkie jego czcionki razem do folderu importu
+	Copy its fonts into the import folder and keep its folder structure	Skopiuj jego czcionki do folderu importu i zachowaj strukturę folderów
+	Fonts already in the library	Czcionki już w bibliotece
+	Don't ask if a font is already in the library from the same place	Nie pytaj, jeśli czcionka jest już w bibliotece z tego samego miejsca
+	Don't ask if a font is already in the library	Nie pytaj, jeśli czcionka jest już w bibliotece
+	Read the font again (it may have changed)	Odczytaj czcionkę ponownie (mogła się zmienić)
+	Import the font as a duplicate	Zaimportuj czcionkę jako duplikat
+	Replace the font in the import folder with the new one	Zastąp czcionkę w folderze importu nową
+	Skip the font	Pomiń czcionkę
+	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen FontCraft asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.	„Z tego samego miejsca” oznacza, że importowany plik to ten sam plik, który biblioteka już odczytuje, np. czcionka w jednym z folderów biblioteki lub w folderze importu. „Już w bibliotece” oznacza, że biblioteka zawiera tę samą czcionkę w innym pliku: o tej samej zawartości albo tej samej nazwie PostScript i wersji.\nGdy FontCraft zapyta, powyższy wybór będzie domyślnie zaznaczony. Zastępowanie nadpisuje tylko pliki w folderze importu; własne pliki czcionek w innych miejscach nigdy nie są zmieniane.
+	Imported {date}	Zaimportowano {date}
+@plural	{n} font you are importing is already in the library from the same place.|{n} fonts you are importing are already in the library from the same place.	{n} importowana czcionka jest już w bibliotece z tego samego miejsca.|{n} importowane czcionki są już w bibliotece z tego samego miejsca.|{n} importowanych czcionek jest już w bibliotece z tego samego miejsca.
+	What to do with the fonts from the same place	Co zrobić z czcionkami z tego samego miejsca
+	Group styles into families	Grupuj odmiany w rodziny
+	Off lists each style on its own, named by family and style.	Po wyłączeniu każda odmiana jest wyświetlana osobno pod nazwą rodziny i odmiany.
+	Font list	Lista czcionek
+	Text alignment	Wyrównanie tekstu
+	Preview size	Rozmiar podglądu
+	Scrolling	Przewijanie
+	Font list scroll speed	Szybkość przewijania listy czcionek
+	Slow	Wolno
+	The buttons over the font list change these too.	Przyciski nad listą czcionek również zmieniają te ustawienia.
+	Families	Rodziny
+	Missing letters	Brakujące litery
+	Mark letters a font doesn't have	Oznaczaj litery, których brakuje w czcionce
+	When your sample text has letters a font lacks, they show as boxes in the theme's highlight colour, and the font's row says how many are missing. Off draws them in the interface font in the highlight colour, with no count.	Gdy tekst próbki zawiera litery, których brakuje w czcionce, są wyświetlane jako prostokąty w kolorze wyróżnienia motywu, a wiersz czcionki informuje o ich liczbie. Po wyłączeniu są rysowane czcionką interfejsu w kolorze wyróżnienia, bez podawania liczby.
+	System fonts	Czcionki systemowe
+	Folder order	Kolejność folderów
+	A to Z	Od A do Z
+	Z to A	Od Z do A
+	The order of the folders in the sidebar, by name. They follow the folders on your drive, so they can't be moved by hand.	Kolejność folderów na pasku bocznym według nazwy. Odpowiadają one folderom na dysku, więc nie można ręcznie zmieniać ich kolejności.
+	Sidebar	Pasek boczny
+	Show Collections	Pokaż kolekcje
+	Show Smart Filters	Pokaż inteligentne filtry
+	Show Tags	Pokaż etykiety
+	A hidden section keeps what is in it, and fonts can still be added to collections and tags from their menus. Making a new one yourself shows its section again.	Ukrycie sekcji zachowuje jej zawartość, a czcionki nadal można dodawać do kolekcji i etykiet z ich menu. Samodzielne utworzenie nowej kolekcji, filtru lub etykiety ponownie wyświetla odpowiednią sekcję.
+	Details panel	Panel szczegółów
+	Open the details panel when a font is selected	Otwieraj panel szczegółów po wybraniu czcionki
+	Off, Show Details or a font's menu opens it.	Po wyłączeniu otwiera go polecenie Pokaż szczegóły lub menu czcionki.
+	How the search box works: leaving words out with -, picking among words with +, and filters such as in:, is:, style: and has:.	Jak działa pole wyszukiwania: wykluczanie słów znakiem -, wybieranie spośród słów znakiem + oraz filtry takie jak in:, is:, style: i has:.
+	Fonts that are in your library's folders more than once: the same font in several files, for example in two project folders. Tick the copies you want to delete. Fonts installed on this computer are not listed.	Czcionki występujące w folderach biblioteki więcej niż raz: ta sama czcionka w kilku plikach, np. w dwóch folderach projektów. Zaznacz kopie do usunięcia. Lista nie obejmuje czcionek zainstalowanych na tym komputerze.
+@plural	{n} font|{n} fonts	{n} czcionka|{n} czcionki|{n} czcionek
+@plural	{n} extra copy|{n} extra copies	{n} dodatkowa kopia|{n} dodatkowe kopie|{n} dodatkowych kopii
+	{fonts} with {copies}	{fonts}, {copies}
+	Tick All but the Oldest Copy	Zaznacz wszystkie oprócz najstarszej kopii
+	Untick All	Usuń wszystkie zaznaczenia
+@plural	Delete {n} Ticked File…|Delete {n} Ticked Files…	Usuń {n} zaznaczony plik…|Usuń {n} zaznaczone pliki…|Usuń {n} zaznaczonych plików…
+	No font is in your library's folders more than once.	Żadna czcionka nie występuje w folderach biblioteki więcej niż raz.
+	Show {file} in its folder	Pokaż plik {file} w jego folderze
+	changed {date}	zmieniono {date}
+	The ticked files hold the last copy of {fonts}. Untick one copy of each to keep it.	Zaznaczone pliki zawierają ostatnią kopię czcionek: {fonts}. Usuń zaznaczenie jednej kopii każdej czcionki, aby ją zachować.
+	Nothing was deleted: the ticked files hold the last copy of {fonts}.	Niczego nie usunięto: zaznaczone pliki zawierają ostatnią kopię czcionek: {fonts}.
+	Nothing was deleted: these files are not fonts in your library's folders: {files}	Niczego nie usunięto: te pliki nie są czcionkami w folderach biblioteki: {files}
+	Nothing was deleted: the last deletion is still under way.	Niczego nie usunięto: poprzednie usuwanie nadal trwa.
+	Nothing was deleted: active fonts in these files can't be deactivated now. {reason}	Niczego nie usunięto: nie można teraz dezaktywować aktywnych czcionek w tych plikach. {reason}
+@plural	Deleted {n} file.|Deleted {n} files.	Usunięto {n} plik.|Usunięto {n} pliki.|Usunięto {n} plików.
+@plural	{n} file wasn't deleted.|{n} files weren't deleted.	Nie usunięto {n} pliku.|Nie usunięto {n} plików.|Nie usunięto {n} plików.
+	Files that weren't deleted	Pliki, których nie usunięto
+	{file} wasn't deleted: {error}	Nie usunięto pliku {file}: {error}
+	it is no longer there	już go tam nie ma
+	it has changed since the library read it	zmienił się od ostatniego odczytu przez bibliotekę
+	it is installed on this computer	jest zainstalowany na tym komputerze
+	it holds the last copy of {fonts}	zawiera ostatnią kopię czcionek: {fonts}
+	no other whole copy of {fonts} stays: the others are damaged, can't be read, hold too many fonts to check, or are this same file under another path	nie pozostaje żadna inna kompletna kopia czcionek: {fonts}, ponieważ pozostałe są uszkodzone, nie dają się odczytać, zawierają zbyt wiele czcionek do sprawdzenia lub są tym samym plikiem pod inną ścieżką
+	it may hold fonts that the library doesn't list, and no copy that stays is exactly the same file	może zawierać czcionki, których biblioteka nie wyświetla, a żadna z zachowywanych kopii nie jest dokładnie tym samym plikiem
+	the copies that stay couldn't be checked: {error}	nie udało się sprawdzić kopii, które mają pozostać: {error}
+	it is no longer ticked	już nie jest zaznaczony
+	Delete Fonts	Usuń czcionki
+@plural	Delete {n} duplicate font file?|Delete {n} duplicate font files?	Usunąć {n} plik z duplikatem czcionki?|Usunąć {n} pliki z duplikatami czcionek?|Usunąć {n} plików z duplikatami czcionek?
+@plural	From your folders: {n} file|From your folders: {n} files	Z Twoich folderów: {n} plik|Z Twoich folderów: {n} pliki|Z Twoich folderów: {n} plików
+	These files are deleted from your disk permanently. They don't go to the Trash, and this can't be undone.	Te pliki zostaną trwale usunięte z dysku. Nie trafią do Kosza i nie będzie można tego cofnąć.
+	These files are deleted from your disk permanently. They don't go to the Recycle Bin, and this can't be undone.	Te pliki zostaną trwale usunięte z dysku. Nie trafią do Kosza systemu Windows i nie będzie można tego cofnąć.
+@plural	{n} file will be deleted permanently. Are you sure?|{n} files will be deleted permanently. Are you sure?	{n} plik zostanie trwale usunięty. Czy na pewno?|{n} pliki zostaną trwale usunięte. Czy na pewno?|{n} plików zostanie trwale usuniętych. Czy na pewno?
+@plural	Yes, Delete {n} File|Yes, Delete {n} Files	Tak, usuń {n} plik|Tak, usuń {n} pliki|Tak, usuń {n} plików
+	Clean Font Caches	Wyczyść pamięci podręczne czcionek
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Trash, and your fonts stay as they are.	Aplikacje przechowują własne listy czcionek. Gdy w menu czcionek aplikacji brakuje czcionki, występuje ona dwukrotnie lub wygląda nieprawidłowo, zwykle pomaga wyczyszczenie pamięci podręcznej czcionek tej aplikacji. Pliki pamięci podręcznej trafią do Kosza, a czcionki pozostaną bez zmian.
+	Apps keep their own lists of your fonts. When a font is missing from an app's font menu, shows twice or looks wrong, cleaning that app's font cache usually helps. The cache files go to the Recycle Bin, and your fonts stay as they are.	Aplikacje przechowują własne listy czcionek. Gdy w menu czcionek aplikacji brakuje czcionki, występuje ona dwukrotnie lub wygląda nieprawidłowo, zwykle pomaga wyczyszczenie pamięci podręcznej czcionek tej aplikacji. Pliki pamięci podręcznej trafią do Kosza systemu Windows, a czcionki pozostaną bez zmian.
+	Looking for font caches…	Wyszukiwanie pamięci podręcznych czcionek…
+	No app font caches were found on this computer.	Nie znaleziono pamięci podręcznych czcionek aplikacji na tym komputerze.
+	Adobe apps	Aplikacje Adobe
+	The font lists of Photoshop, Illustrator, InDesign, Acrobat and other Adobe apps. Adobe Fonts stay as they are.	Listy czcionek programów Photoshop, Illustrator, InDesign, Acrobat i innych aplikacji Adobe. Adobe Fonts pozostają bez zmian.
+	The font cache of Word, Excel, PowerPoint and Outlook, with the cloud fonts Office downloaded. Office downloads them again when they are used.	Pamięć podręczna czcionek programów Word, Excel, PowerPoint i Outlook, w tym czcionki w chmurze pobrane przez Office. Office pobierze je ponownie, gdy będą używane.
+	QuarkXPress's font cache.	Pamięć podręczna czcionek programu QuarkXPress.
+	Affinity's font caches. The fonts Affinity added and your font substitutions stay as they are.	Pamięci podręczne czcionek Affinity. Czcionki dodane przez Affinity i Twoje zamienniki czcionek pozostają bez zmian.
+	Fontconfig cache	Pamięć podręczna Fontconfig
+	The font cache most apps on this computer share for your user.	Pamięć podręczna czcionek bieżącego użytkownika, z której korzysta większość aplikacji na tym komputerze.
+	Quit {apps} first: an app that is open writes its cache again.	Najpierw zamknij {apps}: otwarta aplikacja ponownie zapisuje swoją pamięć podręczną.
+	macOS font database	Baza danych czcionek macOS
+	Windows Font Cache service	Usługa pamięci podręcznej czcionek Windows
+	System fontconfig cache	Systemowa pamięć podręczna Fontconfig
+	Needs administrator rights: not cleaned here.	Wymaga uprawnień administratora: nie można jej tutaj wyczyścić.
+	Clean	Wyczyść
+	Tick the caches to clean.	Zaznacz pamięci podręczne do wyczyszczenia.
+	Moved the font caches of {apps} to the Trash.	Przeniesiono pamięci podręczne czcionek aplikacji {apps} do Kosza.
+	Moved the font caches of {apps} to the Recycle Bin.	Przeniesiono pamięci podręczne czcionek aplikacji {apps} do Kosza systemu Windows.
+	No font caches were moved.	Nie przeniesiono żadnych pamięci podręcznych czcionek.
+	Each app builds its font list again the next time it starts.	Każda aplikacja przy następnym uruchomieniu ponownie utworzy swoją listę czcionek.
+@plural	Undo can put back {n} of them.|Undo can put back {n} of them.	Cofnięcie może przywrócić {n} z nich.|Cofnięcie może przywrócić {n} z nich.|Cofnięcie może przywrócić {n} z nich.
+	Undo for this move works only until the app closes: its record can't be saved ({reason}).	Cofnięcie tego przenoszenia działa tylko do zamknięcia aplikacji: nie można zapisać jego rejestru ({reason}).
+@plural	Put back {n} file.|Put back {n} files.	Przywrócono {n} plik.|Przywrócono {n} pliki.|Przywrócono {n} plików.
+	Undo Move to Trash	Cofnij przeniesienie do Kosza
+@plural	{n} file was not put back:|{n} files were not put back:	Nie przywrócono {n} pliku:|Nie przywrócono {n} plików:|Nie przywrócono {n} plików:
+	Another window of FontCraft is working on these files. Try again in a moment.	Inne okno FontCraft pracuje na tych plikach. Spróbuj ponownie za chwilę.
+	There is nothing left to put back. Another window of FontCraft may have done it.	Nie ma już nic do przywrócenia. Mogło to zrobić inne okno FontCraft.
+	FontCraft has no data folder	FontCraft nie ma folderu danych
+	its folder can't be reached now	jego folder jest obecnie niedostępny
+	it is no longer in the Trash	nie ma go już w Koszu
+	it is no longer in the Recycle Bin	nie ma go już w Koszu systemu Windows
+	Bottom bar	Pasek dolny
+	Resize sample bar	Zmień rozmiar paska próbki
+	Print Specimen	Drukuj wzornik czcionki
+	Print Glyphs	Drukuj glify
+	Sheet	Arkusz
+	This style	Ta odmiana
+	Every style	Każda odmiana
+@plural	{n} page|{n} pages	{n} strona|{n} strony|{n} stron
+	Laying out the pages…	Rozmieszczanie zawartości stron…
+	No printers were found. Save as PDF still works.	Nie znaleziono drukarek. Nadal można zapisać dokument jako PDF.
+	Sent {pages} to {printer}.	Wysłano {pages} do drukarki {printer}.
+	Saved {pages} as {file}.	Zapisano {pages} jako {file}.
+	Left out, as the font couldn't be read: {families}.	Pominięto, ponieważ nie można było odczytać czcionek: {families}.
+	Couldn't print: {error}	Nie udało się wydrukować: {error}
+	Couldn't save the PDF: {error}	Nie udało się zapisać pliku PDF: {error}
+	The font of {style} couldn't be read.	Nie udało się odczytać czcionki odmiany {style}.
+	The PDF couldn't be made.	Nie udało się utworzyć pliku PDF.
+	Page {n} of {count}	Strona {n} z {count}
+	{size} pt	{size} pkt
+	Designer: {name}	Projektant: {name}
+	Foundry: {name}	Odlewnia: {name}
+	Print all glyphs at	Drukuj wszystkie glify w rozmiarze
+	Save as PDF…	Zapisz jako PDF…
+	All blocks	Wszystkie bloki
+@plural	Displaying {shown} of {n} glyph|Displaying {shown} of {n} glyphs	Wyświetlanie {shown} z {n} glifu|Wyświetlanie {shown} z {n} glifów|Wyświetlanie {shown} z {n} glifów
+	Glyph name in the font: {name}	Nazwa glifu w czcionce: {name}
+	{at} of {total} characters	{at} z {total} znaków
+	{at} of {total} glyphs	{at} z {total} glifów
+	Glyph overview	Przegląd glifów
+	{name} · glyphs	{name} · glify
+	One page of this style, black on white. Every size is printed at exactly that size.	Jedna strona tej odmiany, czarne znaki na białym tle. Każdy rozmiar jest drukowany dokładnie w tym rozmiarze.
+	Font specimen	Wzornik czcionki
+	Print Sheet	Drukuj arkusz
+	Font comparison	Porównanie czcionek
+	Print Comparison	Drukuj porównanie
+	Comparison of {families}	Porównanie rodzin: {families}
+	Waterfall of sizes	Stopniowanie rozmiarów
+	Waterfall lines	Wiersze o stopniowanych rozmiarach
+	Font name and size	Nazwa i rozmiar czcionki
+	Sizes (pt)	Rozmiary (pkt)
+	The sample text at	Tekst próbki w rozmiarze
+	Characters: A–Z, a–z, 0–9 and punctuation	Znaki: A–Z, a–z, 0–9 i interpunkcyjne
+	Running text	Tekst ciągły
+	Paragraphs	Akapity
+@plural	{n} paragraph|{n} paragraphs	{n} akapit|{n} akapity|{n} akapitów
+	at	w rozmiarze
+	Running text size	Rozmiar tekstu ciągłego
+	Next to the small sizes, as much as the page holds.	Obok małych rozmiarów, tyle, ile zmieści się na stronie.
+	Defaults	Ustawienia domyślne
+	Activate All	Aktywuj wszystkie
+	Deactivate All	Dezaktywuj wszystkie
