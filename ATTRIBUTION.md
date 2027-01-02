@@ -2428,6 +2428,10 @@ OpenAI Codex added 1,347 rows to `locales/fa/vectorcraft.tsv`, using the plain m
 
 OpenAI Codex drafted 1,995 clean-room Persian rows in `locales/fa/gridcraft.tsv` from the plain meaning of GridCraft's English keys, reusing and adapting this repository's existing Persian terminology. The source is `storytold/gridcraft@d72108677929c225ff39fa6aee0a36da84a64563`: the interface catalogs under `crates/ui-egui/src/i18n/`, function-argument help in `crates/functions/src/params.rs`, and the live function registry exposed by `gridcraft_engine::cmd::formulas::function_list`. The inventory contains 2,198 distinct context/source keys, including 480 function descriptions and 286 argument names; every one resolves through the Persian app or shared catalog. The earlier Quick Analysis entries held here are retained. No other product's translation was consulted or copied. No native speaker has reviewed these additions. The 1,992 eligible app rows are listed in `drafts/fa/gridcraft.tsv`; the 3 shared-key overrides are ineligible for Weblate draft lists and likewise await native-speaker review.
 
+## GridCraft Page Break Preview labels
+
+@LQRD with OpenAI Codex (AI-assisted) translated the English label `Page {page}` for [GridCraft #2129](https://github.com/storytold/gridcraft/pull/2129) from its plain meaning. The 18 rows in cs, de, el, es, fr, it, ja, ko, nl, pl, pt-br, ro, ru, sr-latn, tr, uk, vi, zh-hans are listed as Draft pending native-speaker review.
+
 ## VectorCraft: `pt-br` knockout wording
 
 7 rows in `locales/pt-br/vectorcraft.tsv` that rendered "knockout" as "isolamento" (isolation) now use "vazado", the word
