@@ -702,6 +702,20 @@ keys (including he, ro and ur) were left unchanged.
 meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 2 are
 listed in `drafts/pt-br/lightcraft.tsv`.
 
+## GridCraft: Korean UI and function help (2027-01-02)
+
+Korean interface labels from `crates/ui-egui/src/i18n/ko.rs` at
+`gridcraft@d57f5d5` (originally @luodoctor in `12bfdb0` and later GridCraft
+contributors) and the additional translations in storytold/gridcraft#2101
+(@arksky1, `d516e79`). Original review and AI status of the older in-app
+table not established. The existing Quick Analysis attribution still applies.
+
+@arksky1 with OpenAI Codex added and checked the remaining labels and
+the `functionDescription` and `functionArgument` rows against GridCraft's
+English function definitions. AI-assisted, no independent native-speaker
+review of the additions. New draft rows in `drafts/ko/gridcraft.tsv`.
+MIT OR Apache-2.0.
+
 ## GridCraft: Brazilian Portuguese rows, part 2 of 3 (2026-12-25)
 
 569 rows of `locales/pt-br/gridcraft.tsv`, from `Flash Fill` to `Raises a complex number to a power.`. The
