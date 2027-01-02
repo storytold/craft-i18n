@@ -2454,3 +2454,15 @@ German, Spanish, French and Japanese, drafted from the English source in
 `storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
 messages in these catalogs. No native speaker has reviewed the eight additions, which are
 listed as Drafts.
+
+## WordCraft: Polish interface catalog updates (2026-12-30)
+
+@wojko6 submitted 7 additions and 3 corrections with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in wordcraft@698928a4827109dd1950440645dc412356da6c59. No other product localisation was consulted or copied. All 10 new or corrected translations are listed as Drafts; @wojko6 personally reviewed the Polish wording as a native Polish speaker; upstream review and in-app validation remain pending. Removed one English app override to restore the existing shared Polish wording.
+
+## WordCraft: Polish missing interface strings supplement (2026-12-30)
+
+@wojko6 with OpenAI ChatGPT, AI-assisted: 84 previously missing interface rows from direct source call sites at wordcraft@698928a4827109dd1950440645dc412356da6c59, clean-room from the plain meaning of WordCraft’s own English strings; reviewed by the contributor, a native Polish speaker; application runtime testing not performed. All additions listed as Drafts.
+
+## WordCraft: Polish interface wording corrections (2027-01-02)
+
+Two Draft rows from the 84-row supplement revised for @wojko6 with OpenAI ChatGPT assistance: `Dash type` describes the outline pattern; the font installation instruction uses the official Polish name of macOS Font Book, verified in Apple's public support documentation. The initial wording was personally reviewed by the contributor; these two revised translations have not yet been reviewed by a native speaker. No application runtime test was performed.
