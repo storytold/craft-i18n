@@ -1488,6 +1488,10 @@ native-speaker review and live RTL validation. The remaining 42 rows (4 domain-s
 locales' `common.tsv`) cannot be listed in an app draft file, and have likewise not been reviewed by
 an independent native speaker and await live RTL validation.
 
+## Persian CADCraft catalog
+
+OpenAI Codex drafted 2,125 clean-room Persian rows in `locales/fa/cadcraft.tsv`, using the plain meaning of the English keys from `storytold/cadcraft@de82572c11dc58d3983db3f1ee65852f12ea174b` and reusing this repository's Persian terminology. The export combines all embedded TSV catalog keys with literal translation lookups in production Rust source under `crates/` and `apps/`, including formatted command prompts, menu contexts and plural pairs. Legacy single-form plural keys are expanded to English pairs, and an unknown backslash escape is normalized according to the shared catalog format; duplicate normalized keys are merged. A second export confirmed all 2,434 distinct context/source keys resolve through the Persian app or shared catalog (2,125 app rows and 309 shared rows). All 2,125 app rows are listed in `drafts/fa/cadcraft.tsv` pending native-speaker review. No other product's localisation, string table or translated UI was consulted or copied. Product names, format identifiers and key symbols retain their original spelling where appropriate.
+
 ## VectorCraft: Brazilian Portuguese rows, part 22 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `layer must name a layer or sublayer` to `Materials`; the
