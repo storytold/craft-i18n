@@ -768,6 +768,13 @@ Also adds five info-icon tooltip and note strings of the same window (the mesh p
 format and UV tile hints, and the note that choosing or reimporting a mesh recomputes all channels) to the same nine
 catalogs, with the same AI-assisted origin and no native-speaker review.
 
+## DeckCraft: Korean slide editing and presenter controls (2027-01-02)
+
+@arksky1 translated 685 additional rows from the English keys, including
+work from storytold/deckcraft#1106. This supplement excludes the rows
+proposed in craft-i18n#85 and craft-i18n#1173. AI-assisted, no independent
+native-speaker review. See `drafts/ko/deckcraft.tsv`. MIT OR Apache-2.0.
+
 ## DeckCraft: Brazilian Portuguese rows beyond craft-i18n#816, part 1 of 2 (2026-12-24)
 
 163 rows of `locales/pt-br/deckcraft.tsv`, from `(notes)` to `Inside Vertical Border`: strings the DeckCraft
