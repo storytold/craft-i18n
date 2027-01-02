@@ -2454,3 +2454,19 @@ German, Spanish, French and Japanese, drafted from the English source in
 `storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
 messages in these catalogs. No native speaker has reviewed the eight additions, which are
 listed as Drafts.
+
+## PhotoCraft: Polish interface catalog updates (2026-12-30)
+
+@wojko6 submitted 5 additions and one correction with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in photocraft@dd26bb63904d449da986489be00fd805a901b842. No other product localisation was consulted or copied. All 6 new or corrected translations are listed as Drafts; @wojko6 personally reviewed the Polish wording as a native Polish speaker; upstream review and in-app validation remain pending. Removed two English app overrides to restore the existing shared Polish wording.
+
+## PhotoCraft: Polish preferences interface additions (2026-12-30)
+
+246 new neutral UI rows prepared for @wojko6 with OpenAI ChatGPT assistance, clean-room from the plain meaning of English call sites in photocraft@dd26bb63904d449da986489be00fd805a901b842. Existing values are unchanged. Reviewed by the contributor, a native Polish speaker, and all new entries are listed as Drafts.
+
+## PhotoCraft: Polish filter, color correction, text search and PDF dialog additions (2026-12-30)
+
+142 new neutral UI rows prepared for @wojko6 with OpenAI ChatGPT assistance, clean-room from the plain meaning of English call sites in photocraft@dd26bb63904d449da986489be00fd805a901b842. Existing values are unchanged. Reviewed by the contributor, a native Polish speaker, and all new entries are listed as Drafts.
+
+## PhotoCraft: Polish terminology and export wording corrections (2027-01-02)
+
+Four Draft rows from the preferences and PDF-dialog batches revised for @wojko6 with OpenAI ChatGPT assistance, from the English meaning and source call sites at `photocraft@95f59c18cec34a25fd622da6766998990411a833`: the typographic unit pica, on-screen path display and flattened PDF export. The contributor personally reviewed the initial wording; the four revised translations await native-speaker review. No application runtime test was performed.
