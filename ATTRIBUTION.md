@@ -337,7 +337,7 @@ locales' `pdfcraft.tsv` to their `common.tsv` unchanged; its credit stays with P
 ## PdfCraft: Polish scanner status and error messages
 
 @wojko6 contributed Polish wording for three scanner messages previously shown in English,
-with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+with OpenAI ChatGPT assistance ([#895](https://github.com/storytold/craft-i18n/pull/895)). On 2027-01-02, @wojko6 confirmed personally reviewing the wording as a native Polish speaker.
 ## EffectCraft: Brazilian Portuguese rows, part 2 of 5 (2026-12-24)
 
 118 rows of `locales/pt-br/effectcraft.tsv`, from `Embed up to (MB)` to `Linear Color Key`. The English was
@@ -1402,7 +1402,7 @@ listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 ## WordCraft: Polish Linux app chooser diagnostics
 
 @wojko6 contributed four Polish translations of Linux app chooser errors, written from the
-English source with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+English source with OpenAI ChatGPT assistance. On 2027-01-02, @wojko6 confirmed personally reviewing the Polish wording as a native speaker for all 158 additions and 14 corrections in [#830](https://github.com/storytold/craft-i18n/pull/830), including these four diagnostics. This supersedes the earlier outstanding native-speaker review recorded in the historical locale-attribution row.
 ## VectorCraft: Brazilian Portuguese rows, part 20 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `Hide Corner Widget for Angles Greater Than` to
