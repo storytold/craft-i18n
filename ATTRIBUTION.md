@@ -2454,3 +2454,11 @@ German, Spanish, French and Japanese, drafted from the English source in
 `storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
 messages in these catalogs. No native speaker has reviewed the eight additions, which are
 listed as Drafts.
+
+## VectorCraft: Polish unsaved document prompts
+
+Two Polish close and quit prompts drafted for review with OpenAI ChatGPT assistance
+on behalf of @wojko6 from the English templates in `craft-libs@d1b37acb`.
+The quit wording follows the contributor-approved WordCraft proposal. @wojko6 personally
+reviewed both Polish VectorCraft prompts as a native Polish speaker. Both remain Drafts
+pending upstream review.
