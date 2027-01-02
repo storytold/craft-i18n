@@ -956,6 +956,14 @@ in review, AI-assisted. The other 44 were translated with Claude Code for Lucas 
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
+## MaterialCraft: Korean graph tools and rendering (2027-01-02)
+
+@arksky1 translated the interface, including graph nodes, material
+channels, 3D scene controls and export messages from the English
+keys and storytold/materialcraft@5c6c0ed. AI-assisted, no independent
+native-speaker review. See `drafts/ko/materialcraft.tsv`.
+MIT OR Apache-2.0.
+
 ## MaterialCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
 
 450 rows of `locales/pt-br/materialcraft.tsv`, from `(checker)` to `Frame Color`. The English was checked
