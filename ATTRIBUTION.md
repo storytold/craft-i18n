@@ -81,7 +81,7 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 ## AniCraft: Korean animation tools and interface (2027-01-02)
 
 @arksky1 translated the English catalog keys and the interface messages in
-storytold/anicraft at `6bd6fa6`, including timeline editing, animation curves,
+storytold/anicraft at `6bd6fa6` and `9fc3e2a`, including timeline editing, animation curves,
 drawing tools, audio and export. The overrides use animation terms for drawing
 and rigging. AI-assisted, no independent native-speaker review. Reviewable
 rows are in `drafts/ko/anicraft.tsv`. MIT OR Apache-2.0.
