@@ -2427,4 +2427,4 @@ review has been recorded, so the row is listed as a Draft.
 
 ## StencilCraft: Polish interface catalog updates (2026-12-30)
 
-@wojko6 submitted 5 additions with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in stencilcraft@cc1835330e6e1811c060401a5925c8d8234fd10a. No other product localisation was consulted or copied. All 5 new or corrected translations are listed as Drafts; native-speaker review and in-app validation have not been performed for this batch.
+@wojko6 submitted 5 additions with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in stencilcraft@cc1835330e6e1811c060401a5925c8d8234fd10a. No other product localisation was consulted or copied. All 5 new or corrected translations are listed as Drafts; @wojko6 personally reviewed the Polish wording as a native Polish speaker; upstream review and in-app validation remain pending.
