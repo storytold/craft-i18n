@@ -2454,3 +2454,7 @@ German, Spanish, French and Japanese, drafted from the English source in
 `storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
 messages in these catalogs. No native speaker has reviewed the eight additions, which are
 listed as Drafts.
+
+## StencilCraft: Polish interface catalog updates (2026-12-30)
+
+@wojko6 submitted 5 additions with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in stencilcraft@cc1835330e6e1811c060401a5925c8d8234fd10a. No other product localisation was consulted or copied. All 5 new or corrected translations are listed as Drafts; @wojko6 personally reviewed the Polish wording as a native Polish speaker; upstream review and in-app validation remain pending.
