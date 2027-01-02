@@ -1,0 +1,3506 @@
+# 한국어 (ko) interface catalog for SoundCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	 "{name}" is used by {users}	 "{name}" 파일은 {users}에서 사용 중입니다
+	 (alternate playlist)	 (대체 플레이리스트)
+	 (resampled to the device rate)	 (장치 샘플 레이트로 리샘플링됨)
+	 (they stay in the Clip List)	 (클립 목록에는 남습니다)
+	 It is used by {users}	 {users}에서 사용 중입니다
+	 Place cuts the locked clip around the take, and the pieces stay edit-locked. Cancel leaves the take off the timeline	 배치하면 테이크에 맞춰 잠긴 클립을 자르며, 나뉜 클립의 편집 잠금은 유지됩니다. 취소하면 테이크가 타임라인에 놓이지 않습니다
+	 The file stays on disk.	 파일은 디스크에 남습니다.
+	 The files stay on disk.	 파일은 디스크에 남습니다.
+	 The tracks inside the folder stay in the session.	 폴더 안의 트랙은 세션에 남습니다.
+	 These plugins lose the audio they play: {plugins}.	 다음 플러그인에서 재생하던 오디오가 사라집니다: {plugins}.
+	 They are used by {users}	 {users}에서 사용 중입니다
+	 This plugin loses the audio it plays: {plugin}.	 다음 플러그인에서 재생하던 오디오가 사라집니다: {plugin}.
+	 s tail	초 잔향
+	 samples	샘플
+	 ticks	 틱
+	 {n} of the files are used by {users}	 파일 중 {n}개를 {users}에서 사용 중입니다
+	 · {place} of {of}	 · {of}개 중 {place}번째
+	"{name}" is used by {users}	"{name}"은(는) {users}에서 사용 중입니다
+	(redo) {r}	(다시 실행) {r}
+	+	+
+	+ Marker	+ 마커
+	+ Selection	+ 선택 영역
+	+Bin	+Bin
+	+LOC	+LOC
+	/	/
+	0 dB	0dB
+	0 dB comes out at {level} dB, before makeup and mix	보상 게인과 믹스를 적용하기 전 0 dB 입력의 출력은 {level} dB입니다
+	0 frames	0프레임
+	0 samples	0샘플
+	0.5 seconds	0.5초
+	1	1
+	1 automation lane left out: its parameter can't be automated on that plugin	해당 플러그인에서 매개변수를 자동화할 수 없어 오토메이션 레인 1개를 제외했습니다
+	1 bar	1마디
+	1 clip	클립 1개
+	1 clip was not stretched: its audio file is missing	오디오 파일이 없어 클립 1개의 길이를 조절하지 못했습니다
+	1 copied track marker was skipped: its track is gone	트랙이 사라져 복사한 트랙 마커 1개를 건너뛰었습니다
+	1 foot	1피트
+	1 frame	1프레임
+	1 locked clip was left unchanged	잠긴 클립 1개는 변경되지 않았습니다
+	1 ms	1ms
+	1 msec	1밀리초
+	1 note is past the clip's end and won't play until the clip is extended.	노트 1개가 클립 끝을 벗어나 있습니다. 클립을 늘려야 재생됩니다.
+	1 note now starts past the clip's end and won't play	노트 1개의 시작점이 클립 끝을 넘어 재생되지 않습니다
+	1 note selected.	노트 1개를 선택했습니다.
+	1 note starts past the clip's end and won't play	노트 1개의 시작점이 클립 끝을 넘어 재생되지 않습니다
+	1 plugin automation lane skipped: the session holds no current value for it	세션에 현재 값이 없어 플러그인 오토메이션 레인 1개를 건너뛰었습니다
+	1 sample	1샘플
+	1 second	1초
+	1 subframe	1서브프레임
+	1 track	트랙 1개
+	1 track in Record Safe was not record-enabled	녹음 보호 중인 트랙 1개는 녹음 대기로 설정하지 않았습니다
+	1 track skipped: it has no Send {which}	센드 {which}이(가) 없어 트랙 1개를 건너뛰었습니다
+	1 {what}	{what} 1개
+	1 — Shortest	1 — 가장 짧게
+	1. Replace	1. 바꾸기
+	1/16 note	16분음표
+	1/2 frame	1/2프레임
+	1/2 note	2분음표
+	1/32 note	32분음표
+	1/4 frame	1/4프레임
+	1/4 note	4분음표
+	1/64 note	64분음표
+	1/8 note	8분음표
+	10 ms	10ms
+	10 msec	10밀리초
+	10 samples	10샘플
+	100 dB in 1.00 s	1.00초에 100dB
+	100 ms	100ms
+	100 msec	100밀리초
+	100 samples	100샘플
+	1000 samples	1,000샘플
+	10000 samples	10,000샘플
+	16-bit	16비트
+	1st Order Ambisonics	1차 앰비소닉스
+	2	2
+	2 samples	2샘플
+	2. Trim	2. 다듬기
+	2.00 seconds	2.00초
+	24-bit	24비트
+	25 minutes	25분
+	29.97 Drop	29.97 드롭 프레임
+	2nd Order Ambisonics	2차 앰비소닉스
+	3	3
+	3 Seconds	3초
+	3. Add	3. 추가
+	30 frames	30프레임
+	32-bit float	32비트 부동소수점
+	3rd Order Ambisonics	3차 앰비소닉스
+	4	4
+	4. Numbering	4. 번호 매기기
+	4th Order Ambisonics	4차 앰비소닉스
+	5	5
+	5 frames	5프레임
+	5 minutes	5분
+	5.0	5.0
+	5.0.2	5.0.2
+	5.0.4	5.0.4
+	5.1	5.1
+	5.1.2	5.1.2
+	5.1.4	5.1.4
+	59.94 Drop	59.94 드롭 프레임
+	5th Order Ambisonics	5차 앰비소닉스
+	6.0	6.0
+	6.1	6.1
+	6th Order Ambisonics	6차 앰비소닉스
+	7.0	7.0
+	7.0 SDDS	7.0 SDDS
+	7.0.2	7.0.2
+	7.0.4	7.0.4
+	7.0.6	7.0.6
+	7.1	7.1
+	7.1 SDDS	7.1 SDDS
+	7.1.2	7.1.2
+	7.1.4	7.1.4
+	7.1.6	7.1.6
+	7th Order Ambisonics	7차 앰비소닉스
+	9.0.4	9.0.4
+	9.0.6	9.0.6
+	9.1.4	9.1.4
+	9.1.6	9.1.6
+	960 ticks = one quarter note	960틱 = 4분음표 한 개
+	; a locked clip was cut around the take	. 테이크에 맞춰 잠긴 클립을 잘랐습니다
+	; the edit-locked clip was cut around the take	. 테이크에 맞춰 편집이 잠긴 클립을 잘랐습니다
+	<ALL>	<전체>
+	<factory default>	<공장 기본값>
+	@{}: {} PRs, {} commits, +{} / −{} lines (Δ {}), +{} / −{} binary assets, {} – {}	@{}: PR {}건, 커밋 {}건, +{} / −{}줄(Δ {}), 바이너리 자산 +{} / −{}개, {} – {}
+	A MIDI track put in record waits for the audio engine to finish the previous record pass: it records from then on	녹음 대기로 설정한 MIDI 트랙은 오디오 엔진이 이전 녹음 패스를 마치는 즉시 녹음을 시작합니다
+	A Track Bounce is already running.	트랙 바운스가 이미 진행 중입니다.
+	A bounce is already running	이미 바운스가 진행 중입니다
+	A bounce is writing that file: import it when the bounce has finished	바운스 중인 파일입니다. 바운스가 끝난 후 가져오세요
+	A browser with WebGPU or WebGL2 is required.	WebGPU 또는 WebGL2를 지원하는 브라우저가 필요합니다.
+	A file with this name already exists.	같은 이름의 파일이 이미 있습니다.
+	A kept window stays open; the reusable one shows the next insert you click	고정한 창은 열린 상태로 유지되고, 재사용하는 창에는 다음에 클릭한 인서트가 표시됩니다
+	A larger ratio is longer and slower: 2 takes twice as long, 0.5 half as long.	비율이 클수록 길어지고 느려집니다. 2는 길이가 두 배, 0.5는 절반이 됩니다.
+	A negative offset plays the track earlier, a positive one later.	오프셋이 음수면 트랙이 더 일찍, 양수면 더 늦게 재생됩니다.
+	A take in the session's folder couldn't be read, and stays on disk: save your work, reconnect the drive it is on and restart SoundCraft, then recover “{name}” again to place it.	세션 폴더의 테이크를 읽지 못해 디스크에 그대로 두었습니다. 작업을 저장하고 드라이브를 다시 연결한 다음 SoundCraft를 재시작하고 ‘{name}’을(를) 다시 복구해 테이크를 배치하세요.
+	A take recorded into a Media Folder stays on disk while the Media Catalog is off: save your work, turn the Media Catalog back on and restart SoundCraft, then recover “{name}” again to place it.	미디어 카탈로그가 꺼져 있어 미디어 폴더에 녹음한 테이크가 디스크에 남아 있습니다. 작업을 저장하고 미디어 카탈로그를 켠 다음 SoundCraft를 재시작하고 ‘{name}’을(를) 다시 복구해 테이크를 배치하세요.
+	A take recorded into a Media Folder that isn't connected stays on disk: save your work, reconnect that folder and restart SoundCraft, then recover “{name}” again to place it.	연결이 끊긴 미디어 폴더에 녹음한 테이크가 디스크에 남아 있습니다. 작업을 저장하고 폴더를 다시 연결한 다음 SoundCraft를 재시작하고 ‘{name}’을(를) 다시 복구해 테이크를 배치하세요.
+	A take recorded into a folder that is no longer in the Media Folders list stays on disk: save your work, add that folder back to the Media Folders list in Settings, then recover “{name}” again to place it.	미디어 폴더 목록에서 빠진 폴더에 녹음한 테이크가 디스크에 남아 있습니다. 작업을 저장하고 설정의 미디어 폴더 목록에 해당 폴더를 다시 추가한 다음 ‘{name}’을(를) 다시 복구해 테이크를 배치하세요.
+	AAF import stopped. Nothing was added.	AAF 가져오기를 중지했습니다. 추가된 항목은 없습니다.
+	AAF imported, with {n} recording(s) offline.	AAF를 가져왔습니다. 녹음 파일 {n}개가 오프라인 상태입니다.
+	AAF with embedded audio	오디오가 포함된 AAF
+	AFL (After Fader Listen)	페이더 후 모니터링(AFL)
+	AFL and PFL need an AFL/PFL path. Open I/O Setup to choose one?	AFL과 PFL에는 AFL/PFL 경로가 필요합니다. I/O 설정을 열어 경로를 선택하시겠습니까?
+	AFL/PFL Path	AFL/PFL 경로
+	AI Agents	AI 에이전트
+	ARA	ARA
+	ARA Note Overlay	ARA 음표 오버레이
+	ARA Plugins	ARA 플러그인
+	Ableton Link	Ableton Link
+	About SoundCraft	SoundCraft 정보
+	Accent	강세
+	Activate HEAT	HEAT 활성화
+	Active audio end time is unknown (invalid session sample rate)	활성 오디오의 끝 시간을 알 수 없습니다(세션 샘플 레이트가 잘못됨)
+	Active audio ends at {seconds:.2} seconds	활성 오디오가 {seconds:.2}초에서 끝납니다
+	Active audio ends at {seconds} seconds	활성 오디오가 {seconds}초에 끝납니다
+	Active plugin instances: {n}	활성 플러그인 인스턴스: {n}
+	Active plugin instances: {plugins}	활성 플러그인 인스턴스: {plugins}개
+	Add Automation Breakpoint	오토메이션 포인트 추가
+	Add General MIDI Drum Names	General MIDI 드럼 이름 추가
+	Add Input Offset	입력 오프셋 추가
+	Add Key Change...	조표 변경 추가...
+	Add MIDI Note	MIDI 음표 추가
+	Add Media Folder…	미디어 폴더 추가…
+	Add New Playlists	새 플레이리스트 추가
+	Add Note	음표 추가
+	Add a row below	아래에 행 추가
+	Add a track, bring in audio or record to begin.	트랙을 추가하거나 오디오를 가져오거나 녹음을 시작하세요.
+	Add an output device…	출력 장치 추가…
+	Add edit point	편집점 추가
+	Add folder…	폴더 추가…
+	Add for {format}	{format}용으로 추가
+	Add random variation to velocity, timing and duration	벨로시티, 타이밍, 길이에 무작위 변화를 줍니다
+	Additional Empty Bars in the Score Editor	악보 편집기의 추가 빈 마디
+	Adds ±1 LSB triangular dither when writing 16- or 24-bit files. Leave it off when the master chain already dithers.	16비트 또는 24비트 파일로 쓸 때 ±1 LSB 삼각 디더를 추가합니다. 마스터 체인에서 이미 디더를 적용한다면 끄세요.
+	Adjusting Pinned Area Resizes Tracks	고정 영역 조정 시 트랙 크기 조절
+	Advanced Meter Type Settings	고급 미터 유형 설정
+	Advanced Video Logging	고급 비디오 로깅
+	After Every Pass	패스가 끝날 때마다
+	After Playback	재생 후
+	After Write Pass, Switch To	쓰기 패스 후 전환 모드
+	All Automation	모든 오토메이션
+	All Files	모든 파일
+	All MIDI	모든 MIDI
+	All MIDI Notes Off	모든 MIDI 음표 끄기
+	All Marker Rulers	모든 마커 룰러
+	All audio clips checked	모든 오디오 클립 확인 완료
+	All audio clips have loaded media within source bounds.	모든 오디오 클립의 미디어를 불러왔으며 원본 범위 안에 있습니다.
+	All devices	모든 장치
+	All effects	모든 효과
+	All instruments	모든 악기
+	All plugins	모든 플러그인
+	All — Summed	전체 — 합산
+	Allow External Track-Arm Commands in Local Mode	로컬 모드에서 외부 트랙 녹음 대기 명령 허용
+	Allow External Transport Commands in Local Mode	로컬 모드에서 외부 트랜스포트 명령 허용
+	Allow Latch Prime in Stop	정지 상태에서 래치 준비 허용
+	Allow Sends to Persist During Low-Latency Monitoring	저지연 모니터링 중 센드 유지 허용
+	Also showing: {names}	함께 표시 중: {names}
+	Alt+C copies · Alt+V pastes	Alt+C 복사 · Alt+V 붙여넣기
+	Always Fill Channel Strips when Banking	뱅크 이동 시 항상 채널 스트립 채우기
+	Always On	항상 켜기
+	Always Show Assignable Knob Highlight	할당 가능한 노브 항상 강조
+	Always Use 32-bit	항상 32비트 사용
+	Amp Attack	앰프 어택
+	Amp Decay	앰프 디케이
+	Amp Release	앰프 릴리스
+	Amp Sustain	앰프 서스테인
+	An agent tried to change a keyboard shortcut. Only you can change them.	에이전트가 단축키 변경을 시도했습니다. 단축키는 사용자만 변경할 수 있습니다.
+	An agent tried to close Keyboard Shortcuts over your changes. Only you can accept or cancel them.	에이전트가 변경 사항이 있는 단축키 창을 닫으려 했습니다. 변경 사항은 사용자만 적용하거나 취소할 수 있습니다.
+	An import is using that file: wait for it to finish, or cancel it	가져오는 중인 파일입니다. 완료될 때까지 기다리거나 가져오기를 취소하세요
+	An input offset moved {count} take(s) outside the range being recorded: nothing was placed from them, and their files were kept: {files}	입력 오프셋으로 인해 테이크 {count}개가 녹음 범위를 벗어나 배치되지 않았습니다. 파일은 보관했습니다: {files}
+	An insert can't go in the instrument slot: drop it on an insert slot	인서트는 악기 슬롯에 넣을 수 없습니다. 인서트 슬롯에 놓으세요
+	An instrument goes only in another instrument or MIDI track's instrument slot	악기는 다른 악기 트랙이나 MIDI 트랙의 악기 슬롯에만 놓을 수 있습니다
+	An open-source digital audio workstation from the ArtCraft team.	ArtCraft 팀이 만든 오픈 소스 디지털 오디오 워크스테이션입니다.
+	Analyses the captured range on the selected tracks.	선택한 트랙에서 캡처한 구간을 분석합니다.
+	Analyses the edit selection on the selected tracks.	선택한 트랙의 편집 선택 영역을 분석합니다.
+	Analyze	분석
+	Analyze again to edit or apply points for the current range and tracks.	현재 범위와 트랙의 포인트를 편집하거나 적용하려면 다시 분석하세요.
+	Analyze at most {minutes} minutes at a time.	한 번에 최대 {minutes}분까지 분석할 수 있습니다.
+	Anonymous Usage Data	익명 사용 데이터
+	Another SoundCraft is using “{name}” right now.	다른 SoundCraft 창에서 현재 ‘{name}’을(를) 사용 중입니다.
+	Another memory location already has this number.	다른 메모리 위치에서 이미 이 번호를 사용하고 있습니다.
+	Another preset already uses this file name	다른 프리셋이 이미 이 파일 이름을 사용하고 있습니다
+	Another session is being opened: wait for it or cancel it first	다른 세션을 여는 중입니다. 완료될 때까지 기다리거나 먼저 취소하세요
+	Another session was opened, so nothing was imported.	다른 세션이 열려 아무것도 가져오지 않았습니다.
+	Appearance	모양
+	Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).	편집 선택 영역 전체에 적용됩니다(고정값: 삽입 위치의 값, 배율 조정: 계수 = 끝 / 시작, 늘이기: 계수 = 시작 / 끝).
+	Applies to the next recording. Restore Performance brings back what you played.	다음 녹음부터 적용됩니다. 연주 복원을 사용하면 원래 연주로 되돌릴 수 있습니다.
+	Applies to the selected MIDI clips (or those under the selection).	선택한 MIDI 클립(또는 선택 영역 아래의 클립)에 적용됩니다.
+	Apply to	적용 대상
+	Apply to selected tracks (Shift: selected clips)	선택한 트랙에 적용(Shift: 선택한 클립)
+	Arrange	창 배열
+	Arrange Panel	패널 배치
+	Arrow keys move, Enter turns a step on or off, plus and minus change its velocity.	방향키로 이동하고 Enter 키로 스텝을 켜거나 끕니다. 더하기와 빼기 키로 벨로시티를 조절합니다.
+	Ask Again	다시 묻기
+	Assign Send	센드 할당
+	Assign to VCA	VCA에 할당
+	Asymmetry	비대칭
+	At Bottom	맨 아래
+	At Insertion or Selection	삽입점 또는 선택 영역
+	At Selection	선택 위치에서
+	At Timecode Lock	타임코드 동기화 시
+	At Transients	트랜지언트에서
+	Attack	어택
+	Attribute preset	속성 프리셋
+	Attributes	속성
+	Audio Device	오디오 장치
+	Audio During Fast Forward and Rewind	빨리 감기 및 되감기 중 오디오 재생
+	Audio Engine Errors Stop All Linked Systems	오디오 엔진 오류 시 연결된 모든 시스템 정지
+	Audio Plug-in Manager	오디오 플러그인 관리자
+	Audio Plug-in Manager...	오디오 플러그인 관리자...
+	Audio Track	오디오 트랙
+	Audio Track Record Lock	오디오 트랙 녹음 잠금
+	Audio Units	Audio Units
+	Audio as MIDI	오디오를 MIDI로
+	Audio file	오디오 파일
+	Audio files	오디오 파일
+	Audio input “{name}”: {inputs} deliver only silence. Check the cable or the interface.	오디오 입력 ‘{name}’: {inputs}에서 무음 신호만 들어옵니다. 케이블이나 인터페이스를 확인하세요.
+	Audio input “{name}”: {inputs} delivers only silence. Check the cable or the interface.	오디오 입력 ‘{name}’: {inputs}에서 무음 신호만 들어옵니다. 케이블이나 인터페이스를 확인하세요.
+	Audio input: {cause}. {then}	오디오 입력: {cause}. {then}
+	Audio input: {what} {then}	오디오 입력: {what} {then}
+	Audio input: {what}. {then}	오디오 입력: {what}. {then}
+	Audio load: not measured ({why})	오디오 부하: 측정 안 됨({why})
+	Audio load: {} of {:.1} ms	오디오 부하: {} / {:.1}ms
+	Audio output: the device cannot be opened. Check it, then use Reconnect audio device in Setup › Playback Engine.	오디오 출력 장치를 열 수 없습니다. 장치를 확인한 다음 설정 › 재생 엔진에서 오디오 장치 다시 연결을 선택하세요.
+	Audio output: the device has not answered yet. There is no sound until it does.	오디오 출력 장치가 아직 응답하지 않았습니다. 장치가 응답할 때까지 소리가 나지 않습니다.
+	Audio output: {cause} {then}	오디오 출력: {cause} {then}
+	Audio output: {cause}. {then}	오디오 출력: {cause}. {then}
+	Audio output: “{name}” has answered and is in use.	오디오 출력 장치 ‘{name}’이(가) 응답하여 사용 중입니다.
+	Audio relinked	오디오 다시 연결됨
+	Audio sources that will stay linked outside the copy: {}.	복사본 외부에 계속 연결될 오디오 소스: {}.
+	Audio system	오디오 시스템
+	Audio...	오디오...
+	Audio: {device}	오디오: {device}
+	Audio: {}	오디오: {}
+	AudioSuite	AudioSuite
+	AudioSuite Process	AudioSuite 처리
+	AudioSuite · {title}	AudioSuite · {title}
+	Auto ({name})	자동({name})
+	Auto Accept Adjust Bounds	경계 조정 자동 승인
+	Auto Backup	자동 백업
+	Auto Insert Default Plugins from Control Surfaces	컨트롤 서피스에서 기본 플러그인 자동 삽입
+	Auto Pan	오토 팬
+	Auto Play	자동 재생
+	Auto Rename...	자동 이름 변경...
+	Auto Rename…	자동 이름 변경…
+	Auto-Adjust Pinned Area for Tracks	트랙에 맞게 고정 영역 자동 조정
+	Auto-Name Memory Locations when Playing	재생 중 메모리 위치 이름 자동 지정
+	Auto-Name Separated Clips	분리된 클립 이름 자동 지정
+	Auto-Spot Clips	클립 자동 스팟
+	Auto-Switch Input Language	입력 언어 자동 전환
+	Auto-Update Active Configuration	활성 구성 자동 업데이트
+	Auto-update configuration	구성 자동 업데이트
+	Automatic Analysis on Tick-Based Tracks	틱 기준 트랙 자동 분석
+	Automatically Copy Files on Import	가져올 때 파일 자동 복사
+	Automatically Create Click Track in New Sessions	새 세션에 클릭 트랙 자동 생성
+	Automatically Create Fades	페이드 자동 생성
+	Automatically Download New Shared Tracks	새 공유 트랙 자동 다운로드
+	Automation	오토메이션
+	Automation Follows Edit	오토메이션이 편집을 따름
+	Automation Glide Time	오토메이션 글라이드 시간
+	Automation Match Time	오토메이션 매치 시간
+	Automation Mode	오토메이션 모드
+	Automation mode	오토메이션 모드
+	Automation mode for {name}	{name}의 오토메이션 모드
+	Automation mode for {}	{} 오토메이션 모드
+	Autosave failed: {error}	자동 저장 실패: {error}
+	Autosave failed: {e}	자동 저장 실패: {e}
+	Aux Input	Aux 입력
+	BED	베드
+	BF-76	BF-76
+	BYPASSED	바이패스됨
+	Back/Forward Amount	앞뒤 이동량
+	Back/Forward Time Scale	앞뒤 이동 시간 단위
+	Backup Every	백업 간격
+	Bars per system	단당 마디 수
+	Bars|Beats	마디|비트
+	Basics	기본 사항
+	Batch Rename Tracks	트랙 이름 일괄 변경
+	Batch Rename Tracks…	트랙 이름 일괄 변경…
+	Beat Analysis	박자 분석
+	Beat Detective	비트 탐지
+	Beginning	시작
+	Big Counter	큰 카운터
+	Bit Depth	비트 심도
+	Bit depth	비트 심도
+	Blank session	빈 세션
+	Bounce	바운스
+	Bounce Mix	믹스 바운스
+	Bounce Mix and long edits show their progress. Other renders finish before the window answers again.	믹스 바운스와 오래 걸리는 편집은 진행률이 표시됩니다. 그 외에는 렌더링이 끝나면 창이 다시 응답합니다.
+	Bounce Mix...	믹스 바운스...
+	Bounce Mix…	믹스 바운스…
+	Bounce Stems...	스템 바운스...
+	Bounce cancelled	바운스 취소됨
+	Bounce is available.	바운스할 수 있습니다.
+	Bounce...	바운스...
+	Bounced {name} (peak {peak} dBFS, {lufs} LUFS)	{name} 바운스 완료(피크 {peak}dBFS, {lufs}LUFS)
+	Bounced {} (peak {:.1} dBFS, {:.1} LUFS)	{} 바운스 완료(피크 {:.1} dBFS, {:.1} LUFS)
+	Bounced {} (peak {:.1} dBFS, {:.1} LUFS, true peak {:.1} dBTP)	{} 바운스 완료(피크 {:.1} dBFS, {:.1} LUFS, 트루 피크 {:.1} dBTP)
+	Bounced {} track(s)	트랙 {}개 바운스 완료
+	Bounces the edit selection, or the whole session when nothing is selected.	편집 선택 영역을 바운스합니다. 선택 영역이 없으면 세션 전체를 바운스합니다.
+	Bouncing tracks	트랙 바운스 중
+	Bouncing {name}	{name} 바운스 중
+	Bouncing {path} ({percent}%)	{path} 바운스 중({percent}%)
+	Bouncing {} ({:.0}%)	{} 바운스 중({:.0}%)
+	Brought {n} recording(s) online.	녹음 파일 {n}개를 다시 연결했습니다.
+	Browse… isn't available on this page yet: type the folder's path.	이 페이지에서는 아직 ‘찾아보기…’를 사용할 수 없습니다. 폴더 경로를 입력하세요.
+	Buffer size	버퍼 크기
+	Built-in	기본 제공
+	Bus	버스
+	Bus name	버스 이름
+	Bus name: {name}	버스 이름: {name}
+	Busses	버스
+	Busses: {names}	버스: {names}
+	Bypass	바이패스
+	Bypass Insert	인서트 바이패스
+	Bypass Inserts	인서트 바이패스
+	C major	다장조
+	C3	C3
+	C4	C4
+	CLAP	CLAP
+	CLAP and VST3 are switched off. Switch one on in the Plugin Manager to scan.	CLAP과 VST3가 모두 꺼져 있습니다. 검색하려면 플러그인 관리자에서 하나를 켜세요.
+	CLIPS	클립
+	COMMENTS	코멘트
+	Calibration Mode	보정 모드
+	Calibration Reference Level	보정 기준 레벨
+	Can't Redo	다시 실행할 수 없음
+	Can't Undo	실행 취소할 수 없음
+	Can't be read: {reason}	읽을 수 없음: {reason}
+	Cancel Track Bounce	트랙 바운스 취소
+	Cancel Zoom Toggle	확대/축소 전환 취소
+	Cancel measurement	측정 취소
+	Canceling…	취소 중…
+	Cancelled: the command was waiting for a plugin	명령 취소됨. 플러그인을 기다리는 중이었습니다
+	Cannot import: {}	가져올 수 없음: {}
+	Cannot play: “{name}” is not running. Use Reconnect audio device in Setup › Playback Engine.	‘{name}’이(가) 실행되고 있지 않아 재생할 수 없습니다. 설정 › 재생 엔진에서 오디오 장치 다시 연결을 선택하세요.
+	Cannot record: a take is already being recorded. Stop it first.	이미 테이크를 녹음하고 있습니다. 먼저 녹음을 중지하세요.
+	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	녹음할 수 없습니다. 연결된 MIDI 입력 장치가 없습니다(설정 > 재생 엔진에서 확인 가능).
+	Cannot record: no record-enabled track can take audio or MIDI (an inactive track or a Basic Folder records nothing)	녹음 대기 중인 트랙 중 오디오나 MIDI를 받을 수 있는 트랙이 없습니다. 비활성 트랙과 기본 폴더에는 녹음할 수 없습니다
+	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	이전 녹음 패스가 아직 끝나지 않아 녹음할 수 없습니다. 오디오 장치가 작동 중인지 확인하세요.
+	Cannot record: the audio output device has not answered yet.	오디오 출력 장치가 아직 응답하지 않아 녹음할 수 없습니다.
+	Cannot record: {error}	녹음할 수 없음: {error}
+	Cannot record: {err}	녹음할 수 없습니다: {err}
+	Cannot record: “{name}” is not running. Use Reconnect audio device in Setup › Playback Engine.	‘{name}’이(가) 실행되고 있지 않아 녹음할 수 없습니다. 설정 › 재생 엔진에서 오디오 장치 다시 연결을 선택하세요.
+	Capture Selection	선택 영역 캡처
+	Capture Thumbnail	썸네일 캡처
+	Capture...	캡처...
+	Captured analysis range from {start} to {end} samples.	샘플 {start}부터 {end}까지 분석 구간을 캡처했습니다.
+	Category & Manufacturer	범주 및 제조사
+	Ceiling	출력 상한
+	Center Playhead	재생 헤드 가운데 고정
+	Change Documentation and Settings Location	문서 및 설정 위치 변경
+	Change Duration...	길이 변경...
+	Change Edit to Match Timeline	편집 영역을 타임라인에 맞추기
+	Change Meter...	박자표 변경...
+	Change Project Media Cache Location	프로젝트 미디어 캐시 위치 변경
+	Change Sound Libraries Location	사운드 라이브러리 위치 변경
+	Change Timeline to Match Edit	타임라인을 편집 영역에 맞추기
+	Change Track Width	트랙 채널 형식 변경
+	Change Velocity...	벨로시티 변경...
+	Channel Name	채널 이름
+	Channel Strip	채널 스트립
+	Channel format	채널 형식
+	Check for Updates…	업데이트 확인…
+	Check that the microphone isn't muted and that SoundCraft may use it (System Settings › Privacy & Security › Microphone).	마이크가 음소거되어 있지 않은지, SoundCraft에 마이크 사용 권한이 있는지 확인하세요(시스템 설정 › 개인정보 보호 및 보안 › 마이크).
+	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	오디오 장치를 확인한 다음 설정 › 재생 엔진에서 오디오 장치 다시 연결을 선택하세요.
+	Check the disk, then record again.	디스크를 확인한 다음 다시 녹음하세요.
+	Checks loaded media only, not files on disk, signal levels, plugins or routing.	불러온 미디어만 검사하며 디스크의 파일, 신호 레벨, 플러그인, 라우팅은 검사하지 않습니다.
+	Choose a command's shortcut and press the new keys. Esc leaves it as it is.	명령의 단축키를 선택한 다음 새 키 조합을 누르세요. Esc 키를 누르면 기존 설정이 유지됩니다.
+	Choose a folder of impulse responses first	먼저 임펄스 응답 폴더를 선택하세요
+	Choose a scale, or add a session key, to snap to it	음계에 맞추려면 음계를 선택하거나 세션 조성을 추가하세요
+	Choose an audio file to listen to it before importing it.	가져오기 전에 미리 들을 오디오 파일을 선택하세요.
+	Choose the app's light or dark appearance, or follow the system setting.	앱의 밝은 테마나 어두운 테마를 선택하거나 시스템 설정을 따릅니다.
+	Choose the starting level for new sends in the Mix window.	믹스 창에서 새 센드의 초기 레벨을 선택합니다.
+	Choose the unused playlists to delete. The playlist each track plays stays.	삭제할 미사용 플레이리스트를 선택하세요. 각 트랙에서 재생 중인 플레이리스트는 유지됩니다.
+	Chord Symbols	코드 기호
+	Chords	코드
+	Chorus	코러스
+	Clear All Clip Indicators	모든 클립 표시기 지우기
+	Clear All Freezes	모든 고정 해제
+	Clear All Key Names	모든 건반 이름 지우기
+	Clear All Mutes	모든 뮤트 해제
+	Clear All Solos	모든 솔로 해제
+	Clear Automation	오토메이션 지우기
+	Clear Clips	클립 지우기
+	Clear Impulse Response	임펄스 응답 지우기
+	Clear Name of {key}	{key} 이름 지우기
+	Clear Recent	최근 항목 지우기
+	Clear Room Tone	룸 톤 지우기
+	Clear Sampler Sample	샘플러 샘플 지우기
+	Clear Special	선택하여 지우기
+	Clear Trim Automation	트림 오토메이션 지우기
+	Clear existing name	기존 이름 지우기
+	Clear…	지우기…
+	Click	클릭
+	Click a take (or the selection) to promote it to the main playlist	테이크(또는 선택 영역)를 클릭하면 메인 플레이리스트로 올립니다
+	Click and hold keys to play the record-enabled or monitored instruments; while stopped, a click also step-enters the note into the selected MIDI clip at the insertion point.	건반을 길게 클릭하면 녹음 대기 중이거나 모니터링 중인 악기로 연주합니다. 정지 중에는 선택한 MIDI 클립의 삽입점에 노트도 한 스텝씩 입력됩니다.
+	Click keys to step-enter notes into the selected MIDI clip at the insertion point.	건반을 클릭하면 선택한 MIDI 클립의 삽입 위치에 음표를 스텝 입력합니다.
+	Click on the beat to set the tempo	박자에 맞춰 클릭해 템포를 설정하세요
+	Click to add a MIDI clip to {name} at the insertion point.	클릭하면 {name} 트랙의 삽입점에 MIDI 클립이 추가됩니다.
+	Click to change or remove the send · drag to move it · {alt}drag to copy it	클릭하여 센드 변경 또는 제거 · 드래그하여 이동 · {alt}드래그하여 복사
+	Click to choose a plugin. Right-click for the quick menu. {many}	클릭하여 플러그인을 선택하세요. 오른쪽 클릭하면 빠른 메뉴가 열립니다. {many}
+	Click to play the file from there without importing it	클릭한 지점부터 파일을 가져오지 않고 미리 듣기
+	Click to replace the plugin	클릭하여 플러그인 교체
+	Click to select, double-click to insert with this preset	클릭하여 선택하고 두 번 클릭하여 이 프리셋으로 삽입
+	Click/Countoff...	클릭/카운트오프...
+	Click: open instrument · right-click: change	클릭: 악기 열기 · 오른쪽 클릭: 변경
+	Click: open instrument · right-click: change · drag to another instrument or MIDI track to move it · {alt}drag to copy it	클릭: 악기 열기 · 오른쪽 클릭: 변경 · 다른 악기 트랙이나 MIDI 트랙으로 드래그: 이동 · {alt}드래그: 복사
+	Clip	클립
+	Clip Auto Fade In/Out Length	클립 자동 페이드 인/아웃 길이
+	Clip Color	클립 색상
+	Clip Effects	클립 이펙트
+	Clip Effects Status	클립 이펙트 상태
+	Clip End	클립 끝
+	Clip Gain	클립 게인
+	Clip Gain Info	클립 게인 정보
+	Clip Gain Line	클립 게인 라인
+	Clip Gain Nudge Value	클립 게인 미세 조정 단위
+	Clip Groups...	클립 그룹...
+	Clip Indication	클리핑 표시
+	Clip List	클립 목록
+	Clip List Selection Follows Edit Selection	클립 목록 선택이 편집 선택을 따름
+	Clip Looping	클립 반복
+	Clip Start	클립 시작
+	Clip effects gain (dB)	클립 이펙트 게인(dB)
+	Clip end pad ms	클립 끝 여유 ms
+	Clip gain, gain lines, fades and markers are transferred. See the import warnings for effects and approximations.	클립 게인, 게인 선, 페이드, 마커가 이전됩니다. 효과와 근사 처리 내용은 가져오기 경고를 참조하세요.
+	Clip start pad ms	클립 시작 여유 ms
+	Clipped: click to clear the clip lights	클리핑 발생. 클릭하면 클리핑 표시등이 꺼집니다
+	Clips	클립
+	Clips cannot be set to no color yet; they are unchanged	아직 클립을 색상 없음으로 설정할 수 없어 변경하지 않았습니다
+	Clips retain all available audio before and after each edit.	각 편집 지점의 앞뒤에 있는 사용 가능한 오디오를 모두 클립에 유지합니다.
+	Clips/Markers	클립/마커
+	Close All Workspaces	모든 워크스페이스 닫기
+	Close Plugin Editor	플러그인 편집기 닫기
+	Close Session	세션 닫기
+	Close Window	창 닫기
+	Close folder	폴더 닫기
+	Close window	창 닫기
+	Close “{name}” without saving?	“{name}”을(를) 저장하지 않고 닫을까요?
+	Close “{name}” without saving? Your changes will be lost.	“{name}”을(를) 저장하지 않고 닫을까요? 변경 내용은 사라집니다.
+	Closed Hat Decay	닫힌 하이햇 디케이
+	Cloud Storage Services	클라우드 저장소 서비스
+	Coalesce Clip Gain to Volume Automation	클립 게인을 볼륨 오토메이션에 병합
+	Coalesce Pan Guide Automation	팬 가이드 오토메이션 병합
+	Coalesce Trim Automation	트림 오토메이션 병합
+	Coalesce VCA Controller Automation	VCA 컨트롤러 오토메이션 병합
+	Coalesce Volume Automation to Clip Gain	볼륨 오토메이션을 클립 게인에 병합
+	Coalesce when Removing Members from a VCA Group	VCA 그룹에서 멤버 제거 시 오토메이션 병합
+	Collaboration	공동 작업
+	Collapsed folder. Clips in view are on hidden preview rows.	접힌 폴더입니다. 표시된 클립은 숨겨진 트랙의 미리 보기 행에 있습니다.
+	Collapsed folder. Clips play at these times. {times}	폴더를 접었습니다. 다음 시간에 클립이 재생됩니다. {times}
+	Collapsed folder. No clips in view.	폴더를 접었습니다. 화면에 표시되는 클립이 없습니다.
+	Collapsed folder. No clips on the active playlists.	폴더를 접었습니다. 활성 재생 목록에 클립이 없습니다.
+	Color Break High	색상 전환 상한
+	Color Break Low	색상 전환 하한
+	Color Palette	색상 팔레트
+	Color {column}, row {row}	색상 {column}열 {row}행
+	Columns beside the track headers: inserts, sends, I/O…	트랙 헤더 옆의 열: 인서트, 센드, I/O…
+	Commands Keyboard Focus (single-key editing)	명령 키보드 포커스(단일 키 편집)
+	Comments	코멘트
+	Comments can hold {} characters	댓글은 {}자까지 입력할 수 있습니다
+	Comments for {}	{}에 대한 댓글
+	Commit	커밋
+	Commit...	커밋...
+	Committing {tracks} gives you silent tracks, because their instruments are off.	{tracks}의 악기가 꺼져 있어 커밋하면 소리가 나지 않는 트랙이 생성됩니다.
+	Committing “{track}” gives you a silent track, because its instrument is off.	‘{track}’의 악기가 꺼져 있어 커밋하면 소리가 나지 않는 트랙이 생성됩니다.
+	Comp	컴프
+	Comp Attack	컴프 어택
+	Comp Makeup	컴프 보상 게인
+	Comp Ratio	컴프 비율
+	Comp Release	컴프 릴리스
+	Comp Thresh	컴프 임계값
+	Compensate Hardware Inputs	하드웨어 입력 보정
+	Compensate Side Chains	사이드체인 보정
+	Composer	작곡가
+	Composite Playlist	컴포지트 플레이리스트
+	Compressor/Limiter	컴프레서/리미터
+	Compressor/Limiter Only	컴프레서/리미터만
+	Configuration {n}	구성 {n}
+	Configurations	구성
+	Confirm cable and channels	케이블 및 채널 확인
+	Conform to Tempo	템포에 맞추기
+	Connect the chosen line output to the line input with a cable. Disconnect speakers and headphones. Turn off direct monitoring and phantom power.	선택한 라인 출력과 라인 입력을 케이블로 연결하세요. 스피커와 헤드폰을 분리하고 다이렉트 모니터링과 팬텀 전원을 끄세요.
+	Console-Style Input Monitoring Indicators	콘솔 스타일 입력 모니터링 표시기
+	Consolidate	통합
+	Constant...	고정값...
+	Continuous	연속
+	Control-click to toggle Loop Playback when stopped	정지 상태에서 Control 키를 누른 채 클릭하여 루프 재생 전환
+	Controlled Device Type	제어 대상 장치 유형
+	Controllers	컨트롤러
+	Convert Aux to Routing Folder	Aux를 라우팅 폴더로 변환
+	Convert Clip Gain to Volume Automation	클립 게인을 볼륨 오토메이션으로 변환
+	Convert Copied Files to Session Format	복사한 파일을 세션 형식으로 변환
+	Convert Imported WAV Files to Broadcast Wave	가져온 WAV 파일을 Broadcast Wave로 변환
+	Convert Volume Automation to Clip Gain	볼륨 오토메이션을 클립 게인으로 변환
+	Copied 1 clip	클립 1개 복사 완료
+	Copied 1 clip to the main playlist	클립 1개를 기본 플레이리스트에 복사했습니다
+	Copied 1 note to {tracks}.	{tracks}에 노트 1개를 복사했습니다.
+	Copied the send to {place}	{place}에 센드를 복사했습니다
+	Copied {count} notes to {tracks}.	{tracks}에 노트 {count}개를 복사했습니다.
+	Copied {name} to {place}	{name}을(를) {place}에 복사했습니다
+	Copied {name}: Alt+V on another slot pastes it	{name} 복사 완료. 다른 슬롯에서 Alt+V를 눌러 붙여넣으세요
+	Copied {n} clips	클립 {n}개 복사 완료
+	Copied {n} clips to the main playlist	클립 {n}개를 기본 플레이리스트에 복사했습니다
+	Copy Range	범위 복사
+	Copy Selection to...	선택 영역 복사 대상...
+	Copy Settings	설정 복사
+	Copy Special	선택하여 복사
+	Copy full sources when saving	저장할 때 전체 소스 복사
+	Copy them somewhere safe: the system may clear this temporary folder.	시스템이 이 임시 폴더를 비울 수 있으니 안전한 위치에 복사하세요.
+	Copy this plugin's settings	이 플러그인의 설정 복사
+	Copy to	복사 대상
+	Copy to Send...	센드로 복사...
+	Copy {name}	{name} 복사
+	Copy/Move Indicators	복사/이동 표시기
+	Could not delete the preset: {e}	프리셋 삭제 실패: {e}
+	Could not load the preset	프리셋을 불러올 수 없습니다
+	Could not open the system's MIDI studio setup: {}	시스템의 MIDI 스튜디오 설정을 열 수 없습니다: {}
+	Could not open {path}: {e}	{path}을(를) 열지 못했습니다: {e}
+	Could not preserve the unplaced recording. The session was not changed.	배치되지 않은 녹음 내용을 보관할 수 없어 세션을 변경하지 않았습니다.
+	Could not rename the preset: {e}	프리셋 이름 변경 실패: {e}
+	Could not save the preset	프리셋을 저장할 수 없습니다
+	Could not save the preset: {e}	프리셋 저장 실패: {e}
+	Couldn't keep the open session's unsaved changes, so nothing was recovered. Save the open session, then recover again.	열린 세션의 저장하지 않은 변경 사항을 보관할 수 없어 아무것도 복구하지 않았습니다. 열린 세션을 저장한 다음 다시 복구하세요.
+	Couldn't load the file: {reason}	파일을 불러올 수 없습니다: {reason}
+	Couldn't read the settings of a plugin on {}, so nothing was frozen. Try again.	{}의 플러그인 설정을 읽을 수 없어 트랙을 고정하지 않았습니다. 다시 시도하세요.
+	Couldn't recover “{name}”: {error}	“{name}”을(를) 복구하지 못했습니다: {error}
+	Couldn't recover “{name}”: {e}	‘{name}’ 복구 실패: {e}
+	Count	개수
+	Count Off	카운트오프
+	Count Off Length	예비 박 길이
+	Counters	카운터
+	Counts Unicode scalars, including spaces.	공백을 포함한 유니코드 스칼라 값의 수를 셉니다.
+	Create 1 new	1개 새로 만들기
+	Create Click Track	클릭 트랙 만들기
+	Create Group	그룹 만들기
+	Create New Playlists when Loop Recording	루프 녹음 시 새 플레이리스트 생성
+	Create next to current track	현재 트랙 옆에 만들기
+	Create up to 128 tracks at a time.	한 번에 최대 128개 트랙을 만들 수 있습니다.
+	Create...	만들기...
+	Crossfade shortened to the audio both clips have past the boundary	두 클립 모두에 경계 너머까지 오디오가 있는 구간으로 크로스페이드를 줄였습니다
+	Current Feet+Frames Position...	현재 피트+프레임 위치...
+	Current Session 5.x to 7.x/9.x	현재 세션 5.x → 7.x/9.x
+	Current Session 7.x/9.x to 5.x	현재 세션 7.x/9.x → 5.x
+	Current Session Fold Down	현재 세션 폴드다운
+	Current Session Includes LFE in Fold Down	현재 세션 폴드다운에 LFE 포함
+	Current Session Surround to Stereo	현재 세션 서라운드 → 스테레오
+	Current Timecode Position...	현재 타임코드 위치...
+	Current color	현재 색상
+	Current color {code}	현재 색상 {code}
+	Current color: nothing selected	현재 색상: 선택 안 함
+	Current name	현재 이름
+	Cursor	커서
+	Curve	커브
+	Custom Fast Forward/Rewind Speed	사용자 지정 빨리 감기/되감기 속도
+	Custom Shuttle Lock Speed	사용자 지정 셔틀 잠금 속도
+	Custom is the last set of colors of your own.	사용자 지정은 마지막으로 직접 설정한 색상 모음입니다.
+	Cut Range	범위 잘라내기
+	Cut Special	선택하여 잘라내기
+	Cut Time...	시간 잘라내기...
+	Cutoff	차단 주파수
+	Cymbal Decay	심벌 디케이
+	Czech	체코어
+	D-Verb	D-Verb
+	DC Offset Removal	DC 오프셋 제거
+	DC Rmv	DC 제거
+	DESTINATION	대상
+	DSP Management	DSP 관리
+	Dark	다크
+	Dashboard...	대시보드...
+	Data Collection and Personalization	데이터 수집 및 개인 맞춤 설정
+	De-Esser	디에서
+	DeEss	디에싱
+	Decay	디케이
+	Decrease Track Height	트랙 높이 줄이기
+	Default (same as output)	기본값(출력과 동일)
+	Default ({default})	기본값({default})
+	Default Automatic Naming to English	자동 이름 지정 시 기본 언어로 영어 사용
+	Default Clip Color Coding	기본 클립 색상 구분
+	Default Crossfade	기본 크로스페이드
+	Default Dynamics	기본 다이내믹스
+	Default Dynamics Insert Slot	기본 다이내믹스 인서트 슬롯
+	Default EQ	기본 EQ
+	Default EQ Insert Slot	기본 EQ 인서트 슬롯
+	Default Fade In	기본 페이드 인
+	Default Fade Out	기본 페이드 아웃
+	Default Handle Length	기본 핸들 길이
+	Default Input Gain	기본 입력 게인
+	Default Plugin	기본 플러그인
+	Default Settings	기본 설정
+	Default Sliced-Loop Fade	슬라이스 루프 기본 페이드
+	Default Track Color Coding	기본 트랙 색상 구분
+	Degree of Thinning	포인트 간소화 정도
+	Delay	딜레이
+	Delay (ticks)	지연(틱)
+	Delay Compensation	지연 보정
+	Delay Compensation for External Devices	외부 장치 지연 보정
+	Delay after Play Command	재생 명령 후 지연 시간
+	Delay before Locking to Longitudinal Timecode	종방향 타임코드 동기화 전 지연 시간
+	Delay before Locking to Serial Timecode	직렬 타임코드 동기화 전 지연 시간
+	Delay compensation	지연 보정
+	Delay what the clips of MIDI and instrument tracks play to external MIDI outputs by the audio output latency and the mixer's plug-in delay, so it sounds with the audio. MIDI Thru is never delayed.	MIDI 트랙과 악기 트랙의 클립이 외부 MIDI 출력으로 보내는 신호를 오디오 출력 지연과 믹서 플러그인 지연만큼 늦춰 오디오와 맞춥니다. MIDI Thru에는 지연을 적용하지 않습니다.
+	Delays every second sixteenth	16분음표를 하나 걸러 하나씩 늦춥니다
+	Delete Active Groups	활성 그룹 삭제
+	Delete Memory Location	메모리 위치 삭제
+	Delete Notes	음표 삭제
+	Delete Range	범위 삭제
+	Delete Range and Close Gap	범위 삭제 후 간격 없애기
+	Delete Unused Playlists	사용하지 않는 플레이리스트 삭제
+	Delete Unused...	사용하지 않는 항목 삭제...
+	Delete bus {name}	{name} 버스 삭제
+	Delete marker	마커 삭제
+	Delete note	노트 삭제
+	Delete output {name}	{name} 출력 삭제
+	Delete the track "{name}"?	"{name}" 트랙을 삭제하시겠습니까?
+	Delete {n} tracks ({names})?	트랙 {n}개({names})를 삭제하시겠습니까?
+	Deleted 1 active group	활성 그룹 1개를 삭제했습니다
+	Deleted 1 active group, which this list was not showing	이 목록에 표시되지 않은 활성 그룹 1개를 삭제했습니다
+	Deleted 1 note.	노트 1개를 삭제했습니다.
+	Deleted {count} notes.	노트 {count}개를 삭제했습니다.
+	Deleted {name}.	{name} 삭제 완료.
+	Deleted {n} active groups	활성 그룹 {n}개를 삭제했습니다
+	Deleted {n} active groups, {unseen} of them not shown in this list	활성 그룹 {n}개를 삭제했습니다. 그중 {unseen}개는 이 목록에 표시되지 않았습니다
+	Demo session	데모 세션
+	Density	밀도
+	Designate as Target Playlist	대상 플레이리스트로 지정
+	Desktop Drag-and-Drop Conforms to Session Tempo	바탕 화면에서 끌어 놓을 때 세션 템포에 맞춤
+	Destructive Punch File Length	덮어쓰기 펀치 녹음 파일 길이
+	Destructive Record	파괴적 녹음
+	DestructivePunch	DestructivePunch
+	Detailed Tool Tips	자세한 도구 설명
+	Detected edit points: {count}	감지된 편집점: {count}개
+	Device default	장치 기본값
+	Device default ({} samples)	장치 기본값({}샘플)
+	Device dropouts (xruns): not reported by this audio system	장치 끊김(xrun): 이 오디오 시스템에서 보고하지 않음
+	Device dropouts (xruns): {}	장치 끊김(xrun): {}
+	Digital VU	디지털 VU
+	Dim text	흐린 텍스트
+	Direct Gain	직접음 게인
+	Direct Solo	직접음 솔로
+	Direct to Rear Surrounds	후방 서라운드로 직접 출력
+	Disable	비활성화
+	Disable DSP Mode when Disabling Record and Input	녹음 및 입력 해제 시 DSP 모드 끄기
+	Disable Input Monitoring when Disarming a Stopped Track	정지된 트랙의 녹음 대기 해제 시 입력 모니터링 끄기
+	Disabled While Looping	루프 재생 중 사용 안 함
+	Discard	버리기
+	Discard reading	측정값 버리기
+	Disk Allocation...	디스크 할당...
+	Disk Usage	디스크 사용량
+	Disk: {} files played from disk; {} samples read late, {} reads failed	디스크: 디스크에서 파일 {}개 재생, 샘플 {}개 읽기 지연, 읽기 {}회 실패
+	Display Events as Modified by Real-Time Properties	실시간 속성을 적용한 상태로 이벤트 표시
+	Display Waveforms in Low Resolution While Loading	불러오는 동안 저해상도 파형 표시
+	Display on All Channels	모든 채널에 표시
+	Dither	디더
+	Dither (TPDF)	디더(TPDF)
+	Divergence (0 = point source)	확산도(0 = 점 음원)
+	Divergence, {track}	다이버전스, {track}
+	Do Not Convert Sample Rate on Import	가져올 때 샘플 레이트 변환 안 함
+	Docked MIDI Editor	고정된 MIDI 편집기
+	Done: {action}	완료: {action}
+	Double Edit	편집 영역 두 배로
+	Double Length	길이를 두 배로
+	Double-Click Selects Automation Breakpoints	두 번 클릭하여 오토메이션 분기점 선택
+	Double-Clicking a MIDI Clip Opens	MIDI 클립을 두 번 클릭하면 열리는 창
+	Double-Clicking an Audio Clip Opens	오디오 클립을 두 번 클릭하면 열리는 창
+	Double-click to import audio/MIDI at the insertion point or open a session.	더블 클릭하면 삽입 위치에 오디오/MIDI를 가져오거나 세션을 엽니다.
+	Download failed: {}	다운로드 실패: {}
+	Downmix to Surrounds	서라운드로 다운믹스
+	Drag across a take to use that part in the main playlist	테이크에서 기본 플레이리스트에 사용할 부분을 드래그하세요
+	Drag to change the tempo (Shift: fine steps), or click to type it	드래그하여 템포 변경(Shift: 미세 조정), 클릭하여 직접 입력
+	Drag to set the length. Alt-drag sets pre- and post-roll to the same length.	드래그하여 길이를 설정하세요. Alt 키를 누른 채 드래그하면 프리롤과 포스트롤 길이가 같아집니다.
+	Drive	드라이브
+	Drop an audio file here	오디오 파일을 여기에 놓으세요
+	Drop an audio file on this window	이 창에 오디오 파일을 놓으세요
+	Drop an impulse response here	여기에 임펄스 응답 놓기
+	Dropped Video Frame Indicator	비디오 프레임 누락 표시기
+	Drum Synth	드럼 신스
+	Drums	드럼
+	Dry	원음
+	Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.	MIT OR Apache-2.0 이중 라이선스. Rust와 egui로 만들었습니다.
+	Duplicate Dolby Atmos Plugin Automation to Pan Automation	Dolby Atmos 플러그인 오토메이션을 팬 오토메이션으로 복제
+	Duplicate Pan Automation to Dolby Atmos Plugin Automation	팬 오토메이션을 Dolby Atmos 플러그인 오토메이션으로 복제
+	Duplicate Playlist	플레이리스트 복제
+	Duplicate and Extend Edit	복제 후 편집 영역 확장
+	Duplicate of Main Playlist	메인 플레이리스트 복제본
+	Duplicate...	복제...
+	Duplicated to {pattern}	{pattern}에 복제했습니다
+	Duplicated to {pattern}. This replaced automation that was there; Undo brings it back.	{pattern}에 복제하면서 기존 오토메이션을 교체했습니다. 실행 취소로 되돌릴 수 있습니다.
+	Duration %	길이 %
+	Dyn3 Compressor/Limiter	Dyn3 Compressor/Limiter
+	Dyn3 De-Esser	Dyn3 De-Esser
+	Dyn3 Expander/Gate	Dyn3 Expander/Gate
+	Dynamic Transport	다이내믹 트랜스포트
+	Dynamic Transport Follows Selection During Playback	재생 중 다이내믹 트랜스포트가 선택 영역을 따름
+	Dynamics	다이내믹스
+	EQ	EQ
+	EQ 1-Band	1밴드 EQ
+	EQ 7-Band	7밴드 EQ
+	EQ Curve	EQ 커브
+	EQ and Dynamics Cycling Starts at Insert	EQ 및 다이내믹스 순환을 시작할 인서트
+	EQ1	EQ1
+	EQ3 1-Band	EQ3 1-Band
+	EQ3 7-Band	EQ3 7-Band
+	EQ7	EQ7
+	Earlier versions	이전 버전
+	Earlier versions open as copies.	이전 버전은 복사본으로 열립니다.
+	Edit Insertion Follows Scrub and Shuttle	편집 삽입점이 스크럽 및 셔틀을 따름
+	Edit Lock/Unlock	편집 잠금/해제
+	Edit Memory Location	메모리 위치 편집
+	Edit Mode	편집 모드
+	Edit Note	음표 편집
+	Edit Parameters…	파라미터 편집…
+	Edit Selection Follows Clip List Selection	편집 선택이 클립 목록 선택을 따름
+	Edit Tool	편집 도구
+	Edit Window Default Length	편집 창 기본 길이
+	Edit Window Follows Banking	편집 창이 뱅크 이동을 따름
+	Edit Window Follows Selection	편집 창이 선택 영역을 따름
+	Edit Window Scrolling	편집 창 스크롤
+	Edit Window Views	편집 창 보기
+	Edit group	편집 그룹
+	Edit locked	편집 잠김
+	Edit point at sample {at}	{at}번째 샘플의 편집점
+	Edit point sample	편집점 샘플 위치
+	Edit points: {count}	편집점: {count}개
+	Edit toolbar	편집 도구 모음
+	Edit/Tool Mode Keyboard Lock	편집/도구 모드 키보드 잠금
+	Editing {pattern}	{pattern} 편집 중
+	Elastic Audio	Elastic Audio
+	Elastic Properties	Elastic Audio 속성
+	Elevation (height speakers)	고도(높이 스피커)
+	Eleven Lite	Eleven Lite
+	Enable	활성화
+	Enable Analog Console Processing in New Sessions	새 세션에서 아날로그 콘솔 처리 사용
+	Enable Automation in Record	녹음 중 오토메이션 사용
+	Enable DSP Mode for Record-Armed or Input-Monitored Tracks	녹음 대기 또는 입력 모니터링 중인 트랙에 DSP 모드 사용
+	Enable Elastic Audio on New Tracks	새 트랙에 엘라스틱 오디오 사용
+	Enable GPU Processing	GPU 처리 사용
+	Enable Media Catalog	미디어 카탈로그 사용
+	Enable Session File Auto Backup	세션 파일 자동 백업 사용
+	Enable Track Notes Dialog	트랙 메모 대화상자 사용
+	Enabled parameters	활성화된 파라미터
+	Enabled: {}, open: {}	사용 설정: {}, 열림: {}
+	End	끝
+	End Range Here	여기서 범위 끝내기
+	End tempo (BPM)	종료 템포(BPM)
+	End to Fill Selection	끝을 선택 영역에 맞추기
+	End to Insertion	끝을 삽입 위치까지
+	English	영어
+	Enter a start and an end in samples, with the end after the start.	시작과 끝을 샘플 단위로 입력하세요. 끝은 시작보다 뒤에 있어야 합니다.
+	Enter on a focused slot, with the same keys, acts as a click	슬롯에 포커스가 있을 때 같은 보조 키와 함께 Enter 키를 누르면 클릭과 동일하게 작동합니다
+	Enter: add a note	Enter: 노트 추가
+	Equal Power	등전력
+	Erase does nothing on the neck: choose Select or Draw to write a fret	지판에서는 지우기 도구가 작동하지 않습니다. 프렛을 입력하려면 선택 또는 그리기를 사용하세요
+	Even with a perfect signal match, late audio delivery can shift all three readings together.	신호가 정확히 일치해도 오디오가 늦게 전달되면 세 측정값이 모두 같은 만큼 달라질 수 있습니다.
+	Event	이벤트
+	Every 2nd step	2스텝마다
+	Every 3rd step	3스텝마다
+	Every 4th step	4스텝마다
+	Every MIDI and instrument track plays this many samples later (earlier when negative), on top of its own MIDI Track Offset. Saved with the session; live MIDI input is not delayed.	MIDI 및 악기 트랙마다 고유한 MIDI 트랙 오프셋에 더해 이 샘플 수만큼 늦게 재생합니다. 음수면 더 일찍 재생합니다. 세션과 함께 저장되며 실시간 MIDI 입력은 지연되지 않습니다.
+	Every hit	타격할 때마다
+	Every step	모든 스텝
+	Every strip is shown	모든 스트립 표시 중
+	Expanded	확장
+	Expanded Sends	센드 펼쳐 보기
+	Expanded folder. Clips are shown on their tracks.	폴더를 펼쳤습니다. 각 트랙에 클립이 표시됩니다.
+	Expander/Gate	익스팬더/게이트
+	Expander/Gate Only	익스팬더/게이트만
+	Exponential	지수
+	Export Clip Groups...	클립 그룹 내보내기...
+	Export Clips as Files...	클립을 파일로 내보내기...
+	Export — MIDI	내보내기 — MIDI
+	Export — MusicXML	내보내기 — MusicXML
+	Export — Selected Tracks as New Session	내보내기 — 선택한 트랙을 새 세션으로
+	Exported {} clip(s) to {}	클립 {}개를 {}에 내보냈습니다
+	Exported {} clip(s) to {}. Cut off at full scale: {}. Choose 32f-bit to keep the level.	클립 {}개를 {}에 내보냈습니다. 최대 레벨에서 잘린 항목: {}. 레벨을 유지하려면 32f비트를 선택하세요.
+	Exported {} track(s), {} clip(s) and {} marker(s).	트랙 {}개, 클립 {}개, 마커 {}개를 내보냈습니다.
+	Extend	확장
+	Extend Clip End	클립 끝 늘리기
+	Extend Clip Start	클립 시작 늘리기
+	Extend Edit Down	편집 영역 아래로 확장
+	Extend Edit Down to Members	편집 영역을 아래쪽 멤버까지 확장
+	Extend Edit Selection To Marker Lane Above	편집 선택 영역을 위쪽 마커 레인까지 확장
+	Extend Edit Selection To Marker Lane Below	편집 선택 영역을 아래쪽 마커 레인까지 확장
+	Extend Edit Up	편집 영역 위로 확장
+	Extend Edit Up to Members	편집 영역을 위쪽 멤버까지 확장
+	External Timecode Offset...	외부 타임코드 오프셋...
+	Extract Chords from Selection	선택 영역에서 코드 추출
+	Extract MIDI to New Track	MIDI를 새 트랙으로 추출
+	Factory Default	출고 시 기본값
+	Fade to End	끝까지 페이드
+	Fade to Start	시작부터 페이드
+	Fades	페이드
+	Fades Dialog Preview Post-Roll	페이드 대화상자 미리 듣기 포스트롤
+	Fades Dialog Preview Pre-Roll	페이드 대화상자 미리 듣기 프리롤
+	Failed {count}	실패 {count}건
+	Failed: {reason}	실패: {reason}
+	Fast Forward	빨리 감기
+	Favorite	즐겨찾기
+	Favorite folder	즐겨찾는 폴더
+	Favorite, {preset}	즐겨찾기, {preset}
+	Favorites and hidden plugins are kept for this run only.	즐겨찾기와 숨긴 플러그인은 이번 실행 중에만 유지됩니다.
+	Feedback	피드백
+	Feeding {}	{}에 신호 보내는 중
+	Feet+Frames	피트+프레임
+	File path	파일 경로
+	File — Print Score	파일 — 악보 인쇄
+	File — Save As Template	파일 — 템플릿으로 저장
+	Files cannot be opened here.	여기에서는 파일을 열 수 없습니다.
+	Files cannot be saved here.	여기에서는 파일을 저장할 수 없습니다.
+	Fill Gaps with Room Tone	빈 구간을 룸 톤으로 채우기
+	Fill Window With Session	세션을 창에 맞추기
+	Fill window with session (Alt+A)	세션을 창에 맞추기(Alt+A)
+	Fill {row} with a pattern	{row}행을 패턴으로 채우기
+	Fills the selection on the selected tracks with a new clip.	선택한 트랙의 선택 영역을 새 클립으로 채웁니다.
+	Filter Attack	필터 어택
+	Filter Decay	필터 디케이
+	Filter Env	필터 엔벌로프
+	Filter Release	필터 릴리스
+	Filter Sustain	필터 서스테인
+	Find Talent	인재 찾기
+	Find groups	그룹 찾기
+	Find identified recordings in folders on this computer when they aren't where a session saved them.	세션에 저장한 위치에 녹음 파일이 없을 때 이 컴퓨터의 폴더에서 일치하는 파일을 찾습니다.
+	Find strips	스트립 찾기
+	Find tracks	트랙 찾기
+	Fine	미세 조정
+	Fine Tune	미세 튜닝
+	Finish or cancel the bounce before recording	녹음하기 전에 바운스를 완료하거나 취소하세요
+	Finish or cancel the bounce first	먼저 바운스를 끝내거나 취소하세요
+	Finish or cancel the freeze first	먼저 고정을 완료하거나 취소하세요
+	Finish or cancel {name} first	먼저 {name}을(를) 완료하거나 취소하세요
+	Finish recording before bouncing	바운스하기 전에 녹음을 마치세요
+	Finishing the recording…	녹음 마무리 중…
+	Finnish	핀란드어
+	First Invite Shares All Tracks	첫 초대 시 모든 트랙 공유
+	First channel	첫 번째 채널
+	First channel: {name}	첫 번째 채널: {name}
+	First clip: {name}	첫 번째 클립: {name}
+	First clip: {}	첫 번째 클립: {}
+	Fit To	맞춤
+	Fit to Grid	그리드에 맞춤
+	Fit to Window	창에 맞춤
+	Fix Overlaps	겹침 수정
+	Flanger	플랜저
+	Flat	플랫
+	Flatten	개별 클립으로 변환
+	Flatten Performance...	퍼포먼스 확정...
+	Flip polarity	극성 반전
+	Folder Lines	폴더 선
+	Folder path	폴더 경로
+	Folder to scan	검색할 폴더
+	Follow Main Time Scale	기본 시간 눈금 따르기
+	Follow Session Key	세션 조성 따르기
+	Follow Session Settings	세션 설정 따르기
+	Follow track selection	트랙 선택 따르기
+	For every {plugin}	모든 {plugin}에 적용
+	Format	형식
+	Format Time	시간 형식
+	Format off	형식 비활성화
+	Formats, extra folders and the files that couldn't be loaded	형식, 추가 폴더 및 불러오지 못한 파일
+	Found {n} recording(s) in the Media Folders.	미디어 폴더에서 녹음 파일 {n}개를 찾았습니다.
+	Freeze	프리즈
+	Freeze cancelled	고정 취소됨
+	Freezing {name}	{name} 고정 중
+	Freq	주파수
+	FreqShft	주파수 이동
+	Frequency Shifter	주파수 시프터
+	Frequency response	주파수 응답
+	Fretboard	지판
+	From {start} to {end}.	{start}부터 {end}까지.
+	Frozen tracks: {}	고정된 트랙: {}
+	Full browser	전체 브라우저
+	Function Tool Tips	기능 도구 설명
+	G major	사장조
+	GR	GR
+	GR, gain reduction	GR, 게인 감소
+	GRID	그리드
+	GROUPS	그룹
+	Gain	게인
+	Gain Reduction Meter Type	게인 감소 미터 유형
+	Gain reduction	게인 감소
+	Gain, input	입력 게인
+	Gap (ticks)	간격(틱)
+	Gate	게이트
+	Gate Range	게이트 범위
+	Gate Release	게이트 릴리스
+	Gate Thresh	게이트 임계값
+	General Color	일반 색상
+	Get Info...	정보 보기...
+	Get Preferences	환경설정 가져오기
+	Glide	글라이드
+	Glide Pan Only	팬만 글라이드
+	Glide to All Enabled	활성 항목 전체에 글라이드
+	Glide to Current	현재 항목으로 글라이드
+	Global MIDI Playback Offset	전체 MIDI 재생 오프셋
+	Go To	이동
+	Go back to SoundCraft's color	SoundCraft 기본 색상으로 되돌리기
+	Go to End	끝으로 이동
+	Go to End (End)	끝으로 이동(End)
+	Go to Next Marker	다음 마커로 이동
+	Go to Previous Marker	이전 마커로 이동
+	Grab bag	모아 보기
+	Grabber	잡기 도구
+	Grid	그리드
+	Grid Value	그리드 값
+	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	그리드 모드({fkey}, 한 번 더 누르면 상대 그리드); Shift+클릭: 다른 모드에서 그리드에 스냅
+	Grid: {value}	그리드: {value}
+	Groove	그루브
+	Group Membership	그룹 소속
+	Group attributes	그룹 속성
+	Group by	그룹화 기준
+	Group for {}	{} 그룹
+	Group {name} is off	{name} 그룹 꺼짐
+	Group {name} is on	{name} 그룹 켜짐
+	Group...	그룹...
+	Groups Menu	그룹 메뉴
+	Groups resumed	그룹 재개됨
+	Groups suspended	그룹 일시 중단됨
+	HEAT	HEAT
+	HF Damping	고역 감쇠
+	HF Freq	고역 주파수
+	HF Gain	고역 게인
+	HF Q	고역 Q
+	HMF Freq	중고역 주파수
+	HMF Gain	중고역 게인
+	HMF Q	중고역 Q
+	HP Freq	하이패스 주파수
+	HP Q	하이패스 Q
+	HPF	HPF
+	HPF Freq	HPF 주파수
+	HPF Slope	HPF 기울기
+	Half-Speed Playback	절반 속도 재생
+	Halve Edit	편집 영역 절반으로
+	Halve Length	길이를 절반으로
+	Handle Length	핸들 길이
+	Hardware	하드웨어
+	Hardware...	하드웨어...
+	Harmonic	하모닉
+	Headphone Mix	헤드폰 믹스
+	Headphone mix on {output}: 1 track	{output} 헤드폰 믹스: 트랙 1개
+	Headphone mix on {output}: {count} tracks	{output} 헤드폰 믹스: 트랙 {count}개
+	Heal Separation	분리 복구
+	Healed: {healed}. Skipped: {count}.	복원: {healed}개. 건너뜀: {count}개.
+	Hidden {count}	숨김 {count}개
+	Hide All Floating Windows	모든 플로팅 창 숨기기
+	Hide SoundCraft	SoundCraft 숨기기
+	Hide Track	트랙 숨기기
+	Hide Tracks in Group	그룹 내 트랙 숨기기
+	Hide automation	오토메이션 숨기기
+	Hide {plugin}	{plugin} 숨기기
+	High Freq	고역 주파수
+	High Gain	고역 게인
+	Highest	가장 높음
+	Highest Key	최고음
+	Highest Velocity	최대 벨로시티
+	Hits in 16 steps	16스텝 내 타격 횟수
+	Hold	홀드
+	Hold Color	색상 유지
+	Hold {all} while choosing to set all tracks, {selected} the selected ones.	선택할 때 {all} 키를 누르면 모든 트랙에, {selected} 키를 누르면 선택한 트랙에 적용됩니다.
+	Hold {all} while choosing to set all tracks, {selected} the selected ones.\nAdd {count} to count the inputs up from this track.	선택할 때 {all} 키를 누르면 모든 트랙에, {selected} 키를 누르면 선택한 트랙에 적용됩니다.\n{count} 키를 함께 누르면 이 트랙부터 차례로 입력 번호가 올라갑니다.
+	Hold {selected} while choosing a plugin to insert it on the selected tracks, {all} on all tracks	플러그인 선택 시 {selected} 키를 누르면 선택한 트랙에, {all} 키를 누르면 모든 트랙에 삽입됩니다
+	Hold {selected} while choosing an effect to insert it on the selected tracks, {all} on all tracks. An instrument goes on this track only, as its instrument	효과 선택 시 {selected} 키를 누르면 선택한 트랙에, {all} 키를 누르면 모든 트랙에 삽입됩니다. 악기는 이 트랙의 악기로만 설정됩니다
+	Horizontal Zoom	가로 확대/축소
+	Horizontal zoom	가로 확대/축소
+	How far Quantize delays every second grid line	퀀타이즈 시 그리드 선을 하나 걸러 하나씩 늦추는 정도
+	How long to count off before recording	녹음 전 예비 박 길이
+	How much of the way to the grid Quantize moves a note	퀀타이즈 시 노트를 그리드 쪽으로 이동하는 정도
+	How this track plays and records automation	이 트랙의 오토메이션 재생 및 기록 방식
+	Humanize	휴머나이즈
+	Humanize 1 selected note	선택한 노트 1개에 휴머나이즈 적용
+	Humanize all notes in the clip	클립의 모든 노트에 휴머나이즈 적용
+	Humanize {n} selected notes	선택한 노트 {n}개에 휴머나이즈 적용
+	Humanized 1 note.	노트 1개에 휴머나이즈를 적용했습니다.
+	Humanized {n} notes.	노트 {n}개에 휴머나이즈를 적용했습니다.
+	Humanize…	휴머나이즈…
+	Hz	Hz
+	I / O	I / O
+	I A-E	I A-E
+	I F-J	I F-J
+	I have checked that this is the original audio	원본 오디오임을 확인했습니다
+	I {}-{}	입력 {}-{}
+	I/O	I/O
+	I/O Setup	I/O 설정
+	I/O...	I/O...
+	INSERTS A-E	인서트 A-E
+	INSERTS F-J	인서트 F-J
+	INSERTS {}-{}	인서트 {}-{}
+	INST	악기
+	INSTRUMENT	악기
+	Identify Beat...	비트 지정...
+	Identify Beat: selection (or up to the cursor) is	비트 감지: 선택 영역(또는 커서까지)의 길이
+	Identify Beat: selection is	비트 지정: 선택 영역 길이
+	Identify Sync Point	싱크 포인트 지정
+	Identify beat bars	박자 식별 마디
+	Identify beat beats	박자 감지 박 수
+	Identify meter denominator	박자 감지 분모
+	Identify meter numerator	박자 감지 분자
+	If the preset was made in another session, this may be a different sound. Cancel leaves it empty.	다른 세션에서 만든 프리셋이면 소리가 다를 수 있습니다. 취소하면 빈 상태로 유지됩니다.
+	Ignore Track Arming	트랙 녹음 대기 무시
+	Import Audio	오디오 가져오기
+	Import Audio…	오디오 가져오기…
+	Import MIDI	MIDI 가져오기
+	Import Sliced Loops as Clip Groups	슬라이스 루프를 클립 그룹으로 가져오기
+	Import cancelled	가져오기 취소됨
+	Import markers ({n})	마커 가져오기({n}개)
+	Import — Clip Groups	가져오기 — 클립 그룹
+	Import — Session Data	가져오기 — 세션 데이터
+	Import — Video	가져오기 — 비디오
+	Imported {name}	{name} 가져오기 완료
+	Importing {name}{more}	{name}{more} 가져오는 중
+	In 	입력:
+	In 1-{}	입력 1-{}
+	In folder {}	{} 폴더 안
+	In folder {}, inside {}	{} 폴더 안, {} 내부
+	In the quick menu, hold {selected} while choosing a plugin to insert it on the selected tracks, {all} on all tracks	빠른 메뉴에서 플러그인 선택 시 {selected} 키를 누르면 선택한 트랙에, {all} 키를 누르면 모든 트랙에 삽입됩니다
+	In the quick menu, hold {selected} while choosing an effect to insert it on the selected tracks, {all} on all tracks. An instrument goes on this track only, as its instrument	빠른 메뉴에서 효과 선택 시 {selected} 키를 누르면 선택한 트랙에, {all} 키를 누르면 모든 트랙에 삽입됩니다. 악기는 이 트랙의 악기로만 설정됩니다
+	In tune	음정 일치
+	In {}	입력 {}
+	In {}-{}	입력 {}-{}
+	Include Control Changes in Undo Queue	실행 취소 목록에 컨트롤 변경 포함
+	Include Sends in Trim Mode	트림 모드에 센드 포함
+	Includes alternate takes and muted clips. Refresh after editing.	대체 테이크와 뮤트된 클립을 포함합니다. 편집한 뒤 새로 고치세요.
+	Increase Track Height	트랙 높이 늘리기
+	Infinite	무한
+	Input	입력
+	Input Monitoring	입력 모니터링
+	Input Quantize	입력 퀀타이즈
+	Input Quantize...	입력 퀀타이즈...
+	Input Trim	입력 트림
+	Input device	입력 장치
+	Input for {name}	{name}의 입력
+	Input for {}	{} 입력
+	Input monitoring	입력 모니터링
+	Input monitoring for {}	{} 입력 모니터링
+	Input offset {}: first input	입력 오프셋 {}: 첫 번째 입력
+	Input offset {}: last input	입력 오프셋 {}: 마지막 입력
+	Input offset {}: samples	입력 오프셋 {}: 샘플
+	Input offsets	입력 오프셋
+	Input trim (dB)	입력 트림(dB)
+	Insert Plugin	플러그인 삽입
+	Insert Silence	무음 삽입
+	Insert Space	빈 공간 삽입
+	Insert Time...	시간 삽입...
+	Insert bypass: {} bypassed, {} active	인서트 바이패스: {}개 우회, {}개 활성
+	Insert on {track}	{track}에 삽입
+	Insert slots	인서트 슬롯
+	Insert {letter}	인서트 {letter}
+	Insert {letter}: {plugin}	인서트 {letter}: {plugin}
+	Insert {slot} is no longer empty: a pick goes on the selected track	인서트 {slot}에 이미 플러그인이 있습니다. 새로 선택한 항목은 선택한 트랙에 삽입됩니다
+	Insert {slot} is no longer empty: pick another slot	인서트 {slot}에 이미 플러그인이 있습니다. 다른 슬롯을 선택하세요
+	Insert {slot} {param}	인서트 {slot} {param}
+	Insert {} bypass	인서트 {} 바이패스
+	Insert {} controls	인서트 {} 컨트롤
+	Insert {} for {}	인서트 {} 대상 트랙 {}
+	Inserted {plugin} on 1 track	트랙 1개에 {plugin} 삽입 완료
+	Inserted {plugin} on {n} tracks	트랙 {n}개에 {plugin} 삽입 완료
+	Insertion Follows Playback	삽입 위치가 재생을 따름
+	Inserts	인서트
+	Inserts A-E	인서트 A-E
+	Inserts F-J	인서트 F-J
+	Inside the AAF file	AAF 파일 내부
+	Inspect Clip	클립 검사
+	Inspect Session	세션 검사
+	Inspect Track	트랙 검사
+	Installed plugins are off	설치된 플러그인 꺼짐
+	Installed plugins are off because SoundCraft closed unexpectedly during playback: {plugins}.	재생 중 SoundCraft가 예기치 않게 종료되어 설치된 플러그인을 껐습니다: {plugins}.
+	Instrument	악기
+	Instrument Track	악기 트랙
+	Instrument for {}	{} 악기
+	Instruments	악기
+	Integration Time	적분 시간
+	Interface scale	인터페이스 배율
+	Invert Pitches	음높이 반전
+	Invert selection	선택 반전
+	Inverted mute on 1 clip	클립 1개의 뮤트 상태를 반전했습니다
+	Inverted mute on {count} clips	클립 {count}개의 뮤트 상태를 반전했습니다
+	It is used by {users}	{users}에서 사용 중입니다
+	Its place in the session couldn't be autosaved: fix that before you quit SoundCraft, or the take can't be recovered.	세션 내 위치를 자동 저장하지 못했습니다. SoundCraft를 종료하기 전에 문제를 해결해야 테이크를 복구할 수 있습니다.
+	Its session file may have changed since, so save this recovery as a new session.	그사이 세션 파일이 변경되었을 수 있습니다. 이 복구본은 새 세션으로 저장하세요.
+	Its session file was saved after this autosave and may hold newer work. Recovering opens this older copy as a new session: save it under another name to keep both.	이 자동 저장 이후에 세션 파일이 저장되어 더 최근 작업이 있을 수 있습니다. 복구하면 이 이전 복사본이 새 세션으로 열립니다. 두 파일을 모두 유지하려면 다른 이름으로 저장하세요.
+	Join Notes	노트 합치기
+	Joining a Project Downloads All Shared Tracks	프로젝트에 참여할 때 모든 공유 트랙 다운로드
+	K-12	K-12
+	K-14	K-14
+	K-20	K-20
+	Keep It Off	꺼진 상태 유지
+	Keep Most Recent Session Backups	최근 세션 백업 보관 개수
+	Keep Unused Folders on Session Close	세션을 닫을 때 사용하지 않는 폴더 유지
+	Keep the chosen color marked while the selection changes	선택 항목이 바뀌어도 선택한 색상 표시 유지
+	Keep the selected file available. Matching missing references will share this link.	선택한 파일을 계속 사용할 수 있도록 유지하세요. 일치하는 누락 참조에도 이 링크를 사용합니다.
+	Keep this window	이 창 고정
+	Keeps the hit nearest each line of this note value, by the session's tempo	세션 템포에 따라 이 음표 값의 각 그리드 선에 가장 가까운 타격만 남깁니다
+	Key	조표
+	Key Signature	조표
+	Key Signature Staff	조표 보표
+	Key Tracking	키 트래킹
+	Keyboard Focus	키보드 포커스
+	Keyboard Shortcuts...	키보드 단축키...
+	Keyboard: {note}	건반: {note}
+	Keyboard: {note}; written: {notes}	건반: {note}, 입력된 음: {notes}
+	Kick Decay	킥 디케이
+	Kick Tune	킥 튜닝
+	Knee	니(Knee)
+	LCR	LCR
+	LCRS	LCRS
+	LF Freq	저역 주파수
+	LF Gain	저역 게인
+	LF Q	저역 Q
+	LFE low-pass	LFE 로우패스
+	LMF Freq	중저역 주파수
+	LMF Gain	중저역 게인
+	LMF Q	중저역 Q
+	LP Freq	로우패스 주파수
+	LP Q	로우패스 Q
+	LPF	LPF
+	LPF Freq	LPF 주파수
+	LPF Slope	LPF 기울기
+	Last received: nothing yet	마지막 수신: 아직 없음
+	Last received: {}	마지막 수신: {}
+	Latch	래치
+	Latch Audio Tracks	오디오 트랙 래치
+	Latch Fast Forward and Rewind	빨리 감기 및 되감기 유지
+	Latch Switch Controls in Touch Mode	터치 모드에서 스위치 컨트롤 래치
+	Latch Until Next Event	다음 이벤트까지 래치
+	Late callbacks (dropouts): {} · worst {}	지연된 콜백(드롭아웃): {} · 최대 지연 {}
+	Latency	지연 시간
+	Latest usable version {n}	사용 가능한 최신 버전 {n}
+	Layered Editing	레이어 편집
+	Learn	학습
+	Left out of the set, as they cannot be pressed here: {keys}	여기서 누를 수 없어 세트에서 제외된 키: {keys}
+	Left out: {tracks}	제외됨: {tracks}
+	Legato	레가토
+	Length %	길이 %
+	Length (ticks)	길이(틱)
+	Length ratio	길이 비율
+	Length: {value}	길이: {value}
+	Let AI agents use this window	AI 에이전트가 이 창을 사용하도록 허용
+	Level of the clip under the pointer	포인터 아래 클립의 레벨
+	Level taken off by frequency	주파수별 레벨 감소량
+	Levels of Undo	실행 취소 단계 수
+	Light	라이트
+	Limit	제한
+	Linear Extended	확장 선형
+	Linear...	선형...
+	Link Object and Audio Recording	오브젝트 녹음과 오디오 녹음 연동
+	Link Record and Play Faders	녹음 페이더와 재생 페이더 연동
+	Link Timeline and Edit Selection	타임라인과 편집 선택 영역 연결
+	Link Track and Edit Selection	트랙과 편집 선택 영역 연결
+	Link both sides	양쪽 연동
+	Link to Tempo	템포에 동기화
+	Link to the file instead of copying it	복사하지 않고 파일에 연결
+	Link {name}	{name} 연결
+	Linked Media	연결된 미디어
+	Linked Media ({n} offline)	연결된 미디어({n}개 오프라인)
+	Linked Systems	연결된 시스템
+	Linked {name}	{name} 연결 완료
+	List CLAP Plugins	CLAP 플러그인 목록
+	List Commands	명령 목록
+	List MIDI Notes	MIDI 음표 목록
+	List Plugins	플러그인 목록
+	List VST3 Plugins	VST3 플러그인 목록
+	Listen	듣기
+	Listen to the chosen file without importing it	선택한 파일을 가져오지 않고 미리 듣기
+	Listen to the side-chain	사이드체인 듣기
+	Listening to “{name}”: the default audio input did not open.	기본 오디오 입력을 열 수 없어 ‘{name}’ 입력을 모니터링합니다.
+	Listening to “{name}”: “{chosen}” is not connected.	‘{chosen}’ 연결이 끊겨 ‘{name}’ 입력을 모니터링합니다.
+	Live Peak	실시간 피크
+	Live RMS	실시간 RMS
+	Lo-Fi	Lo-Fi
+	LoFi	로파이
+	Load Impulse Response…	임펄스 응답 불러오기…
+	Load It Anyway	그래도 불러오기
+	Load Sampler Sample	샘플러 샘플 불러오기
+	Load Sample…	샘플 불러오기…
+	Load Track Preset	트랙 프리셋 불러오기
+	Load and edit sounds in the plugin's own editor.	플러그인 자체 편집기에서 사운드를 불러오고 편집하세요.
+	Loaded preset {name}	프리셋 {name} 불러오기 완료
+	Loaded preset {name}, also on linked tracks: {n}	프리셋 {name} 불러오기 완료. 연결된 트랙 {n}개에도 적용했습니다
+	Loading SoundCraft…	SoundCraft 불러오는 중…
+	Loading plugins: {done} of {total}	플러그인 불러오는 중: {total}개 중 {done}개
+	Loading plugins: {done} of {total} | {status}	플러그인 불러오는 중: {total}개 중 {done}개 · {status}
+	Local Waveform Cache Versions	로컬 파형 캐시 버전
+	Locate	위치로 이동
+	Locate source files in:	소스 파일을 찾을 위치:
+	Lock File Extension	파일 확장자 잠금
+	Logarithmic	로그
+	Logging	로깅
+	Look	화면 모양
+	Look: {}	화면 모양: {}
+	Lookahead	룩어헤드
+	Loop	루프
+	Loop End	루프 끝
+	Loop Length	루프 길이
+	Loop Playback	루프 재생
+	Loop Playback (Cmd+Shift+L)	루프 재생(Cmd+Shift+L)
+	Loop Rec	루프 녹음
+	Loop Record	루프 녹음
+	Loop Start	루프 시작
+	Loop Until End of Session or Next Clip	세션 끝 또는 다음 클립까지 반복
+	Loop record cancelled: every take of the pass was discarded	루프 녹음 취소됨. 이번 패스에서 녹음한 테이크를 모두 버렸습니다
+	Loop take discarded: recording stopped before the loop start	루프 시작점 전에 녹음을 중지하여 루프 테이크를 버렸습니다
+	Loop take discarded: recording stopped before the middle of the first pass	첫 패스의 절반을 채우기 전에 녹음을 중지하여 루프 테이크를 버렸습니다
+	Loop take not placed	루프 테이크가 배치되지 않았습니다
+	Loop take not placed: its recorded file could not be read	녹음 파일을 읽을 수 없어 루프 테이크를 배치하지 못했습니다
+	Loop-recorded {} take(s)	루프 녹음으로 테이크 {}개를 녹음했습니다
+	Loop-recorded {} take(s) and {} MIDI clip(s)	루프 녹음으로 테이크 {}개와 MIDI 클립 {}개를 녹음했습니다
+	Loop...	루프...
+	Loopback profile selected for this computer. Record offset is unchanged.	이 컴퓨터의 루프백 프로필을 선택했습니다. 녹음 오프셋은 변경되지 않았습니다.
+	Loudness	라우드니스
+	Low Cut	저역 차단
+	Low Freq	저역 주파수
+	Low Gain	저역 게인
+	Low Latency Monitoring	저지연 모니터링
+	Low Latency Monitoring has no effect: it isn't certain that you listen on “{device}” itself, so SoundCraft plays monitored inputs itself.	‘{device}’에서 직접 듣는지 확인할 수 없어 저지연 모니터링이 적용되지 않습니다. SoundCraft에서 모니터링 중인 입력을 직접 재생합니다.
+	Low Latency Monitoring has no effect: “{input}” and “{output}” are not known to be one interface, so SoundCraft plays monitored inputs itself.	‘{input}’과 ‘{output}’이 같은 인터페이스인지 확인할 수 없어 저지연 모니터링이 적용되지 않습니다. SoundCraft에서 모니터링 중인 입력을 직접 재생합니다.
+	Low Latency Monitoring: SoundCraft no longer plays monitored inputs on “{device}”; only the interface's own monitor mix does. An interface without one plays them nowhere.	저지연 모니터링 중에는 SoundCraft가 ‘{device}’에서 모니터링 중인 입력을 재생하지 않습니다. 인터페이스 자체의 모니터 믹스로만 들을 수 있으며 이 기능이 없으면 소리가 나지 않습니다.
+	Low contrast with {}: {} to 1, needs {} to 1	{}와의 대비가 낮습니다. 현재 {}:1, 필요 {}:1
+	Low-passes what surround panners send to the LFE	서라운드 패너가 LFE로 보내는 신호에 로우패스 필터를 적용합니다
+	Lower Dock	하단 도크
+	Lower Gain	하부 게인
+	Lower Solo	하부 솔로
+	Lowest Key	최저음
+	Lowest Velocity	최소 벨로시티
+	MEMORY LOCATIONS	메모리 위치
+	MF Freq	중역 주파수
+	MF Gain	중역 게인
+	MF Q	중역 Q
+	MIDI	MIDI
+	MIDI / Score Editor Display	MIDI/악보 편집기 표시
+	MIDI Beat Clock	MIDI 비트 클록
+	MIDI Beat Clock...	MIDI 비트 클록...
+	MIDI Controls	MIDI 컨트롤
+	MIDI EDITOR	MIDI 편집기
+	MIDI Editor	MIDI 편집기
+	MIDI Editor: {clip}	MIDI 편집기: {clip}
+	MIDI Editor: {clip}, also showing: {names}	MIDI 편집기: {clip}, 함께 표시 중: {names}
+	MIDI Editor: {clip}, no other tracks shown	MIDI 편집기: {clip}, 다른 트랙은 표시하지 않음
+	MIDI Editors	MIDI 편집기
+	MIDI Editors to Back	MIDI 편집기를 뒤로
+	MIDI Editors to Front	MIDI 편집기를 앞으로
+	MIDI Event List	MIDI 이벤트 목록
+	MIDI Input Devices...	MIDI 입력 장치...
+	MIDI Input Display	MIDI 입력 표시
+	MIDI Input Filter changed. Reopen it to edit the current settings.	MIDI 입력 필터가 변경되었습니다. 현재 설정을 편집하려면 다시 여세요.
+	MIDI Input Filter...	MIDI 입력 필터...
+	MIDI Input Monitoring Follows Selected Track	MIDI 입력 모니터링이 선택한 트랙을 따름
+	MIDI Keyboard	MIDI 키보드
+	MIDI Keyboard keys	MIDI 키보드 건반
+	MIDI Keyboard window	MIDI 키보드 창
+	MIDI Live Mode	MIDI 라이브 모드
+	MIDI Merge	MIDI 병합
+	MIDI Merge Release Mode	MIDI 병합 해제 모드
+	MIDI Note 60	MIDI 노트 60
+	MIDI Note Color Shows Velocity	MIDI 노트 색상으로 벨로시티 표시
+	MIDI Notes and Controllers	MIDI 노트 및 컨트롤러
+	MIDI Operations	MIDI 작업
+	MIDI Operations Window	MIDI 작업 창
+	MIDI Real-Time Properties	MIDI 실시간 속성
+	MIDI Studio is not available on this system yet: SoundCraft lists MIDI devices by the names the system gives them.	이 시스템에서는 아직 MIDI 스튜디오를 사용할 수 없습니다. SoundCraft는 시스템에서 지정한 이름으로 MIDI 장치를 표시합니다.
+	MIDI Studio...	MIDI 스튜디오...
+	MIDI Thru	MIDI 스루
+	MIDI Timecode	MIDI 타임코드
+	MIDI Track	MIDI 트랙
+	MIDI Track Offsets	MIDI 트랙 오프셋
+	MIDI in: all	MIDI 입력: 전체
+	MIDI input	MIDI 입력
+	MIDI input for {}	{}의 MIDI 입력
+	MIDI input was dropped during the take: it is incomplete, and notes held at that point end there	테이크 도중 MIDI 입력이 끊겨 일부가 녹음되지 않았습니다. 당시 누르고 있던 음은 그 지점에서 끝납니다.
+	MIDI input {name} is connected again.	MIDI 입력 {name}이(가) 다시 연결되었습니다.
+	MIDI input {name} was disconnected. Notes held on it were released.	MIDI 입력 {name}의 연결이 끊겨 누르고 있던 음이 해제되었습니다.
+	MIDI input “{device}” was dropped during the take: it is incomplete, and only the notes held on that input end there	테이크 도중 MIDI 입력 ‘{device}’이(가) 끊겨 녹음이 불완전합니다. 해당 입력에서 누르고 있던 음만 그 지점에서 끝납니다
+	MIDI inputs	MIDI 입력
+	MIDI inputs {names} are connected again.	MIDI 입력 {names}이(가) 다시 연결되었습니다.
+	MIDI inputs {names} were disconnected. Notes held on them were released.	MIDI 입력 {names}의 연결이 끊겨 누르고 있던 음이 해제되었습니다.
+	MIDI output	MIDI 출력
+	MIDI output for {}	{}의 MIDI 출력
+	MIDI output: {output}	MIDI 출력: {output}
+	MIDI...	MIDI...
+	MXF recordings are not copied. They play from where they are, and are found in the Media Folders by their file package.	MXF 녹음 파일은 복사하지 않고 원래 위치에서 재생합니다. 미디어 폴더에서 파일 패키지로 찾을 수 있습니다.
+	Machine Chases Memory Location	장비가 메모리 위치를 추적
+	Machine Control	장비 제어
+	Machine Cues Intelligently	장비가 큐 지점을 자동으로 판단
+	Machine Follows Edit Insertion and Scrub	장비가 편집 삽입점과 스크럽을 따름
+	Machine Track Arming	머신 트랙 녹음 대기
+	Machine Track Arming Profiles...	머신 트랙 녹음 대기 프로필...
+	Macro Button	매크로 버튼
+	Macro buttons can't be given anything to run yet	아직 매크로 버튼에 실행할 작업을 지정할 수 없습니다
+	Main Counter	메인 카운터
+	Main Output Format	메인 출력 형식
+	Main output	메인 출력
+	Main output: {format}	메인 출력: {format}
+	Main output: {}	기본 출력: {}
+	Make Active	활성화
+	Make Inactive	비활성화
+	Make an output path for the headphones first, in Setup > I/O	먼저 설정 > I/O에서 헤드폰 출력 경로를 만드세요
+	Make new recordings in this folder instead of the session's. While it isn't connected, Record says so and doesn't start.	새 녹음 파일을 세션 폴더 대신 이 폴더에 저장합니다. 폴더 연결이 끊기면 안내 메시지가 표시되고 녹음이 시작되지 않습니다.
+	Make the selected notes (or the whole clip) take half as long. Controller data, such as the sustain pedal, moves only with the whole clip.	선택한 노트 또는 전체 클립의 길이를 절반으로 줄입니다. 서스테인 페달 등의 컨트롤러 데이터는 전체 클립을 조정할 때만 함께 이동합니다.
+	Make the selected notes (or the whole clip) take twice as long. Controller data, such as the sustain pedal, moves only with the whole clip.	선택한 노트 또는 전체 클립의 길이를 두 배로 늘립니다. 서스테인 페달 등의 컨트롤러 데이터는 전체 클립을 조정할 때만 함께 이동합니다.
+	Make the track active to use its instrument	악기를 사용하려면 트랙을 활성화하세요
+	Make this the main time scale	기본 시간 눈금으로 설정
+	Makers	제조사
+	Makeup	보상 게인
+	Manual	수동
+	Manual Trigger	수동 트리거
+	Manually	수동으로
+	Marker	마커
+	Marker Colors	마커 색상
+	Marker Controls	마커 컨트롤
+	Marker Displays	마커 표시
+	Marker Target Follows First Selected Track	마커 대상이 첫 번째 선택 트랙을 따름
+	Markers	마커
+	Markers 2	마커 2
+	Markers 3	마커 3
+	Markers 4	마커 4
+	Markers 5	마커 5
+	Markers Follow Edit	마커가 편집을 따름
+	Markers: {n}	마커: {n}개
+	Master Fader	마스터 페이더
+	Master Meters	마스터 미터
+	Matching groups: {n}	일치하는 그룹: {n}개
+	Matching notes: {count} in the selected clips, {shown} selected in the MIDI Editor.	일치하는 노트: 선택한 클립에 {count}개, MIDI 편집기에서 {shown}개 선택됨.
+	Matching notes: {count} of {total}.	일치하는 노트: 전체 {total}개 중 {count}개.
+	Matching tracks: {n}	일치하는 트랙: {n}개
+	Max	최대
+	Maxim	Maxim
+	Maximizer	맥시마이저
+	Measure loopback latency	루프백 지연 시간 측정
+	Measures a cable round trip. Saving a profile keeps it on this computer and leaves Record offset unchanged.	케이블을 통과하는 신호의 왕복 시간을 측정합니다. 프로필은 이 컴퓨터에 저장되며 녹음 오프셋은 변경되지 않습니다.
+	Measuring three returns…	반환 신호 3회 측정 중…
+	Media Folders	미디어 폴더
+	Melodyne	Melodyne
+	Memory Locations	메모리 위치
+	Memory for files played from disk	디스크 재생 파일용 메모리
+	Memory: SoundCraft {}; session audio in memory {:.1} MB; disk read-ahead {:.1} MB	메모리: SoundCraft {}, 메모리 내 세션 오디오 {:.1} MB, 디스크 미리 읽기 {:.1} MB
+	Merge MIDI	MIDI 병합
+	Merge Markers	마커 병합
+	Merged into stereo without the plug-ins, which stay on the mono tracks	플러그인을 모노 트랙에 남겨 두고 스테레오로 병합했습니다
+	Merged into stereo without the plug-ins. Not kept: {settings}	플러그인을 제외하고 스테레오로 병합했습니다. 유지되지 않은 설정: {settings}
+	Merged into stereo. Not kept: {settings}	스테레오로 병합했습니다. 유지되지 않은 설정: {settings}
+	Messages	메시지
+	Metadata Inspector	메타데이터 인스펙터
+	Meter	박자표
+	Meter Type	미터 유형
+	Meter denominator	박자표 분모
+	Meter numerator	박자표 분자
+	Meter, {value}, from the song	곡에서 가져온 박자, {value}
+	Metering	미터링
+	Meters and Faders	미터와 페이더
+	Mic Preamps	마이크 프리앰프
+	Mid Freq	중역 주파수
+	Mid Gain	중역 게인
+	Mid Q	중역 Q
+	Middle C	가온다
+	Min strip duration ms	최소 제거 길이 ms
+	Min:Secs	분:초
+	Minimal	최소
+	Minimum Sync Delay	최소 동기화 지연 시간
+	Mirrored MIDI Editing	미러 MIDI 편집
+	Miscellaneous	기타
+	Mix	믹스
+	Mix Window Follows Banking	믹스 창이 뱅크 이동을 따름
+	Mix Window Follows Selection	믹스 창이 선택 영역을 따름
+	Mix Window View	믹스 창 보기
+	Mix Window Views	믹스 창 보기
+	Mix blocks follow the device callback at the session sample rate, up to 512 samples. Larger callbacks are handled in multiple blocks.	믹스 블록은 세션 샘플 레이트에서 장치 콜백 크기를 따르며 최대 512샘플입니다. 이보다 큰 콜백은 여러 블록으로 나누어 처리합니다.
+	Mix group	믹스 그룹
+	Mix in Separate Window	믹스를 별도 창으로
+	Mixing	믹싱
+	Mod Delay	모듈레이션 딜레이
+	Mod Delay III	Mod Delay III
+	Mod Depth	변조 깊이
+	Mod Rate	변조 속도
+	Mod Source	변조 소스
+	ModDly	모드 딜레이
+	Modify Group	그룹 수정
+	Modify Group…	그룹 수정…
+	Modulation	모듈레이션
+	Momentary	모멘터리
+	More outputs	추가 출력
+	Mouse Wheel Scrolling Snaps to Track	마우스 휠로 스크롤할 때 트랙에 맞춤
+	Move Clips	클립 이동
+	Move Edit Left	편집 영역 왼쪽으로 이동
+	Move Edit Right	편집 영역 오른쪽으로 이동
+	Move Edit Selection To Marker Lane Above	편집 선택 영역을 위쪽 마커 레인으로 이동
+	Move Edit Selection To Marker Lane Below	편집 선택 영역을 아래쪽 마커 레인으로 이동
+	Move Insert	인서트 이동
+	Move Notes	음표 이동
+	Move Selected to New Track	선택 항목을 새 트랙으로 이동
+	Move Selection to...	선택 영역 이동 대상...
+	Move Song Start...	곡 시작 위치 이동...
+	Move Track	트랙 이동
+	Move edit point	편집점 이동
+	Move right by	오른쪽 이동량
+	Move the selected notes to a new instrument track	선택한 노트를 새 악기 트랙으로 이동
+	Move to	이동 대상
+	Move to Folder	폴더로 이동
+	Move to Insertion Point	삽입점으로 이동
+	Move to New Folder...	새 폴더로 이동...
+	Moved 1 clip	클립 1개 이동 완료
+	Moved 1 note to {tracks}.	{tracks}에 노트 1개를 이동했습니다.
+	Moved the send to {place}	센드를 {place}(으)로 이동했습니다
+	Moved {count} notes to {tracks}.	{tracks}에 노트 {count}개를 이동했습니다.
+	Moved {name} to {place}	{name}을(를) {place}(으)로 이동했습니다
+	Moved {n} clips	클립 {n}개 이동 완료
+	Moves recorded takes by this many samples: positive places them later, negative earlier.	녹음한 테이크를 이 샘플 수만큼 이동합니다. 양수면 뒤로, 음수면 앞으로 이동합니다.
+	Moves takes recorded from these inputs by this many samples, on top of the record offset: positive places them later. For inputs whose delay differs from the one the driver reports, such as digital inputs. A track whose inputs fall in two ranges follows the range of its first input.	이 입력에서 녹음한 테이크에 녹음 오프셋과 별도로 이 샘플 수만큼 이동을 적용합니다. 양수면 뒤로 이동합니다. 디지털 입력처럼 실제 지연 시간이 드라이버 보고값과 다른 입력에 사용하세요. 두 범위에 걸치는 트랙은 첫 번째 입력의 범위를 따릅니다.
+	Moves the notes toward the grid	노트를 그리드 쪽으로 이동합니다
+	Movies	동영상
+	Multichannel	다중 채널
+	MusicXML	MusicXML
+	MusicXML saved to {path}	{path}에 MusicXML을 저장했습니다
+	MusicXML...	MusicXML...
+	Mute	뮤트
+	Mute Record-Armed Tracks While Stopped	정지 중 녹음 대기 트랙 뮤트
+	Mute Sends	센드 뮤트
+	Mute for {}	{} 뮤트
+	Mute send	센드 뮤트
+	NEW	신규
+	Name Dialog	이름 대화상자
+	Name for {key}	{key} 이름
+	Name preview	이름 미리 보기
+	Name {key}…	{key} 이름 지정…
+	Names must be unique and contain 1–64 Unicode scalars. Apply creates one Undo step.	이름은 중복될 수 없으며 유니코드 스칼라 값 기준으로 1~64자여야 합니다. 적용하면 한 번의 실행 취소로 되돌릴 수 있습니다.
+	Narrow Mix	좁은 믹스
+	New Bus	새 버스
+	New Configuration	새 구성
+	New Configuration...	새 구성...
+	New Configuration…	새 구성…
+	New Group…	새 그룹…
+	New Group… ({})	새 그룹… ({})
+	New MIDI Clip	새 MIDI 클립
+	New Memory Location	새 메모리 위치
+	New Output	새 출력
+	New Playlist	새 플레이리스트
+	New Session	새 세션
+	New Session 5.x to 7.x/9.x	새 세션 5.x → 7.x/9.x
+	New Session 7.x/9.x to 5.x	새 세션 7.x/9.x → 5.x
+	New Session Fold Down	새 세션 폴드다운
+	New Session Includes LFE in Fold Down	새 세션 폴드다운에 LFE 포함
+	New Session Surround to Stereo	새 세션 서라운드 → 스테레오
+	New Track	새 트랙
+	New Tracks	새 트랙
+	New Tracks Are Shared	새 트랙 공유
+	New Tracks Default to Tick Timebase	새 트랙에 기본적으로 틱 시간 기준 사용
+	New Tracks…	새 트랙…
+	New Tracks… ({})	새 트랙… ({})
+	New Track…	새 트랙…
+	New Variation	새 변형
+	New Workspace	새 워크스페이스
+	New clips are named {a}, {b} and so on.	새 클립 이름은 {a}, {b} 순으로 붙습니다.
+	New name	새 이름
+	New pattern: {pattern}	새 패턴: {pattern}
+	New tracks and editable clips. The compatibility and media report says which clip levels are transferred. Automation other than level envelopes on edits, parametric fades, video, plugins and routing are not. Existing playlists are not replaced.	새 트랙과 편집 가능한 클립을 만듭니다. 이전되는 클립 레벨은 호환성 및 미디어 보고서에서 확인할 수 있습니다. 편집 구간의 레벨 엔벌로프 외의 오토메이션, 파라메트릭 페이드, 비디오, 플러그인, 라우팅은 이전되지 않습니다. 기존 플레이리스트는 유지됩니다.
+	New {count}	새 항목 {count}개
+	New...	새로 만들기...
+	Next edit-point page	다음 편집점 페이지
+	Next steps	다음 단계
+	No Audio Units found	Audio Units를 찾지 못함
+	No Aux Input or Routing Folder track on a bus or no input that can take this track without a loop	버스에 보조 입력 또는 라우팅 폴더 트랙이 없거나, 루프 없이 이 트랙을 받을 수 있는 입력이 없습니다
+	No CLAP plugins found	CLAP 플러그인을 찾지 못함
+	No Change	변경 안 함
+	No Files	파일 없음
+	No MIDI input device found	MIDI 입력 장치를 찾을 수 없습니다
+	No MIDI input device found. Plug one in: it shows up here by itself.	MIDI 입력 장치를 찾을 수 없습니다. 장치를 연결하면 여기에 자동으로 표시됩니다.
+	No MIDI output	MIDI 출력 없음
+	No MIDI output port found	MIDI 출력 포트를 찾을 수 없습니다
+	No Recent Sessions	최근 세션 없음
+	No Scrolling	스크롤 안 함
+	No Time	시간 표시 안 함
+	No VST3 plugins found	VST3 플러그인을 찾지 못함
+	No Video track — File › Import › Video…	비디오 트랙 없음 — 파일 › 가져오기 › 비디오…
+	No amp file: the track passes unchanged	앰프 파일이 없어 트랙 신호를 그대로 통과시킵니다
+	No audio engine, so MIDI devices are not opened.	오디오 엔진이 없어 MIDI 장치를 열 수 없습니다.
+	No audio input	오디오 입력 없음
+	No audio input: {error}	오디오 입력 없음: {error}
+	No audio input: {e}	오디오 입력 없음: {e}
+	No audio output: the note is not heard	오디오 출력이 없어 음이 들리지 않습니다
+	No background tasks are running.	실행 중인 백그라운드 작업이 없습니다.
+	No clip there: the main playlist stays as it is	해당 위치에 클립이 없어 기본 플레이리스트를 그대로 유지합니다
+	No color	색상 없음
+	No contributor data was built into this copy.	이 빌드에는 기여자 데이터가 포함되지 않았습니다.
+	No engine	엔진 없음
+	No file chooser here: load a preset with the mix.load_plugin_preset command	여기에는 파일 선택기가 없습니다. mix.load_plugin_preset 명령으로 프리셋을 불러오세요
+	No file chooser here: load a response with the mix.impulse_load command	여기에는 파일 선택기가 없습니다. mix.impulse_load 명령으로 임펄스 응답을 불러오세요
+	No file here has that in its name.	해당 이름을 포함한 파일이 없습니다.
+	No groups match	일치하는 그룹 없음
+	No impulse response: the track passes unchanged	임펄스 응답이 없어 트랙 신호를 그대로 통과시킵니다
+	No markers in view.	화면에 보이는 마커가 없습니다.
+	No markers on this track.	이 트랙에 마커가 없습니다.
+	No matches	일치하는 항목 없음
+	No model credits were built into this copy.	이 빌드에는 모델 크레딧이 포함되지 않았습니다.
+	No notes match.	일치하는 노트가 없습니다.
+	No object tracks. Object routing isn't available yet.	오브젝트 트랙이 없습니다. 아직 오브젝트 라우팅을 사용할 수 없습니다.
+	No object tracks. Use the Object view in the Mix window to route tracks as objects.	오브젝트 트랙이 없습니다. 믹스 창의 오브젝트 보기에서 트랙을 오브젝트로 라우팅하세요.
+	No parameters.	파라미터가 없습니다.
+	No plugins match.	일치하는 플러그인이 없습니다.
+	No presets here	여기에 프리셋이 없습니다
+	No room for another note before the clip's end	클립 끝까지 노트를 더 넣을 공간이 없습니다
+	No sample	샘플 없음
+	No slot picked: inserts on {track}'s first free slot	선택한 슬롯이 없어 {track} 트랙의 첫 번째 빈 슬롯에 삽입됩니다
+	No slot picked: select a track, or click an empty insert slot	선택한 슬롯이 없습니다. 트랙을 선택하거나 빈 인서트 슬롯을 클릭하세요
+	No sound on {outputs}. See Setup › Playback Engine.	{outputs}에서 소리가 나지 않습니다. 설정 › 재생 엔진을 확인하세요.
+	No sound: no audio output is open.	열려 있는 오디오 출력이 없어 소리가 나지 않습니다.
+	No sound: the audio output “{name}” is not running.	오디오 출력 ‘{name}’이(가) 작동하지 않아 소리가 나지 않습니다.
+	No template: a blank session at the sample rate chosen.	템플릿 없이 선택한 샘플 레이트로 빈 세션을 만듭니다.
+	No track has an unused playlist.	미사용 플레이리스트가 있는 트랙이 없습니다.
+	No track is record-enabled: click the R button on the track to record.	녹음 대기 중인 트랙이 없습니다. 녹음하려면 트랙의 R 버튼을 클릭하세요.
+	No track matches.	일치하는 트랙이 없습니다.
+	No tracks are selected.	선택한 트랙이 없습니다.
+	No tracks match	일치하는 트랙 없음
+	No tracks, at the sample rate chosen below	아래에서 선택한 샘플 레이트로 트랙 없이 시작
+	Noise Burst Peak Protection	순간 소음 피크 보호
+	Noise Shaping	노이즈 셰이핑
+	Non-Linear Device	비선형 장치
+	Non-Linear Transport Error Suppression	비선형 트랜스포트 오류 억제
+	Non-destructive, applied at playback to the selected MIDI tracks.	비파괴 방식이며 재생할 때 선택한 MIDI 트랙에 적용됩니다.
+	None (blank session)	없음(빈 세션)
+	None yet	아직 없음
+	Normalize	노멀라이즈
+	Normalize to -0.1 dBFS	-0.1dBFS로 노멀라이즈
+	Not a value for this parameter	이 매개변수에 사용할 수 없는 값입니다
+	Not applied: {}	적용되지 않음: {}
+	Not available yet.	아직 사용할 수 없습니다.
+	Not carried over, or only approximately:	이전하지 못했거나 근사값만 적용한 항목:
+	Not connected: {folder}	연결되지 않음: {folder}
+	Not rendered, because a plugin picked before it didn't go in: {why}	앞서 선택한 플러그인을 삽입하지 못해 렌더링하지 않았습니다: {why}
+	Not rendered: the tracks it was for were deleted meanwhile	작업 도중 대상 트랙이 삭제되어 렌더링하지 않았습니다
+	Not seeing your plugin? Scan for new ones.	플러그인이 보이지 않으면 새 플러그인을 검색하세요.
+	Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.	MIDI 클립의 악보 보기입니다. 음표는 MIDI 편집기나 이벤트 목록에서 편집하세요.
+	Note	노트
+	Note Display	노트 표시
+	Note Properties	노트 속성
+	Note added: {note}	노트 추가됨: {note}
+	Note color	노트 색상
+	Note color: {value}	노트 색상: {value}
+	Note velocity	노트 벨로시티
+	Notes	음표
+	Notes deleted: {n}	삭제한 노트: {n}개
+	Notes moved: {n}. {note}	이동한 노트: {n}개. {note}
+	Notes selected: {n}	선택한 노트: {n}개
+	Notes, {editor}	노트, {editor}
+	Nothing could be placed in the session	세션에 배치할 수 있는 항목이 없습니다
+	Nothing is selected: changes every tempo of the session.	선택한 항목이 없어 세션의 모든 템포가 변경됩니다.
+	Nothing to record on yet: add a track with Track › New…, then click its R button.	아직 녹음할 트랙이 없습니다. 트랙 › 새로 만들기…로 트랙을 추가한 다음 R 버튼을 클릭하세요.
+	Nothing to show with this search and these switches.	현재 검색어와 옵션에 일치하는 항목이 없습니다.
+	Nothing was changed: {plugin} may have newer settings, and they would be lost. Choose Ask Again in its window first.	{plugin}에 더 최근 설정이 있을 수 있어 변경하지 않았습니다. 설정을 잃지 않도록 먼저 플러그인 창에서 다시 묻기를 선택하세요.
+	Nothing was recorded: the record-enabled tracks received no input	녹음된 내용이 없습니다. 녹음 대기 중인 트랙에 입력 신호가 없었습니다.
+	Nudge	넛지
+	Nudge Clip Gain Down	클립 게인 조금 내리기
+	Nudge Clip Gain Up	클립 게인 조금 올리기
+	Nudge Value	넛지 값
+	Number	번호
+	Number Keys 1–5 Control	숫자 키 1~5로 제어할 항목
+	Number of Loops	반복 횟수
+	Number of Places	자릿수
+	Numeric Keypad	숫자 키패드
+	OBJECT	오브젝트
+	Object	오브젝트
+	Object / Bed	오브젝트 / 베드
+	Offline Processing	오프라인 처리
+	Offset in samples: {track}	샘플 단위 오프셋: {track}
+	On Exiting Trim Mode	트림 모드 종료 시
+	On Grid	그리드에서
+	On {}	{}에서
+	Online Recording Starts	온라인 녹음 시작 시점
+	Only During Playback	재생 중에만
+	Only a mono track's send has a left/right pan: a wider track's channels keep their places.	모노 트랙의 센드에만 좌우 팬이 있습니다. 채널이 더 많은 트랙은 각 채널의 위치가 유지됩니다.
+	Only the standard folders	표준 폴더만
+	Open Hat Decay	열린 하이햇 디케이
+	Open Plugin Editor	플러그인 편집기 열기
+	Open Session	세션 열기
+	Open Session...	세션 열기...
+	Open Unresourced DSP Plugins as Native	리소스가 부족한 DSP 플러그인을 네이티브로 열기
+	Open With Plugins Off	플러그인을 끄고 열기
+	Open as Usual	평소대로 열기
+	Open folder	폴더 열기
+	Open version {n} · {age}	버전 {n} 열기 · {age}
+	Open {name}	{name} 열기
+	Open {path}	{path} 열기
+	Open/Close Folder	폴더 열기/닫기
+	Opened {name}	{name} 열기 완료
+	Opened {name} ({missing} missing media)	{name} 열기 완료(미디어 {missing}개 누락)
+	Opening	여는 중
+	Opening the session was cancelled	세션 열기를 취소했습니다
+	Opening {name}	{name} 여는 중
+	Operation	작업
+	Organize Plugin Menus By	플러그인 메뉴 정렬 기준
+	Organize Track I/O Menus By	트랙 I/O 메뉴 정렬 기준
+	Original Time Stamp	원본 타임스탬프
+	Original Track Height While Pinned	고정 시 원래 트랙 높이 유지
+	Original color	원래 색상
+	Osc 2 Detune	오실레이터 2 디튠
+	Osc 2 Pitch	오실레이터 2 피치
+	Osc Mix	오실레이터 믹스
+	Other Displays	기타 표시
+	Out 1-2	출력 1-2
+	Outlines	윤곽선
+	Output Meters	출력 미터
+	Output device	출력 장치
+	Output for {name}	{name}의 출력
+	Output for {}	{} 출력
+	Output level by input level	입력 레벨에 따른 출력 레벨
+	Output path name: {name}	출력 경로 이름: {name}
+	Output window	출력 창
+	Output {n}	출력 {n}
+	Output {} on {} ({}) → input {} on {} ({}) · {} Hz	출력 {} / {} ({}) → 입력 {} / {} ({}) · {} Hz
+	Output {} to input {} · {} samples ({:.2} ms) · spread {} samples · weakest signal match {:.0}%	출력 {} → 입력 {} · {}샘플({:.2}ms) · 편차 {}샘플 · 최저 신호 일치율 {:.0}%
+	Output: {output}	출력: {output}
+	Outputs	출력
+	Outputs {a}–{b}	출력 {a}~{b}
+	Overlap Shadows	겹침 그림자
+	Overlapped Crossfades	겹친 크로스페이드
+	Overwrite Indicator	덮어쓰기 표시기
+	PFL (Pre Fader Listen)	페이더 전 모니터링(PFL)
+	PPM BBC	PPM BBC
+	PPM DIN	PPM DIN
+	PPM Digital	디지털 PPM
+	PPM EBU	PPM EBU
+	PPM Nordic	북유럽식 PPM
+	PREAMP	프리앰프
+	Pan	팬
+	Pan Automation	팬 오토메이션
+	Pan {n}	팬 {n}
+	Panel layout could not be restored: {error}	패널 레이아웃 복원 실패: {error}
+	Panel move was not applied: {error}	패널 이동 적용 실패: {error}
+	Panel windows could not be arranged: {error}	패널 창 정렬 실패: {error}
+	Parabolic...	포물선...
+	Parallel Task Optimization	병렬 작업 최적화
+	Parent folder	상위 폴더
+	Parity Report	기능 동등성 보고서
+	Part of a name, or several with commas between. Esc shows every strip.	이름 일부를 입력하세요. 여러 개는 쉼표로 구분합니다. Esc 키를 누르면 모든 스트립이 표시됩니다.
+	Paste Clip Effects	클립 이펙트 붙여넣기
+	Paste Clip Gain	클립 게인 붙여넣기
+	Paste Here	여기에 붙여넣기
+	Paste Settings	설정 붙여넣기
+	Pattern name	패턴 이름
+	Patterns on {track}	{track} 트랙의 패턴
+	Peak	피크
+	Peak / Clip	피크/클리핑
+	Peak Hold	피크 홀드
+	Peak dB	피크 dB
+	Peak: {level}	피크: {level}
+	Pencil	연필 도구
+	Pencil Resolution for Controller Data	컨트롤러 데이터의 연필 도구 해상도
+	Pencil: add · drag: move/select · drag an end: resize · arrows: move · Delete: remove	연필: 추가 · 드래그: 이동/선택 · 끝부분 드래그: 길이 조정 · 방향키: 이동 · Delete: 삭제
+	Peripherals...	주변 장치...
+	Personalize the Experience	사용 환경 맞춤 설정
+	Phase Invert	위상 반전
+	Phaser	페이저
+	Piano keys, {key}: press a key, or use Up, Down and Enter, to hear it	피아노 건반, {key}: 건반을 누르거나 위쪽 및 아래쪽 화살표와 Enter 키로 소리를 들어보세요
+	Piano roll	피아노 롤
+	Pick the notes outside the ranges instead	대신 범위 밖의 노트 선택
+	Pin Track	트랙 고정
+	Pinned Tracks	고정된 트랙
+	Pitch	피치
+	Pitch II	Pitch II
+	Pitch Shift	피치 시프트
+	Pitch Shift Legacy	피치 시프트 레거시
+	Pitch Shifter	피치 시프터
+	Place Audio File	오디오 파일 배치
+	Place on New Track	새 트랙에 배치
+	Place on Selected Track	선택한 트랙에 배치
+	Placed {} clip(s)	클립 {}개 배치 완료
+	Places	위치
+	Plain row	일반 행
+	Planned output files	출력 예정 파일
+	Plate	플레이트
+	Plate Reverb	플레이트 리버브
+	Play (Space)	재생(Space)
+	Play Edit	편집 영역 재생
+	Play Start Follows Timeline Selection	재생 시작점이 타임라인 선택 영역을 따름
+	Play Start Latency	재생 시작 지연 시간
+	Play Timeline	타임라인 재생
+	Play a file as soon as it is chosen	파일 선택 즉시 재생
+	Play and record from this device	이 장치로 연주 및 녹음
+	Play from this folder when several hold the same recording.	여러 폴더에 같은 녹음 파일이 있으면 이 폴더의 파일을 재생합니다.
+	Play one note	음 하나 재생
+	Play/Stop	재생/정지
+	Playback Engine	재생 엔진
+	Playback Engine...	재생 엔진...
+	Playback stopped: {cause} {then}	재생 중지됨: {cause} {then}
+	Playback stopped: {cause}. {then}	재생 중지됨: {cause}. {then}
+	Playhead at bar {bar}, beat {beat} of the clip	재생 헤드 위치: 클립의 {bar}마디 {beat}박
+	Playing	재생 중
+	Playlists	플레이리스트
+	Plug it back in, then use Reconnect audio device in Setup › Playback Engine.	장치를 다시 꽂은 다음 설정 › 재생 엔진에서 '오디오 장치 다시 연결'을 사용하세요.
+	Plug-in management arrives in a later update.	플러그인 관리 기능은 이후 업데이트에서 제공됩니다.
+	Plugin	플러그인
+	Plugin Automation	플러그인 오토메이션
+	Plugin Browser…	플러그인 브라우저…
+	Plugin Controls Default to Auto-Enabled	플러그인 컨트롤 자동 활성화를 기본값으로 사용
+	Plugin Manager…	플러그인 관리자…
+	Plugin settings are kept for this run only.	플러그인 설정은 이번 실행 중에만 유지됩니다.
+	Plugin windows can leave the main window, e.g. for a second monitor	플러그인 창을 기본 창 밖으로 옮길 수 있습니다(예: 보조 모니터)
+	Plugins in Separate Windows	플러그인을 별도 창에 표시
+	Polyphonic	다성
+	Portuguese (Brazil)	포르투갈어(브라질)
+	Post-Roll Amount	포스트롤 길이
+	Post-fader	포스트 페이더
+	Post-roll	포스트롤
+	Power	파워
+	Pre-Delay	프리딜레이
+	Pre-Fader Metering	페이더 전 미터링
+	Pre-Roll Amount	프리롤 길이
+	Pre-fader	페이더 전
+	Pre-roll	프리롤
+	Pre/Post	프리/포스트 롤
+	Pre/Post-Roll	프리롤/포스트롤
+	Prefer	우선 사용
+	Prefer {folder}	{folder} 우선 사용
+	Preferences...	환경설정...
+	Prepare DPE Tracks	DPE 트랙 준비
+	Preserve Fades when Editing	편집 시 페이드 유지
+	Preset list	프리셋 목록
+	Preset name	프리셋 이름
+	Presets for instruments aren't supported yet.	아직 악기 프리셋을 지원하지 않습니다.
+	Presets v	프리셋 ▾
+	Presets ▾	프리셋 ▾
+	Press ★ to keep a folder here.	★을 누르면 폴더가 여기에 고정됩니다.
+	Prevent Others from Overwriting an Open Session	다른 사용자가 열려 있는 세션을 덮어쓰지 못하게 하기
+	Prevent Tearing	화면 찢어짐 방지
+	Preview ended	미리 듣기 종료
+	Preview failed: {error}	미리 듣기 실패: {error}
+	Preview incomplete. Try fewer tracks.	미리 듣기를 완료하지 못했습니다. 트랙 수를 줄여 보세요.
+	Preview of {}	{} 미리 듣기
+	Preview position	미리 듣기 위치
+	Preview rows not shown ({count}): {names}.	표시하지 않은 미리 보기 행({count}개): {names}.
+	Preview stopped	미리 듣기 중지됨
+	Previewing {name}	{name} 미리 듣는 중
+	Previous edit-point page	이전 편집점 페이지
+	Previous steps	이전 단계
+	Print Score...	악보 인쇄...
+	Priority Compressor/Limiter	컴프레서/리미터 우선
+	Priority Expander/Gate	익스팬더/게이트 우선
+	Pro Tools Projects	Pro Tools 프로젝트
+	Pro Tools Search	Pro Tools 검색
+	Processes selected clips offline	선택한 클립을 오프라인으로 처리합니다
+	Processes the selected clips and replaces them with rendered audio.	선택한 클립을 처리하고 렌더링한 오디오로 교체합니다.
+	Processing	처리
+	Processing State	처리 상태
+	Processor	프로세서
+	Project...	프로젝트...
+	Promote to Main Playlist	메인 플레이리스트로 올리기
+	Proposed name	제안된 이름
+	Publishing {name}	{name} 게시 중
+	Punch In Frame Offset	펀치 인 프레임 오프셋
+	Punch Out Frame Offset	펀치 아웃 프레임 오프셋
+	Punch Recording	펀치 녹음
+	Punch Recording Crossfade Length	펀치 녹음 크로스페이드 길이
+	Punch Recording is off: Record during playback does not punch in audio tracks. Turn on Options › Punch Recording, or record from a selection.	펀치 녹음이 꺼져 있어 재생 중 녹음을 눌러도 오디오 트랙에 펀치 인되지 않습니다. 옵션 › 펀치 녹음을 켜거나 영역을 선택해 녹음하세요.
+	Punch Recording is off: only the MIDI tracks punch in. Turn on Options › Punch Recording to punch in audio tracks too.	펀치 녹음이 꺼져 있어 MIDI 트랙만 펀치 인됩니다. 오디오 트랙도 펀치 인하려면 옵션 › 펀치 녹음을 켜세요.
+	Put MIDI notes on the grid as they are recorded	녹음하면서 MIDI 노트를 그리드에 맞춥니다
+	Q	Q
+	Quad	쿼드
+	Quantize	퀀타이즈
+	Quantize MIDI as it is recorded	녹음 중 MIDI 퀀타이즈
+	Quantize left 1 note in place: its grid line is outside the clip.	그리드 선이 클립 밖에 있어 노트 1개의 위치를 그대로 유지했습니다.
+	Quantize left {n} notes in place: their grid lines are outside the clip.	그리드 선이 클립 밖에 있어 노트 {n}개의 위치를 그대로 유지했습니다.
+	Quantize strength	퀀타이즈 강도
+	Quantize to Grid	그리드에 퀀타이즈
+	Quantize to the grid	그리드에 퀀타이즈
+	Quantize...	퀀타이즈...
+	QuickPunch	QuickPunch
+	Quit	종료
+	Quit SoundCraft	SoundCraft 종료
+	REL GRID	상대 그리드
+	RMS	RMS
+	Raised panel	돌출 패널
+	Ramp Down	점진적으로 낮추기
+	Ramp Up	점진적으로 높이기
+	Randomize	무작위 지정
+	Randomize Marker Color Upon Creation	마커 생성 시 색상 무작위 지정
+	Randomize every row	모든 행 무작위 지정
+	Randomize {row}	{row}행 무작위 지정
+	Rate	속도
+	Rate (BPM)	속도(BPM)
+	Rating	평점
+	Read	읽기
+	Read every plugin file again	모든 플러그인 파일 다시 읽기
+	Read only plugin files that are new or changed	새로 추가되거나 변경된 플러그인 파일만 읽기
+	Reading the folder…	폴더 읽는 중…
+	Reading the session	세션 읽는 중
+	Reading the templates folder…	템플릿 폴더 읽는 중…
+	Readout	표시값
+	Ready to bounce {} track(s)	트랙 {}개 바운스 준비 완료
+	Real-Time Properties	실시간 속성
+	Recall	불러오기
+	Recall Memory Location	메모리 위치 불러오기
+	Recall Memory Location at Original Track	원래 트랙에서 메모리 위치 불러오기
+	Receive Play Selections	재생 선택 영역 수신
+	Receive Solos	솔로 상태 수신
+	Reconnect audio device	오디오 장치 다시 연결
+	Reconnect it, then use Reconnect audio device in Setup › Playback Engine.	장치를 다시 연결한 다음 설정 › 재생 엔진에서 '오디오 장치 다시 연결'을 사용하세요.
+	Record	녹음
+	Record (Cmd+Space)	녹음(Cmd+Space)
+	Record (F12 or Cmd+Space)	녹음(F12 또는 Cmd+Space)
+	Record Enable	녹음 대기
+	Record Enable Buttons	녹음 대기 버튼
+	Record Ready	녹음 준비
+	Record Ready (record at once: {keys})	녹음 준비(즉시 녹음: {keys})
+	Record Ready cancelled: {cause}. {then}	녹음 준비 취소됨: {cause}. {then}
+	Record Safe	녹음 보호
+	Record enable	녹음 대기
+	Record enable for {}	{} 녹음 대기
+	Record into {folder}	{folder}에 녹음
+	Record level	녹음 레벨
+	Record offset	녹음 오프셋
+	Record on a New Track	새 트랙에 녹음
+	Record take cancelled: nothing was kept	테이크 녹음 취소됨. 저장된 내용이 없습니다
+	Recorded {} clip(s)	클립 {}개를 녹음했습니다
+	Recording at 24-bit uses {per_min:.1} MB per mono track-minute	24비트 녹음은 모노 트랙 1분당 {per_min:.1}MB를 사용합니다
+	Recording at 24-bit uses {size} MB per mono track-minute	24비트 녹음 시 모노 트랙 1분당 {size}MB를 사용합니다
+	Recording from “{name}”: the default audio input did not open.	기본 오디오 입력을 열 수 없어 ‘{name}’에서 녹음합니다.
+	Recording from “{name}”: “{chosen}” is not connected.	‘{chosen}’ 연결이 끊겨 ‘{name}’에서 녹음합니다.
+	Recording stopped: {cause} The take is kept up to there. {then}	녹음 중지됨: {cause} 중지된 지점까지의 테이크는 유지됩니다. {then}
+	Recording stopped: {cause}.	녹음 중지됨: {cause}.
+	Recording stopped: {cause}. Nothing was recorded yet. {then}	녹음 중지됨: {cause}. 아직 녹음된 내용이 없습니다. {then}
+	Recording stopped: {cause}. The take is kept up to there. {then}	녹음 중지됨: {cause}. 테이크는 그 시점까지 보존됩니다. {then}
+	Recording stopped: {what} The take is kept up to there. {then}	녹음 중지됨: {what} 중지된 지점까지의 테이크는 유지됩니다. {then}
+	Recording stopped: {what}. Nothing was recorded yet. {then}	녹음 중지됨: {what}. 아직 녹음된 내용이 없습니다. {then}
+	Recording stopped: {what}. The take is kept up to there. {then}	녹음 중지됨: {what}. 중지된 지점까지의 테이크는 유지됩니다. {then}
+	Recording: {what} {then}	녹음 중: {what} {then}
+	Recover Unsaved Work	저장하지 않은 작업 복구
+	Recovered as a copy. Use Save As to keep it.	복사본으로 복구했습니다. 유지하려면 다른 이름으로 저장하세요.
+	Recovered “{name}”, but {audio} audio file(s) are missing or cut off, and {movies} movie(s) are missing. Save it to keep the changes.	‘{name}’ 복구를 마쳤지만 오디오 파일 {audio}개가 없거나 일부가 잘렸고 동영상 {movies}개가 없습니다. 변경 사항을 유지하려면 저장하세요.
+	Recovered “{name}”, but {n} audio file(s) are missing or cut off. Save it to keep the changes.	‘{name}’ 복구를 마쳤지만 오디오 파일 {n}개가 없거나 일부가 잘렸습니다. 변경 사항을 유지하려면 저장하세요.
+	Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.	“{name}”을(를) 복구했지만 오디오 파일 {n}개가 없습니다. 변경 내용을 유지하려면 저장하세요.
+	Recovered “{name}”, but {n} movie(s) are missing. Save it to keep the changes.	‘{name}’ 복구를 마쳤지만 동영상 {n}개가 없습니다. 변경 사항을 유지하려면 저장하세요.
+	Recovered “{name}”. Save it to keep the changes.	“{name}”을(를) 복구했습니다. 변경 내용을 유지하려면 저장하세요.
+	Recovery will open a copy to protect the original.	원본을 보호하기 위해 복구 시 복사본을 엽니다.
+	Recti-Fi	Recti-Fi
+	Rectified	정류
+	Rectifier	정류기
+	Rectify	정류
+	Redo {action}	{action} 다시 실행
+	Redo {l}	{l} 다시 실행
+	Reduce Visual Effects	시각 효과 줄이기
+	Reduce motion	동작 줄이기
+	Reduce optional animation and decoration during playback or all the time.	재생 중에만 또는 항상 불필요한 애니메이션과 장식을 줄입니다.
+	Reduce visual effects	시각 효과 줄이기
+	Reference A	기준음 A
+	Refresh Preview	미리 보기 새로 고침
+	Refresh Report	보고서 새로 고침
+	Refresh devices	장치 새로 고침
+	Regions	클립
+	Regroup	다시 그룹화
+	Release	릴리스
+	Release Velocity	릴리스 벨로시티
+	Release the sensitivity control to refresh edit points.	감도 조절을 마치면 편집점이 새로 고쳐집니다.
+	Relink Audio…	오디오 다시 연결…
+	Remote Mode	원격 모드
+	Remove Duplicate Notes	중복 음표 제거
+	Remove Edit from Bottom	편집 선택에서 맨 아래 트랙 제거
+	Remove Edit from Top	편집 선택에서 맨 위 트랙 제거
+	Remove Insert	인서트 제거
+	Remove Pitch Shift	피치 시프트 제거
+	Remove Range Selection after Opening a MIDI or Score Editor	MIDI 또는 악보 편집기를 열면 범위 선택 해제
+	Remove Range Selection after Zooming In	확대 후 범위 선택 해제
+	Remove Send	센드 제거
+	Remove Sync Point	싱크 포인트 제거
+	Remove Tempo Change	템포 변경 제거
+	Remove Warp	워프 제거
+	Remove configuration	구성 제거
+	Remove deletes the loop iterations and keeps the source clip. Flatten keeps each loop iteration as its own clip.	제거하면 루프 반복분이 사라지고 원본 클립만 남습니다. 개별 클립으로 변환하면 각 반복분이 별도의 클립으로 남습니다.
+	Remove edit point	편집점 제거
+	Remove edit points or analyze a shorter range before separating.	분리하기 전에 편집점을 제거하거나 더 짧은 범위를 분석하세요.
+	Remove from Favorites	즐겨찾기에서 제거
+	Remove from Folder	폴더에서 제거
+	Remove from {insert}	{insert}에서 제거
+	Remove input offset {}	입력 오프셋 {} 제거
+	Remove send	센드 제거
+	Remove this row	이 행 삭제
+	Remove {folder}	{folder} 제거
+	Remove {outputs}: {device}	{outputs} 제거: {device}
+	Remove {path}	{path} 제거
+	Remove {what} from the session?	세션에서 {what}을(를) 제거할까요?
+	Rename Clip	클립 이름 변경
+	Rename Marker	마커 이름 변경
+	Rename Selected Clips	선택한 클립 이름 바꾸기
+	Rename Track	트랙 이름 변경
+	Rename bus…	버스 이름 변경…
+	Rename...	이름 변경...
+	Renamed to {name}	{name}(으)로 이름 변경 완료
+	Rename…	이름 변경…
+	Render	렌더링
+	Render Clip Effects	클립 효과 렌더링
+	Render Clip Gain	클립 게인 렌더링
+	Render Pan	팬 렌더링
+	Render Volume	볼륨 렌더링
+	Render range: {} to {} samples	렌더링 범위: {}~{}샘플
+	Rendered File Bit Depth	렌더링한 파일의 비트 심도
+	Rendered without {plugins}, switched off after a crash.	오류로 종료된 후 비활성화된 {plugins} 없이 렌더링했습니다.
+	Renderer	렌더러
+	Renders and AudioSuite processes run to completion before returning.	렌더링과 AudioSuite 처리는 끝난 뒤에 반환됩니다.
+	Renumber Bars...	마디 번호 다시 매기기...
+	Reopen the audio devices with these settings	이 설정으로 오디오 장치 다시 열기
+	Repeat to Fill Selection	선택 영역 채우도록 반복
+	Repeat to the clip's end	클립 끝까지 반복
+	Repeat...	반복...
+	Replace Insert {} for {}	{}번 인서트 교체, 대상: {}
+	Replace overwrites those changes. Save As keeps both versions.	교체하면 변경 사항을 덮어씁니다. 다른 이름으로 저장하면 두 버전이 모두 유지됩니다.
+	Replacing an existing AAF is not available on Windows yet. Choose a new file name.	Windows에서는 아직 기존 AAF를 교체할 수 없습니다. 새 파일 이름을 선택하세요.
+	Report a problem	문제 신고
+	Rescan all	모두 다시 검색
+	Reserve Voices for Preview in Context	전체 맥락에서 미리 듣기용 보이스 확보
+	Reset	초기화
+	Reset Advanced Meter Settings	고급 미터 설정 초기화
+	Reset All	모두 초기화
+	Reset Edit Settings	편집 설정 초기화
+	Reset Logging	로깅 초기화
+	Reset Panel Layout	패널 레이아웃 초기화
+	Reset Preferences	환경설정 초기화
+	Reset all	모두 초기화
+	Reset section	섹션 초기화
+	Reset “Don’t Show This Again” Settings	‘다시 표시하지 않기’ 설정 초기화
+	Resonance	레조넌스
+	Response Folder…	임펄스 응답 폴더…
+	Restore Last Selection	마지막 선택 영역 복원
+	Restore Performance...	퍼포먼스 복원...
+	Restore missing or invalid audio before copying (missing: {}, invalid: {}).	복사하기 전에 누락되었거나 잘못된 오디오를 복원하세요(누락: {}, 오류: {}).
+	Restore the default output paths of the current device	현재 장치의 기본 출력 경로 복원
+	Retrospective Record	소급 녹음
+	Retrospective Record: the tracks' inputs took none of what was played	소급 녹음: 트랙 입력에서 연주 내용을 받지 못했습니다
+	Retrospective Record: the tracks' inputs took none of what was played; some of what was played was lost	소급 녹음: 트랙 입력에서 연주 내용을 받지 못했고 일부 연주가 손실되었습니다
+	Retrospective Record: {n} clip(s)	소급 녹음: 클립 {n}개
+	Retrospective Record: {n} clip(s); some of what was played was lost	소급 녹음: 클립 {n}개. 일부 연주가 손실되었습니다
+	Return to Zero	처음으로 이동
+	Return to Zero (Home)	처음으로 이동(Home)
+	Reverb	리버브
+	Reverse	리버스
+	Reverse Notes	노트 순서 뒤집기
+	Reverse the selected notes (or the whole clip). Polyphonic aftertouch moves with its note. The sustain pedal and other controllers stay where they are.	선택한 노트 또는 전체 클립을 역순으로 배치합니다. 다성 애프터터치는 해당 노트와 함께 이동합니다. 서스테인 페달 등 나머지 컨트롤러는 원래 위치에 남습니다.
+	Revert Session to Saved...	세션을 저장된 상태로 되돌리기...
+	Revert to Saved	저장된 상태로 되돌리기
+	Revert “{name}” to its last saved version?	“{name}”을(를) 마지막으로 저장한 버전으로 되돌릴까요?
+	Revert “{name}” to its last saved version? Your changes will be lost.	“{name}”을(를) 마지막으로 저장한 버전으로 되돌릴까요? 변경 내용은 사라집니다.
+	Rewind	되감기
+	Right-click or press Shift+F10 for playback options	재생 옵션을 보려면 오른쪽 클릭하거나 Shift+F10을 누르세요
+	Right-click or press Shift+F10 for the settings	설정을 열려면 오른쪽 클릭하거나 Shift+F10을 누르세요
+	Ring Modulator	링 모듈레이터
+	RingMod	링 변조
+	Room	룸
+	Room Reverb	룸 리버브
+	Room Tone	룸 톤
+	Root Note	루트 음
+	Route as an immersive object or to the bed	이머시브 오브젝트 또는 베드로 라우팅
+	Routing Coefficients	라우팅 계수
+	Routing Folder Track	라우팅 폴더 트랙
+	Ruler Lane Color	룰러 레인 색상
+	Ruler Lines	룰러 선
+	Rulers	룰러
+	S A-E	S A-E
+	S F-J	S F-J
+	S, Solo: Clear All Solos	S, 솔로: 모든 솔로 해제
+	S-Curve	S자 커브
+	S-Curve...	S자 커브...
+	SC HPF	사이드체인 HPF
+	SC HPF Freq	사이드체인 HPF 주파수
+	SENDS A-E	센드 A-E
+	SENDS F-J	센드 F-J
+	SHUFFLE	셔플
+	SIP (Solo In Place)	SIP(솔로 인 플레이스)
+	SLIP	슬립
+	SPOT	스팟
+	Same as Preferences ({skin})	환경 설정과 동일({skin})
+	Sample Peak	샘플 피크
+	Sample Rate	샘플 레이트
+	Sample Rate Conversion Quality	샘플 레이트 변환 품질
+	Sample Start	샘플 시작
+	Sample rate	샘플 레이트
+	Sampler	샘플러
+	Samples	샘플
+	SansAmp PSA-1	SansAmp PSA-1
+	Satur	새추레이션
+	Saturator	새추레이터
+	Save As Template...	템플릿으로 저장...
+	Save Logs	로그 저장
+	Save Session	세션 저장
+	Save Session As	다른 이름으로 세션 저장
+	Save Session As...	다른 이름으로 세션 저장...
+	Save Session Copy In...	세션 사본을 다른 위치에 저장...
+	Save Track Preset...	트랙 프리셋 저장...
+	Save changes to “{name}” before closing?	닫기 전에 “{name}”의 변경 내용을 저장할까요?
+	Save current	현재 설정 저장
+	Save local profile	로컬 프로필 저장
+	Save preset	프리셋 저장
+	Save the session, then record again.	세션을 저장한 다음 다시 녹음하세요.
+	Save these settings as a preset	현재 설정을 프리셋으로 저장
+	Saved preset {clean}	프리셋 {clean} 저장 완료
+	Saved with missing audio. Recovery files are still in {folder}.	일부 오디오가 누락된 상태로 저장했습니다. 복구 파일은 {folder}에 남아 있습니다.
+	Saved with missing audio. Recovery may appear again. Check {folder}.	일부 오디오가 누락된 상태로 저장했습니다. 복구 안내가 다시 표시될 수 있습니다. {folder}을(를) 확인하세요.
+	Scale root	음계의 으뜸음
+	Scale...	배율 조정...
+	Scan CLAP	CLAP 스캔
+	Scan Media Folders	미디어 폴더 검색
+	Scan VST3	VST3 스캔
+	Scan finished: {count} new or changed plugins found, {failed} files couldn't be loaded	검색 완료: 새로 추가되거나 변경된 플러그인 {count}개 발견, 파일 {failed}개 불러오기 실패
+	Scan finished: {count} plugins, {failed} files couldn't be loaded	검색 완료: 플러그인 {count}개, 파일 {failed}개 불러오기 실패
+	Scan for new	새 항목 검색
+	Scan for new plugins	새 플러그인 검색
+	Scanned	검색 완료
+	Scanning Media Folders…	미디어 폴더 검색 중…
+	Scanning isn't available while automation is limited to its own folders.	자동화가 자체 폴더로 제한된 동안에는 검색할 수 없습니다.
+	Scanning plugins…	플러그인 검색 중…
+	Scene And Take	씬 및 테이크
+	Sci-Fi	Sci-Fi
+	Score Editor	악보 편집기
+	Score Setup	악보 설정
+	Score Setup...	악보 설정...
+	Score composer	작곡가
+	Score title	악보 제목
+	Scroll Into View	보이도록 스크롤
+	Scroll Timeline	타임라인 스크롤
+	Scroll the timeline	타임라인 스크롤
+	Scroll the tracks	트랙 스크롤
+	Scroll to Track Banks Controllers	트랙으로 스크롤할 때 컨트롤러 뱅크 이동
+	Scroll to Track...	트랙으로 스크롤...
+	Scrubber	스크럽 도구
+	Search buses…	버스 검색…
+	Search commands…	명령 검색…
+	Search inputs…	입력 검색…
+	Search installed plugins	설치된 플러그인 검색
+	Search instruments…	악기 검색…
+	Search name, maker or category	이름, 제조사 또는 범주 검색
+	Search outputs and buses…	출력 및 버스 검색…
+	Search outputs…	출력 검색…
+	Search plugins and presets	플러그인 및 프리셋 검색
+	Search plugins…	플러그인 검색…
+	Search presets	프리셋 검색
+	Search this folder	이 폴더 검색
+	Search {n} commands	명령 {n}개 검색
+	Select Notes	노트 선택
+	Select Notes in Range	범위 내 노트 선택
+	Select Playlist	플레이리스트 선택
+	Select Tracks in Group	그룹의 트랙 선택
+	Select a MIDI clip (or a MIDI track) to edit its notes.	노트를 편집하려면 MIDI 클립이나 MIDI 트랙을 선택하세요.
+	Select a MIDI clip or MIDI track.	MIDI 클립이나 MIDI 트랙을 선택하세요.
+	Select a MIDI clip.	MIDI 클립을 선택하세요.
+	Select a plugin to see its details and presets.	세부 정보와 프리셋을 보려면 플러그인을 선택하세요.
+	Select a track first	먼저 트랙을 선택하세요
+	Select an audio clip.	오디오 클립을 선택하세요.
+	Select an instrument track	악기 트랙을 선택하세요
+	Select notes by pitch, velocity or length	음높이, 벨로시티 또는 길이로 노트 선택
+	Select notes to change their velocity	벨로시티를 변경할 노트를 선택하세요
+	Select notes to move them to a new track	새 트랙으로 이동할 노트를 선택하세요
+	Select/Split Notes...	음표 선택/분할...
+	Selected Tracks as New AAF/OMF...	선택한 트랙을 새 AAF/OMF로...
+	Selected Tracks as New Media Composer Compatible Session...	선택한 트랙을 Media Composer 호환 새 세션으로...
+	Selected Tracks as New Session...	선택한 트랙을 새 세션으로...
+	Selected tracks only	선택한 트랙만
+	Selected tracks: {}	선택한 트랙: {}
+	Selected {name}	{name} 선택됨
+	Selecting a track keeps this clip here	트랙을 선택해도 이 클립이 여기에 유지됩니다
+	Selecting a track shows its clip here	트랙을 선택하면 해당 클립이 여기에 표시됩니다
+	Selector	선택 도구
+	Select…	선택…
+	Semitones	반음
+	Send A	센드 A
+	Send B	센드 B
+	Send C	센드 C
+	Send D	센드 D
+	Send E	센드 E
+	Send F	센드 F
+	Send Fully Overlapped Clips to a Playlist While Editing	편집 중 완전히 가려진 클립을 플레이리스트로 보내기
+	Send Fully Overlapped Clips to a Playlist While Recording	녹음 중 완전히 가려진 클립을 플레이리스트로 보내기
+	Send G	센드 G
+	Send H	센드 H
+	Send I	센드 I
+	Send J	센드 J
+	Send Level	센드 레벨
+	Send Pans Default to Follow Main Pan	기본적으로 센드 팬이 메인 팬을 따름
+	Send To...	보내기...
+	Send level	센드 레벨
+	Send level fader	센드 레벨 페이더
+	Send three test pulses at −30 dBFS	−30 dBFS 테스트 펄스 3회 보내기
+	Send {letter}	센드 {letter}
+	Send {letter}: {bus}	센드 {letter}: {bus}
+	Send {slot} level	센드 {slot} 레벨
+	Send {slot} mute	센드 {slot} 뮤트
+	Send {slot} pan	센드 {slot} 팬
+	Send {which}	센드 {which}
+	Send {which} for {name}	{name}의 센드 {which}
+	Send {which} level for {name}	{name}의 센드 {which} 레벨
+	Send {which} level for {track}	{track}의 센드 {which} 레벨
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · Shift-drag for fine control · Alt-click for 0 dB · right-click for options	센드 {which} → {name}: {db}dB\n클릭: 센드 페이더 · 세로로 드래그: 조정 · Shift+드래그: 미세 조정 · Alt+클릭: 0dB · 오른쪽 클릭: 옵션
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · right-click for options	{name}(으)로 보내는 센드 {which}: {db} dB\n클릭하면 센드 페이더 표시 · 위아래로 드래그하여 조절 · {fine_drag} 또는 Shift를 누른 채 드래그하여 미세 조정 · Alt+클릭하면 0 dB · 오른쪽 클릭하면 옵션 표시
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · {mute_key}-click to mute · right-click for options	{name}(으)로 보내는 센드 {which}: {db} dB\n클릭하면 센드 페이더 표시 · 위아래로 드래그하여 조절 · {fine_drag} 또는 Shift를 누른 채 드래그하여 미세 조정 · Alt+클릭하면 0 dB · {mute_key}+클릭하면 뮤트 · 오른쪽 클릭하면 옵션 표시
+	Send {which} · Choose destination	센드 {which} · 대상 선택
+	Send {which} · {name}	센드 {which} · {name}
+	Send {} for {}	센드 {} 대상 트랙 {}
+	Send {} level	센드 {} 레벨
+	Send {} mute	센드 {} 뮤트
+	Send {} pan	센드 {} 팬
+	Send {} · {}	센드 {} · {}
+	Sends	센드
+	Sends A-E	센드 A-E
+	Sends Default to	센드 기본 설정
+	Sends F-J	센드 F-J
+	Separate	분리
+	Separate Clip Operates on All Related Takes	클립 분리 시 모든 관련 테이크에 적용
+	Separate Grid Settings when Zoomed In	확대 시 별도의 그리드 설정 사용
+	Separate WAV files	개별 WAV 파일
+	Separate clips at detected beats	감지된 비트에서 클립 분리
+	Separate left 1 locked clip whole: unlock it first to cut it.	잠긴 클립 1개를 분리하지 않았습니다. 자르려면 먼저 잠금을 해제하세요.
+	Separate left {count} locked clips whole: unlock them first to cut them.	잠긴 클립 {count}개를 분리하지 않았습니다. 자르려면 먼저 잠금을 해제하세요.
+	Session	세션
+	Session Audio Health	세션 오디오 상태
+	Session Data...	세션 데이터...
+	Session Info	세션 정보
+	Session Info as Text...	세션 정보를 텍스트로...
+	Session Setup	세션 설정
+	Session changed. Reopen Batch Rename to review the current tracks.	세션이 변경되었습니다. 현재 트랙을 확인하려면 이름 일괄 변경 창을 다시 여세요.
+	Session comments	세션 코멘트
+	Session file: {path}	세션 파일: {path}
+	Session file: {p}	세션 파일: {p}
+	Session key: none	세션 조성: 없음
+	Session key: {key}	세션 조성: {key}
+	Session media: {files} files, {size} MB in memory (32-bit float)	세션 미디어: 파일 {files}개, 메모리 {size}MB(32비트 부동소수점)
+	Session media: {} files, {:.1} MB in memory (32-bit float)	세션 미디어: 파일 {}개, 메모리 {:.1}MB(32비트 부동소수점)
+	Session rate	세션 샘플 레이트
+	Session...	세션...
+	Set Clip Effects	클립 이펙트 설정
+	Set Edit Selection	편집 선택 영역 설정
+	Set Instrument	악기 설정
+	Set Instrument Parameter	악기 파라미터 설정
+	Set Pan	팬 설정
+	Set Plugin Parameter	플러그인 파라미터 설정
+	Set Plugin Parameters	플러그인 파라미터 일괄 설정
+	Set Preferences	환경설정 적용
+	Set Record Tracks to Auto Input	녹음 트랙을 자동 입력으로 설정
+	Set Record Tracks to Input Only	녹음 트랙을 입력 전용으로 설정
+	Set Room Tone	룸 톤 설정
+	Set Send Surround Pan	센드 서라운드 팬 설정
+	Set Servo Lock at Play	재생 시 서보 잠금 설정
+	Set Surround Pan	서라운드 팬 설정
+	Set Tempo	템포 설정
+	Set UI State	UI 상태 설정
+	Set Video Start	비디오 시작 위치 설정
+	Set Volume	볼륨 설정
+	Set Zoom	줌 설정
+	Set how many recent edits can be undone.	최근 편집한 작업을 몇 단계까지 실행 취소할지 설정합니다.
+	Set the input of 1 track	트랙 1개의 입력 설정
+	Set the input of {n} tracks	트랙 {n}개의 입력 설정
+	Set the output of 1 track	트랙 1개의 출력 설정
+	Set the output of {n} tracks	트랙 {n}개의 출력 설정
+	Set the session tempo from the beats	비트로 세션 템포 설정
+	Set velocity, timing or duration above 0.	벨로시티, 타이밍 또는 길이를 0보다 크게 설정하세요.
+	Settings...	설정...
+	Setup	설정
+	Sharp	샤프
+	Shift (seconds)	이동(초)
+	Shift-click for Half-Speed Playback when stopped	정지 중 Shift를 누른 채 클릭하면 절반 속도로 재생합니다
+	Shift...	이동...
+	Shortcut set {set} saved to {file}	단축키 세트 {set}을(를) {file}에 저장했습니다
+	Show / Hide...	표시/숨기기...
+	Show All Tracks	모든 트랙 표시
+	Show Dashboard After Closing a Session	세션을 닫은 후 대시보드 표시
+	Show Dashboard Window at Startup	시작 시 대시보드 창 표시
+	Show Edit and Mix at once, e.g. one per monitor	편집 창과 믹스 창을 함께 표시합니다(예: 모니터마다 하나씩)
+	Show Grid Lines	그리드 선 표시
+	Show Insert Assignment Gain Reduction Meter	인서트 지정 영역에 게인 감소 미터 표시
+	Show Marker Lane Colors in Timeline Rulers	타임라인 눈금자에 마커 레인 색상 표시
+	Show Marker Lane Colors in Tracks	트랙에 마커 레인 색상 표시
+	Show Note Names	음이름 표시
+	Show Notes in MIDI Editor: {name}	MIDI 편집기에 노트 표시: {name}
+	Show Only Tracks in Group	그룹 내 트랙만 표시
+	Show Send Assignment Level Meter	센드 지정 영역에 레벨 미터 표시
+	Show Sound Libraries in Workspace Locations	작업 영역 위치에 사운드 라이브러리 표시
+	Show Target Playlist	대상 플레이리스트 표시
+	Show Target Playlists after Sending a Clip Selection	선택한 클립을 보낸 후 대상 플레이리스트 표시
+	Show Track Gain Reduction Meter	트랙 게인 감소 미터 표시
+	Show as List of Controls	컨트롤 목록으로 표시
+	Show frame time in the status bar	상태 표시줄에 프레임 시간 표시
+	Show grid lines	그리드 선 표시
+	Show in the Mix window	믹스 창에 표시
+	Show only this strip, the tracks that go into it and the master	이 스트립과 이 스트립으로 연결된 트랙, 마스터만 표시
+	Show or hide rulers	눈금자 표시 또는 숨기기
+	Show the other strips again (Esc)	다른 스트립 다시 표시(Esc)
+	Show the picture in its own window, e.g. full screen on a second monitor	영상을 별도 창에 표시합니다(예: 보조 모니터에 전체 화면으로 표시)
+	Show the presets beside the plugin	플러그인 옆에 프리셋 표시
+	Show the whole clip	클립 전체 표시
+	Show track names	트랙 이름 표시
+	Show unavailable settings	사용할 수 없는 설정 표시
+	Show volume automation	볼륨 오토메이션 표시
+	Show what arrives from this device	이 장치에서 수신한 내용 표시
+	Show {name}	{name} 표시
+	Shuffle Lock	셔플 잠금
+	Shuffle is locked ({cmd}-click to unlock)	셔플이 잠겨 있습니다({cmd}+클릭하여 해제)
+	Shuffle mode ({fkey}); {cmd}-click locks it out	셔플 모드({fkey}); {cmd}+클릭하면 잠급니다
+	Shuttle	셔틀
+	Sibelius	Sibelius
+	Sibelius...	Sibelius...
+	SigGen	신호 발생기
+	Sign In	로그인
+	Signal Generator	신호 발생기
+	Simplified Chinese	중국어 간체
+	Sketch to Front	스케치를 앞으로
+	Sketch...	스케치...
+	Skin	스킨
+	Skipped {file}	{file} 건너뜀
+	Skipped {file}, and {n} more	{file} 외 {n}개 건너뜀
+	Slewing	슬루 조정
+	Slip	슬립
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	슬립 모드({fkey}). Shift를 누른 채 클릭하면 그리드 맞춤 추가
+	Slow Down	느리게
+	Smart Tool	스마트 도구
+	Smart Tool (F6+F7 / F7+F8)	스마트 도구(F6+F7 / F7+F8)
+	Smart Tool Fade Adjustment	스마트 도구 페이드 조정
+	Smooth and Thin Data after Pass	패스 후 데이터 곡선 평활화 및 간소화
+	Snap to	스냅 대상
+	Snap to Grid	그리드에 스냅
+	Snap to Scale	음계에 맞추기
+	Snapping to scale	음계에 맞추는 중
+	Snare Decay	스네어 디케이
+	Snare Snappy	스네어 울림
+	Snare Tune	스네어 튜닝
+	Solo	솔로
+	Solo Independent of Linked State	연결 상태와 무관하게 솔로 적용
+	Solo Mode	솔로 모드
+	Solo Mode: SIP	솔로 모드: SIP
+	Solo Mode: {mode} (to {path})	솔로 모드: {mode}(출력: {path})
+	Solo Mode: {mode} (to {path}), solos cleared	솔로 모드: {mode}(출력: {path}), 솔로 해제됨
+	Solo Mode: {mode} ({path} unavailable: solos aren't heard)	솔로 모드: {mode}({path} 사용 불가로 솔로가 들리지 않음)
+	Solo Mode: {mode} ({path} unavailable: solos aren't heard), solos cleared	솔로 모드: {mode}({path} 사용 불가로 솔로가 들리지 않음), 솔로 해제됨
+	Solo Safe	솔로 세이프
+	Solo for {}	{} 솔로
+	Some	일부
+	Some MIDI input was lost during the take: it is incomplete	테이크 도중 MIDI 입력 일부가 손실되어 녹음이 불완전합니다
+	Some crossfades were not created: neither clip has audio past the boundary	두 클립 모두 경계 너머에 오디오가 없어 일부 크로스페이드를 만들지 못했습니다
+	SoundCraft	SoundCraft
+	SoundCraft Closed Unexpectedly	SoundCraft가 예기치 않게 종료되었습니다
+	SoundCraft Preferences	SoundCraft 환경 설정
+	SoundCraft Session	SoundCraft 세션
+	SoundCraft can stop responding again. Your work is copied for recovery if it does.	SoundCraft가 다시 응답하지 않을 수 있습니다. 이 경우 복구할 수 있도록 작업 사본을 저장합니다.
+	SoundCraft can't follow another device's time code yet	아직 SoundCraft에서 다른 장치의 타임코드를 따를 수 없습니다
+	SoundCraft closed unexpectedly during playback. Their settings are kept.	재생 중 SoundCraft가 예기치 않게 종료되었습니다. 설정은 유지됩니다.
+	SoundCraft closed unexpectedly while closing the window of “{plugin}” ({format}).	‘{plugin}’({format}) 창을 닫던 중 SoundCraft가 예기치 않게 종료되었습니다.
+	SoundCraft closed unexpectedly while loading “{plugin}” ({format}).	‘{plugin}’({format})을(를) 불러오던 중 SoundCraft가 예기치 않게 종료되었습니다.
+	SoundCraft closed unexpectedly while opening the window of “{plugin}” ({format}).	‘{plugin}’({format}) 창을 열던 중 SoundCraft가 예기치 않게 종료되었습니다.
+	SoundCraft closed unexpectedly while reading the settings of “{plugin}” ({format}).	‘{plugin}’({format}) 설정을 읽던 중 SoundCraft가 예기치 않게 종료되었습니다.
+	SoundCraft closed unexpectedly while restoring the settings of “{plugin}” ({format}).	‘{plugin}’({format}) 설정을 복원하던 중 SoundCraft가 예기치 않게 종료되었습니다.
+	SoundCraft closed unexpectedly while starting “{plugin}” ({format}).	‘{plugin}’({format})을(를) 시작하던 중 SoundCraft가 예기치 않게 종료되었습니다.
+	SoundCraft closed unexpectedly while “{plugin}” ({format}) was working in the background.	‘{plugin}’({format})이(가) 백그라운드에서 작동하던 중 SoundCraft가 예기치 않게 종료되었습니다.
+	SoundCraft closed unexpectedly while “{session}” was playing. One of your installed plugins may be the cause.	‘{session}’ 재생 중 SoundCraft가 예기치 않게 종료되었습니다. 설치된 플러그인 중 하나가 원인일 수 있습니다.
+	SoundCraft failed to start: {}	SoundCraft 시작 실패: {}
+	SoundCraft hit an internal error (see the log). Restart SoundCraft to be safe.	SoundCraft에서 내부 오류가 발생했습니다(로그 참조). 안전을 위해 SoundCraft를 다시 시작하세요.
+	SoundCraft hit an internal error (see the log). Your changes were autosaved: save them, then restart SoundCraft.	SoundCraft에서 내부 오류가 발생했습니다(로그 참조). 변경 내용은 자동 저장되었습니다. 저장한 다음 SoundCraft를 다시 시작하세요.
+	SoundCraft reopened it.	SoundCraft에서 다시 열었습니다.
+	SoundCraft reopened the device and its input.	SoundCraft에서 장치와 해당 입력을 다시 열었습니다.
+	SoundCraft reopened the device. The input opens again when you record or monitor.	SoundCraft에서 장치를 다시 열었습니다. 입력은 녹음하거나 모니터링할 때 다시 열립니다.
+	SoundCraft reopens it in a moment.	잠시 후 SoundCraft에서 다시 엽니다.
+	SoundCraft reopens it when it is back.	장치가 복구되면 SoundCraft에서 다시 엽니다.
+	SoundCraft stopped responding when it last asked this plugin for its settings, so it doesn't ask any more. Changes made in the plugin's own editor may not be saved.	지난번에 이 플러그인에 설정을 요청할 때 SoundCraft가 응답을 멈춰 더 이상 요청하지 않습니다. 플러그인 자체 편집기에서 변경한 내용이 저장되지 않을 수 있습니다.
+	SoundCraft won't ask that plugin again until you choose Ask Again in its window.	플러그인 창에서 다시 묻기를 선택할 때까지 SoundCraft가 해당 플러그인에 다시 요청하지 않습니다.
+	SoundFlow	SoundFlow
+	Soundbase	Soundbase
+	Space Clips…	클립 간격 지정…
+	Speed Ramp	점진적 속도 변경
+	Speed Up	빠르게
+	Splice	Splice
+	Split Here	여기서 분할
+	Split into Mono	모노로 분할
+	Split into mono tracks without its plug-in, which stays on the original track	플러그인은 원래 트랙에 남겨 두고 모노 트랙으로 분할했습니다
+	Split into mono tracks without the {n} plug-ins, which stay on the original track	플러그인 {n}개는 원래 트랙에 남겨 두고 모노 트랙으로 분할했습니다
+	Split on Grid	그리드에 맞춰 분할
+	Spot	스팟
+	Spot mode ({fkey}); Shift-click adds Snap to Grid	스팟 모드({fkey}). Shift를 누른 채 클릭하면 그리드 맞춤 추가
+	Spot to where it was recorded	녹음된 위치로 스팟
+	Spread	확산
+	Spread evenly	균등하게 분배
+	Standard VCA Logic for Group Attributes	그룹 속성에 표준 VCA 로직 사용
+	Start	시작
+	Start (ticks)	시작(틱)
+	Start Collaboration...	공동 작업 시작...
+	Start Range Here	여기서 범위 시작
+	Start from	시작 위치
+	Start from the demo session	데모 세션으로 시작
+	Start tempo (BPM)	시작 템포(BPM)
+	Start the file over at its end	파일 끝에서 처음부터 다시 재생
+	Start to Fill Selection	시작을 선택 영역에 맞추기
+	Start to Insertion	시작을 삽입 위치까지
+	Starting Number	시작 번호
+	Static clip gain and transition lengths are transferred. See the import warnings for effects and approximations.	고정 클립 게인과 전환 길이가 전달됩니다. 효과와 근삿값에 관한 정보는 가져오기 경고를 확인하세요.
+	Steep Breakpoint Smoothing Time	급격한 분기점 평활화 시간
+	Step Input...	스텝 입력...
+	Step Sequencer	스텝 시퀀서
+	Steps	스텝
+	Steps in the row	행의 스텝 수
+	Steps the row plays before it starts over	이 행이 처음부터 다시 재생되기 전까지의 스텝 수
+	Steps {from}–{to} of {steps}	전체 {steps}스텝 중 {from}~{to}번째
+	Stereo	스테레오
+	Stop	정지
+	Stop (Space)	정지(Space)
+	Stop Preview	미리 듣기 중지
+	Stop Waiting for the Plugin	플러그인 대기 중단
+	Stop at Shuttle Speed Zero	셔틀 속도가 0이면 정지
+	Stop playback to listen to a file.	파일을 미리 들으려면 재생을 중지하세요.
+	Stop recording before recovering other work.	다른 작업을 복구하기 전에 녹음을 중지하세요.
+	Stop recording first	먼저 녹음을 중지하세요
+	Stop repeating; the notes stay	반복을 멈추고 노트는 유지합니다
+	Stopped before the punch-in point: nothing was recorded	펀치 인 지점 전에 중지하여 녹음된 내용이 없습니다
+	Store Plugin State	플러그인 상태 저장
+	Strength %	강도 %
+	Stretch ratio	시간 조절 비율
+	Stretch...	늘이기...
+	Strip	채널 스트립
+	Strip Silence	무음 제거
+	Strip Silence Rectangles	무음 제거 영역 표시
+	Sub	보조
+	Sub Counter	보조 카운터
+	SubHarm	서브하모닉
+	SubSynth	서브 신스
+	Subdivision	세분 단위
+	Subharmonic	서브하모닉
+	Subtractive Synth	감산 합성 신스
+	Suffix	접미사
+	Suppress Automation Write-To Warnings	오토메이션 쓰기 대상 경고 숨기기
+	Suppress Name Dialog when Creating New Playlists	새 플레이리스트 생성 시 이름 대화상자 숨기기
+	Surround pan back to front, {track}	서라운드 팬 뒤에서 앞으로, {track}
+	Surround pan left to right, {track}	서라운드 팬 왼쪽에서 오른쪽으로, {track}
+	Surround pan: drag the puck · double-click: front centre · Alt-drag: divergence	서라운드 팬: 퍽 드래그 · 두 번 클릭: 전면 중앙 · Alt+드래그: 분산
+	Suspend All Groups	모든 그룹 일시 중단
+	Sustain	서스테인
+	Swing	스윙
+	Swing %	스윙 %
+	Switch to settings {set}	설정 {set}(으)로 전환
+	Sync	동기화
+	Sync Point	싱크 포인트
+	Sync to the song	곡에 동기화
+	Synchronization	동기화
+	SysEx messages were dropped during the take (too large, broken, or not finished when recording stopped): it is incomplete	테이크 도중 SysEx 메시지가 누락되어 일부가 녹음되지 않았습니다. 메시지가 너무 크거나 손상되었거나 녹음 중지 시점까지 수신되지 않았습니다
+	System	시스템 설정 따르기
+	System Exclusive (SysEx)	시스템 익스클루시브(SysEx)
+	System Usage	시스템 사용량
+	TCE Edit to Timeline Selection	TCE: 편집 영역을 타임라인 선택 영역에 맞추기
+	TRACKS	트랙
+	TShift	시간 이동
+	Tab Respects Breakpoints in Automation Lanes	Tab 키로 오토메이션 레인의 분기점에 이동
+	Tab to Transient	Tab으로 트랜지언트 이동
+	Tagged Loop Files Only	태그가 있는 루프 파일만
+	Taken back before it was done: the plugin is still being tried	완료 전에 실행을 취소했습니다. 플러그인은 아직 테스트 중입니다
+	Tap	탭
+	Tap Tempo	탭 템포
+	Target Playlist	대상 플레이리스트
+	Task Manager	작업 관리자
+	Teal	청록색
+	Template	템플릿
+	Templates you save with File › Save As Template are listed here.	파일 › 템플릿으로 저장으로 만든 템플릿이 여기에 표시됩니다.
+	Tempo	템포
+	Tempo (BPM)	템포(BPM)
+	Tempo Change	템포 변경
+	Tempo Change (BPM)	템포 변경(BPM)
+	Tempo Editor	템포 편집기
+	Tempo Operations	템포 작업
+	Tempo Operations Window	템포 작업 창
+	Tempo Sync	템포 동기화
+	Tempo, {value}, from the song	곡에서 가져온 템포, {value}
+	Test	테스트
+	Text for naming the clips that editing makes from the selected clips:	선택한 클립을 편집해 생기는 클립의 이름에 쓸 텍스트:
+	The Erase tool does nothing on the neck: choose Select or Draw to write a fret	지판에서는 지우기 도구가 작동하지 않습니다. 프렛을 입력하려면 선택 또는 그리기를 사용하세요
+	The MIDI file's tempo and meter replaced the session's.	세션의 템포와 박자를 MIDI 파일의 값으로 교체했습니다.
+	The audio device skipped during this take: what comes after the skip may be out of time.	테이크 도중 오디오 장치가 끊겨 그 이후의 타이밍이 어긋날 수 있습니다.
+	The audio driver stopped reporting output timing. Compensated MIDI outputs use the last measured lead ({ms} ms).	오디오 드라이버가 출력 타이밍을 더 이상 보고하지 않습니다. 지연을 보정하는 MIDI 출력에는 마지막으로 측정한 선행 시간({ms}ms)을 사용합니다.
+	The audio engine did not answer when the pass ended: the last MIDI notes played may be missing from the take	녹음 패스가 끝날 때 오디오 엔진이 응답하지 않았습니다. 마지막에 연주한 MIDI 노트가 테이크에 누락되었을 수 있습니다.
+	The audio engine did not answer when the playback stopped: the last MIDI notes played may be missing	재생이 중지될 때 오디오 엔진이 응답하지 않아 마지막으로 연주한 MIDI 노트가 누락되었을 수 있습니다
+	The audio file of {name} on {track} is missing, so this was rendered without it.	{track} 트랙의 {name} 오디오 파일이 없어 해당 파일을 제외하고 렌더링했습니다.
+	The audio input did not open: use Reconnect audio device in Setup › Playback Engine to try it again.	오디오 입력을 열지 못했습니다. 설정 › 재생 엔진에서 오디오 장치 다시 연결을 선택해 다시 시도하세요.
+	The audio output stopped. Use Reconnect audio device in Setup › Playback Engine.	오디오 출력이 중지되었습니다. 설정 › 재생 엔진에서 오디오 장치 다시 연결을 선택하세요.
+	The audio settings were changed outside this window; your unapplied changes were replaced.	다른 창에서 오디오 설정을 변경해 아직 적용하지 않은 변경 사항을 대체했습니다.
+	The automation of {plugins} stays as it is: switched off after a crash.	오류로 종료된 후 비활성화된 {plugins}의 오토메이션은 그대로 유지됩니다.
+	The copied slot changed since it was copied, so nothing was pasted: copy it again with Alt+C	복사한 후 슬롯이 변경되어 붙여넣지 않았습니다. Alt+C로 다시 복사하세요
+	The demo session, at its own sample rate of {hz} Hz.	기존 샘플 레이트({hz} Hz)로 데모 세션을 엽니다.
+	The demo song, at its own sample rate	기존 샘플 레이트로 데모 곡 열기
+	The device allows {}–{} samples; it runs at its default buffer, {} samples.	이 장치는 {}~{}샘플을 지원하며 기본 버퍼인 {}샘플로 작동합니다.
+	The device allows {}–{} samples; it runs at its default buffer.	이 장치는 {}~{}샘플을 지원하며 기본 버퍼로 작동합니다.
+	The device did not take {} samples; it runs at its default buffer, {} samples.	이 장치에 {}샘플을 적용하지 못해 기본 버퍼인 {}샘플로 작동합니다.
+	The device did not take {} samples; it runs at its default buffer.	이 장치에 {}샘플을 적용하지 못해 기본 버퍼로 작동합니다.
+	The device runs at {} samples, not {}.	장치가 {}샘플로 작동합니다. 요청한 값은 {}샘플입니다.
+	The device runs only at {} samples.	이 장치는 {}샘플로만 작동합니다.
+	The device was opened with {} samples, not {}.	장치가 {}샘플로 열렸습니다(요청값: {}샘플).
+	The devices changed. Discard this reading and measure again.	장치가 변경되었습니다. 이 측정값을 버리고 다시 측정하세요.
+	The disk is too slow: this take has lost {lost} ms of input so far.	디스크가 너무 느립니다. 이 테이크에서 지금까지 입력이 {lost}ms만큼 유실되었습니다.
+	The drop was cancelled: the clips changed while you dragged them.	드래그 도중 클립이 변경되어 놓기를 취소했습니다.
+	The edit-point list is incomplete. Analyze a shorter range before editing or separating these points.	편집점 목록이 불완전합니다. 편집점을 수정하거나 분리하기 전에 더 짧은 범위를 분석하세요.
+	The end cannot be beyond {max} samples.	끝 위치는 {max}샘플을 초과할 수 없습니다.
+	The end is before the start.	끝 위치가 시작 위치보다 앞에 있습니다.
+	The end is not a position.	끝 위치가 올바르지 않습니다.
+	The file stays on disk.	파일은 디스크에 남아 있습니다.
+	The files stay on disk.	파일은 디스크에 남아 있습니다.
+	The interface may be running at another rate or clock: check its rate and clock source, or choose another rate in Setup › Playback Engine.	인터페이스가 다른 샘플 레이트나 클록으로 작동 중일 수 있습니다. 샘플 레이트와 클록 소스를 확인하거나 설정 › 재생 엔진에서 다른 샘플 레이트를 선택하세요.
+	The interface may be running at another rate: set it to {rate}, or choose {to} in Setup › Playback Engine.	인터페이스가 다른 샘플 레이트로 작동 중일 수 있습니다. {rate}(으)로 설정하거나 설정 › 재생 엔진에서 {to}을(를) 선택하세요.
+	The keys of {command} are fixed: one shortcut cannot say which of its choices to run.	{command}의 단축키는 고정되어 있습니다. 하나의 단축키로는 여러 옵션 중 실행할 항목을 지정할 수 없습니다.
+	The latest settings of these plugins could not be read, so they are as last saved: {plugins}.	다음 플러그인의 최신 설정을 읽을 수 없어 마지막으로 저장한 설정을 유지했습니다: {plugins}.
+	The list scrolls when a track has more plugins than fit. Its size follows the insert sections shown in the View menu: ten rows in the Mix window for two sections or more, and a column for each in the Edit window.	트랙의 플러그인이 표시 공간보다 많으면 목록을 스크롤할 수 있습니다. 크기는 보기 메뉴에 표시된 인서트 섹션 수에 따라 달라집니다. 섹션이 2개 이상이면 믹스 창에 10개 행이 표시되고 편집 창에는 섹션마다 열이 하나씩 표시됩니다.
+	The memory limit applies until SoundCraft closes. It could not be saved.	메모리 제한을 저장하지 못해 SoundCraft를 종료할 때까지만 적용됩니다.
+	The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	믹스는 512샘플 블록으로 처리됩니다. 버퍼 크기는 장치 자체의 지연 시간을 정합니다.
+	The new recording isn't saved yet. If you don't save, it will be lost.	새 녹음 내용이 아직 저장되지 않았습니다. 저장하지 않으면 사라집니다.
+	The note about a take that was being recorded can't be read, so that take isn't placed. Its audio may be in {folder}. SoundCraft offers “{name}” again at every start until you discard it.	녹음 중이던 테이크의 정보를 읽을 수 없어 배치하지 않았습니다. 오디오가 {folder}에 있을 수 있습니다. 복구본을 버릴 때까지 SoundCraft를 시작할 때마다 ‘{name}’ 복구를 제안합니다.
+	The notes changed during the drag; nothing was erased	드래그 도중 노트가 변경되어 아무것도 지우지 않았습니다
+	The plugin is in: {place}	플러그인 위치: {place}
+	The plugin's settings could not be read, so it was not copied	플러그인 설정을 읽을 수 없어 복사하지 않았습니다
+	The question changed since Clear was chosen; read it again. Nothing was removed.	지우기를 선택한 후 질문이 변경되었습니다. 다시 읽어 주세요. 제거된 항목은 없습니다.
+	The record offset ({offset} samples) or an input offset moved {count} take(s) outside the range being recorded: nothing was placed from them, and their files were kept: {files}	녹음 오프셋({offset}샘플) 또는 입력 오프셋으로 인해 테이크 {count}개가 녹음 범위를 벗어나 배치되지 않았습니다. 파일은 보관했습니다: {files}
+	The scan stopped early: {count} new or changed plugins found, {failed} files couldn't be loaded	검색이 중간에 중지되었습니다. 새로 추가되거나 변경된 플러그인 {count}개 발견, 파일 {failed}개 불러오기 실패
+	The scan stopped early: {count} plugins, {failed} files couldn't be loaded	검색이 중간에 중지되었습니다. 플러그인 {count}개 발견, 파일 {failed}개 불러오기 실패
+	The search of the Media Folders stopped.	미디어 폴더 검색이 중지되었습니다.
+	The selected clips have different ratios. They keep them unless you enter one.	선택한 클립의 비율이 서로 다릅니다. 새 값을 입력하지 않으면 기존 비율을 유지합니다.
+	The selected clips take the color in the Edit window too	편집 창에서도 선택한 클립에 해당 색상이 적용됩니다
+	The selected path is not valid Unicode.	선택한 경로가 올바른 유니코드 형식이 아닙니다.
+	The selected track changed: choose the instrument again	선택한 트랙이 변경되었습니다. 악기를 다시 선택하세요
+	The session changed while {name} ran, so nothing was done. Run it again.	{name} 실행 중 세션이 변경되어 작업을 수행하지 않았습니다. 다시 실행하세요.
+	The session plays the file from where it is. Moving or changing the file changes the session.	세션은 현재 위치에서 파일을 재생합니다. 파일을 이동하거나 변경하면 세션도 달라집니다.
+	The session plays without {count} plugins that aren't installed or didn't load ({plugins}).	설치되지 않았거나 불러오지 못한 플러그인 {count}개({plugins})를 제외하고 세션을 재생합니다.
+	The session was saved and is still open.	세션이 저장되었으며 열린 상태로 유지됩니다.
+	The session's folder	세션 폴더
+	The session's grid is not a note value; the editor snaps to 1/16 notes	세션 그리드가 음표 단위가 아니어서 편집기에서는 16분음표에 맞춥니다
+	The slot changed while the plugin was tried: choose the plugin again	플러그인 테스트 중 슬롯이 변경되었습니다. 플러그인을 다시 선택하세요
+	The start cannot be negative.	시작 위치는 음수일 수 없습니다.
+	The start is not a position.	시작 위치가 올바르지 않습니다.
+	The take would change the edit-locked clip(s) {names}.	테이크를 배치하면 편집이 잠긴 클립 {names}이(가) 변경됩니다.
+	The template's tracks, routing and settings, with no clips, at the template's sample rate.	클립을 제외하고 템플릿의 트랙, 라우팅, 설정 및 샘플 레이트를 사용합니다.
+	The time taken away had tempo, meter, key or automation changes in it, and they went with it. Undo brings them back.	제거한 시간 구간에 포함된 템포, 박자, 조성 또는 오토메이션 변경 사항도 함께 제거되었습니다. 실행 취소로 되돌릴 수 있습니다.
+	The track has no instrument to play the note	트랙에 이 음을 연주할 악기가 없습니다
+	The track is inactive, so the note is not heard	비활성 트랙이어서 소리가 나지 않습니다
+	The tracks changed since Commit was chosen; nothing was committed.	커밋을 선택한 후 트랙이 변경되어 아무것도 커밋하지 않았습니다.
+	The tracks changed since Delete was chosen; nothing was deleted.	삭제를 선택한 후 트랙이 변경되어 아무것도 삭제하지 않았습니다.
+	The unused playlists changed since the list opened; nothing was deleted.	목록을 연 후 미사용 플레이리스트가 변경되어 아무것도 삭제하지 않았습니다.
+	There is no audio output to play the file on.	파일을 재생할 오디오 출력이 없습니다.
+	There is no autosave folder to keep the unplaced recording in, so it won't be placed in the session. The audio stays where it was recorded.	배치되지 않은 녹음을 보관할 자동 저장 폴더가 없어 세션에 배치하지 않습니다. 오디오는 녹음한 위치에 남아 있습니다.
+	These settings are saved as you change them; Cancel doesn't undo them.	이 설정은 변경 즉시 저장되며 취소를 눌러도 되돌아가지 않습니다.
+	They are used by {users}	{users}에서 사용 중입니다
+	Thin	간소화
+	Thin All	모두 간소화
+	This file is kept online. Preview or import it to download it.	온라인에 저장된 파일입니다. 미리 듣거나 가져오면 다운로드됩니다.
+	This folder can't be read: {reason}	이 폴더를 읽을 수 없습니다: {reason}
+	This folder has no audio, MIDI or session files.	이 폴더에는 오디오, MIDI 또는 세션 파일이 없습니다.
+	This plugin has no editor of its own, or it is not loaded	이 플러그인에는 자체 편집기가 없거나 아직 불러오지 않았습니다
+	This plugin's own presets aren't read yet.	아직 이 플러그인 자체의 프리셋을 읽을 수 없습니다.
+	This preference is not available yet.	아직 사용할 수 없는 설정입니다.
+	This preset is from an older version and doesn't say which sound it played.	이전 버전에서 만든 프리셋이어서 어떤 사운드를 재생했는지 알 수 없습니다.
+	This session has no MIDI or instrument tracks.	이 세션에 MIDI 트랙이나 악기 트랙이 없습니다.
+	This session is empty	이 세션은 비어 있습니다
+	This track has no input to trim, but its saved trim of {db} dB still sets its level. Click to set it to 0 dB.	트림을 조정할 입력은 없지만 저장된 트림 값({db} dB)이 이 트랙의 레벨에 적용되고 있습니다. 클릭하면 0 dB로 설정됩니다.
+	This type stops after {time}	이 유형은 {time} 후에 중지됩니다
+	This view is kept for this run only.	이 보기 설정은 이번 실행 중에만 유지됩니다.
+	Threshold dB	임계값 dB
+	Thumbnail kept for {plugin}	{plugin}의 썸네일 보관 완료
+	Ticks	틱
+	Tile Horizontal	가로 바둑판식 배열
+	Tile Vertical	세로 바둑판식 배열
+	Time (seconds)	시간(초)
+	Time Compression / Expansion	시간 압축/확장
+	Time Compression Expansion	타임 압축/확장
+	Time Lock/Unlock	시간 잠금/해제
+	Time Mode	시간 모드
+	Time Operations	시간 작업
+	Time Operations Window	시간 작업 창
+	Time Range	시간 범위
+	Time Scale	시간 형식
+	Time Shift	타임 시프트
+	Time Stretch	시간 늘이기/줄이기
+	Time locked	시간 잠김
+	Time scroll	시간축 스크롤
+	Timebase	타임베이스
+	Timebase: samples	시간 기준: 샘플
+	Timebase: ticks	시간 기준: 틱
+	Timecode 2	타임코드 2
+	Timecode Rate	타임코드 레이트
+	Timecode burn-in	타임코드 번인
+	Timecode rate	타임코드 속도
+	Timeline Insertion and Play Start Follow Playback	타임라인 삽입점과 재생 시작점이 재생 위치를 따름
+	Timing	타이밍
+	To Current Automation Type	현재 오토메이션 유형으로
+	To File Boundaries	파일 경계까지
+	To File End	파일 끝까지
+	To File Start	파일 시작까지
+	To Fill Selection	선택 영역 채우기
+	To Selection	선택 영역으로
+	Toggle Group Active	그룹 활성 상태 전환
+	Toggle Mix/Edit	믹스/편집 전환
+	Toggle Recent Playlist	최근 플레이리스트 전환
+	Tom Decay	탐 디케이
+	Tom Tune	탐 튜닝
+	Tone	톤
+	Too many notes at once: the note is not heard	동시에 연주되는 음이 너무 많아 이 음은 들리지 않습니다
+	Touch	터치
+	Touch Timeout	터치 시간 제한
+	Touch/Latch	터치/래치
+	Track	트랙
+	Track Bounce in Progress	트랙 바운스 진행 중
+	Track Collaboration	트랙 공동 작업
+	Track Color	트랙 색상
+	Track Comments	트랙 코멘트
+	Track Height	트랙 높이
+	Track Input	트랙 입력
+	Track Lane	트랙 레인
+	Track Lane Color	트랙 레인 색상
+	Track List	트랙 목록
+	Track Meters	트랙 미터
+	Track Number	트랙 번호
+	Track Output	트랙 출력
+	Track Position Numbers Stay with Hidden Tracks	숨긴 트랙의 위치 번호 유지
+	Track Presets	트랙 프리셋
+	Track Timebase	트랙 타임베이스
+	Track Transcription Lane	트랙 전사 레인
+	Track Type	트랙 유형
+	Track View	트랙 보기
+	Track and Master Meter Types	트랙 및 마스터 미터 유형
+	Track and Master Meter Types Linked	트랙과 마스터 미터 유형 연동
+	Track height	트랙 높이
+	Track height for {name}	{name} 트랙 높이
+	Track kind	트랙 종류
+	Track name or number	트랙 이름 또는 번호
+	Track options	트랙 옵션
+	Track preset loaded with its sound	트랙 프리셋과 해당 사운드를 불러왔습니다
+	Track tint in the Edit window	편집 창의 트랙 색조
+	Track view for {}	{} 트랙 보기
+	Track {}	트랙 {}
+	Track — Save Track Preset	트랙 — 트랙 프리셋 저장
+	TrackPunch	TrackPunch
+	Tracks	트랙
+	Tracks and Groups	트랙 및 그룹
+	Tracks: {n}	트랙: {n}
+	Tracks: {}	트랙: {}
+	Transcript	전사
+	Transcription Settings...	전사 설정...
+	Transmit Play Selections	재생 선택 영역 전송
+	Transmit Solos	솔로 상태 전송
+	Transport	트랜스포트
+	Transport Online	트랜스포트 온라인
+	Transport Record Lock	트랜스포트 녹음 잠금
+	Transport Status	트랜스포트 상태
+	Transpose	조옮김
+	Transpose down a semitone	반음 내리기
+	Transpose down an octave	한 옥타브 내리기
+	Transpose up a semitone	반음 올리기
+	Transpose up an octave	한 옥타브 올리기
+	Transpose...	조옮김...
+	Trim	트림
+	Trim Clip	클립 트림
+	Trim Clip to Range	범위에 맞춰 클립 다듬기
+	Trim Playlist	플레이리스트 트림
+	Trim and Downmix	트림 및 다운믹스
+	Trim to All Enabled	활성 항목 전체에 트림
+	Trim to Current	현재 항목으로 트림
+	Trimmed 1 clip	클립 1개 다듬기 완료
+	Trimmed {n} clips	클립 {n}개 다듬기 완료
+	Triplet	셋잇단음표
+	Try another random pattern with the same amounts	같은 설정으로 다른 무작위 패턴 시도
+	Trying a plugin before its first use: the command runs when that's done	처음 사용하기 전에 플러그인을 테스트하고 있습니다. 완료되면 명령을 실행합니다
+	Trying the plugin before its first use: it goes in when that's done	처음 사용하기 전에 플러그인을 테스트하고 있습니다. 완료되면 삽입됩니다
+	Trying {name} before its first use	처음 사용하기 전에 {name} 테스트 중
+	Turn On This Plugin	이 플러그인 켜기
+	Turn Plugins On	플러그인 켜기
+	Turn on Pitch, Velocity or Duration to pick notes.	노트를 선택하려면 음높이, 벨로시티 또는 길이를 켜세요.
+	Turn the selected notes (or the whole clip) upside down: the highest and lowest pitches swap	선택한 노트 또는 전체 클립의 음높이를 뒤집어 최고음과 최저음을 맞바꿉니다
+	Two sets of settings to switch between	서로 전환할 수 있는 두 가지 설정
+	Type	유형
+	Type a duration in ticks or as a note value, such as 1/16 or 1/8t.	길이를 틱이나 음표 값(예: 1/16 또는 1/8t)으로 입력하세요.
+	Type to search preferences	입력하여 환경 설정 검색
+	Type {name}	유형 {name}
+	Type: AAF • external PCM WAV	유형: AAF • 외부 PCM WAV
+	UI Customization	UI 사용자 지정
+	UI Theme	UI 테마
+	UI frame time: {:.1} ms	UI 프레임 시간: {:.1}ms
+	UI frame time: {ms} ms	UI 프레임 시간: {ms}ms
+	UNDO HISTORY	실행 취소 기록
+	Unavailable	사용 불가
+	Undo History	실행 취소 기록
+	Undo steps: {n}	실행 취소 단계: {n}
+	Undo steps: {}	실행 취소 단계: {}
+	Undo {l}	{l} 실행 취소
+	Unfreeze	프리즈 해제
+	Unfrozen, because what they play changed: {}	재생 내용이 변경되어 고정을 해제했습니다: {}
+	Unfrozen, because {} may have changed in its own window or while you played it: {}	{}의 자체 창에서 또는 연주 중에 설정이 변경되었을 수 있어 고정을 해제했습니다: {}
+	Ungroup All	모든 그룹 해제
+	Universe	세션 개요
+	Unknown label	알 수 없는 레이블
+	Unknown vendor	알 수 없는 제조사
+	Unloop	루프 해제
+	Unloop...	루프 해제...
+	Unplug the interface and plug it back in (or switch it off and on), then use Reconnect audio device in Setup › Playback Engine.	오디오 인터페이스를 분리했다가 다시 연결하거나 전원을 껐다 켠 후 설정 › 재생 엔진에서 오디오 장치 다시 연결을 선택하세요.
+	Unsaved Changes	저장하지 않은 변경 내용
+	Unspecified	지정되지 않음
+	Update Active Configuration	활성 구성 업데이트
+	Update check is not supported in the web browser.	웹 브라우저에서는 업데이트 확인을 지원하지 않습니다.
+	Updated by ArtCraft Launcher.	ArtCraft Launcher에서 업데이트했습니다.
+	Upper Gain	상부 게인
+	Upper Solo	상부 솔로
+	Use	사용
+	Use Absolute Pan Linking	절대 팬 연동 사용
+	Use F11 for Wait for Note	F11 키로 노트 입력 대기
+	Use MIDI to Tap Tempo	MIDI로 탭 템포 입력
+	Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	설정 › 재생 엔진에서 '오디오 장치 다시 연결'을 사용하거나 SoundCraft를 다시 시작하세요.
+	Use Reconnect audio device in Setup › Playback Engine.	설정 › 재생 엔진에서 '오디오 장치 다시 연결'을 사용하세요.
+	Use Separate Play and Stop Keys	재생 키와 정지 키 구분
+	Use “{name}” from this session?	이 세션의 ‘{name}’을(를) 사용하시겠습니까?
+	Used by another track	다른 트랙에서 사용 중
+	User Media and Settings Location	사용자 미디어 및 설정 위치
+	User Time Stamp	사용자 타임스탬프
+	User presets need the desktop app.	사용자 프리셋은 데스크톱 앱에서만 사용할 수 있습니다.
+	Uses the edit selection.	편집 선택 영역을 사용합니다.
+	VCA	VCA
+	VCA Master	VCA 마스터
+	VENUE Channel Names as Track Names	VENUE 채널 이름을 트랙 이름으로
+	VST3	VST3
+	VU	VU
+	Value in {suffix}	값({suffix})
+	Vari-Fi	Vari-Fi
+	Vel +10	Vel +10
+	Vel −10	Vel −10
+	Velocity	벨로시티
+	Velocity +	벨로시티 +
+	Velocity Sens	벨로시티 감도
+	Velocity changed, notes: {n}. {note}	벨로시티를 변경한 노트: {n}개. {note}
+	Velocity, {row}	벨로시티, {row}
+	Version {}	버전 {}
+	Vertical MIDI Zoom	MIDI 세로 확대/축소
+	Vertical zoom	세로 확대/축소
+	Video Sync Offset...	비디오 싱크 오프셋...
+	Video Track	비디오 트랙
+	Video Track Offline	비디오 트랙 오프라인
+	Video Track Online	비디오 트랙 온라인
+	Video Universe	비디오 개요
+	Video and external plugin assets are not checked.	비디오 및 외부 플러그인 자산은 확인하지 않습니다.
+	Video in Separate Window	비디오를 별도 창에 표시
+	Video tracks cannot be consolidated.	비디오 트랙은 통합할 수 없습니다.
+	Video...	비디오...
+	View Flags	보기 플래그
+	Views	보기
+	Voice for {name}	{name}의 보이스
+	Voice for {}	{} 보이스
+	Voice: dyn plays the track, off makes it inactive	보이스: dyn은 트랙을 재생하고, off는 비활성화합니다
+	Volume	볼륨
+	Volume: hold for a fader, drag to adjust, double-click for the value popup, Alt-click for 0 dB	볼륨: 길게 누르면 페이더 표시, 드래그하여 조절, 두 번 클릭하면 값 팝업 표시, Alt+클릭하면 0 dB
+	Wait for the bounce to finish publishing	바운스 결과 게시가 끝날 때까지 기다리세요
+	Wait for the bounce to finish publishing: nothing was saved and the session stays open	바운스 결과 게시가 끝날 때까지 기다리세요. 저장하지 않고 세션을 열어 두었습니다
+	Waiting for the audio device	오디오 장치 대기 중
+	Warnings & Dialogs	경고 및 대화상자
+	Waveform	파형
+	Waveform Zoom	파형 줌
+	Waveform zoom in (Cmd+Alt+])	파형 확대(Cmd+Alt+])
+	Waveforms	파형
+	Wet Solo	효과음 솔로
+	What you commit will be without it.	커밋 결과에서 해당 항목이 제외됩니다.
+	What you commit will be without them.	커밋 결과에서 해당 항목들이 제외됩니다.
+	Where AFL and PFL solos are heard	AFL 및 PFL 솔로를 들을 출력
+	Which of these sounds from this session should it use?	이 세션의 사운드 중 어느 것을 사용하시겠습니까?
+	Whole	전체
+	Whole File	파일 전체
+	Whole note	온음표
+	Window Configuration List	창 구성 목록
+	Window Configurations	창 구성
+	Window configuration could not be restored: {error}	창 구성을 복원하지 못했습니다. {error}
+	Without a name, the clips keep their names.	이름을 비워 두면 클립은 기존 이름을 유지합니다.
+	Without helper processes, a scan freezes the window until every plugin has loaded	보조 프로세스가 없으면 검색 시 모든 플러그인을 불러올 때까지 창이 응답하지 않습니다
+	Workspace	워크스페이스
+	Workspaces	워크스페이스
+	Workspaces to Front	워크스페이스를 앞으로
+	Write	쓰기
+	Write Automation	오토메이션 기록
+	Write MIDI Real-Time Properties	MIDI 실시간 속성 기록
+	Write Trim Automation	트림 오토메이션 기록
+	Write automation for the selected tracks:	선택한 트랙에 오토메이션 기록:
+	Write to All Enabled	활성 항목 전체에 기록
+	Write to Current	현재 항목에 기록
+	Write to Notes	음표에 기록
+	Writing the finished file	완성된 파일 쓰는 중
+	Wrote {fret}	{fret} 입력 완료
+	X-OR (Cancels Previous Solo)	X-OR(이전 솔로 취소)
+	You can open the session with all installed plugins switched off. Their settings are kept, and SoundCraft’s own plugins stay on. To switch them back on, click Turn Plugins On at the top of the window.	설치된 플러그인을 모두 끈 상태로 세션을 열 수 있습니다. 플러그인 설정은 유지되며 SoundCraft 내장 플러그인은 계속 작동합니다. 다시 켜려면 창 위쪽에서 플러그인 켜기를 클릭하세요.
+	Z (height), {track}	Z(높이), {track}
+	Zeros	자릿수
+	Zoom By	줌 배율
+	Zoom Preset	줌 프리셋
+	Zoom Presets	확대/축소 프리셋
+	Zoom Toggle	줌 토글
+	Zoom Toggle (E)	줌 토글(E)
+	Zoom Toggle Follows Edit Selection	확대/축소 전환 시 편집 선택 영역 따르기
+	Zoom in (Cmd+])	확대(Cmd+])
+	Zoom out (Cmd+[)	축소(Cmd+[)
+	Zoom preset (click to recall, Cmd-click to store)	줌 프리셋(클릭하면 불러오기, Cmd+클릭하면 저장)
+	Zoom to Selection	선택 영역으로 줌
+	Zoom tool mode	확대/축소 도구 모드
+	Zoomer	줌 도구
+	`{item}` isn't available yet: {why}	`{item}`을(를) 아직 사용할 수 없습니다: {why}
+	a clip on the timeline, which is removed too.	타임라인에 있는 클립 1개도 함께 제거됩니다.
+	a recorded file could not be read, so a take is missing or ends early	녹음 파일을 읽을 수 없어 테이크가 누락되거나 일찍 끝납니다
+	a take could not be written to disk and is kept in memory until the session is saved	테이크를 디스크에 쓸 수 없어 세션을 저장할 때까지 메모리에 보관합니다
+	aftertouch {} on note {}, channel {}	애프터터치 {}, 노트 {}, 채널 {}
+	aftertouch {}, channel {}	애프터터치 {}, 채널 {}
+	arrows: move · Enter: add a note after it · Page Up / Page Down: velocity · Delete: remove · {left} / {right} / Home / End: go to a note, Shift: select more · {all}: select all	방향키: 이동 · Enter: 뒤에 노트 추가 · Page Up / Page Down: 벨로시티 · Delete: 삭제 · {left} / {right} / Home / End: 노트로 이동 · Shift: 추가 선택 · {all}: 모두 선택
+	asked to be reopened	다시 열기를 요청했습니다
+	audio	오디오
+	audio on	오디오 켜짐
+	auto {mode}	오토 {mode}
+	auto {}	자동 {}
+	automation filesystem access is not granted: read authority is absent: {shown_path}	자동화에 파일 시스템 접근이 허용되지 않았습니다. 읽기 권한이 없습니다: {shown_path}
+	automation filesystem access is not granted: write authority is absent: {shown_path}	자동화에 파일 시스템 접근이 허용되지 않았습니다. 쓰기 권한이 없습니다: {shown_path}
+	automation mode	오토메이션 모드
+	automation path rejected: a link that leads nowhere: {}	자동화 경로 거부됨. 대상이 없는 링크입니다: {}
+	automation path rejected: cannot resolve {}: {e}	자동화 경로 거부됨. {} 경로를 확인할 수 없습니다: {e}
+	automation path rejected: outside the read root {root}: {shown_path}	자동화 경로 거부됨. 읽기 루트 {root} 밖에 있습니다: {shown_path}
+	automation path rejected: outside the read roots {}: {shown_path}	자동화 경로 거부됨. 읽기 루트 {} 밖에 있습니다: {shown_path}
+	automation path rejected: outside the write root {root}: {shown_path}	자동화 경로 거부됨. 쓰기 루트 {root} 밖에 있습니다: {shown_path}
+	automation path rejected: outside the write roots {}: {shown_path}	자동화 경로 거부됨. 쓰기 루트 {} 밖에 있습니다: {shown_path}
+	automation path rejected: parent traversal below a folder that doesn't exist: {}	자동화 경로 거부됨. 없는 폴더에서 상위 경로를 참조했습니다: {}
+	automation path rejected: path is empty	자동화 경로 거부됨. 경로가 비어 있습니다
+	automation path rejected: reserved device names are not allowed: {}	자동화 경로 거부됨. 예약된 장치 이름은 사용할 수 없습니다: {}
+	aux	Aux
+	bar {bar}	{bar}마디
+	bar(s)	마디
+	bars {first}–{last}	{first}~{last}마디
+	beat(s) at	박 위치
+	blocks	블록
+	bpm	BPM
+	change meter	박자표 변경
+	change velocity	벨로시티 변경
+	click a fret, or use the arrows and Enter, to write it at the insertion point	프렛을 클릭하거나 방향키와 Enter 키를 사용해 삽입점에 입력하세요
+	click or drag across notes: erase · Esc: cancel	노트를 클릭하거나 드래그: 지우기 · Esc: 취소
+	clip	클립
+	clip_gain	클립 게인
+	comments	메모
+	connected	연결됨
+	constant	일정
+	controller {} = {}, channel {}	컨트롤러 {} = {}, 채널 {}
+	could not be opened	열 수 없음
+	could not delete {files}	{files} 삭제 실패
+	custom	사용자 지정
+	cut	잘라내기
+	day	일
+	default buffer	기본 버퍼
+	device not answering yet (silent clock)	장치가 아직 응답하지 않음(무음 클록)
+	drag to move · {alt}drag to copy	드래그하여 이동 · {alt}드래그하여 복사
+	drag: move/select · drag an end: resize · arrows: move · Delete: remove	드래그: 이동/선택 · 끝부분 드래그: 길이 조정 · 방향키: 이동 · Delete: 삭제
+	end	끝
+	end bpm 	종료 BPM:
+	extreme	최대
+	file	파일
+	fit to window	창에 맞추기
+	flatten performance	연주에 편집 적용
+	folder	폴더
+	frames	프레임
+	front	앞쪽
+	hour	시간
+	humanize	휴머나이즈
+	in	기준
+	inactive state	비활성 상태
+	insert	삽입
+	inst	악기
+	internal error (see the log)	내부 오류(로그 참조)
+	invert	반전
+	is available again	다시 사용할 수 있습니다
+	is unavailable	사용할 수 없음
+	jumbo	아주 크게
+	key:Down	아래쪽 화살표
+	key:Left	왼쪽 화살표
+	key:Right	오른쪽 화살표
+	key:Space	스페이스바
+	key:Up	위쪽 화살표
+	large	크게
+	latch	래치
+	less than a minute ago	1분 이내
+	level	레벨
+	linear	선형
+	make an edit selection first	먼저 편집할 영역을 선택하세요
+	marker	마커
+	master	마스터
+	media offline	미디어 오프라인
+	media offline: {e}	미디어 오프라인: {e}
+	media offline: {why}	미디어 오프라인: {why}
+	medium	보통
+	message	메시지
+	message {}	메시지 {}
+	micro	최소
+	midi	MIDI
+	mini	아주 작게
+	minute	분
+	modified	수정됨
+	move song start	곡 시작점 이동
+	movie missing from session	세션에서 동영상 누락
+	movie offline	동영상 오프라인
+	mute	뮤트
+	name	이름
+	new	개의 새
+	new bus...	새 버스...
+	new mono bus	새 모노 버스
+	new stereo bus	새 스테레오 버스
+	new track...	새 트랙...
+	no	아니요
+	no audio device	오디오 장치 없음
+	no audio engine	오디오 엔진 없음
+	no audio input device	오디오 입력 장치 없음
+	no audio output device	오디오 출력 장치 없음
+	no audio track is record-enabled	녹음 대기 중인 오디오 트랙 없음
+	no automation has been copied	복사한 오토메이션이 없습니다
+	no clip effects have been copied	복사한 클립 효과가 없습니다
+	no clip gain has been copied	복사한 클립 게인이 없습니다
+	no device (silent clock)	장치 없음(무음 클록)
+	no engine	엔진 없음
+	no factory default for this plugin	이 플러그인에 출고 시 기본값 없음
+	no group	그룹 없음
+	no input	입력 없음
+	no insert	인서트 없음
+	no instrument	악기 없음
+	no markers on the clipboard	클립보드에 마커가 없습니다
+	no output	출력 없음
+	no playback engine running	실행 중인 재생 엔진 없음
+	no presets folder	프리셋 폴더 없음
+	no previous selection to restore	복원할 이전 선택 영역이 없습니다
+	no selected clip has a sync point	선택한 클립 중 동기화 지점이 있는 클립이 없습니다
+	nogrp	없음
+	none	없음
+	not measured	측정되지 않음
+	not measured in the browser	브라우저에서는 측정하지 않음
+	not open	열려 있지 않음
+	not opened: the path is not valid	경로가 올바르지 않아 열지 못했습니다
+	not reported	보고되지 않음
+	not used by this type	이 유형에서 사용하지 않음
+	note {} off, channel {}	노트 {} 꺼짐, 채널 {}
+	note {} on, velocity {}, channel {}	노트 {} 켜짐, 벨로시티 {}, 채널 {}
+	notes	노트
+	nothing is selected	선택한 항목이 없습니다
+	nothing to redo	다시 실행할 작업이 없습니다
+	nothing to undo	실행 취소할 작업이 없습니다
+	off	꺼짐
+	online	온라인
+	opened on first record or monitor	처음 녹음하거나 모니터링할 때 열림
+	output {} · input {}	출력 {} · 입력 {}
+	pan	팬
+	parabolic	포물선
+	peak {}	피크 {}
+	pitch bend {}, channel {}	피치 벤드 {}, 채널 {}
+	playlist	플레이리스트
+	plugin	플러그인
+	polarity	극성
+	program {}, channel {}	프로그램 {}, 채널 {}
+	quantize	퀀타이즈
+	read	읽기
+	recently	최근
+	recording a bus needs the desktop app	버스 녹음에는 데스크톱 앱이 필요합니다
+	regions	영역
+	reset PREAMP trim	프리앰프 트림 초기화
+	restore performance	연주 복원
+	s-curve	S자 곡선
+	samples	샘플
+	saved	저장됨
+	scale	비율 변경
+	score too large: over {} bytes	악보 크기가 {}바이트를 초과합니다
+	select a clip in the Clip List	클립 목록에서 클립을 선택하세요
+	select clips or files in the Clip List	클립 목록에서 클립이나 파일을 선택하세요
+	selection	선택 영역
+	semitones	반음
+	send level	센드 레벨
+	send mute	센드 뮤트
+	send pan	센드 팬
+	send pan automation	센드 팬 오토메이션
+	sends	센드
+	silent clock	무음 클록
+	small	작게
+	solo	솔로
+	start	시작
+	start bpm 	시작 BPM:
+	stop recording before changing the audio device	오디오 장치를 변경하기 전에 녹음을 중지하세요
+	stopped asking for audio	오디오 요청 중지됨
+	stopped providing audio at its configured rate	설정된 속도로 오디오를 보내지 못했습니다
+	stretch	늘이기
+	t/l	t/l
+	tch	터치
+	the audio engine hit an internal error (see the log)	오디오 엔진에서 내부 오류가 발생했습니다(로그 참조)
+	the autosave could not be updated, so the take may come back after a crash	자동 저장 내용을 갱신하지 못해 비정상 종료 후 테이크가 다시 나타날 수 있습니다
+	the clip "{name}"	클립 "{name}"
+	the clipboard is empty	클립보드가 비어 있습니다
+	the file "{name}"	파일 "{name}"
+	the plugin isn't on the track	트랙에 해당 플러그인이 없습니다
+	the preset has no settings	프리셋에 설정이 없습니다
+	the replacement input “{name}” has too few channels for the track “{track}”: it needs {needed}	대체 입력 ‘{name}’의 채널 수가 ‘{track}’ 트랙에 필요한 채널 수({needed}개)보다 적습니다
+	the session has no tracks	세션에 트랙이 없습니다
+	the session has not been saved	세션을 아직 저장하지 않았습니다
+	ticks	틱
+	timebase	시간 기준
+	times	회
+	to	대상
+	to In 	입력으로:
+	touch	터치
+	touch/latch	터치/래치
+	track	트랙
+	transpose	조옮김
+	trim	트림
+	true stereo (LL, LR, RL, RR)	트루 스테레오(LL, LR, RL, RR)
+	true stereo, which only a stereo track plays in full	트루 스테레오(스테레오 트랙에서만 온전히 재생됨)
+	type a name for it first	먼저 이름을 입력하세요
+	unknown field `{k}`: an instrument's parameters go in `params` ({{id: value}}), or one at a time in mix.instrument_param	알 수 없는 필드 `{k}`입니다. 악기 매개변수는 `params`({{id: value}})에 넣거나 mix.instrument_param에 하나씩 지정하세요
+	unreadable	읽을 수 없음
+	unsaved changes	저장하지 않은 변경 내용
+	unsaved changes and an unfinished recording	저장하지 않은 변경 내용과 끝나지 않은 녹음
+	user presets need the desktop app	사용자 프리셋에는 데스크톱 앱이 필요합니다
+	vca	VCA
+	video	비디오
+	vol	볼륨
+	volume	볼륨
+	waiting for the first device callback	장치의 첫 콜백을 기다리는 중
+	wave	파형
+	waveform	파형
+	write	쓰기
+	yes	예
+	{:.0} MB	{:.0} MB
+	{:.1} ms ({} samples)	{:.1}ms({}샘플)
+	{action} {plugin}	{action} {plugin}
+	{bars} bars	{bars}마디
+	{b}-bit	{b}비트
+	{clips} and {files}	{clips} 및 {files}
+	{clips} audio clips checked · {issues} issues	오디오 클립 {clips}개 검사 · 문제 {issues}개
+	{column}, {order}	{column}, {order}
+	{command} isn't available yet: {why}	아직 {command}을(를) 사용할 수 없습니다: {why}
+	{command} needs a value that a shortcut cannot give it.	{command}에는 단축키로 전달할 수 없는 값이 필요합니다.
+	{command} opens a window: give the keys to `{window}`, which opens it.	{command}은(는) 창을 여는 명령입니다. 해당 창을 여는 `{window}`에 단축키를 지정하세요.
+	{control}, left	{control}, 왼쪽
+	{control}, right	{control}, 오른쪽
+	{count} audio files are missing, so this was rendered without them: {names}.	다음 오디오 파일 {count}개가 없어 제외하고 렌더링했습니다: {names}.
+	{count} channels	{count}채널
+	{count} locked clips were left unchanged	잠긴 클립 {count}개는 변경되지 않았습니다
+	{count} match	{count}개 일치
+	{count} notes now start past the clip's end and won't play	노트 {count}개의 시작점이 클립 끝을 넘어 재생되지 않습니다
+	{count} notes selected.	노트 {count}개를 선택했습니다.
+	{count} notes start past the clip's end and won't play	노트 {count}개의 시작점이 클립 끝을 넘어 재생되지 않습니다
+	{count} plugins could not be loaded, so the result is without them: {names}.	다음 플러그인 {count}개를 불러오지 못해 결과에서 제외했습니다: {names}.
+	{count} plugins didn't accept their saved settings and play with their defaults ({plugins}).	플러그인 {count}개가 저장된 설정을 받아들이지 않아 기본 설정으로 재생합니다({plugins}).
+	{count} plugins put out invalid audio, so the rest was rendered without them: {names}.	다음 플러그인 {count}개가 잘못된 오디오를 출력하여 나머지 구간에서 제외하고 렌더링했습니다: {names}.
+	{dest}, Send {which} level for {track}	{dest}, {track} 트랙의 센드 {which} 레벨
+	{device} · {rate} Hz · {channels} ch	{device} · {rate}Hz · {channels}채널
+	{device} · {rate} Hz · {channels} ch · {buffer}	{device} · {rate}Hz · {channels}채널 · {buffer}
+	{device} · {state}	{device} · {state}
+	{done} for this session only	{done}(이번 세션에만 적용)
+	{done} for this session only: {reason}	{done}(이번 세션에만 적용): {reason}
+	{done} of {all} audio files	오디오 파일 {all}개 중 {done}개
+	{done}, but the audio is silent: “{name}” delivered only exact zeros at {rate} Hz. Check the interface's rate and clock.	{done}. 하지만 ‘{name}’에서 {rate} Hz로 0 값만 보내 오디오가 무음입니다. 인터페이스의 샘플 레이트와 클록을 확인하세요.
+	{done}, but {inputs} recorded only silence (every sample exactly zero). Check the cable or the interface.	{done}. 하지만 {inputs}에서 무음만 녹음되었습니다(모든 샘플 값이 0). 케이블이나 인터페이스를 확인하세요.
+	{field}: can't read “{text}”.	{field}: ‘{text}’을(를) 읽을 수 없습니다.
+	{field}: type a value.	{field}: 값을 입력하세요.
+	{folder}, remove	{folder}, 제거
+	{format} folder…	{format} 폴더…
+	{format} switched {state}	{format} 상태가 {state}(으)로 변경되었습니다
+	{fret} · writes at {bar}|{beat}|{tick} · arrows: move · Enter: write	{fret} · 입력 위치: {bar}마디 {beat}박 {tick}틱 · 방향키: 이동 · Enter: 입력
+	{fret}, written	{fret}, 입력됨
+	{fret}, written near the insertion point	{fret}, 삽입점 근처에 입력됨
+	{from} dB comes out at {level} dB	{from} dB 입력 시 출력 {level} dB
+	{from} renamed to {to}	{from}에서 {to}(으)로 이름 변경 완료
+	{group}, {n} plugins	{group}, 플러그인 {n}개
+	{head}: {first} to {last}	{head}: {first}~{last}
+	{head}; only hardware inputs count up	{head}. 하드웨어 입력만 번호가 증가합니다
+	{head}; {n} skipped: {why}	{head}. {n}개 건너뜀: {why}
+	{keys} cannot be a shortcut here.	여기서는 {keys}을(를) 단축키로 사용할 수 없습니다.
+	{key}+wheel: zoom · Alt+wheel: row height	{key}+휠: 확대/축소 · Alt+휠: 행 높이
+	{label}, {count} plugins	{label}, 플러그인 {count}개
+	{label}: show the clips on tracks in the Clip List	{label}: 클립 목록에 트랙의 클립 표시
+	{label}: show whole audio files in the Clip List	{label}: 클립 목록에 전체 오디오 파일 표시
+	{label}; drag left/right to zoom	{label}. 좌우로 드래그하여 확대/축소
+	{label}; drag up/down to zoom, Alt-click to reset	{label}. 위아래로 드래그하여 확대/축소, Alt+클릭하여 초기화
+	{length} × {size}	{length} × {size}
+	{letter}, Send {which} for {track}	{letter}, {track} 트랙의 센드 {which}
+	{menu} — {command}	{menu} — {command}
+	{mode} mode ({fkey}); Shift-click adds Snap to Grid	{mode} 모드({fkey}); Shift+클릭하면 그리드 스냅 추가
+	{ms:.2} ms	{ms:.2}ms
+	{names} and {count} more	{names} 외 {count}개
+	{names} and {n} more	{names} 외 {n}개
+	{name} (not connected)	{name}(연결되지 않음)
+	{name} (subset)	{name}(일부)
+	{name} (unavailable)	{name}(사용 불가)
+	{name} ({n})	{name} ({n})
+	{name} at {at}.	{name}, 위치: {at}.
+	{name} cancelled	{name} 취소됨
+	{name} clip light	{name} 클리핑 표시등
+	{name} clip preview	{name} 클립 미리 보기
+	{name} finished	{name} 완료
+	{name} is switched off because SoundCraft closed unexpectedly during playback. To turn on only this one, right-click it and choose Turn On This Plugin.	재생 중 SoundCraft가 예기치 않게 종료되어 {name}을(를) 껐습니다. 이 플러그인만 켜려면 오른쪽 클릭한 다음 이 플러그인 켜기를 선택하세요.
+	{name} is switched off because SoundCraft closed unexpectedly while using it. Restart SoundCraft to load it again, or right-click it and choose Turn On This Plugin.	{name} 사용 중 SoundCraft가 예기치 않게 종료되어 이 플러그인을 껐습니다. 다시 불러오려면 SoundCraft를 재시작하거나 플러그인을 오른쪽 클릭하고 이 플러그인 켜기를 선택하세요.
+	{name} loaded into the sampler	{name} 샘플러 로드 완료
+	{name} markers	{name} 마커
+	{name} on {track}	{track} 트랙의 {name}
+	{name} on {track} could not be loaded, so the result is without it.	{track} 트랙의 {name}을(를) 불러오지 못해 결과에서 제외했습니다.
+	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{track} 트랙의 {name}에서 잘못된 오디오가 출력되어 재생을 멈추거나 다시 시작할 때까지 바이패스됩니다.
+	{name} on {track} put out invalid audio, so the rest was rendered without it.	{track} 트랙의 {name}에서 잘못된 오디오를 출력하여 나머지 구간에서 제외하고 렌더링했습니다.
+	{name} output volume	{name} 출력 볼륨
+	{name} send level	{name} 센드 레벨
+	{name} starts at {start}.	{name} 시작 위치: {start}.
+	{name} · Send {letter}	{name} · 센드 {letter}
+	{name} · {notes} notes · {selected} selected · Pencil: add · drag: move/select · drag an end: resize · arrows: move · Delete: remove	{name} · 노트 {notes}개 · {selected}개 선택 · 연필: 추가 · 드래그: 이동/선택 · 끝부분 드래그: 길이 조정 · 방향키: 이동 · Delete: 삭제
+	{name} — {format} from channel {channel}	{name} — 채널 {channel}의 {format}
+	{name}, bar {bar}	{name}, {bar}마디
+	{name}, bars {first} to {last}	{name}, {first}~{last}마디
+	{name}, favorite	{name}, 즐겨찾기
+	{name}, folder	{name}, 폴더
+	{name}, folder track	{name}, 폴더 트랙
+	{name}, hidden	{name}, 숨김
+	{name}: could not start reading it ({why})	{name}: 읽기를 시작할 수 없습니다({why})
+	{name}: imported without its soundtrack, which could not be used: {why}	{name}: 사운드트랙을 사용할 수 없어 제외하고 가져왔습니다: {why}
+	{name}: offline	{name}: 오프라인
+	{name}: only the sound was imported. The picture could not be used: {why}	{name}: 영상을 사용할 수 없어 소리만 가져왔습니다: {why}
+	{name}: playback read failed	{name}: 재생 중 읽기 실패
+	{name}: the file changed while it was read. Reading it again.	{name}: 읽는 동안 파일이 변경되어 다시 읽습니다.
+	{name}: the file kept changing while it was read. Import it again when it is complete.	{name}: 읽는 동안 파일이 계속 변경되었습니다. 파일이 완성되면 다시 가져오세요.
+	{name}: {bpm} BPM, {meter}, {hz} Hz	{name}: {bpm} BPM, {meter}, {hz} Hz
+	{notes} notes	노트 {notes}개
+	{notes} notes · {selected} selected	노트 {notes}개 · {selected}개 선택됨
+	{note} dotted	점{note}
+	{note} dotted triplet	셋잇단 점{note}
+	{note} triplet	셋잇단 {note}
+	{note} · string {string} ({open}), fret {fret}	{note} · {string}번 줄({open}), {fret}프렛
+	{note}, starts at {bar}|{beat}|{tick}, length {beats}|{ticks}, velocity {velocity}	{note}, 시작 {bar}마디 {beat}박 {tick}틱, 길이 {beats}박 {ticks}틱, 벨로시티 {velocity}
+	{now} dB now, {most} dB at most	현재 {now} dB, 최대 {most} dB
+	{n} (in use)	{n}(사용 중)
+	{n} GB	{n} GB
+	{n} MB	{n} MB
+	{n} MB in use	{n} MB 사용 중
+	{n} automation lanes left out: their parameters can't be automated on those plugins	해당 플러그인에서 매개변수를 자동화할 수 없어 오토메이션 레인 {n}개를 제외했습니다
+	{n} bar	{n}마디
+	{n} bars	{n}마디
+	{n} ch	{n}채널
+	{n} clip	클립 {n}개
+	{n} clip(s) were not looped: {reason}	클립 {n}개를 반복하지 못했습니다: {reason}
+	{n} clips	클립 {n}개
+	{n} clips on the timeline, which are removed too.	타임라인에 있는 클립 {n}개도 함께 제거됩니다.
+	{n} clips were not stretched: their audio files are missing	오디오 파일이 없어 클립 {n}개의 길이를 조절하지 못했습니다
+	{n} copied track markers were skipped: their tracks are gone	트랙이 사라져 복사한 트랙 마커 {n}개를 건너뛰었습니다
+	{n} day ago	{n}일 전
+	{n} days ago	{n}일 전
+	{n} file	파일 {n}개
+	{n} frame	{n}프레임
+	{n} frames	{n}프레임
+	{n} hour ago	{n}시간 전
+	{n} hours ago	{n}시간 전
+	{n} minute ago	{n}분 전
+	{n} minutes ago	{n}분 전
+	{n} more: type to narrow the list	{n}개 더 있음. 검색어를 입력해 목록을 좁히세요
+	{n} notes are past the clip's end and won't play until the clip is extended.	노트 {n}개가 클립 끝을 벗어나 있습니다. 클립을 늘려야 재생됩니다.
+	{n} object track	오브젝트 트랙 {n}개
+	{n} object tracks	오브젝트 트랙 {n}개
+	{n} of the files are used by {users}	파일 중 {n}개를 {users}에서 사용 중입니다
+	{n} plugin automation lanes skipped: the session holds no current value for them	세션에 현재 값이 없어 플러그인 오토메이션 레인 {n}개를 건너뛰었습니다
+	{n} samples	{n} 샘플
+	{n} take	테이크 {n}개
+	{n} takes	테이크 {n}개
+	{n} ticks	{n}틱
+	{n} track	트랙 {n}개
+	{n} track(s) using this path are nested in too many folders to be shown.	이 경로를 사용하는 트랙 {n}개는 하위 폴더가 너무 깊어 표시할 수 없습니다.
+	{n} tracks	트랙 {n}개
+	{n} tracks in Record Safe were not record-enabled	녹음 보호 중인 트랙 {n}개는 녹음 대기로 설정하지 않았습니다
+	{n} tracks skipped: they have no Send {which}	센드 {which}이(가) 없어 트랙 {n}개를 건너뛰었습니다
+	{n} tracks · {meter}	트랙 {n}개 · {meter}
+	{n} {unit} ago	{n}{unit} 전
+	{n} {unit}s ago	{n}{unit} 전
+	{n} {what}s	{what} {n}개
+	{output} isn't available right now	현재 {output}을(를) 사용할 수 없습니다
+	{path} added. Scan for new reads its plugins.	{path} 추가 완료. 새 항목 검색을 선택하면 이 경로의 플러그인을 읽습니다.
+	{path} removed	{path} 제거 완료
+	{path}: its name isn't valid Unicode	{path}: 이름이 올바른 유니코드 형식이 아닙니다
+	{path}\nnot found	{path}\n찾지 못함
+	{pattern} is the first pattern	{pattern}이(가) 첫 번째 패턴입니다
+	{pattern} is the last pattern	{pattern}이(가) 마지막 패턴입니다
+	{placed}; {left}	{placed}. {left}
+	{place} is now a kept window	{place} 창을 고정했습니다
+	{playlist}, alternate playlist of {track}	{playlist}, {track} 트랙의 대체 플레이리스트
+	{plugins} are switched off because SoundCraft closed unexpectedly while using them.	{plugins} 사용 중 SoundCraft가 예기치 않게 종료되어 해당 플러그인을 껐습니다.
+	{plugin} didn't accept its saved settings and plays with its defaults.	{plugin}에서 저장된 설정을 받아들이지 않아 기본 설정으로 재생합니다.
+	{plugin} gave its settings	{plugin}에서 설정을 받았습니다
+	{plugin} has no settings to give now	{plugin}에서 지금 제공할 설정이 없습니다
+	{plugin} hidden	{plugin} 숨김
+	{plugin} in insert {slot} on {track} couldn't be loaded again: {e}	{track} 트랙의 인서트 {slot}에 {plugin}을(를) 다시 불러오지 못했습니다: {e}
+	{plugin} in insert {slot} on {track} wasn't running: loading it again from its saved settings	{track} 트랙의 인서트 {slot}에서 {plugin}이(가) 작동하지 않아 저장된 설정으로 다시 불러옵니다
+	{plugin} inserted on {track}	{track} 트랙에 {plugin} 삽입 완료
+	{plugin} inserted on {track} with {preset}	{track} 트랙에 {preset} 프리셋으로 {plugin} 삽입 완료
+	{plugin} inserted on {track}, but {preset} couldn't be loaded: {e}	{track} 트랙에 {plugin}을(를) 삽입했지만 {preset} 프리셋을 불러오지 못했습니다: {e}
+	{plugin} inserted on {track}, replacing {old}	{track} 트랙의 {old}을(를) {plugin}(으)로 교체했습니다
+	{plugin} is a favorite	{plugin} 즐겨찾기 등록됨
+	{plugin} is already in insert {slot} on {track}: its settings are kept	{track} 트랙의 인서트 {slot}에 {plugin}이(가) 이미 있어 설정을 유지합니다
+	{plugin} is already the instrument on {track}: its settings are kept	{track} 트랙의 악기가 이미 {plugin}이므로 설정을 유지합니다
+	{plugin} is an effect: drop it on an insert slot	{plugin}은(는) 효과입니다. 인서트 슬롯에 놓으세요
+	{plugin} is an instrument: drop it on an instrument track's instrument slot	{plugin}은(는) 악기입니다. 악기 트랙의 악기 슬롯에 놓으세요
+	{plugin} is no longer a favorite	{plugin} 즐겨찾기 해제됨
+	{plugin} is switched off because SoundCraft closed unexpectedly while using it.	{plugin} 사용 중 SoundCraft가 예기치 않게 종료되어 이 플러그인을 껐습니다.
+	{plugin} isn't installed or didn't load, so the session plays without it.	{plugin}이(가) 설치되지 않았거나 불러오지 못해 해당 플러그인 없이 세션을 재생합니다.
+	{plugin} not inserted: insert {slot} is no longer empty	인서트 {slot}이(가) 비어 있지 않아 {plugin}을(를) 삽입하지 않았습니다
+	{plugin} not inserted: {e}	{plugin} 삽입 실패: {e}
+	{plugin} not inserted: {why}	{plugin} 삽입 실패: {why}
+	{plugin} on {track}	{track} 트랙의 {plugin}
+	{plugin} on {track} stopped answering while SoundCraft read its settings. The newest changes to them may be missing from this copy.	SoundCraft에서 설정을 읽는 동안 {track} 트랙의 {plugin}이(가) 응답하지 않았습니다. 이 복사본에 최신 설정 변경 사항이 누락되었을 수 있습니다.
+	{plugin} on {track} stopped answering while SoundCraft read its settings. The newest changes to them, and to those of other plugins, may be missing from this copy.	SoundCraft에서 설정을 읽는 동안 {track} 트랙의 {plugin}이(가) 응답하지 않았습니다. 이 복사본에 해당 플러그인과 다른 플러그인의 최신 설정 변경 사항이 누락되었을 수 있습니다.
+	{plugin} preset	{plugin} 프리셋
+	{plugin} preset {preset}, {details}	{plugin} 프리셋 {preset}, {details}
+	{plugin} shown	{plugin} 표시됨
+	{plugin}, the instrument on {track}, couldn't be loaded again: {e}	{track} 트랙의 악기 {plugin}을(를) 다시 불러오지 못했습니다: {e}
+	{plugin}, the instrument on {track}, wasn't running: loading it again from its saved settings	{track} 트랙의 악기 {plugin}이(가) 작동하지 않아 저장된 설정으로 다시 불러옵니다
+	{plugin}, {details}	{plugin}, {details}
+	{plugin}, {details}, favorite	{plugin}, {details}, 즐겨찾기
+	{preset} already exists	{preset} 프리셋이 이미 있습니다
+	{preset} deleted	{preset} 삭제 완료
+	{preset}, edited, Presets	{preset}, 편집됨, 프리셋
+	{preset}, preset	{preset}, 프리셋
+	{previous} / {next}: previous / next pattern	{previous} / {next}: 이전/다음 패턴
+	{question} Your changes will be lost.	{question} 변경 내용이 사라집니다.
+	{rate} Hz (resampled to the device rate)	{rate}Hz(장치 샘플 레이트로 리샘플링됨)
+	{row}, step {step}	{row}행, 스텝 {step}
+	{row}, step {step} velocity	{row}행, 스텝 {step} 벨로시티
+	{row}: {setup}	{row}: {setup}
+	{seconds:.2} s	{seconds:.2}초
+	{section} now shown in the Edit window	편집 창에 {section} 표시됨
+	{section} now shown in the Mix and Edit windows	믹스 창과 편집 창에 {section} 표시됨
+	{section} now shown in the Mix window	믹스 창에 {section} 표시됨
+	{set}, Compare settings	{set}, 설정 비교
+	{shown} of {all} strips	스트립 {all}개 중 {shown}개 표시
+	{shown} of {total} plugins	플러그인 {total}개 중 {shown}개 표시
+	{size} step size	스텝 크기 {size}
+	{sr} Hz{note}	{sr}Hz{note}
+	{status} Autosave failed: {e}	{status} 자동 저장 실패: {e}
+	{tracks} new tracks • {sources} audio sources	새 트랙 {tracks}개 • 오디오 소스 {sources}개
+	{track} · Send {letter}	{track} · 센드 {letter}
+	{track}, slot {slot}	{track}, 슬롯 {slot}
+	{track}: {playlist}	{track}: {playlist}
+	{undo}   {ms:.1} ms/frame	{undo}   프레임당 {ms:.1}ms
+	{value} sec	{value}초
+	{value}, dotted	점음표 {value}
+	{value}, triplet	셋잇단음표 {value}
+	{vendor} · {format} · {category}	{vendor} · {format} · {category}
+	{verdict} · {cents} cents · {hz:.1} Hz	{verdict} · {cents}센트 · {hz:.1} Hz
+	{v} {unit}	{v} {unit}
+	{}  (missing)	{}  (누락됨)
+	{} (message {} of all devices)	{}(모든 장치의 메시지 중 {}번째)
+	{} / {} / {}{}	{} / {} / {}{}
+	{} @ {} Hz	{} @ {}Hz
+	{} MIDI event(s) arrived faster than they could be played and were dropped; held notes of that device were released.	MIDI 이벤트 {}개가 재생 속도보다 빠르게 도착해 누락되었고, 해당 장치에서 누르고 있던 음은 해제되었습니다.
+	{} audio clips checked · {} issues	오디오 클립 {}개 검사 · 문제 {}개
+	{} ch	{}채널
+	{} color	{} 색상
+	{} contributors · {} commits	기여자 {}명 · 커밋 {}개
+	{} folder	{} 폴더
+	{} folder, closed	{} 폴더, 닫힘
+	{} folder, open	{} 폴더, 열림
+	{} folder: {}	{} 폴더: {}
+	{} for {}	{} 대상: {}
+	{} object track(s)	개체 트랙 {}개
+	{} opened: name your MIDI devices in its MIDI Studio window (Window > Show MIDI Studio). SoundCraft lists MIDI ports by the names the system reports.	{} 열기 완료. MIDI 스튜디오 창(윈도우 > MIDI 스튜디오 보기)에서 MIDI 장치 이름을 지정하세요. SoundCraft는 시스템에서 제공한 이름으로 MIDI 포트를 표시합니다.
+	{} output pan {} value	{} 출력 팬 {} 값
+	{} pan {}	{} 팬 {}
+	{} pan {} (drag; double-click centres)	{} 팬 {}(드래그하여 조정, 두 번 클릭하여 가운데로)
+	{} reset	{} 초기화
+	{} samples	{}샘플
+	{} selected tracks · numbered in session order	트랙 {}개 선택됨 · 세션 순서대로 번호 매김
+	{} take(s) not placed: their track, playlist or file is no longer in the session	트랙, 플레이리스트 또는 파일이 세션에 없어 테이크 {}개를 배치하지 못했습니다
+	{} take(s) not placed: they would change an edit-locked clip	편집이 잠긴 클립이 변경될 수 있어 테이크 {}개를 배치하지 못했습니다
+	{} track name	{} 트랙 이름
+	{} volume	{} 볼륨
+	{} · {} Hz · {} ch	{} · {}Hz · {}채널
+	{} · {} Hz · {} ch · {}	{} · {}Hz · {}채널 · {}
+	{} · {} Hz · {} · {} · {}	{} · {} Hz · {} · {} · {}
+	{} — {} from channel {}	{} — {} · 시작 채널 {}
+	{}, active	{}, 활성
+	{}, bypassed	{}, 바이패스됨
+	{}, hex color	{}, 16진수 색상
+	{}, inactive	{}, 비활성
+	{}, stop spilling	{}, 펼치기 종료
+	{}, switched off after a crash	{}, 비정상 종료 후 꺼짐
+	{}: click to open or close · Shift-click to keep an extra window · right-click to change	{}: 클릭하여 열기 또는 닫기 · Shift+클릭하여 추가 창 유지 · 오른쪽 클릭하여 변경
+	{}: missing	{}: 누락됨
+	·	·
+	· Insert {slot}	· 인서트 {slot}
+	· preset: {preset}	· 프리셋: {preset}
+	· {n}	· {n}
+	· {plugin} preset: {preset}	· {plugin} 프리셋: {preset}
+	ΔLOC	ΔLOC
+	“{name}” already exists. Do you want to replace it?	“{name}”이(가) 이미 있습니다. 바꾸시겠습니까?
+	“{name}” delivers only silence at {rate} (every input exactly zero).	‘{name}’에서 {rate}로 무음만 보냅니다(모든 입력이 0).
+	“{name}” has {what} from an earlier run, autosaved {age}.	“{name}”에 이전 실행에서 남은 {what}이(가) 있습니다. {age} 자동 저장되었습니다.
+	“{name}” is not running. Use Reconnect audio device.	‘{name}’이(가) 작동하지 않습니다. 오디오 장치 다시 연결을 사용하세요.
+	“{name}” stopped asking for audio	“{name}”이(가) 오디오 요청을 멈췄습니다
+	“{name}” stopped asking for audio again after Reconnect.	다시 연결했지만 ‘{name}’에서 오디오 요청을 또 중지했습니다.
+	“{name}” stopped asking for audio.	‘{name}’에서 오디오 요청을 중지했습니다.
+	“{name}” was changed outside this window since you last opened or saved it.	‘{name}’을(를) 마지막으로 열거나 저장한 후 이 창 밖에서 파일이 변경되었습니다.
+	“{name}” was disconnected	“{name}”의 연결이 끊겼습니다
+	“{text}” is not a length in {format}	‘{text}’은(는) {format} 형식의 길이가 아닙니다
+	“{track}” has {width} channels, but “{device}” has {n} input channel(s). Turn off the track's record enable, or use an input device with more channels.	‘{track}’ 트랙은 {width}채널이지만 ‘{device}’의 입력은 {n}채널입니다. 트랙의 녹음 대기를 해제하거나 입력 채널이 더 많은 장치를 사용하세요.
+	“{track}” records {inputs}, but “{device}” has {n} input channel(s). Choose another input for the track.	‘{track}’ 트랙에서 {inputs}을(를) 녹음하도록 설정했지만 ‘{device}’의 입력은 {n}채널입니다. 트랙에 다른 입력을 선택하세요.
+	“{}” already exists. Do you want to replace it?	“{}”이(가) 이미 있습니다. 바꾸시겠습니까?
+	−	−
+	−LOC	−LOC
+	−∞	−∞
+	⌃⌘-click: make inactive or active	⌃⌘+클릭: 비활성 또는 활성 상태로 전환
+	★ Favorites	★ 즐겨찾기
+	♩ = {bpm:.2}   {n}/{d}	♩ = {bpm:.2}   {n}/{d}
+	⬆	⬆
+	🔍 Find clips	🔍 클립 찾기
+@msg	Clips/Markers is available only for Grid	클립/마커는 그리드 모드에서만 사용할 수 있습니다
+@msg	Grid mode always snaps	그리드 모드에서는 항상 그리드에 맞춥니다
+@msg	MIDI devices are not supported on this system yet	이 시스템에서는 아직 MIDI 장치를 지원하지 않습니다
+@msg	MIDI file exceeds a limit of {events} events, {tracks} tracks, or {bytes} bytes of SysEx payload	MIDI 파일이 이벤트 {events}개, 트랙 {tracks}개 또는 SysEx 데이터 {bytes}바이트 한도를 초과합니다
+@msg	MIDI file: more than {n} meter changes	MIDI 파일의 박자 변경 횟수가 {n}회를 초과합니다
+@msg	MIDI file: more than {n} tempo changes	MIDI 파일의 템포 변경 횟수가 {n}회를 초과합니다
+@msg	MIDI file: more than {n} tracks	MIDI 파일의 트랙 수가 {n}개를 초과합니다
+@msg	MIDI is not available: {why}	MIDI를 사용할 수 없습니다: {why}
+@msg	MIDI track {n}: longer than 24 hours	MIDI 트랙 {n}의 길이가 24시간을 초과합니다
+@msg	Shuffle is locked	셔플 모드가 잠겨 있습니다
+@msg	`at` required	`at` 값이 필요합니다
+@msg	`bars`/`beats` must describe a positive length	`bars`/`beats`로 지정하는 길이는 양수여야 합니다
+@msg	`buffer_size` must be a number in 16..=8192 or null	`buffer_size`는 16~8192 사이의 숫자 또는 null이어야 합니다
+@msg	`bus` required	`bus` 값이 필요합니다
+@msg	`by` is required	`by` 값이 필요합니다
+@msg	`clip` id required	`clip` ID가 필요합니다
+@msg	`clip` required	`clip` 값이 필요합니다
+@msg	`clips` must be an array of ids	`clips`는 ID 배열이어야 합니다
+@msg	`color` components must be integers 0..=255	`color`의 각 성분은 0~255 사이의 정수여야 합니다
+@msg	`color` must be [r,g,b] or a palette index	`color`는 [r,g,b] 또는 팔레트 인덱스여야 합니다
+@msg	`color` must be [r,g,b] or null	`color`는 [r,g,b] 또는 null이어야 합니다
+@msg	`db` (number) required	`db` 값(숫자)이 필요합니다
+@msg	`db` or `delta_db` required	`db` 또는 `delta_db` 값이 필요합니다
+@msg	`db` required	`db` 값이 필요합니다
+@msg	`device` must be a string or null	`device`는 문자열 또는 null이어야 합니다
+@msg	`dir` required	`dir` 값이 필요합니다
+@msg	`end_bpm` required	`end_bpm` 값이 필요합니다
+@msg	`feet_frames` required (F+FF)	`feet_frames` 값이 필요합니다(F+FF)
+@msg	`folder` is not a folder track	`folder`가 폴더 트랙이 아닙니다
+@msg	`folder` required	`folder` 값이 필요합니다
+@msg	`format` required	`format` 값이 필요합니다
+@msg	`from` slot	`from` 슬롯
+@msg	`index` required	`index` 값이 필요합니다
+@msg	`name` and `suffix` together must be at most {n} characters	`name`과 `suffix`를 합쳐 {n}자 이하여야 합니다
+@msg	`name` must not be empty	`name`은 비워 둘 수 없습니다
+@msg	`name` required	`name` 값이 필요합니다
+@msg	`new_name` required	`new_name` 값이 필요합니다
+@msg	`new_tracks: false` needs `track` or a selected audio track	`new_tracks: false`를 사용하려면 `track` 값을 지정하거나 오디오 트랙을 선택해야 합니다
+@msg	`number`, `zeros` and `suffix` need a `name`	`number`, `zeros`, `suffix`를 사용하려면 `name` 값이 필요합니다
+@msg	`pan` (number) required	`pan` 값(숫자)이 필요합니다
+@msg	`param` required	`param` 값이 필요합니다
+@msg	`params` must be an object	`params`는 객체여야 합니다
+@msg	`params` must be an object of numbers	`params`는 각 값이 숫자인 객체여야 합니다
+@msg	`path` or `paths` required	`path` 또는 `paths` 값이 필요합니다
+@msg	`path` required	`path` 값이 필요합니다
+@msg	`playlist` index required	`playlist` 인덱스가 필요합니다
+@msg	`plugin` required	`plugin` 값이 필요합니다
+@msg	`process` required	`process` 값이 필요합니다
+@msg	`rows` must be an array	`rows`는 배열이어야 합니다
+@msg	`rows` must contain 1–128 rows	`rows`에는 1~128개의 행이 있어야 합니다
+@msg	`slot` must be 0..{n} or a..j	`slot` 값은 0~{n} 또는 a~j여야 합니다
+@msg	`slot` must be 0..{n} or a..{m}	`slot` 값은 0~{n} 또는 a~{m}여야 합니다
+@msg	`slot` must be a number or a letter	`slot` 값은 숫자 또는 문자 하나여야 합니다
+@msg	`slot` required	`slot` 값이 필요합니다
+@msg	`source` id required	`source` ID가 필요합니다
+@msg	`state` is not valid base64 (or is too large)	`state`가 올바른 base64 형식이 아니거나 너무 큽니다
+@msg	`state` must be a base64 string or null	`state`는 base64 문자열 또는 null이어야 합니다
+@msg	`timecode` required (HH:MM:SS:FF)	`timecode` 값이 필요합니다(HH:MM:SS:FF)
+@msg	`to` required	`to` 값이 필요합니다
+@msg	`to` slot	`to` 슬롯
+@msg	`track` is not a MIDI or instrument track	`track`이 MIDI 트랙이나 악기 트랙이 아닙니다
+@msg	`track` required	`track` 값이 필요합니다
+@msg	`tracks` must be an array of track ids or names	`tracks`는 트랙 ID 또는 이름의 배열이어야 합니다
+@msg	`value` must be a number	`value`는 숫자여야 합니다
+@msg	`value` required	`value` 값이 필요합니다
+@msg	`vca` must be a VCA Master track	`vca`는 VCA 마스터 트랙이어야 합니다
+@msg	`view` required	`view` 값이 필요합니다
+@msg	`{c}` is not available: {why}	`{c}` 사용 불가: {why}
+@msg	`{k}` must be a number	`{k}` 값은 숫자여야 합니다
+@msg	`{k}` must be a whole number from 0 to {max}	`{k}` 값은 0~{max} 사이의 정수여야 합니다
+@msg	`{k}` must be an array of ids	`{k}` 값은 ID 배열이어야 합니다
+@msg	`{k}` must be text	`{k}` 값은 텍스트여야 합니다
+@msg	`{k}` required	`{k}` 값이 필요합니다
+@msg	`{name}` has more than a day of clips to scan	`{name}`에서 검사할 클립 길이가 하루를 초과합니다
+@msg	`{name}` has no parameter `{param}`	`{name}`에 `{param}` 매개변수가 없습니다
+@msg	`{name}` has no parameter(s): {list}	`{name}`에 다음 매개변수가 없습니다: {list}
+@msg	`{name}` is a hosted plugin; AudioSuite runs built-in plugins only (engine.plugins)	`{name}`은(는) 외부 플러그인입니다. AudioSuite는 내장 플러그인만 실행합니다(engine.plugins)
+@msg	`{name}` is not a Video track	`{name}`은(는) 비디오 트랙이 아닙니다
+@msg	`{name}` is not a built-in instrument	`{name}`은(는) 내장 악기가 아닙니다
+@msg	`{name}` is used by 1 clip on the timeline; pass `with_clips: true` to remove it too	타임라인의 클립 1개가 `{name}`을(를) 사용합니다. 함께 제거하려면 `with_clips: true`를 지정하세요
+@msg	`{name}` is used by {n} clip on the timeline; pass `with_clips: true` to remove them too	타임라인의 클립 {n}개가 `{name}`을(를) 사용합니다. 함께 제거하려면 `with_clips: true`를 지정하세요
+@msg	`{name}` is used by {n} clips on the timeline; pass `with_clips: true` to remove them too	타임라인의 클립 {n}개가 `{name}`을(를) 사용합니다. 함께 제거하려면 `with_clips: true`를 지정하세요
+@msg	`{name}` is used by {n} clip{plural} on the timeline; pass `with_clips: true` to remove them too	타임라인의 클립 {n}개{plural}가 `{name}`을(를) 사용합니다. 함께 제거하려면 `with_clips: true`를 지정하세요
+@msg	`{path}` has no track named `{name}`	`{path}`에 `{name}` 트랙이 없습니다
+@msg	`{path}` has no track named `{n}`	`{path}`에 `{n}` 트랙이 없습니다
+@msg	`{plugin}` has no parameter `{k}`	`{plugin}`에 `{k}` 매개변수가 없습니다
+@msg	`{plugin}` is not an instrument	`{plugin}`은(는) 악기가 아닙니다
+@msg	a bus named `{name}` exists	`{name}` 버스가 이미 있습니다
+@msg	a group named `{name}` already exists	`{name}` 그룹이 이미 있습니다
+@msg	a group needs at least one track	그룹에 트랙이 하나 이상 필요합니다
+@msg	a single creation is limited to 128 tracks	한 번에 트랙을 최대 128개까지 만들 수 있습니다
+@msg	a track named `{name}` already exists	`{name}` 트랙이 이미 있습니다
+@msg	all insert slots are in use	모든 인서트 슬롯을 사용 중입니다
+@msg	all send slots are in use	모든 센드 슬롯을 사용 중입니다
+@msg	an output named `{name}` exists	`{name}` 출력이 이미 있습니다
+@msg	analyse at most 20 minutes at a time	한 번에 최대 20분까지 분석할 수 있습니다
+@msg	audio files go on audio tracks	오디오 파일은 오디오 트랙에 놓으세요
+@msg	audio has no channels for clip `{name}`	`{name}` 클립의 오디오에 채널이 없습니다
+@msg	audio path escapes the group folder: {path}	오디오 경로가 그룹 폴더를 벗어납니다: {path}
+@msg	audio unavailable for clip `{name}`	`{name}` 클립의 오디오를 사용할 수 없습니다
+@msg	automation filesystem access is not granted: read authority is absent: {path}	자동화에 파일 시스템 접근이 허용되지 않았습니다. 읽기 권한이 없습니다: {path}
+@msg	automation filesystem access is not granted: write authority is absent: {path}	자동화에 파일 시스템 접근이 허용되지 않았습니다. 쓰기 권한이 없습니다: {path}
+@msg	automation path rejected: a link that leads nowhere: {path}	자동화 경로 거부됨. 대상이 없는 링크입니다: {path}
+@msg	automation path rejected: cannot resolve {path}: {why}	자동화 경로 거부됨. {path} 경로를 확인할 수 없습니다: {why}
+@msg	automation path rejected: outside the read root {root}: {path}	자동화 경로 거부됨. 읽기 루트 {root} 밖에 있습니다: {path}
+@msg	automation path rejected: outside the read roots {root}: {path}	자동화 경로 거부됨. 읽기 루트 {root} 밖에 있습니다: {path}
+@msg	automation path rejected: outside the write root {root}: {path}	자동화 경로 거부됨. 쓰기 루트 {root} 밖에 있습니다: {path}
+@msg	automation path rejected: outside the write roots {root}: {path}	자동화 경로 거부됨. 쓰기 루트 {root} 밖에 있습니다: {path}
+@msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	자동화 경로 거부됨. 없는 폴더에서 상위 경로를 참조했습니다: {path}
+@msg	automation path rejected: reserved device names are not allowed: {path}	자동화 경로 거부됨. 예약된 장치 이름은 사용할 수 없습니다: {path}
+@msg	bad feet	잘못된 피트 값입니다
+@msg	bad frames	잘못된 프레임 값입니다
+@msg	bad parameters for `{c}`: {why}	`{c}`의 잘못된 매개변수: {why}
+@msg	bit_depth must be 16, 24 or 32f	bit_depth는 16, 24 또는 32f여야 합니다
+@msg	bundle: {why}	번들: {why}
+@msg	cannot create `{id}`	`{id}`을(를) 만들 수 없습니다
+@msg	cannot write `{name}` files (supported: {list})	`{name}` 파일을 쓸 수 없습니다(지원 형식: {list})
+@msg	clip fades cannot also specify tracks or an edit range	클립 페이드와 함께 트랙이나 편집 범위를 지정할 수 없습니다
+@msg	clip group file has too many clips	클립 그룹 파일에 클립이 너무 많습니다
+@msg	clip has no length	클립에 길이가 없습니다
+@msg	clip must be an id	clip 값은 ID여야 합니다
+@msg	clip not found	클립을 찾을 수 없습니다
+@msg	curvature must be a finite number from -1 to 1	curvature는 -1~1 사이의 유한한 숫자여야 합니다
+@msg	curvature requires a clip and side	curvature를 사용하려면 clip과 side 값이 필요합니다
+@msg	designate a target playlist first (Track › Designate as Target Playlist)	먼저 대상 플레이리스트를 지정하세요(트랙 › 대상 플레이리스트로 지정)
+@msg	each note needs `start` or `start_ticks`	각 노트에 `start` 또는 `start_ticks` 값이 필요합니다
+@msg	each row must be an object without nested rows	각 행은 중첩된 행이 없는 객체여야 합니다
+@msg	empty send slot	빈 센드 슬롯입니다
+@msg	empty slot	빈 슬롯입니다
+@msg	factor must be a positive number	factor는 양수여야 합니다
+@msg	feet must be 0.. and frames 0..15	피트는 0 이상, 프레임은 0~15여야 합니다
+@msg	give `factor` (0.05..20) or a new `length`	`factor`(0.05~20) 또는 새 `length` 값을 지정하세요
+@msg	give `start` and `end`	`start`와 `end`를 지정하세요
+@msg	give `start` and `length` or `end`	`start`와 함께 `length` 또는 `end`를 지정하세요
+@msg	index out of range	인덱스가 범위를 벗어났습니다
+@msg	internal error in `{c}`: {why}	`{c}` 내부 오류: {why}
+@msg	journal entry cap	저널 항목 수 제한
+@msg	leave Shuffle mode before locking it	셔플 모드를 종료한 뒤 잠그세요
+@msg	length must be a positive sample count	길이는 양수인 샘플 수여야 합니다
+@msg	make a timeline selection first	먼저 타임라인에서 영역을 선택하세요
+@msg	missing media: {list}	누락된 미디어: {list}
+@msg	mode must be shuffle|slip|spot|grid|relative_grid	mode 값은 shuffle, slip, spot, grid, relative_grid 중 하나여야 합니다
+@msg	mode must be strip, extract or separate	mode 값은 strip, extract, separate 중 하나여야 합니다
+@msg	no MIDI or instrument tracks to notate	기보할 MIDI 트랙이나 악기 트랙이 없습니다
+@msg	no audio file with id {id}	ID가 {id}인 오디오 파일이 없습니다
+@msg	no bus `{name}`	`{name}` 버스가 없습니다
+@msg	no bus named "{name}"	"{name}" 버스가 없습니다
+@msg	no clip with id {id}	ID가 {id}인 클립이 없습니다
+@msg	no clips	클립이 없습니다
+@msg	no clips selected	선택한 클립이 없습니다
+@msg	no clips to export	내보낼 클립이 없습니다
+@msg	no markers on the clipboard (copy a range that contains markers)	클립보드에 마커가 없습니다(마커가 포함된 범위를 복사하세요)
+@msg	no output `{name}`	`{name}` 출력이 없습니다
+@msg	no path yet: pass `path` (Save As)	아직 경로가 없습니다. `path`를 지정하세요(다른 이름으로 저장)
+@msg	no such audio file	해당 오디오 파일이 없습니다
+@msg	no such clip	해당 클립이 없습니다
+@msg	no such clip, or it is edit-locked	해당 클립이 없거나 편집이 잠겨 있습니다
+@msg	no such playlist	해당 플레이리스트가 없습니다
+@msg	no such track	해당 트랙이 없습니다
+@msg	no track	트랙이 없습니다
+@msg	none of the requested tracks hold MIDI	요청한 트랙에 MIDI 데이터가 없습니다
+@msg	not a MIDI clip	MIDI 클립이 아닙니다
+@msg	not a MIDI or instrument track	MIDI 트랙이나 악기 트랙이 아닙니다
+@msg	not a SoundCraft clip group file	SoundCraft 클립 그룹 파일이 아닙니다
+@msg	not a clip group file: {why}	클립 그룹 파일이 아닙니다: {why}
+@msg	not a regular file	일반 파일이 아닙니다
+@msg	not a take SoundCraft recorded	SoundCraft에서 녹음한 테이크가 아닙니다
+@msg	not in a folder SoundCraft records into	SoundCraft의 녹음 폴더에 있지 않습니다
+@msg	nothing to clear: pass `clips` or `sources`, or select them in the Clip List	지울 항목이 없습니다. `clips` 또는 `sources`를 지정하거나 클립 목록에서 선택하세요
+@msg	nothing to import	가져올 항목이 없습니다
+@msg	nothing to move into that folder	해당 폴더로 이동할 항목이 없습니다
+@msg	only instrument tracks have a sampler	악기 트랙에서만 샘플러를 사용할 수 있습니다
+@msg	only instrument tracks have an instrument	악기 트랙에서만 악기를 사용할 수 있습니다
+@msg	parameter(s) need a numeric value: {list}	다음 매개변수에는 숫자 값이 필요합니다: {list}
+@msg	pass `start` and/or `end`	`start`와 `end` 중 하나 이상을 지정하세요
+@msg	read {a}; write {b}	읽기 {a}, 쓰기 {b}
+@msg	record-enable (or pass) the audio tracks to prepare	준비할 오디오 트랙을 녹음 대기 상태로 설정하거나 직접 지정하세요
+@msg	score too large: over {n} bytes	악보 크기가 {n}바이트를 초과합니다
+@msg	select MIDI clips	MIDI 클립을 선택하세요
+@msg	select a MIDI or instrument track	MIDI 트랙이나 악기 트랙을 선택하세요
+@msg	select a VCA master	VCA 마스터를 선택하세요
+@msg	select a clip	클립을 선택하세요
+@msg	select a clip in the Clip List, or pass `clips`	클립 목록에서 클립을 선택하거나 `clips`를 지정하세요
+@msg	select a range on the timeline	타임라인에서 범위를 선택하세요
+@msg	select a range to analyse	분석할 범위를 선택하세요
+@msg	select an active VCA master	활성화된 VCA 마스터를 선택하세요
+@msg	select an audio clip	오디오 클립을 선택하세요
+@msg	select an audio track to generate on	오디오를 생성할 트랙을 선택하세요
+@msg	select audio clips first	먼저 오디오 클립을 선택하세요
+@msg	select audio on an audio track	오디오 트랙에서 오디오를 선택하세요
+@msg	select one or more aux input tracks	보조 입력 트랙을 하나 이상 선택하세요
+@msg	select some audio first	먼저 오디오를 선택하세요
+@msg	select two or more clips	클립을 두 개 이상 선택하세요
+@msg	selection is empty	선택 영역이 비어 있습니다
+@msg	shape must be linear|equal power|s-curve|exponential|logarithmic	shape 값은 linear, equal power, s-curve, exponential, logarithmic 중 하나여야 합니다
+@msg	side must be in or out	side 값은 in 또는 out이어야 합니다
+@msg	slot out of range	슬롯이 범위를 벗어났습니다
+@msg	source channel unavailable	소스 채널을 사용할 수 없습니다
+@msg	source_bpm must be 5..1000	source_bpm은 5~1000 사이여야 합니다
+@msg	split would copy too much audio	분할하면 복사할 오디오가 너무 많아집니다
+@msg	stop recording first	먼저 녹음을 중지하세요
+@msg	stretch ratio {ratio} is outside 0.1..10	시간 조절 비율 {ratio}이(가) 0.1~10 범위를 벗어났습니다
+@msg	that playlist is already active	이미 활성화된 플레이리스트입니다
+@msg	the Video track has no clips	비디오 트랙에 클립이 없습니다
+@msg	the clip has no clip effects	클립에 클립 효과가 없습니다
+@msg	the clip is locked	클립이 잠겨 있습니다
+@msg	the clip is too long to stretch: one render holds at most {secs} s of {channels}-channel audio	시간을 조절하기에 클립이 너무 깁니다. 한 번에 최대 {secs}초 분량의 {channels}채널 오디오를 렌더링할 수 있습니다
+@msg	the clip's audio is not loaded	클립의 오디오를 불러오지 않았습니다
+@msg	the clips can't land there: past the last track, or on a track that can't hold them	마지막 트랙을 벗어나거나 해당 클립을 지원하지 않는 트랙이어서 여기에 놓을 수 없습니다
+@msg	the range contains more than 10,000 grid boundaries	범위 내 그리드 경계가 10,000개를 초과합니다
+@msg	the sampler has no parameter `{k}`	샘플러에 `{k}` 매개변수가 없습니다
+@msg	the sampler is not available	샘플러를 사용할 수 없습니다
+@msg	the scan was stopped	검색이 중지되었습니다
+@msg	the selection is empty	선택 영역이 비어 있습니다
+@msg	the selection is not a looped clip	선택한 항목이 루프 클립이 아닙니다
+@msg	the selection is too short	선택 영역이 너무 짧습니다
+@msg	the selection must cover a clip start, end or the boundary between two clips	클립 시작점, 끝점 또는 두 클립 사이의 경계가 선택 영역에 포함되어야 합니다
+@msg	the session has no Video track	세션에 비디오 트랙이 없습니다
+@msg	the system's MIDI service failed	시스템 MIDI 서비스에 오류가 발생했습니다
+@msg	the target length must be between 1 sample and {secs} s	목표 길이는 1샘플 이상 {secs}초 이하여야 합니다
+@msg	the target playlist is the main playlist	대상 플레이리스트가 기본 플레이리스트입니다
+@msg	the track has no instrument	트랙에 악기가 없습니다
+@msg	the track has no playlist	트랙에 플레이리스트가 없습니다
+@msg	the track's instrument is not the sampler	트랙의 악기가 샘플러가 아닙니다
+@msg	there is no audio to prepare	준비할 오디오가 없습니다
+@msg	too many tempo events: use a coarser resolution	템포 이벤트가 너무 많습니다. 해상도를 낮추세요
+@msg	too much audio to generate in one command	한 명령으로 생성하기에 오디오 분량이 너무 많습니다
+@msg	unknown `group`	알 수 없는 `group` 값입니다
+@msg	unknown action `{name}`	알 수 없는 작업 `{name}`
+@msg	unknown automation param `{name}`	알 수 없는 오토메이션 매개변수 `{name}`
+@msg	unknown bus `{name}`	알 수 없는 버스 `{name}`
+@msg	unknown command `{c}`	알 수 없는 명령 `{c}`
+@msg	unknown focus `{name}`	알 수 없는 포커스 `{name}`
+@msg	unknown fold_down `{name}` (use "stereo")	알 수 없는 fold_down 값 `{name}`입니다("stereo" 사용)
+@msg	unknown format	알 수 없는 형식입니다
+@msg	unknown format `{name}`	알 수 없는 형식 `{name}`
+@msg	unknown grid value or format	알 수 없는 그리드 값 또는 형식입니다
+@msg	unknown height	알 수 없는 높이입니다
+@msg	unknown kind `{name}`	알 수 없는 종류 `{name}`
+@msg	unknown memory location (give `number`, `id` or `name`)	알 수 없는 메모리 위치입니다(`number`, `id` 또는 `name` 지정)
+@msg	unknown mode	알 수 없는 모드입니다
+@msg	unknown mode `{name}`	알 수 없는 모드 `{name}`
+@msg	unknown nudge value or format	알 수 없는 미세 이동 값 또는 형식입니다
+@msg	unknown plugin	알 수 없는 플러그인입니다
+@msg	unknown plugin `{name}`	알 수 없는 플러그인 `{name}`
+@msg	unknown process `{name}`	알 수 없는 처리 작업 `{name}`
+@msg	unknown ruler	알 수 없는 눈금자입니다
+@msg	unknown tool	알 수 없는 도구입니다
+@msg	unknown track	알 수 없는 트랙입니다
+@msg	unknown view `{name}`	알 수 없는 보기 `{name}`
+@msg	unsupported: {why}	지원하지 않음: {why}
+@msg	use F+FF, e.g. 12+08	F+FF 형식으로 입력하세요(예: 12+08)
+@msg	{name} (video): {why}	{name}(비디오): {why}
+@msg	{name}: file is too large to import	{name}: 파일이 너무 커서 가져올 수 없습니다
+@msg	{name}: no audio	{name}: 오디오가 없습니다
+@msg	{name}: too long for a sample (ten minutes of 192 kHz stereo at most)	{name}: 샘플로 사용하기에 너무 깁니다(192 kHz 스테레오 기준 최대 10분)
+@msg	{path} already exists: pass `replace: true` to replace it	{path} 경로에 파일이 이미 있습니다. 덮어쓰려면 `replace: true`를 지정하세요
+@msg	{path} is not valid Unicode	{path} 경로가 올바른 유니코드 형식이 아닙니다
+@msg	{path}: not a SoundCraft track preset	{path}: SoundCraft 트랙 프리셋이 아닙니다
+@msg	{path}: not a regular file	{path}: 일반 파일이 아닙니다
+@msg	{path}: too large to import	{path}: 너무 커서 가져올 수 없습니다
+@msg	“{name}” would need {reps} loops to fill that; a clip loops at most {max} times	해당 구간을 채우려면 ‘{name}’ 클립을 {reps}회 반복해야 하지만, 클립당 최대 {max}회까지 반복할 수 있습니다

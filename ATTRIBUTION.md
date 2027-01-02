@@ -122,6 +122,17 @@ storytold/wordcraft#3570) in `bg`, `cs`, `da`, `de`, `es`, `et`, `fr`, `hr`, `hu
 `zh-hant`, AI-assisted with Claude Code and written from the English meaning. `ro` is by a native
 speaker; no native-speaker review is recorded for the other 25.
 
+## SoundCraft: Korean interface (2027-01-02)
+
+Korean menus, recording, MIDI and mixing controls, recovery messages and
+engine errors. Based on the English strings in SoundCraft at `5c62940`
+and on the earlier Korean translations in storytold/soundcraft#835
+(@arksky1, `7b5a038`) and storytold/soundcraft#952 (@ydking0911, `720e6fd`).
+The latter contributor reviewed their own AI-assisted translation as a
+native speaker. Adaptation and new rows by @arksky1 with OpenAI Codex,
+AI-assisted. No independent native review of this combined catalog.
+MIT OR Apache-2.0. Eligible draft rows are in `drafts/ko/soundcraft.tsv`.
+
 ## Shared strings: Brazilian Portuguese command and key names (2026-12-24)
 
 5 rows of `locales/pt-br/common.tsv`, from `kbd.down` to `menu.panelMoveTo`; the English was checked against
