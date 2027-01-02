@@ -2427,7 +2427,7 @@ review has been recorded, so the row is listed as a Draft.
 
 ## WordCraft: Polish interface catalog updates (2026-12-30)
 
-@wojko6 submitted 7 additions and 3 corrections with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in wordcraft@698928a4827109dd1950440645dc412356da6c59. No other product localisation was consulted or copied. All 10 new or corrected translations are listed as Drafts; native-speaker review and in-app validation have not been performed for this batch. Removed one English app override to restore the existing shared Polish wording.
+@wojko6 submitted 7 additions and 3 corrections with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in wordcraft@698928a4827109dd1950440645dc412356da6c59. No other product localisation was consulted or copied. All 10 new or corrected translations are listed as Drafts; @wojko6 personally reviewed the Polish wording as a native Polish speaker; upstream review and in-app validation remain pending. Removed one English app override to restore the existing shared Polish wording.
 
 ## WordCraft: Polish missing interface strings supplement (2026-12-30)
 
