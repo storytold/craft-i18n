@@ -2092,6 +2092,12 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 Eight source-backed draft rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): one verbatim translation and seven AI-assisted refinements. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, verifies the gap between stroke marks, gap tint and overprint, em-box edges, adjacent paragraph merging, shading clipping and nonprinting/export exclusion. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
 
+## ToonCraft Korean interface (2027-01-02)
+
+@arksky1 translated the English source keys in this repository's ToonCraft
+catalogs, MIT OR Apache-2.0. AI-assisted, no independent native-speaker
+review. See `drafts/ko/tooncraft.tsv`.
+
 ## ToonCraft: Brazilian Portuguese rows, part 1 of 3 (2026-12-25)
 
 399 rows of `locales/pt-br/tooncraft.tsv`, from `fr` to `Grain strength`. The English comes from the `de`
