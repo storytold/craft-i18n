@@ -2462,3 +2462,7 @@ listed as Drafts.
 ## WordCraft: Polish missing interface strings supplement (2026-12-30)
 
 @wojko6 with OpenAI ChatGPT, AI-assisted: 84 previously missing interface rows from direct source call sites at wordcraft@698928a4827109dd1950440645dc412356da6c59, clean-room from the plain meaning of WordCraft’s own English strings; reviewed by the contributor, a native Polish speaker; application runtime testing not performed. All additions listed as Drafts.
+
+## WordCraft: Polish interface wording corrections (2027-01-02)
+
+Two Draft rows from the 84-row supplement revised for @wojko6 with OpenAI ChatGPT assistance: `Dash type` describes the outline pattern; the font installation instruction uses the official Polish name of macOS Font Book, verified in Apple's public support documentation. The initial wording was personally reviewed by the contributor; these two revised translations have not yet been reviewed by a native speaker. No application runtime test was performed.
