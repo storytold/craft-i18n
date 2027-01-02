@@ -135,6 +135,7 @@ module is Serbian Latin (`sr-latn` here), and its `zh` module is Simplified Chin
 | pt-br | Diagrama | Texto decorativo |
 | ro | Diagramă | Text decorativ |
 | ru | Схема | Декоративный текст |
+| sr | Дијаграм | Украсни текст |
 | sr-latn | Dijagram | Ukrasni tekst |
 | tr | Diyagram | Dekoratif Metin |
 | uk | Схема | Декоративний текст |
