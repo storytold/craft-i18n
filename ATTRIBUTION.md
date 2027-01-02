@@ -338,6 +338,15 @@ locales' `pdfcraft.tsv` to their `common.tsv` unchanged; its credit stays with P
 
 @wojko6 contributed Polish wording for three scanner messages previously shown in English,
 with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+
+## PdfCraft: remaining Simplified Chinese interface rows
+
+OpenAI Codex translated the 70 `locales/zh-hans/pdfcraft.tsv` rows that remain missing on current
+`main` for keys present in other PdfCraft interface catalogs and not covered by the other PdfCraft
+translation pull requests #820 and #1131. The translations are clean-room, written from the plain meaning of the
+English source and the terminology this repository already uses, with AI assistance. No native
+speaker has reviewed these rows; they remain pending native-speaker review.
+
 ## EffectCraft: Brazilian Portuguese rows, part 2 of 5 (2026-12-24)
 
 118 rows of `locales/pt-br/effectcraft.tsv`, from `Embed up to (MB)` to `Linear Color Key`. The English was

@@ -57,12 +57,14 @@
 	A 3×3 median filter against scan speckle	3×3 中值滤波，去除扫描噪点
 	a bookmark cannot be moved inside itself	无法将书签移入其自身内部
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	用 Rust 从零编写的开源 PDF 应用。MIT OR Apache-2.0 许可。
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	某种颜色无法计算，因此页面的一部分使用替代颜色绘制
 	A colour on this page couldn't be computed and is shown in a fallback colour.	此页面上的某种颜色无法计算，已使用替代颜色显示。
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	某列太窄：请加宽区域、给该列更多宽度，或减少列数或列间距
 	A cover on the scanner is open.	扫描仪盖板处于打开状态。
 	A diagonal CONFIDENTIAL watermark on every page.	每页上的对角线 CONFIDENTIAL 水印。
 	a document must keep at least one page	文档必须保留至少一页
 	A document needs at least one page: copy instead	文档至少需要保留一页，请改用复制
+	A document script couldn't run: {detail}	文档脚本无法运行：{detail}
 	A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own.	文档时间戳覆盖整个文件，不属于任何人的签名，因此无法单独移除。
 	a field named {name} already exists	已存在名为 {name} 的字段
 	A folder is asked for when a multiple-file run starts	多文件运行开始时会询问文件夹
@@ -75,6 +77,7 @@
 	A picture covers page {pages} (a scan?), so the background won't show there.	第 {pages} 页被一张图片覆盖（扫描件？），因此那里不会显示背景。
 	A placed signature is a comment until it is locked: anyone with a PDF editor can move or remove it. Locking makes your Fill & Sign text, marks and signatures part of the page.	放置的签名在锁定前只是注释：任何有 PDF 编辑器的人都能移动或删除它。锁定后，“填写和签名”的文字、标记和签名会成为页面的一部分。
 	A PNG or SVG file. It is read from this place each time PdfCraft starts.	一个 PNG 或 SVG 文件。每次 PdfCraft 启动时都从此位置读取。
+	A run numbers at most {n} files.	一次运行最多可为 {n} 个文件编号。
 	A selected field has no widget on any page, so the fields can't be edited together.	某个所选字段在任何页面上都没有控件，因此无法一起编辑这些字段。
 	A setting isn't valid	某项设置无效
 	A signature that is part of a page's content, like a scanned page, is not a field or an annotation, so it can't be removed on its own, and PdfCraft doesn't erase parts of a page to hide it. To take it out, redact that area (Redact), or delete the picture with Edit PDF when the signature is an image of its own.	属于页面内容一部分的签名（例如扫描页面上的签名）既不是字段也不是注释，因此无法单独移除，PdfCraft 也不会为隐藏它而擦除页面的某些部分。要去掉它，请对该区域进行密文处理（密文），如果签名是一张独立的图像，也可以用“编辑 PDF”删除该图像。
@@ -82,6 +85,7 @@
 	A stream uses LZW compression	数据流使用 LZW 压缩
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	摘要描述表格的用途和布局。请为每个表格添加 Summary 属性。
 	A table that runs across pages stays together; the pages follow one another down the sheet.	跨页的表格保持完整；各页在工作表中依次向下排列。
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	Type 3 字体没有宽度信息，因此其字形间距由各自的绘制过程决定
 	About PdfCraft	关于 PdfCraft
 	About {app}	关于 {app}
 	about {h} h {m} min left	剩余约 {h} 小时 {m} 分钟
@@ -137,6 +141,8 @@
 	Add at least two files	至少添加两个文件
 	Add background	添加背景
 	Add background…	添加背景…
+	Add Bates Numbering to Files	向文件添加贝茨编号
+	Add Bates numbering to files…	向文件添加贝茨编号…
 	Add Bates numbering…	添加贝茨编号…
 	Add bookmark	添加书签
 	Add boundary point	添加边界点
@@ -222,6 +228,8 @@
 	Advanced unit formats	高级单位格式
 	Advanced…	高级…
 	After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes.	点击“签名”后，在 CloudSigner 窗口中输入 mSzafir 应用里的 OTT 代码，并在应用中批准签名。在 CloudSigner 中开启持久 OTT 代码后，每隔几分钟才需输入一次代码。
+	Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on.	智能体无需窗口即可使用 PdfCraft。启用套件的 AI-MCP 开关后，ArtCraft 启动器 › 设置 › AI 代理中的开关可让它们进入已打开的窗口。
+	AI	AI
 	AI Assistant	AI 助手
 	AI assistant	AI 助手
 	AI chat isn't available in the web build; use the desktop app or CLI.	网页版不支持 AI 聊天；请使用桌面应用或 CLI。
@@ -269,6 +277,8 @@
 	An embedded file has no AFRelationship	嵌入文件缺少 AFRelationship
 	An image asks to be interpolated	图像要求进行插值
 	An image has alternates or OPI information	图像包含替代图像或 OPI 信息
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	图像的颜色表格式不正确，因此可能绘制错误或完全不绘制
+	an older header and footer (replaced with all others on those pages)	较旧的页眉和页脚（会随这些页面上的其他页眉和页脚一起被替换）
 	An open-source PDF workbench — local, private, and scriptable.	开源 PDF 工作台——本地、私密、可编写脚本。
 	and {n} more	以及另外 {n} 个
 	Angular unit	角度单位
@@ -371,6 +381,7 @@
 	Before each selected page (select pages in Organize)	在每个选定页面之前拆分（在组织页面中选择）
 	Before the number	在数字之前
 	Behind text and images	在文本和图像后方
+	Beside each original	在每个原文件旁
 	Best for: a step up in quality, still light	最适合：品质再上一阶，依然轻巧
 	Best for: balanced everyday and technical work	最适合：日常与技术工作并重
 	Best for: everyday help on the lightest machines	最适合：在最轻量的机器上处理日常事务
@@ -407,6 +418,7 @@
 	Boundary coordinates run from 0 to 1 across the viewport.	边界坐标在视口内的范围为 0 到 1。
 	Boundary point	边界点
 	Box	框
+	Box edge marks: bleed has one tick, trim has two, and art has three.	框边缘标记：出血框有一条刻度，裁切框有两条，图稿框有三条。
 	Bring All to Front	前置全部窗口
 	Bring forward	上移一层
 	Bring to front	置于顶层
@@ -424,6 +436,7 @@
 	CAdES signature (.p7m, .p7s)	CAdES 签名 (.p7m, .p7s)
 	CAdES signature envelope	CAdES 签名信封
 	Calculation order	计算顺序
+	Calendar	日历
 	Calibrate from two points	使用两点校准
 	Calibrate screen	校准屏幕
 	Calibrate…	校准…
@@ -470,6 +483,7 @@
 	Change initial view	更改初始视图
 	Change initials	更改姓名首字母
 	Change link properties	更改链接属性
+	Change marked text	更改标记文本
 	Change reading options	更改阅读选项
 	Change reading options…	更改阅读选项…
 	Change role map	更改角色映射
@@ -524,6 +538,7 @@
 	Choose a digital ID file	选择数字 ID 文件
 	Choose a folder for the exported files	选择导出文件的文件夹
 	Choose a folder for the extracted pages	选择提取页面的文件夹
+	Choose a folder for the numbered copies	为编号副本选择文件夹
 	Choose a folder for the results	选择结果文件夹
 	Choose a folder for the searchable files	选择可搜索文件的文件夹
 	Choose a folder for the split files	选择拆分文件的文件夹
@@ -557,6 +572,7 @@
 	Choose the signature to remove:	选择要移除的签名：
 	Choose the two endpoints.	选择两个端点。
 	Choose three points on the circle.	选择圆周上的三个点。
+	Choose where the number goes.	选择编号的放置位置。
 	Choose where to save the signed file. The service signs it once you have.	请选择签名文件的保存位置。选好后，服务才会签名。
 	Clean Up	清理
 	Clean-up	清理
@@ -698,14 +714,19 @@
 	Converting {name}…	正在转换 {name}…
 	Converts PDF user coordinates to easting, northing and elevation.	将 PDF 用户坐标转换为东坐标、北坐标和高程。
 	Copied {what}	已复制{what}
+	Copies beside the originals need a name ending, so they don't replace them.	放在原文件旁的副本需要有一个名称后缀，以免替换原文件。
 	Copies, two-sided printing and colour are chosen in the browser's print dialog.	份数、双面打印和颜色在浏览器的打印对话框中选择。
 	Copies, two-sided printing, colour and the printer are chosen in the system print dialog, which opens when you print.	份数、双面打印、颜色和打印机在打印时打开的系统打印对话框中选择。
 	Copy a text box or an image first	请先复制一个文本框或图像
 	Copy comment	复制注释
 	Copy comments	复制注释
 	Copy comments first	请先复制注释
+	Copy field into grid	复制字段到网格
 	Copy Image	复制图像
 	Copy Image in Original Format	以原始格式复制图像
+	Copy into Grid	复制到网格
+	Copy into Grid…	复制到网格…
+	Copy name ending	副本名称后缀
 	Copy or cut pages first	请先复制或剪切页面
 	Copy page numbers	复制页码
 	Copy pages	复制页面
@@ -740,12 +761,14 @@
 	Couldn't fit the visible content: {e}	无法适应可见内容：{e}
 	Couldn't follow linked PDF: {reason}	无法打开链接的 PDF：{reason}
 	Couldn't import the signature image: {e}	无法导入签名图像：{e}
+	couldn't number {name}: {e}	无法为 {name} 编号：{e}
 	Couldn't open revision {n}: {e}	无法打开修订版本{n}：{e}
 	Couldn't open the email draft: {e}	无法打开电子邮件草稿：{e}
 	Couldn't open the printer's preferences: {e}	无法打开打印机首选项：{e}
 	Couldn't open the result: {e}	无法打开结果：{e}
 	Couldn't open the signed version: {e}	无法打开已签名版本：{e}
 	Couldn't open Windows default app settings: {error}	无法打开 Windows 默认应用设置：{error}
+	couldn't open {name}: {e}	无法打开 {name}：{e}
 	Couldn't optimize the file	无法优化文件
 	Couldn't optimize the file: {e}	无法优化文件：{e}
 	Couldn't prepare the email draft: {e}	无法准备电子邮件草稿：{e}
@@ -753,6 +776,7 @@
 	Couldn't reach the printer	无法连接到打印机
 	Couldn't read the ICC profile {name}: {e}	无法读取 ICC 配置文件 {name}：{e}
 	Couldn't read {name}: {e}	无法读取{name}：{e}
+	couldn't read {name}: {e}	无法读取 {name}：{e}
 	Couldn't recover {name}: {e}	无法恢复{name}：{e}
 	Couldn't reload {name}: {e}	无法重新加载{name}：{e}
 	Couldn't rename {name}: {e}	无法重命名 {name}：{e}
@@ -1231,6 +1255,7 @@ scroll speed	Fast	快
 	Files are combined in the order shown. Drag them to change it.	文件按显示的顺序合并。拖动可更改顺序。
 	Files for {name}	{name} 的文件
 	Files you open in PdfCraft appear here. Drop a PDF anywhere to open it.	在 PdfCraft 中打开的文件会显示在这里。将 PDF 拖放到任意位置即可打开。
+	Files, numbered in this order	按此顺序编号的文件
 	Fill	填写
 	Fill & Sign	填写与签名
 	Fill & Sign dates	填写与签名的日期
@@ -1265,6 +1290,7 @@ scroll speed	Fast	快
 	Find certificates	查找证书
 	Find form fields	查找表单字段
 	Find options	查找选项
+	Find Previous	查找上一个
 	Find text	查找文本
 	Find text and redact	查找文本并密文
 	Find text and redact…	查找文本并密文…
@@ -1440,6 +1466,7 @@ key	Home	Home
 	Identity	身份
 	Image (PNG)	图像 (PNG)
 	Image field	图像字段
+	Image optimization	图像优化
 	Image pasted	已粘贴图像
 	Image-only PDF	纯图像 PDF
 	Images and text	图像和文本
@@ -1451,11 +1478,14 @@ key	Home	Home
 	Import list…	导入列表…
 	Import {name}	导入 {name}
 	Importing data arrives on the web with file pickers for data files	Web 端导入数据将使用数据文件选择器
+	In a bar at the top	在顶部栏中
+	In a folder I choose	在我选择的文件夹中
 	In multiple files	多个文件
 	In multiple files: a file with any text is its own skipped bucket, and nothing is written for it	用于多文件：已含文本的文件单独计入跳过，不为其写入任何内容
 	In new window	在新窗口中打开
 	In streams that use LZW encoding, use Flate instead	在使用 LZW 编码的流中改用 Flate
 	In tab order	按标签页顺序
+	In the rail	在导航栏中
 	In this file	当前文件
 	Include revocation information when signing (LTV)	签名时包含吊销信息 (LTV)
 	Include subfolders	包含子文件夹
@@ -1529,6 +1559,7 @@ key	Home	Home
 	Item List	项目列表
 	Item:	项目：
 	Items marked Ready work today.	标记为就绪的项目现已可用。
+	Its certificate chains to {} in the trust list “{}”.	其证书链指向 {}，该根证书位于信任列表“{}”中。
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	其脚本还会读取运行时才拼出名称的字段，因此无法检查这些读取。
 	Its security settings don't allow copying pages	其安全设置不允许复制页面
 	January	一月
@@ -1687,6 +1718,7 @@ key	Home	Home
 	Mark everything in this tag as an artifact and remove the tag from reading order	将此标签中的所有内容标记为工件，并从阅读顺序中移除该标签
 	Mark figure as decorative	将图形标记为装饰性内容
 	Mark Page Range	标记页面范围
+	Mark the selected text instead	改为标记所选文本
 	Mark this page as reviewed (Ctrl+T)	将此页标记为已校对（Ctrl+T）
 	Mark with checkmark	添加勾选标记
 	Marked	已标记
@@ -1706,16 +1738,19 @@ key	Home	Home
 	Measure 3D	测量3D
 	Measure 3D model	测量3D模型
 	Measure area	测量面积
+	Measure diameter	测量直径
 	Measure distance	测量距离
 	Measure objects	测量对象
 	Measure one of the lines below with a ruler, from one end mark to the other, and type its length beside it. The longest line you can measure is the most accurate; measuring several averages them.	用尺子测量下面任意一条线，从一端的标记量到另一端，并在旁边输入长度。能测量的线越长越准确；测量多条时取平均值。
 	Measure perimeter	测量周长
+	Measure radius	测量半径
 	Measured length	测得的长度
 	Measured on a sample of the pages at this resolution and format; the files may differ.	根据此分辨率和格式对部分页面抽样估算；实际文件可能有所不同。
 	Measurement error	测量错误
 	Measurement information	测量信息
 	Measurement snapping	测量吸附
 	Measuring tool	测量工具
+	Measuring…	正在测量…
 	MEDIUM (70-89%)	中（70-89%）
 	Menu	菜单
 	Merge all windows	合并所有窗口
@@ -1945,6 +1980,7 @@ scroll speed	Normal	正常
 	nothing to redo	没有可重做的操作
 	Nothing to undo	没有可撤销的操作
 	nothing to undo	没有可撤销的操作
+	Nothing was numbered: {reason}	未对任何文件编号：{reason}
 	November	十一月
 	Number	数字
 	Number every page in the footer.	在页脚为每页编号。
@@ -1952,6 +1988,7 @@ scroll speed	Normal	正常
 	Number of pages	页数
 	Number pages	页面编号
 	Number pages…	页面编号…
+	Numbered copies are written; the original files are not changed.	已写入编号副本；原文件未更改。
 	Numbered list	编号列表
 	OCR complete — no text recognized on this page.	OCR 完成——此页未识别出文本。
 	OCR results rejected.	已放弃 OCR 结果。
@@ -1992,6 +2029,7 @@ animation effects	On	开
 	Only send if you trust this document and destination. GET puts form values in the URL.	仅在信任此文档和目标地址时发送。GET 会将表单值放入 URL。
 	Only send if you trust this document and destination. The entire PDF leaves this computer.	仅在信任此文档和目标地址时发送。完整 PDF 将离开此计算机。
 	Only send if you trust this document and destination. The form values leave this computer.	仅当您信任此文档和目标地址时才发送。表单值将离开这台电脑。
+	Only text fields and check boxes with one export value can be copied into a grid	只有具有一个导出值的文本字段和复选框才能复制到网格中
 	Only the document's owner can change its security (open it with the permissions password)	只有文档所有者才能更改安全性（请使用权限密码打开）
 	Only the first {n} of each kind are listed.	每类仅列出前 {n} 项。
 	Only the page content changes: links, comments, form fields and bookmarks on the original pages stay.	仅更改页面内容：原页面的链接、注释、表单域和书签保留。
@@ -2092,6 +2130,9 @@ animation effects	On	开
 	Page layout	页面布局
 	Page maximum: {n}%	页面最大值：{n}%
 	Page navigation	页面导航
+	Page navigation controls	页面导航控件
+	Page navigation controls moved to the rail	页面导航控件已移至导航栏
+	Page navigation controls moved to the top bar	页面导航控件已移至顶部栏
 	Page number	页码
 	Page Only	仅页面
 	Page options	页面选项
@@ -2111,9 +2152,11 @@ animation effects	On	开
 	Page Y	页面 Y
 	Page {label}	第 {label} 页
 	Page {old} → Page {new}	第 {old} 页 → 第 {new} 页
+	Page {pages}	第 {pages} 页
 	Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper.	第 {pages} 页在添加背景后有改动，因此其自身的白色填充保持关闭。在白纸上看起来一样。
 	Page {pages} paints its own white backdrop, which would hide the background. Replace it	第 {pages} 页有自己的白色填充，会遮住背景。替换它
 	Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied.	第 {page} 页的内容超过 PdfCraft 能读取的量：其中一部分没有绘制，文字也只有部分能搜索或复制。
+	Page {page}: {what}.	第 {page} 页：{what}。
 	Page {p}	第 {p} 页
 	Page {p} of {n}	第 {p} 页，共 {n} 页
 	pages	页
@@ -2131,6 +2174,7 @@ animation effects	On	开
 	Pages whose text couldn't be read: {n}. A match on them isn't listed.	无法读取文本的页面：{n}。这些页面上的匹配项未列出。
 	Pages with links, comments or fields should tab in structure order. The fix sets each page's tab order to Use Document Structure.	包含链接、注释或字段的页面应按结构顺序 Tab。修复操作将每页的 Tab 顺序设为“使用文档结构”。
 	Pages with renderable text are left alone and reported as skipped	已含可渲染文本的页面保持原样，并报告为已跳过
+	Pages {pages}	第 {pages} 页
 	Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper.	第 {pages} 页在添加背景后有改动，因此它们自身的白色填充保持关闭。在白纸上看起来一样。
 	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	第 {pages} 页各有自己的白色填充，会遮住背景。替换它们
 	Pages:	页面：
@@ -2141,6 +2185,7 @@ animation effects	On	开
 	Paper:	纸张：
 	Paragraph spacing	段落间距
 	Part of	隶属于
+	part of the content isn't drawn	部分内容未绘制
 	Part of this page isn't shown: its content goes past the most PdfCraft draws for one page.	此页面的部分内容未显示：其内容超出了 PdfCraft 为单个页面绘制的上限。
 	Passed	通过
 	Password & Security	密码与安全性
@@ -2272,6 +2317,7 @@ animation effects	On	开
 	Print ({key})	打印 ({key})
 	Print area…	打印区域…
 	Print as image	作为图像打印
+	Print colours as black	将颜色打印为黑色
 	Print in grayscale	灰度打印
 	Print page border	打印页面边框
 	Print production	印刷制作
@@ -2290,6 +2336,7 @@ animation effects	On	开
 	Printer status: {state}	打印机状态：{state}
 	Printing allowed	允许打印
 	Printing condition:	印刷条件：
+	Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen.	将页面打印为纯黑白图像：所有非白色内容都会输出为实心黑色，不使用灰色网点。
 	Privacy	隐私
 	Private data of other applications	其他应用程序的私有数据
 	product (x)	求积 (x)
@@ -2503,6 +2550,7 @@ animation effects	On	开
 	Replacement text	替换文本
 	Replacement: pages of {name}	替换文件：{name} 的页面
 	Replaces the existing one on those pages.	替换这些页面上的现有内容。
+	Replaces this header and footer, and no other.	仅替换此页眉和页脚，不替换其他页眉和页脚。
 	Replace…	替换…
 	Replacing images arrives on the web with image file pickers	Web 端替换图像将使用图像文件选择器
 	Replacing images on page {p} arrives on the web with image pickers ({i})	在 Web 端替换第{p}页的图像将使用图像选择器（{i}）
@@ -2626,6 +2674,7 @@ animation effects	On	开
 	Save as…	另存为…
 	Save attachment…	保存附件…
 	Save changes to “{name}” before closing?	在关闭前保存对“{name}”的更改？
+	Save copies	保存副本
 	Save email draft…	保存电子邮件草稿…
 	Save image	保存图像
 	Save Image As…	图像另存为…
@@ -2751,11 +2800,13 @@ animation effects	On	开
 	Select files to compare	选择要比较的文件
 	Select format category:	选择格式类别：
 	Select Icon	选择图标
+	Select one field to copy it into a grid	选择一个字段，将其复制到网格
 	Select page {label}	选择页面 {label}
 	Select pages	选择页面
 	Select text on one page to use this action	请在一页内选择文本以使用此操作
 	Select text, a text box or an image first	请先选择文本、文本框或图像
 	Select the items to remove from this document.	选择要从本文档中删除的项目。
+	Select the text it should mark first	请先选择要标记的文本
 	Select the {n} pages with a match, for Extract, Print or Delete	选择有匹配项的 {n} 个页面，用于提取、打印或删除
 	Select Tool	选择工具
 	Select tool	选择工具
@@ -3001,6 +3052,7 @@ document scrollbar width	Standard	标准
 	Standards	标准
 	Start	开始
 	Start Checking	开始检查
+	Start number	起始编号
 	Start page number	起始页码
 	Steps	步骤
 	Sticky note	附注
@@ -3132,6 +3184,7 @@ document scrollbar width	Standard	标准
 	The comment being edited no longer exists, so its text was not saved.	正在编辑的注释已不存在，因此其文本未保存。
 	The copied comments are larger than this page; they were placed as they are	复制的注释比此页面大，已按原样放置
 	The copy to attach couldn't be written: {e}	无法写入要附加的副本：{e}
+	the copy {name} would replace an original	副本 {name} 会替换原始文件
 	The desktop portal's file chooser isn't running ({packages}). Check it with systemctl --user status {first}, or log out and back in.	桌面门户的文件选择器未在运行（{packages}）。请使用 systemctl --user status {first} 检查，或注销后重新登录。
 	The device's digital ID isn't available any more; start signing again to list it.	设备的数字 ID 已不可用；请重新开始签名以列出它。
 	The display datum transformation is approximate.	显示坐标的基准转换为近似值。
@@ -3171,6 +3224,9 @@ document scrollbar width	Standard	标准
 	The field properties dialog is no longer open.	字段属性对话框已不再打开。
 	The field {name} no longer exists.	字段 {name} 已不存在。
 	The fields this signature locked ({names}) can be changed again.	此签名锁定的字段（{names}）将可以再次更改。
+	the file says {size}	文件标注为 {size}
+	the files come to more than {n} MB at {name}	到 {name} 时，文件总计超过 {n} MB
+	The first page is numbered {label}.	第一页的编号为 {label}。
 	the font can't draw it	字体无法显示
 	The font must include Latin letters and numbers for interface controls.	字体必须包含界面控件需要的拉丁字母和数字。
 	The fonts PdfCraft writes with can't draw “{c}” ({code}), so it shows as ? in every PDF viewer. The text is saved.	PdfCraft 写入时使用的字体无法显示“{c}”（{code}），因此它在所有 PDF 阅读器中都会显示为 ?。文本已保存。
@@ -3199,6 +3255,8 @@ document scrollbar width	Standard	标准
 	the name is not a plain file name	名称不是单纯的文件名
 	The new file has no signature left and no earlier revision holding it.	新文件中已没有任何签名，也没有保存它的早期修订。
 	The newest {n} of {total} PDFs	共 {total} 个 PDF 中最新的 {n} 个
+	The number of digits must be from 1 to 12.	位数必须在 1 到 12 之间。
+	the numbers run out at {name}	到 {name} 时编号已用尽
 	The objects are already aligned.	对象已经对齐。
 	The operation failed.	操作失败。
 	The order saved in the PDF needs tidying	PDF 中保存的顺序需要整理
@@ -3221,6 +3279,7 @@ document scrollbar width	Standard	标准
 	The PIN goes only to the card; PdfCraft doesn't keep it.	PIN 只发送到卡上；PdfCraft 不会保存它。
 	The PIN is incorrect.	PIN 不正确。
 	The PKCS #11 tokens' digital IDs couldn't be listed: {e}	无法列出 PKCS #11 令牌的数字 ID：{e}
+	The prefix and suffix can have at most 128 characters, and no # or >>.	前缀和后缀最多可包含 128 个字符，且不得包含 # 或 >>。
 	The preview could not be shown.	无法显示预览。
 	The print job stopped unexpectedly	打印作业意外停止
 	The printer accepts none of the formats this document can be sent in	打印机不接受此文档可发送的任何格式
@@ -3292,6 +3351,7 @@ document scrollbar width	Standard	标准
 	The split files aren't protected: the original's security settings don't carry over.	拆分后的文件不受保护：原文档的安全设置不会带过去。
 	The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now.	标准字体无法显示“{c}”（{code}）。目前只能添加西欧字符作为文本。
 	The standard it must meet and where the file goes	需要满足的标准，以及文件的去向
+	The start number must be at least 1.	起始编号必须至少为 1。
 	the tesseract engine is not available in the web build	网页版不提供 tesseract 引擎
 	the tesseract program was not found (install it, or add it to the PATH)	未找到 tesseract 程序（请安装，或将其加入 PATH）
 	The tesseract program, run as an external process	tesseract 程序，作为外部进程运行
@@ -3361,6 +3421,7 @@ document scrollbar width	Standard	标准
 	This document isn't password-protected	本文档未受密码保护
 	This drawing exceeds the snapping limit; only the first paths are used.	此图面超过吸附上限；仅使用最前面的路径。
 	This field is locked. Unlock it to change its properties.	此字段已锁定。解锁后可更改其属性。
+	This field is read-only, so it can't be signed.	此字段为只读，因此无法签名。
 	This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	此字段的字体无法显示“{c}”（{code}），PdfCraft 会在该处显示 ?。值已保存，其他 PDF 阅读器会根据该值重新绘制此字段。
 	This file can't be used as the logo: it's larger than {max} MB.	此文件不能用作徽标：它大于 {max} MB。
 	This file can't be used as the logo: its path isn't valid UTF-8, so it couldn't be saved with the settings.	此文件不能用作徽标：其路径不是有效的 UTF-8，因此无法随设置一起保存。
@@ -3463,6 +3524,7 @@ document scrollbar width	Standard	标准
 	Turned off by your administrator.	已被管理员关闭。
 	Turns pages scanned sideways or upside down upright before reading	读取前把横放或倒放的扫描页转正
 	two cells would both be named {name}	两个单元格的名称都会是 {name}
+	two copies would be named {name}	两个副本都将命名为 {name}
 	Two-page view	双页视图
 	Two-sided:	双面：
 	Two-Up (Cover Page)	双页（封面页）
@@ -3624,6 +3686,7 @@ document scrollbar width	Standard	标准
 	What word or phrase would you like to search for?	您想搜索哪个词或短语？
 	What you want to end up with (order, extract, split, combine)	想要达到的效果（顺序、提取、拆分、合并）
 	Where the file is going and what matters (size, quality, compatibility)	文件的去向与要点（大小、质量、兼容性）
+	Which header and footer:	要更新哪个页眉和页脚：
 	White on black	黑底白字
 	Whole words only	仅全字匹配
 document scrollbar width	Wide	宽
@@ -3720,9 +3783,14 @@ document scrollbar width	Wide	宽
 	{names} certifies this document, and removing a signature is not a change its certification permits.	{names} 认证此文档，而移除签名不是该认证允许的更改。
 	{name} (default)	{name}（默认）
 	{name} (you)	{name}（你）
+	{name} already exists	{name} 已存在
 	{name} can't be combined: {why}	无法合并 {name}：{why}
+	{name} can't be copied into a grid: only text fields and check boxes with one export value can	{name} 无法复制到网格：只有具有一个导出值的文本字段和复选框可以复制
 	{name} has no action	{name}没有动作
+	{name} has no pages	{name} 没有页面
+	{name} is password-protected	{name} 受密码保护
 	{name} is read-only	{name}为只读
+	{name} is signed, and numbering it would break the signature	{name} 已签名，为其编号会破坏签名
 	{name} is too large for a word list (at most 1 MB).	{name} 太大，无法用作单词列表（最大 1 MB）。
 	{name} submits the form to {url}; PdfCraft doesn't send form data. Save the document to keep your entries.	{name} 将表单提交到{url}；PdfCraft 不发送表单数据。请保存文档以保留填写内容。
 	{name} — unsaved changes	{name} — 有未保存的更改
@@ -3731,6 +3799,7 @@ document scrollbar width	Wide	宽
 	{name}: the {other} action isn't supported yet	{name}：{other} 动作暂不受支持
 	{name}: {n} low-confidence word(s) on pages {pages}	{name}：第 {pages} 页上有 {n} 个低置信度词语
 	{name}_unsigned.pdf	{name}_无签名.pdf
+@plural	{n} byte|{n} bytes	{n} 字节
 @plural	{n} calculation now uses the new name.|{n} calculations now use the new name.	{n} 个计算已改用新名称。
 	{n} contributors · {c} commits	{n} 位贡献者 · {c} 次提交
 	{n} days ago	{n} 天前
@@ -3753,6 +3822,7 @@ document scrollbar width	Wide	宽
 	{n} of {m} pages were scanned.	已扫描 {n} / {m} 页。
 	{n} pages	{n} 页
 	{n} pages could not be searched; results are incomplete.	无法搜索 {n} 页；结果不完整。
+	{n} pages have render warnings, page {page} first: {what}.	有 {n} 页存在渲染警告，最先是第 {page} 页：{what}。
 	{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied.	有 {n} 页的内容超过 PdfCraft 能读取的量（最先是第 {page} 页）：其中部分没有绘制，文字也只有部分能搜索或复制。
 	{n} pages scanned	已扫描 {n} 页
 	{n} pages selected	已选择 {n} 页
