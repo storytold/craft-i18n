@@ -2464,3 +2464,7 @@ listed as Drafts.
 22 newly translated page-scaling labels and measurement-scale messages from
 `pdfcraft@987999d2170e6913d1d0dd688ddff0c77a759177`, original AI-assisted wording with OpenAI ChatGPT.
 Reviewed by the contributor, a native Polish speaker, with Draft entries for every new row. Existing translations unchanged.
+
+## PdfCraft: Polish page scaling wording corrections (2027-01-02)
+
+Three Draft rows from the page-scaling batch revised for @wojko6 with OpenAI ChatGPT assistance, from the English meaning and `pdfcraft@987999d2170e6913d1d0dd688ddff0c77a759177` call sites. The wording accommodates both ratio strings and the nominative label returned for unnamed scales. The contributor personally reviewed the earlier wording; the three revised translations await native-speaker review. No application runtime test was performed.
