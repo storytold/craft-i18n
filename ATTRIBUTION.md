@@ -2500,3 +2500,7 @@ that are new here and come from the older rows of that pull request are listed a
 
 No native speaker has reviewed the rows. All are listed as Drafts except `Crop`, an override of a shared string,
 which a draft list cannot name.
+
+## AniCraft: Swedish rows kept up to date
+
+@kler adds and updates AniCraft's `sv` rows as AniCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `anicraft@9fc3e2aa`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/anicraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.
