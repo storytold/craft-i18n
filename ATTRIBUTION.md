@@ -192,9 +192,7 @@ English (clean-room), AI-assisted. No native-speaker review of these rows is rec
 
 ## WordCraft: Swedish rows kept up to date
 
-Patrik Lermon (@kler) adds and updates WordCraft's `sv` rows as WordCraft gains strings, AI-assisted
-with Claude Code (craft-sv-translate) and written from the English meaning. Terms follow the
-existing Swedish rows. No native-speaker review is recorded.
+@kler adds and updates WordCraft's `sv` rows as WordCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `wordcraft@1e8553836`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/wordcraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.
 
 ## Craft Anything: Brazilian Portuguese rows, part 3 of 3 (2026-12-24)
 
