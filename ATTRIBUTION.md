@@ -2408,5 +2408,5 @@ review has been recorded, so the row is listed as a Draft.
 @wojko6 contributed 43 missing Polish interface translations with OpenAI ChatGPT
 assistance, written from the plain meaning of the English strings verified in
 `wordcraft@18b29644`. They cover proofing, AutoCorrect, language packs, paragraph
-tools, export format labels and other interface messages. Independent native-speaker
-review is pending; the new rows are listed as Drafts.
+tools, export format labels and other interface messages. The wording was personally reviewed by @wojko6, a native Polish speaker.
+Independent upstream review is pending; the new rows are listed as Drafts.
