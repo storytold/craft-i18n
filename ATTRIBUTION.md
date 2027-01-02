@@ -86,6 +86,15 @@ to `could not write the user guide to {path}: {e}`. The English was checked agai
 from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is
 recorded. 514 are listed in `drafts/pt-br/`.
 
+## CADCraft: Korean drafting commands, dimensions and plotting (2027-01-02)
+
+@arksky1 translated the English prompts, dialogs and commands from the
+catalogs and storytold/cadcraft at `9618032`. This includes rows from the
+contributor's earlier cadcraft#1777 and CADCraft's existing Korean table
+introduced by @huk082 in cadcraft#857. CAD terms follow the existing Korean
+catalog. New work is AI-assisted, no independent native-speaker review.
+Reviewable rows are in `drafts/ko/cadcraft.tsv`. MIT OR Apache-2.0.
+
 ## CADCraft: Brazilian Portuguese rows, part 1 of 2 (2026-12-24)
 
 83 rows of `locales/pt-br/cadcraft.tsv`, from `({} times)` to `New style name`; the English was checked against
