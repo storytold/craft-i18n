@@ -1,7 +1,7 @@
 //! Checking every catalog under a checkout's `locales/`: `locales/<locale>/common.tsv` (shared
 //! strings) and `locales/<locale>/<app>.tsv` (one app's strings and overrides).
 
-use std::collections::{BTreeMap, HashMap, HashSet};
+use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 use std::path::Path;
 
 use crate::catalog::{Row, read_catalog, unescape};
@@ -25,12 +25,60 @@ struct Locale {
 /// `locales/` directory means no locales, and no problems.
 #[must_use]
 pub fn check_tree(root: &Path) -> Vec<String> {
+    let (catalogs, mut problems) = match load(root, None) {
+        Ok(loaded) => loaded,
+        Err(e) => return vec![e],
+    };
+    for (locale, loaded) in &catalogs {
+        if !has_language_name(loaded) {
+            problems.push(format!(
+                "locales/{locale}: no `@id<TAB>language.name<TAB><name>` row in {COMMON} or an app catalog; the language picker would show the code"
+            ));
+        }
+    }
+    problems.extend(redundant_regional_rows(&catalogs));
+    problems.extend(shared_tool_names(&catalogs));
+    problems.extend(draft_problems(root, &catalogs));
+    problems
+}
+
+/// The text that `app` shows for each of `sources` (rows without a context), by locale and in the
+/// order of `sources`. A text without a translation is the English source text. Problems in single
+/// catalogs are left to [`check_tree`].
+///
+/// # Errors
+/// When `root/locales` can't be listed.
+pub fn shown_texts(
+    root: &Path,
+    app: &str,
+    sources: &[&str],
+) -> Result<BTreeMap<String, Vec<String>>, String> {
+    let (catalogs, _) = load(root, Some(app))?;
+    let no_base = Locale::default();
+    Ok(catalogs
+        .iter()
+        .map(|(name, locale)| {
+            let base = base_locale(name, &catalogs).unwrap_or(&no_base);
+            let texts = sources
+                .iter()
+                .map(|&source| {
+                    resolve(Some(app), &lookup_keys("", source), locale, base, None)
+                        .unwrap_or(source)
+                        .to_owned()
+                })
+                .collect();
+            (name.clone(), texts)
+        })
+        .collect())
+}
+
+/// Every locale's catalogs under `root/locales` by locale name, and the problems found while
+/// reading them. With `app`, only the shared catalogs and that app's are read. Fails when
+/// `root/locales` can't be listed.
+fn load(root: &Path, app: Option<&str>) -> Result<(BTreeMap<String, Locale>, Vec<String>), String> {
     let mut problems = Vec::new();
     let mut catalogs: BTreeMap<String, Locale> = BTreeMap::new();
-    let locales = match entries(&root.join("locales")) {
-        Ok(locales) => locales,
-        Err(e) => return vec![format!("locales: {e}")],
-    };
+    let locales = entries(&root.join("locales")).map_err(|e| format!("locales: {e}"))?;
     for locale in locales {
         let dir = root.join("locales").join(&locale);
         if !dir.is_dir() {
@@ -63,6 +111,9 @@ pub fn check_tree(root: &Path) -> Vec<String> {
             .unwrap_or_default();
         let loaded = catalogs.entry(locale.clone()).or_default();
         for file in files {
+            if app.is_some_and(|app| file != COMMON && file.strip_suffix(".tsv") != Some(app)) {
+                continue;
+            }
             let path = format!("locales/{locale}/{file}");
             if !is_catalog_name(&file) {
                 problems.push(format!(
@@ -97,16 +148,7 @@ pub fn check_tree(root: &Path) -> Vec<String> {
             }
         }
     }
-    for (locale, loaded) in &catalogs {
-        if !has_language_name(loaded) {
-            problems.push(format!(
-                "locales/{locale}: no `@id<TAB>language.name<TAB><name>` row in {COMMON} or an app catalog; the language picker would show the code"
-            ));
-        }
-    }
-    problems.extend(redundant_regional_rows(&catalogs));
-    problems.extend(draft_problems(root, &catalogs));
-    problems
+    Ok((catalogs, problems))
 }
 
 /// Every Draft list under `root/drafts` (ADR 0007): `drafts/<locale>/<catalog>.tsv`, one
@@ -302,6 +344,82 @@ fn redundant_regional_rows(catalogs: &BTreeMap<String, Locale>) -> Vec<String> {
     problems
 }
 
+/// Two English names of the same tool, in alphabetical order. They may share one translation.
+const SAME_TOOL: [&str; 2] = ["Select Tool", "Selection Tool"];
+
+/// Shared tools that an app doesn't have, by app. They don't count as its tools unless one of its
+/// own catalogs names them. DesignCraft has an Erase Tool instead of the Eraser Tool.
+const NOT_IN_APP: [(&str, &str); 1] = [("designcraft", "Eraser Tool")];
+
+/// The English names of the tools in `rows`: the source texts without a context that end in
+/// ` Tool`.
+fn tool_sources(rows: &Rows) -> impl Iterator<Item = &str> {
+    rows.keys()
+        .filter(|(context, source)| context.is_empty() && source.ends_with(" Tool"))
+        .map(|(_, source)| source.as_str())
+}
+
+/// The tools of one app that have the same name in a locale. The names compared are the ones the
+/// app shows, so a shared row, a row of the base language and the English fallback count too.
+/// An app's tools are those of the shared catalogs, without the ones in [`NOT_IN_APP`], and of its
+/// own catalogs, in any locale. The shared catalogs are also checked on their own. All tools with
+/// one name are reported in one line, with the catalogs they occur in.
+fn shared_tool_names(catalogs: &BTreeMap<String, Locale>) -> Vec<String> {
+    let shared: BTreeSet<&str> = catalogs
+        .values()
+        .flat_map(|locale| tool_sources(&locale.common))
+        .collect();
+    let mut tools: BTreeMap<Option<&str>, BTreeSet<&str>> =
+        BTreeMap::from([(None, shared.clone())]);
+    for (app, rows) in catalogs.values().flat_map(|locale| &locale.apps) {
+        tools
+            .entry(Some(app.as_str()))
+            .or_insert_with(|| {
+                shared
+                    .iter()
+                    .copied()
+                    .filter(|tool| !NOT_IN_APP.contains(&(app.as_str(), *tool)))
+                    .collect()
+            })
+            .extend(tool_sources(rows));
+    }
+
+    let no_base = Locale::default();
+    let mut groups: BTreeMap<(&str, Vec<&str>, &str), Vec<&str>> = BTreeMap::new();
+    for (locale_name, locale) in catalogs {
+        let base = base_locale(locale_name, catalogs).unwrap_or(&no_base);
+        for (&app, sources) in &tools {
+            let mut tools_by_name: BTreeMap<&str, Vec<&str>> = BTreeMap::new();
+            for &source in sources {
+                // Space at either end doesn't show in a toolbar.
+                let name = resolve(app, &lookup_keys("", source), locale, base, None)
+                    .unwrap_or(source)
+                    .trim();
+                tools_by_name.entry(name).or_default().push(source);
+            }
+            for (name, same_name) in tools_by_name {
+                if same_name.len() > 1 && same_name != SAME_TOOL {
+                    groups
+                        .entry((locale_name.as_str(), same_name, name))
+                        .or_default()
+                        .push(app.unwrap_or(COMMON));
+                }
+            }
+        }
+    }
+    groups
+        .into_iter()
+        .map(|((locale, same_name, name), shown_in)| {
+            let same_name: Vec<String> = same_name.iter().map(|tool| format!("{tool:?}")).collect();
+            format!(
+                "locales/{locale}: {} have the same name {name:?} in {}; give each tool its own name",
+                same_name.join(", "),
+                shown_in.join(", ")
+            )
+        })
+        .collect()
+}
+
 /// One line per catalog, `<locale>/<file>: <rows>/<max>`, where `<max>` is the most rows any
 /// locale's catalog of that name has. A report only: unreadable files count as empty.
 #[must_use]
@@ -363,11 +481,12 @@ fn is_catalog_name(file: &str) -> bool {
 
 /// The names in `dir`, sorted, without dotfiles. A missing `dir` has none.
 fn entries(dir: &Path) -> std::io::Result<Vec<String>> {
-    if !dir.exists() {
-        return Ok(Vec::new());
-    }
+    let listing = match std::fs::read_dir(dir) {
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(Vec::new()),
+        listing => listing?,
+    };
     let mut names = Vec::new();
-    for entry in std::fs::read_dir(dir)? {
+    for entry in listing {
         let name = entry?.file_name().to_string_lossy().into_owned();
         if !name.starts_with('.') {
             names.push(name);

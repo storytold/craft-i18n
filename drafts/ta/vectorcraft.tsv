@@ -1,6 +1,10 @@
 # Draft rows in locales/ta/vectorcraft.tsv. Not read by the apps.
 	 on the canvas to create one (
 	 selects several, or draws one inside an artboard)
+@msg	$.appEncoding: scripts here read and write UTF-8 only
+@msg	$.bp: scripts here have no debugger
+@msg	$.colorPicker: scripts cannot show a dialog yet
+@msg	$.sleep: a run cannot wait inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code
 	1 Layer
 	3D Lighting Preset
 	[1P-High View]
@@ -20,24 +24,40 @@ swatch	[None]
 swatch	[Registration]
 	[Smallest File Size]
 	[VectorCraft Default]
+@msg	`answer` for a script's file dialog must be one of: once, always, deny, stop
+@msg	`answers` has {n} answer the script did not use
+@msg	`answers` has {n} answers the script did not use
 @msg	`dither` applies to gradient fills (paint.setFill)
 @msg	`dither` applies to gradient fills (stroke: false)
 @msg	`dither` must be true or false
+@msg	`first` and `last` must be numbers of lines the console holds, first before last
 @msg	`method` must be classic or perceptual
+@msg	`name` must be the name of a script engine
+@msg	`source` is the script's text, given only in the JSON that plugin.install's dataBase64 takes: a .vcplugin file names its script in `script`
 @msg	a calculation has no result, as in a division by zero
 @msg	a clipping path can't be attached to a path
 @msg	a clipping path can't take objects
+@msg	a drag or an undo group is open; finish it before running a script
+@msg	a failed command changed undo steps that could not be put back, so the script was stopped
 @msg	a path inside a compound path, blend, envelope, repeat or Intertwine group can't take objects
 @msg	a PostScript error ({name} in `{op}`: {at}; {meaning})
 @msg	a PostScript error ({name} in `{op}`: {at}; {meaning}), in {procs}
 @msg	a PostScript error ({name} in `{op}`; {meaning})
 @msg	a PostScript error ({name} in `{op}`; {meaning}), in {procs}
 @msg	a PostScript error ({name}; {meaning})
+@msg	a recovery copy could not be written, so the script was not run
+	A script can change the open documents and can write files through the commands it runs. Run only scripts you trust.
+@msg	A script is given at most 2,048 files: the files picked after them were left out
+	A Script Is Running
+@msg	a script is running: stop it or wait for it to finish
+	A two-finger tap on the canvas undoes, or switches between selection and drawing tools in the Touch workspace, and a three-finger tap redoes; neither works in Presentation Mode.
 @msg	a value has the wrong type for the operator
 @msg	a value is outside the range the operator takes
 	Add filters from the list above
+	Add Labels
 	Add to Stack
 	Alt key toggles to Smooth Tool
+	Always Allow This Script
 swatch	Amber
 @msg	an image has no pixels and was left out
 	Applied Filters
@@ -88,9 +108,11 @@ swatch	Brown
 	Charcoal
 	Charcoal…
 swatch	Chocolate
+@msg	Choose a .js, .mjs or .jsx script
 	Choose a filter
 	Chrome
 	Chrome…
+	Clear Script Console
 	Clockwise
 	Closed
 swatch	Coffee
@@ -105,6 +127,7 @@ swatch	Coffee
 	Conté Crayon…
 	Convex
 swatch	Copper
+	Copy Script Console
 	Create PDF layers from top-level layers
 	Current Colors (0)
 	Cursor Swatch Preview
@@ -121,6 +144,7 @@ swatch	Cyan Green
 	Dot Gain 15%
 	Drag an item here, or right-click one, to put it in this group.
 	Drag art, colors and text styles here to reuse them across documents. Libraries are stored on this machine — no account required.
+	Draw Tick Marks Between Labels
 	Drop Artwork
 	Drop here to take it out of its group
 	Dry Brush
@@ -153,6 +177,7 @@ swatch	Espresso
 	Graphic Styles (4)
 swatch	Grays
 swatch	Green
+	Guide Label:
 	Gutter
 	Gutter:
 	Hide Live Paint Gaps
@@ -161,6 +186,7 @@ swatch	Green
 3d	Hollow
 axis	Horizontal
 effect	Horizontal
+	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.
 @msg	icon must be true or false
 @msg	icon only docks a panel in the icon column, with no anchor
 @msg	ids must contain 1–10000 object ids
@@ -176,17 +202,21 @@ swatch	Indigo
 	Light Rough
 	Light/Dark Balance
 swatch	Lime
+	List Installed Scripts
 	Load Variable Library…
+	Loading scripts…
 	Locate Library…
 	Locate Selected Objects
 	Long
 swatch	Magenta
 @msg	missing integer `{key}`
+	Missing Links from This Folder
 	Move Anchor Point
 	Move Brush
 	Move Library Group
 	New Brush
 	New Without Dialog
+	No script has kept file access.
 @msg	no such object id {value}
 	Note Paper
 	Note Paper…
@@ -196,7 +226,9 @@ swatch	Magenta
 	Objects on Path Options
 	Objects on Path Tool
 swatch	Ocean
+	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.
 @msg	only a dock group above or below others collapses, not one beside another
+@msg	Only the person at the keyboard can allow a script's file access
 	Open this dialog with these settings next time
 	Open this setting's help page
 swatch	Orange
@@ -255,11 +287,15 @@ effect	Regular
 	Restricted Colors
 	Reticulation
 	Reticulation…
+	Revoke
+	Revoke removes the access kept for every version of the script. A folder's access covers everything in it.
 swatch	Rose
 	Rough Pastels
 	Rough Pastels…
 	Ruby
 	Ruby…
+	Run Script
+@msg	Running a script
 swatch	Rust
 swatch	Sand
 	Save and Close
@@ -270,6 +306,39 @@ swatch	Sand
 	Scale Y
 	Scale Y:
 	Scatter Brush
+	Script Alert
+	Script Console
+	Script File Access
+@msg	Script file access denied
+@msg	Script file access denied: {path}
+@msg	Script file access is unavailable on the web
+@msg	Script file access revoked
+@msg	Script file access to the app's own folders is not allowed
+@msg	Script file cannot be decoded
+@msg	Script file cannot encode the text
+@msg	Script file could not be read
+@msg	Script file could not be written
+@msg	Script file dialogs need a person to answer them
+@msg	Script file does not exist
+@msg	Script file exceeds 8 MiB
+@msg	Script file hidden setting cannot be changed
+@msg	script file is compiled: {value}
+@msg	Script file is not a regular file
+@msg	Script file is not open
+@msg	Script file is not open for writing
+@msg	script file is not UTF-8 text: {value}
+@msg	Script file name is already in use
+@msg	Script file name must be a name without a folder
+@msg	Script file open mode must be r, w, e or a
+@msg	Script file path exceeds 32,767 characters
+@msg	Script file permission can be kept only for a script run from a file
+@msg	Script file permission could not be saved
+@msg	Script files cannot be opened in another application
+@msg	Script files cannot make aliases
+@msg	Script folder has more than 2,048 entries
+@msg	Script folder is not empty
+@msg	Script folder mask takes too many steps to match
+@msg	Script has 256 files open
 @msg	select an Objects on Path group
 	Select art to make a scatter, art or pattern brush.
 	Select artwork to apply effects
@@ -281,7 +350,9 @@ swatch	Sand
 	Selection:
 	Shadow Intensity
 	Shift:
+	Show External Script Warning
 	Show Live Paint Gaps
+	Shows a warning before a script you choose runs.
 	Simple
 	Simplified Chinese
 	Slope:
@@ -292,14 +363,18 @@ swatch	Sand
 	Snap to Tangent
 	Snap to Unit
 	Snapping
+	Snaps drawing, moving and transforming to nearby art and shows guides and labels; Pixel Preview turns them off, and Snap to Grid snaps to the grid instead.
 effect	Soft
 	Soft Mix
+	Some scripts were not listed
 	Sparkle
 	Sponge
 	Sponge…
 	Spot Colors (0)
 	Stamp…
 	Stop on Errors
+	Stop Script
+	Stop the script and undo what it did? Then quit again.
 	Straight Line
 	Stroke When Editable
 	Stylistic
@@ -311,8 +386,11 @@ file-filter	Templates
 	Texture Coverage
 	The art keeps its own colors.
 @msg	the artboard is locked
+	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.
+	The color of Smart Guide lines and labels.
 @msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.
+@msg	the main script engine is new for each run and is never kept, so it cannot be dropped
 @msg	the operator looks for a mark on the stack and finds none
 @msg	the operator needs more values than the stack holds
 @msg	the path has no point to continue from
@@ -324,9 +402,32 @@ file-filter	Templates
 @msg	the program restores a saved state that was already restored
 @msg	the program runs, deletes or renames a file, which the reader can't do
 	The samples show this brush on a blue stroke.
+@msg	the script added more objects and data to the documents than one run may add
+	The script asks to read a file you choose.
+	The script asks to read and write a file you choose.
+	The script asks to read and write a folder you choose, with everything in it.
+@msg	The script asks to turn off the warning shown before a script picked with File › Scripts › Other Script… runs. Scripts picked later would then run without it. Turn the warning off?
+@msg	The script file access was already revoked
+@msg	the script file permissions could not be read: {e}
+@msg	the script file permissions could not be saved: {e}
+@msg	the script is no longer in the Scripts folder
+@msg	the script is not UTF-8 text
+@msg	the script is too large to run
+@msg	the script left a document that cannot be kept
+@msg	the script made more host calls than one run may make
+@msg	the script opened more file data than one run may open (32 MiB)
+@msg	the script passed more data to and from commands than one run may pass
+@msg	The script was stopped and its changes were undone
+@msg	the script wrote more file data than one run may write (32 MiB)
+@msg	the script's run is no longer available
+	The Scripts folder is still being read
 @msg	the Simplify slider is not open
+@msg	there is no script engine named {name}
+@msg	this function's script run has ended
+@msg	this is a compiled script, which cannot be run; use its source text
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), which can't be opened yet: save it as PDF, PDF-compatible .ai or SVG
 @msg	this kind of brush has no options dialog yet
+	This script has added a great many objects. Continue, or stop it and undo what it did?
 @msg	thumbnail: no page {n} (the file has 1)
 	Tips
 	Top-Justified Tab
@@ -338,6 +439,8 @@ file-filter	Templates
 	Underpainting…
 @msg	unknown snap option `{key}` (use {options})
 @msg	variables that aren't text were left out: {kinds}
+@msg	vc.document{place} is too large for a script
+@msg	vc.run: the result{place} is too large for a script
 axis	Vertical
 effect	Vertical
 	Video 1920×1080
@@ -364,6 +467,9 @@ swatch	Yellow Green
 @msg	{key} must be an array of non-negative integer object ids
 @msg	{key} must be Unix seconds (an integer) or null
 @msg	{label} keeps 1 of the document's {n} artboards: the file reopens with one. Turn on Preserve Editing Capabilities to keep them all.
+@msg	{MAX_WAITING} script palette events already wait; this one was not kept
+@msg	{name}: a dialog cannot open inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code
+@msg	{name}: a file dialog cannot open inside a callback of a built-in function, a getter, a conversion or a file $.evalFile runs; call it from the script's own code
 	▾ Default Actions
 # The Fonts panel (craft-i18n#1016 and #1018), merged from main.
 	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.
