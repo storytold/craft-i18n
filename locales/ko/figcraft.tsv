@@ -1,0 +1,4015 @@
+# 한국어 (ko) interface catalog for FigCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+# Interface, commands, menu variants and engine messages
+	"{name}" (1 child)	"{name}"(하위 항목 1개)
+	"{name}" ({count} children)	"{name}"(하위 항목 {count}개)
+	"{name}" ({width}×{height})	"{name}"({width}×{height})
+	"{name}" ({width}×{height}, 1 child)	"{name}"({width}×{height}, 하위 항목 1개)
+	"{name}" ({width}×{height}, {count} children)	"{name}"({width}×{height}, 하위 항목 {count}개)
+	# Heading, - list item, ``` code	# 제목, - 목록 항목, ``` 코드
+	(no longer published)	(게시 중단됨)
+	+ Create variable	+ 변수 만들기
+	+{count} more	+{count}개 더
+	, changed	, 변경됨
+	.fig (experimental)	.fig(실험적)
+	.fig file	.fig 파일
+	.jam (experimental)	.jam(실험적)
+	1 asset already up to date	에셋 1개가 이미 최신 상태임
+	1 asset exported	에셋 1개 내보냄
+	1 asset listed	에셋 1개 표시됨
+	1 command	명령 1개
+	1 command failed	명령 1개 실패
+	1 command succeeded	명령 1개 성공
+	1 comment	댓글 1개
+	1 day	1일
+	1 fix applied	수정 사항 1개 적용됨
+	1 fix previewed	수정 사항 1개 미리보기
+	1 font	글꼴 1개
+	1 item	항목 1개
+	1 step	1단계
+	1 step completed	1단계 완료
+	1 year	1년
+	1…9, 0	1…9, 0
+	30 days	30일
+	7 days	7일
+	90 days	90일
+	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{bin_added} / −{bin_deleted} binary assets, {first} – {last}	@{login}: PR {prs}개, 커밋 {commits}개, +{added} / −{deleted}줄 (Δ {delta}), 바이너리 에셋 +{bin_added} / −{bin_deleted}, {first} – {last}
+	A .figcraft file with this name already exists. Choose its full name to confirm replacement.	이 이름의 .figcraft 파일이 이미 있습니다. 바꾸려면 확장자까지 포함한 전체 이름을 선택하세요.
+	A 466 x 466 round smartwatch face: fumé dial, applied indices, hands at the 10:08:36 preview time, complications row, plus a dim AOD twin	그라데이션 다이얼, 입체 눈금, 미리보기 시각 10:08:36에 맞춘 바늘과 컴플리케이션 행을 담은 466×466 원형 스마트워치 화면. 어두운 AOD 버전도 포함
+	A GIF is already being exported	이미 GIF를 내보내고 있습니다
+	A GIF plays at most {max} frames a second, so it can't keep every frame of this {fps} fps timeline. Export it at a lower rate; the frames in between are left out.	GIF는 초당 최대 {max}프레임을 재생하므로 이 {fps}fps 타임라인의 모든 프레임을 유지할 수 없습니다. 프레임 속도를 낮춰 내보내세요. 중간 프레임은 생략됩니다.
+	A built-in skill. Make a copy to change it; your copy replaces it.	기본 제공 스킬. 변경하려면 사본을 만드세요. 사본이 이 스킬을 대신함.
+	A collection of this file with these modes and variables: override their values per mode and add variables of its own	이 파일의 컬렉션과 그 모드 및 변수: 모드별로 값을 재정의하고 자체 변수를 추가할 수 있음
+	A design paste is still loading images.	붙여넣는 디자인의 이미지를 아직 불러오는 중입니다.
+	A folder needs a name.	폴더 이름을 입력하세요.
+	A later vote	이후 투표
+	A layer in an auto layout frame is placed by its frame	자동 레이아웃 프레임 안의 레이어는 프레임이 배치함
+	A layer on its own aligns to its frame: select more layers, or one in a frame	레이어 하나는 프레임에 맞춰 정렬됩니다: 레이어를 더 선택하거나 프레임 안의 레이어를 선택하세요
+	A newer version of FigCraft keeps the documents here. Reload the page to get it. Nothing was changed.	더 최신 버전의 FigCraft에서 여기에 문서를 저장했습니다. 페이지를 새로 고쳐 최신 버전을 불러오세요. 변경된 내용은 없습니다.
+	A paste adds at most {count} topics: the rest wasn't pasted	한 번에 최대 {count}개의 주제를 붙여넣을 수 있습니다. 나머지는 붙여넣지 않았습니다
+	A responsive product page: hero, features, figures, a quote and a footer	대표 영역, 기능, 수치, 인용문, 푸터로 구성된 반응형 제품 페이지
+	A server address alone lets it enable any library on that server. FigCraft connects to the server for it, and the library's components, styles and variables can reach your document. Import only plugins you trust.	서버 주소만 지정하면 플러그인이 해당 서버의 모든 라이브러리를 활성화할 수 있습니다. FigCraft가 플러그인을 대신해 서버에 연결하면 라이브러리의 컴포넌트, 스타일, 변수가 문서에 들어올 수 있습니다. 신뢰하는 플러그인만 가져오세요.
+	A source SVG is already being matched.	이미 원본 SVG를 대조하는 중입니다.
+	A spring plays until it settles: its mass, stiffness and damping set how long	스프링은 멈출 때까지 재생됨. 길이는 질량, 강성, 감쇠로 결정됨
+	A table takes at most {rows} rows and {columns} columns: the rest wasn't pasted	표는 최대 {rows}행 {columns}열입니다. 나머지는 붙여넣지 않았습니다
+	A title, an agenda, a big figure, a chart and a closing slide	제목, 목차, 주요 수치, 차트, 마무리 슬라이드
+	A to Z	이름 오름차순
+	A vector is already being generated.	이미 벡터를 생성하는 중입니다.
+	A video is already being exported	이미 비디오를 내보내고 있습니다
+	AA · Essential ({needed} : 1)	AA · 필수({needed} : 1)
+	AAA · Highest ({needed} : 1)	AAA · 최고({needed} : 1)
+	AI agents	AI 에이전트
+	AI agents…	AI 에이전트…
+	API key	API 키
+	About FigCraft	FigCraft 정보
+	About this server	이 서버 정보
+	Accent color	강조 색상
+	Accent color (hex)	강조 색상(16진수)
+	Accept	수락
+	Access token instructions	액세스 토큰 안내
+	Action	액션
+	Actions for {name}	{name} 작업
+	Actions…	액션…
+	Active sessions only	활성 세션만
+	Actual size (100%)	실제 크기(100%)
+	Add `=` after `let {name}`	`let {name}` 뒤에 `=`를 추가하세요
+	Add a category	카테고리 추가
+	Add a closing )	닫는 괄호 )를 추가하세요
+	Add a closing ) or a , between values	닫는 괄호 )를 추가하거나 값 사이에 쉼표(,)를 넣으세요
+	Add a connected shape	연결된 도형 추가
+	Add a copy beside	옆에 사본 추가
+	Add a description	설명 추가
+	Add a frame (F) or a shape (R) to get started	프레임(F) 또는 도형(R)을 추가해 시작하세요
+	Add a layer or component to tile first	먼저 바둑판식으로 배열할 레이어나 컴포넌트를 추가하세요
+	Add a minute	1분 추가
+	Add a note for developers	개발자용 메모 추가
+	Add a rule	규칙 추가
+	Add a sibling topic	같은 수준 주제 추가
+	Add a subtopic	하위 주제 추가
+	Add a subtopic below	아래에 하위 주제 추가
+	Add a subtopic on the left	왼쪽에 하위 주제 추가
+	Add a subtopic on the right	오른쪽에 하위 주제 추가
+	Add a video fill to a layer in this frame first	먼저 이 프레임의 레이어에 동영상 채우기를 추가하세요
+	Add action	액션 추가
+	Add actions for when no condition holds	조건에 맞지 않을 때의 액션 추가
+	Add an annotation for developers	개발자용 주석 추가
+	Add an empty frame beside	옆에 빈 프레임 추가
+	Add an operator, or `;` after a `let` line	연산자를 추가하거나 `let` 줄 뒤에 `;`를 넣으세요
+	Add another condition	조건 추가
+	Add auto layout	자동 레이아웃 추가
+	Add background behind overlay	오버레이 뒤에 배경 추가
+	Add column	열 추가
+	Add comment	댓글 추가
+	Add content to this slot	이 슬롯에 콘텐츠 추가
+	Add dev resource	개발 리소스 추가
+	Add effect	효과 추가
+	Add export setting	내보내기 설정 추가
+	Add file	파일 추가
+	Add file…	파일 추가…
+	Add fill	채우기 추가
+	Add folders and files here from their menus	폴더와 파일의 메뉴에서 여기에 추가하세요
+	Add folders and files here from their menus.	폴더와 파일의 메뉴에서 여기에 추가하세요.
+	Add hover, pressed and disabled variants	마우스 오버, 누름, 비활성 배리언트 추가
+	Add interaction	인터랙션 추가
+	Add keyframe	키프레임 추가
+	Add layout grid	레이아웃 그리드 추가
+	Add library	라이브러리 추가
+	Add library file…	라이브러리 파일 추가…
+	Add max height	최대 높이 추가
+	Add max width	최대 너비 추가
+	Add measurement	측정 추가
+	Add min height	최소 높이 추가
+	Add min width	최소 너비 추가
+	Add mode	모드 추가
+	Add new page	새 페이지 추가
+	Add or update collections from a variables JSON	변수 JSON에서 컬렉션 추가 또는 업데이트
+	Add page	페이지 추가
+	Add properties to make instances configurable	속성을 추가해 인스턴스를 설정 가능하게 만들기
+	Add reaction	반응 추가
+	Add row	행 추가
+	Add rule	규칙 추가
+	Add starting point	시작점 추가
+	Add stop	색상 정지점 추가
+	Add stroke	선 추가
+	Add tab to new group	탭을 새 그룹에 추가
+	Add tabs to new group	탭을 새 그룹에 추가
+	Add to group	그룹에 추가
+	Add variant	배리언트 추가
+	Add variant with a new value	새 값으로 배리언트 추가
+	Added	추가됨
+	Added comment	댓글 추가됨
+	Added page	페이지 추가됨
+	Added the library "{name}"	라이브러리 "{name}" 추가됨
+	Adding to {name}	{name}에 추가 중
+	Adjustment presets	조정 프리셋
+	Advanced stroke	고급 선
+	After delay	지연 후
+	After delay {ms}ms	{ms}ms 지연 후
+	After pasting design layers, choose their exported SVG to match adjusted image pixels. Matching appearances are also used on future pastes.	디자인 레이어를 붙여넣은 뒤 내보낸 SVG를 선택하면 조정된 이미지 픽셀을 대조할 수 있습니다. 일치하는 모양은 나중에 붙여넣을 때도 적용됩니다.
+	After video ends	동영상 종료 후
+	Agent	에이전트
+	Agent quick actions	에이전트 빠른 작업
+	Agents can join and publish only on these servers. None: agents can't reach any server.	에이전트는 이 서버에서만 참여하고 게시할 수 있음. 비어 있으면 에이전트는 어떤 서버에도 연결할 수 없음.
+	Agents can't choose this folder: only a person can	이 폴더는 사용자만 선택할 수 있습니다. 에이전트는 선택할 수 없습니다
+	Align	정렬
+	Align bottom	아래쪽 정렬
+	Align horizontal centers	수평 가운데 정렬
+	Align middle	세로 가운데 정렬
+	Align text baselines	텍스트 기준선 정렬
+	Align top	위쪽 정렬
+	Align vertical centers	수직 가운데 정렬
+	All categories	모든 카테고리
+	All changes saved to the server	모든 변경 사항이 서버에 저장됨
+	All changes saved to the server {when}	{when} 모든 변경 사항이 서버에 저장됨
+	All comments	모든 댓글
+	All components	모든 컴포넌트
+	All folders	모든 폴더
+	All fonts	모든 글꼴
+	All libraries	모든 라이브러리
+	All objects	모든 개체
+	All projects	모든 프로젝트
+	All small caps	모두 작은 대문자
+	All supported properties	지원되는 모든 속성
+	All the fonts this file uses are installed	이 파일에 사용된 모든 글꼴이 설치되어 있습니다.
+	All types	모든 유형
+	All variables	모든 변수
+	Allow	허용
+	Allow and download	허용하고 다운로드
+	Allow downloading fonts?	글꼴 다운로드를 허용할까요?
+	Along the bottom	아래쪽 가장자리를 따라
+	Along the left	왼쪽 가장자리를 따라
+	Along the right	오른쪽 가장자리를 따라
+	Along the top	위쪽 가장자리를 따라
+	Alpha reads another colour variable, and there is none	알파 값에 필요한 다른 색상 변수가 없습니다
+	Alphabetical	가나다순
+	Alt text	대체 텍스트
+	Alt+double-click an edge of an auto layout child	자동 레이아웃 자식의 가장자리를 Alt+더블클릭
+	Alt+drag	Alt+드래그
+	Always check with a screenshot	항상 스크린샷으로 확인
+	An analytics screen on a grid: figures, charts drawn from vectors and a table	수치, 벡터 차트, 표를 격자로 배치한 분석 화면
+	An earlier vote	이전 투표
+	An invite link that opens FigCraft and joins	FigCraft를 열고 참여하는 초대 링크
+	Anchor	앵커
+	Android	Android
+	Android Vector Drawable	Android Vector Drawable
+	Android: mdpi to xxxhdpi	Android: mdpi~xxxhdpi
+	Animate the selected frame's layers to the frame:	선택한 프레임의 레이어에 적용할 애니메이션의 대상 프레임:
+	Animation style	애니메이션 스타일
+	Annotation	주석
+	Annotations	주석
+	Annotations shown on the canvas	캔버스에 표시되는 주석
+	Another FigCraft window saved your folders and favorites after this window read them.	이 창에서 폴더와 즐겨찾기를 불러온 뒤 다른 FigCraft 창에서 변경 사항을 저장했습니다.
+	Another file is in front now: the layers were not renamed.	현재 다른 파일이 활성화되어 레이어 이름을 바꾸지 않았습니다.
+	Another file is in front now: the vector was not placed.	현재 다른 파일이 활성화되어 벡터를 배치하지 않았습니다.
+	Another folder has this name.	같은 이름의 폴더가 있습니다.
+	Another folder has this name: the new one gets a number.	같은 이름의 폴더가 있어 새 폴더 이름에 번호가 붙습니다.
+	Another server, or one that needs its key. The usual server is set in Preferences.	다른 서버 또는 키가 필요한 서버. 평소 쓰는 서버는 환경설정에서 지정.
+	Another watchface export or native dialog is still active.	다른 워치 페이스 내보내기 작업이나 시스템 대화 상자가 아직 열려 있습니다.
+	Any status	모든 상태
+	Anyone can type any name. Call them and compare the code first.	누구나 원하는 이름을 입력할 수 있습니다. 먼저 상대방과 통화하며 코드가 일치하는지 확인하세요.
+	Anyone on your network with this code can edit the file, while this app stays open.	이 앱이 열려 있는 동안, 같은 네트워크에서 이 코드를 가진 사람은 누구나 파일을 편집할 수 있음.
+	Anyone on your network with this code can look at the file and comment on it, not change it, while this app stays open.	앱이 열려 있는 동안 같은 네트워크에서 이 코드를 아는 사람은 누구나 파일을 보고 댓글을 달 수 있습니다. 편집은 할 수 없습니다.
+	Anyone on your network with this code can look at the file, not change it, while this app stays open.	이 앱이 열려 있는 동안, 같은 네트워크에서 이 코드를 가진 사람은 누구나 파일을 볼 수 있지만 변경할 수는 없음.
+	Anyone with the edit link can change the file; the view link only lets people look. The links carry their secrets: share them like passwords. `figcraft-server links` makes more and revokes them.	편집 링크가 있으면 파일을 변경할 수 있고, 보기 링크로는 보기만 가능. 링크에는 비밀 정보가 담겨 있으므로 비밀번호처럼 공유하세요. 링크 추가와 취소는 `figcraft-server links`로 가능.
+	Anyone with this code can edit the file.	이 코드를 가진 사람은 누구나 파일을 편집할 수 있음.
+	Anyone with this code can look at the file and comment on it, not change it.	이 코드를 가진 사람은 누구나 파일을 보고 댓글을 달 수 있지만 변경할 수는 없음.
+	Anyone with this code can look at the file, not change it.	이 코드를 가진 사람은 누구나 파일을 볼 수 있지만 변경할 수는 없음.
+	Appearance	모양
+	Applied design fixes	디자인 수정 사항 적용됨
+	Apply a component property	컴포넌트 속성 적용
+	Apply design fixes	디자인 수정 사항 적용
+	Apply suggested cells	제안된 셀 적용
+	Apply suggestions	제안 적용
+	Apply to all	모두 적용
+	Apply to all binds this layer's variables and leaves this style, which would drop them.	‘모두 적용’을 선택하면 이 레이어에 변수를 연결하고, 변수 연결을 해제하는 이 스타일은 적용하지 않습니다.
+	Apply variable	변수 적용
+	Apply variable to text	텍스트에 변수 적용
+	Apply variable to visibility	표시 여부에 변수 적용
+	Apply {match} to {property} of {layer}	{layer}의 {property}에 {match} 적용
+	Apps	앱
+	Apr	4월
+	Arc ratio	호 비율
+	Arc start	호 시작
+	Arc sweep	호 범위
+	Architecture and network	아키텍처 및 네트워크
+	Archive	보관
+	Archive branch	브랜치 보관
+	Archived	보관됨
+	Arrange	배치
+	Arrow left	왼쪽 화살표
+	Arrow right	오른쪽 화살표
+	As typed	입력한 대로
+	Ask	묻기
+	Ask about the selection, its code or what changed.	선택 항목이나 해당 코드, 변경 사항을 질문해 보세요.
+	Ask agent…	에이전트에게 묻기…
+	Asking the model to draw it…	모델에 그리기를 요청하는 중…
+	Asking the model to name the layers ({n})…	모델에 레이어 {n}개의 이름을 요청하는 중…
+	Asking the server…	서버에 확인하는 중…
+	Asking your router…	라우터에 요청하는 중…
+	Aspect ratio	가로세로 비율
+	Assets	에셋
+	Assign shortcut…	단축키 지정…
+	At most {count} images go with one request.	요청 하나에 이미지는 최대 {count}개까지 첨부됨.
+	Attach	첨부
+	Attach an image or the selection. You can also drop an image on this panel.	이미지나 선택 항목을 첨부하세요. 이 패널에 이미지를 끌어다 놓을 수도 있음.
+	Attach the selection as an image	선택 항목을 이미지로 첨부
+	Attached image {name}	첨부된 이미지 {name}
+	Aug	8월
+	Auto (space around)	자동(주변 간격)
+	Auto (space between)	자동(사이 간격)
+	Auto (space evenly)	자동(균등 간격)
+	Auto ({category})	자동({category})
+	Auto ({mode})	자동({mode})
+	Auto columns	자동 열
+	Auto gap	자동 간격
+	Auto height	자동 높이
+	Auto layout	자동 레이아웃
+	Auto rows	자동 행
+	Auto width	자동 너비
+	Auto-save is waiting for an edit in progress to finish	편집이 끝나면 자동 저장됩니다
+	Auto: as many words as fit on each line	자동: 줄마다 들어가는 만큼 단어 배치
+	Auto: black, or white on a dark background	자동: 검은색, 어두운 배경에서는 흰색
+	Auto: by the first letter with a direction	자동: 방향이 있는 첫 글자 기준
+	Autoplay	자동 재생
+	Available to download	다운로드 가능
+	Back	뒤로
+	Back to Completed	완료됨으로 되돌리기
+	Back to Completed: the next change compares with how it is now	완료됨으로 되돌리기. 다음 변경 사항은 지금 상태와 비교합니다
+	Back to Ready for dev	개발 준비 완료로 되돌리기
+	Back to Ready for dev: the next change compares with how it is now	개발 준비 완료로 되돌리기: 다음 변경은 현재 상태와 비교됨
+	Back to assets	에셋으로 돌아가기
+	Back to current	현재로 돌아가기
+	Back to styles	스타일로 돌아가기
+	Back to the FigCraft server	FigCraft 서버로 되돌리기
+	Back to the canvas from a focused region	포커스된 영역에서 캔버스로 돌아가기
+	Back to the current version	현재 버전으로 돌아가기
+	Back to the font's value	글꼴 값으로 되돌리기
+	Back to the values the font style implies	글꼴 스타일의 값으로 되돌리기
+	Background blur	배경 흐림
+	Balance: every line close to the same length	균형: 모든 줄의 길이를 비슷하게
+	Bash	Bash
+	Basic shapes	기본 모양
+	Basics	기본
+	Batch (1 command)	일괄 작업(명령 1개)
+	Batch ({count} commands)	일괄 작업(명령 {count}개)
+	Batch commands	일괄 명령
+	Before	변경 전
+	Bend	구부리기
+	Best effort	최선의 노력
+	Between the selected layers	선택한 레이어 사이
+	Bevel	베벨
+	Binary assets removed	제거된 바이너리 에셋
+	Black	검은색
+	Black & white	흑백
+	Bleed	도련
+	Bleed marks	도련 표시
+	Bleed marks need a bleed	도련 표시에는 도련이 필요함
+	Blend	혼합
+	Blend mode	혼합 모드
+	Board	보드
+	Board grid	보드 그리드
+	Board: stamp and emote wheel (let go over one; a tap keeps it open)	보드: 스탬프와 이모트 휠(원하는 항목 위에서 놓기, 탭하면 열린 상태 유지)
+	Boards	보드
+	Boolean	불리언
+	Boolean groups	불리언 그룹
+	Both directions	양방향
+	Both frames must be visible, unscaled top-level frames on this page, at 466 × 466.	두 프레임 모두 이 페이지에 표시된 466 × 466 크기의 최상위 프레임이어야 하며, 배율이 변경되지 않아야 합니다.
+	Both modes rendered. The verified reference resources are ready to save as a ZIP, not an HWT.	두 모드의 렌더링을 마쳤습니다. 검증된 참조 리소스는 ZIP으로 저장할 수 있습니다. HWT 형식은 지원되지 않습니다.
+	Both sides	양쪽
+	Bottom left radius	왼쪽 아래 반경
+	Bottom padding	아래쪽 안쪽 여백
+	Bottom right radius	오른쪽 아래 반경
+	Bound to {name}. Click to detach the variable.	{name}에 연결되어 있습니다. 클릭하면 변수 연결을 해제합니다.
+	Brainstorm	브레인스토밍
+	Branch	브랜치
+	Branch archived	브랜치 보관됨
+	Branch merged	브랜치 병합됨
+	Branch name	브랜치 이름
+	Branch of {file}	{file}의 브랜치
+	Branch of {file} · merged or archived	{file}의 브랜치 · 병합 또는 보관됨
+	Branch updated from main	메인에서 브랜치 업데이트됨
+	Branch {name}	브랜치 {name}
+	Branches	브랜치
+	Branches and version history	브랜치와 버전 기록
+	Bring forward	앞으로 가져오기
+	Bring the main file's changes into the branch	메인 파일의 변경 사항을 브랜치로 가져오기
+	Bring this answer's changes back	이 답변의 변경 사항 되돌려 놓기
+	Bring to front	맨 앞으로 가져오기
+	Bristle	강모
+	Browser window	브라우저 창
+	Brush	브러시
+	Brush rotation jitter	브러시 회전 지터
+	Brush scatter	브러시 분산
+	Brush size jitter	브러시 크기 지터
+	Brush spacing	브러시 간격
+	Build resource ZIP	리소스 ZIP 만들기
+	Built in	기본 제공
+	Built-in libraries	기본 제공 라이브러리
+	Bulleted list	글머리 기호 목록
+	C or Shift+C	C 또는 Shift+C
+	C or ⇧C	C 또는 ⇧C
+	C++	C++
+	CMYK colour	CMYK 색상
+	CMYK with its profile	CMYK(프로필 포함)
+	CSS	CSS
+	CSS custom properties…	CSS 사용자 정의 속성…
+	Calculated from other variables; it follows them	다른 변수로부터 계산됨. 그 변수를 따름
+	Call `{name}` with its values in brackets	괄호 안에 값을 넣어 `{name}`을(를) 호출하세요
+	Calm	차분함
+	Can comment	댓글 가능
+	Can comment: you see every change as it happens and can comment, but can't edit. Leave to keep a copy you can edit.	댓글 가능: 모든 변경을 실시간으로 보고 댓글을 달 수 있지만 편집은 불가. 나가면 편집 가능한 사본이 남음.
+	Can edit	편집 가능
+	Can view	보기 가능
+	Can't attach {name}: {error}	{name}을(를) 첨부할 수 없음: {error}
+	Can't be played	재생할 수 없음
+	Can't delete {path}: {error}	{path}을(를) 삭제할 수 없음: {error}
+	Can't generate the vector: {error}	벡터를 생성할 수 없음: {error}
+	Can't reach the provider. Check the internet connection and try again.	제공업체에 연결할 수 없음. 인터넷 연결을 확인하고 다시 시도하세요.
+	Can't read this library: {e}	이 라이브러리를 읽을 수 없음: {e}
+	Can't read {name}: {error}	{name}을(를) 읽을 수 없음: {error}
+	Can't rename the layers: {error}	레이어 이름을 바꿀 수 없음: {error}
+	Can't render the selection: {error}	선택 항목을 렌더링할 수 없음: {error}
+	Cancel suggestion	제안 취소
+	Canvas stacking	캔버스 쌓기 순서
+	Cap height to baseline	대문자 높이에서 기준선까지
+	Capital spacing	대문자 간격
+	Case	대소문자
+	Case-sensitive forms	대문자용 글리프
+	Casual	편안함
+	Categories	카테고리
+	Cell suggestions stopped. Try again.	셀 제안이 중단되었습니다. 다시 시도하세요.
+	Center	가운데
+	Change alias	별칭 변경
+	Change resolved	변경 사항 해결됨
+	Change style	스타일 변경
+	Change to	변경 대상
+	Change to needs a layer inside a variant	"변경 대상"에는 배리언트 안의 레이어가 필요함
+	Changed	변경됨
+	Changed 1 layer	레이어 1개 변경됨
+	Changed in another tab	다른 탭에서 변경됨
+	Changed on both sides: keep one	양쪽에서 변경됨: 하나를 유지하세요
+	Changed the file	파일 변경됨
+	Changed {count} layers	레이어 {count}개 변경됨
+	Changed {date}	{date}에 변경됨
+	Changes on main	메인의 변경 사항
+	Changes on the branch	브랜치의 변경 사항
+	Changes undone	변경 사항 실행 취소됨
+	Changes unknown	변경 내용 알 수 없음
+	Character variant {n}	문자 변형 {n}
+	Chat history	채팅 기록
+	Check	체크
+	Check again	다시 확인
+	Check available commands	사용 가능한 명령 확인
+	Check contrast and accessibility, then fix what fails	대비와 접근성을 확인하고 실패한 항목 수정
+	Check designs	디자인 검사
+	Check for updates…	업데이트 확인…
+	Check stamp	체크 스탬프
+	Check the connection	연결 확인
+	Check the exact clock fonts and try again.	시계에 사용된 글꼴이 정확한지 확인하고 다시 시도하세요.
+	Check the selection for spacing and contrast problems	선택 항목의 간격과 대비 문제 확인
+	Check {query} commands	{query} 관련 명령 확인
+	Checked available commands	사용 가능한 명령 확인 완료
+	Checked {query} commands	{query} 관련 명령 확인 완료
+	Checking all 1,440 minutes in both modes…	두 모드에서 하루 1,440분을 모두 검사하는 중…
+	Checking the fonts installed on this computer…	이 컴퓨터에 설치된 글꼴 확인 중…
+	Checking the result	결과 확인 중
+	Checking the server…	서버 확인 중…
+	Checking…	확인 중…
+	Chevron	셰브런
+	Choose React, Leptos, Vue, SwiftUI, Compose, ArkUI or Flutter above to connect this component to its code.	위에서 React, Leptos, Vue, SwiftUI, Compose, ArkUI 또는 Flutter를 선택해 이 컴포넌트를 코드에 연결하세요.
+	Choose a model first.	먼저 모델을 선택하세요.
+	Choose a new ZIP filename in the native save dialog.	시스템 저장 대화 상자에서 새 ZIP 파일 이름을 선택하세요.
+	Choose another profile to change it.	변경하려면 다른 프로필을 선택하세요.
+	Choose collection	컬렉션 선택
+	Choose how the agent reaches an AI model. It takes one step.	에이전트가 AI 모델에 연결할 방법을 선택하세요. 한 단계면 됨.
+	Choose image	이미지 선택
+	Choose mode	모드 선택
+	Choose source SVG appearances	원본 SVG의 모양 선택
+	Choose the ACTIVE frame and text. The other pair is AOD.	활성(ACTIVE) 프레임과 텍스트를 선택하세요. 나머지 한 쌍은 AOD에 사용됩니다.
+	Choose two different libraries	서로 다른 라이브러리 두 개를 선택하세요
+	Choose variable	변수 선택
+	Clap emote	박수 이모트
+	Clear all	모두 지우기
+	Clear drawing	그림 지우기
+	Clear filters	필터 지우기
+	Clear from this list	이 목록에서 지우기
+	Clear recent	최근 항목 지우기
+	Clear results	결과 지우기
+	Clear slot	슬롯 비우기
+	Clear the change indicator	변경 표시 지우기
+	Click + to replace mixed content	+를 클릭해 혼합된 내용 바꾸기
+	Click a command to change its shortcut.	단축키를 변경하려면 명령을 클릭하세요.
+	Click anywhere on the canvas to leave one.	캔버스의 아무 곳이나 클릭해 남길 수 있음.
+	Click objects to vote; click your badge to take a vote back	개체를 클릭해 투표하고, 내 배지를 클릭해 투표를 취소하세요
+	Click on the prototype to leave one.	프로토타입을 클릭해 댓글을 남기세요.
+	Click or drag to merge · {alt} removes	클릭하거나 드래그해 병합 · {alt}로 제거
+	Click or drag to place each image, or click a shape to fill it. Escape cancels.	클릭하거나 드래그해 이미지를 하나씩 배치하거나, 모양을 클릭해 이미지로 채우세요. Esc 키로 취소할 수 있습니다.
+	Click or drag to remove · {alt} merges	클릭하거나 드래그해 제거 · {alt}로 병합
+	Click to record a key	클릭해 키 기록
+	Click to use the nearest color that passes	클릭하면 기준을 충족하는 가장 가까운 색상이 적용됩니다
+	Click, then press the new shortcut	클릭한 다음 새 단축키를 누르세요
+	Clip content	콘텐츠 자르기
+	Clip to shape	도형으로 클리핑
+	Clipboard image access removed.	클립보드 이미지 접근 권한을 삭제했습니다.
+	Clipboard image access saved.	클립보드 이미지 접근 권한을 저장했습니다.
+	Clipboard images	클립보드 이미지
+	Close overlay	오버레이 닫기
+	Close preview	미리 보기 닫기
+	Close tab	탭 닫기
+	Close version history	버전 기록 닫기
+	Close when clicking outside	바깥쪽을 클릭하면 닫기
+	Close {name}	{name} 닫기
+	Closing this dialog abandons the result; rendering may continue until it completes.	이 창을 닫으면 결과가 사라집니다. 렌더링은 완료될 때까지 계속될 수 있습니다.
+	Cloud	클라우드
+	Code	코드
+	Code block	코드 블록
+	Code generator stopped	코드 생성기 중지됨
+	Code generators run in the desktop app	코드 생성기는 데스크톱 앱에서 실행됩니다
+	Code or invite link	코드 또는 초대 링크
+	Code syntax	코드 구문
+	Coffee sticker	커피 스티커
+	Collaboration	협업
+	Collapse	접기
+	Collapse layers	레이어 접기
+	Collection	컬렉션
+	Collections	컬렉션
+	Color	색상
+	Color burn	색상 번
+	Color dodge	색상 닷지
+	Color format	색상 형식
+	Color profile	색상 프로필
+	Color profile: {name}	색상 프로필: {name}
+	Color style	색상 스타일
+	Color styles	색상 스타일
+	Color values in this file are in this color space.	이 파일의 색상 값은 이 색 공간 기준임.
+	Color variables	색상 변수
+	Colors to pick from	선택 가능한 색상
+	Colour and text styles, Light and Dark variables, buttons, inputs and cards	색상 및 텍스트 스타일, 밝게·어둡게 변수, 버튼, 입력란, 카드
+	Column	열
+	Column gap	열 간격
+	Column sizes	열 크기
+	Column span	열 범위
+	Columns {count}	열 {count}
+	Comment	댓글
+	Compare changes	변경 사항 비교
+	Compare libraries	라이브러리 비교
+	Compare versions	버전 비교
+	Compare with	비교 대상
+	Compare with current version	현재 버전과 비교
+	Compare with previous version	이전 버전과 비교
+	Comparison ready	비교 준비 완료
+	Compatibility notes	호환성 참고 사항
+	Completed	완료됨
+	Completed, changed	완료 후 변경됨
+	Component	컴포넌트
+	Component documentation	컴포넌트 문서
+	Component name	컴포넌트 이름
+	Component property	컴포넌트 속성
+	Component set	컴포넌트 세트
+	Component sets	컴포넌트 세트
+	Components	컴포넌트
+	Components inserted from two team libraries, week by week	두 팀 라이브러리에서 삽입한 컴포넌트 수(주별)
+	Concise	간결하게
+	Concise to expanded	간결한 표현에서 자세한 표현으로
+	Conditional	조건부
+	Confetti	색종이
+	Conflicts	충돌
+	Connect	연결
+	Connect a model	모델 연결
+	Connect a model first.	먼저 모델을 연결하세요.
+	Connect a model to start	시작하려면 모델을 연결하세요
+	Connect a model…	모델 연결…
+	Connect an AI model in the Agent tab to generate vectors.	벡터를 생성하려면 에이전트 탭에서 AI 모델을 연결하세요.
+	Connect an AI model in the Agent tab to rename layers from their content.	레이어 내용에 따라 이름을 바꾸려면 에이전트 탭에서 AI 모델을 연결하세요.
+	Connect to code	코드에 연결
+	Connected	연결됨
+	Connected to code: {from}	코드에 연결됨: {from}
+	Connected, but the provider listed no chat model. Pick one under Advanced.	연결되었지만 제공업체에 채팅 모델이 없음. 고급에서 모델을 고르세요.
+	Connection lost, reconnecting (attempt {attempt})…	연결이 끊어짐. 다시 연결하는 중({attempt}번째 시도)…
+	Connections	연결
+	Connector	커넥터
+	Constrain proportions	비율 고정
+	Constraints	제약
+	Content	콘텐츠
+	Contents hidden	콘텐츠 숨김
+	Contextual alternates	문맥 대체 글자
+	Contrast settings	대비 설정
+	Contrast {ratio}:1, fails {level}	대비 {ratio}:1, {level} 미달
+	Contrast {ratio}:1, passes {level}	대비 {ratio}:1, {level} 통과
+	Contrast: no solid color behind	대비: 뒤에 단색 없음
+	Contributors: {people} · Commits: {commits}	기여자: {people} · 커밋: {commits}
+	Controller	게임패드
+	Convert to frame	프레임으로 변환
+	Convert to section	섹션으로 변환
+	Cool	차갑게
+	Copied as CSS	CSS로 복사됨
+	Copied as Compose	Compose로 복사됨
+	Copied as PNG	PNG로 복사됨
+	Copied as SVG	SVG로 복사됨
+	Copied as SwiftUI	SwiftUI로 복사됨
+	Copied as text	텍스트로 복사됨
+	Copied comments for AI	AI용 댓글 복사됨
+	Copied {value}	{value} 복사됨
+	Copy as	다른 형식으로 복사
+	Copy as CSS	CSS로 복사
+	Copy as Compose	Compose로 복사
+	Copy as PNG	PNG로 복사
+	Copy as SVG	SVG로 복사
+	Copy as SwiftUI	SwiftUI로 복사
+	Copy browser link	브라우저 링크 복사
+	Copy code	코드 복사
+	Copy effect	효과 복사
+	Copy embed code	임베드 코드 복사
+	Copy file ID	파일 ID 복사
+	Copy fill	채우기 복사
+	Copy for AI	AI용으로 복사
+	Copy link	링크 복사
+	Copy link to page	페이지 링크 복사
+	Copy stroke	선 복사
+	Copy style	스타일 복사
+	Copy the {label}	{label} 복사
+	Copy this answer	이 답변 복사
+	Copy this code	이 코드 복사
+	Copy {value}	{value} 복사
+	Corner radius	모서리 반경
+	Corner smoothing	모서리 스무딩
+	Corner style	모서리 스타일
+	Could not copy the style's image data.	스타일의 이미지 데이터를 복사할 수 없습니다.
+	Could not read the copied style.	복사한 스타일을 읽을 수 없습니다.
+	Could not start cell suggestions.	셀 제안을 시작할 수 없습니다.
+	Could not suggest cells for this layout. Check both clock layers or enter the cells manually.	이 레이아웃에 맞는 셀을 제안할 수 없습니다. 시계 레이어 두 개를 모두 확인하거나 셀을 직접 입력하세요.
+	Couldn't download the variables	변수를 다운로드할 수 없습니다.
+	Couldn't download {name}	{name}을(를) 다운로드할 수 없음
+	Couldn't download {name}: {why}	{name} 다운로드 실패: {why}
+	Couldn't load the stored version. This tab's version stays open.	저장된 버전을 불러올 수 없습니다. 이 탭에서 열린 버전을 유지합니다.
+	Couldn't open the embedded file.	포함된 파일을 열 수 없습니다.
+	Couldn't open {name}.	{name} 파일을 열지 못했습니다.
+	Couldn't reach {name}: {reason}. Try again once its server is up.	{name}에 연결할 수 없습니다. {reason}. 서버가 실행되면 다시 시도하세요.
+	Couldn't reach {server} for its team list.	팀 목록을 가져오기 위해 {server}에 연결할 수 없음.
+	Couldn't reach {server}: showing what this computer remembers.	{server}에 연결할 수 없음: 이 컴퓨터가 기억하는 내용을 표시함.
+	Couldn't read the clipboard, so nothing was pasted.	클립보드를 읽을 수 없어 아무것도 붙여넣지 않았습니다.
+	Couldn't read the clipboard, so nothing was replaced.	클립보드를 읽을 수 없어 아무것도 바꾸지 않음.
+	Couldn't read the clipboard.	클립보드를 읽을 수 없습니다.
+	Couldn't read the folders and favorites another window saved: {error}	다른 창에서 저장한 폴더와 즐겨찾기를 읽을 수 없음: {error}
+	Couldn't read {name}.	{name}을(를) 읽을 수 없습니다.
+	Couldn't read {name}: FigCraft can't see the folder it's in. Save or move it to Pictures, Documents or Downloads and try again.	FigCraft에서 폴더에 접근할 수 없어 {name} 파일을 읽을 수 없습니다. 사진, 문서 또는 다운로드 폴더에 저장하거나 옮긴 뒤 다시 시도하세요.
+	Couldn't save automatically: {error}	자동으로 저장할 수 없음: {error}
+	Couldn't save the file	파일을 저장할 수 없음
+	Couldn't save your folders and favorites: {error}	폴더와 즐겨찾기를 저장할 수 없음: {error}
+	Couldn't start watchface rendering	워치 페이스 렌더링을 시작할 수 없음
+	Count	개수
+	Create a variable collection first	먼저 변수 컬렉션을 만드세요
+	Create a variable first	먼저 변수를 만드세요
+	Create alias	별칭 만들기
+	Create branch	브랜치 만들기
+	Create branch…	브랜치 만들기…
+	Create calculation	계산식 만들기
+	Create collection	컬렉션 만들기
+	Create component	컴포넌트 만들기
+	Create component property	컴포넌트 속성 만들기
+	Create components, styles or variables to publish them as a library.	컴포넌트, 스타일 또는 변수를 만들어 라이브러리로 게시하세요.
+	Create from color	색상으로 만들기
+	Create property…	속성 만들기…
+	Create style	스타일 만들기
+	Create style from the selected text	선택한 텍스트로 스타일 만들기
+	Create variable	변수 만들기
+	Create {kind}	{kind} 만들기
+	Create {kind} "{name}"	{kind} "{name}" 만들기
+	Created	만든 날짜
+	Created {kind}	{kind} 생성됨
+	Created {kind} "{name}"	{kind} "{name}" 생성됨
+	Created {when}	생성일 {when}
+	Crop image	이미지 자르기
+	Crop marks	재단선 표시
+	Ctrl+Alt+← ↑ → ↓	Ctrl+Alt+← ↑ → ↓
+	Ctrl+Space+drag	Ctrl+스페이스바+드래그
+	Ctrl+arrows	Ctrl+화살표
+	Ctrl+click	Ctrl+클릭
+	Ctrl+click a padding field	Ctrl+클릭으로 패딩 필드 선택
+	Ctrl+scroll	Ctrl+스크롤
+	Current name	현재 이름
+	Current variant	현재 배리언트
+	Current version	현재 버전
+	Cursor chat	커서 채팅
+	Curved	곡선
+	Custom order	사용자 지정 순서
+	Custom size	사용자 지정 크기
+	Cut to FigCraft’s clipboard. This selection could not be exported as SVG.	FigCraft 클립보드로 잘라냈습니다. 선택 항목을 SVG로 내보낼 수 없습니다.
+	Dark	다크
+	Dart constants for Flutter…	Flutter용 Dart 상수…
+	Dash	대시
+	Dash cap	대시 끝 모양
+	Dashboard	대시보드
+	Dashes	대시
+	Dashes take numbers separated by commas	대시는 쉼표로 구분한 숫자로 입력하세요
+	Dashes take numbers separated by semicolons	대시는 세미콜론으로 구분한 숫자로 입력
+	Database	데이터베이스
+	Date created	만든 날짜
+	Dec	12월
+	Decoration	장식
+	Decoration style	장식 스타일
+	Deep select	깊은 선택
+	Default content	기본 콘텐츠
+	Default model	기본 모델
+	Default value (the top-left variant)	기본값(왼쪽 위 배리언트)
+	Delay	지연
+	Delete category (its annotations stay)	카테고리 삭제(주석은 유지됨)
+	Delete collection	컬렉션 삭제
+	Delete comment	댓글 삭제
+	Delete folder	폴더 삭제
+	Delete folder…	폴더 삭제…
+	Delete group	그룹 삭제
+	Delete layer	레이어 삭제
+	Delete mode	모드 삭제
+	Delete page	페이지 삭제
+	Delete preset	프리셋 삭제
+	Delete property	속성 삭제
+	Delete results	결과 삭제
+	Delete the folder {name}?	{name} 폴더를 삭제할까요?
+	Delete the style (layers keep their values)	스타일 삭제(레이어는 값을 유지함)
+	Delete this chat	이 채팅 삭제
+	Delete thread	스레드 삭제
+	Delete variable	변수 삭제
+	Delete {name}	{name} 삭제
+	Delete “{name}”? This can't be undone.	"{name}"을(를) 삭제할까요? 되돌릴 수 없음.
+	Deleted comment	댓글 삭제됨
+	Deleted layer	레이어 삭제됨
+	Deleted the template “{name}”	“{name}” 템플릿 삭제됨
+	Density	밀도
+	Deny	거부
+	Dependencies	종속성
+	Describe how and when to use this component	이 컴포넌트를 언제 어떻게 쓰는지 설명
+	Describe the icon or vector, then choose Make an editable icon.	아이콘이나 벡터를 설명한 뒤 ‘편집 가능한 아이콘 만들기’를 선택하세요.
+	Describe what changed	변경 내용 설명
+	Describe what to design… @ names a layer, / adds a skill	디자인할 내용을 설명하세요… @는 레이어 지정, /는 스킬 추가
+	Description (optional)	설명(선택 사항)
+	Design	디자인
+	Design a sign-in screen for a mobile app	모바일 앱 로그인 화면 디자인
+	Design file	디자인 파일
+	Design files	디자인 파일
+	Design fixes	디자인 수정 사항
+	Design it's a version of	이 디자인의 원본 디자인
+	Design panel	디자인 패널
+	Design system map	디자인 시스템 맵
+	Design system starter	디자인 시스템 시작 키트
+	Design system: keep whether this file goes without one	디자인 시스템: 이 파일에서 사용하지 않기로 한 설정 유지
+	Design system: make the 00 · Design System page	디자인 시스템: 00 · Design System 페이지 만들기
+	Design system: read the 00 · Design System page	디자인 시스템: 00 · Design System 페이지 읽기
+	Design tokens (DTCG)…	디자인 토큰(DTCG)…
+	Desktop	데스크톱
+	Destination	대상
+	Detach alias	별칭 분리
+	Detach calculation	계산 분리
+	Detach instance	인스턴스 분리
+	Detach property	속성 분리
+	Detach style	스타일 분리
+	Detach styles	스타일 분리
+	Detach variable	변수 분리
+	Detached	분리됨
+	Dev resources	개발 리소스
+	Developer Mode	개발자 모드
+	Developer Mode only inspects: switch to Design (Shift+D) to edit	개발자 모드는 검사 전용입니다. 편집하려면 디자인(Shift+D)으로 전환하세요
+	Developer Mode only inspects: the layers were not renamed.	개발자 모드에서는 검사만 가능하므로 레이어 이름을 바꾸지 않았습니다.
+	Developer Mode only inspects: the vector was not placed.	개발자 모드에서는 검사만 가능하므로 벡터를 배치하지 않았습니다.
+	Developer Mode: the agent reads the design and gives code, but doesn't change it.	개발자 모드에서 에이전트는 디자인을 읽고 코드를 제시하며 디자인을 변경하지 않습니다.
+	Development	개발
+	Device	기기
+	Device at 100%	기기 100%
+	Discard suggestion	제안 버리기
+	Disconnect from code	코드 연결 해제
+	Disconnected. Reconnecting…	연결 끊김. 다시 연결 중…
+	Disconnected. Your edits stay here and sync when the connection returns. Reconnecting…	연결 끊김. 편집 내용은 여기에 남아 있다가 연결이 돌아오면 동기화됨. 다시 연결 중…
+	Discretionary ligatures	선택적 합자
+	Dispersion	분산
+	Dissolve	디졸브
+	Distribute and tidy	분포 및 정돈
+	Distribute horizontal spacing	수평 간격 균등 분포
+	Distribute vertical spacing	수직 간격 균등 분포
+	Divider	구분선
+	Documentation link	문서 링크
+	Don't show this again	다시 표시 안 함
+	Don't truncate	자르지 않음
+	Done editing	편집 완료
+	Dotted tape	점선 테이프
+	Double-click a text layer's left or right edge	텍스트 레이어의 왼쪽 또는 오른쪽 가장자리를 더블클릭
+	Double-click an edge of an auto layout frame	자동 레이아웃 프레임의 가장자리를 더블클릭
+	Double-click to reset this adjustment	두 번 클릭해 이 조정값 초기화
+	Down	아래
+	Download a copy	사본 다운로드
+	Download an icon library to search its icons and place them in your design.	아이콘 라이브러리를 다운로드하면 아이콘을 검색해 디자인에 배치할 수 있음.
+	Downloading… {percent}%	다운로드 중… {percent}%
+	Drag files here, or choose Move to folder in a file's menu.	파일을 여기로 드래그하거나 파일 메뉴에서 ‘폴더로 이동’을 선택하세요.
+	Drag the stroke to add a width point	선을 드래그해 너비 점 추가
+	Drag to move	드래그해 이동
+	Draw a frame	프레임 그리기
+	Draw a settings gear icon with rounded strokes	선 끝이 둥근 설정용 톱니바퀴 아이콘 그리기
+	Draw an icon here	여기에 아이콘을 그리세요
+	Draw an icon's shape to find icons like it.	아이콘 모양을 그려 비슷한 아이콘을 찾으세요.
+	Draw the description as an icon whose points and strokes stay editable, without sending it to the agent	설명을 에이전트에 보내지 않고 점과 선을 편집할 수 있는 아이콘으로 그리기
+	Drawing area	그리기 영역
+	Drawing tools	그리기 도구
+	Drop a .figcraft, .fig, .jam, .sketch, .json, .svg or image file.	.figcraft, .fig, .jam, .sketch, .json, .svg 또는 이미지 파일을 놓으세요.
+	Drop shadow	드롭 섀도
+	Drop to add audio	놓아서 오디오 추가
+	Drop to import	놓아서 가져오기
+	Drop to open	놓아서 열기
+	Drop to use this image	놓아서 이 이미지 사용
+	Dropped image	끌어다 놓은 이미지
+	Dual-licensed MIT OR Apache-2.0. Made by the ArtCraft team and community.	MIT 또는 Apache-2.0 이중 라이선스. ArtCraft 팀과 커뮤니티가 만듦.
+	Duo	2색
+	Duotone	듀오톤
+	Duplicate by dragging	드래그해 복제
+	Duplicate group	그룹 복제
+	Duplicate mode	모드 복제
+	Duplicate page	페이지 복제
+	Duration	지속 시간
+	Dynamic stroke frequency	동적 선 주파수
+	Dynamic stroke smoothing	동적 선 매끄럽게
+	Dynamic stroke wiggle	동적 선 흔들림
+	Each frame must have exactly one direct visible text child.	각 프레임의 바로 아래에 보이는 텍스트 레이어가 정확히 하나씩 있어야 합니다.
+	Each library downloads once from the npm registry and stays on this computer.	각 라이브러리는 npm 레지스트리에서 한 번 다운로드되어 이 컴퓨터에 남음.
+	Easing	이징
+	Edge strokes	가장자리 선
+	Edit as an expression	수식으로 편집
+	Edit calculation	계산식 편집
+	Edit colour	색상 편집
+	Edit comment	댓글 편집
+	Edit dev resource	개발 리소스 편집
+	Edit in PhotoCraft	PhotoCraft에서 편집
+	Edit link	편집 링크
+	Edit link copied	편집 링크 복사됨
+	Edit padding on all sides	모든 면의 패딩 편집
+	Edit property	속성 편집
+	Edit stop color	정지점 색상 편집
+	Edit style	스타일 편집
+	Edit the description and scope in the parent collection.	상위 컬렉션에서 설명과 범위를 편집하세요.
+	Edit variable	변수 편집
+	Edit variables	변수 편집
+	Edit with the builder	빌더로 편집
+	Edited {when}	{when} 편집
+	Editing matching layers in all variants	모든 배리언트에서 일치하는 레이어 편집 중
+	Editing one variant at a time	한 번에 배리언트 하나씩 편집 중
+	Effect settings	효과 설정
+	Effect style	효과 스타일
+	Effect styles	효과 스타일
+	Elasticity	탄성
+	Elbow	꺾은선
+	Ellipses	타원
+	Else	그 외
+	Else if	그 외 조건
+	Embed CMYK profile	CMYK 프로필 포함
+	Embed code copied	임베드 코드 복사됨
+	Embedded profile	포함된 프로필
+	Empty	비어 있음
+	Empty. Drag in it to draw an icon's shape; the icons most like it come first.	비어 있음. 안쪽을 드래그해 아이콘 모양을 그리세요. 가장 비슷한 아이콘부터 표시됩니다.
+	End	끝
+	End point	끝점
+	End the `let` line with `;`	`let` 줄을 `;`로 끝내세요
+	End vote	투표 종료
+	End with the value to draw	마지막에 그릴 값을 입력하세요
+	Endpoint	엔드포인트
+	Ends the session; everyone keeps their copy	세션을 종료함. 각자의 사본은 그대로 유지됨
+	Enter / Shift+Enter	Enter / Shift+Enter
+	Enter a folder name	폴더 이름 입력
+	Enter an explicit whole pixel number from 0 to 466; width and height must be positive.	0~466 범위의 정수 픽셀 값을 직접 입력하세요. 너비와 높이는 양수여야 합니다.
+	Enter every integer pixel field explicitly; cells must fit and be ordered left to right.	모든 픽셀 입력란에 정수를 직접 입력하세요. 셀이 영역을 벗어나지 않도록 왼쪽에서 오른쪽 순서로 배치하세요.
+	Enter the address of a figcraft-server and press Browse to see the plugins it offers.	figcraft-server 주소를 입력하고 찾아보기를 눌러 제공되는 플러그인을 확인하세요.
+	Enter to save · Esc to cancel	Enter로 저장 · Esc로 취소
+	Esc	Esc
+	Essential	기본
+	Every animated layer's keyframes, easing and clips, for developers	모든 애니메이션 레이어의 키프레임, 이징, 클립 정보(개발자용)
+	Every component has a description and a documentation link.	모든 컴포넌트에 설명과 문서 링크가 있습니다.
+	Every conflict has a choice.	모든 충돌에 선택 사항이 있음.
+	Every file on a server you run, with its key	직접 운영하는 서버의 모든 파일(키 사용)
+	Every frame of the timeline at its frame rate, as a WebM video	타임라인의 모든 프레임을 원래 프레임 속도로 담은 WebM 비디오
+	Every top-level frame already starts a flow	모든 최상위 프레임이 이미 플로우를 시작함
+	Everyone who reaches this server can open these files while they are shared.	이 서버에 연결하는 사람은 누구나 공유 중인 이 파일들을 열 수 있음.
+	Everything runs without asking; files stay in the folders agents may use	모든 작업을 확인 없이 실행하며, 파일은 에이전트에게 허용된 폴더 안에 유지됩니다
+	Exact envelope	정확한 외곽
+	Exact only	정확한 것만
+	Exact opacity (4 then 5: 45%)	정확한 불투명도(4 다음 5: 45%)
+	Exclude	제외
+	Excluded	제외됨
+	Excluded from layout	레이아웃에서 제외됨
+	Excludes	제외
+	Exit focus view (Esc)	포커스 보기 종료(Esc)
+	Expand	펼치기
+	Expand the interface	인터페이스 펼치기
+	Expanded	자세하게
+	Explain the spacing, colours and type of the selection	선택 항목의 간격, 색상, 서체 설명하기
+	Explicitly choose the ACTIVE frame. The other frame is AOD.	활성(ACTIVE) 프레임을 직접 선택하세요. 다른 프레임은 AOD에 사용됩니다.
+	Export GIF	GIF 내보내기
+	Export all	모두 내보내기
+	Export as GIF	GIF로 내보내기
+	Export as MP4 video	MP4 비디오로 내보내기
+	Export as WebM video	WebM 비디오로 내보내기
+	Export assets	에셋 내보내기
+	Export at {fps} fps	{fps}fps로 내보내기
+	Export frames and layers as PNG, JPG, SVG or PDF	프레임과 레이어를 PNG, JPG, SVG 또는 PDF로 내보내기
+	Export page as PNG	페이지를 PNG로 내보내기
+	Export report	내보내기 보고서
+	Export selection	선택 항목 내보내기
+	Export settings	내보내기 설정
+	Export to folder…	폴더로 내보내기…
+	Export variables	변수 내보내기
+	Export video	비디오 내보내기
+	Export {name}	{name} 내보내기
+	Exported as a copy; this document is unchanged	사본으로 내보냈습니다. 이 문서는 변경되지 않았습니다
+	Exported assets	내보낸 에셋
+	Exported selection	선택 항목 내보내기 완료
+	Exported {file}	{file} 내보냄
+	Exported {name}	{name} 내보냄
+	Exported {name}. The CSV import can't read all of it back: see the export report.	{name} 내보내기 완료. CSV 가져오기로는 일부 데이터를 다시 읽을 수 없습니다. 내보내기 보고서를 확인하세요.
+	Exporting GIF: frame {drawn} of {all}	GIF 내보내는 중: 프레임 {drawn}/{all}
+	Exporting GIF…	GIF 내보내는 중…
+	Exporting video: frame {drawn} of {all}	비디오 내보내는 중: 프레임 {drawn}/{all}
+	Exporting video…	비디오 내보내는 중…
+	Expose properties to instances	인스턴스에 속성 노출
+	Expression	수식
+	Extend collection	컬렉션 확장
+	Extends "{name}": overridden values are marked	"{name}" 확장: 재정의된 값은 표시됨
+	Extra fine	아주 가늘게
+	Extra large	아주 크게
+	Extra thick	아주 굵게
+	Eye	눈
+	F	F
+	Fade	페이드
+	False	거짓
+	Fan out	부채꼴로 펼치기
+	Feb	2월
+	Fetching from the server…	서버에서 가져오는 중…
+	FigCraft connects to these servers for it, and the libraries' components, styles and variables can reach your document. Install only plugins you trust.	FigCraft가 플러그인을 대신해 이 서버들에 연결하면 라이브러리의 컴포넌트, 스타일, 변수가 문서에 들어올 수 있습니다. 신뢰하는 플러그인만 설치하세요.
+	FigCraft couldn't open its window: {error}	FigCraft 창을 열 수 없음: {error}
+	FigCraft doesn't support every feature of these files yet. The notes list what was left out or changed in the imported copy; the original file is unchanged.	FigCraft는 아직 이 파일의 모든 기능을 지원하지 않습니다. 참고 사항에는 가져온 사본에서 빠지거나 바뀐 내용이 나와 있으며, 원본 파일은 바뀌지 않습니다.
+	FigCraft makes each request for it ({methods}), without your cookies or sign-ins, and follows no redirects. It can send what is in your document to these hosts, and what it reads can reach your document. Import only plugins you trust.	FigCraft가 플러그인을 대신해 요청({methods})을 보냅니다. 쿠키나 로그인 정보를 사용하지 않으며 리디렉션을 따르지 않습니다. 플러그인이 문서 내용을 이 호스트들에 보낼 수 있고, 읽어 온 내용이 문서에 들어올 수도 있습니다. 신뢰하는 플러그인만 가져오세요.
+	FigCraft makes each request for it ({methods}), without your cookies or sign-ins, and follows no redirects. What it reads can reach your document. Import only plugins you trust.	FigCraft는 쿠키나 로그인 정보 없이 직접 요청({methods})하며 리디렉션을 따르지 않음. 읽어 온 내용은 문서에 반영될 수 있음. 신뢰하는 플러그인만 가져오세요.
+	FigCraft makes each request for it, without your cookies or sign-ins, and follows no redirects. What it reads can reach your document. Install only plugins you trust.	FigCraft가 플러그인을 대신해 요청을 보냅니다. 쿠키나 로그인 정보를 사용하지 않으며 리디렉션을 따르지 않습니다. 읽어 온 내용이 문서에 들어올 수 있습니다. 신뢰하는 플러그인만 설치하세요.
+	FigCraft stopped because of an internal error.	내부 오류로 FigCraft가 중지됨.
+	FigCraft tried {apis}, then again with lower requirements on the power-saving GPU. Updating the graphics driver often helps.	FigCraft에서 {apis}을(를) 시도한 뒤 저전력 GPU에서 요구 사항을 낮춰 다시 시도했습니다. 그래픽 드라이버를 업데이트하면 해결되는 경우가 많습니다.
+	File ID copied	파일 ID 복사됨
+	File located: it keeps its folder and favorite	파일을 찾았습니다. 폴더와 즐겨찾기 설정은 유지됩니다
+	File name	파일 이름
+	File not found	파일을 찾을 수 없습니다.
+	File published	파일 게시됨
+	Files and network ask first	파일과 네트워크는 먼저 묻기
+	Files aren't end-to-end encrypted: the server's operator can read them.	파일은 종단 간 암호화되지 않음: 서버 운영자가 읽을 수 있음.
+	Files on a server	서버의 파일
+	Files on a server…	서버의 파일…
+	Files you open or save show up here, and stay here when they leave Recents.	열거나 저장한 파일은 여기에 표시되며 최근 목록에서 사라져도 여기에 남습니다.
+	Fill	채우기
+	Fill (fr)	채우기(fr)
+	Fill container	컨테이너에 맞춤
+	Fill this with realistic content	실제 같은 콘텐츠로 채우기
+	Fill window	창 채우기
+	Fills	채우기
+	Filter and sort	필터 및 정렬
+	Filter fonts	글꼴 필터링
+	Filter this page	이 페이지 필터링
+	Final node	최종 노드
+	Find and replace	찾기 및 바꾸기
+	Find by drawing	그림을 그려 찾기
+	Find hard-coded values	하드 코딩된 값 찾기
+	Find layers	레이어 찾기
+	Fine	가늘게
+	Finish editing and close previews before exporting.	내보내기 전에 편집을 마치고 미리보기를 닫으세요.
+	Finish the other native dialog before saving.	저장하기 전에 다른 시스템 대화 상자에서 작업을 마치세요.
+	Fire emote	불꽃 이모트
+	Firewall	방화벽
+	First	처음
+	First commit	첫 커밋
+	First on top	처음 항목을 위에
+	Fit device to window	기기를 창에 맞춤
+	Fit to contents	콘텐츠에 맞춤
+	Fit to text	텍스트에 맞추기
+	Fit to window	창에 맞춤
+	Fit width	너비에 맞춤
+	Fix the type hierarchy	타이포그래피 계층 수정
+	Fixed gap	고정 간격
+	Fixed size	고정 크기
+	Flatten	평면화
+	Flip gradient	그라디언트 반전
+	Flip horizontal	가로로 뒤집기
+	Flip text to the other side	텍스트를 반대쪽으로 뒤집기
+	Flip vertical	세로로 뒤집기
+	Flip width profile	너비 프로필 뒤집기
+	Flow chart	순서도
+	Flow starting point	플로우 시작점
+	Flow starting point on {frame}	{frame}의 플로우 시작점
+	Flow starting points	플로우 시작점
+	Flowchart	순서도
+	Flows	플로우
+	Flutter: 1x, 2x and 3x	Flutter: 1x, 2x, 3x
+	Focus	집중
+	Focus view	포커스 보기
+	Fold autosaves	자동 저장 접기
+	Fold branches	가지 접기
+	Fold group	그룹 접기
+	Folder already exists. Choose a different name.	폴더가 이미 있습니다. 다른 이름을 선택하세요.
+	Folder name	폴더 이름
+	Folder name is too long. Choose a shorter name.	폴더 이름이 너무 깁니다. 더 짧은 이름을 선택하세요.
+	Folder: click to collapse	폴더: 클릭해 접기
+	Folder: click to expand	폴더: 클릭해 펼치기
+	Folders	폴더
+	Folders changed in another window	다른 창에서 폴더가 변경됨
+	Folders not saved	폴더를 저장하지 못함
+	Follow	따라가기
+	Follow agent	에이전트 따라가기
+	Follow on the canvas	캔버스에서 따라가기
+	Follow when someone spotlights	누군가 스포트라이트를 켜면 따라가기
+	Follow {name}	{name} 따라가기
+	Following	따라가는 중
+	Following spotlights off: your view stays when someone spotlights	스포트라이트 따라가기 꺼짐. 누군가 스포트라이트를 켜도 현재 화면이 유지됩니다
+	Following spotlights on	스포트라이트 따라가기 켜짐
+	Following {name} · {key} to stop	{name} 따라가는 중 · {key}로 중지
+	Font not installed	글꼴이 설치되지 않음
+	Font style	글꼴 스타일
+	Fonts from this computer show here once text uses them	이 컴퓨터의 글꼴은 텍스트에 사용하면 여기에 표시됩니다
+	For one person, once: it carries a secret, so send it to them alone. They need FigCraft 0.19.0 or later.	한 사람만 한 번 사용할 수 있습니다. 비밀 정보가 포함되어 있으니 당사자에게만 보내세요. 상대방에게는 FigCraft 0.19.0 이상이 필요합니다.
+	Forget on this computer	이 컴퓨터에서 기록 지우기
+	Formal	격식 있게
+	Formal to casual	격식 있는 말투에서 편안한 말투로
+	Format	형식
+	Format description	형식 설명
+	Four screens of a trail app with components and a prototype flow	컴포넌트와 프로토타입 흐름이 포함된 트레일 앱 화면 4개
+	Frame outlines off	프레임 윤곽선 끄기
+	Frame outlines on	프레임 윤곽선 켜기
+	Frame selection	선택 항목을 프레임으로 감싸기
+	Frame to export: {name}	내보낼 프레임: {name}
+	Frame tools	프레임 도구
+	Frame {start} isn't in this file: presenting from the start.	이 파일에 {start} 프레임이 없어 처음부터 프레젠테이션을 시작합니다.
+	Frames	프레임
+	Frames per second	초당 프레임 수
+	Frames with animation on this page:	이 페이지에서 애니메이션이 있는 프레임:
+	Free fonts come from Google Fonts and Noto, through jsDelivr and GitHub. Each file is checked against the font index before it is installed into the font folder the Craft apps share. Nothing is downloaded until you allow it.	무료 글꼴은 jsDelivr와 GitHub를 통해 Google Fonts와 Noto에서 가져옴. 각 파일은 Craft 앱이 함께 쓰는 글꼴 폴더에 설치되기 전에 글꼴 색인과 대조됨. 허용하기 전에는 아무것도 다운로드하지 않음.
+	From colour	시작 색상
+	From the library "{name}": read-only	라이브러리 "{name}"에서 가져옴: 읽기 전용
+	From {name}	{name}에서
+	From {server}	{server}에서
+	Frost	서리
+	Gap	간격
+	Gap between columns	열 사이 간격
+	Gap between items	항목 사이 간격
+	Gap between rows	행 사이 간격
+	Generating code…	코드 생성 중…
+	Get a key	키 받기
+	Getting started	시작하기
+	Getting the icons ready to compare with your drawing…	그림과 비교할 아이콘을 준비하는 중…
+	Give me the React code for the selection	선택 항목의 React 코드 보여 주기
+	Give the address of a server open to the public, or a server's address with its key (`figcraft-server key` prints it).	공개 서버의 주소나 키가 포함된 서버 주소를 입력하세요(`figcraft-server key`로 확인).
+	Go	Go
+	Go back to the current version to use focus view	집중 보기를 사용하려면 현재 버전으로 돌아가세요
+	Go to main component	메인 컴포넌트로 이동
+	Go to {name}	{name}(으)로 이동
+	Grab bag	무작위 모음
+	Gradient	그라디언트
+	Gradient type	그라디언트 유형
+	Graph paper	모눈종이
+	GraphQL	GraphQL
+	Greyscale components and two example screens to sketch a flow with	흐름을 구상할 수 있는 회색 음영 컴포넌트와 예시 화면 2개
+	Grid	그리드
+	Grid ({size})	그리드({size})
+	Grid style	격자 스타일
+	Grid styles	그리드 스타일
+	Grid tape	그리드 테이프
+	Grid {size}	그리드 {size}
+	Group name	그룹 이름
+	Group selection	선택 항목 그룹화
+	Guidelines	가이드라인
+	Gutter	거터
+	HTML	HTML
+	HWHD09 · 466 × 466 · native reference resources only; not Huawei HWT.	HWHD09 · 466 × 466 · 기본 참조 리소스만 포함. Huawei HWT는 지원되지 않음.
+	Hand tool	손 도구
+	Hanging list	내어쓰기 목록
+	Hanging punctuation	문장 부호 내어쓰기
+	Hard light	하드 라이트
+	Hard-coded values that match a variable or style: {n}	변수 또는 스타일과 일치하는 하드 코딩된 값: {n}개
+	Heart emote	하트 이모트
+	Heart stamp	하트 스탬프
+	Help and resources	도움말 및 리소스
+	Help page	도움말 페이지
+	Here: {names}	참여 중: {names}
+	Hex	16진수
+	Hex, stop {n}	16진수, 정지점 {n}
+	Hidden layers left out of outline mode	윤곽선 모드에서 숨겨진 레이어 제외
+	Hidden layers shown in outline mode	윤곽선 모드에서 숨겨진 레이어 표시
+	Hide UI	UI 숨기기
+	Hide contents	콘텐츠 숨기기
+	Hide from exports	내보내기에서 제외
+	Hide from publishing	게시에서 숨기기
+	Hide raw tool details	도구의 원시 세부 정보 숨기기
+	Hide section contents	섹션 콘텐츠 숨기기
+	Hide these tips (Getting started in the Help menu shows them again)	팁 숨기기(도움말 메뉴의 시작하기에서 다시 표시)
+	Hide when publishing	게시할 때 숨기기
+	Highlight layers on hover	마우스를 올리면 레이어 강조
+	Highlighter	형광펜
+	Hold	길게 누르기
+	Hold Alt	Alt 누른 채로
+	Hold Alt+Z	Alt+Z 누른 채로
+	Hold Ctrl	Ctrl 누른 채로
+	Hold Space while dragging	드래그하는 동안 Space 누르기
+	Hold Y	Y 누르고 있기
+	Hold Z	Z 누른 채로
+	Hold ⌃ or ⌘	⌃ 또는 ⌘ 누른 채로
+	Hold ⌥	⌥ 누른 채로
+	Hold ⌥Z	⌥Z 누른 채로
+	Horizontal align	가로 정렬
+	Horizontal center	가로 가운데
+	Horizontal hex	가로 육각형
+	Horizontal padding	가로 패딩
+	Horizontal spacing	가로 간격
+	Hosted by {operator}	운영: {operator}
+	Hover a layer to see its properties	레이어에 마우스를 올려 속성 보기
+	Hover other layers to measure the distance	다른 레이어에 마우스를 올려 거리 측정
+	How many versions of the design to build	만들 디자인 버전 수
+	Hug	맞춤
+	Hug contents	내용에 맞춤
+	Huge	매우 크게
+	Icon components on a 24 px grid with keylines and a size preview	키라인과 크기 미리 보기가 포함된 24px 격자의 아이콘 컴포넌트
+	Icon set starter	아이콘 세트 시작 키트
+	Icons	아이콘
+	Idea sticker	아이디어 스티커
+	If	조건
+	If it keeps happening, please report it at {link} with this message.	계속 발생하면 이 메시지와 함께 {link}에 알려 주세요.
+	If the host has to let you in, read them this code: {code}	호스트의 입장 승인이 필요하면 다음 코드를 읽어 주세요: {code}
+	If {condition}	조건: {condition}
+	Ignore auto layout (absolute position)	자동 레이아웃 무시(절대 위치)
+	Ignore overlapping layers	겹치는 레이어 무시
+	Ignore unsupported	지원되지 않는 항목 무시
+	Image quality	이미지 품질
+	Image tape	이미지 테이프
+	Images to place: {n}	배치할 이미지: {n}개
+	Image…	이미지…
+	Import SVG assets as groups	SVG 에셋을 그룹으로 가져오기
+	Import into this mode…	이 모드로 가져오기…
+	Import path	가져오기 경로
+	Import plugin	플러그인 가져오기
+	Import plugin from manifest	매니페스트에서 플러그인 가져오기
+	Import plugin from manifest…	매니페스트에서 플러그인 가져오기…
+	Import report	가져오기 보고서
+	Import source SVG appearances…	원본 SVG의 모양 가져오기…
+	Import variables	변수 가져오기
+	Imported document	가져온 문서
+	Imported {name}	{name} 가져옴
+	In $/1M	입력 $/1M
+	In an instance, this comes from the main component	인스턴스에서는 메인 컴포넌트의 값을 사용함
+	In code	코드에서
+	In the browser you can join sessions the desktop app hosts and files on a FigCraft server. A page opened over https reaches other computers only through wss:// links (a server behind TLS).	브라우저에서는 데스크톱 앱이 호스팅하는 세션과 FigCraft 서버의 파일에 참여할 수 있음. https로 연 페이지는 wss:// 링크(TLS 뒤의 서버)를 통해서만 다른 컴퓨터에 연결됨.
+	In this file	이 파일에서
+	In use	사용 중
+	Include bounding box	경계 상자 포함
+	Include id attribute	id 속성 포함
+	Included	포함됨
+	Included in layout	레이아웃에 포함됨
+	Individual corners	개별 모서리
+	Individual padding	개별 안쪽 여백
+	Individual strokes	개별 선
+	Ink	잉크
+	Inner shadow	내부 그림자
+	Insert instance	인스턴스 삽입
+	Inserted	삽입됨
+	Inspect	검사
+	Inspect document	문서 검사
+	Inspect layer	레이어 검사
+	Inspect layer #{id}	레이어 #{id} 검사
+	Inspect the layer under the pointer: size, colours, typography	포인터 아래 레이어 검사: 크기, 색상, 타이포그래피
+	Inspected document	문서 검사 완료
+	Inspected layer	레이어 검사 완료
+	Inspected layer #{id}	레이어 #{id} 검사 완료
+	Install	설치
+	Install plugin	플러그인 설치
+	Installed	설치됨
+	Installed fonts	설치된 글꼴
+	Installed {name}	{name} 설치됨
+	Installed, not signed in. Sign in with:	설치됨, 로그인 안 됨. 다음으로 로그인:
+	Installing…	설치 중…
+	Instance	인스턴스
+	Instance properties	인스턴스 속성
+	Instance swap	인스턴스 교체
+	Instance swap (no other component)	인스턴스 교체(다른 컴포넌트 없음)
+	Instances	인스턴스
+	Instant	즉시
+	Instructions	지침
+	Instructions the agent follows for a kind of work. Type / in the box to add one to a request; the agent also loads one when it fits.	에이전트가 특정 작업에 따르는 지침. 요청에 추가하려면 입력란에 /를 입력하세요. 알맞을 때는 에이전트가 직접 불러오기도 함.
+	Integrations	연동
+	Interaction	인터랙션
+	Interactions	인터랙션
+	Interface design and prototyping. A free, open-source, clean-room design tool written from scratch in Rust, part of the ArtCraft Crafting Apps.	인터페이스 디자인과 프로토타이핑. Rust로 처음부터 작성한 무료 오픈 소스 클린룸 디자인 도구이며 ArtCraft Crafting Apps의 하나.
+	Interface size	인터페이스 크기
+	Internal storage	내부 저장소
+	Intersects	교차
+	Invalid color	잘못된 색상
+	Invert zoom direction	확대/축소 방향 반전
+	Invite link	초대 링크
+	Invite link ({access})	초대 링크({access})
+	Invite link copied	초대 링크 복사됨
+	Invite to comment	댓글 작성자로 초대
+	Invite to edit	편집자로 초대
+	Invite to view	뷰어로 초대
+	It asks permission to enable team libraries from:	다음 위치의 팀 라이브러리를 활성화할 권한을 요청합니다:
+	It asks permission to read from the web:	웹에서 읽기 권한을 요청함:
+	It asks permission to send data to and read from the web:	다음 웹 주소로 데이터를 보내고 읽어 올 권한을 요청합니다:
+	It asks permission to:	다음 권한을 요청함:
+	It lasts until FigCraft closes: preferences aren't kept here	여기에는 환경 설정이 저장되지 않아 FigCraft를 닫을 때까지만 유지됩니다
+	Its folder and favorite are forgotten; the file stays on your disk, and opening it again brings it back.	폴더와 즐겨찾기 정보가 사라집니다. 파일은 디스크에 남아 있으며 다시 열면 목록에 표시됩니다.
+	JSON	JSON
+	Jan	1월
+	JavaScript	JavaScript
+	Join	참여
+	Join code copied	참여 코드 복사됨
+	Join code or invite link	참여 코드 또는 초대 링크
+	Join live session	라이브 세션 참여
+	Join us on Discord	Discord에서 함께하기
+	Join with a code	코드로 참여
+	Joined	참여함
+	Joined {file}	{file}에 참여함
+	Joining live session…	라이브 세션에 참여하는 중…
+	Joining…	참여하는 중…
+	Journey and site map	여정 및 사이트맵
+	Jul	7월
+	Jun	6월
+	Just now	방금
+	Justify	양쪽 정렬
+	Kanban board	칸반 보드
+	Keep a measurement on the canvas for developers	개발자를 위해 캔버스에 측정 유지
+	Keep appearance	모양 유지
+	Keep appearance converts every color value to {profile} so colors look the same. Keep values leaves the numbers as they are, so colors shift.	"모양 유지"는 모든 색상 값을 {profile}(으)로 변환해 색이 똑같아 보이게 함. "값 유지"는 숫자를 그대로 두므로 색이 달라짐.
+	Keep moved layers out of the frame under the pointer	이동한 레이어를 포인터 아래 프레임에 넣지 않기
+	Keep partial import	일부 가져오기 유지
+	Keep shader code under {max} characters	셰이더 코드를 {max}자 미만으로 작성하세요
+	Keep this window's	이 창의 설정 유지
+	Keep this window's, replacing the other window's changes, or use the other window's, giving up this window's.	이 창의 설정을 유지하면 다른 창의 변경 사항을 덮어씁니다. 다른 창의 설정을 사용하면 이 창의 변경 사항을 잃게 됩니다.
+	Keep tool selected after use	사용 후에도 도구 선택 유지
+	Keep unsaved files when quitting	종료할 때 저장하지 않은 파일 유지
+	Keep values	값 유지
+	Keep words whole (Korean)	단어 단위로 줄바꿈(한국어)
+	Key/Gamepad	키/게임패드
+	Key/Gamepad release	키/게임패드 버튼을 놓을 때
+	Key/Gamepad release {key}	키/게임패드 버튼 {key}을(를) 놓을 때
+	Key/Gamepad {key}	키/게임패드 {key}
+	Keyboard shortcuts	키보드 단축키
+	Kits	키트
+	Kotlin	Kotlin
+	Landing page	랜딩 페이지
+	Large text	큰 텍스트
+	Lasso select	올가미 선택
+	Last change: {note}	마지막 변경: {note}
+	Last check · Active files {active}/{files} · Connections {total}	마지막 확인 · 활성 파일 {active}/{files} · 연결 {total}개
+	Last commit	마지막 커밋
+	Last modified	마지막 수정
+	Last on top	마지막 항목을 위에
+	Last saved to the server {when}	{when} 서버에 마지막으로 저장됨
+	Laugh emote	웃음 이모트
+	Layer #{id}	레이어 #{id}
+	Layer blur	레이어 흐림
+	Layer name	레이어 이름
+	Layer names	레이어 이름
+	Layer type	레이어 유형
+	Layer {name}: select it	레이어 {name}: 선택
+	Layers are already being renamed.	이미 레이어 이름을 바꾸는 중입니다.
+	Layers in an instance take their position from the main component	인스턴스 안의 레이어는 메인 컴포넌트의 위치를 따름
+	Layers keyed: {count}	키프레임을 설정한 레이어: {count}개
+	Layers put in fill the slot	추가한 레이어로 슬롯 채우기
+	Layers renamed: {n}	이름을 바꾼 레이어: {n}개
+	Layout grid	레이아웃 그리드
+	Layout grid settings	레이아웃 그리드 설정
+	Layout grids	레이아웃 그리드
+	Layout grids off	레이아웃 격자 끄기
+	Layout grids on	레이아웃 격자 켜기
+	Leave session	세션 나가기
+	Leave {name} out of the request	{name}을(를) 요청에서 제외
+	Leaves	잎
+	Leaving the prototype	프로토타입에서 나가기
+	Left & right	왼쪽 및 오른쪽
+	Left out of the shortcuts loaded: {warning}	불러온 단축키에서 제외됨: {warning}
+	Left padding	왼쪽 안쪽 여백
+	Left side	왼쪽
+	Left side width	왼쪽 너비
+	Left to right	왼쪽에서 오른쪽
+	Let AI agents use this window	AI 에이전트가 이 창을 사용하도록 허용
+	Let in	입장 허용
+	Let people on other networks join	다른 네트워크에서도 참여 허용
+	Letter case	대소문자
+	Letter spacing	자간
+	Level	수준
+	Libraries in this file	이 파일의 라이브러리
+	Library updates available	라이브러리 업데이트 있음
+	Library: click to collapse	라이브러리: 클릭해 접기
+	Library: click to expand	라이브러리: 클릭해 펼치기
+	Library: its variables are read-only here; edit them in the library file and publish it	라이브러리: 여기서는 변수가 읽기 전용. 라이브러리 파일에서 편집한 뒤 게시하세요
+	Light	라이트
+	Line	선
+	Line arrow	선 화살표
+	Line height	줄 높이
+	Line {line}: {message}	{line}행: {message}
+	Lining figures	높이가 같은 숫자
+	Link copied	링크 복사됨
+	Link copied: it opens the file in FigCraft	링크 복사됨: FigCraft에서 파일을 엶
+	Link copied: it opens the file in the browser	링크 복사됨: 브라우저에서 파일을 엶
+	Link dash and gap	대시와 간격 연동
+	Link docs, code or tickets for developers.	개발자를 위해 문서, 코드, 티켓을 연결하세요.
+	Link frames on the Prototype tab, then present the flow	프로토타입 탭에서 프레임을 연결한 다음 흐름을 실행해 보세요.
+	Link this component to its code component: instances then show your real snippet with their values.	이 컴포넌트를 코드 컴포넌트에 연결하면 인스턴스에 실제 스니펫이 해당 값과 함께 표시됨.
+	Links and codes stop working after	링크 및 코드 만료 시간
+	List assets	에셋 목록 보기
+	List available fonts	사용 가능한 글꼴 목록 보기
+	List spacing	목록 간격
+	List style	목록 스타일
+	Listed assets	에셋 목록 조회 완료
+	Listed available fonts	사용 가능한 글꼴 목록 조회 완료
+	Live session	라이브 세션
+	Live session: emote wheel (let go over one; a tap keeps it open)	실시간 세션: 감정 표현 휠(원하는 항목 위에서 놓으세요. 짧게 누르면 열린 상태로 유지됩니다)
+	Live · {people}	라이브 · {people}
+	Load shortcuts	단축키 불러오기
+	Load shortcuts from a file	파일에서 단축키 불러오기
+	Load skill	스킬 불러오기
+	Load skill "{name}"	"{name}" 스킬 불러오기
+	Load the stored version	저장된 버전 불러오기
+	Loaded comments	댓글 불러옴
+	Loaded font list	글꼴 목록 불러옴
+	Loaded layer details	레이어 세부 정보 불러옴
+	Loaded skill	스킬 불러옴
+	Loaded skill "{name}"	"{name}" 스킬 불러옴
+	Loading images for pasted layers…	붙여넣은 레이어의 이미지를 불러오는 중…
+	Load…	불러오기…
+	Local components	로컬 컴포넌트
+	Local network	로컬 네트워크
+	Local styles	로컬 스타일
+	Local variables	로컬 변수
+	Locate file	파일 찾기
+	Locate file…	파일 찾기…
+	Lock/Unlock	잠금/잠금 해제
+	Look at the canvas after each change	변경할 때마다 캔버스 확인
+	Loop	반복
+	Lowercase	소문자
+	Main	메인
+	Main component deleted	메인 컴포넌트가 삭제됨
+	Main menu	메인 메뉴
+	Main · {n}	메인 · {n}
+	Make a component	컴포넌트 만들기
+	Make a copy to edit	사본을 만들어 편집
+	Make a folder for each client, then drag files onto it.	고객별로 폴더를 만들고 해당 폴더에 파일을 드래그하세요.
+	Make a pricing section with three plans	세 가지 요금제가 있는 가격 섹션 만들기
+	Make an editable icon	편집 가능한 아이콘 만들기
+	Make slot	슬롯으로 만들기
+	Make this responsive with auto layout	자동 레이아웃으로 반응형 만들기
+	Make three variations of this	이것의 변형 세 가지 만들기
+	Manage connections…	연결 관리…
+	Manual input	수동 입력
+	Mar	3월
+	Margin	여백
+	Mark all as read	모두 읽음으로 표시
+	Mark as resolved	해결됨으로 표시
+	Mark as unread	읽지 않음으로 표시
+	Mark as unresolved	미해결로 표시
+	Markdown	Markdown
+	Marker	마커
+	Mask outlines off	마스크 윤곽선 끄기
+	Mask outlines on	마스크 윤곽선 켜기
+	Mass	질량
+	Mass · Stiffness · Damping	질량 · 강성 · 감쇠
+	Match (empty: the whole name)	일치(비우면 이름 전체)
+	Match the colours to the file's styles	색상을 파일의 스타일에 맞추기
+	Matched {n} appearances across {applied} paints. Saved {saved} for future pastes. Unmatched SVG images: {skipped}.	페인트 {applied}개에서 일치하는 모양 {n}개를 찾았습니다. 이후 붙여넣기에 사용할 모양 {saved}개를 저장했습니다. 일치하지 않는 SVG 이미지: {skipped}개.
+	Matching destinations ({n})	일치하는 대상({n})
+	Matching source image appearances…	원본 이미지의 모양을 대조하는 중…
+	Max H	최대 H
+	Max W	최대 W
+	Max lines	최대 줄 수
+	Maximum layers	최대 레이어 수
+	May	5월
+	Measure to the selection	선택 항목까지 측정
+	Measurements	측정
+	Merge into main	메인에 병합
+	Merge regions	영역 병합
+	Merge the branch into the main file (one undo step) and archive it	브랜치를 메인 파일에 병합(실행 취소 한 번)하고 보관
+	Merged	병합됨
+	Milestone	마일스톤
+	Min H	최소 H
+	Min W	최소 W
+	Mind map	마인드맵
+	Minimum layers	최소 레이어 수
+	Minutes	분
+	Mirror angle	각도 대칭
+	Mirror angle and length	각도와 길이 대칭
+	Mirroring	대칭
+	Missing documentation	문서 누락
+	Missing fonts	없는 글꼴
+	Missing layer	레이어 없음
+	Missing libraries	누락된 라이브러리
+	Missing style	스타일 없음
+	Missing variable	변수 없음
+	Miter	마이터
+	Miter angle	마이터 각도
+	Mix	혼합
+	Mixed	혼합
+	Mixed fonts	혼합 글꼴
+	Mixed interactions: click + to replace them	혼합된 인터랙션: +를 클릭해 바꾸기
+	Mobile app	모바일 앱
+	Mobile device	모바일 기기
+	Model: {model}	모델: {model}
+	Mono	단색
+	More instance actions	기타 인스턴스 작업
+	More shapes	모양 더 보기
+	Most like your drawing first.	그린 모양과 가장 비슷한 것부터 표시됩니다.
+	Motion timeline as JSON	모션 타임라인을 JSON으로
+	Motion timeline as WebM video	모션 타임라인을 WebM 비디오로
+	Mouse down	마우스 누름
+	Mouse enter	마우스 진입
+	Mouse leave	마우스 벗어남
+	Mouse up	마우스 뗌
+	Move along the toolbar or the layer rows	도구 모음이나 레이어 행에서 이동
+	Move aside	옆으로 옮기기
+	Move column left	열을 왼쪽으로 이동
+	Move column right	열을 오른쪽으로 이동
+	Move down	아래로 이동
+	Move in	안으로 이동
+	Move layer	레이어 이동
+	Move out	밖으로 이동
+	Move out of any group	그룹 밖으로 이동
+	Move to	이동할 위치
+	Move to folder	폴더로 이동
+	Move to group {group}	{group} 그룹으로 이동
+	Move to new group	새 그룹으로 이동
+	Move tools	이동 도구
+	Move up	위로 이동
+	Move up or down while dragging its label	레이블을 드래그하는 동안 위아래로 이동
+	Move {flow} to frame	{flow} 플로우를 프레임으로 이동
+	Moved from {component} in {library}	{library}의 {component}에서 이동됨
+	Moved layer	레이어 이동됨
+	Moved to {folder}	{folder} 폴더로 이동됨
+	Moved to {name}	{name}(으)로 이동함
+	Multi	다색
+	Multiple documents	여러 문서
+	Music	음악
+	Music volume	음악 볼륨
+	Mute	음소거
+	Mute music	음악 음소거
+	Mute video	동영상 음소거
+	Mute/unmute video	동영상 음소거/음소거 해제
+	Muted	차분하게
+	Name (A–Z)	이름(A–Z)
+	Name suggests ACTIVE; this is not an assignment.	이름으로 보아 ACTIVE로 추정되지만 아직 할당되지 않았습니다.
+	Name the value after `let`	`let` 뒤에 값의 이름을 지정하세요
+	Named instance	명명된 인스턴스
+	Navigate to	이동 대상
+	Neither this document's last changes nor the other unsaved files could be saved.	이 문서의 최근 변경 사항과 저장하지 않은 다른 파일을 모두 저장하지 못했습니다.
+	Nested instance	중첩된 인스턴스
+	New board	새 보드
+	New chat	새 채팅
+	New collection	새 컬렉션
+	New design file	새 디자인 파일
+	New folder	새 폴더
+	New folder…	새 폴더…
+	New from selection	선택 항목으로 새로 만들기
+	New shapes use the selected layer's color	새 모양에 선택한 레이어의 색상 사용
+	New skill	새 스킬
+	Newest first	최신순
+	Next frame	다음 프레임
+	Next match	다음 일치 항목
+	Next or previous control	다음 또는 이전 컨트롤
+	Next ready for dev	다음 개발 준비 완료
+	Next size option	다음 크기 옵션
+	No active sessions	활성 세션 없음
+	No assets exported	내보낸 에셋 없음
+	No assets listed	표시된 에셋 없음
+	No assets: no export settings, icons or images. Add export settings in the Design tab.	에셋 없음: 내보내기 설정, 아이콘, 이미지가 없음. 디자인 탭에서 내보내기 설정을 추가하세요.
+	No available frames	사용 가능한 프레임 없음
+	No boolean variables fit here.	여기에 맞는 불리언 변수가 없음.
+	No boolean variables yet. Create them in Local variables.	아직 불리언 변수가 없음. 로컬 변수에서 만드세요.
+	No branches. A branch is a copy of the file to try changes in, then review and merge.	브랜치 없음. 브랜치는 변경을 시험해 본 뒤 검토하고 병합하는 파일 사본임.
+	No category	카테고리 없음
+	No changes	변경 사항 없음
+	No color of this hue and opacity reaches the contrast needed	이 색조와 불투명도에서 필요한 대비를 충족하는 색상이 없습니다
+	No colour variables fit here.	여기에 맞는 색상 변수가 없음.
+	No colour variables yet. Create them in Local variables.	아직 색상 변수가 없음. 로컬 변수에서 만드세요.
+	No commands	명령 없음
+	No comments	댓글 없음
+	No comments to copy	복사할 댓글 없음
+	No comments yet	아직 댓글 없음
+	No compatibility warnings reported	보고된 호환성 경고 없음
+	No components in this file yet.	이 파일에는 아직 컴포넌트가 없습니다.
+	No components yet. Select layers and press {keys}.	아직 컴포넌트가 없음. 레이어를 선택하고 {keys}를 누르세요.
+	No conflicts.	충돌 없음.
+	No contributor data was built into this copy.	이 사본에는 기여자 데이터가 포함되지 않음.
+	No description	설명 없음
+	No description or documentation link	설명 및 문서 링크 없음
+	No device	기기 없음
+	No documentation link	문서 링크 없음
+	No earlier chats for this file	이 파일의 이전 채팅 없음
+	No easing variables fit here.	여기에 사용할 수 있는 이징 변수가 없습니다.
+	No easing variables yet. Create them in Local variables.	아직 이징 변수가 없습니다. 로컬 변수에서 만드세요.
+	No favorites yet	아직 즐겨찾기가 없습니다
+	No file is deleted from your disk.	디스크에서 삭제되는 파일은 없습니다.
+	No files on this server	이 서버에 파일 없음
+	No files or templates match your search	검색 조건에 맞는 파일이나 템플릿이 없습니다.
+	No fixes applied	적용된 수정 사항 없음
+	No fixes to apply	적용할 수정 사항 없음
+	No folders yet	아직 폴더가 없습니다
+	No fonts	글꼴 없음
+	No fonts match	일치하는 글꼴 없음
+	No function named `{name}`	`{name}` 함수 없음
+	No icons match the search.	검색과 일치하는 아이콘 없음.
+	No input, parameter or value named `{name}`	이름이 `{name}`인 입력, 매개변수 또는 값 없음
+	No insertions or detachments in this period	이 기간에 삽입이나 분리 없음
+	No items	항목 없음
+	No join code here (the server is older than join codes, or this address can't be put in one): share the link instead.	참여 코드 없음(서버가 참여 코드 이전 버전이거나 이 주소를 코드에 담을 수 없음): 대신 링크를 공유하세요.
+	No layer changes to show.	표시할 레이어 변경 사항 없음.
+	No libraries yet. Add a .figcraft file that was published as a library, or paste a team library's link.	아직 라이브러리가 없음. 라이브러리로 게시된 .figcraft 파일을 추가하거나 팀 라이브러리 링크를 붙여 넣으세요.
+	No list	목록 없음
+	No matching adjusted image fills were found. Paste the original design layers first, then choose their source SVG.	일치하는 보정 이미지 채우기를 찾지 못했습니다. 먼저 원본 디자인 레이어를 붙여넣은 다음 해당 레이어의 원본 SVG를 선택하세요.
+	No matching assets	일치하는 에셋 없음
+	No matching comments	일치하는 댓글 없음
+	No matching components	일치하는 컴포넌트 없음
+	No matching destinations	일치하는 대상 없음
+	No matching layers	일치하는 레이어 없음
+	No matching presets	일치하는 사전 설정 없음
+	No matching styles	일치하는 스타일 없음
+	No matching variables	일치하는 변수 없음
+	No mirroring	대칭 없음
+	No model credits were built into this copy.	이 사본에는 모델 크레디트가 포함되지 않음.
+	No notifications	알림 없음
+	No number variables fit here.	여기에 맞는 숫자 변수가 없음.
+	No number variables yet. Create them in Local variables.	아직 숫자 변수가 없음. 로컬 변수에서 만드세요.
+	No other frames on this page	이 페이지에 다른 프레임 없음
+	No other pages	다른 페이지 없음
+	No paints	페인트 없음
+	No plugins on {server}.	{server}에 플러그인이 없음.
+	No plugins yet. Import a development plugin from its figcraft-plugin.json.	아직 플러그인이 없음. figcraft-plugin.json에서 개발용 플러그인을 가져오세요.
+	No preferred components	선호 컴포넌트 없음
+	No preset	프리셋 없음
+	No projects yet	아직 프로젝트가 없습니다
+	No ratings yet	아직 평점이 없습니다
+	No saved versions yet. Save a version to mark a point in your work you can come back to.	아직 저장된 버전이 없음. 버전을 저장해 나중에 돌아올 수 있는 작업 지점을 표시하세요.
+	No scope is shared by all the selected variables	선택한 모든 변수에 공통인 범위가 없음
+	No scrolling	스크롤 없음
+	No shapes match the search.	검색과 일치하는 도형이 없습니다.
+	No shared weeks to compare	비교 가능한 공통 주차 없음
+	No shortcut	단축키 없음
+	No shortcuts match	일치하는 단축키 없음
+	No solid color behind	뒤에 단색 배경 없음
+	No status	상태 없음
+	No steps completed	완료한 단계 없음
+	No stickers match	일치하는 스티커 없음
+	No string variables fit here.	여기에 맞는 문자열 변수가 없음.
+	No string variables yet. Create them in Local variables.	아직 문자열 변수가 없음. 로컬 변수에서 만드세요.
+	No styles	스타일 없음
+	No styles yet.	아직 스타일 없음.
+	No styles yet. Click + to create one from the selection.	아직 스타일이 없음. +를 클릭해 선택 항목으로 만드세요.
+	No templates match your search	검색 조건에 맞는 템플릿이 없습니다.
+	No text styles yet. Click + to create one from the selected text.	아직 텍스트 스타일이 없음. +를 클릭해 선택한 텍스트로 만드세요.
+	No variables	변수 없음
+	No variables fit here.	여기에 맞는 변수가 없음.
+	No variables yet. Create them in Local variables.	아직 변수가 없음. 로컬 변수에서 만드세요.
+	No votes yet	아직 투표가 없습니다
+	Nobody else is here yet	아직 다른 사람이 없음
+	Nobody shares a file there now.	현재 그곳에서 공유 중인 파일이 없음.
+	None of these icons could be compared with a drawing. Search them by name instead.	이 아이콘들은 그림과 비교할 수 없습니다. 이름으로 검색하세요.
+	None.	없음.
+	Normal text	본문
+	Not available in a widget's field	위젯의 필드에서는 사용할 수 없습니다
+	Not bound	연결 안 됨
+	Not checked yet	아직 확인 안 함
+	Not connected: {reason}. Your work is still in this tab.	연결되지 않음: {reason}. 작업 내용은 이 탭에 그대로 있음.
+	Not in a live session	라이브 세션에 참여하지 않음
+	Not in this font	이 글꼴에 없음
+	Not in “{name}”	‘{name}’에 없음
+	Not installed. Install it with:	설치되지 않음. 다음으로 설치:
+	Not now	나중에
+	Not properties, kept as written: {names}	속성이 아니므로 작성된 대로 유지: {names}
+	Not read yet	아직 읽지 않음
+	Not saved, retrying	저장되지 않아 다시 시도하는 중
+	Not saved: a newer version is in use. Reload the page to get it	저장하지 못했습니다. 더 최신 버전이 사용 중입니다. 페이지를 새로 고쳐 최신 버전을 불러오세요
+	Not saved: changed in another tab	다른 탭에서 변경되어 저장하지 못했습니다
+	Not saved: more images, versions or branches than can be opened again	이미지, 버전 또는 브랜치가 너무 많아 나중에 다시 열 수 없으므로 저장하지 못했습니다
+	Not saved: removed in another tab	다른 탭에서 삭제되어 저장하지 못했습니다
+	Not saved: the browser's storage is full	브라우저 저장 공간이 가득 차 저장하지 못했습니다
+	Not saved: the document is over 512 MB	문서가 512MB를 초과해 저장하지 못했습니다
+	Not shared	공유 안 함
+	Note {n}	메모 {n}
+	Nothing answered at this address. Is the local model server running?	이 주소에서 응답이 없음. 로컬 모델 서버가 실행 중인가요?
+	Nothing can go in until one is picked	하나를 선택해야 추가할 수 있습니다
+	Nothing changed since this version.	이 버전 이후 변경된 내용 없음.
+	Nothing changed since this was marked completed.	완료로 표시한 이후 변경 사항이 없습니다.
+	Nothing changed since this was marked ready for dev.	개발 준비 완료로 표시된 뒤 변경된 내용 없음.
+	Nothing counted yet	아직 집계된 것 없음
+	Nothing found: no hard-coded value on this page matches a variable or style.	이 페이지에서 변수나 스타일과 일치하는 직접 입력값을 찾지 못했습니다.
+	Nothing here matches	여기에 일치하는 항목 없음
+	Nothing here yet. Set a frame's status to list it.	아직 아무것도 없음. 프레임의 상태를 설정하면 목록에 표시됨.
+	Nothing is written until you export.	내보내기 전까지는 파일에 기록되지 않습니다.
+	Nothing online yet. Use Share on a file to put it online and it is listed here.	아직 온라인에 올린 파일이 없음. 파일에서 공유를 사용해 온라인에 올리면 여기에 표시됨.
+	Nothing to export	내보낼 항목 없음
+	Nothing to pick: the page is empty	고를 것이 없음: 페이지가 비어 있음
+	Nothing to present.	프레젠테이션할 내용이 없습니다.
+	Nothing to present: {why}	프레젠테이션할 내용이 없습니다. {why}
+	Nothing to redo	다시 실행할 작업 없음
+	Nothing to redo on this page. The next change was made on {page}.	이 페이지에서 다시 실행할 작업이 없습니다. 다음 변경은 {page} 페이지에서 이루어졌습니다.
+	Nothing to undo	실행 취소할 작업 없음
+	Nothing to undo on this page. The last change was made on {page}.	이 페이지에서 실행 취소할 작업이 없습니다. 마지막 변경은 {page} 페이지에서 이루어졌습니다.
+	Notifications	알림
+	Notifications, {n} unread	알림, 읽지 않음 {n}개
+	Nov	11월
+	Now	현재
+	Nudge (Shift: big nudge)	미세 이동(Shift: 크게 이동)
+	Nudge amount	미세 이동 거리
+	Number	숫자
+	Number ↑	번호 ↑
+	Number ↓	번호 ↓
+	Numbered list	번호 매기기 목록
+	Object bounds left out of outline mode	윤곽선 모드에서 개체 경계 숨김
+	Object bounds shown in outline mode	윤곽선 모드에서 개체 경계 표시
+	Oct	10월
+	Off	끔
+	Offer as board stickers	보드 스티커로 제공
+	Offer every component as a board sticker	모든 컴포넌트를 보드 스티커로 제공
+	Offered first when filling the slot (any content is allowed)	슬롯을 채울 때 먼저 제안됨(모든 콘텐츠 허용)
+	Offered first when swapping the instance (any component is allowed)	인스턴스를 교체할 때 먼저 제안됨(모든 컴포넌트 허용)
+	Old-style figures	올드스타일 숫자
+	Oldest first	오래된순
+	On click	클릭 시
+	On drag	드래그 시
+	On press	누를 때
+	On release	뗄 때
+	On this page	이 페이지
+	On: after every answer that changed the canvas, the agent takes a screenshot, compares it with the request and fixes what is off (one more request). Off: it takes one only when it decides to.	켜기: 캔버스를 변경한 답변마다 에이전트가 스크린샷을 찍어 요청과 비교하고 어긋난 부분을 수정함(요청 1회 추가). 끄기: 에이전트가 필요하다고 판단할 때만 찍음.
+	One announcement in five common sizes: square, portrait, story, link and banner	하나의 공지를 정사각형, 세로형, 스토리, 링크, 배너의 일반적인 5가지 크기로 구성
+	One line: the agent reads it to decide	한 줄: 에이전트가 읽고 판단함
+	One ws:// or wss:// address per line, without a key	한 줄에 ws:// 또는 wss:// 주소 하나, 키 제외
+	Online	온라인
+	Online files	온라인 파일
+	Online sharing is off: files are shared on the local network only.	온라인 공유가 꺼져 있음: 파일은 로컬 네트워크에서만 공유됨.
+	Online sharing is off: no server is set in Preferences. Here you can join a shared file.	온라인 공유가 꺼져 있음: 환경설정에 서버가 지정되지 않음. 여기서는 공유된 파일에 참여만 가능.
+	Only a file on this site can be presented: {file}	이 사이트의 파일만 프레젠테이션할 수 있습니다. {file}
+	Only a view link can be embedded: this link could change the file.	보기 전용 링크만 삽입할 수 있습니다. 이 링크로는 파일을 변경할 수 있습니다.
+	Only connections to frames can share a destination	프레임으로 이어지는 연결만 대상을 공유할 수 있습니다
+	Only preferred components	선호 컴포넌트만 표시
+	Only the first changed layers are listed.	변경된 레이어는 처음 일부만 표시됨.
+	Only the first {n} changed layers are listed.	변경된 레이어는 처음 {n}개만 표시됨.
+	Only the first {rows} rows and {columns} columns were imported.	처음 {rows}개 행과 {columns}개 열만 가져왔습니다.
+	Only the last answer can be undone here, while nothing else changed since. Use Edit > Undo for single steps.	여기서는 마지막 답변만, 그 뒤로 다른 변경이 없을 때에만 실행 취소할 수 있음. 단계별로 되돌리려면 편집 > 실행 취소를 사용하세요.
+	Only these components can go into the slot	슬롯에 이 컴포넌트만 넣을 수 있습니다
+	Only your threads	내 스레드만
+	Opacity & blend	불투명도 및 혼합
+	Opacity 10%…90%, 0: 100%	불투명도 10%…90%, 0: 100%
+	Opacity, stop {n}	색상 정지점 {n}의 불투명도
+	Open .figcraft, .svg or images	.figcraft, .svg 또는 이미지 열기
+	Open at {address}. Copy the invite link again: it names this address now.	{address}에서 열 수 있습니다. 주소가 바뀌었으니 초대 링크를 다시 복사하세요.
+	Open branch	브랜치 열기
+	Open file	파일 열기
+	Open files	열린 파일
+	Open in focus view	포커스 보기로 열기
+	Open in new tab	새 탭에서 열기
+	Open in new window	새 창에서 열기
+	Open invite links in FigCraft	초대 링크를 FigCraft에서 열기
+	Open link {url}	링크 {url} 열기
+	Open overlay	오버레이 열기
+	Open presentations	열린 프레젠테이션
+	Open preview in a new window	새 창에서 미리보기 열기
+	Open prototype preview	프로토타입 미리 보기 열기
+	Open style in library	라이브러리에서 스타일 열기
+	Open the file this list came from to export it.	목록을 내보내려면 이 목록의 원본 파일을 여세요.
+	Open variables ({count})	변수 열기({count})
+	Opened as a new document	새 문서로 열림
+	Opened “{name}” in a new tab	"{name}"을(를) 새 탭에서 열었음
+	Opening as a new file	새 파일로 여는 중
+	Opening the file…	파일 여는 중…
+	Opening {n} files as new files	파일 {n}개를 새 파일로 여는 중
+	Opening…	여는 중…
+	Opens a port on your router while you share. People still need an invite, and you still let each of them in. Turning it off turns away whoever came that way and still waits. People you let in stay.	공유하는 동안 라우터의 포트를 엽니다. 참여하려면 초대와 개별 입장 승인이 필요합니다. 이 옵션을 끄면 해당 포트로 접속해 승인을 기다리는 사람은 입장이 거부됩니다. 이미 입장한 사람은 그대로 남습니다.
+	Optional	선택 사항
+	Or	또는
+	Order	순서
+	Org chart	조직도
+	Other apps may not open every .fig file exported here.	여기서 내보낸 .fig 파일을 다른 앱에서 모두 열 수 있는 것은 아님.
+	Other apps may not open every .jam file exported here.	여기에서 내보낸 .jam 파일 중 일부는 다른 앱에서 열리지 않을 수 있습니다.
+	Other versions installed	설치된 다른 버전
+	Others lose access and keep their copy; the file stays on the server for you	다른 사람들은 접근 권한을 잃고 각자의 사본을 유지함. 파일은 나를 위해 서버에 남음
+	Others type this under Share ▸ Join with a code	다른 사람들이 공유 ▸ 코드로 참여에서 이 코드를 입력
+	Out $/1M	출력 $/1M
+	Outline	개요
+	Outline empty slots in instances	인스턴스의 빈 슬롯에 윤곽선 표시
+	Outline stroke	선 윤곽선 만들기
+	Outline text	텍스트 윤곽선 만들기
+	Outlines	윤곽선
+	Overflow	오버플로
+	Overlay position	오버레이 위치
+	Overridden here (the collection it extends has another value)	여기서 재정의됨(확장하는 컬렉션에는 다른 값이 있음)
+	Overrides	재정의
+	Owner token	소유자 토큰
+	Owner token copied	소유자 토큰 복사됨
+	PDF print options	PDF 인쇄 옵션
+	PDF print settings	PDF 인쇄 설정
+	Padding	패딩
+	Page deleted	페이지가 삭제됨
+	Page group	페이지 그룹
+	Pages added to the document	문서에 페이지 추가됨
+	Pages: {pages}	페이지: {pages}
+	Paint bucket	페인트 통
+	Pan the canvas	캔버스 이동
+	Pan with nothing selected (Shift: farther)	선택 항목이 없을 때 이동(Shift: 더 멀리)
+	Paper	종이
+	Paragraph indent	단락 들여쓰기
+	Paragraph indent applies to left-aligned text	단락 들여쓰기는 왼쪽 정렬 텍스트에 적용됨
+	Paragraph spacing	단락 간격
+	Parallelogram left	왼쪽 평행사변형
+	Parallelogram right	오른쪽 평행사변형
+	Pass through	통과
+	Past 30 days	지난 30일
+	Past 90 days	지난 90일
+	Past year	지난 1년
+	Paste a key and FigCraft picks a model for you. Keys stay in this app's settings, readable only by you.	키를 붙여 넣으면 FigCraft가 모델을 골라 줌. 키는 이 앱의 설정에 저장되며 본인만 읽을 수 있음.
+	Paste a link (https://…)	링크 붙여 넣기(https://…)
+	Paste a team library link (a view link)	팀 라이브러리 링크(보기 링크) 붙여 넣기
+	Paste effect	효과 붙여넣기
+	Paste fill	채우기 붙여넣기
+	Paste here	여기에 붙여 넣기
+	Paste image from clipboard	클립보드에서 이미지 붙여넣기
+	Paste stroke	선 붙여넣기
+	Paste style	스타일 붙여넣기
+	Paste to replace	붙여 넣어 바꾸기
+	Paste your API key first.	먼저 API 키를 붙여 넣으세요.
+	Pasted design layers	붙여넣은 디자인 레이어
+	Pasted design layers; the clipboard didn't carry the images of: {layers}	디자인 레이어를 붙여넣었습니다. 클립보드에 다음 이미지가 없었습니다: {layers}
+	Pasted image {n}	붙여 넣은 이미지 {n}
+	Pasted layers normally include links to their images. A Figma personal access token with file_content:read permission can recover expired links and fetch source-rendered appearances for adjusted image fills. FigCraft stores the token in your private settings folder.	일반적으로 붙여넣은 레이어에는 이미지 링크가 포함됩니다. file_content:read 권한이 있는 Figma 개인 액세스 토큰을 사용하면 만료된 링크를 복구하고 이미지 채우기 보정 결과를 원본에서 렌더링된 모습 그대로 가져올 수 있습니다. FigCraft는 토큰을 개인 설정 폴더에 저장합니다.
+	Pattern alignment	패턴 정렬
+	Pattern scale	패턴 배율
+	Pattern source	패턴 소스
+	Pause video	동영상 일시 정지
+	Pen {n}: {tool}	펜 {n}: {tool}
+	People in this file	이 파일의 사용자
+	People join from anywhere with a code. The file is kept on {server} while you share it.	코드만 있으면 어디서나 참여할 수 있음. 공유하는 동안 파일은 {server}에 보관됨.
+	People on your network join with a code. Nothing goes through a server.	같은 네트워크의 사람들이 코드로 참여함. 서버를 거치지 않음.
+	Phone	휴대폰
+	PhotoCraft couldn't be started, so the image is shown in its folder: save it from any image editor to update the layer.	PhotoCraft를 시작할 수 없어 이미지를 폴더에 표시함: 아무 이미지 편집기에서나 저장하면 레이어가 업데이트됨.
+	Pick color	색상 추출
+	Pick color (I)	색상 추출(I)
+	Pick one font family first	먼저 글꼴 패밀리를 하나 선택하세요
+	Pick select: Tab and Shift+Tab move between layers, Enter goes into one, Shift+Enter out, Space selects, Escape cancels	골라 선택: Tab과 Shift+Tab으로 레이어 간 이동, Enter로 안으로, Shift+Enter로 밖으로, Space로 선택, Escape로 취소
+	Pick select: into a layer, out to its parent	골라 선택: 레이어 안으로, 상위 레이어로
+	Pick select: next or previous layer	골라 선택: 다음 또는 이전 레이어
+	Pick select: select the picked layer	골라 선택: 고른 레이어 선택
+	Pick the Frame tool, then drag on the canvas or choose a device size	프레임 도구를 선택한 뒤 캔버스에서 드래그하거나 기기 크기를 고르세요.
+	Pick the frame to export	내보낼 프레임 선택
+	Picked for grouping	그룹화 대상으로 선택됨
+	Piled	쌓기
+	Pin a property	속성 고정
+	Pinch	오므리기
+	Pixel grid	픽셀 그리드
+	Pixel grid off	픽셀 격자 끄기
+	Pixel grid on	픽셀 격자 켜기
+	Pixel preview 1x	픽셀 미리 보기 1x
+	Pixel preview 2x	픽셀 미리 보기 2x
+	Place a shape or frame (its tool chosen)	도형이나 프레임 배치(도구 선택 시)
+	Place all	모두 배치
+	Place automatically	자동 배치
+	Place image	이미지 배치
+	Placed on the current page	현재 페이지에 배치됨
+	Plain tape	무지 테이프
+	Plain text	일반 텍스트
+	Plasma	플라스마
+	Play once	한 번 재생
+	Play video	동영상 재생
+	Play/pause video	동영상 재생/일시 정지
+	Playback	재생
+	Playground	실험 공간
+	Plays on this computer while the timer runs; others choose their own.	타이머가 작동하는 동안 이 컴퓨터에서 재생됩니다. 다른 사람은 각자 음악을 선택합니다.
+	Plugin	플러그인
+	Plugins	플러그인
+	Plugins & widgets	플러그인 및 위젯
+	Plugins run in FigCraft's sandbox, without files, network or clock. Install only plugins you trust.	플러그인은 FigCraft 샌드박스에서 파일, 네트워크, 시계 없이 실행됨. 신뢰할 수 있는 플러그인만 설치하세요.
+	Plus	더하기
+	Plus darker	더 어둡게
+	Plus lighter	더 밝게
+	Plus one	플러스 원
+	Plus one stamp	+1 스탬프
+	Point eraser	점 지우개
+	Points	점
+	Polygons	다각형
+	Port	포트
+	Position, stop {n}	색상 정지점 {n}의 위치
+	Post	게시
+	Predefined process	미리 정의된 프로세스
+	Preferences	환경설정
+	Preferences weren't saved: {why}	환경설정이 저장되지 않음: {why}
+	Preferred	선호
+	Preferred components	선호 컴포넌트
+	Preparing the upload…	업로드 준비 중…
+	Present	프레젠테이션
+	Present or preview	프레젠테이션 또는 미리 보기
+	Present this flow	이 플로우 프레젠테이션
+	Presentation	프레젠테이션
+	Presentation slides	프레젠테이션 슬라이드
+	Presenting: comments	프레젠테이션 중: 댓글
+	Presenting: cycle the size options	프레젠테이션 중: 크기 옵션 전환
+	Presenting: full screen	프레젠테이션 중: 전체 화면
+	Presenting: next frame	프레젠테이션 중: 다음 프레임
+	Presenting: previous frame	프레젠테이션 중: 이전 프레임
+	Presenting: restart	프레젠테이션 중: 다시 시작
+	Preserve scroll position	스크롤 위치 유지
+	Presets	프리셋
+	Press Enter, then the new shortcut	Enter를 누른 다음 새 단축키를 누르세요
+	Press a key…	키를 누르세요…
+	Press the new shortcut for {command}. Esc stops.	{command} 명령의 새 단축키를 누르세요. 중지하려면 Esc를 누르세요.
+	Pretty	보기 좋게
+	Pretty: full lines, no one word alone on the last	보기 좋게: 줄을 채우고, 마지막 줄에 단어 하나만 남기지 않음
+	Preview design fixes	디자인 수정 사항 미리 보기
+	Preview this flow	이 플로우 미리 보기
+	Preview this frame	이 프레임 미리 보기
+	Preview unavailable	미리 보기 사용 불가
+	Previewed design fixes	디자인 수정 사항 미리 보기 완료
+	Previous frame	이전 프레임
+	Previous match	이전 일치 항목
+	Previous ready for dev	이전 개발 준비 완료
+	Price per million tokens (for the cost estimate)	100만 토큰당 가격(비용 추정용)
+	Private	비공개
+	Private session · {people}	비공개 세션 · {people}
+	Progressive	점진적
+	Projects	프로젝트
+	Properties copied	속성 복사됨
+	Proportional figures	가변폭 숫자
+	Prototype	프로토타입
+	Prototype preview	프로토타입 미리 보기
+	Prototype settings	프로토타입 설정
+	Publish	게시
+	Publish changes	변경 사항 게시
+	Publish to another server…	다른 서버에 게시…
+	Publish to server	서버에 게시
+	Published version {v}	버전 {v} 게시됨
+	Published version {v} to the server	버전 {v}을(를) 서버에 게시함
+	Published version {v}: save the file so other files can use it	버전 {v} 게시됨: 다른 파일에서 사용할 수 있도록 파일을 저장하세요
+	Published with the library, for agents in files that use it: {names}. A document whose name starts with . or _ stays out.	라이브러리를 사용하는 파일의 에이전트가 참조할 수 있도록 함께 게시되는 문서입니다. {names}. 이름이 . 또는 _로 시작하는 문서는 제외됩니다.
+	Published · {people}	게시됨 · {people}
+	Publishing with the server's key.	서버 키로 게시함.
+	Publishing…	게시하는 중…
+	Purple	보라색
+	Push	밀어내기
+	Push changes to main component	변경 사항을 메인 컴포넌트에 푸시
+	Put text on path	텍스트를 패스에 배치
+	Put this request back in the box to change it	변경하려면 이 요청을 입력란으로 되돌리기
+	Python	Python
+	Question	질문
+	Question stamp	물음표 스탬프
+	Queue	대기열
+	Queued	대기 중
+	Quit anyway	그대로 종료
+	Quitting doesn't ask to save: files with unsaved changes open again at the next start, still unsaved.	종료할 때 저장 여부를 묻지 않음: 저장하지 않은 변경 사항이 있는 파일은 다음 시작 때 저장되지 않은 상태로 다시 열림.
+	Quitting now loses the changes made to them since they were last saved.	지금 종료하면 마지막으로 저장한 이후의 변경 사항이 사라집니다.
+	R	R
+	Radius	반경
+	Rainbow sticker	무지개 스티커
+	Ran design audit	디자인 검사 완료
+	Rate	평가하기
+	Rated {average} out of 5	5점 만점에 {average}점
+	Ratings aren't available: this server is older than this app.	서버 버전이 이 앱보다 낮아 평가 기능을 사용할 수 없습니다.
+	Raw tool details	도구 세부 정보 원문
+	Reaching {name}…	{name}에 연결하는 중…
+	Read comments	댓글 읽기
+	Read design context	디자인 맥락 읽기
+	Read design documents	디자인 문서 읽기
+	Read styles	스타일 읽기
+	Read variables	변수 읽기
+	Read-only access token	읽기 전용 액세스 토큰
+	Reading the library…	라이브러리를 읽는 중…
+	Ready for dev	개발 준비 완료
+	Ready to export	내보낼 준비 완료
+	Reasoning	추론
+	Rebuild as editable layers	편집 가능한 레이어로 다시 만들기
+	Rebuild this screenshot as editable layers	이 스크린샷을 편집 가능한 레이어로 다시 만들기
+	Receive signal	신호 받기
+	Recent	최근
+	Recent colors	최근 색상
+	Recent files	최근 파일
+	Recents	최근 항목
+	Recreate the attached screenshot as layers with auto layout	첨부한 스크린샷을 자동 레이아웃 레이어로 다시 만들기
+	Rectangle	사각형
+	Rectangles	사각형
+	Redid change	변경 사항 다시 실행됨
+	Redo the change on {page} first: this page's change can't come back before it.	먼저 {page} 페이지의 변경을 다시 실행하세요. 그 전에 이 페이지의 변경을 다시 적용할 수 없습니다.
+	Redraw layers while dragging	드래그하는 동안 레이어 다시 그리기
+	Redraw layers while dragging off: only the outline moves	드래그하는 동안 레이어 다시 그리기 끔: 윤곽선만 이동
+	Redraw layers while dragging on	드래그하는 동안 레이어 다시 그리기 켬
+	Reduce motion	동작 줄이기
+	Refraction	굴절
+	Refresh preview	미리 보기 새로 고침
+	Refresh the model list	모델 목록 새로 고침
+	Regular expression	정규식
+	Relative to	기준
+	Relative to your system's display scaling (100% is the system's own size). Document zoom is separate.	시스템 디스플레이 배율을 기준으로 합니다(100%는 시스템 기본 크기). 문서 확대/축소는 별도입니다.
+	Reload the page to get back the unsaved files the browser had room for.	브라우저에 저장 공간이 있었던 저장하지 않은 파일을 되찾으려면 페이지를 새로 고침하세요.
+	Reload the page to get your unsaved files back.	저장하지 않은 파일을 되찾으려면 페이지를 새로 고침하세요.
+	Reload the page to start again.	다시 시작하려면 페이지를 새로 고침하세요.
+	Remove all	모두 제거
+	Remove all auto layout	자동 레이아웃 모두 제거
+	Remove annotation	주석 제거
+	Remove auto layout	자동 레이아웃 제거
+	Remove column	열 제거
+	Remove dev resource	개발 리소스 제거
+	Remove export setting	내보내기 설정 제거
+	Remove from folder	폴더에서 제거
+	Remove from group	그룹에서 제거
+	Remove from projects	프로젝트에서 제거
+	Remove from projects…	프로젝트에서 제거…
+	Remove from recents	최근 목록에서 제거
+	Remove from server	서버에서 제거
+	Remove from server…	서버에서 제거…
+	Remove guide	안내선 제거
+	Remove image	이미지 제거
+	Remove image {name}	이미지 {name} 제거
+	Remove interaction	인터랙션 제거
+	Remove keyframe	키프레임 제거
+	Remove library from this file	이 파일에서 라이브러리 제거
+	Remove measurement	측정 제거
+	Remove min and max	최소 및 최대 제거
+	Remove min and max height	최소 및 최대 높이 제거
+	Remove min and max width	최소 및 최대 너비 제거
+	Remove pen	펜 제거
+	Remove queued request: {text}	대기 중인 요청 제거: {text}
+	Remove regions	영역 제거
+	Remove row	행 제거
+	Remove shortcut	단축키 제거
+	Remove slot	슬롯 제거
+	Remove starting point	시작점 제거
+	Remove stop	정지점 제거
+	Remove stop {n}	색상 정지점 {n} 제거
+	Remove text from path	패스에서 텍스트 제거
+	Remove the else and its actions	"그 외"와 해당 액션 제거
+	Remove these results from the file	이 결과를 파일에서 삭제합니다
+	Remove this condition and its actions	이 조건과 해당 액션 제거
+	Remove this file from the server? It can't be shared or opened from there again. Your copy stays open here.	이 파일을 서버에서 제거할까요? 서버에서 다시 공유하거나 열 수 없게 됨. 내 사본은 여기 열린 채로 유지됨.
+	Remove token	토큰 제거
+	Remove {name}	{name} 제거
+	Remove {name} from session	{name} 님을 세션에서 제거
+	Remove {name} from your projects?	프로젝트에서 {name}을(를) 제거하시겠습니까?
+	Remove {name} from {server}?	{name}을(를) {server}에서 제거할까요?
+	Removed	제거됨
+	Removed from the server	서버에서 제거됨
+	Removed in another tab	다른 탭에서 삭제됨
+	Removed since it was marked	표시된 뒤 제거됨
+	Removed since this version	이 버전 이후 삭제됨
+	Rename duplicated layers	복제한 레이어 이름 바꾸기
+	Rename folder	폴더 이름 바꾸기
+	Rename group	그룹 이름 바꾸기
+	Rename layers	레이어 이름 바꾸기
+	Rename mode	모드 이름 바꾸기
+	Rename on the server	서버에서 이름 바꾸기
+	Rename on the server…	서버에서 이름 바꾸기…
+	Rename page	페이지 이름 바꾸기
+	Rename slot	슬롯 이름 바꾸기
+	Rename the layers from their content	내용에 맞게 레이어 이름 바꾸기
+	Rename to	새 이름
+	Rendering both modes for all 1440 clock minutes. This may take several minutes.	하루 1,440분을 1분 단위로 두 모드에서 모두 렌더링하는 중입니다. 몇 분 정도 걸릴 수 있습니다.
+	Reopen comment	댓글 다시 열기
+	Reopen its windows and tabs	창과 탭 다시 열기
+	Reopened an unsaved file from the app's last run: save it to keep it	마지막 실행 시 저장하지 않은 파일을 다시 열었습니다. 보관하려면 저장하세요
+	Reopened comment	댓글 다시 열림
+	Reopened {n} unsaved files from the app's last run: save them to keep them	앱의 지난 실행에서 저장하지 않은 파일 {n}개를 다시 열었음: 유지하려면 저장하세요
+	Reorder selection	선택 항목 순서 변경
+	Replace all	모두 바꾸기
+	Replace font	글꼴 바꾸기
+	Replace mixed export settings	혼합된 내보내기 설정 바꾸기
+	Replace with	바꿀 내용
+	Replace with a new interaction	새 인터랙션으로 바꾸기
+	Replace…	바꾸기…
+	Replied to comment	댓글에 답글을 남겼습니다
+	Reply to comment	댓글에 답글 달기
+	Report	신고
+	Report this file…	이 파일 신고…
+	Reset adjustments	조정 재설정
+	Reset all	모두 초기화
+	Reset all changes	모든 변경 사항 재설정
+	Reset all overrides on this layer	이 레이어의 모든 재정의 재설정
+	Reset grid	그리드 재설정
+	Reset overrides	재정의 재설정
+	Reset shortcut	단축키 재설정
+	Reset slot	슬롯 재설정
+	Reset this override	이 재정의 재설정
+	Reset to default	기본값으로 재설정
+	Reset to style	스타일로 재설정
+	Reset to the inherited value	상속된 값으로 재설정
+	Resize by the nudge amount	미세 이동 거리만큼 크기 조정
+	Resize frames to the device's screen (or the window without a device): their constraints and auto layout respond	프레임 크기를 기기 화면(기기가 없으면 창)에 맞게 조정: 제약과 자동 레이아웃이 반응함
+	Resize to fit	크기 맞춤
+	Resizing	크기 조정
+	Resolve	해결
+	Resolve change	변경 사항 해결
+	Resolve comment	댓글 해결
+	Resolved	해결됨
+	Resolved comment	댓글 해결됨
+	Responsive	반응형
+	Restart	다시 시작
+	Restore last session	지난 세션 복원
+	Restore main component	메인 컴포넌트 복원
+	Restore this version	이 버전 복원
+	Restored “{name}”	"{name}" 복원됨
+	Results	결과
+	Resume	재개
+	Retrospective	회고
+	Retry now	지금 다시 시도
+	Retry with higher import limits?	더 높은 가져오기 한도로 다시 시도할까요?
+	Retry with higher limits	더 높은 한도로 다시 시도
+	Retrying may use significantly more memory and take longer. Save any open work first.	다시 시도하면 메모리를 훨씬 많이 쓰고 시간이 더 걸릴 수 있음. 먼저 열려 있는 작업을 저장하세요.
+	Return preview to the editor	미리보기를 편집기로 되돌리기
+	Return to instance	인스턴스로 돌아가기
+	Reverse brush direction	브러시 방향 뒤집기
+	Reversed triangle	역삼각형
+	Review all ten cells. Edit any value before applying. Building the ZIP is a separate step.	셀 10개를 모두 검토하세요. 적용하기 전에 값을 수정할 수 있습니다. ZIP 파일은 별도로 만듭니다.
+	Review and merge	검토 및 병합
+	Review incomplete (layer limit reached)	검토 미완료(레이어 한도에 도달함)
+	Rewrite in this tone	이 어조로 다시 쓰기
+	Rewrite the copy to be clearer and shorter	문구를 더 명확하고 짧게 다시 쓰기
+	Rewrite the selected copy in a {formality} tone and make it {length}. Keep what it says, and edit the text layers in place.	선택한 문구를 {formality} 어조로 바꾸고 길이는 {length} 수준으로 조정하세요. 의미는 유지하고 기존 텍스트 레이어에서 바로 수정하세요.
+	Ribbon	리본
+	Right padding	오른쪽 안쪽 여백
+	Right side	오른쪽
+	Right side width	오른쪽 너비
+	Right to left	오른쪽에서 왼쪽
+	Rings	고리
+	Rocket sticker	로켓 스티커
+	Rotate 90°	90° 회전
+	Rotate 90° right	오른쪽으로 90° 회전
+	Rotate a degree (Shift: 15)	1도 회전(Shift: 15도)
+	Rotate to landscape	가로로 회전
+	Rotate to portrait	세로로 회전
+	Rotation jitter	회전 지터
+	Round	둥글게
+	Rounded	둥근
+	Rounded rectangle	둥근 사각형
+	Row	행
+	Row gap	행 간격
+	Row sizes	행 크기
+	Row span	행 범위
+	Rows {count}	행 {count}
+	Ruby	Ruby
+	Rules appear under Annotations, in the Responsive category.	규칙은 주석의 반응형 카테고리 아래에 표시됨.
+	Run	실행
+	Run design audit	디자인 검사 실행
+	Run everything without asking	모든 작업을 묻지 않고 실행
+	Run {label}	{label} 실행
+	Running {tool}	{tool} 실행 중
+	Rust	Rust
+	SHA-256: {sha}…	SHA-256: {sha}…
+	SQL	SQL
+	SVG exceeds the {bytes}-byte import limit	SVG가 가져오기 한도인 {bytes}바이트를 초과합니다
+	Same as file ({profile})	파일과 동일({profile})
+	Same as layer	레이어와 동일
+	Save a copy…	사본 저장…
+	Save as	다른 이름으로 저장
+	Save as preset…	프리셋으로 저장…
+	Save as template…	템플릿으로 저장…
+	Save file	파일 저장
+	Save files automatically	파일 자동 저장
+	Save resource ZIP	리소스 ZIP 저장
+	Save selection as template…	선택 영역을 템플릿으로 저장…
+	Save shortcuts	단축키 저장
+	Save the current ink as a pen	현재 잉크를 펜으로 저장
+	Save the current ink here	현재 잉크를 여기에 저장
+	Save to version history…	버전 기록에 저장…
+	Save token	토큰 저장
+	Save version  {key}	버전 저장  {key}
+	Save watchface resource ZIP	워치 페이스 리소스 ZIP 저장
+	Save your shortcuts to a file	단축키를 파일로 저장
+	Saved with {saved}; this computer has {installed}	{saved}(으)로 저장됨. 이 컴퓨터에는 {installed}
+	Saved {name}	{name} 저장됨
+	Saved {name}. Some fonts may be missing from the file's font record: text is bound to font variables in too many mode combinations.	{name} 저장됨. 파일의 글꼴 기록에서 일부 글꼴이 빠졌을 수 있음: 텍스트가 너무 많은 모드 조합에서 글꼴 변수에 연결되어 있음.
+	Saved “{name}” as a template	‘{name}’ 템플릿 저장 완료
+	Saved. Some fonts may be missing from the file's font record: text is bound to font variables in too many mode combinations.	저장됨. 파일의 글꼴 기록에서 일부 글꼴이 빠졌을 수 있음: 텍스트가 너무 많은 모드 조합에서 글꼴 변수에 연결되어 있음.
+	Saving automatically again	자동 저장 다시 시작됨
+	Saving {name}…	{name} 저장 중…
+	Saving {name}… Some fonts may be missing from the file's font record: text is bound to font variables in too many mode combinations.	{name} 저장 중… 텍스트가 너무 많은 모드 조합에서 글꼴 변수에 연결되어 있어 파일의 글꼴 기록에 일부 글꼴이 누락될 수 있습니다.
+	Saving…	저장 중…
+	Say something	메시지 입력
+	Scale	배율
+	Scale imported assets to the zoom level	확대/축소 비율에 맞춰 가져온 에셋 크기 조절
+	Scatter	분산
+	Scope	범위
+	Scope: all supported properties	범위: 지원되는 모든 속성
+	Scope: hidden from pickers	범위: 선택기에서 숨김
+	Scope: only {scope}	범위: {scope}만
+	Scoping: where pickers offer it	범위: 선택기에서 제안되는 위치
+	Score {score}	점수 {score}
+	Screen sizes	화면 크기
+	Scroll behavior	스크롤 동작
+	Scroll to	스크롤 대상
+	Scroll to layer	레이어로 스크롤
+	Scroll wheel changes number fields	스크롤 휠로 숫자 필드 값 변경
+	Scroll wheel zoom	스크롤 휠로 확대/축소
+	Scroll with parent	부모와 함께 스크롤
+	Scrub a field faster (2x) or slower (1/2, 1/4)	필드를 더 빠르게(2x) 또는 더 느리게(1/2, 1/4) 스크럽
+	Scrubbing at 1/2	1/2로 스크럽 중
+	Scrubbing at 1/4	1/4로 스크럽 중
+	Scrubbing at 1x	1x로 스크럽 중
+	Scrubbing at 2x	2x로 스크럽 중
+	Scrubby zoom around the drag start	드래그 시작점을 중심으로 좌우로 드래그해 확대/축소
+	Search actions, layers and tools	액션, 레이어, 도구 검색
+	Search assets	에셋 검색
+	Search color styles and variables	색상 스타일 및 변수 검색
+	Search comments	댓글 검색
+	Search files and templates	파일 및 템플릿 검색
+	Search fonts	글꼴 검색
+	Search icons	아이콘 검색
+	Search layers	레이어 검색
+	Search pages	페이지 검색
+	Search pages and frames	페이지 및 프레임 검색
+	Search plugins	플러그인 검색
+	Search presets	사전 설정 검색
+	Search results	검색 결과
+	Search shapes	도형 검색
+	Search shortcuts	단축키 검색
+	Search stickers	스티커 검색
+	Search templates	템플릿 검색
+	Section	섹션
+	Section color	섹션 색상
+	Sections	섹션
+	See all templates	모든 템플릿 보기
+	Select a document to export it as Markdown	Markdown으로 내보낼 문서를 선택하세요
+	Select a frame and add a starting point to present it as a flow.	프레임을 선택하고 시작점을 추가하면 플로우로 프레젠테이션할 수 있음.
+	Select a frame to preview it	프레임을 선택하면 미리 볼 수 있음
+	Select a layer	레이어를 선택하세요
+	Select a layer to see its properties and code	레이어를 선택하면 속성과 코드가 표시됨
+	Select a row, a column or a full grid of three or more layers, outside an auto layout flow	자동 레이아웃 흐름 밖에 있는 레이어 3개 이상으로 이루어진 행, 열 또는 전체 그리드를 선택하세요
+	Select a segment	세그먼트를 선택하세요
+	Select all	모두 선택
+	Select all with same	같은 항목 모두 선택
+	Select and show each screen the prototype reaches on the canvas	프로토타입이 이동하는 화면을 캔버스에서 차례로 선택해 표시
+	Select component set	컴포넌트 세트 선택
+	Select conflicting variants	충돌하는 배리언트 선택
+	Select invalid variants	잘못된 배리언트 선택
+	Select layer	레이어 선택
+	Select layers and they space themselves as their content changes	레이어를 선택하면 내용 변경에 맞춰 간격이 자동으로 조정됩니다.
+	Select layers to apply the style to	스타일을 적용할 레이어를 선택하세요
+	Select layers with this color	이 색상의 레이어 선택
+	Select one table, or stickies, to export as CSV	CSV로 내보낼 표 하나 또는 스티커 메모를 선택하세요
+	Select overlapping shapes	겹친 도형 선택
+	Select points to edit their position, radius and mirroring	점을 선택해 위치, 반경, 대칭 편집
+	Select slot	슬롯 선택
+	Select the changed layers and zoom to them	변경된 레이어를 선택하고 확대
+	Select the frame to animate from	애니메이션을 시작할 프레임 선택
+	Select the layers this step changed and zoom to them	이 단계에서 변경된 레이어를 선택하고 확대
+	Select this component	이 컴포넌트 선택
+	Select this layer on the canvas	캔버스에서 이 레이어 선택
+	Select two distinct 466 × 466 frames.	서로 다른 466 × 466 프레임 두 개를 선택하세요.
+	Selected connections: {n}	선택한 연결 {n}개
+	Selected frame	선택한 프레임
+	Selected frame as MP4 video	선택한 프레임을 MP4 비디오로
+	Selected frame as WebM video	선택한 프레임을 WebM 비디오로
+	Selection	선택 항목
+	Selection box, {w} by {h} at {x}, {y}: arrows move it, Shift+arrows or {cmd}+arrows size it, Enter selects, Escape cancels	선택 상자, {w} × {h}, 위치 {x}, {y}: 화살표로 이동, Shift+화살표 또는 {cmd}+화살표로 크기 조정, Enter로 선택, Escape로 취소
+	Selection box: arrows move it, Shift+arrows or {cmd}+arrows size it, Enter selects, Escape cancels	선택 상자: 화살표로 이동, Shift+화살표 또는 {cmd}+화살표로 크기 조정, Enter로 선택, Escape로 취소
+	Selection box: switch to pick select	선택 상자: 골라 선택으로 전환
+	Selection colors	선택 항목 색상
+	Send	보내기
+	Send backward	뒤로 보내기
+	Send report	신고 보내기
+	Send signal	신호 보내기
+	Send to back	맨 뒤로 보내기
+	Sep	9월
+	Server	서버
+	Server address	서버 주소
+	Server address (ws://host:47900/)	서버 주소(ws://host:47900/)
+	Server for online sharing	온라인 공유용 서버
+	Server key	서버 키
+	Servers agents can reach	에이전트가 연결할 수 있는 서버
+	Set as default	기본값으로 설정
+	Set as opening page	시작 페이지로 설정
+	Set corner smoothing to 60%	모서리 스무딩을 60%로 설정
+	Set fill container	컨테이너에 맞춤으로 설정
+	Set hug contents	내용에 맞춤으로 설정
+	Set variable	변수 설정
+	Set variable mode	변수 모드 설정
+	Set variable {name}	변수 {name} 설정
+	Set {name} to {value}	{name}을(를) {value}(으)로 설정
+	Set {name}: {note}	{name} 설정: {note}
+	Shader	셰이더
+	Shape	도형
+	Shape builder	도형 빌더
+	Shape tools	도형 도구
+	Shapes	도형
+	Shapes with text go on boards. Open a board to place them.	텍스트가 있는 도형은 보드에 배치할 수 있습니다. 보드를 여세요.
+	Share and tool color	공유 및 도구 색상
+	Share this file	이 파일 공유
+	Share with a code	코드로 공유
+	Share: live session, export	공유: 라이브 세션, 내보내기
+	Shared	공유 중
+	Shared by your team on {server}	{server}에서 팀이 공유함
+	Shared: copy its code from the file's menu	공유됨: 파일 메뉴에서 코드를 복사하세요
+	Sharing on the local network (online sharing is off: no server is set in Preferences).	로컬 네트워크에서 공유 중(온라인 공유가 꺼져 있음: 환경설정에 서버가 지정되지 않음).
+	Sharing on your network · {people}	내 네트워크에서 공유 중 · {people}
+	Sharing online · {people}	온라인으로 공유 중 · {people}
+	Sharing stopped: the file stays on the server, open only to you	공유 중지됨: 파일은 서버에 남으며 나만 열 수 있음
+	Shield	방패
+	Shortcut changed	단축키 변경됨
+	Shortcut removed	단축키 제거됨
+	Shortcut reset to its default	단축키가 기본값으로 재설정됨
+	Shortcuts loaded	단축키를 불러옴
+	Shortcuts reset to their defaults	단축키가 기본값으로 재설정됨
+	Show 1 layer	레이어 1개 표시
+	Show all	모두 표시
+	Show all in Assets	에셋에서 모두 보기
+	Show all templates	모든 템플릿 표시
+	Show and move the placement crosshair (its tool chosen, nothing selected)	배치 십자선 표시 및 이동(도구 선택, 선택 항목 없음)
+	Show as grid	그리드로 보기
+	Show as list	목록으로 보기
+	Show autosaves	자동 저장 표시
+	Show behind transparent areas	투명 영역 뒤에 표시
+	Show comments (Shift+C)	댓글 표시(Shift+C)
+	Show destination on canvas	캔버스에서 대상 보기
+	Show device frame	기기 프레임 표시
+	Show dimensions on objects	개체에 치수 표시
+	Show fewer	적게 표시
+	Show files	파일 보기
+	Show hotspot hints	핫스팟 힌트 표시
+	Show in Explorer	탐색기에서 보기
+	Show in Finder	Finder에서 보기
+	Show in folder	폴더에서 보기
+	Show in its library	소속 라이브러리에서 보기
+	Show mask	마스크 표시
+	Show new masks by default	새 마스크 기본 표시
+	Show only this on the canvas	캔버스에 이것만 표시
+	Show open	미해결 표시
+	Show raw tool details	도구 세부 정보 원문 표시
+	Show section contents	섹션 콘텐츠 표시
+	Show this file read-only in another page; it follows every edit	이 파일을 다른 페이지에 읽기 전용으로 표시하고 모든 편집 사항을 반영합니다
+	Show this layer	이 레이어 표시
+	Show usage	사용 현황 표시
+	Show version history	버전 기록 보기
+	Show {count} layers	레이어 {count}개 표시
+	Show/Hide	표시/숨기기
+	Show/Hide UI	UI 표시/숨기기
+	Shown in {family}	{family}에 표시됨
+	Side by side	나란히 보기
+	Sidebar	사이드바
+	Sidebar becomes a drawer below 768 px	768px 미만에서 사이드바가 서랍으로 바뀜
+	Sign in once in the program itself; FigCraft uses that sign-in and never sees it.	프로그램 자체에서 한 번 로그인하세요. FigCraft는 그 로그인을 사용하며 로그인 정보는 보지 않음.
+	Silent in the browser	브라우저에서는 소리가 나지 않습니다
+	Silent in this build	이 빌드에서는 소리가 나지 않습니다
+	Silent: no sound output	오디오 출력이 없어 소리가 나지 않습니다
+	Simplify stroke	선 단순화
+	Size jitter	크기 지터
+	Sketch file	Sketch 파일
+	Skills	스킬
+	Skills can't be saved: the app has no settings folder.	스킬을 저장할 수 없음: 앱에 설정 폴더가 없음.
+	Skip by	건너뛸 간격
+	Skip ink	디센더 건너뛰기
+	Skip video backward	동영상 뒤로 건너뛰기
+	Skip video forward	동영상 앞으로 건너뛰기
+	Skip video to time	동영상을 특정 시간으로 건너뛰기
+	Slashed zero	사선 있는 0
+	Slice	슬라이스
+	Slices	슬라이스
+	Slide in	슬라이드 인
+	Slide out	슬라이드 아웃
+	Slot	슬롯
+	Slot content	슬롯 콘텐츠
+	Slot name	슬롯 이름
+	Small capitals	작은 대문자
+	Small caps	작은 대문자
+	Smart animate	스마트 애니메이트
+	Smile sticker	미소 스티커
+	Smoothing	부드럽게 하기
+	Snap to geometry off	도형에 맞추기 끄기
+	Snap to geometry on	도형에 맞추기 켜기
+	Snap to objects off	개체에 맞추기 끄기
+	Snap to objects on	개체에 맞추기 켜기
+	Snap to pixel grid	픽셀 그리드에 맞춤
+	Snap to pixel grid off	픽셀 그리드에 맞추기 끔
+	Snap to pixel grid on	픽셀 그리드에 맞추기 켬
+	Social and slides	소셜 및 슬라이드
+	Social media	소셜 미디어
+	Social post sizes	소셜 게시물 크기
+	Soft light	소프트 라이트
+	Solid	실선
+	Some layers were left out. Retrying opens a new tab and keeps the partial copy.	일부 레이어가 제외됨. 다시 시도하면 새 탭이 열리고 일부만 가져온 사본은 유지됨.
+	Some text keeps its style: {why}	일부 텍스트는 스타일이 유지됩니다. {why}
+	Some variant names aren't Property=Value pairs, so their values can't be chosen: rename them	일부 배리언트 이름이 속성=값 형식이 아니어서 값을 선택할 수 없습니다. 이름을 바꾸세요
+	Some variants have the same property values: give each one a unique combination	일부 배리언트의 속성 값이 같음: 각각 고유한 조합을 지정하세요
+	Someone who left	나간 사람
+	Something is missing at the end	끝부분에 빠진 내용이 있습니다
+	Something went wrong	문제가 발생함
+	Sort A to Z	A→Z 정렬
+	Sort Z to A	Z→A 정렬
+	Sort by date	날짜순 정렬
+	Sort by page	페이지순 정렬
+	Sort by {column}	{column} 기준 정렬
+	Sort stickies	스티커 메모 정렬
+	Sort variables	변수 정렬
+	Source file	소스 파일
+	Space	Space
+	Space around	주변 간격 균등
+	Space between	사이 간격 균등
+	Space drag	Space 드래그
+	Space evenly	균등 간격
+	Space+drag	Space+드래그
+	Spam, stolen work, abuse…	스팸, 도용, 악용…
+	Speech bubble	말풍선
+	Splay	펼침
+	Split vector	벡터 분할
+	Spotlight me	나를 스포트라이트
+	Spread	확산
+	Spread into a grid	격자로 펼치기
+	Spring	스프링
+	Stack	스택
+	Stamp	스탬프
+	Stamp count	스탬프 수
+	Stamps	스탬프
+	Standard ligatures	표준 합자
+	Star stamp	별 스탬프
+	Stars	별
+	Start	시작
+	Start ascending from / stop descending at	오름차순 시작 값 / 내림차순 끝 값
+	Start from a blank canvas	빈 캔버스로 시작
+	Start from a template	템플릿으로 시작
+	Start on path	패스 시작 위치
+	Start on the Home screen	홈에서 시작
+	Start point	시작점
+	Start sharing	공유 시작
+	Start sharing with the Share button, then pass on the code it gives	공유 버튼으로 공유를 시작한 뒤 표시되는 코드를 전달하세요.
+	Start vote	투표 시작
+	Starting to share…	공유를 시작하는 중…
+	State	상태
+	Stickies or table as CSV	스티커 메모 또는 표를 CSV로
+	Sticky	고정
+	Sticky note	스티커 메모
+	Sticky note colors	스티커 메모 색상
+	Sticky notes	스티커 메모
+	Sticky notes, shapes and connectors	스티커 메모, 도형, 커넥터
+	Stop color	정지점 색상
+	Stop following	팔로우 중지
+	Stop following {name}	{name} 따라가기 중지
+	Stop session	세션 중지
+	Stop sharing	공유 중지
+	Stop spotlighting	스포트라이트 중지
+	Stop timer	타이머 중지
+	Stop {n} color	정지점 {n}의 색상
+	Stopped.	중지됨.
+	Stops	정지점
+	Straight	직선
+	String	문자열
+	Striped tape	줄무늬 테이프
+	Stroke eraser	선 지우개
+	Stroke style	선 스타일
+	Stroke weight	선 두께
+	Strokes	선
+	Strong line every	굵은 선 간격
+	Stylistic set 1	스타일 세트 1
+	Stylistic set 2	스타일 세트 2
+	Stylistic set 3	스타일 세트 3
+	Stylistic set 4	스타일 세트 4
+	Stylistic set 5	스타일 세트 5
+	Stylistic set {n}	스타일 세트 {n}
+	Subtracts	빼기
+	Suffix	접미사
+	Suggest cells	셀 제안
+	Suggestions require empty fields. Changing ACTIVE clears both tables.	빈 필드가 있어야 제안을 받을 수 있습니다. ACTIVE를 변경하면 두 표가 모두 지워집니다.
+	Summing junction	합산 접점
+	Sun sticker	해 스티커
+	Suspend snapping while dragging	드래그하는 동안 맞춤 일시 중지
+	Swap instance	인스턴스 교체
+	Swap library	라이브러리 교체
+	Swap library: use another library's assets of the same names	라이브러리 교체: 다른 라이브러리의 같은 이름 에셋 사용
+	Swap orientation	방향 바꾸기
+	Swap overlay	오버레이 교체
+	Swap to {name}	{name}(으)로 교체
+	Swap width and height	너비와 높이 바꾸기
+	Swapped instance	교체된 인스턴스
+	Swashes	장식 글리프
+	Sweep	범위
+	Swift	Swift
+	Swirl	소용돌이
+	Switch page	페이지 전환
+	Switched page	페이지 전환됨
+	Tab / Shift+Tab	Tab / Shift+Tab
+	Tab or Ctrl+Space again	Tab 또는 Ctrl+Space 한 번 더
+	Tablet	태블릿
+	Tabular numbers	고정폭 숫자
+	Take screenshot	스크린샷 찍기
+	Take the results off the board; they stay in the file	보드에서 결과를 내립니다. 파일에는 남습니다
+	Take the values from the first selected layer	처음 선택한 레이어의 값 사용
+	Taper	가늘게
+	Taper both ends	양 끝 가늘게
+	Teal	청록색
+	Tell the server's operator what is wrong with it	무엇이 문제인지 서버 운영자에게 알리기
+	Template	템플릿
+	Template name	템플릿 이름
+	Terms	약관
+	Text align	텍스트 정렬
+	Text content	텍스트 내용
+	Text direction	텍스트 방향
+	Text on a path	패스 위의 텍스트
+	Text size	텍스트 크기
+	Text style	텍스트 스타일
+	Text styles	텍스트 스타일
+	Text tools	텍스트 도구
+	Texts	텍스트
+	That key can't be a shortcut.	이 키는 단축키로 사용할 수 없습니다.
+	That's a single dot. Draw the icon's shape to find icons like it.	점이 하나뿐입니다. 아이콘의 모양을 그려 비슷한 아이콘을 찾아보세요.
+	The GIF export stopped before it finished	GIF 내보내기가 완료되기 전에 중단되었습니다
+	The access token contains invalid characters.	액세스 토큰에 잘못된 문자가 포함되어 있습니다.
+	The access token could not be saved in the settings folder.	액세스 토큰을 설정 폴더에 저장하지 못했습니다.
+	The agent is working on the canvas	에이전트가 캔버스에서 작업 중
+	The agent stopped unexpectedly.	에이전트가 예기치 않게 중지됨.
+	The agent wants to: {reason}	에이전트가 하려는 작업: {reason}
+	The agent works on this canvas: describe a screen, or select layers and ask for a change.	에이전트는 이 캔버스에서 작업함: 화면을 설명하거나 레이어를 선택하고 변경을 요청하세요.
+	The assets changed since this list was made: check it and click Export again.	목록을 만든 후 에셋이 변경되었습니다. 목록을 확인하고 내보내기를 다시 클릭하세요.
+	The bars are hidden. {shortcut} shows them again	막대가 숨겨짐. {shortcut}을(를) 누르면 다시 표시됨
+	The canvas previews colors in sRGB; PNG, JPG and WebP exports that use the file's profile are tagged Display P3.	캔버스는 sRGB로 색상을 미리 보여 줌. 파일의 프로필로 내보낸 PNG, JPG, WebP 파일에는 Display P3 태그가 붙음.
+	The clipboard holds no image.	클립보드에 이미지가 없음.
+	The components changed while the preview was open. Open it again to see them.	미리 보기가 열린 동안 컴포넌트가 변경되었습니다. 미리 보기를 다시 열어 확인하세요.
+	The contrast can't be told when a gradient, image or blend mode is in this fill or behind the layer	이 채우기나 레이어 뒤에 그라디언트, 이미지 또는 혼합 모드가 있으면 대비를 판단할 수 없음
+	The destination changed. Saved {n} appearances for subsequent pastes.	대상이 변경되었습니다. 이후 붙여넣기에 사용할 모양 {n}개를 저장했습니다.
+	The destination document is unavailable. Nothing was imported.	대상 문서를 사용할 수 없습니다. 아무것도 가져오지 않았습니다.
+	The destination document was closed. Nothing was imported.	대상 문서가 닫혔습니다. 아무것도 가져오지 않았습니다.
+	The destination page was removed. Nothing was imported.	대상 페이지가 삭제되었습니다. 아무것도 가져오지 않았습니다.
+	The drawing can't be read. Clear it and draw again.	그림을 읽을 수 없습니다. 지우고 다시 그리세요.
+	The drawing has too many points. Clear it and draw again.	그림에 점이 너무 많습니다. 지우고 다시 그리세요.
+	The embedded file isn't open any more.	삽입한 파일이 닫혔습니다.
+	The exported file can't hold everything in this document yet. The notes list what was left out or changed in it; this document is unchanged.	내보낸 파일에는 아직 이 문서의 모든 내용을 담을 수 없습니다. 누락되거나 변경된 항목은 참고 사항에 표시됩니다. 원본 문서는 그대로 유지됩니다.
+	The file doesn't hold this image's original	파일에 이 이미지의 원본이 없습니다
+	The file is deleted from the server: nobody can open or join it from there again, and this can't be undone. Copies that are open stay with whoever has them.	파일이 서버에서 삭제됨: 누구도 서버에서 다시 열거나 참여할 수 없으며 되돌릴 수 없음. 열려 있는 사본은 각자에게 남음.
+	The file now holds another library	이 파일은 이제 다른 라이브러리를 담고 있음
+	The file now holds another library ("{name}")	이 파일은 이제 다른 라이브러리("{name}")를 담고 있음
+	The file to export was closed	내보낼 파일이 닫혔습니다
+	The files you shared or published online from this computer. They stay on their server until you remove them.	이 컴퓨터에서 온라인으로 공유하거나 게시한 파일. 제거할 때까지 서버에 남음.
+	The invite was used. Make one for the next person.	이미 사용한 초대입니다. 다음 사람을 위해 새 초대를 만드세요.
+	The link carries the session's secret: share it only with people you invite.	링크에는 세션의 비밀 정보가 담겨 있음: 초대할 사람과만 공유하세요.
+	The model gave no names for these layers.	모델이 이 레이어의 이름을 제안하지 않았습니다.
+	The model reads images	모델이 이미지를 읽음
+	The name in your online files and on the server. The document inside keeps its own name.	온라인 파일 목록과 서버에 표시되는 이름. 안에 있는 문서의 이름은 그대로 유지됨.
+	The paste destination changed while loading images. Paste again in the intended file.	이미지를 불러오는 동안 붙여넣을 대상이 변경되었습니다. 원하는 파일에 다시 붙여넣으세요.
+	The presentation ended: this app can't open another window here	프레젠테이션이 끝남: 여기서는 이 앱이 다른 창을 열 수 없음
+	The prototype is presented in a tab: this app can't open another window here	프로토타입이 탭에서 표시됨: 여기서는 이 앱이 다른 창을 열 수 없음
+	The provider refused this key. Check that it is copied whole and still active.	제공업체가 이 키를 거부함. 키 전체가 복사되었는지, 아직 유효한지 확인하세요.
+	The same invite, for your own network	같은 초대를 내 네트워크에서 사용
+	The saved document can't be read right now. Trying again…	지금은 저장된 문서를 읽을 수 없습니다. 다시 시도하는 중…
+	The saved token could not be removed.	저장된 토큰을 제거하지 못했습니다.
+	The selected characters have no fill	선택한 문자에 채우기가 없습니다
+	The selected frame alone, at its own size, every frame of the timeline at its frame rate	선택한 프레임만 원래 크기로 내보내며 타임라인의 모든 프레임과 프레임 속도를 유지합니다
+	The selected frame's animation	선택한 프레임의 애니메이션
+	The selected table's cells, or a row per selected sticky with its text, colour, author and stamps	선택한 표의 셀 또는 선택한 스티커 메모별로 텍스트, 색상, 작성자, 스탬프를 한 행에 표시합니다
+	The selection or source changed. Request new cells.	선택 영역이나 원본이 변경되었습니다. 새 셀을 요청하세요.
+	The selection uses several text styles: click to apply one	선택 항목에 여러 텍스트 스타일이 사용됨: 클릭해 하나를 적용
+	The selection's data	선택 영역의 데이터
+	The server deletes this file if nobody opens it before {date}.	{date} 전에 아무도 열지 않으면 서버가 이 파일을 삭제함.
+	The shader code is nested too deeply	셰이더 코드의 중첩이 너무 깊습니다
+	The source SVG matcher could not start.	원본 SVG 일치 항목 검색을 시작하지 못했습니다.
+	The source changed. Close this dialog and start again.	원본이 변경되었습니다. 이 대화 상자를 닫고 다시 시작하세요.
+	The source changed. Start a new watchface export.	원본이 변경되었습니다. 워치 페이스 내보내기를 새로 시작하세요.
+	The source library is unavailable	원본 라이브러리를 사용할 수 없습니다
+	The source or export permission changed. No ZIP was saved.	원본 또는 내보내기 권한이 변경되었습니다. ZIP 파일을 저장하지 않았습니다.
+	The source or export permission changed. Start again.	원본 또는 내보내기 권한이 변경되었습니다. 다시 시작하세요.
+	The source or watchface configuration changed. Start again.	원본 또는 워치 페이스 구성이 변경되었습니다. 다시 시작하세요.
+	The style is no longer in this library	이 라이브러리에 더 이상 해당 스타일이 없습니다
+	The track keeps its place and timing here, and plays with the preview in the desktop app on Windows and macOS.	여기서는 트랙의 위치와 타이밍이 유지되며 Windows 및 macOS 데스크톱 앱에서는 미리 보기와 함께 재생됩니다.
+	The video export stopped before it finished	비디오 내보내기가 완료되기 전에 중단되었습니다
+	The whole file	파일 전체
+	The window is too small for {size}%, so the interface is drawn at {drawn}%. Make the window larger to use {size}%.	창이 너무 작아 {size}% 대신 {drawn}%로 표시합니다. {size}%를 사용하려면 창을 키우세요.
+	Their FigCraft is too old to show a code: make sure it is them another way.	상대방의 FigCraft 버전이 낮아 코드를 표시할 수 없습니다. 다른 방법으로 본인인지 확인하세요.
+	Their code must be {code}	상대방의 코드가 {code}인지 확인하세요
+	There is no sound output here: the timer runs without music.	오디오 출력이 없어 음악 없이 타이머가 작동합니다.
+	There's no destination for that action	해당 액션의 대상이 없음
+	These codes and links stop working on {date}.	이 코드와 링크는 {date}에 만료됩니다.
+	They are refused, and their invite stops working	입장이 거부되고 초대를 더 이상 사용할 수 없게 됩니다
+	Thick	굵게
+	Thin	가늘게
+	Thinking effort	추론 강도
+	This address names no file to show.	이 주소에 표시할 파일이 없습니다.
+	This branch can't be reviewed: {e}	이 브랜치를 검토할 수 없음: {e}
+	This branch was merged or archived.	이 브랜치는 병합 또는 보관되었음.
+	This computer has other versions of these fonts than the file was saved with, so their text may wrap or space differently.	이 컴퓨터에 있는 이 글꼴들의 버전이 파일을 저장할 때와 달라서 텍스트 줄바꿈이나 간격이 다를 수 있음.
+	This computer only	이 컴퓨터만
+	This computer remembers the owner token, so the file can be managed from the home screen's Online list. Copy it to manage the file from somewhere else: it is a password for this file and won't be shown again.	이 컴퓨터가 소유자 토큰을 기억하므로 홈 화면의 온라인 목록에서 파일을 관리할 수 있음. 다른 곳에서 관리하려면 복사해 두세요: 이 파일의 비밀번호와 같으며 다시 표시되지 않음.
+	This condition is edited as an expression	이 조건은 수식으로 편집됨
+	This document can't be opened in full here: some of its layers, images, versions or branches couldn't be read. It stays closed, as saving it would lose them. Nothing was changed.	일부 레이어, 이미지, 버전 또는 브랜치를 읽지 못해 문서 전체를 열 수 없습니다. 이 상태로 저장하면 해당 내용이 사라지므로 문서를 열지 않았습니다. 변경된 내용은 없습니다.
+	This document couldn't be opened. It may be damaged, or saved by a newer version. Nothing was changed.	문서를 열지 못했습니다. 문서가 손상되었거나 더 최신 버전에서 저장되었을 수 있습니다. 변경된 내용은 없습니다.
+	This document is too large to open in the browser (over 512 MB). Nothing was changed.	문서 크기가 512MB를 초과해 브라우저에서 열 수 없습니다. 변경된 내용은 없습니다.
+	This document was changed in another tab, so this tab has stopped saving it. Nothing here is lost while this tab stays open. Download a copy to keep this tab's version, or load the stored one: changes made only in this tab are then lost.	다른 탭에서 문서가 변경되어 이 탭의 저장이 중지되었습니다. 이 탭을 열어 두는 동안에는 내용이 유지됩니다. 이 탭의 버전을 보관하려면 사본을 다운로드하세요. 저장된 버전을 불러오면 이 탭에서만 변경한 내용은 사라집니다.
+	This document was removed in another tab, so this tab has stopped saving it. This tab may have the only copy left. Download it before you close or reload the page.	다른 탭에서 문서가 삭제되어 이 탭의 저장이 중지되었습니다. 남은 사본이 이 탭에만 있을 수 있습니다. 페이지를 닫거나 새로 고치기 전에 다운로드하세요.
+	This document's last changes are still being saved. Keep this page open until this message changes.	이 문서의 최근 변경 사항을 아직 저장하고 있습니다. 이 메시지가 바뀔 때까지 페이지를 열어 두세요.
+	This document's last changes couldn't be saved.	이 문서의 최근 변경 사항을 저장하지 못했습니다.
+	This document's last changes couldn't be saved. The other unsaved files the browser had room for are kept, and open again with this page.	이 문서의 최근 변경 사항을 저장하지 못했습니다. 저장 공간이 허용하는 범위에서 브라우저에 보관된 다른 미저장 파일은 이 페이지와 함께 다시 열립니다.
+	This file	이 파일
+	This file is on {server}, open only to you. Share it to let others in with a new code.	이 파일은 {server}에 있으며 나만 열 수 있음. 공유하면 다른 사람들이 새 코드로 참여할 수 있음.
+	This file is too large to join here (up to {mb} MB)	이 파일은 여기에 추가하기에 너무 큽니다(최대 {mb}MB).
+	This file reached the import limit before it could open.	이 파일은 열리기 전에 가져오기 한도에 도달함.
+	This file uses fonts that aren't installed on this computer. Their text is drawn in a fallback font until you install them.	이 파일은 이 컴퓨터에 없는 글꼴을 사용합니다. 해당 글꼴을 설치할 때까지 대체 글꼴로 표시합니다.
+	This file uses team libraries on servers you haven't used here. They aren't contacted until you check them.	이 파일은 여기서 사용한 적 없는 서버의 팀 라이브러리를 사용합니다. 확인하기 전까지는 해당 서버에 연결하지 않습니다.
+	This folder is empty	빈 폴더입니다
+	This frame is new on the branch.	이 프레임은 브랜치에서 새로 만들어졌음.
+	This frame isn't on the branch.	이 프레임은 브랜치에 없음.
+	This link opens a website outside the prototype:	이 링크는 프로토타입 밖의 웹사이트를 엶:
+	This link opens your mail app to write a message:	이 링크는 메일 앱을 열어 메시지를 작성함:
+	This list is from an earlier session: ask again to export these assets.	이전 세션에서 만든 목록입니다. 이 에셋을 내보내려면 다시 요청하세요.
+	This page keeps the owner token only while it is open. Copy it to manage the file later: it is a password for this file and won't be shown again.	이 페이지는 열려 있는 동안에만 소유자 토큰을 보관함. 나중에 파일을 관리하려면 복사해 두세요: 이 파일의 비밀번호와 같으며 다시 표시되지 않음.
+	This page's animation	이 페이지의 애니메이션
+	This server doesn't count detached instances	이 서버는 분리된 인스턴스를 집계하지 않음
+	This server doesn't count insertions	이 서버는 삽입 횟수를 집계하지 않음
+	This server doesn't count styles and variables	이 서버는 스타일과 변수를 집계하지 않음
+	This server is open to the public: no key needed.	이 서버는 누구에게나 열려 있음: 키가 필요 없음.
+	This server needs its key: add ?key=… to the address (`figcraft-server key` prints it on the server's machine).	이 서버는 키가 필요함: 주소에 ?key=…를 추가하세요(서버 컴퓨터에서 `figcraft-server key`로 확인).
+	This server takes files only with its key: see Advanced.	이 서버는 키가 있어야만 파일을 받음: 고급을 참고하세요.
+	This shader takes more than {max} steps for every pixel: make it simpler	이 셰이더는 픽셀마다 {max}단계가 넘는 연산을 수행합니다. 코드를 단순화하세요
+	This template can't be read: delete it	이 템플릿을 읽을 수 없습니다. 삭제하세요
+	This variant's value	이 배리언트의 값
+	This version can't be read.	이 버전을 읽을 수 없습니다.
+	This version doesn't have it: all of it is new.	이 버전에는 없습니다. 모두 새 항목입니다.
+	This version enables other team libraries than the one installed.	이 버전은 설치된 버전과 다른 팀 라이브러리를 활성화합니다.
+	Those layers are no longer in this file.	그 레이어들은 이제 이 파일에 없음.
+	Thumbs up	좋아요
+	Thumbs up emote	좋아요 이모트
+	Thumbs up stamp	좋아요 스탬프
+	Tidy up	정돈
+	Tidy up the spacing and alignment	간격과 정렬 정돈
+	Tile	타일
+	Tile type	타일 유형
+	Timer	타이머
+	Timer music	타이머 음악
+	Tint	색조 보정
+	Title case	제목 대소문자
+	To colour	대상 색상
+	To share this library with your team, publish the file to a server (Share ▸ Publish to server…), then publish the library there.	이 라이브러리를 팀과 공유하려면 파일을 서버에 게시(공유 ▸ 서버에 게시…)한 다음 그곳에서 라이브러리를 게시하세요.
+	To the layer around it	감싸는 레이어까지
+	Toggle	전환
+	Toggle light/dark theme	라이트/다크 테마 전환
+	Toggle visibility	표시 여부 전환
+	Tone: {formality}, {length}	어조: {formality}, {length}
+	Took screenshot	스크린샷 촬영 완료
+	Top & bottom	위쪽 및 아래쪽
+	Top left radius	왼쪽 위 반경
+	Top padding	위쪽 안쪽 여백
+	Top right radius	오른쪽 위 반경
+	Totals include only weeks covered by both libraries	두 라이브러리 모두에 기록이 있는 주만 합계에 포함됩니다
+	Translate the text to English	텍스트를 영어로 번역
+	Trapezoid	사다리꼴
+	Triangle arrow	삼각 화살표
+	Triangle down	아래쪽 삼각형
+	Trigger	트리거
+	Trigger layer	트리거 레이어
+	True	참
+	Truncate text	텍스트 자르기
+	Truncate with an ellipsis	줄임표로 자르기
+	Try again	다시 시도
+	Try another filter, or show all types.	다른 필터를 사용하거나 모든 유형을 표시하세요.
+	Try another search or filter.	다른 검색어나 필터를 사용해 보세요.
+	Try another search, or browse templates.	다른 검색어를 입력하거나 템플릿을 둘러보세요.
+	Try another word, or look at every kind.	다른 단어를 검색하거나 모든 종류를 확인하세요.
+	Turn a layer into a component, reuse it, and change every copy at once	레이어를 컴포넌트로 만들고 재사용하여 모든 사본을 한 번에 변경하세요.
+	Turn away	입장 거부
+	Turn the selection into a component with variants	선택 항목을 배리언트가 있는 컴포넌트로 바꾸기
+	Turn this into a component with variants	이것을 배리언트가 있는 컴포넌트로 바꾸기
+	Two digits	두 자리
+	Two explicitly assigned 466 × 466 frames; native reference ZIP, not HWT	직접 지정한 466 × 466 프레임 두 개가 필요하며 HWT가 아닌 네이티브 참조용 ZIP으로 저장됩니다
+	Two parameters are named `{name}`	이름이 `{name}`인 매개변수가 두 개 있습니다
+	Type	유형
+	Type settings	문자 설정
+	Type shader code	셰이더 코드 입력
+	Type the join code you were given, or paste an invite link.	받은 참여 코드를 입력하거나 초대 링크를 붙여 넣으세요.
+	TypeScript	TypeScript
+	Typography	타이포그래피
+	UML activity and state	UML 활동 및 상태
+	Undid change	변경 사항 실행 취소됨
+	Undo every change this answer made	이 답변의 모든 변경 사항 실행 취소
+	Undo takes back only your own changes; what others changed since stays.	실행 취소는 내 변경 사항만 되돌림. 그 뒤 다른 사람이 변경한 내용은 유지됨.
+	Undo the later change on {page} first: this page's change can't go before it.	먼저 {page} 페이지에서 그 뒤에 이루어진 변경을 실행 취소하세요. 그 전에 이 페이지의 변경을 실행 취소할 수 없습니다.
+	Unexpected ): there's no ( to close	예기치 않은 ) 기호입니다. 짝이 되는 ( 기호가 없습니다
+	Unexpected {char}	예기치 않은 문자 {char}
+	Unfold group	그룹 펼치기
+	Union	합치기
+	Unions	합치기
+	Unknown — treated as sRGB	알 수 없음 — sRGB로 처리
+	Unlock all	모두 잠금 해제
+	Unmute music	음악 음소거 해제
+	Unmute video	동영상 음소거 해제
+	Uno Platform theme resources…	Uno Platform 테마 리소스…
+	Unread	읽지 않음
+	Unresolve	미해결로 되돌리기
+	Unsaved changes	저장되지 않은 변경 사항
+	Unsaved changes in {names}. Save them before closing?	{names}에 저장되지 않은 변경 사항이 있음. 닫기 전에 저장할까요?
+	Unsaved changes were not kept. Reload the page to start again.	저장하지 않은 변경 사항이 유지되지 않음. 다시 시작하려면 페이지를 새로 고침하세요.
+	Unsaved files can't be kept on this computer right now: quitting asks to save them.	지금은 저장하지 않은 파일을 이 컴퓨터에 유지할 수 없음: 종료할 때 저장 여부를 물음.
+	Up	위
+	Upbeat	경쾌한 음악
+	Update check is not supported in the web browser.	웹 브라우저에서는 업데이트 확인을 지원하지 않음.
+	Update design review settings	디자인 검토 설정 업데이트
+	Update from main	메인에서 업데이트
+	Update from selection	선택 항목에서 업데이트
+	Update layer properties	레이어 속성 업데이트
+	Update plugin	플러그인 업데이트
+	Updated design review settings	디자인 검토 설정 업데이트됨
+	Updated layer properties	레이어 속성 업데이트됨
+	Updated {components} and {styles}	{components} 및 {styles} 업데이트됨
+	Updated {name}	{name} 업데이트됨
+	Updating the graphics driver often helps. To use OpenGL only, start FigCraft from a Command Prompt with:	그래픽 드라이버를 업데이트하면 해결되는 경우가 많습니다. OpenGL만 사용하려면 명령 프롬프트에서 다음과 같이 FigCraft를 시작하세요:
+	Updating the graphics driver often helps. WGPU_BACKEND (vulkan, gl, metal) names another graphics API to try.	그래픽 드라이버를 업데이트하면 해결되는 경우가 많습니다. WGPU_BACKEND(vulkan, gl, metal)로 다른 그래픽 API를 시도할 수 있습니다.
+	Upload from computer	컴퓨터에서 업로드
+	Uploading {sent} of {total} ({percent}%)	{total} 중 {sent} 업로드 중({percent}%)
+	Uploads this file to a FigCraft server and keeps this tab in sync with it. You get a link to edit and a link to view.	이 파일을 FigCraft 서버에 업로드하고 이 탭을 동기화된 상태로 유지함. 편집 링크와 보기 링크가 생성됨.
+	Uppercase	대문자
+	Usage unavailable	사용량 확인 불가
+	Use **bold**, *italics*, 1. numbered lists and [links](https://…)	**굵게**, *기울임꼴*, 1. 번호 매기기 목록, [링크](https://…)를 사용할 수 있습니다
+	Use a fixed value	고정 값 사용
+	Use a subscription	구독 사용
+	Use an API key	API 키 사용
+	Use an alias instead	대신 별칭 사용
+	Use an expression, e.g. count + 1	수식 사용(예: count + 1)
+	Use as mask	마스크로 사용
+	Use at most {max} `let` names	`let` 이름은 최대 {max}개까지 사용하세요
+	Use at most {max} parameters	매개변수는 최대 {max}개까지 사용하세요
+	Use auto layout	자동 레이아웃 사용
+	Use fonts installed on this computer…	이 컴퓨터에 설치된 글꼴 사용…
+	Use number keys for opacity	숫자 키로 불투명도 변경
+	Use the .figcraft or .fig extension.	.figcraft 또는 .fig 확장자를 사용하세요.
+	Use the layer's fill	레이어의 채우기 사용
+	Use the other window's	다른 창의 내용 사용
+	Use your browser's zoom to change the interface size.	인터페이스 크기는 브라우저의 확대/축소로 변경하세요.
+	Used by {names}	{names}에서 사용 중
+	Used in {files} · {instances}	{files}에서 사용 · {instances}
+	Uses no components, and none use it	사용하는 컴포넌트도 이 항목을 사용하는 컴포넌트도 없습니다
+	Uses variables: each layer shows them in its own mode	변수 사용: 각 레이어의 모드에 따라 표시합니다.
+	Uses {names}	{names} 사용
+	Values	값
+	Values bound to a variable or style: {n}	변수 또는 스타일에 연결된 값 {n}개
+	Variable	변수
+	Variable collections	변수 컬렉션
+	Variable fonts	가변 글꼴
+	Variable in {collection}	{collection}의 변수
+	Variable modes	변수 모드
+	Variable width	가변 너비
+	Variables JSON…	변수 JSON…
+	Variables store reusable values (colours, numbers, strings, booleans) with modes such as Light and Dark.	변수는 재사용 가능한 값(색상, 숫자, 문자열, 불리언)을 라이트와 다크 같은 모드와 함께 저장함.
+	Variant	배리언트
+	Variant (creates a component set)	배리언트(컴포넌트 세트 생성)
+	Variant value	배리언트 값
+	Variant {name}: {note}	배리언트 {name}: {note}
+	Vector	벡터
+	Vector placed, but not all of the drawing came in: {notes}	벡터를 배치했으나 그림의 일부를 가져오지 못했습니다. {notes}
+	Vector placed: select a shape inside it and press Enter to edit its points.	벡터가 배치되었습니다. 내부 도형을 선택하고 Enter를 눌러 점을 편집하세요.
+	Vectorize	벡터화
+	Vectors	벡터
+	Version history	버전 기록
+	Version {version} is available.	버전 {version}을(를) 사용할 수 있음.
+	Version {version} is available. It asks for other permissions.	버전 {version}을(를) 사용할 수 있음. 다른 권한을 요청함.
+	Version {version} is available. It enables other team libraries.	{version} 버전을 사용할 수 있습니다. 이 버전은 다른 팀 라이브러리를 활성화합니다.
+	Version {v} · {components} · {styles} · {variables}	버전 {v} · {components} · {styles} · {variables}
+	Versions: {count}	버전: {count}
+	Vertical align	세로 정렬
+	Vertical center	세로 가운데
+	Vertical hex	세로 육각형
+	Vertical padding	세로 패딩
+	Vertical spacing	세로 간격
+	Vertical trim	세로 여백 자르기
+	Video	동영상
+	Video playback	동영상 재생
+	Video position	비디오 위치
+	Video reaches a time	동영상이 특정 시간에 도달
+	Video reaches {secs}s	동영상이 {secs}초에 도달
+	Videos play without sound in FigCraft: Mute is saved, but nothing is heard either way.	FigCraft에서는 동영상이 소리 없이 재생됨: 음소거는 저장되지만 어느 쪽이든 소리는 들리지 않음.
+	View documentation	문서 보기
+	View link	보기 링크
+	View link copied	보기 링크 복사됨
+	View only	보기 전용
+	View only: you see every change as it happens but can't edit. Leave to keep a copy you can edit.	보기 전용: 모든 변경을 실시간으로 볼 수 있지만 편집은 불가. 나가면 편집 가능한 사본이 남음.
+	Viewing “{name}”	"{name}" 보는 중
+	Visibility	표시 여부
+	Visible	표시됨
+	Vivid	선명하게
+	Votes per person	1인당 투표 수
+	Voting session	투표 세션
+	WGPU_BACKEND is set and names the graphics API to use; unsetting it lets FigCraft choose.	WGPU_BACKEND가 설정되어 사용할 그래픽 API를 지정하고 있습니다. 설정을 해제하면 FigCraft가 선택합니다.
+	Waiting for the edit to finish…	편집이 끝나기를 기다리는 중…
+	Waiting for the server to confirm…	서버의 확인을 기다리는 중…
+	Waiting to be let in	입장 승인 대기 중
+	Warm	따뜻하게
+	Washi tape	와시 테이프
+	Washi tape patterns	와시 테이프 패턴
+	Watch	시계
+	Watch face	워치 페이스
+	Watchface export could not complete	워치 페이스 내보내기를 완료하지 못했습니다
+	Watchface rendering failed	워치 페이스 렌더링 실패
+	Watchface rendering stopped	워치 페이스 렌더링 중지됨
+	Watchface resource ZIP	워치 페이스 리소스 ZIP
+	Watchface resource ZIP (HWHD09)	워치 페이스 리소스 ZIP(HWHD09)
+	Watchface resource ZIP not saved	워치 페이스 리소스 ZIP을 저장하지 못했습니다
+	Watchface resource ZIP saved. This is not a Huawei HWT file.	워치 페이스 리소스 ZIP을 저장했습니다. 이 파일은 Huawei HWT 형식이 아닙니다.
+	Watchface resource ZIP saved; staging cleanup could not be confirmed.	워치 페이스 리소스 ZIP을 저장했으나 임시 작업 공간의 정리 여부를 확인하지 못했습니다.
+	Watchface resource export requires native user input.	워치 페이스 리소스를 내보내려면 데스크톱 앱에서 직접 입력해야 합니다.
+	Waves	파도
+	Wavy	물결선
+	Web page	웹페이지
+	WebSocket URL	WebSocket URL
+	WebSocket URL copied	WebSocket URL 복사됨
+	Websites	웹사이트
+	Wedge	쐐기
+	Week of	해당 주
+	Week of {date}: {counts}	{date} 주: {counts}
+	Week of {date}: {first}, {second}	{date}이(가) 속한 주: {first}, {second}
+	Weekly planner	주간 계획표
+	Weight	굵기
+	What changed since a saved version	저장된 버전 이후 변경된 내용
+	What changed since it was marked completed	완료로 표시한 이후의 변경 사항
+	What changed since it was marked ready for dev	개발 준비 완료로 표시된 뒤 변경된 내용
+	What changed since the last saved version?	마지막으로 저장한 버전에서 무엇이 바뀌었나요?
+	What do you want to know?	무엇이 궁금하신가요?
+	What is wrong with this file? The server's operator gets your report.	이 파일에 어떤 문제가 있나요? 신고는 서버 운영자에게 전달됨.
+	What it's for	용도
+	What should we design?	무엇을 디자인할까요?
+	What this changed from isn't known: it changed before FigCraft kept a copy of ready-for-dev frames. Resolve the change (or mark it ready again) to compare from now on.	무엇에서 바뀌었는지 알 수 없음: FigCraft가 개발 준비 완료 프레임의 사본을 보관하기 전에 변경됨. 변경을 해결(또는 다시 준비 완료로 표시)하면 이후부터 비교함.
+	What you try here changes this preview and the code below, not the file	여기서 변경한 내용은 미리 보기와 아래 코드에만 적용되며 파일은 바뀌지 않습니다.
+	When marked completed	완료로 표시했을 때
+	When marked ready	준비 완료로 표시한 시점
+	When to use it	사용 시기
+	Which icons and images in the selection can I export?	선택한 항목에서 내보낼 수 있는 아이콘과 이미지는 무엇인가요?
+	While editing text: next or previous text layer	텍스트 편집 중: 다음 또는 이전 텍스트 레이어
+	While hovering	마우스를 올린 동안
+	While pressing	누르는 동안
+	Who runs it, its terms and how long it keeps files	운영자, 약관, 파일 보관 기간
+	Whole file	전체 파일
+	Whole screen	전체 화면
+	Why it changed	변경 이유
+	Widget	위젯
+	Widgets	위젯
+	Width point	너비 점
+	Width profile	너비 프로필
+	Wiggle	흔들기
+	Wireframe kit	와이어프레임 키트
+	With the key of a server you run, see every file on it, those published with the key included. Stop sharing keeps a file on the server; Remove from server deletes it for everyone.	직접 운영하는 서버의 키가 있으면 키를 포함해 게시된 파일까지 서버의 모든 파일을 볼 수 있음. 공유 중지는 파일을 서버에 남기고, 서버에서 제거는 모든 사람에게서 파일을 삭제함.
+	With the layers' export settings	레이어의 내보내기 설정으로
+	Without Cmd, Ctrl or Alt that key stays with the canvas.	Cmd, Ctrl 또는 Alt와 함께 누르지 않으면 이 키는 캔버스에서만 사용됩니다.
+	Without a match: {count}	일치 항목 없음: {count}개
+	Working…	작업 중…
+	Wrap	줄 바꿈
+	Wrap in new section	새 섹션으로 감싸기
+	Wrap style	줄바꿈 스타일
+	Write a description for this component	이 컴포넌트의 설명 작성
+	Yesterday	어제
+	You	나
+	You edited the file while the agent worked, so Undo answer is off for this turn; use Edit › Undo.	에이전트가 작업하는 동안 파일을 편집해서 이번 턴에는 답변 실행 취소를 쓸 수 없음. 편집 › 실행 취소를 사용하세요.
+	You have a template called “{name}”. Replace it?	‘{name}’ 템플릿이 이미 있습니다. 바꾸시겠습니까?
+	You invite people one by one and let each of them in. Everything goes straight between your computers, encrypted; nothing goes through a server.	한 사람씩 초대하고 개별적으로 입장을 승인합니다. 모든 데이터는 암호화되어 서버를 거치지 않고 컴퓨터 간에 직접 전송됩니다.
+	You'll get the shared file as a new tab and edit it together.	공유된 파일이 새 탭으로 열리고 함께 편집하게 됨.
+	You're spotlighting: others are asked to follow your view	스포트라이트 사용 중입니다. 다른 사람에게 내 화면을 따라오도록 요청합니다
+	Your copy of the file stays open	내 파일 사본은 열린 상태로 유지됨
+	Your copy stays open; the file stays on the server	내 사본은 열린 채로 유지됨. 파일은 서버에 남음
+	Your folders and favorites are saved again	폴더와 즐겨찾기가 다시 저장됩니다
+	Your folders and favorites couldn't be read and start empty; no file was deleted (the damaged file is kept at {path})	폴더와 즐겨찾기를 읽지 못해 빈 상태로 시작합니다. 삭제된 파일은 없습니다(손상된 파일 보관 위치: {path})
+	Your folders and favorites couldn't be read, so changes to them won't be saved: {error}	폴더와 즐겨찾기를 읽지 못해 변경 사항이 저장되지 않습니다. {error}
+	Your folders and favorites couldn't be saved: {error}	폴더와 즐겨찾기를 저장하지 못했습니다. {error}
+	Your folders and favorites were restored from their last good copy (the damaged file is kept at {path})	마지막 정상 사본에서 폴더와 즐겨찾기를 복원했습니다(손상된 파일 보관 위치: {path})
+	Your name	내 이름
+	Your rating:	내 평점:
+	Your router ({router}) kept port {port} open: {reason}. Remove the FigCraft entry for port {port} in its settings.	라우터({router})에서 {port} 포트가 계속 열려 있습니다. 사유: {reason}. 라우터 설정에서 {port} 포트의 FigCraft 항목을 제거하세요.
+	Your router didn't open it: {reason}	라우터에서 포트를 열지 못했습니다. {reason}
+	Your system asks for reduced motion: animations stay off.	시스템에서 동작 줄이기를 요청하므로 애니메이션이 꺼져 있음.
+	Your templates	내 템플릿
+	Your unsaved files were too large for the browser to keep.	저장하지 않은 파일이 너무 커서 브라우저에 보관할 수 없었음.
+	Z	Z
+	Z to A	이름 내림차순
+	Zoom around the pointer	포인터 중심으로 확대/축소
+	Zoom device to fill window	기기를 창에 꽉 차게 확대/축소
+	Zoom to 100%	100%로 확대/축소
+	Zoom to 200%	200%로 확대/축소
+	Zoom to 50%	50%로 확대/축소
+	Zoom to fit	화면에 맞게 확대/축소
+	Zoom to selection	선택 항목으로 확대/축소
+	Zoom to selection or fit	선택 영역 또는 전체에 맞게 확대/축소
+	Zoom tool: click to zoom in, drag an area	확대/축소 도구: 클릭해 확대, 영역을 드래그
+	Zoom tool: zoom out	확대/축소 도구: 축소
+	`{name}` can't name a parameter: use letters, digits and _	`{name}`은(는) 매개변수 이름으로 사용할 수 없습니다. 영문자, 숫자, _를 사용하세요
+	`{name}` is already a name in shader code: rename the parameter	`{name}`은(는) 셰이더 코드에 이미 있는 이름입니다. 매개변수 이름을 바꾸세요
+	`{name}` is already a name: choose another	`{name}`은(는) 이미 사용 중인 이름입니다. 다른 이름을 선택하세요
+	`{name}` takes 1 value, not {n}	`{name}`에는 값이 1개 필요하지만 {n}개가 입력되었습니다
+	`{name}` takes {want} values, not {n}	`{name}`에는 값이 {want}개 필요하지만 {n}개가 입력되었습니다
+	`{text}` isn't a number	`{text}`은(는) 숫자가 아닙니다
+	a hidden object	숨겨진 개체
+	a point	점 하나
+	about as long as it is now	현재와 비슷한 길이
+	an unknown version	알 수 없는 버전
+	another FigCraft window changed them after this one read them	이 창에서 읽은 후 다른 FigCraft 창에서 변경되었습니다
+	any library on {server}	{server}의 모든 라이브러리
+	archive image contrast exceeds its supported slider range	아카이브 이미지의 대비가 슬라이더에서 지원하는 범위를 벗어납니다
+	bleed marks	도련 표시
+	by {author}	작성자: {author}
+	by {name}	작성자: {name}
+	call any command its access allows	접근 권한이 허용하는 모든 명령 호출
+	call only: {commands}	다음 명령만 호출: {commands}
+	can edit the document	문서를 편집할 수 있음
+	can enable its libraries: {libraries}	라이브러리를 활성화할 수 있음: {libraries}
+	can enable team libraries: {libraries}	활성화할 수 있는 팀 라이브러리: {libraries}
+	can save files	파일을 저장할 수 있음
+	casual	편안한
+	code blocks in a language FigCraft doesn't highlight show as plain text	FigCraft가 강조 표시하지 않는 언어의 코드 블록은 일반 텍스트로 표시됨
+	code blocks whose layers are damaged import as frames with their text	레이어가 손상된 코드 블록은 텍스트와 함께 프레임으로 가져옴
+	code blocks, stamps and tables past the file's layer limit import as frames with their layers	파일의 레이어 한도를 넘은 코드 블록, 스탬프, 표는 레이어와 함께 프레임으로 가져옴
+	command `{command}` is not available right now: {why}	지금은 `{command}` 명령을 사용할 수 없습니다. {why}
+	concise	간결하게
+	conditional prototype actions nested too deeply were skipped	너무 깊게 중첩된 조건부 프로토타입 액션을 건너뜀
+	conditional prototype actions with conditions that can't be evaluated were skipped	평가할 수 없는 조건이 있는 조건부 프로토타입 액션을 건너뜀
+	connector label background was skipped: style data is missing	커넥터 레이블 배경을 건너뜀: 스타일 데이터가 없음
+	connector label was skipped: background bounds are invalid	커넥터 레이블을 건너뜀: 배경 경계가 잘못됨
+	connector label was skipped: background transform is invalid	커넥터 레이블을 건너뜀: 배경 변형이 잘못됨
+	connector label was skipped: composed text transform is invalid	커넥터 레이블을 건너뜀: 합성된 텍스트 변형이 잘못됨
+	connector label was skipped: derived background bounds are missing	커넥터 레이블을 건너뜀: 계산된 배경 경계가 없음
+	connector label was skipped: derived text bounds are missing	커넥터 레이블을 건너뜀: 계산된 텍스트 경계가 없음
+	connector label was skipped: text bounds are invalid	커넥터 레이블을 건너뜀: 텍스트 경계가 잘못됨
+	connector label was skipped: text style data is missing	커넥터 레이블을 건너뜀: 텍스트 스타일 데이터가 없음
+	connector label was skipped: text transform is invalid	커넥터 레이블을 건너뜀: 텍스트 변형이 잘못됨
+	connector labels were skipped	커넥터 레이블을 건너뜀
+	connector labels without a saved snapshot are centred on the line, on a stand-in background pill	저장된 스냅샷이 없는 커넥터 레이블은 대체 배경 알약 위에 선 가운데로 배치됨
+	connector labels without a saved snapshot are centred on the line, without their background	저장된 스냅샷이 없는 커넥터 레이블은 배경 없이 선 가운데로 배치됨
+	connector layers import as static frame/vector snapshots with labels when present; live endpoint bindings are not retained	커넥터 레이어는 정적인 프레임/벡터 스냅샷으로 가져오며 레이블이 있으면 함께 가져옴. 끝점의 동적 바인딩은 유지되지 않음
+	connector snapshot vector data is missing; connector was left empty	커넥터 스냅샷의 벡터 데이터가 없어 커넥터를 비워 둠
+	connectors between mind map nodes stay connectors of their own beside the branches	마인드맵 노드 사이의 연결선은 가지와 별도의 연결선으로 유지됩니다
+	connectors whose ends can't be placed are empty	끝점을 배치할 수 없는 커넥터는 비어 있음
+	contents hidden	내용 숨김
+	crop marks	재단선 표시
+	damaged vector geometry was skipped	손상된 벡터 지오메트리를 건너뜀
+	damaged vector networks import as outlines	손상된 벡터 네트워크는 윤곽선으로 가져옴
+	development: {path}	개발: {path}
+	document children other than pages were skipped	페이지가 아닌 문서 하위 항목을 건너뜀
+	drawable-mdpi/ to drawable-xxxhdpi/, at 1x, 1.5x, 2x, 3x and 4x	drawable-mdpi/~drawable-xxxhdpi/, 1x, 1.5x, 2x, 3x, 4x
+	duplicate grid track sizing entries use equal tracks	중복된 그리드 트랙 크기 항목은 균등한 트랙을 사용함
+	e.g. count + 1	예: count + 1
+	e.g. count >= 3 and not done	예: count >= 3 and not done
+	elbowed and curved connectors without a saved path are routed afresh	저장된 경로가 없는 꺾인 커넥터와 곡선 커넥터는 경로를 새로 계산함
+	enable libraries that come with it in your files, if it asks to	요청하는 경우 함께 제공되는 라이브러리를 파일에서 활성화
+	entries without a node type were skipped	노드 유형이 없는 항목을 건너뜀
+	expanded	자세하게
+	figcraft:// links from a browser, chat or email open this app and join the session.	브라우저, 채팅, 이메일의 figcraft:// 링크로 이 앱을 열고 세션에 참여함.
+	formal	격식 있는
+	from {from} to {to}	{from}에서 {to}(으)로
+	from {server}	{server}에서
+	gamepad triggers without exactly one known controller button were skipped	알려진 컨트롤러 버튼이 정확히 하나가 아닌 게임패드 트리거를 건너뜀
+	grid track list exceeds 1000 entries; the tracks use the default equal sizing	그리드 트랙 목록이 1000개 항목을 넘어 트랙은 기본 균등 크기를 사용함
+	grid track sizing is unsupported or malformed; affected tracks use equal sizing	그리드 트랙 크기가 지원되지 않거나 잘못되어 해당 트랙은 균등 크기를 사용함
+	grid track sizing list exceeds 1000 entries; the tracks use the default equal sizing	그리드 트랙 크기 목록이 1000개 항목을 넘어 트랙은 기본 균등 크기를 사용함
+	hidden	숨김
+	iOS	iOS
+	iOS image set: 1x, 2x and 3x	iOS 이미지 세트: 1x, 2x, 3x
+	image fills whose image isn't in the file show a missing-image placeholder and keep its name	파일에 이미지가 없는 이미지 채우기는 누락된 이미지 자리 표시자를 표시하고 그 이름을 유지합니다
+	image filters are ambiguous because both filter containers are present; filter conversion was skipped	필터 컨테이너가 둘 다 있어 이미지 필터가 모호하므로 필터 변환을 건너뜀
+	image filters use FigCraft's approximate renderer	이미지 필터는 FigCraft의 근사 렌더링을 사용함
+	instance swap properties whose default component isn't in the file were skipped	기본 컴포넌트가 파일에 없는 인스턴스 교체 속성을 건너뜀
+	instance swap properties whose default component was past the layer limit were skipped	기본 컴포넌트가 레이어 한도를 넘은 인스턴스 교체 속성을 건너뜀
+	instances inside their own main component were imported as frames	자체 메인 컴포넌트 안에 있는 인스턴스는 프레임으로 가져옴
+	instances of components that aren't in the file show no layers	파일에 없는 컴포넌트의 인스턴스에는 레이어가 표시되지 않음
+	instances of components that aren't in the file were imported as frames	파일에 없는 컴포넌트의 인스턴스는 프레임으로 가져옴
+	instances of library components imported as frames keep their component's key, so Link instances to library links them once the library is added	프레임으로 가져온 라이브러리 컴포넌트의 인스턴스는 컴포넌트 키를 유지하므로, 라이브러리를 추가한 뒤 인스턴스를 라이브러리에 연결하면 한 번에 연결됨
+	instances that would nest a component inside itself were imported as frames	컴포넌트를 자기 안에 중첩하게 되는 인스턴스는 프레임으로 가져옴
+	instances whose component was past the layer limit were imported as frames	컴포넌트가 레이어 한도를 넘은 인스턴스는 프레임으로 가져옴
+	instances without a main component were imported as empty frames	메인 컴포넌트가 없는 인스턴스는 빈 프레임으로 가져옴
+	invalid internal .fig text path data was ignored	잘못된 .fig 내부 패스 위 텍스트 데이터를 무시함
+	invalid or oversized vector networks import as outlines	잘못되었거나 너무 큰 벡터 네트워크는 윤곽선으로 가져옴
+	invalid or oversized vector path data was skipped	잘못되었거나 너무 큰 벡터 경로 데이터를 건너뜀
+	invalid vector region fill paint list; layer fill used	벡터 영역 채우기 페인트 목록이 잘못됨. 레이어 채우기를 사용함
+	invalid vector region paints were skipped	잘못된 벡터 영역 페인트를 건너뜀
+	key triggers without a supported key were skipped	지원되는 키가 없는 키 트리거를 건너뜀
+	key up triggers import as key presses	키를 뗄 때 트리거는 키 누름으로 가져옴
+	layers without a position were placed at their parent's origin	위치가 없는 레이어는 상위 요소의 원점에 배치됨
+	layers without a type were skipped	유형이 없는 레이어를 건너뜀
+	legacy image filter container is unsupported; filter conversion was skipped	레거시 이미지 필터 컨테이너는 지원되지 않아 필터 변환을 건너뜀
+	linked vector region fill styles keep resolved appearance; live style links were left out	연결된 벡터 영역 채우기 스타일은 계산된 모양을 유지함. 동적 스타일 연결은 제외됨
+	links to shared styles that aren't in the file kept the layers' own values	파일에 없는 공유 스타일에 대한 링크는 레이어 자체 값을 유지했습니다
+	locked	잠김
+	longer than it is now	현재보다 길게
+	malformed image filters container was skipped	잘못된 형식의 이미지 필터 컨테이너를 건너뜀
+	malformed image paintFilter container was skipped	잘못된 형식의 이미지 paintFilter 컨테이너를 건너뜀
+	malformed slot content assignment was skipped	잘못된 형식의 슬롯 콘텐츠 할당을 건너뜀
+	media hit triggers without a valid mediaHitTime were skipped	유효한 mediaHitTime이 없는 미디어 도달 트리거를 건너뛰었습니다
+	mind map nodes whose tree is broken import as frames with their text	트리 구조가 손상된 마인드맵 노드는 텍스트가 포함된 프레임으로 가져옵니다
+	mind maps past the file's layer limit import as frames with their layers	파일의 레이어 한도를 넘는 마인드맵은 레이어가 포함된 프레임으로 가져옵니다
+	mind maps take FigCraft's node text sizes and branch lines	마인드맵에는 FigCraft의 노드 텍스트 크기와 가지 선이 적용됩니다
+	mind maps too large or too deep to lay out import as frames with their text	크기가 너무 크거나 깊이가 너무 깊어 배치할 수 없는 마인드맵은 텍스트가 포함된 프레임으로 가져옵니다
+	mind maps whose layers are damaged or in different frames import as frames with their text	레이어가 손상되었거나 여러 프레임에 걸쳐 있는 마인드맵은 텍스트가 포함된 프레임으로 가져옵니다
+	mind maps whose nodes hold more than their text import as frames with their layers	노드에 텍스트 외의 내용이 있는 마인드맵은 레이어가 포함된 프레임으로 가져옵니다
+	much longer than it is now	현재보다 훨씬 길게
+	much shorter than it is now	현재보다 훨씬 짧게
+	name.imageset/ with name.png, name@2x.png, name@3x.png and Contents.json	name.png, name@2x.png, name@3x.png, Contents.json이 든 name.imageset/
+	name.png, 2.0x/name.png and 3.0x/name.png	name.png, 2.0x/name.png, 3.0x/name.png
+	neutral	중립적인
+	no bleed	도련 없음
+	nobody else here yet	아직 다른 사람이 없음
+	non-default slot settings are not represented and were skipped	기본값이 아닌 슬롯 설정은 표현할 수 없어 건너뜀
+	note or shape generated child has invalid bounds; child skipped	메모나 도형이 생성한 자식의 경계가 잘못됨. 자식을 건너뜀
+	note or shape generated child is missing its style or bounds; child skipped	메모나 도형이 생성한 자식에 스타일이나 경계가 없음. 자식을 건너뜀
+	note or shape generated children exceed the layer or nesting limit; remaining children skipped	메모나 도형이 생성한 자식이 레이어 또는 중첩 한도를 넘음. 나머지 자식을 건너뜀
+	note or shape generated layout is missing or unsupported; using its outer frame	메모나 도형이 생성한 레이아웃이 없거나 지원되지 않음. 바깥 프레임을 사용함
+	now	방금
+	offer files to save if it asks to (you choose where each one goes)	요청하는 경우 저장할 파일 제공(각 파일의 위치는 직접 선택)
+	only in a text style or variable	텍스트 스타일 또는 변수에서만 사용
+	or	또는
+	pattern paints without a source layer were skipped	소스 레이어가 없는 패턴 페인트를 건너뜀
+	point stroke joins were preserved; dashed or variable-width strokes render with the layer join	점별 선 연결을 유지함. 파선이나 가변 너비 선은 레이어의 선 연결로 그려짐
+	preferred slot component keys cannot be resolved to file nodes and were skipped	슬롯의 기본 설정 컴포넌트 키를 파일의 레이어로 확인할 수 없어 건너뜀
+	prototype actions of unknown types were skipped	알 수 없는 유형의 프로토타입 액션을 건너뜀
+	prototype actions without a destination in the file were skipped	파일에 대상이 없는 프로토타입 액션을 건너뜀
+	prototype expressions on variables that aren't in the variables JSON were skipped	변수 JSON에 없는 변수에 대한 프로토타입 수식을 건너뜀
+	prototype expressions with unsupported functions were skipped	지원되지 않는 함수가 있는 프로토타입 수식을 건너뜀
+	prototype interactions without supported actions were skipped	지원되는 액션이 없는 프로토타입 인터랙션을 건너뜀
+	prototype navigations of unknown types were skipped	알 수 없는 유형의 프로토타입 탐색을 건너뜀
+	prototype transitions of unknown types play instantly	알 수 없는 유형의 프로토타입 전환은 즉시 재생됨
+	prototype triggers of unknown types were skipped	알 수 없는 유형의 프로토타입 트리거를 건너뜀
+	put a widget on the canvas	캔버스에 위젯 배치
+	read and edit the document	문서 읽기 및 편집
+	read the document	문서 읽기
+	reads from the web: {hosts}	웹에서 읽음: {hosts}
+	reads the document	문서를 읽음
+	ruler guides past 10000 on one layer were skipped	한 레이어의 눈금자 안내선 중 10,000개를 초과한 부분은 건너뛰었습니다
+	same length	같은 길이
+	selected	선택됨
+	sends to and reads from the web ({methods}): {hosts}	웹으로 데이터를 보내고 읽음({methods}): {hosts}
+	set-variable actions on variables that aren't in the variables JSON were skipped	변수 JSON에 없는 변수에 대한 변수 설정 액션을 건너뜀
+	set-variable actions with values that can't be evaluated were skipped	평가할 수 없는 값이 있는 변수 설정 액션을 건너뜀
+	set-variable actions with values that don't fit the variable were skipped	변수에 맞지 않는 값이 있는 변수 설정 액션을 건너뜀
+	set-variable actions without a value were skipped	값이 없는 변수 설정 액션을 건너뜀
+	set-variable-mode actions on collections or modes that aren't in the variables JSON were skipped	변수 JSON에 없는 컬렉션이나 모드에 대한 변수 모드 설정 액션을 건너뜀
+	shape generated outline is missing or damaged; using its rectangle	도형이 생성한 윤곽선이 없거나 손상됨. 사각형을 사용함
+	shorter than it is now	현재보다 짧게
+	slot content assignment target is missing or is not slot content	슬롯 콘텐츠 할당 대상이 없거나 슬롯 콘텐츠가 아님
+	slot content assignment uses the empty GUID sentinel and was skipped	슬롯 콘텐츠 할당이 빈 GUID를 센티넬 값으로 사용하여 건너뜀
+	slot layers without a matching slot property were imported as frames	일치하는 슬롯 속성이 없는 슬롯 레이어를 프레임으로 가져왔습니다.
+	some vector points refer to point settings missing from the file; they use the layer's joins and plain corners	일부 벡터 점이 파일에 없는 점 설정을 참조함. 해당 점은 레이어의 선 연결과 둥글리지 않은 모서리를 사용함
+	some vector segments refer to style settings missing from the file; they use the layer's stroke	일부 벡터 세그먼트가 파일에 없는 스타일 설정을 참조함. 해당 세그먼트는 레이어의 선을 사용함
+	stale or invalid grid track sizing entries were ignored	오래되었거나 잘못된 그리드 트랙 크기 항목을 무시함
+	stamps FigCraft has no stamp for import as frames with their layers	FigCraft에 해당 스탬프가 없는 스탬프는 레이어와 함께 프레임으로 가져옴
+	stamps whose layers are damaged import as frames with their layers	레이어가 손상된 스탬프는 레이어와 함께 프레임으로 가져옴
+	stars and polygons without point counts or geometry use the default point count	점 개수나 지오메트리가 없는 별과 다각형은 기본 점 개수를 사용함
+	step {step}: {why}	{step}단계: {why}
+	sticky layers import as frames with their text	스티커 메모 레이어는 텍스트와 함께 프레임으로 가져옴
+	style settings of some vector segments aren't supported; those segments use the layer's stroke	일부 벡터 세그먼트의 스타일 설정은 지원되지 않음. 해당 세그먼트는 레이어의 선을 사용함
+	swapped instances whose previous component isn't in the file took the new component's look	이전 컴포넌트가 파일에 없는 교체된 인스턴스는 새 컴포넌트의 모양을 따름
+	table cells were snapped to their table's rows and columns	표 셀을 표의 행과 열에 맞춤
+	tables whose cells don't fill a grid import as frames with their cells	셀이 그리드를 채우지 않는 표는 셀과 함께 프레임으로 가져옴
+	tables whose rows and columns couldn't be told kept their cells' saved bounds	행과 열을 판별할 수 없는 표는 셀의 저장된 경계를 유지함
+	tables with merged cells import as frames with their cells	병합된 셀이 있는 표는 셀과 함께 프레임으로 가져옴
+	text path underline or strikethrough decoration is not rendered	패스 위 텍스트의 밑줄 또는 취소선은 그려지지 않음
+	text style overrides refer to missing table entries	텍스트 스타일 재정의가 없는 테이블 항목을 참조함
+	the connected model's context window is too small to rename these layers	연결된 모델의 컨텍스트 창이 너무 작아 이 레이어의 이름을 바꿀 수 없습니다
+	the file has no pages	파일에 페이지가 없음
+	the model's answer held no SVG drawing	모델의 응답에 SVG 그림이 없습니다
+	the model's answer left out some of the layers; nothing was renamed	모델의 응답에서 일부 레이어가 누락되어 이름을 변경하지 않았습니다
+	the page hosting FigCraft opened another file before confirming it	FigCraft를 호스팅하는 페이지가 확인하기 전에 다른 파일을 열었음
+	the plugin	이 플러그인
+	the request stopped unexpectedly	요청이 예기치 않게 중단되었습니다
+	the variables JSON has no `variableCollections` (expected the local variables response) and was ignored	변수 JSON에 `variableCollections`가 없어(로컬 변수 응답이어야 함) 무시함
+	this session only	이 세션만
+	unknown component property types were skipped	알 수 없는 컴포넌트 속성 유형을 건너뜀
+	variable aliases to variables that aren't in the variables JSON (or of another type) were skipped	변수 JSON에 없거나 유형이 다른 변수에 대한 별칭을 건너뜀
+	variable bindings to properties the layer doesn't have were skipped	레이어에 없는 속성에 대한 변수 바인딩을 건너뜀
+	variable bindings to variables that aren't in the variables JSON (library variables) were skipped	변수 JSON에 없는 변수(라이브러리 변수)에 대한 바인딩을 건너뜀
+	variable bindings were skipped: the file JSON has no variable definitions (pass the local variables JSON as `variables`, or embed its `meta` next to the file JSON)	변수 바인딩을 건너뜀: 파일 JSON에 변수 정의가 없음(로컬 변수 JSON을 `variables`로 전달하거나 파일 JSON 옆에 해당 `meta`를 포함하세요)
+	variable bindings whose variable type doesn't fit the property were skipped	변수 유형이 속성에 맞지 않는 변수 바인딩을 건너뜀
+	variable collections without modes were skipped	모드가 없는 변수 컬렉션을 건너뜀
+	variable mode lookups in prototype expressions that aren't a variable and one of its modes were skipped	변수와 그 모드 중 하나가 아닌, 프로토타입 수식의 변수 모드 조회를 건너뜀
+	variable modes of collections that aren't in the file were skipped	파일에 없는 컬렉션의 변수 모드를 건너뜀
+	variable modes of collections that aren't in the variables JSON were skipped	변수 JSON에 없는 컬렉션의 변수 모드를 건너뜀
+	variable values that don't match their type (or composed colours) were skipped	유형과 맞지 않는 변수 값(또는 합성 색상)을 건너뜀
+	variable-bound vector region paints keep resolved appearance; live bindings were left out	변수에 연결된 벡터 영역 페인트는 계산된 모양을 유지함. 동적 바인딩은 제외됨
+	variables of unknown types were skipped	알 수 없는 유형의 변수를 건너뜀
+	variables whose collection isn't in the variables JSON were skipped	컬렉션이 변수 JSON에 없는 변수를 건너뜀
+	variables without readable values were skipped	읽을 수 있는 값이 없는 변수를 건너뜀
+	vector points with unknown stroke joins use the layer join	알 수 없는 선 연결이 있는 벡터 점은 레이어의 선 연결을 사용함
+	vector region paint data exceeded import limits and was skipped	벡터 영역 페인트 데이터가 가져오기 한도를 넘어 건너뜀
+	vector region references a missing fill style; layer fill used	벡터 영역이 참조하는 채우기 스타일이 없음. 레이어 채우기를 사용함
+	vectors without geometry are empty	지오메트리가 없는 벡터는 비어 있음
+	vectors without geometry are empty (export the file JSON with geometry=paths)	지오메트리가 없는 벡터는 비어 있음(geometry=paths로 파일 JSON을 내보내세요)
+	very casual	매우 편안한
+	very concise	매우 간결하게
+	very expanded	매우 자세하게
+	very formal	매우 격식 있는
+	very long text was cut to 1,048,576 characters	매우 긴 텍스트를 1,048,576자로 잘랐음
+	very long vector paths were skipped	매우 긴 벡터 경로를 건너뜀
+	video actions with an unknown mediaAction were skipped	알 수 없는 mediaAction이 있는 비디오 동작을 건너뛰었습니다
+	video skip actions without a valid amountToSkip were skipped	유효한 amountToSkip이 없는 비디오 건너뛰기 동작을 건너뛰었습니다
+	video skip-to actions without a valid newTimestamp were skipped	유효한 newTimestamp가 없는 비디오 위치 이동 동작을 건너뛰었습니다
+	video triggers and actions on layers without a video fill were imported, but play nothing until the layer has one	비디오 채우기가 없는 레이어의 비디오 트리거와 동작을 가져왔습니다. 비디오 채우기를 추가해야 재생됩니다
+	{collection} · {mode}	{collection} · {mode}
+	{count} assets already up to date	이미 최신 상태인 에셋 {count}개
+	{count} assets exported	에셋 {count}개 내보냄
+	{count} assets listed	에셋 {count}개 표시됨
+	{count} commands	명령 {count}개
+	{count} commands failed	명령 {count}개 실패
+	{count} commands succeeded	명령 {count}개 성공
+	{count} comments	댓글 {count}개
+	{count} fixes applied	수정 사항 {count}개 적용됨
+	{count} fixes previewed	수정 사항 {count}개 미리 보기 완료
+	{count} fonts	글꼴 {count}개
+	{count} in it now · Changed {date}	현재 {count}개 · {date}에 변경됨
+	{count} items	항목 {count}개
+	{count} steps	{count}단계
+	{count} steps completed	{count}단계 완료
+	{count} steps, {failed} failed	{count}단계, {failed}개 실패
+	{count} tokens	토큰 {count}개
+	{family} stays in {why}	{why}에서 {family} 유지
+	{input} in · {output} out	입력 {input} · 출력 {output}
+	{insertions} · {detachments}	{insertions} · {detachments}
+	{instances} in {files}	{files}의 {instances}
+	{key} is the shortcut of {commands}.	{key} 키는 {commands} 명령의 단축키입니다.
+	{key} release	{key} 키를 뗄 때
+	{kind} {name}	{kind} {name}
+	{kind} · {duration} ms · delay {delay} ms · {easing}	{kind} · {duration}ms · 지연 {delay}ms · {easing}
+	{label}, branches and version history	{label}, 브랜치와 버전 기록
+	{language}: draft translation, waiting for a native speaker's review.	{language}: 초안 번역, 원어민 검토 대기 중.
+	{length} bleed	도련 {length}
+	{level} needs {needed}:1 against {backdrop}	{level}은(는) {backdrop} 대비 {needed}:1 필요
+	{library} isn't connected, so its styles and variables aren't listed: {reason}	{library}이(가) 연결되지 않아 스타일과 변수가 나열되지 않음: {reason}
+	{month} {day}, {year}	{year}년 {month} {day}일
+	{m} min {s} s	{m}분 {s}초
+	{name} (from {library})	{name}({library}에서)
+	{name} (you)	{name}(나)
+	{name} ({file})	{name}({file})
+	{name} ({layers} layers)	{name}(레이어 {layers}개)
+	{name} ({licence})	{name}({licence})
+	{name} ({tag}): {min} – {max}, default {default}. Double-click the slider to go back to the style's value; Escape while dragging cancels.	{name}({tag}): {min} – {max}, 기본값 {default}. 슬라이더를 두 번 클릭하면 스타일 값으로 돌아감. 드래그 중 Escape를 누르면 취소됨.
+	{name} asks to join	{name} 님이 참여를 요청합니다
+	{name} cleared from the list	{name}을(를) 목록에서 지움
+	{name} from {path}	{path}의 {name}
+	{name} is forgotten on this computer; the file stays on {server}	{name}의 기록을 이 컴퓨터에서 지움. 파일은 {server}에 남음
+	{name} is not a variables JSON or design tokens file.	{name} 파일은 변수 JSON 또는 디자인 토큰 파일이 아닙니다.
+	{name} is not an image this app reads: {error}	{name}은(는) 이 앱이 읽을 수 있는 이미지가 아님: {error}
+	{name} is on the server.	{name}이(가) 서버에 있음.
+	{name} is spotlighting	{name} 님이 스포트라이트 중
+	{name} is too large to be a shortcuts file.	{name}은(는) 너무 커서 단축키 파일일 수 없음.
+	{name} is too large to be a variables file (over 256 MB).	{name} 파일은 256MB를 초과해 변수 파일로 사용할 수 없습니다.
+	{name} is too large to import as a table (over {mb} MB).	{name} 파일은 {mb}MB를 초과해 표로 가져올 수 없습니다.
+	{name} is too large to open in the browser (over 512 MB).	{name}은(는) 너무 커서 브라우저에서 열 수 없습니다(512MB 초과).
+	{name} v{version}	{name} v{version}
+	{name} was removed from the server	{name}을(를) 서버에서 제거함
+	{name} wasn't saved: {why}	{name}이(가) 저장되지 않음: {why}
+	{name} · deleted on main	{name} · 메인에서 삭제됨
+	{name} · deleted on the branch	{name} · 브랜치에서 삭제됨
+	{name} · not published	{name} · 게시되지 않음
+	{name} · on a server	{name} · 서버에 있음
+	{name} · published version {v}	{name} · 게시된 버전 {v}
+	{name} · version {v} on the server	{name} · 서버의 버전 {v}
+	{name} ×{n}	{name} ×{n}
+	{name}, branch of {file}	{name}, {file}의 브랜치
+	{name}, disconnected from its live session	{name}, 라이브 세션에서 연결 끊김
+	{name}, in a live session	{name}, 라이브 세션 중
+	{name}, in group {group}	{name}, {group} 그룹에 속함
+	{name}, online, open only to you	{name}, 온라인, 나만 열 수 있음
+	{name}, tab group	{name}, 탭 그룹
+	{name}, tab group, folded	{name}, 탭 그룹, 접힘
+	{name}, {kind}, {w} by {h}, selected	{name}, {kind}, {w} × {h}, 선택됨
+	{name}: insertions and detachments by week	{name}: 주별 삽입과 분리
+	{name}: this server doesn't count insertions	{name}: 이 서버는 삽입 횟수를 집계하지 않습니다
+	{name}: {counts}	{name}: {counts}
+	{name}\nClick to apply to the selection	{name}\n클릭해 선택 항목에 적용
+	{name}\nClick to place it in the middle of the view, or drag it onto the board.	{name}\n클릭하면 화면 가운데에 놓입니다. 보드로 드래그해도 됩니다.
+	{name}\nClick to place it in the middle of the view.	{name}\n클릭하면 보기 가운데에 배치됨.
+	{name}\nDrag onto the canvas, or click to place in the middle of the view.\nHold Alt (Option) while dropping onto an instance to swap it.	{name}\n캔버스로 드래그하거나 클릭해 보기 가운데에 배치하세요.\n인스턴스 위에 놓을 때 Alt(Option)를 누르고 있으면 교체됨.
+	{name}\nDrag onto the canvas, or click to preview variants.\nHold Alt (Option) while dropping onto an instance to swap it.	{name}\n캔버스로 드래그하거나 클릭하여 배리언트를 미리 보세요.\nAlt(Option)를 누른 채 인스턴스 위에 놓으면 교체됩니다.
+	{number}. {name}	{number}. {name}
+	{n} min	{n}분
+	{n} of {total}	{n} / {total}
+	{n} s	{n}초
+	{n}d	{n}일
+	{n}h	{n}시간
+	{n}m	{n}분
+	{n}w	{n}주
+	{page} (current page)	{page}(현재 페이지)
+	{page}, nothing selected	{page}, 선택된 항목 없음
+	{percent}%	{percent}%
+	{period}: {counts}	{period}: {counts}
+	{profile} (current)	{profile}(현재)
+	{property} is its value; {property ? "a" : "b"} picks a string. Other {…} stays as written.	{property}는 그 값이 되고, {property ? "a" : "b"}는 문자열을 고름. 그 밖의 {…}는 작성된 대로 유지됨.
+	{server} can't say what became of your files (it is older than this app).	{server}에서 파일 상태를 알려 줄 수 없음(이 앱보다 오래된 서버).
+	{server} · No longer on the server	{server} · 더 이상 서버에 없음
+	{server} · {shared} · Opened {date}	{server} · {shared} · {date}에 열림
+	{server}, file {file}	{server}, 파일 {file}
+	{succeeded} succeeded, {failed} failed	성공 {succeeded}건, 실패 {failed}건
+	{time} / {duration}	{time} / {duration}
+	{tone}. Connect a model to rewrite the text in this tone.	{tone}. 이 어조로 텍스트를 다시 쓰려면 모델을 연결하세요.
+	{tool}  hold {key}	{tool}  {key} 길게 누르기
+	{used} · {detached}	{used} · {detached}
+	{used} · {inserted}	{used} · {inserted}
+	{value} isn't a colour	{value}은(는) 색상이 아님
+	{when} · edited	{when} · 편집됨
+	{width}×{height} screenshot	{width}×{height} 스크린샷
+	{written} exported, {reused} up to date	{written}개 내보냄, {reused}개 최신 상태
+	←	←
+	← ↑ → ↓	← ↑ → ↓
+	← → ↑ ↓	← → ↑ ↓
+	→, Space or N	→, Space 또는 N
+	↵	↵
+	↵ / ⇧↵	↵ / ⇧↵
+	⇥ / ⇧⇥	⇥ / ⇧⇥
+	⇥ or ⌥ Space again	⇥ 또는 ⌥ Space 한 번 더
+	≈ ${cost} at API rates	API 요금 기준 ≈ ${cost}
+	⌘ Space drag	⌘ Space 드래그
+	⌘ arrows	⌘ 화살표
+	⌘ click	⌘ 클릭
+	⌘ click a padding field	⌘ 클릭으로 패딩 필드 선택
+	⌘ scroll	⌘ 스크롤
+	⌥ double-click an edge of an auto layout child	자동 레이아웃 자식의 가장자리를 ⌥ 더블클릭
+	⌥ drag	⌥ 드래그
+	⌥⌘ ← ↑ → ↓	⌥⌘ ← ↑ → ↓
+@id	agent.follow	에이전트 따라가기
+@id	align.bottom	아래쪽 정렬
+@id	align.hcenter	수평 가운데 정렬
+@id	align.left	왼쪽 정렬
+@id	align.right	오른쪽 정렬
+@id	align.top	위쪽 정렬
+@id	align.vcenter	수직 가운데 정렬
+@id	annotation.add	주석 추가
+@id	annotation.addCategory	주석 카테고리 추가
+@id	annotation.categories	주석 카테고리
+@id	annotation.edit	주석 편집
+@id	annotation.editCategory	주석 카테고리 편집
+@id	annotation.list	주석 목록
+@id	annotation.remove	주석 제거
+@id	annotation.removeCategory	주석 카테고리 삭제
+@id	app.actions	액션
+@id	app.preferences	환경설정
+@id	arrange.back	맨 뒤로 보내기
+@id	arrange.backward	뒤로 보내기
+@id	arrange.forward	앞으로 가져오기
+@id	arrange.front	맨 앞으로 가져오기
+@id	arrange.packH	가로로 붙이기
+@id	arrange.packV	세로로 붙이기
+@id	arrange.reorder	선택 항목 순서 변경
+@id	arrange.roundToPixels	픽셀에 맞춰 반올림
+@id	arrange.spacing	간격
+@id	arrange.tidy	정돈
+@id	board.addConnected	연결된 도형 추가
+@id	board.codeBlock	코드 블록
+@id	board.connector	커넥터
+@id	board.deleteTemplate	보드 템플릿 삭제
+@id	board.emote	이모트
+@id	board.fitShape	텍스트에 맞추기
+@id	board.grid	보드 그리드
+@id	board.ink	마커 획
+@id	board.label	커넥터 레이블
+@id	board.link	링크 카드
+@id	board.linkPreview	링크 미리 보기
+@id	board.mention	사용자 멘션
+@id	board.mentions	멘션 목록
+@id	board.mermaid	Mermaid 순서도로 보드 만들기
+@id	board.mindMap	마인드맵
+@id	board.mindMapAdd	마인드맵 노드 추가
+@id	board.mindMapFold	마인드맵 가지 접기
+@id	board.mindMapImage	마인드맵 노드에 이미지 추가
+@id	board.mindMapLayout	마인드맵 레이아웃
+@id	board.mindMapMove	마인드맵에서 이동
+@id	board.mindMapOutline	마인드맵 개요
+@id	board.mindMapPaste	주제 붙여넣기
+@id	board.mindMapRemoveImage	마인드맵 노드에서 이미지 제거
+@id	board.moreShapes	모양 더 보기
+@id	board.nextSticky	다음 스티커 메모
+@id	board.openLink	링크 열기
+@id	board.people	멘션할 사람
+@id	board.reattach	커넥터 다시 연결
+@id	board.removeBend	커넥터 꺾임 제거
+@id	board.reshape	커넥터 모양 변경
+@id	board.saveTemplate	템플릿으로 저장
+@id	board.setColor	보드 색상
+@id	board.setLanguage	코드 언어
+@id	board.setStyle	보드 스타일
+@id	board.setTapePattern	테이프 패턴
+@id	board.shape	텍스트가 있는 도형
+@id	board.shapes	모양 목록
+@id	board.sort	스티커 메모 정렬
+@id	board.spreadStack	스택 펼치기
+@id	board.stack	스티커 메모 쌓기
+@id	board.stackLayout	스택 레이아웃
+@id	board.stamp	스탬프
+@id	board.sticker	스티커
+@id	board.stickers	스티커 목록
+@id	board.sticky	스티커 메모
+@id	board.table	표
+@id	board.tableEdit	표 편집
+@id	board.tape	와시 테이프
+@id	board.template	보드 템플릿
+@id	board.templates	보드 템플릿 목록
+@id	board.timer	타이머
+@id	board.timerMusic	타이머 음악
+@id	board.timerState	타이머 상태
+@id	board.vote	투표 세션
+@id	board.voteResults	투표 결과
+@id	bool.exclude	선택 항목 제외
+@id	bool.flatten	불리언 평면화
+@id	bool.intersect	선택 항목 교차
+@id	bool.intersectEach	맨 위 레이어와 각각 교차
+@id	bool.subtract	선택 항목 빼기
+@id	bool.subtractEach	각 레이어에서 맨 위 레이어 빼기
+@id	bool.union	선택 항목 합치기
+@id	branch.archive	브랜치 보관
+@id	branch.create	브랜치 만들기
+@id	branch.list	브랜치 목록
+@id	branch.merge	브랜치 병합
+@id	branch.open	브랜치 열기
+@id	branch.review	브랜치 검토
+@id	branch.updateFromMain	메인에서 업데이트
+@id	codeConnect.export	코드 연결 내보내기
+@id	codeConnect.import	코드 연결 가져오기
+@id	codeConnect.list	코드 연결 목록
+@id	codeConnect.remove	코드 연결 해제
+@id	codeConnect.set	코드에 연결
+@id	collab.admit	입장 허용
+@id	collab.cursor	커서 위치 표시
+@id	collab.cursorChat	커서 채팅
+@id	collab.decline	입장 거절
+@id	collab.diff	동기화된 변경 사항 표시
+@id	collab.embedCode	임베드 코드 복사
+@id	collab.emote	이모지로 반응
+@id	collab.files	내 온라인 파일
+@id	collab.follow	따라가기
+@id	collab.forgetFile	온라인 파일 기록 지우기
+@id	collab.highFive	하이파이브
+@id	collab.host	라이브 세션 시작
+@id	collab.invite	비공개 세션에 초대
+@id	collab.join	라이브 세션 참여
+@id	collab.leave	라이브 세션 나가기
+@id	collab.manageFile	게시한 파일 관리
+@id	collab.openFile	온라인 파일 열기
+@id	collab.outside	다른 네트워크에서도 참여 허용
+@id	collab.peers	이 파일의 사용자
+@id	collab.publish	서버에 게시
+@id	collab.reconnect	라이브 세션 다시 연결
+@id	collab.recoverFile	온라인 파일 복구
+@id	collab.registerLinks	초대 링크를 FigCraft에서 열기
+@id	collab.removePerson	세션에서 제거
+@id	collab.report	서버 운영자에게 파일 신고
+@id	collab.serverFiles	서버의 파일
+@id	collab.serverInfo	서버 정보
+@id	collab.share	참여 코드로 공유
+@id	collab.spotlight	나를 스포트라이트
+@id	collab.stop	라이브 세션 중지
+@id	command.batch	여러 명령 실행
+@id	comment.add	댓글 추가
+@id	comment.delete	댓글 삭제
+@id	comment.edit	댓글 편집
+@id	comment.link	댓글 링크 복사
+@id	comment.list	댓글 목록
+@id	comment.markRead	댓글을 읽음으로 표시
+@id	comment.move	댓글 이동
+@id	comment.next	다음 댓글
+@id	comment.open	댓글 열기
+@id	comment.people	댓글 참여자
+@id	comment.prompt	AI용 댓글 복사
+@id	comment.react	댓글에 반응
+@id	comment.reply	댓글에 답글
+@id	comment.resolve	댓글 해결
+@id	comment.zoom	댓글로 확대/축소
+@id	component.addProperty	컴포넌트 속성 추가
+@id	component.addVariant	배리언트 추가
+@id	component.bindProperty	레이어를 속성에 연결
+@id	component.combineVariants	배리언트로 결합
+@id	component.create	컴포넌트 만들기
+@id	component.createMultiple	여러 컴포넌트 만들기
+@id	component.createSet	컴포넌트 세트 만들기
+@id	component.deleteProperty	컴포넌트 속성 삭제
+@id	component.detach	인스턴스 분리
+@id	component.editProperty	컴포넌트 속성 편집
+@id	component.exposeInstance	중첩된 인스턴스 노출
+@id	component.goToMain	메인 컴포넌트로 이동
+@id	component.hideWhenPublishing	게시할 때 숨기기
+@id	component.list	컴포넌트 목록
+@id	component.makeSlot	슬롯으로 만들기
+@id	component.map	컴포넌트 종속성 목록
+@id	component.multiEditVariants	모든 배리언트에서 일치하는 레이어 편집
+@id	component.playground	컴포넌트 실험실
+@id	component.properties	컴포넌트 속성
+@id	component.pushChanges	변경 사항을 메인 컴포넌트에 푸시
+@id	component.removeSlot	슬롯 제거
+@id	component.resetInstance	모든 변경 사항 재설정
+@id	component.resetOverride	재정의 재설정
+@id	component.restoreMain	메인 컴포넌트 복원
+@id	component.returnToInstance	인스턴스로 돌아가기
+@id	data.fill	데이터로 사본 채우기
+@id	design.assert	디자인 검증
+@id	design.audit	디자인 검사
+@id	design.configure	디자인 검토 구성
+@id	design.fix	디자인 수정
+@id	design.rules	디자인 규칙 목록
+@id	designSystem.open	디자인 시스템 맵
+@id	dev.compare	변경 사항 비교
+@id	dev.focus	포커스 보기
+@id	dev.resolveChange	변경 사항 해결
+@id	dev.unfocus	포커스 보기 종료
+@id	devMode.addMeasurement	측정 추가
+@id	devMode.measurements	측정 목록
+@id	devMode.removeMeasurement	측정 제거
+@id	devResource.add	개발 리소스 추가
+@id	devResource.edit	개발 리소스 편집
+@id	devResource.list	개발 리소스 목록
+@id	devResource.remove	개발 리소스 제거
+@id	distribute.horizontal	수평 간격 균등 분포
+@id	distribute.vertical	수직 간격 균등 분포
+@id	doc.home	홈
+@id	doc.list	문서 목록
+@id	doc.nextTab	다음 탭
+@id	doc.previousTab	이전 탭
+@id	doc.switch	문서 전환
+@id	document.followLink	링크 열기
+@id	document.pluginData	문서 플러그인 데이터 읽기
+@id	document.setPluginData	문서 플러그인 데이터 설정
+@id	edit.copy	복사
+@id	edit.copyAsCss	CSS로 복사
+@id	edit.copyAsPng	PNG로 복사
+@id	edit.copyAsSvg	SVG로 복사
+@id	edit.copyAsText	텍스트로 복사
+@id	edit.copyLink	선택 항목 링크 복사
+@id	edit.copyProperties	속성 복사
+@id	edit.cut	잘라내기
+@id	edit.delete	삭제
+@id	edit.duplicate	복제
+@id	edit.duplicateAsInstances	인스턴스로 복제
+@id	edit.findReplace	찾기 및 바꾸기
+@id	edit.paste	붙여 넣기
+@id	edit.pasteCss	CSS 레이어 붙여넣기
+@id	edit.pasteDesignLayers	디자인 레이어 붙여 넣기
+@id	edit.pasteOver	선택 항목 위에 붙여 넣기
+@id	edit.pasteProperties	속성 붙여 넣기
+@id	edit.pasteReplace	붙여 넣어 바꾸기
+@id	edit.pickColor	색상 추출
+@id	edit.redo	다시 실행
+@id	edit.repeat	마지막 명령 반복
+@id	edit.setDefaultProperties	기본 속성 설정
+@id	edit.undo	실행 취소
+@id	effect.add	효과 추가
+@id	effect.copy	효과 복사
+@id	effect.move	효과 이동
+@id	effect.paste	효과 붙여넣기
+@id	effect.remove	효과 제거
+@id	effect.set	효과 설정
+@id	export.add	내보내기 설정 추가
+@id	export.remove	내보내기 설정 제거
+@id	export.update	내보내기 설정 편집
+@id	file.close	탭 닫기
+@id	file.colorProfile	색상 프로필
+@id	file.copyId	파일 ID 복사
+@id	file.duplicate	파일 복제
+@id	file.export	내보내기
+@id	file.exportAssets	에셋 내보내기
+@id	file.exportFramesPdf	프레임을 PDF로 내보내기
+@id	file.exportImage	원본 이미지 내보내기
+@id	file.exportLayers	레이어 내보내기
+@id	file.exportMarkdown	문서를 Markdown으로 내보내기
+@id	file.exportPrototypeHtml	프로토타입을 HTML로 내보내기
+@id	file.exportSvg	선택 항목을 SVG로 내보내기
+@id	file.fontReport	문서 글꼴 검사
+@id	file.import	가져오기
+@id	file.markSaved	저장됨으로 표시
+@id	file.moveTab	탭 이동
+@id	file.new	새 디자인 파일
+@id	file.newBoard	새 보드
+@id	file.newFromTemplate	템플릿에서 새로 만들기
+@id	file.open	열기
+@id	file.openRecent	최근 파일 열기
+@id	file.placeImage	이미지 배치
+@id	file.recover	파일 복구
+@id	file.refresh	저장된 파일 다시 불러오기
+@id	file.rename	파일 이름 바꾸기
+@id	file.reopenClosed	닫은 탭 다시 열기
+@id	file.revert	저장된 상태로 되돌리기
+@id	file.save	저장
+@id	file.saveAs	다른 이름으로 저장
+@id	file.saveVersion	버전 기록에 저장
+@id	file.versionHistory	버전 기록 표시
+@id	fill.add	채우기 추가
+@id	fill.copy	채우기 복사
+@id	fill.move	채우기 이동
+@id	fill.paste	채우기 붙여넣기
+@id	fill.pattern	패턴 채우기
+@id	fill.remove	채우기 제거
+@id	fill.set	채우기 설정
+@id	font.download	글꼴 다운로드
+@id	font.downloads	글꼴 다운로드 목록
+@id	font.replace	글꼴 바꾸기
+@id	frame.addBeside	옆에 프레임 추가
+@id	frame.create	프레임 만들기
+@id	frame.presets	프레임 프리셋 목록
+@id	frame.swapOrientation	방향 바꾸기
+@id	grid.add	레이아웃 그리드 추가
+@id	grid.move	레이아웃 그리드 이동
+@id	grid.remove	레이아웃 그리드 제거
+@id	guide.add	안내선 추가
+@id	guide.clear	모든 안내선 제거
+@id	guide.move	안내선 이동
+@id	guide.remove	안내선 제거
+@id	guide.select	안내선 선택
+@id	help.about	FigCraft 정보
+@id	help.gettingStarted	시작하기
+@id	help.page	도움말 페이지
+@id	help.shortcuts	키보드 단축키
+@id	icons.download	아이콘 라이브러리 다운로드
+@id	icons.insert	아이콘 삽입
+@id	icons.libraries	아이콘 라이브러리
+@id	icons.search	아이콘 검색
+@id	icons.sketch	그림을 그려 아이콘 찾기
+@id	image.adjust	이미지 조정
+@id	image.altText	이미지 대체 텍스트
+@id	image.applySourceRenditions	원본 이미지의 모양 적용
+@id	image.crop	이미지 자르기
+@id	image.cropRatio	가로세로 비율에 맞게 자르기
+@id	image.cropZoom	자르기 영역 안에서 이미지 확대·축소
+@id	image.data	이미지 데이터
+@id	image.deletePreset	이미지 프리셋 삭제
+@id	image.editInPhotoCraft	PhotoCraft에서 편집
+@id	image.matchSourceRenditions	원본 이미지의 모양 가져오기
+@id	image.place	이미지 배치
+@id	image.presets	이미지 프리셋
+@id	image.replace	이미지 바꾸기
+@id	image.resizeToFit	이미지에 맞게 크기 조정
+@id	image.savePreset	이미지 프리셋 저장
+@id	image.syncEdits	편집한 이미지 업데이트
+@id	image.vectorize	벡터화
+@id	inspect.assets	에셋 검사
+@id	inspect.code	레이어 코드
+@id	inspect.compare	캡처와 비교
+@id	inspect.componentCode	컴포넌트 코드
+@id	inspect.contrast	색상 대비 확인
+@id	inspect.designContext	디자인 컨텍스트
+@id	inspect.exportUno	Uno 코드를 폴더로 내보내기
+@id	inspect.properties	속성 검사
+@id	inspect.readyForDev	개발 준비 완료
+@id	instance.clearSlot	슬롯 비우기
+@id	instance.create	인스턴스 만들기
+@id	instance.exposed	노출된 중첩 인스턴스
+@id	instance.place	인스턴스 배치
+@id	instance.resetSlot	슬롯 재설정
+@id	instance.setProperties	인스턴스 속성 설정
+@id	instance.slotInsert	슬롯에 삽입
+@id	instance.swap	인스턴스 교체
+@id	instance.swapAt	위치의 인스턴스 교체
+@id	layers.collapseAll	레이어 접기
+@id	layers.reparent	레이어를 안으로 이동
+@id	layout.add	자동 레이아웃 추가
+@id	layout.detachAbsolutes	절대 위치 레이어를 흐름으로 되돌리기
+@id	layout.fixSweep	자동 레이아웃 정리
+@id	layout.remove	자동 레이아웃 제거
+@id	layout.removeAll	자동 레이아웃 모두 제거
+@id	layout.setTrack	그리드 트랙 크기 설정
+@id	layout.suggest	자동 레이아웃 제안
+@id	libraries.open	라이브러리
+@id	libraries.publish	라이브러리 게시…
+@id	library.acceptUpdates	라이브러리 업데이트 수락
+@id	library.add	라이브러리 추가
+@id	library.aliasVariable	라이브러리 변수 별칭
+@id	library.applyStyle	라이브러리 스타일 적용
+@id	library.bindVariable	라이브러리 변수 연결
+@id	library.check	팀 라이브러리 업데이트 확인
+@id	library.extendCollection	라이브러리 컬렉션 확장
+@id	library.import	라이브러리 컴포넌트 가져오기
+@id	library.importVariable	라이브러리 변수 가져오기
+@id	library.list	라이브러리 목록
+@id	library.place	라이브러리 컴포넌트 배치
+@id	library.publish	라이브러리 게시
+@id	library.publishToServer	라이브러리를 서버에 게시
+@id	library.relink	인스턴스를 라이브러리에 연결
+@id	library.remove	라이브러리 제거
+@id	library.setStickers	보드 스티커로 제공
+@id	library.setVariableMode	라이브러리 변수 모드 설정
+@id	library.swap	라이브러리 교체
+@id	library.swapAt	인스턴스를 라이브러리 컴포넌트로 교체
+@id	library.updates	라이브러리 업데이트
+@id	library.usage	라이브러리 사용 현황
+@id	measure.distances	거리 측정
+@id	measure.padding	자동 레이아웃 패딩 측정
+@id	motion.audio	오디오 추가
+@id	motion.audioDelete	오디오 트랙 삭제
+@id	motion.audioUpdate	오디오 트랙 편집
+@id	motion.clip	애니메이션 추가
+@id	motion.clipDelete	애니메이션 클립 삭제
+@id	motion.clipUpdate	애니메이션 클립 편집
+@id	motion.export	애니메이션 내보내기
+@id	motion.exportGif	애니메이션을 GIF로 내보내기…
+@id	motion.fromStates	두 상태로 키프레임 만들기
+@id	motion.keyframe	키프레임
+@id	motion.keyframeDelete	키프레임 삭제
+@id	motion.keyframeEase	키프레임 이징
+@id	motion.keyframeMove	키프레임 이동
+@id	motion.replace	애니메이션 이동
+@id	motion.timeline	모션 타임라인
+@id	motion.track	트랙 표시/숨기기
+@id	node.create	레이어 만들기
+@id	node.find	레이어 찾기
+@id	node.get	레이어 가져오기
+@id	node.reorder	레이어 순서 변경
+@id	node.reparent	레이어를 안으로 이동
+@id	node.set	속성 설정
+@id	object.applyRepeat	반복 적용
+@id	object.batchRename	일괄 이름 바꾸기
+@id	object.convertToFrame	프레임으로 변환
+@id	object.convertToGroup	그룹으로 변환
+@id	object.convertToSection	섹션으로 변환
+@id	object.flipH	가로로 뒤집기
+@id	object.flipV	세로로 뒤집기
+@id	object.frameSelection	선택 항목을 프레임으로 감싸기
+@id	object.group	선택 항목 그룹화
+@id	object.hideOthers	다른 레이어 숨기기
+@id	object.mask	마스크로 사용
+@id	object.moveToPage	페이지로 이동
+@id	object.opacityKeys	숫자 키로 불투명도
+@id	object.rasterize	선택 항목 래스터화
+@id	object.releaseMask	마스크 해제
+@id	object.removeFill	채우기 제거
+@id	object.removeFrame	프레임 제거
+@id	object.removeStroke	선 제거
+@id	object.rename	이름 바꾸기
+@id	object.renameFromContent	레이어 이름 바꾸기
+@id	object.resizeToFit	크기 맞춤
+@id	object.restoreThumbnail	기본 썸네일 복원
+@id	object.rotate180	180° 회전
+@id	object.rotateLeft	왼쪽으로 90° 회전
+@id	object.rotateRight	오른쪽으로 90° 회전
+@id	object.setThumbnail	썸네일로 설정
+@id	object.swapFillStroke	채우기와 선 바꾸기
+@id	object.toggleLock	선택 항목 잠금/잠금 해제
+@id	object.toggleVisible	선택 항목 표시/숨기기
+@id	object.ungroup	선택 항목 그룹 해제
+@id	object.unlockAll	모든 레이어 잠금 해제
+@id	object.wrapInSection	새 섹션으로 감싸기
+@id	page.add	페이지 추가
+@id	page.delete	페이지 삭제
+@id	page.duplicate	페이지 복제
+@id	page.list	페이지 목록
+@id	page.move	페이지 이동
+@id	page.rename	페이지 이름 바꾸기
+@id	page.select	페이지로 이동
+@id	page.setBackground	페이지 배경
+@id	page.setOpening	시작 페이지로 설정
+@id	paint.documentColors	문서 색상
+@id	plugin.close	플러그인 패널 닫기
+@id	plugin.directory.install	디렉터리에서 플러그인 설치
+@id	plugin.directory.list	플러그인 디렉터리 찾아보기
+@id	plugin.directory.publish	플러그인을 디렉터리에 게시
+@id	plugin.directory.rate	디렉터리에서 플러그인 평가
+@id	plugin.directory.unpublish	디렉터리에서 플러그인 내리기
+@id	plugin.directory.updates	플러그인 업데이트 확인
+@id	plugin.event	플러그인 패널 컨트롤 사용
+@id	plugin.import	매니페스트에서 플러그인 가져오기…
+@id	plugin.list	플러그인 목록
+@id	plugin.remove	플러그인 제거
+@id	plugin.run	플러그인 실행
+@id	plugin.ui	플러그인 패널
+@id	plugins.manage	플러그인 관리…
+@id	plugins.runLast	마지막 플러그인 실행
+@id	pref.accentColor	강조 색상
+@id	pref.agents	에이전트 설정
+@id	pref.autoSave	파일 자동 저장
+@id	pref.followSpotlight	누군가 스포트라이트를 켜면 따라가기
+@id	pref.highlightHover	마우스를 올리면 레이어 강조
+@id	pref.importAssetsAsGroups	SVG 에셋을 그룹으로 가져오기
+@id	pref.importAssetsAtZoom	현재 확대 배율에 맞춰 에셋 가져오기
+@id	pref.invertZoom	확대/축소 방향 반전
+@id	pref.keepTool	사용 후에도 도구 선택 유지
+@id	pref.keepUnsaved	종료할 때 저장하지 않은 파일 유지
+@id	pref.language	인터페이스 언어
+@id	pref.liveDrag	드래그하는 동안 레이어 다시 그리기
+@id	pref.nudge	미세 이동 거리
+@id	pref.numberKeysOpacity	숫자 키로 불투명도 변경
+@id	pref.publishServer	온라인 공유용 서버
+@id	pref.reduceMotion	동작 줄이기
+@id	pref.renameDuplicates	복제한 레이어 이름 바꾸기
+@id	pref.scrollWheelZoom	스크롤 휠로 확대/축소
+@id	pref.shapeColorFromSelection	새 모양에 선택한 레이어의 색상 사용
+@id	pref.shortcut	단축키 변경
+@id	pref.shortcutsExport	단축키 저장
+@id	pref.shortcutsImport	단축키 불러오기
+@id	pref.shortcutsReset	모든 단축키 재설정
+@id	pref.showDimensions	개체에 치수 표시
+@id	pref.showNewMasks	새 마스크를 기본으로 표시
+@id	pref.startOnHome	홈에서 시작
+@id	pref.toolForeground	공유 및 도구 색상
+@id	pref.uiScale	인터페이스 크기
+@id	pref.uiScaleDown	인터페이스 작게
+@id	pref.uiScaleReset	기본 인터페이스 크기
+@id	pref.uiScaleUp	인터페이스 크게
+@id	pref.userName	내 이름
+@id	pref.wheelStepsFields	스크롤 휠로 숫자 필드 변경
+@id	projects.colorFolder	폴더 색상
+@id	projects.createFolder	새 폴더
+@id	projects.deleteFolder	폴더 삭제
+@id	projects.favorite	즐겨찾기에 추가
+@id	projects.list	프로젝트 목록
+@id	projects.moveFiles	폴더로 이동
+@id	projects.relink	파일 찾기
+@id	projects.removeFiles	프로젝트에서 제거
+@id	projects.renameFolder	폴더 이름 바꾸기
+@id	proto.action.add	프로토타입 액션 추가
+@id	proto.action.move	프로토타입 액션 순서 변경
+@id	proto.action.remove	프로토타입 액션 제거
+@id	proto.action.set	프로토타입 액션 편집
+@id	proto.closePreview	프로토타입 미리 보기 닫기
+@id	proto.conditional.addBlock	그 외 조건 / 그 외 추가
+@id	proto.conditional.removeBlock	조건 / 그 외 조건 / 그 외 제거
+@id	proto.conditional.setCondition	조건 편집
+@id	proto.evaluate	프로토타입 표현식 평가
+@id	proto.flow.add	플로우 시작점 추가
+@id	proto.flow.move	플로우 시작점 이동
+@id	proto.flow.remove	플로우 제거
+@id	proto.flow.rename	플로우 이름 바꾸기
+@id	proto.interaction.add	인터랙션 추가
+@id	proto.interaction.bind	상호 작용 타이밍에 변수 연결
+@id	proto.interaction.clear	모든 인터랙션 제거
+@id	proto.interaction.remove	인터랙션 제거
+@id	proto.interaction.set	인터랙션 편집
+@id	proto.link	프로토타입 링크 복사
+@id	proto.linkNotice	링크로 나가기 전에 알림
+@id	proto.present	프레젠테이션
+@id	proto.presentOptions	프레젠테이션 옵션
+@id	proto.preview	프로토타입 미리 보기 열기
+@id	proto.settings	프로토타입 설정
+@id	proto.videoPlayback	동영상 재생 옵션
+@id	responsive.list	화면 크기 버전 목록
+@id	responsive.rule	반응형 규칙 추가
+@id	responsive.set	화면 크기 버전으로 표시
+@id	section.toggleContents	섹션 콘텐츠 숨기기/표시
+@id	select.add	선택 항목에 추가
+@id	select.all	모두 선택
+@id	select.area	영역 선택
+@id	select.byName	이름으로 레이어 선택
+@id	select.children	하위 항목 선택
+@id	select.inverse	선택 반전
+@id	select.layersAt	위치의 레이어
+@id	select.matching	일치하는 레이어 선택
+@id	select.matchingVariants	모든 배리언트에서 일치하는 레이어 선택
+@id	select.next	다음 형제 선택
+@id	select.none	선택 해제
+@id	select.parent	부모 선택
+@id	select.previous	이전 형제 선택
+@id	select.remove	선택 항목에서 제거
+@id	select.sameEffect	같은 효과 선택
+@id	select.sameFill	같은 채우기 선택
+@id	select.sameFont	같은 글꼴 선택
+@id	select.sameInstance	같은 인스턴스 선택
+@id	select.sameProperties	같은 속성 선택
+@id	select.sameStroke	같은 선 선택
+@id	select.sameText	같은 텍스트 속성 선택
+@id	select.set	선택
+@id	selection.applyColorStyle	선택 항목에 색상 스타일 적용
+@id	selection.bindColorVariable	선택 항목에 색상 변수 적용
+@id	selection.colors	선택 항목 색상
+@id	selection.createColorStyle	선택 항목 색상 스타일 만들기
+@id	selection.createColorVariable	선택 항목 색상 변수 만들기
+@id	selection.detachColor	선택 항목 색상 분리
+@id	selection.selectColor	이 색상의 레이어 선택
+@id	selection.setPaint	선택 항목 색상 변경
+@id	session.restore	지난 세션 복원
+@id	session.retry	다시 시도
+@id	shape.arrow	화살표
+@id	shape.ellipse	타원
+@id	shape.line	선
+@id	shape.polygon	다각형
+@id	shape.rectangle	사각형
+@id	shape.star	별
+@id	shapeBuilder.merge	영역 병합
+@id	shapeBuilder.mode	도형 빌더 모드
+@id	shapeBuilder.regions	도형 빌더 영역
+@id	shapeBuilder.remove	영역 제거
+@id	stroke.add	선 추가
+@id	stroke.brush	브러시
+@id	stroke.copy	선 복사
+@id	stroke.move	선 이동
+@id	stroke.paste	선 붙여넣기
+@id	stroke.remove	선 제거
+@id	stroke.set	선 설정
+@id	stroke.widthProfile	너비 프로필
+@id	style.apply	스타일 적용
+@id	style.bind	스타일에 변수 연결
+@id	style.create	스타일 만들기
+@id	style.delete	스타일 삭제
+@id	style.detach	스타일 분리
+@id	style.duplicate	스타일 복제
+@id	style.list	스타일 목록
+@id	style.move	스타일 이동
+@id	style.renameFolder	스타일 폴더 이름 바꾸기
+@id	style.update	스타일 편집
+@id	tabGroup.add	탭을 그룹에 추가
+@id	tabGroup.create	탭을 새 그룹에 추가
+@id	tabGroup.list	탭 그룹 목록
+@id	tabGroup.remove	그룹에서 탭 제거
+@id	tabGroup.set	탭 그룹 편집
+@id	tabGroup.ungroup	탭 그룹 해제
+@id	template.list	템플릿 목록
+@id	text.alignCenter	가운데 정렬
+@id	text.alignJustify	양쪽 정렬
+@id	text.alignLeft	왼쪽 정렬
+@id	text.alignRight	오른쪽 정렬
+@id	text.bold	굵게
+@id	text.bulletList	글머리 기호 목록
+@id	text.calculate	수식을 결과로 바꾸기
+@id	text.case	대소문자
+@id	text.caseLower	소문자
+@id	text.caseOriginal	원래 대소문자
+@id	text.caseSmallCaps	작은 대문자
+@id	text.caseTitle	제목 대소문자
+@id	text.caseUpper	대문자
+@id	text.clearStandIn	대체 글꼴 해제
+@id	text.create	텍스트
+@id	text.decoration	장식
+@id	text.direction	텍스트 방향
+@id	text.directionAuto	텍스트 방향: 자동
+@id	text.directionLtr	텍스트 방향: 왼쪽에서 오른쪽
+@id	text.directionRtl	텍스트 방향: 오른쪽에서 왼쪽
+@id	text.edit.begin	텍스트 편집
+@id	text.edit.caret	캐럿 설정
+@id	text.edit.end	텍스트 편집 종료
+@id	text.edit.insert	텍스트 입력
+@id	text.edit.key	텍스트 키
+@id	text.edit.preedit	텍스트 조합 입력(IME)
+@id	text.edit.selectLine	줄 선택
+@id	text.edit.selectWord	단어 선택
+@id	text.edit.selection	텍스트 선택 영역
+@id	text.endPreview	텍스트 미리 보기 종료
+@id	text.fit	텍스트를 상자에 맞추기
+@id	text.fonts	글꼴 목록
+@id	text.italic	기울임꼴
+@id	text.lineHeightDown	줄 높이 줄이기
+@id	text.lineHeightUp	줄 높이 늘리기
+@id	text.link	링크 만들기
+@id	text.listIndent	목록 들여쓰기 늘리기
+@id	text.listOutdent	목록 들여쓰기 줄이기
+@id	text.listStyle	목록 스타일
+@id	text.loadFont	글꼴 파일 불러오기
+@id	text.maxLines	최대 줄 수
+@id	text.missingFonts	누락된 글꼴
+@id	text.numberList	번호 매기기 목록
+@id	text.onPath	패스 위 텍스트
+@id	text.openLink	링크 열기
+@id	text.paragraphIndent	단락 들여쓰기
+@id	text.paragraphSpacing	단락 간격
+@id	text.pathOptions	텍스트 패스 옵션
+@id	text.preview	텍스트 변경 미리 보기
+@id	text.refit	글꼴에 맞게 텍스트 조정
+@id	text.removeFromPath	패스에서 텍스트 제거
+@id	text.rescanFonts	설치된 글꼴 다시 검색
+@id	text.set	텍스트 설정
+@id	text.setFeatures	OpenType 기능
+@id	text.setVariations	가변 글꼴 축
+@id	text.sizeDown	글꼴 크기 줄이기
+@id	text.sizeUp	글꼴 크기 늘리기
+@id	text.standIn	대체 글꼴 설정
+@id	text.standIns	대체 글꼴 목록
+@id	text.strikethrough	취소선
+@id	text.style	텍스트 범위 스타일 지정
+@id	text.trackingDown	자간 줄이기
+@id	text.trackingUp	자간 늘리기
+@id	text.underline	밑줄
+@id	text.usedFonts	사용된 글꼴
+@id	text.weightDown	글꼴 굵기 줄이기
+@id	text.weightUp	글꼴 굵기 늘리기
+@id	text.wordBreak	단어 나누기
+@id	text.wrapStyle	줄바꿈 스타일
+@id	tool.annotation	주석
+@id	tool.arrow	화살표
+@id	tool.codeBlock	코드 블록 도구
+@id	tool.comment	댓글
+@id	tool.connector	커넥터
+@id	tool.crosshair	배치 십자선 이동
+@id	tool.document	문서
+@id	tool.ellipse	타원
+@id	tool.eraser	지우개
+@id	tool.frame	프레임
+@id	tool.hand	손
+@id	tool.highlighter	형광펜
+@id	tool.ink	잉크
+@id	tool.inkLasso	올가미 선택
+@id	tool.line	선
+@id	tool.marker	마커
+@id	tool.mindMap	마인드맵 도구
+@id	tool.move	이동
+@id	tool.pen	펜
+@id	tool.pencil	연필
+@id	tool.pencilBrush	연필 브러시
+@id	tool.pens	저장된 펜
+@id	tool.place	도구로 배치
+@id	tool.polygon	다각형
+@id	tool.rectangle	사각형
+@id	tool.scale	배율
+@id	tool.scaleAnchor	배율 기준점
+@id	tool.section	섹션
+@id	tool.set	도구 선택
+@id	tool.shape	도형
+@id	tool.shapeBuilder	도형 빌더
+@id	tool.slice	슬라이스
+@id	tool.stamp	스탬프
+@id	tool.star	별
+@id	tool.sticky	스티커 메모
+@id	tool.tape	와시 테이프
+@id	tool.text	텍스트
+@id	tool.textOnPath	패스 위의 텍스트
+@id	transform.move	이동
+@id	transform.moveTo	위치로 이동
+@id	transform.nudge	미세 이동
+@id	transform.nudgeSize	미세 이동으로 크기 조정
+@id	transform.resize	크기 조정
+@id	transform.rotate	회전
+@id	transform.rotationOrigin	회전 원점 이동
+@id	transform.scale	배율
+@id	transform.setRotationOrigin	회전 원점 설정
+@id	variable.addMode	모드 추가
+@id	variable.bind	변수 연결
+@id	variable.copy	변수 복사
+@id	variable.create	변수 만들기
+@id	variable.createCollection	변수 컬렉션 만들기
+@id	variable.delete	변수 삭제
+@id	variable.deleteCollection	컬렉션 삭제
+@id	variable.duplicate	변수 복제
+@id	variable.export	변수 내보내기
+@id	variable.extendCollection	컬렉션 확장
+@id	variable.import	변수 가져오기
+@id	variable.list	변수 목록
+@id	variable.move	변수 이동
+@id	variable.moveCollection	컬렉션 이동
+@id	variable.moveMode	모드 이동
+@id	variable.paste	변수 붙여넣기
+@id	variable.removeMode	모드 삭제
+@id	variable.renameCollection	컬렉션 이름 바꾸기
+@id	variable.renameMode	모드 이름 바꾸기
+@id	variable.resetOverride	변수 재정의 재설정
+@id	variable.set	변수 값 설정
+@id	variable.setMode	변수 모드 설정
+@id	variable.sort	변수 정렬
+@id	variable.sortCollections	컬렉션 정렬
+@id	variable.suggest	변수 제안
+@id	variable.update	변수 편집
+@id	vector.create	벡터
+@id	vector.deleteHeal	선택 항목 삭제 후 복구
+@id	vector.edit.addVertex	점 추가
+@id	vector.edit.begin	벡터 편집
+@id	vector.edit.bend	세그먼트 구부리기
+@id	vector.edit.bounds	선택한 점의 경계
+@id	vector.edit.connect	점 연결
+@id	vector.edit.cornerRadius	점 모서리 반경
+@id	vector.edit.cut	패스 자르기
+@id	vector.edit.delete	점 삭제
+@id	vector.edit.end	편집 완료
+@id	vector.edit.erase	지우기
+@id	vector.edit.lasso	올가미 선택
+@id	vector.edit.mirroring	핸들 대칭
+@id	vector.edit.moveHandles	핸들 이동
+@id	vector.edit.moveVertices	점 이동
+@id	vector.edit.nudge	점 미세 이동
+@id	vector.edit.paint	페인트 통
+@id	vector.edit.pen	펜 점
+@id	vector.edit.penEnd	펜 패스 끝내기
+@id	vector.edit.position	점 위치
+@id	vector.edit.resize	점 크기 조정
+@id	vector.edit.rotate	점 회전
+@id	vector.edit.select	점 선택
+@id	vector.edit.selectAll	모든 점 선택
+@id	vector.edit.selectIsland	연결된 영역 선택
+@id	vector.edit.setHandle	핸들 설정
+@id	vector.edit.smooth	점 부드럽게/날카롭게
+@id	vector.edit.state	벡터 편집 상태
+@id	vector.edit.strokeCap	점 선 끝
+@id	vector.edit.strokeJoin	점 선 연결
+@id	vector.edit.tool	벡터 편집 도구
+@id	vector.edit.transform	점 변형
+@id	vector.edit.widthPoint	너비 점
+@id	vector.fillRule	칠 규칙 설정
+@id	vector.flatten	평면화
+@id	vector.generate	벡터 생성
+@id	vector.join	선택 항목 연결
+@id	vector.offset	패스 오프셋
+@id	vector.outlineStroke	선 윤곽선 만들기
+@id	vector.reverse	패스 방향 반전
+@id	vector.reverseLoop	루프 반전
+@id	vector.simplify	벡터 단순화
+@id	vector.smoothJoin	선택 항목 부드럽게 연결
+@id	vector.split	벡터 분할
+@id	version.autosave	자동 저장 버전
+@id	version.compare	버전 비교
+@id	version.delete	버전 삭제
+@id	version.duplicate	버전 복제
+@id	version.exitPreview	현재 버전으로 돌아가기
+@id	version.list	버전 목록
+@id	version.preview	버전 보기
+@id	version.rename	버전 이름 바꾸기
+@id	version.restore	버전 복원
+@id	view.assets	에셋 패널
+@id	view.autoHideNavBar	탐색 막대 자동 숨기기
+@id	view.comments	댓글
+@id	view.contextMenu	컨텍스트 메뉴 표시
+@id	view.design	디자인 패널
+@id	view.designPrototype	디자인과 프로토타입 전환
+@id	view.devMode	개발자 모드
+@id	view.frameOutlines	프레임 윤곽선
+@id	view.fullscreen	전체 화면
+@id	view.get	보기 가져오기
+@id	view.layers	레이어 패널
+@id	view.layoutGrids	레이아웃 그리드
+@id	view.leftSidebar	왼쪽 사이드바 표시/숨기기
+@id	view.maskOutlines	마스크 윤곽선
+@id	view.minimize	인터페이스 최소화
+@id	view.multiplayerCursors	다른 참여자의 커서
+@id	view.nextFrame	다음 프레임으로 확대/축소
+@id	view.nextPage	다음 페이지
+@id	view.nextRegion	다음 영역에 포커스
+@id	view.outlines	윤곽선
+@id	view.outlinesHiddenLayers	윤곽선에 숨겨진 레이어 포함
+@id	view.outlinesObjectBounds	윤곽선에 개체 경계 포함
+@id	view.outlinesSelection	선택 항목 윤곽선
+@id	view.pan	보기 이동
+@id	view.panelWidths	패널 너비 초기화
+@id	view.pixelGrid	픽셀 그리드
+@id	view.pixelPreview	픽셀 미리 보기
+@id	view.prevFrame	이전 프레임으로 확대/축소
+@id	view.prevPage	이전 페이지
+@id	view.previousRegion	이전 영역에 포커스
+@id	view.proofSrgb	sRGB 교정 미리 보기
+@id	view.prototype	프로토타입 패널
+@id	view.rulers	눈금자
+@id	view.set	보기 설정
+@id	view.slices	슬라이스
+@id	view.snapGeometry	도형에 맞춤
+@id	view.snapObjects	개체에 맞춤
+@id	view.snapPixel	픽셀 그리드에 맞춤
+@id	view.themeDark	다크 테마
+@id	view.themeLight	라이트 테마
+@id	view.themeSystem	시스템 테마 따르기
+@id	view.toggleUi	UI 표시/숨기기
+@id	view.zoom100	100%로 확대/축소
+@id	view.zoom200	200%로 확대/축소
+@id	view.zoom50	50%로 확대/축소
+@id	view.zoomAt	확대/축소 도구
+@id	view.zoomFit	화면에 맞게 확대/축소
+@id	view.zoomIn	확대
+@id	view.zoomOut	축소
+@id	view.zoomSelection	선택 항목으로 확대/축소
+@id	view.zoomSelectionOrFit	선택 항목 확대 또는 화면에 맞추기
+@id	widget.click	위젯 클릭
+@id	widget.fireTimers	위젯 타이머 실행
+@id	widget.hover	위젯 마우스 오버
+@id	widget.insert	위젯 삽입
+@id	widget.list	위젯 목록
+@id	widget.menu	위젯 메뉴
+@id	widget.setText	위젯 필드 편집
+@id	window.focus	창을 맨 앞으로 가져오기
+@id	window.new	새 창
+@msg	Can comment: the link you joined with lets you see this file and comment on it, not change it	댓글 작성 권한으로 참여했습니다. 이 링크로는 파일을 보고 댓글을 달 수 있지만 편집할 수 없습니다
+@msg	The file is being published: you can edit it again once it is on the server	파일을 게시하는 중입니다. 서버에 게시되면 다시 편집할 수 있습니다
+@msg	View only: the link you joined with lets you see this file, not change it	보기 전용 링크로 참여해 파일을 편집할 수 없습니다
+@msg	boards have no prototypes or Developer Mode: use a design file for those	보드는 프로토타입과 개발자 모드를 지원하지 않습니다. 디자인 파일을 사용하세요
+@msg	library components, styles and variables can't be edited in this file: edit them in their library file and publish it	이 파일에서는 라이브러리의 컴포넌트, 스타일, 변수를 편집할 수 없습니다. 라이브러리 파일에서 편집한 뒤 게시하세요
+@msg	the page this document belongs to names it	문서 이름은 문서가 속한 페이지에서 정해집니다
+@msg	this is for boards: make one with File ▸ New board	보드에서만 사용할 수 있습니다. 파일 ▸ 새 보드에서 보드를 만드세요
+@msg	this page is for this document: its tab stays open	이 문서 전용 페이지이므로 탭을 닫을 수 없습니다
+@msg	you're viewing an earlier version: restore it or go back to the current version to edit	이전 버전을 보고 있습니다. 편집하려면 이 버전을 복원하거나 현재 버전으로 돌아가세요
+@plural	({n} warning: some entries were skipped)|({n} warnings: some entries were skipped)	(경고 {n}개: 일부 항목을 건너뜀)
+@plural	Change style ({n} local change)|Change style ({n} local changes)	스타일 변경(로컬 변경 사항 {n}개)
+@plural	Delete {n} variable|Delete {n} variables	변수 {n}개 삭제
+@plural	Export {n} layer|Export {n} layers	레이어 {n}개 내보내기
+@plural	Exported {file} with {n} warning: {warning}|Exported {file} with {n} warnings, first: {warning}	{file} 내보냄, 경고 {n}개, 첫 번째: {warning}
+@plural	Exported {name}; {n} kind of content was changed or left out|Exported {name}; {n} kinds of content were changed or left out	{name} 내보냄. 콘텐츠 {n}종은 변경되거나 제외됨
+@plural	Exported {name}; {n} kind of content was left out|Exported {name}; {n} kinds of content were left out	{name} 내보냄. 콘텐츠 {n}종은 제외됨
+@plural	Exported {n} file; some content was changed or left out|Exported {n} files; some content was changed or left out	파일 {n}개 내보냄. 일부 콘텐츠는 변경되거나 제외됨
+@plural	Exported {n} file|Exported {n} files	파일 {n}개 내보냄
+@plural	Files nobody opens for {n} day are deleted.|Files nobody opens for {n} days are deleted.	{n}일 동안 아무도 열지 않은 파일은 삭제됨.
+@plural	Folder deleted; its {n} file is kept|Folder deleted; its {n} files are kept	폴더 삭제됨. 파일 {n}개는 유지됩니다
+@plural	Imported {n} new variable, updated {updated}|Imported {n} new variables, updated {updated}	새 변수 {n}개를 가져오고 {updated}개를 업데이트함
+@plural	Its {n} file stays in All projects, in no folder.|Its {n} files stay in All projects, in no folder.	파일 {n}개는 폴더에 속하지 않은 상태로 모든 프로젝트에 남습니다.
+@plural	Pasted design layers; {n} kind of content was left out|Pasted design layers; {n} kinds of content were left out	디자인 레이어를 붙여 넣음. 콘텐츠 {n}종은 제외됨
+@plural	Rate {n} star|Rate {n} stars	별 {n}개 주기
+@plural	Rated {name} {n} star|Rated {name} {n} stars	{name}에 별 {n}개를 주었습니다
+@plural	Remove {n} file from your projects?|Remove {n} files from your projects?	프로젝트에서 파일 {n}개를 제거하시겠습니까?
+@plural	See all {n} color|See all {n} colors	색상 {n}개 모두 보기
+@plural	Shortcuts loaded; {n} entry was left out (listed in the notifications)|Shortcuts loaded; {n} entries were left out (listed in the notifications)	단축키를 불러옴. 항목 {n}개는 제외됨(알림에 나열됨)
+@plural	Swapped {n} asset; {missed} had no match and still use the old library|Swapped {n} assets; {missed} had no match and still use the old library	에셋 {n}개 교체함. {missed}개는 일치 항목이 없어 이전 라이브러리를 계속 사용함
+@plural	Swapped {n} asset|Swapped {n} assets	에셋 {n}개 교체함
+@plural	Unfold {n} topic|Unfold {n} topics	주제 {n}개 펼치기
+@plural	Waiting for the server to confirm {n} change…|Waiting for the server to confirm {n} changes…	서버가 변경 사항 {n}개를 확인하기를 기다리는 중…
+@plural	Your folders had {n} broken reference: it was repaired (the original file is kept at {path})|Your folders had {n} broken references: they were repaired (the original file is kept at {path})	폴더에서 끊어진 참조 {n}개를 복구했습니다(원본 파일 보관 위치: {path})
+@plural	Your folders had {n} broken reference: it was repaired, but the original file couldn't be kept aside, so changes won't be saved: {error}|Your folders had {n} broken references: they were repaired, but the original file couldn't be kept aside, so changes won't be saved: {error}	폴더에서 끊어진 참조 {n}개를 복구했으나 원본 파일을 별도로 보관하지 못해 변경 사항이 저장되지 않습니다. {error}
+@plural	and {n} more|and {n} more	외 {n}개
+@plural	the page hosting FigCraft didn't confirm it within {n} second|the page hosting FigCraft didn't confirm it within {n} seconds	FigCraft를 호스팅하는 페이지가 {n}초 안에 확인하지 않음
+@plural	{average} ({n} rating)|{average} ({n} ratings)	{average}(평가 {n}개)
+@plural	{n} added|{n} added	{n}개 추가됨
+@plural	{n} asset couldn't be exported|{n} assets couldn't be exported	에셋 {n}개를 내보낼 수 없음
+@plural	{n} autosave version|{n} autosave versions	자동 저장 버전 {n}개
+@plural	{n} change not saved to the server yet|{n} changes not saved to the server yet	아직 서버에 저장되지 않은 변경 사항 {n}개
+@plural	{n} changed|{n} changed	{n}개 변경됨
+@plural	{n} column|{n} columns	{n}열
+@plural	{n} component or style has a newer version|{n} components and styles have newer versions	컴포넌트 및 스타일 {n}개에 새 버전이 있음
+@plural	{n} component|{n} components	컴포넌트 {n}개
+@plural	{n} conflict to resolve|{n} conflicts to resolve	해결할 충돌 {n}개
+@plural	{n} day ago|{n} days ago	{n}일 전
+@plural	{n} detached|{n} detached	{n}개 분리됨
+@plural	{n} file couldn't be reopened|{n} files couldn't be reopened	파일 {n}개를 다시 열 수 없음
+@plural	{n} file goes in it|{n} files go in it	파일 {n}개가 들어갑니다
+@plural	{n} file|{n} files	파일 {n}개
+@plural	{n} folder|{n} folders	폴더 {n}개
+@plural	{n} hour ago|{n} hours ago	{n}시간 전
+@plural	{n} inserted|{n} inserted	{n}개 삽입됨
+@plural	{n} install|{n} installs	설치 {n}회
+@plural	{n} instance|{n} instances	인스턴스 {n}개
+@plural	{n} layer as PNGs in an app project's folders|{n} layers as PNGs in an app project's folders	앱 프로젝트 폴더에 PNG로 레이어 {n}개
+@plural	{n} layer as one file|{n} layers as one file	레이어 {n}개를 파일 하나로
+@plural	{n} layer selected|{n} layers selected	레이어 {n}개 선택됨
+@plural	{n} layer was left out: too many files for one export|{n} layers were left out: too many files for one export	레이어 {n}개 제외됨: 한 번에 내보내기에는 파일이 너무 많음
+@plural	{n} layer · {parts}|{n} layers · {parts}	레이어 {n}개 · {parts}
+@plural	{n} layer|{n} layers	레이어 {n}개
+@plural	{n} match|{n} matches	{n}개 일치
+@plural	{n} minute ago|{n} minutes ago	{n}분 전
+@plural	{n} month ago|{n} months ago	{n}개월 전
+@plural	{n} more note omitted from this report|{n} more notes omitted from this report	참고 사항 {n}개가 이 보고서에서 더 생략됨
+@plural	{n} person joined|{n} people joined	{n}명 참여함
+@plural	{n} preferred component|{n} preferred components	선호 컴포넌트 {n}개
+@plural	{n} ready|{n} ready	{n}개 준비 완료
+@plural	{n} removed|{n} removed	{n}개 제거됨
+@plural	{n} reply|{n} replies	답글 {n}개
+@plural	{n} row|{n} rows	{n}행
+@plural	{n} stroke drawn|{n} strokes drawn	선 {n}개 그림
+@plural	{n} style|{n} styles	스타일 {n}개
+@plural	{n} text layer isn't math and stayed as it was|{n} text layers aren't math and stayed as they were	텍스트 레이어 {n}개는 수식이 아니어서 그대로 둠
+@plural	{n} text layer|{n} text layers	텍스트 레이어 {n}개
+@plural	{n} variable|{n} variables	변수 {n}개
+@plural	{n} vote left|{n} votes left	남은 투표 {n}개
+@plural	{n} vote|{n} votes	{n}표
+@plural	{n} week ago|{n} weeks ago	{n}주 전
+@plural	{n} year ago|{n} years ago	{n}년 전
+comments	Open	미해결
+corner	Chamfered	모따기
+corner	Concave	오목
+corner	Notched	노치
+corner	Round	둥글게
+glass	Light	빛
+menu	Assets	에셋
+menu	Auto	자동
+menu	Dark	다크
+menu	Design	디자인
+menu	Duplicate	복제
+menu	Effect	효과
+menu	Exclude	제외
+menu	Export animation as MP4…	애니메이션을 MP4로 내보내기…
+menu	Fill	채우기
+menu	Flatten	평면화
+menu	Follow system	시스템 따르기
+menu	Font	글꼴
+menu	Import from file…	파일에서 가져오기…
+menu	Include hidden layers	숨겨진 레이어 포함
+menu	Include object bounds	개체 경계 포함
+menu	Instance	인스턴스
+menu	Intersect	교차
+menu	Layers	레이어
+menu	Left to right	왼쪽에서 오른쪽
+menu	Light	라이트
+menu	Open libraries	라이브러리 열기
+menu	Properties	속성
+menu	Prototype	프로토타입
+menu	Rename	이름 바꾸기
+menu	Right to left	오른쪽에서 왼쪽
+menu	Show outlines	윤곽선 표시
+menu	Show outlines for selection	선택 항목 윤곽선 표시
+menu	Stroke	선
+menu	Subtract	빼기
+menu	Text align center	텍스트 가운데 정렬
+menu	Text align justified	텍스트 양쪽 정렬
+menu	Text align left	텍스트 왼쪽 정렬
+menu	Text align right	텍스트 오른쪽 정렬
+menu	Text properties	텍스트 속성
+menu	Union	합치기
+sizing	Fill	채우기
+stroke	Dynamic	동적
+stroke	Join	선 연결
