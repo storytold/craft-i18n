@@ -1,0 +1,2232 @@
+# Türkçe (tr) interface catalog for SoundCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	 "{name}" is used by {users}	 "{name}" şurada kullanılıyor: {users}
+	 (alternate playlist)	 (alternatif çalma listesi)
+	 (resampled to the device rate)	 (aygıt örnekleme hızına yeniden örneklendi)
+	 It is used by {users}	 Şurada kullanılıyor: {users}
+	 The file stays on disk.	 Dosya diskte kalır.
+	 The files stay on disk.	 Dosyalar diskte kalır.
+	 They are used by {users}	 Şurada kullanılıyorlar: {users}
+	 ticks	 tik
+	 {n} of the files are used by {users}	 Dosyalardan {n} tanesi şurada kullanılıyor: {users}
+	(redo) {r}	(yinele) {r}
+	+	+
+	+ Marker	+ İşaretçi
+	+ Selection	+ Seçim
+	+Bin	+Bin
+	+LOC	+LOC
+	/	/
+	0 dB	0 dB
+	0 frames	0 kare
+	0 samples	0 örnek
+	0.5 seconds	0,5 saniye
+	1	1
+	1 bar	1 ölçü
+	1 clip	1 klip
+	1 foot	1 fit
+	1 frame	1 kare
+	1 ms	1 ms
+	1 sample	1 örnek
+	1 second	1 saniye
+	1 subframe	1 alt kare
+	1 track	1 parça
+	1 {what}	1 {what}
+	1 — Shortest	1 — En Kısa
+	1/16 note	1/16 nota
+	1/2 frame	1/2 kare
+	1/2 note	1/2 nota
+	1/32 note	1/32 nota
+	1/4 frame	1/4 kare
+	1/4 note	1/4 nota
+	1/64 note	1/64 nota
+	1/8 note	1/8 nota
+	10 ms	10 ms
+	10 samples	10 örnek
+	100 dB in 1.00 s	1,00 s içinde 100 dB
+	100 ms	100 ms
+	100 samples	100 örnek
+	1000 samples	1000 örnek
+	10000 samples	10000 örnek
+	16-bit	16 bit
+	1st Order Ambisonics	1. Derece Ambisonics
+	2	2
+	2 samples	2 örnek
+	2.00 seconds	2,00 saniye
+	24-bit	24 bit
+	25 minutes	25 dakika
+	29.97 Drop	29.97 Drop
+	2nd Order Ambisonics	2. Derece Ambisonics
+	3	3
+	3 Seconds	3 Saniye
+	30 frames	30 kare
+	32-bit float	32 bit kayan noktalı
+	3rd Order Ambisonics	3. Derece Ambisonics
+	4	4
+	4th Order Ambisonics	4. Derece Ambisonics
+	5	5
+	5 frames	5 kare
+	5 minutes	5 dakika
+	5.0	5.0
+	5.0.2	5.0.2
+	5.0.4	5.0.4
+	5.1	5.1
+	5.1.2	5.1.2
+	5.1.4	5.1.4
+	59.94 Drop	59.94 Drop
+	5th Order Ambisonics	5. Derece Ambisonics
+	6.0	6.0
+	6.1	6.1
+	6th Order Ambisonics	6. Derece Ambisonics
+	7.0	7.0
+	7.0 SDDS	7.0 SDDS
+	7.0.2	7.0.2
+	7.0.4	7.0.4
+	7.0.6	7.0.6
+	7.1	7.1
+	7.1 SDDS	7.1 SDDS
+	7.1.2	7.1.2
+	7.1.4	7.1.4
+	7.1.6	7.1.6
+	7th Order Ambisonics	7. Derece Ambisonics
+	9.0.4	9.0.4
+	9.0.6	9.0.6
+	9.1.4	9.1.4
+	9.1.6	9.1.6
+	960 ticks = one quarter note	960 tik = bir dörtlük nota
+	<ALL>	<TÜMÜ>
+	<factory default>	<fabrika varsayılanı>
+	@{}: {} PRs, {} commits, +{} / −{} lines (Δ {}), +{} / −{} binary assets, {} – {}	@{}: {} PR, {} commit, +{} / −{} satır (Δ {}), +{} / −{} ikili öğe, {} – {}
+@msg	`at` required	`at` gerekli
+@msg	`bars`/`beats` must describe a positive length	`bars`/`beats` pozitif bir uzunluk belirtmelidir
+@msg	`buffer_size` must be a number in 16..=8192 or null	`buffer_size` 16..=8192 aralığında bir sayı veya null olmalıdır
+@msg	`bus` required	`bus` gerekli
+@msg	`by` is required	`by` gerekli
+@msg	`clip` id required	`clip` kimliği gerekli
+@msg	`clip` required	`clip` gerekli
+@msg	`clips` must be an array of ids	`clips` bir kimlik dizisi olmalıdır
+@msg	`color` components must be integers 0..=255	`color` bileşenleri 0..=255 aralığında tam sayı olmalıdır
+@msg	`color` must be [r,g,b] or a palette index	`color` [r,g,b] veya bir palet dizini olmalıdır
+@msg	`color` must be [r,g,b] or null	`color` [r,g,b] veya null olmalıdır
+@msg	`db` (number) required	`db` (sayı) gerekli
+@msg	`db` or `delta_db` required	`db` veya `delta_db` gerekli
+@msg	`db` required	`db` gerekli
+@msg	`device` must be a string or null	`device` bir metin veya null olmalıdır
+@msg	`dir` required	`dir` gerekli
+@msg	`end_bpm` required	`end_bpm` gerekli
+@msg	`feet_frames` required (F+FF)	`feet_frames` gerekli (F+FF)
+@msg	`folder` is not a folder track	`folder` bir klasör parçası değil
+@msg	`folder` required	`folder` gerekli
+@msg	`format` required	`format` gerekli
+@msg	`from` slot	`from` yuvası
+@msg	`index` required	`index` gerekli
+@msg	`name` and `suffix` together must be at most {n} characters	`name` ve `suffix` birlikte en fazla {n} karakter olmalıdır
+@msg	`name` must not be empty	`name` boş olmamalıdır
+@msg	`name` required	`name` gerekli
+@msg	`new_name` required	`new_name` gerekli
+@msg	`new_tracks: false` needs `track` or a selected audio track	`new_tracks: false` için `track` veya seçili bir ses parçası gerekir
+@msg	`number`, `zeros` and `suffix` need a `name`	`number`, `zeros` ve `suffix` için bir `name` gerekir
+@msg	`pan` (number) required	`pan` (sayı) gerekli
+@msg	`param` required	`param` gerekli
+@msg	`params` must be an object	`params` bir nesne olmalıdır
+@msg	`params` must be an object of numbers	`params` sayılardan oluşan bir nesne olmalıdır
+@msg	`path` or `paths` required	`path` veya `paths` gerekli
+@msg	`path` required	`path` gerekli
+@msg	`playlist` index required	`playlist` dizini gerekli
+@msg	`plugin` required	`plugin` gerekli
+@msg	`process` required	`process` gerekli
+@msg	`rows` must be an array	`rows` bir dizi olmalıdır
+@msg	`rows` must contain 1–128 rows	`rows` 1–128 satır içermelidir
+@msg	`slot` must be 0..{n} or a..j	`slot` 0..{n} veya a..j olmalıdır
+@msg	`slot` must be 0..{n} or a..{m}	`slot` 0..{n} veya a..{m} olmalıdır
+@msg	`slot` must be a number or a letter	`slot` bir sayı veya harf olmalıdır
+@msg	`slot` required	`slot` gerekli
+@msg	`source` id required	`source` kimliği gerekli
+@msg	`state` is not valid base64 (or is too large)	`state` geçerli bir base64 değil (veya çok büyük)
+@msg	`state` must be a base64 string or null	`state` bir base64 metni veya null olmalıdır
+@msg	`timecode` required (HH:MM:SS:FF)	`timecode` gerekli (HH:MM:SS:FF)
+@msg	`to` required	`to` gerekli
+@msg	`to` slot	`to` yuvası
+@msg	`track` is not a MIDI or instrument track	`track` bir MIDI veya enstrüman parçası değil
+@msg	`track` required	`track` gerekli
+@msg	`tracks` must be an array of track ids or names	`tracks` parça kimliklerinden veya adlarından oluşan bir dizi olmalıdır
+@msg	`value` must be a number	`value` bir sayı olmalıdır
+@msg	`value` required	`value` gerekli
+@msg	`vca` must be a VCA Master track	`vca` bir VCA Master parçası olmalıdır
+@msg	`view` required	`view` gerekli
+@msg	`{c}` is not available: {why}	`{c}` kullanılamıyor: {why}
+@msg	`{k}` must be a number	`{k}` bir sayı olmalıdır
+@msg	`{k}` must be a whole number from 0 to {max}	`{k}` 0 ile {max} arasında bir tam sayı olmalıdır
+@msg	`{k}` must be an array of ids	`{k}` bir kimlik dizisi olmalıdır
+@msg	`{k}` must be text	`{k}` metin olmalıdır
+@msg	`{k}` required	`{k}` gerekli
+@msg	`{name}` has more than a day of clips to scan	`{name}` taranacak bir günden uzun klipler içeriyor
+@msg	`{name}` has no parameter `{param}`	`{name}` içinde `{param}` parametresi yok
+@msg	`{name}` has no parameter(s): {list}	`{name}` şu parametre(ler)e sahip değil: {list}
+@msg	`{name}` is a hosted plugin; AudioSuite runs built-in plugins only (engine.plugins)	`{name}` barındırılan bir eklentidir; AudioSuite yalnızca yerleşik eklentileri çalıştırır (engine.plugins)
+@msg	`{name}` is not a built-in instrument	`{name}` yerleşik bir enstrüman değil
+@msg	`{name}` is not a Video track	`{name}` bir Video parçası değil
+@msg	`{name}` is used by 1 clip on the timeline; pass `with_clips: true` to remove it too	`{name}`, zaman çizelgesinde 1 klip tarafından kullanılıyor; onu da kaldırmak için `with_clips: true` belirtin
+@msg	`{name}` is used by {n} clips on the timeline; pass `with_clips: true` to remove them too	`{name}`, zaman çizelgesinde {n} klip tarafından kullanılıyor; bunları da kaldırmak için `with_clips: true` iletin
+@msg	`{path}` has no track named `{name}`	`{path}` içinde `{name}` adlı bir parça yok
+@msg	`{path}` has no track named `{n}`	`{path}` içinde `{n}` adında bir parça yok
+@msg	`{plugin}` has no parameter `{k}`	`{plugin}` eklentisinde `{k}` parametresi yok
+@msg	`{plugin}` is not an instrument	`{plugin}` bir enstrüman değil
+	A bounce is already running	Bir ses birleştirme işlemi zaten çalışıyor
+	A browser with WebGPU or WebGL2 is required.	WebGPU veya WebGL2 destekli bir tarayıcı gereklidir.
+@msg	a bus named `{name}` exists	`{name}` adında bir veri yolu mevcut
+	a clip on the timeline, which is removed too.	zaman çizelgesindeki bir klip (bu klip de kaldırılır).
+@msg	a group named `{name}` already exists	`{name}` adında bir grup zaten var
+@msg	a group needs at least one track	bir grupta en az bir parça olmalıdır
+@msg	a single creation is limited to 128 tracks	tek seferde en fazla 128 parça oluşturulabilir
+@msg	a track named `{name}` already exists	`{name}` adında bir parça zaten var
+	AAF with embedded audio	Gömülü sesli AAF
+	Ableton Link	Ableton Link
+	About SoundCraft	SoundCraft Hakkında
+	Activate HEAT	HEAT'i Etkinleştir
+	Active audio end time is unknown (invalid session sample rate)	Etkin ses bitiş zamanı bilinmiyor (geçersiz oturum örnekleme hızı)
+	Active audio ends at {seconds:.2} seconds	Etkin ses {seconds:.2} saniyede bitiyor
+	Active plugin instances: {plugins}	Etkin eklenti örnekleri: {plugins}
+	Add a row below	Alta bir satır ekle
+	Add Automation Breakpoint	Otomasyon Kırılma Noktası Ekle
+	Add Key Change...	Ton Değişikliği Ekle...
+	Add MIDI Note	MIDI Notası Ekle
+	Add New Playlists	Yeni Çalma Listeleri Ekle
+	Add Note	Nota Ekle
+	Add random variation to velocity, timing and duration	Hız, zamanlama ve süreye rastgele çeşitlilik ekle
+	Additional Empty Bars in the Score Editor	Partisyon Düzenleyicisinde Ek Boş Ölçüler
+	Adds ±1 LSB triangular dither when writing 16- or 24-bit files. Leave it off when the master chain already dithers.	16 veya 24 bitlik dosyalar yazılırken ±1 LSB üçgen dither ekler. Ana zincir zaten dither uyguluyorsa kapalı bırakın.
+	Adjusting Pinned Area Resizes Tracks	Sabitlenmiş Alanı Ayarlama Parçaları Yeniden Boyutlandırır
+	Advanced Meter Type Settings	Gelişmiş Ölçer Türü Ayarları
+	Advanced Video Logging	Gelişmiş Video Günlükleme
+	AFL (After Fader Listen)	AFL (Sürgü Sonrası Dinleme)
+	After Every Pass	Her Geçişten Sonra
+	After Playback	Çalma Sonrasında
+	After Write Pass, Switch To	Yazma Geçişinden Sonra Geç
+	AI Agents	Yapay Zekâ Ajanları
+	All audio clips checked	Tüm ses klipleri denetlendi
+	All audio clips have loaded media within source bounds.	Tüm ses kliplerinde kaynak sınırları içinde yüklenmiş medya bulunuyor.
+	All Automation	Tüm Otomasyon
+	All devices	Tüm aygıtlar
+	All Files	Tüm Dosyalar
+@msg	all insert slots are in use	tüm insert yuvaları kullanımda
+	All Marker Rulers	Tüm İşaretçi Cetvelleri
+	All MIDI	Tüm MIDI
+	All MIDI Notes Off	Tüm MIDI Notalarını Kapat
+@msg	all send slots are in use	tüm send yuvaları kullanımda
+	All — Summed	Tümü — Toplanmış
+	Allow External Track-Arm Commands in Local Mode	Yerel Modda Harici Parça Kayda Hazırlama Komutlarına İzin Ver
+	Allow External Transport Commands in Local Mode	Yerel Modda Harici Aktarım Komutlarına İzin Ver
+	Allow Latch Prime in Stop	Durmuşken Mandal Hazırlamaya İzin Ver
+	Allow Sends to Persist During Low-Latency Monitoring	Düşük Gecikmeli İzleme Sırasında Gönderimlerin Sürmesine İzin Ver
+	Always Fill Channel Strips when Banking	Banka Değiştirirken Kanal Şeritlerini Her Zaman Doldur
+	Always On	Her Zaman Açık
+	Always Show Assignable Knob Highlight	Atanabilir Düğme Vurgusunu Her Zaman Göster
+	Always Use 32-bit	Her Zaman 32-bit Kullan
+	Amp Attack	Genlik Atağı
+	Amp Decay	Genlik Sönümü
+	Amp Release	Genlik Bırakımı
+	Amp Sustain	Genlik Sürdürme
+	An open-source digital audio workstation from the ArtCraft team.	ArtCraft ekibinden açık kaynaklı bir dijital ses işleme istasyonu.
+@msg	an output named `{name}` exists	`{name}` adında bir çıkış mevcut
+@msg	analyse at most 20 minutes at a time	tek seferde en fazla 20 dakika analiz edin
+	Analyses the captured range on the selected tracks.	Seçili parçalardaki yakalanan aralığı analiz eder.
+	Analyses the edit selection on the selected tracks.	Seçili parçalardaki düzenleme seçimini analiz eder.
+	Analyze	Analiz Et
+	Analyze at most {minutes} minutes at a time.	Tek seferde en fazla {minutes} dakika analiz edin.
+	Anonymous Usage Data	Anonim Kullanım Verileri
+	Another memory location already has this number.	Başka bir bellek konumunda bu numara zaten kullanılıyor.
+	Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).	Düzenleme seçimi boyunca uygulanır (sabit: ekleme noktasında; ölçekleme: çarpan = bitiş / başlangıç; esnetme: çarpan = başlangıç / bitiş).
+	Applies to the selected MIDI clips (or those under the selection).	Seçili MIDI kliplerine (veya seçim altındakilere) uygulanır.
+	Apply to selected tracks (Shift: selected clips)	Seçili parçalara uygula (Shift: seçili klipler)
+	ARA	ARA
+	ARA Note Overlay	ARA Nota Katmanı
+	ARA Plugins	ARA Eklentileri
+	Arrange Panel	Düzenleme Paneli
+	asked to be reopened	yeniden açılmayı istedi
+	Assign Send	Gönderim Ata
+	Assign to VCA	VCA'ya Ata
+	Asymmetry	Asimetri
+	At Bottom	Altta
+	At Insertion or Selection	Ekleme Noktasında veya Seçimde
+	At Selection	Seçimde
+	At Timecode Lock	Zaman Kodu Kilidinde
+	At Transients	Geçiş Noktalarında
+	Attack	Atak
+	audio	ses
+	Audio as MIDI	MIDI Olarak Ses
+	Audio Device	Ses Aygıtı
+	Audio During Fast Forward and Rewind	Hızlı İleri ve Geri Sarma Sırasında Ses
+	Audio Engine Errors Stop All Linked Systems	Ses Motoru Hataları Tüm Bağlı Sistemleri Durdurur
+	Audio files	Ses dosyaları
+@msg	audio files go on audio tracks	ses dosyaları ses parçalarına yerleştirilir
+@msg	audio has no channels for clip `{name}`	`{name}` klibi için ses kanal içermiyor
+	Audio input: {what} {then}	Ses girişi: {what} {then}
+	Audio input: {what}. {then}	Ses girişi: {what}. {then}
+	Audio load: not measured ({why})	Ses yükü: ölçülmedi ({why})
+	Audio load: {} of {:.1} ms	Ses yükü: {} / {:.1} ms
+	audio on	ses açık
+	Audio output: {cause} {then}	Ses çıkışı: {cause} {then}
+	Audio output: {cause}. {then}	Ses çıkışı: {cause}. {then}
+@msg	audio path escapes the group folder: {path}	ses yolu grup klasörünün dışına çıkıyor: {path}
+	Audio system	Ses sistemi
+	Audio Track	Ses Parçası
+	Audio Track Record Lock	Ses Parçası Kayıt Kilidi
+@msg	audio unavailable for clip `{name}`	`{name}` klibi için ses kullanılamıyor
+	Audio Units	Audio Units
+	Audio...	Ses...
+	Audio: {}	Ses: {}
+	AudioSuite	AudioSuite
+	AudioSuite Process	AudioSuite İşlemi
+	AudioSuite · {title}	AudioSuite · {title}
+	Auto Accept Adjust Bounds	Sınır Ayarlamayı Otomatik Kabul Et
+	Auto Backup	Otomatik Yedekleme
+	Auto Insert Default Plugins from Control Surfaces	Denetim Yüzeylerinden Varsayılan Eklentileri Otomatik Ekle
+	Auto Pan	Otomatik Pan
+	Auto Rename...	Otomatik Yeniden Adlandır...
+	Auto Rename…	Otomatik Yeniden Adlandır…
+	auto {}	otomatik {}
+	Auto-Adjust Pinned Area for Tracks	Parçalar İçin Sabitlenmiş Alanı Otomatik Ayarla
+	Auto-Name Memory Locations when Playing	Çalarken Bellek Konumlarını Otomatik Adlandır
+	Auto-Name Separated Clips	Ayrılan Klipleri Otomatik Adlandır
+	Auto-Spot Clips	Klipleri Otomatik Konumlandır
+	Auto-Switch Input Language	Giriş Dilini Otomatik Değiştir
+	Auto-Update Active Configuration	Etkin Yapılandırmayı Otomatik Güncelle
+	Auto-update configuration	Otomatik güncelleme yapılandırması
+	Automatic Analysis on Tick-Based Tracks	Tik Tabanlı Parçalarda Otomatik Analiz
+	Automatically Copy Files on Import	İçe Aktarımda Dosyaları Otomatik Kopyala
+	Automatically Create Click Track in New Sessions	Yeni Oturumlarda Otomatik Klik Parçası Oluştur
+	Automatically Create Fades	Geçişleri Otomatik Oluştur
+	Automatically Download New Shared Tracks	Yeni Paylaşılan Parçaları Otomatik İndir
+	Automation	Otomasyon
+@msg	automation filesystem access is not granted: read authority is absent: {path}	otomasyon dosya sistemi erişimine izin verilmedi: okuma yetkisi yok: {path}
+	automation filesystem access is not granted: read authority is absent: {shown_path}	otomasyon dosya sistemi erişimi verilmedi: okuma yetkisi yok: {shown_path}
+@msg	automation filesystem access is not granted: write authority is absent: {path}	otomasyon dosya sistemi erişimine izin verilmedi: yazma yetkisi yok: {path}
+	automation filesystem access is not granted: write authority is absent: {shown_path}	otomasyon dosya sistemi erişimi verilmedi: yazma yetkisi yok: {shown_path}
+	Automation Follows Edit	Otomasyon Düzenlemeyi İzler
+	Automation Glide Time	Otomasyon Kayma Süresi
+	Automation Match Time	Otomasyon Eşleşme Süresi
+	Automation Mode	Otomasyon Modu
+	Automation mode	Otomasyon modu
+	Automation mode for {}	{} için otomasyon modu
+@msg	automation path rejected: a link that leads nowhere: {path}	otomasyon yolu reddedildi: hiçbir yere çıkmayan bağlantı: {path}
+	automation path rejected: a link that leads nowhere: {}	otomasyon yolu reddedildi: hiçbir yere çıkmayan bağlantı: {}
+@msg	automation path rejected: cannot resolve {path}: {why}	otomasyon yolu reddedildi: {path} çözümlenemedi: {why}
+	automation path rejected: cannot resolve {}: {e}	otomasyon yolu reddedildi: {} çözümlenemiyor: {e}
+@msg	automation path rejected: outside the read root {root}: {path}	otomasyon yolu reddedildi: {root} okuma kökünün dışında: {path}
+	automation path rejected: outside the read root {root}: {shown_path}	otomasyon yolu reddedildi: {root} okuma kökünün dışında: {shown_path}
+@msg	automation path rejected: outside the read roots {root}: {path}	otomasyon yolu reddedildi: {root} okuma köklerinin dışında: {path}
+	automation path rejected: outside the read roots {}: {shown_path}	otomasyon yolu reddedildi: {} okuma köklerinin dışında: {shown_path}
+@msg	automation path rejected: outside the write root {root}: {path}	otomasyon yolu reddedildi: {root} yazma kökünün dışında: {path}
+	automation path rejected: outside the write root {root}: {shown_path}	otomasyon yolu reddedildi: {root} yazma kökünün dışında: {shown_path}
+@msg	automation path rejected: outside the write roots {root}: {path}	otomasyon yolu reddedildi: {root} yazma köklerinin dışında: {path}
+	automation path rejected: outside the write roots {}: {shown_path}	otomasyon yolu reddedildi: {} yazma köklerinin dışında: {shown_path}
+@msg	automation path rejected: parent traversal below a folder that doesn't exist: {path}	otomasyon yolu reddedildi: var olmayan bir klasörün altında üst dizine geçiş: {path}
+	automation path rejected: parent traversal below a folder that doesn't exist: {}	otomasyon yolu reddedildi: var olmayan bir klasörün altına üst dizin geçişi: {}
+	automation path rejected: path is empty	otomasyon yolu reddedildi: yol boş
+@msg	automation path rejected: reserved device names are not allowed: {path}	otomasyon yolu reddedildi: ayrılmış aygıt adlarına izin verilmez: {path}
+	automation path rejected: reserved device names are not allowed: {}	otomasyon yolu reddedildi: ayrılmış aygıt adlarına izin verilmiyor: {}
+	Autosave failed: {e}	Otomatik kaydetme başarısız oldu: {e}
+	aux	aux
+	Aux Input	Aux Girişi
+	Back/Forward Amount	Geri/İleri Miktarı
+	Back/Forward Time Scale	Geri/İleri Zaman Ölçeği
+	Backup Every	Yedekleme Sıklığı
+@msg	bad feet	geçersiz feet
+@msg	bad frames	geçersiz kare
+@msg	bad parameters for `{c}`: {why}	`{c}` için geçersiz parametreler: {why}
+	bar(s)	ölçü
+	Bars per system	Sistem başına ölçü
+	Bars|Beats	Ölçüler|Vuruşlar
+	Basics	Temeller
+	Beat Analysis	Vuruş Analizi
+	Beat Detective	Vuruş Dedektifi
+	beat(s) at	vuruş, konum:
+	BED	BED
+	BF-76	BF-76
+	Big Counter	Büyük Sayaç
+	Bit Depth	Bit Derinliği
+	Bit depth	Bit derinliği
+@msg	bit_depth must be 16, 24 or 32f	bit_depth 16, 24 veya 32f olmalıdır
+	blocks	bloklar
+	Bounce	Karışımı İşle
+	Bounce cancelled	Ses birleştirme iptal edildi
+	Bounce Mix	Miks Çıktısı Al
+	Bounce Mix...	Karışımı Çıktı Al...
+	Bounce Mix…	Miks Çıktısı Al…
+	Bounce Stems...	Stem Çıktıları Al...
+	Bounce...	Çıktı Al...
+	Bounced {} (peak {:.1} dBFS, {:.1} LUFS)	{} çıktısı alındı (tepe {:.1} dBFS, {:.1} LUFS)
+	Bounced {} (peak {:.1} dBFS, {:.1} LUFS, true peak {:.1} dBTP)	{} çıktısı alındı (tepe {:.1} dBFS, {:.1} LUFS, gerçek tepe {:.1} dBTP)
+	Bounces the edit selection, or the whole session when nothing is selected.	Düzenleme seçimini veya hiçbir şey seçili değilse tüm oturumu birleştirerek çıktı alır.
+	Bouncing {name}	{name} dışa aktarılıyor
+	Bouncing {} ({:.0}%)	{} dışa aktarılıyor (%{:.0})
+	bpm	bpm
+	Browse… isn't available on this page yet: type the folder's path.	Gözat… bu sayfada henüz kullanılamıyor: klasörün yolunu yazın.
+	Buffer size	Tampon boyutu
+	Built-in	Yerleşik
+@msg	bundle: {why}	paket: {why}
+	Bus	Veri yolu
+	Bus name: {name}	Veri yolu adı: {name}
+	Busses	Veri Yolları
+	Bypass	Baypas
+	Bypass Insert	Insert'ü Baypas Et
+	Bypass Inserts	Insert'leri Baypas Et
+	BYPASSED	ATLANDI
+	C major	Do majör
+	C3	C3
+	C4	C4
+	Calibration Mode	Kalibrasyon Modu
+	Calibration Reference Level	Kalibrasyon Referans Düzeyi
+	Can't Redo	Yinelenemiyor
+	Can't Undo	Geri Alınamıyor
+	Cancel Zoom Toggle	Yakınlaştırma Geçişini İptal Et
+@msg	cannot create `{id}`	`{id}` oluşturulamıyor
+	Cannot import: {}	İçe aktarılamıyor: {}
+	Cannot play: “{name}” is not running. Use Reconnect audio device in Setup › Playback Engine.	Çalınamıyor: “{name}” çalışmıyor. Kurulum › Çalma Motoru içinden Ses aygıtını yeniden bağla seçeneğini kullanın.
+	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	Kayıt yapılamıyor: bağlı MIDI giriş aygıtı yok (Kurulum > Çalma Motoru altında listelenir)
+	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	Kayıt yapılamıyor: ses motoru önceki kayıt geçişini henüz tamamlamadı (ses aygıtı çalışıyor mu?)
+	Cannot record: {err}	Kayıt yapılamıyor: {err}
+	Cannot record: “{name}” is not running. Use Reconnect audio device in Setup › Playback Engine.	Kayıt yapılamıyor: “{name}” çalışmıyor. Kurulum › Çalma Motoru içinden Ses aygıtını yeniden bağla seçeneğini kullanın.
+@msg	cannot write `{name}` files (supported: {list})	`{name}` dosyaları yazılamıyor (desteklenen: {list})
+	Capture Selection	Seçimi Yakala
+	Capture...	Yakala...
+	Captured analysis range from {start} to {end} samples.	{start} ile {end} örnekleri arasındaki analiz aralığı yakalandı.
+	Cascade	Basamakla
+	Category & Manufacturer	Kategori ve Üretici
+	Ceiling	Tavan
+	Center	Merkez
+	Center Playhead	Oynatma İmleci Ortala
+	Change Documentation and Settings Location	Belgeler ve Ayarlar Konumunu Değiştir
+	Change Duration...	Süreyi Değiştir...
+	Change Edit to Match Timeline	Düzenlemeyi Zaman Çizelgesiyle Eşleştir
+	change meter	ölçüyü değiştir
+	Change Meter...	Ölçüyü Değiştir...
+	Change Project Media Cache Location	Proje Medya Önbelleği Konumunu Değiştir
+	Change Sound Libraries Location	Ses Kütüphaneleri Konumunu Değiştir
+	Change Timeline to Match Edit	Zaman Çizelgesini Düzenlemeyle Eşleştir
+	Change Track Width	Parça Genişliğini Değiştir
+	change velocity	tuş hızını değiştir
+	Change Velocity...	Tuş Hızını Değiştir...
+	Channel format	Kanal biçimi
+	Channel Name	Kanal Adı
+	Channel Strip	Kanal Şeridi
+	Check for Updates…	Güncellemeleri Denetle…
+	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	Ses aygıtını kontrol edin, ardından Kurulum › Çalma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
+	Check the disk, then record again.	Diski kontrol edin, ardından tekrar kayıt yapın.
+	Checks loaded media only, not files on disk, signal levels, plugins or routing.	Yalnızca yüklenmiş medyayı denetler; diskteki dosyaları, sinyal düzeylerini, eklentileri veya yönlendirmeyi denetlemez.
+	Choose the app's light or dark appearance, or follow the system setting.	Uygulamanın açık veya koyu görünümünü seçin ya da sistem ayarını izleyin.
+	Choose the starting level for new sends in the Mix window.	Miks penceresindeki yeni gönderimler için başlangıç düzeyini seçin.
+	Chord Symbols	Akor Sembolleri
+	Chords	Akorlar
+	Chorus	Koro
+	CLAP	CLAP
+	Clear All Clip Indicators	Tüm Klip Göstergelerini Temizle
+	Clear All Mutes	Tüm Sessize Almaları Temizle
+	Clear All Solos	Tüm Soloları Temizle
+	Clear Automation	Otomasyonu Temizle
+	Clear Clips	Klipleri Temizle
+	Clear Recent	Son Kullanılanları Temizle
+	Clear Room Tone	Ortam Sesini Temizle
+	Clear Sampler Sample	Örnekleyici Örneğini Temizle
+	Clear Special	Özel Temizle
+	Clear Trim Automation	Kırpma Otomasyonunu Temizle
+	Clear…	Temizle…
+	Click	Metronom
+	Click a take (or the selection) to promote it to the main playlist	Ana çalma listesine yükseltmek için bir deneme kaydına (veya seçime) tıklayın
+	Click keys to step-enter notes into the selected MIDI clip at the insertion point.	Seçili MIDI klibinde ekleme noktasına adım adım nota girmek için tuşlara tıklayın.
+	Click on the beat to set the tempo	Tempoyu ayarlamak için vuruşlara tıklayın
+	Click to add a MIDI clip to {name} at the insertion point.	{name} üzerindeki ekleme noktasına bir MIDI klibi eklemek için tıklayın.
+	Click/Countoff...	Metronom/Ön Sayım...
+	Click: open instrument · right-click: change	Tıkla: enstrümanı aç · sağ tıkla: değiştir
+	Clip	Klip
+	clip	klip
+	Clip Auto Fade In/Out Length	Klip Otomatik Giriş/Çıkış Geçiş Uzunluğu
+	Clip Color	Klip Rengi
+	Clip Effects	Klip Efektleri
+	Clip effects gain (dB)	Klip efekt kazancı (dB)
+	Clip Effects Status	Klip Efektleri Durumu
+	Clip end pad ms	Klip bitiş payı ms
+@msg	clip fades cannot also specify tracks or an edit range	klip geçişleri ayrıca parça veya düzenleme aralığı belirtemez
+	Clip Gain	Klip Kazancı
+	Clip Gain Info	Klip Kazancı Bilgisi
+	Clip Gain Line	Klip Kazancı Çizgisi
+	Clip Gain Nudge Value	Klip Kazancı Kaydırma Değeri
+@msg	clip group file has too many clips	klip grubu dosyasında çok fazla klip var
+	Clip Groups...	Klip Grupları...
+@msg	clip has no length	klibin uzunluğu yok
+	Clip Indication	Kırpılma Göstergesi
+	Clip List	Klip Listesi
+	Clip List Selection Follows Edit Selection	Klip Listesi Seçimi Düzenleme Seçimini İzlesin
+	Clip Looping	Klip Döngüsü
+@msg	clip must be an id	klip bir id olmalıdır
+@msg	clip not found	klip bulunamadı
+	Clip start pad ms	Klip başlangıç payı ms
+	clip_gain	klip kazancı
+	CLIPS	KLİPLER
+	Clips	Klipler
+	Clips retain all available audio before and after each edit.	Klipler, her düzenlemeden önceki ve sonraki tüm kullanılabilir sesi korur.
+	Clips/Markers	Klipler/İşaretçiler
+@msg	Clips/Markers is available only for Grid	Klipler/İşaretçiler yalnızca Izgara için kullanılabilir
+	Close All Workspaces	Tüm Çalışma Alanlarını Kapat
+	Close folder	Klasörü kapat
+	Close Plugin Editor	Eklenti Düzenleyicisini Kapat
+	Close Session	Oturum Dosyasını Kapat
+	Close Window	Pencereyi Kapat
+	Close “{name}” without saving?	“{name}” kaydedilmeden kapatılsın mı?
+	Closed Hat Decay	Kapalı Hi-Hat Sönümü
+	Cloud Storage Services	Bulut Depolama Hizmetleri
+	Coalesce Clip Gain to Volume Automation	Klip Kazancını Ses Düzeyi Otomasyonuna Birleştir
+	Coalesce Pan Guide Automation	Pan Kılavuz Otomasyonunu Birleştir
+	Coalesce Trim Automation	Kırpma Otomasyonunu Birleştir
+	Coalesce VCA Controller Automation	VCA Denetleyici Otomasyonunu Birleştir
+	Coalesce Volume Automation to Clip Gain	Ses Düzeyi Otomasyonunu Klip Kazancına Birleştir
+	Coalesce when Removing Members from a VCA Group	VCA Grubundan Üyeler Çıkarılırken Birleştir
+	Collaboration	İş Birliği
+	Collapsed folder. Clips play at these times. {times}	Daraltılmış klasör. Klipler şu zamanlarda çalar: {times}
+	Collapsed folder. No clips in view.	Daraltılmış klasör. Görünümde klip yok.
+	Collapsed folder. No clips on the active playlists.	Daraltılmış klasör. Etkin çalma listelerinde klip yok.
+	Color Break High	Renk Geçişi Üst Sınırı
+	Color Break Low	Renk Geçişi Alt Sınırı
+	Color Palette	Renk Paleti
+	Columns beside the track headers: inserts, sends, I/O…	Parça başlıklarının yanındaki sütunlar: insert'ler, gönderimler, G/Ç…
+	Commands Keyboard Focus (single-key editing)	Komut Klavye Odağı (tek tuşla düzenleme)
+	COMMENTS	YORUMLAR
+	comments	yorumlar
+	Comments for {}	{} için yorumlar
+	Commit	Kalıcılaştır
+	Commit...	Kalıcı Hale Getir...
+	Comp	Komp
+	Comp Attack	Komp Atak
+	Comp Makeup	Komp Telafi
+	Comp Ratio	Komp Oranı
+	Comp Release	Komp Bırakma
+	Comp Thresh	Komp Eşik
+	Compensate Hardware Inputs	Donanım Girişlerini Telafi Et
+	Compensate Side Chains	Yan Zincirleri Telafi Et
+	Composer	Besteci
+	Composite Playlist	Bileşik Çalma Listesi
+	Compressor/Limiter	Kompresör/Sınırlayıcı
+	Compressor/Limiter Only	Yalnızca Kompresör/Sınırlayıcı
+	Configuration {n}	Yapılandırma {n}
+	Configurations	Yapılandırmalar
+	Conform to Tempo	Tempoya Uydur
+	Console-Style Input Monitoring Indicators	Konsol Tarzı Giriş İzleme Göstergeleri
+	Consolidate	Birleştir
+	constant	sabit
+	Constant...	Sabit...
+	Continuous	Sürekli
+	Controlled Device Type	Kontrol Edilen Aygıt Türü
+	Controllers	Denetleyiciler
+	Convert Aux to Routing Folder	Aux'u Yönlendirme Klasörüne Dönüştür
+	Convert Clip Gain to Volume Automation	Klip Kazancını Ses Düzeyi Otomasyonuna Dönüştür
+	Convert Copied Files to Session Format	Kopyalanan Dosyaları Oturum Biçimine Dönüştür
+	Convert Imported WAV Files to Broadcast Wave	İçe Aktarılan WAV Dosyalarını Broadcast Wave Biçimine Dönüştür
+	Convert Volume Automation to Clip Gain	Ses Düzeyi Otomasyonunu Klip Kazancına Dönüştür
+	Copy full sources when saving	Kaydederken tam kaynakları kopyala
+	Copy Selection to...	Seçimi Şuraya Kopyala...
+	Copy Special	Özel Kopyala
+	Copy to Send...	Gönderime Kopyala...
+	Copy/Move Indicators	Kopyalama/Taşıma Göstergeleri
+	Could not open the system's MIDI studio setup: {}	Sistemin MIDI stüdyo kurulumu açılamadı: {}
+	Could not open {path}: {e}	{path} açılamadı: {e}
+	Could not save the preset	Ön ayar kaydedilemedi
+	Couldn't recover “{name}”: {e}	“{name}” kurtarılamadı: {e}
+	Count Off	Ön Sayım
+	Counters	Sayaçlar
+	Create Click Track	Metronom Parçası Oluştur
+	Create Group	Grup Oluştur
+	Create New Playlists when Loop Recording	Döngü Kaydında Yeni Çalma Listeleri Oluştur
+	Create up to 128 tracks at a time.	Tek seferde en fazla 128 parça oluşturun.
+	Create...	Oluştur...
+	Current Feet+Frames Position...	Geçerli Fit+Kare Konumu...
+	Current Session 5.x to 7.x/9.x	Geçerli Oturum 5.x'ten 7.x/9.x'e
+	Current Session 7.x/9.x to 5.x	Geçerli Oturum 7.x/9.x'ten 5.x'e
+	Current Session Fold Down	Geçerli Oturum Kanal İndirgeme
+	Current Session Includes LFE in Fold Down	Geçerli Oturumda Kanal İndirgemeye LFE'yi Dahil Et
+	Current Session Surround to Stereo	Geçerli Oturum Çevresel Sesten Stereoya
+	Current Time	Geçerli Zaman
+	Current Timecode Position...	Geçerli Zaman Kodu Konumu...
+@msg	curvature must be a finite number from -1 to 1	eğrilik -1 ile 1 arasında sonlu bir sayı olmalıdır
+@msg	curvature requires a clip and side	eğrilik için bir klip ve taraf gerekir
+	custom	özel
+	Custom Fast Forward/Rewind Speed	Özel İleri/Geri Sarma Hızı
+	Custom Shuttle Lock Speed	Özel Mekik Kilidi Hızı
+	cut	kes
+	Cut Special	Özel Kes
+	Cut Time...	Zamanı Kes...
+	Cutoff	Kesim
+	Cymbal Decay	Zil Sönümü
+	Czech	Çekçe
+	D-Verb	D-Verb
+	Dashboard...	Kontrol Paneli...
+	Data Collection and Personalization	Veri Toplama ve Kişiselleştirme
+	day	gün
+	DC Offset Removal	DC Sapması Kaldırma
+	DC Rmv	DC Kaldır
+	De-Esser	De-Esser
+	Decay	Sönüm
+	Decrease Track Height	Parça Yüksekliğini Azalt
+	DeEss	DeEss
+	Default ({default})	Varsayılan ({default})
+	Default Automatic Naming to English	Otomatik Adlandırmayı Varsayılan Olarak İngilizce Yap
+	default buffer	varsayılan tampon
+	Default Clip Color Coding	Varsayılan Klip Renk Kodlaması
+	Default Crossfade	Varsayılan Çapraz Geçiş
+	Default Dynamics	Varsayılan Dinamikler
+	Default Dynamics Insert Slot	Varsayılan Dinamikler Ekleme Yuvası
+	Default EQ	Varsayılan EQ
+	Default EQ Insert Slot	Varsayılan EQ Ekleme Yuvası
+	Default Fade In	Varsayılan Giriş Geçişi
+	Default Fade Out	Varsayılan Çıkış Geçişi
+	Default Handle Length	Varsayılan Pay Uzunluğu
+	Default Input Gain	Varsayılan Giriş Kazancı
+	Default Plugin	Varsayılan Eklenti
+	Default Settings	Varsayılan Ayarlar
+	Default Sliced-Loop Fade	Varsayılan Dilimlenmiş Döngü Geçişi
+	Default Track Color Coding	Varsayılan Parça Renk Kodlaması
+	Degree of Thinning	Seyreltme Derecesi
+	Delay	Gecikme
+	Delay (ticks)	Gecikme (tik)
+	Delay after Play Command	Çal Komutundan Sonraki Gecikme
+	Delay before Locking to Longitudinal Timecode	Boylamasına Zaman Koduna Kilitlenmeden Önceki Gecikme
+	Delay before Locking to Serial Timecode	Seri Zaman Koduna Kilitlenmeden Önceki Gecikme
+	Delay Compensation	Gecikme Telafisi
+	Delay compensation	Gecikme telafisi
+	Delay Compensation for External Devices	Harici Aygıtlar için Gecikme Telafisi
+	Delete marker	İşaretçiyi sil
+	Delete Memory Location	Bellek Konumunu Sil
+	Delete note	Notayı sil
+	Delete Notes	Notaları Sil
+	Delete Unused Playlists	Kullanılmayan Çalma Listelerini Sil
+	Delete Unused...	Kullanılmayanları Sil...
+@msg	designate a target playlist first (Track › Designate as Target Playlist)	önce bir hedef çalma listesi belirleyin (Parça › Hedef Çalma Listesi Olarak Belirle)
+	Designate as Target Playlist	Hedef Çalma Listesi Olarak Belirle
+	Desktop Drag-and-Drop Conforms to Session Tempo	Masaüstünden Sürükle-Bırak Oturum Temposuna Uyar
+	DESTINATION	HEDEF
+	Destructive Punch File Length	Üzerine Yazmalı Kayıt Dosyası Uzunluğu
+	Destructive Record	Üzerine Yazarak Kayıt
+	DestructivePunch	Üzerine Yazmalı Punch
+	Detailed Tool Tips	Ayrıntılı Araç İpuçları
+	Device default	Aygıt varsayılanı
+	Device default ({} samples)	Aygıt varsayılanı ({} örnek)
+	Diffusion	Yayılım
+	Digital VU	Dijital VU
+	Direct Gain	Doğrudan Kazanç
+	Direct Solo	Doğrudan Solo
+	Direct to Rear Surrounds	Doğrudan Arka Çevresel Kanallara
+	Disable	Devre dışı bırak
+	Disable DSP Mode when Disabling Record and Input	Kayıt ve Girişi Devre Dışı Bırakırken DSP Modunu Kapat
+	Disable Input Monitoring when Disarming a Stopped Track	Durdurulmuş Bir Parçanın Kayıt Hazırlığı Kapatılırken Giriş İzlemeyi Devre Dışı Bırak
+	Disabled While Looping	Döngü Sırasında Devre Dışı
+	Disk Allocation...	Disk Tahsisi...
+	Disk Usage	Disk Kullanımı
+	Disk: {} files played from disk; {} samples read late, {} reads failed	Disk: diskten {} dosya çalındı; {} örnek geç okundu, {} okuma başarısız oldu
+	Display	Görünüm
+	Display Events as Modified by Real-Time Properties	Olayları Gerçek Zamanlı Özelliklerle Değiştirildiği Şekilde Göster
+	Display on All Channels	Tüm Kanallarda Görüntüle
+	Display Waveforms in Low Resolution While Loading	Yüklenirken Dalga Biçimlerini Düşük Çözünürlükte Göster
+	Dither	Dither
+	Dither (TPDF)	Dither (TPDF)
+	Divergence (0 = point source)	Dağılım (0 = nokta kaynak)
+	Do Not Convert Sample Rate on Import	İçe Aktarmada Örnekleme Hızını Dönüştürme
+	Docked MIDI Editor	Yerleşik MIDI Düzenleyici
+	Double Edit	Düzenlemeyi İki Katına Çıkar
+	Double-Click Selects Automation Breakpoints	Çift Tıklama Otomasyon Kırılma Noktalarını Seçer
+	Double-click to import audio/MIDI at the insertion point or open a session.	Ekleme noktasına ses/MIDI içe aktarmak veya bir oturum açmak için çift tıklayın.
+	Double-Clicking a MIDI Clip Opens	MIDI Klibine Çift Tıklama Şunu Açar
+	Double-Clicking an Audio Clip Opens	Ses Klibine Çift Tıklama Şunu Açar
+	Download failed: {}	İndirme başarısız oldu: {}
+	Downmix to Surrounds	Çevresel Kanallara İndirge
+	Drag to change the tempo (Shift: fine steps), or click to type it	Tempoyu değiştirmek için sürükleyin (Shift: ince adımlar) veya yazmak için tıklayın
+	Drive	Drive
+	Drop an audio file here	Buraya bir ses dosyası bırakın
+	Drop an audio file on this window	Bu pencereye bir ses dosyası bırakın
+	Dropped Video Frame Indicator	Atlanan Video Karesi Göstergesi
+	Drum Synth	Davul Sentezleyici
+	Drums	Davullar
+	DSP Management	DSP Yönetimi
+	Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.	MIT veya Apache-2.0 çift lisanslıdır. Rust ve egui ile geliştirilmiştir.
+	Duplicate and Extend Edit	Çoğalt ve Düzenlemeyi Uzat
+	Duplicate Dolby Atmos Plugin Automation to Pan Automation	Dolby Atmos Eklenti Otomasyonunu Pan Otomasyonuna Çoğalt
+	Duplicate of Main Playlist	Ana Çalma Listesinin Kopyası
+	Duplicate Pan Automation to Dolby Atmos Plugin Automation	Pan Otomasyonunu Dolby Atmos Eklenti Otomasyonuna Çoğalt
+	Duplicate Playlist	Çalma Listesini Çoğalt
+	Duplicate...	Çoğalt...
+	Duration %	Süre %
+	Dyn3 Compressor/Limiter	Dyn3 Kompresör/Sınırlayıcı
+	Dyn3 De-Esser	Dyn3 De-Esser
+	Dyn3 Expander/Gate	Dyn3 Genişletici/Geçit
+	Dynamic Transport	Dinamik Aktarım
+	Dynamic Transport Follows Selection During Playback	Dinamik Aktarım Çalma Sırasında Seçimi İzler
+@msg	each note needs `start` or `start_ticks`	her nota için `start` veya `start_ticks` gerekir
+@msg	each row must be an object without nested rows	her satır iç içe satırlar içermeyen bir nesne olmalıdır
+	Edit group	Düzenleme grubu
+	Edit Insertion Follows Scrub and Shuttle	Düzenleme İmleci Tarama ve Mekiği İzler
+	Edit Lock/Unlock	Düzenlemeyi Kilitle/Kilidi Aç
+	Edit Memory Location	Bellek Konumunu Düzenle
+	Edit Mode	Düzenleme Modu
+	Edit Note	Notayı Düzenle
+	Edit Parameters…	Parametreleri Düzenle…
+	Edit Selection Follows Clip List Selection	Düzenleme Seçimi Klip Listesi Seçimini İzler
+	Edit Tool	Düzenleme Aracı
+	Edit Window Default Length	Düzenleme Penceresi Varsayılan Uzunluğu
+	Edit Window Follows Banking	Düzenleme Penceresi Banka Geçişlerini İzler
+	Edit Window Follows Selection	Düzenleme Penceresi Seçimi İzler
+	Edit Window Scrolling	Düzenleme Penceresi Kaydırma
+	Edit Window Views	Düzenleme Penceresi Görünümleri
+	Edit/Tool Mode Keyboard Lock	Düzenleme/Araç Modu Klavye Kilidi
+	Effect	Efekt
+	Elastic Audio	Esnek Ses
+	Elastic Properties	Esneklik Özellikleri
+	Elevation (height speakers)	Yükseklik (tavan hoparlörleri)
+	Eleven Lite	Eleven Lite
+@msg	empty send slot	boş send yuvası
+@msg	empty slot	boş yuva
+	Enable Analog Console Processing in New Sessions	Yeni Oturumlarda Analog Konsol İşlemeyi Etkinleştir
+	Enable Automation in Record	Kayıtta Otomasyonu Etkinleştir
+	Enable DSP Mode for Record-Armed or Input-Monitored Tracks	Kayda Hazır veya Girişi İzlenen Parçalar için DSP Modunu Etkinleştir
+	Enable Elastic Audio on New Tracks	Yeni Parçalarda Esnek Sesi Etkinleştir
+	Enable GPU Processing	GPU İşlemeyi Etkinleştir
+	Enable Session File Auto Backup	Oturum Dosyası Otomatik Yedeklemeyi Etkinleştir
+	Enable Track Notes Dialog	Parça Notları Penceresini Etkinleştir
+	Enabled parameters	Etkin parametreler
+	End	Bitiş
+	end bpm 	bitiş bpm 
+	End tempo (BPM)	Bitiş temposu (BPM)
+	End to Fill Selection	Seçimi Doldurmak İçin Bitiş
+	End to Insertion	Ekleme Noktasına Bitiş
+	English	İngilizce
+	Enter a start and an end in samples, with the end after the start.	Örnek cinsinden, bitişi başlangıçtan sonra olacak şekilde bir başlangıç ve bitiş girin.
+	EQ	EQ
+	EQ 1-Band	1 Bantlı EQ
+	EQ 7-Band	7 Bantlı EQ
+	EQ and Dynamics Cycling Starts at Insert	EQ ve Dinamik Döngüsü Ekleme Yuvasında Başlar
+	EQ Curve	EQ Eğrisi
+	EQ1	EQ1
+	EQ3 1-Band	EQ3 1 Bant
+	EQ3 7-Band	EQ3 7 Bant
+	EQ7	EQ7
+	Equal Power	Eşit Güç
+	Event	Olay
+	Expanded	Genişletilmiş
+	Expanded folder. Clips are shown on their tracks.	Genişletilmiş klasör. Klipler kendi parçalarında gösterilir.
+	Expanded Sends	Genişletilmiş Gönderimler
+	Expander/Gate	Genişletici/Kapı
+	Expander/Gate Only	Yalnızca Genişletici/Kapı
+	Exponential	Üstel
+	Export Clip Groups...	Klip Gruplarını Dışa Aktar...
+	Export Clips as Files...	Klipleri Dosya Olarak Dışa Aktar...
+	Export — MIDI	Dışa Aktar — MIDI
+	Export — MusicXML	Dışa Aktar — MusicXML
+	Export — Selected Tracks as New Session	Dışa Aktar — Seçili Parçaları Yeni Oturum Olarak
+	Exported {} clip(s) to {}	{} klip {} konumuna dışa aktarıldı
+	Extend	Genişlet
+	Extend Edit Down	Düzenlemeyi Aşağı Doğru Uzat
+	Extend Edit Down to Members	Düzenlemeyi Üyelere Doğru Aşağı Uzat
+	Extend Edit Selection To Marker Lane Above	Düzenleme Seçimini Üstteki İşaretçi Şeridine Uzat
+	Extend Edit Selection To Marker Lane Below	Düzenleme Seçimini Alttaki İşaretçi Şeridine Uzat
+	Extend Edit Up	Düzenlemeyi Yukarı Doğru Uzat
+	Extend Edit Up to Members	Düzenlemeyi Üyelere Doğru Yukarı Uzat
+	External Timecode Offset...	Harici Zaman Kodu Kaydırması...
+	Extract Chords from Selection	Seçimden Akorları Çıkar
+	Extract MIDI to New Track	MIDI'yi Yeni Parçaya Çıkar
+	extreme	aşırı
+@msg	factor must be a positive number	çarpan pozitif bir sayı olmalıdır
+	Factory Default	Fabrika Varsayılanı
+	Fade to End	Sona Doğru Geçiş
+	Fade to Start	Başa Doğru Geçiş
+	Fades	Geçişler
+	Fades Dialog Preview Post-Roll	Geçişler Penceresi Önizleme Son Payı
+	Fades Dialog Preview Pre-Roll	Geçişler Penceresi Önizleme Ön Payı
+	Fast Forward	İleri Sar
+	Feedback	Geri Besleme
+@msg	feet must be 0.. and frames 0..15	feet 0.. ve kareler 0..15 aralığında olmalıdır
+	Feet+Frames	Fit+Kare
+	file	dosya
+	File path	Dosya yolu
+	File — Print Score	Dosya — Partisyonu Yazdır
+	File — Save As Template	Dosya — Şablon Olarak Kaydet
+	Fill Gaps with Room Tone	Boşlukları Ortam Sesiyle Doldur
+	Fill Window With Session	Pencereyi Oturumla Doldur
+	Fill window with session (Alt+A)	Pencereyi oturumla doldur (Alt+A)
+	Fills the selection on the selected tracks with a new clip.	Seçili parçalardaki seçimi yeni bir kliple doldurur.
+	Filter Attack	Filtre Atak
+	Filter Decay	Filtre Sönüm
+	Filter Env	Filtre Zarfı
+	Filter Release	Filtre Bırakma
+	Filter Sustain	Filtre Sürdürme
+	Find Talent	Yetenek Bul
+	Fine	İnce
+	Fine Tune	İnce Ayar
+	Finish or cancel the bounce first	Önce ses birleştirme işlemini tamamlayın veya iptal edin
+	Finnish	Fince
+	First clip: {}	İlk klip: {}
+	First Invite Shares All Tracks	İlk Davet Tüm Parçaları Paylaşır
+	Fit To	Sığdır
+	Fit to Grid	Izgaraya Sığdır
+	Fit to Window	Pencereye Sığdır
+	fit to window	pencereye sığdır
+	Flanger	Flanger
+	flatten performance	performansı düzleştir
+	Flatten Performance...	Performansı Düzleştir...
+	folder	klasör
+	Folder Lines	Klasör Çizgileri
+	Folder path	Klasör yolu
+	Follow Main Time Scale	Ana Zaman Ölçeğini Takip Et
+	Follow Session Settings	Oturum Ayarlarını İzle
+	Format Time	Zamanı Biçimlendir
+	Freeze	Dondur
+	French	Fransızca
+	Freq	Frek
+	FreqShft	FrekKayd
+	Frequency Shifter	Frekans Kaydırıcı
+	From {start} to {end}.	{start} ile {end} arası.
+	front	ön
+	Function Tool Tips	İşlev Araç İpuçları
+	G major	Sol majör
+	Gain	Kazanç
+	Gain Reduction Meter Type	Kazanç Azaltma Ölçer Türü
+	Gate	Kapı
+	Gate Range	Kapı Aralığı
+	Gate Release	Kapı Bırakma
+	Gate Thresh	Kapı Eşiği
+	General Color	Genel Renk
+	German	Almanca
+	Get Info...	Bilgi Al...
+@msg	give `factor` (0.05..20) or a new `length`	`factor` (0.05..20) veya yeni bir `length` belirtin
+@msg	give `start` and `end`	`start` ve `end` belirtin
+@msg	give `start` and `length` or `end`	`start` ile `length` veya `end` belirtin
+	Glide	Kayma
+	Glide Pan Only	Yalnızca Pan Kaydırma
+	Glide to All Enabled	Etkin Tümüne Kaydır
+	Glide to Current	Geçerli Olana Kaydır
+	Global MIDI Playback Offset	Genel MIDI Çalma Ofseti
+	Go to End	Sona Git
+	Go to End (End)	Sona Git (End)
+	Go to Next Marker	Sonraki İşaretçiye Git
+	Go to Previous Marker	Önceki İşaretçiye Git
+	Grab bag	Karma
+	Grabber	Tutucu
+	GRID	IZGARA
+	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	Izgara modu ({fkey}; Bağıl için tekrar); Shift-tıklama: Diğer modlarda Izgaraya Yasla
+@msg	Grid mode always snaps	Izgara modu her zaman hizalar
+	Grid Value	Izgara Değeri
+	Group for {}	{} için grup
+	Group...	Grupla...
+	GROUPS	GRUPLAR
+	Groups resumed	Gruplar sürdürüldü
+	Groups suspended	Gruplar askıya alındı
+	Half-Speed Playback	Yarı Hızda Çalma
+	Halve Edit	Düzenlemeyi Yarıla
+	Handle Length	Pay Uzunluğu
+	Hardware...	Donanım...
+	Harmonic	Harmonik
+	Heal Separation	Ayrımı Onar
+	HEAT	HEAT
+	HF Damping	YF Sönümleme
+	HF Freq	YF Frek
+	HF Gain	YF Kazanç
+	HF Q	YF Q
+	Hide All Floating Windows	Tüm Kayan Pencereleri Gizle
+	Hide automation	Otomasyonu gizle
+	Hide Track	Parçayı Gizle
+	High Freq	Yüksek Frek
+	High Gain	Yüksek Kazanç
+	Highest	En Yüksek
+	Highest Key	En Yüksek Tuş
+	Highest Velocity	En Yüksek Tuş Hızı
+	HMF Freq	YOF Frek
+	HMF Gain	YOF Kazanç
+	HMF Q	YOF Q
+	Hold	Tutma
+	Horizontal Zoom	Yatay Yakınlaştırma
+	hour	saat
+	HP Freq	YG Frek
+	HP Q	YG Q
+	HPF	YGF
+	HPF Freq	YGF Frek
+	HPF Slope	HPF Eğimi
+	Humanize	Doğallaştır
+	humanize	doğallaştır
+	Humanize 1 selected note	Seçili 1 notayı doğallaştır
+	Humanize all notes in the clip	Klipteki tüm notaları doğallaştır
+	Humanize {n} selected notes	Seçili {n} notayı doğallaştır
+	Humanized 1 note.	1 nota doğallaştırıldı.
+	Humanized {n} notes.	{n} nota doğallaştırıldı.
+	Humanize…	Doğallaştır…
+	Hz	Hz
+	I/O	G/Ç
+	I/O Setup	G/Ç Kurulumu
+	I/O...	G/Ç...
+	Identify beat bars	Vuruş ölçülerini belirle
+	Identify beat beats	Vuruşu tanımla vuruş sayısı
+	Identify Beat...	Vuruşu Tanımla...
+	Identify Beat: selection is	Vuruşu Tanımla: seçim
+	Identify meter denominator	Vuruşu tanımla ölçü paydası
+	Identify meter numerator	Vuruşu tanımla ölçü payı
+	Identify Sync Point	Eşitleme Noktasını Tanımla
+	Ignore Track Arming	Parça Kayıt Hazırlığını Yoksay
+	Import	İçe Aktar
+	Import Audio	Ses İçe Aktar
+	Import MIDI	MIDI İçe Aktar
+	Import Sliced Loops as Clip Groups	Dilimlenmiş Döngüleri Klip Grupları Olarak İçe Aktar
+	Import — Clip Groups	İçe Aktar — Klip Grupları
+	Import — Session Data	İçe Aktar — Oturum Verileri
+	Import — Video	İçe Aktar — Video
+	Imported {name}	{name} içe aktarıldı
+	Importing {name}{more}	{name}{more} içe aktarılıyor
+	in	içinde
+	In 1-{}	Giriş 1-{}
+	In {}	Giriş {}
+	Include Control Changes in Undo Queue	Denetim Değişikliklerini Geri Alma Kuyruğuna Dahil Et
+	Include Sends in Trim Mode	Kırpma Moduna Göndermeleri Dahil Et
+	Includes alternate takes and muted clips. Refresh after editing.	Alternatif deneme kayıtlarını ve sessize alınmış klipleri içerir. Düzenlemeden sonra yenileyin.
+	Increase Track Height	Parça Yüksekliğini Artır
+@msg	index out of range	dizin aralık dışında
+	Infinite	Sonsuz
+	Input	Giriş
+	Input device	Giriş aygıtı
+	Input for {}	{} için giriş
+	Input Monitoring	Giriş İzleme
+	Input monitoring	Giriş izleme
+	Input monitoring for {}	{} için giriş izleme
+	Input Quantize...	Giriş Kuantalaması...
+	Input Trim	Giriş Trim
+	Input trim (dB)	Giriş kırpması (dB)
+	insert	ekle
+	Insert Plugin	Eklenti Ekle
+	Insert Silence	Sessizlik Ekle
+	Insert Time...	Zaman Ekle...
+	Insert {} for {}	Ekleme {} — {}
+	Insertion Follows Playback	Ekleme Noktası Çalmayı İzlesin
+	INSERTS A-E	EKLEMELER A-E
+	Inserts A-E	Eklemeler A-E
+	INSERTS F-J	EKLEMELER F-J
+	Inserts F-J	Eklemeler F-J
+	Inspect Clip	Klibi İncele
+	Inspect Session	Oturumu İncele
+	Inspect Track	Parçayı İncele
+	inst	enst
+	INSTRUMENT	ENSTRÜMAN
+	Instrument	Enstrüman
+	Instrument for {}	{} için enstrüman
+	Instrument Track	Enstrüman Parçası
+	Instruments	Enstrümanlar
+	Integration Time	Entegrasyon Süresi
+	Interface scale	Arayüz ölçeği
+	internal error (see the log)	dahili hata (günlüğe bakın)
+@msg	internal error in `{c}`: {why}	`{c}` içinde dahili hata: {why}
+	invert	ters çevir
+	is available again	yeniden kullanılabilir
+	is unavailable	kullanılamıyor
+	Joining a Project Downloads All Shared Tracks	Bir Projeye Katılmak Tüm Paylaşılan Parçaları İndirir
+@msg	journal entry cap	günlük girdisi sınırı
+	jumbo	dev
+	K-12	K-12
+	K-14	K-14
+	K-20	K-20
+	Keep Most Recent Session Backups	En Son Oturum Yedeklerini Koru
+	Keep Unused Folders on Session Close	Oturum Kapatıldığında Kullanılmayan Klasörleri Koru
+	Key	Ton
+	Key Signature	Ton İşareti
+	Key Signature Staff	Ton İşareti Dizeği
+	Key Tracking	Tuş Takibi
+	key:Down	key:Aşağı
+	key:Left	key:Sol
+	key:Right	key:Sağ
+	key:Space	key:Boşluk
+	key:Up	key:Yukarı
+	Keyboard Focus	Klavye Odağı
+	Keyboard Shortcuts...	Klavye Kısayolları...
+	Kick Decay	Kick Sönüm
+	Kick Tune	Kick Akordu
+	Knee	Diz
+	large	büyük
+	Latch	Mandallı
+	latch	kilitle
+	Latch Audio Tracks	Ses Parçalarını Kilitle
+	Latch Fast Forward and Rewind	Hızlı İleri ve Geri Sarmayı Kilitle
+	Latch Switch Controls in Touch Mode	Dokunma Modunda Anahtar Denetimlerini Kilitle
+	Latch Until Next Event	Sonraki Olaya Kadar Kilitle
+	Late callbacks (dropouts): {} · worst {}	Geciken geri çağrılar (kesintiler): {} · en kötü {}
+	Layered Editing	Katmanlı Düzenleme
+	LCR	LCR
+	LCRS	LCRS
+	Learn	Öğren
+@msg	leave Shuffle mode before locking it	kilitlemeden önce Karıştırma modundan çıkın
+	Legato	Legato
+@msg	length must be a positive sample count	uzunluk pozitif bir örnek sayısı olmalıdır
+	Length ratio	Uzunluk oranı
+	less than a minute ago	bir dakikadan kısa süre önce
+	Let AI agents use this window	Yapay zekâ ajanlarının bu pencereyi kullanmasına izin ver
+	Levels of Undo	Geri Alma Düzeyleri
+	LF Freq	AF Frek
+	LF Gain	AF Kazanç
+	LF Q	AF Q
+	Limit	Sınırla
+	linear	doğrusal
+	Linear Extended	Genişletilmiş Doğrusal
+	Linear...	Doğrusal...
+	Link Object and Audio Recording	Nesne ve Ses Kaydını Bağla
+	Link Record and Play Faders	Kayıt ve Çalma Sürgülerini Bağla
+	Link Timeline and Edit Selection	Zaman Çizelgesi ve Düzenleme Seçimini Bağla
+	Link to Tempo	Tempoya Bağla
+	Link Track and Edit Selection	Parça ve Düzenleme Seçimini Bağla
+	Linked Systems	Bağlı Sistemler
+	List CLAP Plugins	CLAP Eklentilerini Listele
+	List Commands	Komutları Listele
+	List MIDI Notes	MIDI Notalarını Listele
+	List Plugins	Eklentileri Listele
+	List VST3 Plugins	VST3 Eklentilerini Listele
+	Listen	Dinle
+	Live Peak	Canlı Tepe
+	Live RMS	Canlı RMS
+	LMF Freq	AOF Frek
+	LMF Gain	AOF Kazanç
+	LMF Q	AOF Q
+	Lo-Fi	Lo-Fi
+	Load and edit sounds in the plugin's own editor.	Sesleri eklentinin kendi düzenleyicisinde yükleyin ve düzenleyin.
+	Load Sampler Sample	Örnekleyici Örneği Yükle
+	Load Sample…	Örnek Yükle…
+	Load Track Preset	Parça Ön Ayarını Yükle
+	Loading SoundCraft…	SoundCraft yükleniyor…
+	Local Waveform Cache Versions	Yerel Dalga Biçimi Önbellek Sürümleri
+	Locate	Konuma Git
+	Lock File Extension	Kilit Dosyası Uzantısı
+	LoFi	LoFi
+	Logarithmic	Logaritmik
+	Logging	Günlükleme
+	Lookahead	Ön Bakış
+	Loop End	Döngü Bitişi
+	Loop Length	Döngü Uzunluğu
+	Loop Playback	Döngülü Çalma
+	Loop Playback (Cmd+Shift+L)	Döngülü Çalma (Cmd+Shift+L)
+	Loop Rec	Döngülü Kayıt
+	Loop Record	Döngülü Kayıt
+	Loop Start	Döngü Başlangıcı
+	Loop Until End of Session or Next Clip	Oturum Sonuna veya Sonraki Klibe Kadar Döngüye Al
+	Loop-recorded {} take(s)	Döngüde {} çekim kaydedildi
+	Loop...	Döngü...
+	Low Cut	Alçak Kesim
+	Low Freq	Alçak Frek
+	Low Gain	Alçak Kazanç
+	Low Latency Monitoring	Düşük Gecikmeli İzleme
+	Lower Dock	Alt Panel
+	Lower Gain	Alt Kazanç
+	Lower Solo	Alt Solo
+	Lowest Key	En Düşük Tuş
+	Lowest Velocity	En Düşük Tuş Hızı
+	LP Freq	AG Frek
+	LP Q	AG Q
+	LPF	AGF
+	LPF Freq	AGF Frek
+	LPF Slope	LPF Eğimi
+	Machine Chases Memory Location	Makine Bellek Konumunu Takip Eder
+	Machine Control	Makine Denetimi
+	Machine Cues Intelligently	Makine Akıllıca Konumlanır
+	Machine Follows Edit Insertion and Scrub	Makine Düzenleme Noktası ve Taramayı Takip Eder
+	Machine Track Arming	Makine Parça Kayda Hazırlama
+	Machine Track Arming Profiles...	Makine Parça Kayda Hazırlama Profilleri...
+	Main Counter	Ana Sayaç
+	Main output	Ana çıkış
+	Main Output Format	Ana Çıkış Biçimi
+	Main output: {}	Ana çıkış: {}
+@msg	make a timeline selection first	önce zaman çizelgesinde bir seçim yapın
+	Make Active	Etkinleştir
+	make an edit selection first	önce bir düzenleme seçimi yapın
+	Make Inactive	Etkin Dışı Bırak
+	Make the track active to use its instrument	Enstrümanını kullanmak için parçayı etkinleştirin
+	Makeup	Telafi
+	Manual	Manuel
+	Manual Trigger	Manuel Tetikleme
+	Manually	Elle
+	Marker	İşaretçi
+	marker	işaretçi
+	Marker Colors	İşaretçi Renkleri
+	Marker Controls	İşaretçi Denetimleri
+	Marker Displays	İşaretçi Göstergeleri
+	Marker Target Follows First Selected Track	İşaretçi Hedefi İlk Seçili Parçayı İzlesin
+	Markers	İşaretçiler
+	Markers 2	İşaretçiler 2
+	Markers 3	İşaretçiler 3
+	Markers 4	İşaretçiler 4
+	Markers 5	İşaretçiler 5
+	Markers Follow Edit	İşaretçiler Düzenlemeyi İzlesin
+	master	master
+	Master Fader	Ana Fader
+	Master Meters	Ana Ölçerler
+	Max	Maks
+	Maxim	Maxim
+	Maximizer	Yükseltici
+	media offline	medya çevrimdışı
+	media offline: {e}	medya çevrimdışı: {e}
+	media offline: {why}	medya çevrimdışı: {why}
+	medium	orta
+	Melodyne	Melodyne
+	MEMORY LOCATIONS	BELLEK KONUMLARI
+	Memory Locations	Bellek Konumları
+	Memory: SoundCraft {}; session audio in memory {:.1} MB; disk read-ahead {:.1} MB	Bellek: SoundCraft {}; bellekteki oturum sesi {:.1} MB; disk ön okuması {:.1} MB
+	Merge Markers	İşaretçileri Birleştir
+	Merge MIDI	MIDI'yi Birleştir
+	Messages	İletiler
+	Metadata Inspector	Üstveri Denetçisi
+	Meter	Ölçü
+	Meter denominator	Ölçü paydası
+	Meter numerator	Ölçü payı
+	Meter Type	Ölçer Türü
+	Metering	Ölçüm
+	Meters and Faders	Göstergeler ve Sürgüler
+	MF Freq	OF Frek
+	MF Gain	OF Kazanç
+	MF Q	OF Q
+	Mic Preamps	Mikrofon Preampları
+	micro	mikro
+	Mid Freq	Orta Frek
+	Mid Gain	Orta Kazanç
+	Mid Q	Orta Q
+	Middle C	Orta Do
+	MIDI	MIDI
+	midi	midi
+	MIDI / Score Editor Display	MIDI / Partisyon Düzenleyici Görünümü
+	MIDI Beat Clock	MIDI Vuruş Saati
+	MIDI Beat Clock...	MIDI Vuruş Saati...
+	MIDI Controls	MIDI Denetimleri
+	MIDI EDITOR	MIDI DÜZENLEYİCİ
+	MIDI Editor	MIDI Düzenleyici
+	MIDI Editors	MIDI Düzenleyiciler
+	MIDI Editors to Back	MIDI Düzenleyicileri Arkaya Al
+	MIDI Editors to Front	MIDI Düzenleyicileri Öne Getir
+	MIDI Event List	MIDI Olay Listesi
+@msg	MIDI file exceeds a limit of {events} events, {tracks} tracks, or {bytes} bytes of SysEx payload	MIDI dosyası {events} olay, {tracks} parça veya {bytes} bayt SysEx verisi sınırını aşıyor
+@msg	MIDI file: more than {n} meter changes	MIDI dosyası: {n} adetten fazla ölçü değişimi
+@msg	MIDI file: more than {n} tempo changes	MIDI dosyası: {n} adetten fazla tempo değişimi
+@msg	MIDI file: more than {n} tracks	MIDI dosyası: {n} adetten fazla parça
+	MIDI in: all	MIDI girişi: tümü
+	MIDI input	MIDI girişi
+	MIDI Input Devices...	MIDI Giriş Aygıtları...
+	MIDI Input Display	MIDI Giriş Göstergesi
+	MIDI Input Filter...	MIDI Giriş Filtresi...
+	MIDI Input Monitoring Follows Selected Track	MIDI Giriş İzleme Seçili Parçayı Takip Eder
+	MIDI input was dropped during the take: it is incomplete, and notes held at that point end there	Çekim sırasında MIDI girişi düştü: kayıt eksik kaldı ve o anda basılı tutulan notalar orada sonlandı
+	MIDI input {name} is connected again.	{name} MIDI girişi yeniden bağlandı.
+	MIDI input {name} was disconnected. Notes held on it were released.	{name} MIDI girişinin bağlantısı kesildi. Üzerinde basılı tutulan notalar bırakıldı.
+	MIDI inputs {names} are connected again.	{names} MIDI girişleri yeniden bağlandı.
+	MIDI inputs {names} were disconnected. Notes held on them were released.	{names} MIDI girişlerinin bağlantısı kesildi. Üzerlerinde basılı tutulan notalar bırakıldı.
+	MIDI Keyboard	MIDI Klavye
+	MIDI Live Mode	MIDI Canlı Modu
+	MIDI Merge	MIDI Birleştirme
+	MIDI Merge Release Mode	MIDI Birleştirme Bırakma Modu
+	MIDI Note 60	MIDI Notası 60
+	MIDI Note Color Shows Velocity	MIDI Nota Rengi Tuş Hızını Gösterir
+	MIDI Notes and Controllers	MIDI Notaları ve Denetleyicileri
+	MIDI Operations	MIDI İşlemleri
+	MIDI Operations Window	MIDI İşlemleri Penceresi
+	MIDI Real-Time Properties	MIDI Gerçek Zamanlı Özellikleri
+	MIDI Studio is not available on this system yet: SoundCraft lists MIDI devices by the names the system gives them.	MIDI Stüdyosu bu sistemde henüz kullanılamıyor: SoundCraft, MIDI aygıtlarını sistemin verdiği adlarla listeler.
+	MIDI Studio...	MIDI Stüdyosu...
+	MIDI Thru	MIDI Thru
+	MIDI Timecode	MIDI Zaman Kodu
+	MIDI Track	MIDI Parçası
+	MIDI Track Offsets	MIDI Parça Ofsetleri
+@msg	MIDI track {n}: longer than 24 hours	MIDI parçası {n}: 24 saatten uzun
+	MIDI...	MIDI...
+	Min strip duration ms	Min. şerit süresi ms
+	Min:Secs	Dk:Sn
+	mini	mini
+	Minimal	Minimal
+	Minimum Sync Delay	En Düşük Eşzamanlama Gecikmesi
+	minute	dakika
+	Mirrored MIDI Editing	Yansıtmalı MIDI Düzenleme
+	Miscellaneous	Çeşitli
+@msg	missing media: {list}	eksik medya: {list}
+	Mix	Miks
+	Mix blocks follow the device callback at the session sample rate, up to 512 samples. Larger callbacks are handled in multiple blocks.	Miks blokları, oturum örnekleme hızında en fazla 512 örneğe kadar aygıt geri çağrısını izler. Daha büyük geri çağrılar birden fazla blokta işlenir.
+	Mix group	Miks grubu
+	Mix in Separate Window	Ayrı Pencerede Miks
+	Mix Window Follows Banking	Miks Penceresi Banka Geçişlerini Takip Eder
+	Mix Window Follows Selection	Miks Penceresi Seçimi Takip Eder
+	Mix Window View	Miks Penceresi Görünümü
+	Mix Window Views	Miks Penceresi Görünümleri
+	Mixing	Karıştırma
+	Mod Delay	Mod Gecikme
+	Mod Delay III	Mod Delay III
+	Mod Depth	Mod Derinliği
+	Mod Rate	Mod Hızı
+	Mod Source	Mod Kaynağı
+	ModDly	ModGck
+@msg	mode must be shuffle|slip|spot|grid|relative_grid	mod shuffle|slip|spot|grid|relative_grid olmalıdır
+@msg	mode must be strip, extract or separate	mod strip, extract veya separate olmalıdır
+	Modern	Modern
+	modified	değiştirildi
+	Modify Group	Grubu Değiştir
+	Modify Group…	Grubu Değiştir…
+	Modulation	Modülasyon
+	Momentary	Anlık
+	Mono	Mono
+	Mouse Wheel Scrolling Snaps to Track	Fare Tekerleği Kaydırması Parçaya Hizalanır
+	Move Clips	Klipleri Taşı
+	Move Edit Left	Düzenlemeyi Sola Taşı
+	Move Edit Right	Düzenlemeyi Sağa Taşı
+	Move Edit Selection To Marker Lane Above	Düzenleme Seçimini Üstteki İşaretçi Şeridine Taşı
+	Move Edit Selection To Marker Lane Below	Düzenleme Seçimini Alttaki İşaretçi Şeridine Taşı
+	Move Insert	Insert'ü Taşı
+	Move Notes	Notaları Taşı
+	Move Selection to...	Seçimi Taşı...
+	move song start	şarkı başlangıcını taşı
+	Move Song Start...	Şarkı Başlangıcını Taşı...
+	Move to Folder	Klasöre Taşı
+	Move to New Folder...	Yeni Klasöre Taşı...
+	Move Track	Parçayı Taşı
+	movie missing from session	oturumda film eksik
+	movie offline	film çevrimdışı
+	Movies	Filmler
+	Multichannel	Çok Kanallı
+	MusicXML	MusicXML
+	MusicXML...	MusicXML...
+	Mute	Sessize al
+	mute	sessize al
+	Mute for {}	{} için sessize al
+	Mute Record-Armed Tracks While Stopped	Durdurulduğunda Kayda Hazır Parçaları Sessize Al
+	Mute send	Gönderimi sessize al
+	Mute Sends	Göndermeleri Sessize Al
+	Name Dialog	Ad İletişim Kutusu
+	Narrow Mix	Dar Miks
+	new	yeni
+	New Bus	Yeni Veri Yolu
+	new bus...	yeni veri yolu...
+	New Configuration	Yeni Yapılandırma
+	New Configuration...	Yeni Yapılandırma...
+	New Configuration…	Yeni Yapılandırma…
+	New Group…	Yeni Grup…
+	New Memory Location	Yeni Bellek Konumu
+	New MIDI Clip	Yeni MIDI Klibi
+	new mono bus	yeni mono veri yolu
+	New Playlist	Yeni Çalma Listesi
+	New Session	Yeni Oturum
+	New Session 5.x to 7.x/9.x	Yeni Oturum 5.x'ten 7.x/9.x'e
+	New Session 7.x/9.x to 5.x	Yeni Oturum 7.x/9.x'ten 5.x'e
+	New Session Fold Down	Yeni Oturum Kanal İndirgeme
+	New Session Includes LFE in Fold Down	Yeni Oturum Kanal İndirgemeye LFE'yi Dahil Eder
+	New Session Surround to Stereo	Yeni Oturum Çevresel Sesten Stereoya
+	new stereo bus	yeni stereo veri yolu
+	New Tracks	Yeni Parçalar
+	New Tracks Are Shared	Yeni Parçalar Paylaşılır
+	New Tracks Default to Tick Timebase	Yeni Parçalar Varsayılan Olarak Tik Zaman Tabanını Kullanır
+	New Tracks…	Yeni Parçalar…
+	New Tracks… ({})	Yeni Parçalar… ({})
+	New Variation	Yeni Çeşitleme
+	New...	Yeni...
+	no audio device	ses aygıtı yok
+	no audio engine	ses motoru yok
+@msg	no audio file with id {id}	{id} kimliğine sahip ses dosyası yok
+	no audio input device	ses giriş aygıtı yok
+	No audio input: {e}	Ses girişi yok: {e}
+	no audio track is record-enabled	kayıt için etkinleştirilmiş ses parçası yok
+	No Audio Units found	Audio Units bulunamadı
+	no automation has been copied	hiç otomasyon kopyalanmadı
+	No background tasks are running.	Çalışan arka plan görevi yok.
+@msg	no bus `{name}`	`{name}` veri yolu yok
+@msg	no bus named "{name}"	"{name}" adında bir veri yolu yok
+	No Change	Değişiklik Yok
+	No CLAP plugins found	CLAP eklentisi bulunamadı
+	no clip effects have been copied	hiç klip efekti kopyalanmadı
+	no clip gain has been copied	hiç klip kazancı kopyalanmadı
+@msg	no clip with id {id}	{id} kimliğine sahip klip yok
+@msg	no clips	klip yok
+@msg	no clips selected	seçili klip yok
+@msg	no clips to export	dışa aktarılacak klip yok
+	No color	Renk yok
+	No contributor data was built into this copy.	Bu kopyaya katkıda bulunan verisi dahil edilmemiş.
+	no device (silent clock)	aygıt yok (sessiz saat)
+	No engine	Motor yok
+	No Files	Dosya Yok
+	no group	grup yok
+	no input	giriş yok
+	no insert	ekleme yok
+	no instrument	enstrüman yok
+	no markers on the clipboard	panoda işaretçi yok
+@msg	no markers on the clipboard (copy a range that contains markers)	panoda işaretçi yok (işaretçi içeren bir aralığı kopyalayın)
+	No matches	Eşleşme yok
+	No MIDI input device found	MIDI giriş aygıtı bulunamadı
+@msg	no MIDI or instrument tracks to notate	notaya dökülecek MIDI veya enstrüman parçası yok
+	No model credits were built into this copy.	Bu kopyaya model künyesi dahil edilmemiş.
+	No object tracks. Use the Object view in the Mix window to route tracks as objects.	Nesne parçası yok. Parçaları nesne olarak yönlendirmek için Miks penceresindeki Nesne görünümünü kullanın.
+	no output	çıkış yok
+@msg	no output `{name}`	`{name}` çıkışı yok
+	No parameters.	Parametre yok.
+@msg	no path yet: pass `path` (Save As)	henüz yol yok: `path` iletin (Farklı Kaydet)
+	no playback engine running	çalışan çalma motoru yok
+	no previous selection to restore	geri yüklenecek önceki seçim yok
+	No Recent Sessions	Son Oturum Yok
+	No sample	Örnek yok
+	No Scrolling	Kaydırma Yok
+	no selected clip has a sync point	seçili kliplerin hiçbirinde eşitleme noktası yok
+@msg	no such audio file	böyle bir ses dosyası yok
+@msg	no such clip	böyle bir klip yok
+@msg	no such clip, or it is edit-locked	böyle bir klip yok veya düzenlemeye kilitli
+@msg	no such playlist	böyle bir çalma listesi yok
+@msg	no such track	böyle bir parça yok
+	No Time	Zaman Yok
+@msg	no track	parça yok
+	No track is record-enabled: click the R button on the track to record.	Kayıt için etkinleştirilmiş parça yok: kayıt yapmak için parçadaki R düğmesine tıklayın.
+	No Video track — File › Import › Video…	Video parçası yok — Dosya › İçe Aktar › Video…
+	No VST3 plugins found	VST3 eklentisi bulunamadı
+	nogrp	grpyok
+	Noise Burst Peak Protection	Ani Gürültü Tepe Koruması
+	Noise Shaping	Gürültü Şekillendirme
+	Non-destructive, applied at playback to the selected MIDI tracks.	Tahribatsızdır; çalma sırasında seçili MIDI parçalarına uygulanır.
+	Non-Linear Device	Doğrusal Olmayan Aygıt
+	Non-Linear Transport Error Suppression	Doğrusal Olmayan Taşıma Hatası Bastırma
+	none	yok
+@msg	none of the requested tracks hold MIDI	istenen parçaların hiçbirinde MIDI yok
+	Normalize	Normalleştir
+	Normalize to -0.1 dBFS	-0.1 dBFS düzeyine normalize et
+@msg	not a clip group file: {why}	bir klip grubu dosyası değil: {why}
+@msg	not a MIDI clip	MIDI klibi değil
+@msg	not a MIDI or instrument track	MIDI veya enstrüman parçası değil
+@msg	not a regular file	normal bir dosya değil
+@msg	not a SoundCraft clip group file	bir SoundCraft klip grubu dosyası değil
+@msg	not a take SoundCraft recorded	SoundCraft tarafından kaydedilmiş bir çekim değil
+	Not available yet.	Henüz kullanılamıyor.
+@msg	not in a folder SoundCraft records into	SoundCraft'ın kayıt yaptığı bir klasörde değil
+	not measured in the browser	tarayıcıda ölçülmez
+	not opened: the path is not valid	açılmadı: yol geçerli değil
+	not reported	bildirilmedi
+	Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.	MIDI klibinin nota görünümü; notaları MIDI Düzenleyici veya Olay Listesi'nde düzenleyin.
+	Note	Nota
+	Note Display	Nota Görünümü
+	Note velocity	Nota tuş hızı
+	notes	notalar
+	nothing is selected	hiçbir şey seçili değil
+@msg	nothing to clear: pass `clips` or `sources`, or select them in the Clip List	temizlenecek bir şey yok: `clips` veya `sources` iletin ya da bunları Klip Listesi'nde seçin
+@msg	nothing to import	içe aktarılacak bir şey yok
+@msg	nothing to move into that folder	o klasöre taşınacak bir şey yok
+	Nothing to record on yet: add a track with Track › New…, then click its R button.	Henüz kayıt yapılacak parça yok: Parça › Yeni… ile bir parça ekleyin, ardından R düğmesine tıklayın.
+	nothing to redo	yinelenecek bir şey yok
+	nothing to undo	geri alınacak bir şey yok
+	Nothing was recorded: the record-enabled tracks received no input	Hiçbir şey kaydedilmedi: kayıt etkinleştirilmiş parçalara giriş gelmedi
+	Nudge	İnce Kaydır
+	Nudge Clip Gain Down	Klip Kazancını Kademeli Düşür
+	Nudge Clip Gain Up	Klip Kazancını Kademeli Artır
+	Nudge Value	Adım Değeri
+	Number	Numara
+	Number Keys 1–5 Control	1–5 Sayı Tuşları Denetimi
+	Number of Loops	Döngü Sayısı
+	Number of Places	Basamak Sayısı
+	Numeric Keypad	Sayısal Tuş Takımı
+	OBJECT	NESNE
+	Object / Bed	Nesne / Taban
+	off	kapalı
+	Offline Processing	Çevrimdışı İşleme
+	On Exiting Trim Mode	Kırpma Modundan Çıkarken
+	On Grid	Izgara Üzerinde
+	Online Recording Starts	Çevrimiçi Kayıt Başlangıcı
+	Only During Playback	Yalnızca Çalma Sırasında
+@msg	only instrument tracks have a sampler	yalnızca enstrüman parçalarında örnekleyici bulunur
+@msg	only instrument tracks have an instrument	yalnızca enstrüman parçalarında enstrüman bulunur
+	Open folder	Klasörü aç
+	Open Hat Decay	Açık Hi-Hat Sönümü
+	Open Plugin Editor	Eklenti Düzenleyiciyi Aç
+	Open Session	Oturum Dosyası Aç
+	Open Session...	Oturum Dosyası Aç...
+	Open Unresourced DSP Plugins as Native	Kaynağı Yetersiz DSP Eklentilerini Yerel Olarak Aç
+	Open/Close Folder	Klasörü Aç/Kapat
+	opened on first record or monitor	ilk kayıt veya izlemede açılır
+	Opened {name}	{name} açıldı
+	Opened {name} ({missing} missing media)	{name} açıldı ({missing} eksik medya)
+	Operation	İşlem
+	Organize Plugin Menus By	Eklenti Menülerini Şuna Göre Düzenle
+	Organize Track I/O Menus By	Parça G/Ç Menülerini Şuna Göre Düzenle
+	Original color	Özgün renk
+	Original Time Stamp	Orijinal Zaman Damgası
+	Original Track Height While Pinned	Sabitlendiğinde Özgün Parça Yüksekliği
+	Osc 2 Detune	Osil 2 Sapma
+	Osc 2 Pitch	Osil 2 Perde
+	Osc Mix	Osil Karışımı
+	Other Displays	Diğer Göstergeler
+	Out 1-2	Çıkış 1-2
+	Outlines	Ana Hatlar
+	Output device	Çıkış aygıtı
+	Output for {}	{} için çıkış
+	Output Meters	Çıkış Göstergeleri
+	Output window	Çıkış penceresi
+	Outputs	Çıkışlar
+	Overlap Shadows	Çakışma Gölgeleri
+	Overlapped Crossfades	Çakışan Çapraz Geçişler
+	Overwrite Indicator	Üzerine Yazma Göstergesi
+	Pan	Pan
+	pan	pan
+	Pan Automation	Pan Otomasyonu
+	Panel layout could not be restored: {error}	Panel düzeni geri yüklenemedi: {error}
+	Panel move was not applied: {error}	Panel taşıma işlemi uygulanamadı: {error}
+	Panel windows could not be arranged: {error}	Panel pencereleri düzenlenemedi: {error}
+	parabolic	parabolik
+	Parabolic...	Parabolik...
+	Parallel Task Optimization	Paralel Görev Optimizasyonu
+@msg	parameter(s) need a numeric value: {list}	parametre(ler) sayısal bir değer gerektiriyor: {list}
+	Parent folder	Üst klasör
+	Parity Report	Denklik Raporu
+@msg	pass `start` and/or `end`	`start` ve/veya `end` iletin
+	Paste Clip Effects	Klip Efektlerini Yapıştır
+	Paste Clip Gain	Klip Kazancını Yapıştır
+	Peak	Tepe
+	Peak / Clip	Tepe / Kırpılma
+	Peak dB	Tepe dB
+	Peak Hold	Tepe Tutma
+	peak {}	tepe {}
+	Pencil Resolution for Controller Data	Denetleyici Verileri İçin Kalem Çözünürlüğü
+	Peripherals...	Çevre Birimleri...
+	Personalize the Experience	Deneyimi Kişiselleştir
+	PFL (Pre Fader Listen)	PFL (Fader Öncesi Dinleme)
+	Phase Invert	Fazı Ters Çevir
+	Phaser	Phaser
+	Pin Track	Parçayı Sabitle
+	Pinned Tracks	Sabitlenmiş Parçalar
+	Pitch	Perde
+	Pitch II	Pitch II
+	Pitch Shift	Perde Kaydırma
+	Pitch Shift Legacy	Perde Kaydırma (Eski)
+	Pitch Shifter	Perde Kaydırıcı
+	Place Audio File	Ses Dosyası Yerleştir
+	Place on New Track	Yeni Parçaya Yerleştir
+	Place on Selected Track	Seçili Parçaya Yerleştir
+	Plate	Plaka
+	Plate Reverb	Plaka Yankı
+	Play	Çal
+	Play (Space)	Çal (Space)
+	Play Edit	Düzenlemeyi Çal
+	Play Start Follows Timeline Selection	Çalma Başlangıcı Zaman Çizelgesi Seçimini Takip Eder
+	Play Start Latency	Çalma Başlangıcı Gecikmesi
+	Play Timeline	Zaman Çizelgesini Çal
+	Play/Stop	Çal/Durdur
+	Playback Engine	Çalma Motoru
+	Playback Engine...	Çalma Motoru...
+	Playback stopped: {cause} {then}	Çalma durduruldu: {cause} {then}
+	Playback stopped: {cause}. {then}	Çalma durduruldu: {cause}. {then}
+	Playlists	Çalma Listeleri
+	Plugin Automation	Eklenti Otomasyonu
+	Plugin Controls Default to Auto-Enabled	Eklenti Denetimleri Varsayılan Olarak Otomatik Etkinleştirilir
+	Polyphonic	Polifonik
+	Portuguese (Brazil)	Portekizce (Brezilya)
+	Post-roll	Post-roll
+	Post-Roll Amount	Son Sarma Miktarı
+	Power	Güç
+	PPM BBC	PPM BBC
+	PPM Digital	PPM Dijital
+	PPM DIN	PPM DIN
+	PPM EBU	PPM EBU
+	PPM Nordic	PPM Nordic
+	Pre-Delay	Ön Gecikme
+	Pre-fader	Fader öncesi
+	Pre-Fader Metering	Fader Öncesi Ölçüm
+	Pre-roll	Pre-roll
+	Pre-Roll Amount	Ön Sarma Miktarı
+	Pre/Post	Önce/Sonra
+	Pre/Post-Roll	Ön/Son Sarma
+	PREAMP	ÖN AMFİ
+	Preferences...	Tercihler...
+	Prepare DPE Tracks	DPE Parçalarını Hazırla
+	Preserve Fades when Editing	Düzenlerken Geçişleri Koru
+	Preset name	Ön ayar adı
+	Presets v	Ön Ayarlar v
+	Prevent Others from Overwriting an Open Session	Diğerlerinin Açık Bir Oturumun Üzerine Yazmasını Önle
+	Prevent Tearing	Yırtılmayı Önle
+	Print Score...	Partisyonu Yazdır...
+	Priority Compressor/Limiter	Öncelikli Kompresör/Sınırlayıcı
+	Priority Expander/Gate	Öncelikli Genişletici/Geçit
+	Pro Tools Projects	Pro Tools Projeleri
+	Pro Tools Search	Pro Tools Arama
+	Processes selected clips offline	Seçili klipleri çevrimdışı işler
+	Processes the selected clips and replaces them with rendered audio.	Seçili klipleri işler ve işlenmiş sesle değiştirir.
+	Processing	İşleme
+	Processing State	İşleme Durumu
+	Processor	İşlemci
+	Project...	Proje...
+	Promote to Main Playlist	Ana Çalma Listesine Yükselt
+	Punch In Frame Offset	Kayıt Girişi Kare Ofseti
+	Punch Out Frame Offset	Kayıt Çıkışı Kare Ofseti
+	Punch Recording	Punch Kaydı
+	Punch Recording Crossfade Length	Anlık Kayıt Çapraz Geçiş Uzunluğu
+	Q	Q
+	Quad	Quad
+	Quantize	Kuantize et
+	quantize	kuantize et
+	Quantize strength	Kuantize gücü
+	Quantize to Grid	Izgaraya Kuantize Et
+	Quantize to the grid	Izgaraya kuantize et
+	Quantize...	Kuantize Et...
+	QuickPunch	QuickPunch
+	Quit	Çık
+	Randomize Marker Color Upon Creation	Oluşturulurken İşaretçi Rengini Rastgele Seç
+	Rate	Hız
+	Rate (BPM)	Hız (BPM)
+	Rating	Derecelendirme
+	Read	Oku
+	read	oku
+@msg	read {a}; write {b}	okuma {a}; yazma {b}
+	Readout	Gösterge
+	Real-Time Properties	Gerçek Zamanlı Özellikler
+	Recall	Geri çağır
+	Recall Memory Location	Bellek Konumunu Çağır
+	Recall Memory Location at Original Track	Bellek Konumunu Özgün Parçada Geri Çağır
+	Receive Play Selections	Çalma Seçimlerini Al
+	Receive Solos	Soloları Al
+	recently	yakın zamanda
+	Reconnect audio device	Ses aygıtını yeniden bağla
+	Reconnect it, then use Reconnect audio device in Setup › Playback Engine.	Yeniden bağlayın, ardından Kurulum › Çalma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
+	Record	Kayıt
+	Record (F12 or Cmd+Space)	Kayıt (F12 veya Cmd+Space)
+	Record Enable	Kaydı Etkinleştir
+	Record enable	Kaydı etkinleştir
+	Record Enable Buttons	Kayıt Etkinleştirme Düğmeleri
+	Record enable for {}	{} için kaydı etkinleştir
+@msg	record-enable (or pass) the audio tracks to prepare	hazırlamak için ses parçalarını kayda hazır hale getirin (veya iletin)
+	Recorded {} clip(s)	{} klip kaydedildi
+	Recording at 24-bit uses {per_min:.1} MB per mono track-minute	24-bit kayıt, mono parça başına dakikada {per_min:.1} MB kullanır
+	Recording from “{name}”: the default audio input did not open.	“{name}” aygıtından kayıt: varsayılan ses girişi açılamadı.
+	Recording stopped: {cause} The take is kept up to there. {then}	Kayıt durduruldu: {cause} O ana kadarki kayıt korundu. {then}
+	Recording stopped: {cause}. The take is kept up to there. {then}	Kayıt durduruldu: {cause}. O ana kadarki kayıt korundu. {then}
+	Recording stopped: {what} The take is kept up to there. {then}	Kayıt durduruldu: {what} O ana kadarki kayıt korundu. {then}
+	Recording stopped: {what}. The take is kept up to there. {then}	Kayıt durduruldu: {what}. O ana kadarki kayıt korundu. {then}
+	Recover Unsaved Work	Kaydedilmemiş Çalışmayı Kurtar
+	Recovered “{name}”, but {n} audio file(s) are missing or cut off. Save it to keep the changes.	“{name}” kurtarıldı ancak {n} ses dosyası eksik veya yarım. Değişiklikleri korumak için kaydedin.
+	Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.	“{name}” kurtarıldı, ancak {n} ses dosyası eksik. Değişiklikleri korumak için kaydedin.
+	Recovered “{name}”. Save it to keep the changes.	“{name}” kurtarıldı. Değişiklikleri korumak için kaydedin.
+	Recti-Fi	Recti-Fi
+	Rectified	Doğrultulmuş
+	Rectifier	Doğrultucu
+	Rectify	Doğrult
+	Redo {l}	Yinele: {l}
+	Reduce motion	Hareketi azalt
+	Reduce optional animation and decoration during playback or all the time.	Çalma sırasında veya her zaman isteğe bağlı animasyonları ve görsel süslemeleri azaltın.
+	Reduce Visual Effects	Görsel Efektleri Azalt
+	Reduce visual effects	Görsel efektleri azalt
+	Refresh devices	Aygıtları yenile
+	Refresh Report	Raporu Yenile
+	regions	bölgeler
+	Regroup	Yeniden Grupla
+	REL GRID	GÖRELİ IZGARA
+	Release	Bırakma
+	Remote Mode	Uzak Mod
+	Remove configuration	Yapılandırmayı kaldır
+	Remove deletes the loop iterations and keeps the source clip. Flatten keeps each loop iteration as its own clip.	Kaldır, döngü yinelemelerini siler ve kaynak klibi korur. Düzleştir, her döngü yinelemesini kendi klibi olarak saklar.
+	Remove Duplicate Notes	Yinelenen Notaları Kaldır
+	Remove Edit from Bottom	Alttan Düzenlemeyi Kaldır
+	Remove Edit from Top	Üstten Düzenlemeyi Kaldır
+	Remove from Folder	Klasörden Kaldır
+	Remove Insert	Insert'ü Kaldır
+	Remove Pitch Shift	Perde Kaydırmayı Kaldır
+	Remove Range Selection after Opening a MIDI or Score Editor	Bir MIDI veya Partisyon Düzenleyici Açtıktan Sonra Aralık Seçimini Kaldır
+	Remove Range Selection after Zooming In	Yakınlaştırdıktan Sonra Aralık Seçimini Kaldır
+	Remove Send	Gönderimi Kaldır
+	Remove send	Göndermeyi kaldır
+	Remove Sync Point	Eşitleme Noktasını Kaldır
+	Remove Tempo Change	Tempo Değişikliğini Kaldır
+	Remove this row	Bu satırı kaldır
+	Remove Warp	Esnetmeyi Kaldır
+	Remove {what} from the session?	{what} oturumdan kaldırılsın mı?
+	Rename bus…	Veri yolunu yeniden adlandır…
+	Rename Clip	Klibi Yeniden Adlandır
+	Rename Marker	İşaretçiyi Yeniden Adlandır
+	Rename Selected Clips	Seçili Klipleri Yeniden Adlandır
+	Rename Track	Parçayı Yeniden Adlandır
+	Rename...	Yeniden Adlandır...
+	Render	Render
+	Render Clip Gain	Klip Kazancını İşle
+	Rendered File Bit Depth	İşlenen Dosya Bit Derinliği
+	Renderer	Render Motoru
+	Renders and AudioSuite processes run to completion before returning.	Render ve AudioSuite işlemleri geri dönmeden önce tamamlanana kadar çalışır.
+	Renumber Bars...	Ölçüleri Yeniden Numaralandır...
+	Reopen the audio devices with these settings	Ses aygıtlarını bu ayarlarla yeniden aç
+	Repeat to Fill Selection	Seçimi Dolduracak Şekilde Yinele
+	Repeat...	Yinele...
+	Report a problem	Sorun bildir
+	Reserve Voices for Preview in Context	Bağlam İçi Önizleme İçin Ses Ayır
+	Reset Advanced Meter Settings	Gelişmiş Ölçer Ayarlarını Sıfırla
+	Reset Edit Settings	Düzenleme Ayarlarını Sıfırla
+	Reset Logging	Günlüklemeyi Sıfırla
+	Reset Panel Layout	Panel Düzenini Sıfırla
+	Reset “Don’t Show This Again” Settings	“Bunu Bir Daha Gösterme” Ayarlarını Sıfırla
+	Resonance	Rezonans
+	Restore Last Selection	Son Seçimi Geri Yükle
+	restore performance	performansı geri yükle
+	Restore Performance...	Performansı Geri Yükle...
+	Retrospective Record	Geriye Dönük Kayıt
+	Return to Zero	Sıfıra Dön
+	Return to Zero (Home)	Sıfıra Dön (Home)
+	Reverb	Yankı
+	Reverse	Ters Çevir
+	Revert Session to Saved...	Oturumu Kaydedilene Döndür...
+	Revert to Saved	Kaydedilene Geri Dön
+	Revert “{name}” to its last saved version?	“{name}” son kaydedilen sürümüne geri döndürülsün mü?
+	Rewind	Geri Sar
+	Ring Modulator	Halka Modülatör
+	RingMod	HlkMod
+	RMS	RMS
+	Room	Oda
+	Room Reverb	Oda Yankısı
+	Room Tone	Ortam Sesi
+	Root Note	Kök Nota
+	Route as an immersive object or to the bed	Sarmalayıcı nesne olarak veya tabana yönlendir
+	Routing Coefficients	Yönlendirme Katsayıları
+	Routing Folder Track	Yönlendirme Klasörü Parçası
+	Ruler Lane Color	Cetvel Şeridi Rengi
+	Ruler Lines	Cetvel Çizgileri
+	S-Curve	S-Eğrisi
+	s-curve	s-eğrisi
+	S-Curve...	S-Eğrisi...
+	Sample Peak	Örnek Tepe Değeri
+	Sample Rate	Örnekleme Hızı
+	Sample rate	Örnekleme hızı
+	Sample Rate Conversion Quality	Örnekleme Hızı Dönüştürme Kalitesi
+	Sample Start	Örnek Başlangıcı
+	Sampler	Örnekleyici
+	Samples	Örnekler
+	samples	örnek
+	SansAmp PSA-1	SansAmp PSA-1
+	Satur	Doygn
+	Saturator	Doygunlaştırıcı
+	Save As Template...	Şablon Olarak Kaydet...
+	Save changes to “{name}” before closing?	Kapatmadan önce “{name}” içindeki değişiklikler kaydedilsin mi?
+	Save Logs	Günlükleri Kaydet
+	Save Session	Oturumu Kaydet
+	Save Session As	Oturumu Farklı Kaydet
+	Save Session As...	Oturumu Farklı Kaydet...
+	Save Session Copy In...	Oturum Kopyasını Şuraya Kaydet...
+	Save Track Preset...	Parça Önayarını Kaydet...
+	saved	kaydedildi
+	Saved preset {clean}	{clean} ön ayarı kaydedildi
+	SC HPF	YZ YGF
+	SC HPF Freq	YZ YGF Frek
+	scale	ölçekle
+	Scale...	Ölçek...
+	Scan CLAP	CLAP Tara
+	Scan VST3	VST3 Tara
+	Scene And Take	Sahne ve Çekim
+	Sci-Fi	Sci-Fi
+	Score composer	Partisyon bestecisi
+	Score Editor	Partisyon Düzenleyici
+	Score Setup	Partisyon Kurulumu
+	Score Setup...	Partisyon Kurulumu...
+	Score title	Partisyon başlığı
+@msg	score too large: over {n} bytes	partisyon çok büyük: {n} baytın üzerinde
+	score too large: over {} bytes	partisyon çok büyük: {} baytın üzerinde
+	Scroll Into View	Görünüme Kaydır
+	Scroll Timeline	Zaman Çizelgesini Kaydır
+	Scroll to Track Banks Controllers	Parçaya Kaydırma, Denetleyicileri İlgili Bankaya Geçirir
+	Scroll to Track...	Parçaya Kaydır...
+	Scrubber	Tarama Aracı
+	Search buses…	Veri yollarında ara…
+	Search commands…	Komut ara…
+	Search inputs…	Girişlerde ara…
+	Search instruments…	Enstrüman ara…
+	Search outputs…	Çıkışlarda ara…
+	Search plugins…	Eklenti ara…
+@msg	select a clip	bir klip seçin
+	select a clip in the Clip List	Klip Listesi'nden bir klip seçin
+@msg	select a clip in the Clip List, or pass `clips`	Klip Listesi'nden bir klip seçin veya `clips` iletin
+	Select a MIDI clip (or a MIDI track) to edit its notes.	Notalarını düzenlemek için bir MIDI klibi (veya MIDI parçası) seçin.
+	Select a MIDI clip or MIDI track.	Bir MIDI klibi veya MIDI parçası seçin.
+	Select a MIDI clip.	Bir MIDI klibi seçin.
+@msg	select a MIDI or instrument track	bir MIDI veya enstrüman parçası seçin
+@msg	select a range on the timeline	zaman çizelgesinde bir aralık seçin
+@msg	select a range to analyse	analiz edilecek bir aralık seçin
+@msg	select a VCA master	bir VCA master seçin
+@msg	select an active VCA master	etkin bir ana VCA seçin
+@msg	select an audio clip	bir ses klibi seçin
+	Select an audio clip.	Bir ses klibi seçin.
+@msg	select an audio track to generate on	üzerinde üretilecek bir ses parçası seçin
+	Select an instrument track	Bir enstrüman parçası seçin
+@msg	select audio clips first	önce ses klipleri seçin
+@msg	select audio on an audio track	bir ses parçasında ses seçin
+	select clips or files in the Clip List	Klip Listesi'nden klipler veya dosyalar seçin
+@msg	select MIDI clips	MIDI klipleri seçin
+@msg	select one or more aux input tracks	bir veya daha fazla aux giriş parçası seçin
+	Select Playlist	Çalma Listesi Seç
+@msg	select some audio first	önce bir ses seçin
+	Select Tracks in Group	Gruptaki Parçaları Seç
+@msg	select two or more clips	iki veya daha fazla klip seçin
+	Select/Split Notes...	Notaları Seç/Böl...
+	Selected Tracks as New AAF/OMF...	Seçili Parçaları Yeni AAF/OMF Olarak...
+	Selected Tracks as New Media Composer Compatible Session...	Seçili Parçaları Yeni Media Composer Uyumlu Oturum Olarak...
+	Selected Tracks as New Session...	Seçili Parçaları Yeni Oturum Olarak...
+	selection	seçim
+@msg	selection is empty	seçim boş
+	Selector	Seçici
+	Semitones	Yarım Ton
+	Send A	Gönderim A
+	Send B	Gönderim B
+	Send C	Gönderim C
+	Send D	Gönderim D
+	Send E	Gönderim E
+	Send F	Gönderim F
+	Send Fully Overlapped Clips to a Playlist While Editing	Düzenlerken Tamamen Çakışan Klipleri Çalma Listesine Gönder
+	Send Fully Overlapped Clips to a Playlist While Recording	Kayıt Sırasında Tamamen Çakışan Klipleri Çalma Listesine Gönder
+	Send G	Gönderim G
+	Send H	Gönderim H
+	Send I	Gönderim I
+	Send J	Gönderim J
+	Send Level	Gönderim Düzeyi
+	Send level	Gönderim düzeyi
+	send level	gönderim seviyesi
+	Send level fader	Gönderim seviyesi sürgüsü
+	send mute	gönderim sessiz
+	send pan	gönderim panı
+	Send Pans Default to Follow Main Pan	Gönderim Panları Varsayılan Olarak Ana Panı İzler
+	Send To...	Şuraya Gönder...
+	Send {which}	Gönderim {which}
+	Send {which} level for {track}	{track} için {which} gönderim düzeyi
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · Shift-drag for fine control · Alt-click for 0 dB · right-click for options	{name} hedefine {which} gönderimi: {db} dB\nGönderim sürgüsü için tıklayın · ayarlamak için dikey sürükleyin · hassas kontrol için Shift-sürükle · 0 dB için Alt-tıkla · seçenekler için sağ tıklayın
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · right-click for options	Gönderim {which} → {name}: {db} dB\nGönderim sürgüsü için tıklayın · ayarlamak için dikey sürükleyin · ince kontrol için {fine_drag} veya Shift-sürükleyin · 0 dB için Alt-tıklayın · seçenekler için sağ tıklayın
+	Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · {mute_key}-click to mute · right-click for options	Gönderim {which} → {name}: {db} dB\nGönderim sürgüsü için tıklayın · ayarlamak için dikey sürükleyin · ince kontrol için {fine_drag} veya Shift-sürükleyin · 0 dB için Alt-tıklayın · sessize almak için {mute_key}-tıklayın · seçenekler için sağ tıklayın
+	Send {which} · Choose destination	Gönderim {which} · Hedef seç
+	Send {} for {}	Gönderim {} — {}
+	Send {} · {}	Gönderim {} · {}
+	SENDS A-E	GÖNDERİMLER A-E
+	Sends A-E	Gönderimler A-E
+	Sends Default to	Gönderimlerin Varsayılanı
+	SENDS F-J	GÖNDERİMLER F-J
+	Sends F-J	Gönderimler F-J
+	Separate	Ayır
+	Separate Clip Operates on All Related Takes	Klip Ayırma Tüm İlgili Çekimlerde Uygulanır
+	Separate clips at detected beats	Klipleri algılanan vuruşlardan ayır
+	Separate Grid Settings when Zoomed In	Yakınlaştırıldığında Ayrı Izgara Ayarları
+	Session	Oturum
+	Session Audio Health	Oturum Ses Sağlığı
+	Session comments	Oturum yorumları
+	Session Data...	Oturum Verileri...
+	Session file: {p}	Oturum dosyası: {p}
+	Session Info	Oturum Bilgisi
+	Session Info as Text...	Oturum Bilgisini Metin Olarak...
+	Session media: {} files, {:.1} MB in memory (32-bit float)	Oturum medyası: {} dosya, bellekte {:.1} MB (32-bit kayan nokta)
+	Session rate	Oturum hızı
+	Session Setup	Oturum Kurulumu
+	Session...	Oturum...
+	Set Clip Effects	Klip Efektlerini Ayarla
+	Set Edit Selection	Düzenleme Seçimini Ayarla
+	Set how many recent edits can be undone.	En son kaç düzenlemenin geri alınabileceğini ayarlayın.
+	Set Instrument	Enstrüman Ayarla
+	Set Instrument Parameter	Enstrüman Parametresini Ayarla
+	Set Pan	Pan Ayarla
+	Set Plugin Parameter	Eklenti Parametresini Ayarla
+	Set Plugin Parameters	Eklenti Parametrelerini Ayarla
+	Set Record Tracks to Input Only	Kayıt Parçalarını Yalnızca Giriş Olarak Ayarla
+	Set Room Tone	Ortam Sesini Ayarla
+	Set Send Surround Pan	Gönderim Surround Panını Ayarla
+	Set Servo Lock at Play	Çalarken Servo Kilidini Ayarla
+	Set Surround Pan	Surround Panını Ayarla
+	Set Tempo	Tempoyu Ayarla
+	Set the session tempo from the beats	Oturum temposunu vuruşlardan ayarla
+	Set UI State	Arayüz Durumunu Ayarla
+	Set velocity, timing or duration above 0.	Tuş hızı, zamanlama veya süreyi 0'ın üzerinde ayarlayın.
+	Set Video Start	Video Başlangıcını Ayarla
+	Set Volume	Ses Düzeyini Ayarla
+	Set Zoom	Yakınlaştırmayı Ayarla
+	Setup	Kurulum
+@msg	shape must be linear|equal power|s-curve|exponential|logarithmic	şekil linear|equal power|s-curve|exponential|logarithmic olmalıdır
+	Shift (seconds)	Kaydırma (saniye)
+	Shift...	Kaydır...
+	Show / Hide...	Göster / Gizle...
+	Show Dashboard After Closing a Session	Oturum Kapatıldıktan Sonra Kontrol Panelini Göster
+	Show Dashboard Window at Startup	Başlangıçta Kontrol Paneli Penceresini Göster
+	Show Edit and Mix at once, e.g. one per monitor	Düzenleme ve Miksi aynı anda göster (ör. her monitörde bir tane)
+	Show Grid Lines	Izgara Çizgilerini Göster
+	Show grid lines	Izgara çizgilerini göster
+	Show in the Mix window	Miks penceresinde göster
+	Show Insert Assignment Gain Reduction Meter	Ekleme Ataması Kazanç Azaltma Ölçerini Göster
+	Show Marker Lane Colors in Timeline Rulers	İşaretçi Şeridi Renklerini Zaman Çizelgesi Cetvellerinde Göster
+	Show Marker Lane Colors in Tracks	İşaretçi Şeridi Renklerini Parçalarda Göster
+	Show Send Assignment Level Meter	Gönderim Ataması Seviye Ölçerini Göster
+	Show Sound Libraries in Workspace Locations	Ses Kütüphanelerini Çalışma Alanı Konumlarında Göster
+	Show Target Playlist	Hedef Çalma Listesini Göster
+	Show Target Playlists after Sending a Clip Selection	Klip Seçimi Gönderdikten Sonra Hedef Çalma Listelerini Göster
+	Show Track Gain Reduction Meter	Parça Kazanç Azaltma Ölçerini Göster
+	Show track names	Parça adlarını göster
+	Show unavailable settings	Kullanılamayan ayarları göster
+	Show volume automation	Ses düzeyi otomasyonunu göster
+	SHUFFLE	KARIŞTIR
+@msg	Shuffle is locked	Karıştırma kilitli
+	Shuffle is locked ({cmd}-click to unlock)	Karıştır kilitli (kilidi açmak için {cmd}-tıklayın)
+	Shuffle Lock	Karıştırma Kilidi
+	Shuffle mode ({fkey}); {cmd}-click locks it out	Karıştır modu ({fkey}); {cmd}-tıklama modu kilitler
+	Shuttle	Mekik
+	Sibelius	Sibelius
+	Sibelius...	Sibelius...
+@msg	side must be in or out	taraf in veya out olmalıdır
+	SigGen	SinÜrt
+	Sign In	Oturum Aç
+	Signal Generator	Sinyal Üreteci
+	silent clock	sessiz saat
+	Simplified Chinese	Basitleştirilmiş Çince
+	SIP (Solo In Place)	SIP (Yerinde Solo)
+	Sketch to Front	Taslağı Öne Getir
+	Sketch...	Taslak...
+	Slewing	Kademeli Geçiş
+	SLIP	KAYMA
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	Kayma modu ({fkey}); Shift-tıklama Izgaraya Yaslamayı ekler
+@msg	slot out of range	yuva aralık dışında
+	Slow Down	Yavaşlat
+	small	küçük
+	Smart Tool	Akıllı Araç
+	Smart Tool (F6+F7 / F7+F8)	Akıllı Araç (F6+F7 / F7+F8)
+	Smart Tool Fade Adjustment	Akıllı Araç Geçiş Ayarı
+	Smooth and Thin Data after Pass	Geçiş Sonrası Verileri Yumuşat ve Seyrelt
+	Snap to	Şuna Yasla
+	Snare Decay	Trampet Sönüm
+	Snare Snappy	Trampet Tınısı
+	Snare Tune	Trampet Akordu
+	Solo	Solo
+	Solo for {}	{} için solo
+	Solo Independent of Linked State	Solo Bağlı Durumdan Bağımsız
+	Solo Mode	Solo Modu
+	Solo Safe	Solo Koruması
+	Some	Bazıları
+	Soundbase	Soundbase
+	SoundCraft	SoundCraft
+	SoundCraft failed to start: {}	SoundCraft başlatılamadı: {}
+	SoundCraft hit an internal error (see the log). Restart SoundCraft to be safe.	SoundCraft dahili bir hatayla karşılaştı (günlüğe bakın). Güvenlik için SoundCraft'ı yeniden başlatın.
+	SoundCraft hit an internal error (see the log). Your changes were autosaved: save them, then restart SoundCraft.	SoundCraft dahili bir hatayla karşılaştı (günlüğe bakın). Değişiklikleriniz otomatik kaydedildi: kaydedin, ardından SoundCraft'ı yeniden başlatın.
+	SoundCraft Preferences	SoundCraft Tercihleri
+	SoundCraft reopened it.	SoundCraft yeniden açtı.
+	SoundCraft reopened the device. The input opens again when you record or monitor.	SoundCraft aygıtı yeniden açtı. Kayıt yaptığınızda veya izleme açtığınızda giriş yeniden açılır.
+	SoundCraft reopens it in a moment.	SoundCraft birazdan yeniden açacaktır.
+	SoundCraft reopens it when it is back.	SoundCraft, aygıt geri geldiğinde yeniden açacaktır.
+	SoundCraft Session	SoundCraft Oturumu
+	SoundFlow	SoundFlow
+@msg	source channel unavailable	kaynak kanal kullanılamıyor
+@msg	source_bpm must be 5..1000	source_bpm 5..1000 aralığında olmalıdır
+	Space Clips…	Klipleri Aralıklandır…
+	Spanish	İspanyolca
+	Speed Ramp	Hız Rampası
+	Speed Up	Hızlandır
+	Splice	Uç Uca Ekle
+	Split into Mono	Monoya Böl
+@msg	split would copy too much audio	bölme işlemi çok fazla ses kopyalayacak
+	SPOT	KONUMLANDIR
+	Spot	Konumlandır
+	Spot mode ({fkey}); Shift-click adds Snap to Grid	Konumlandırma modu ({fkey}); Shift-tıklama Izgaraya Yaslamayı ekler
+	Spot to where it was recorded	Kaydedildiği konuma yerleştir
+	Spread	Yayılım
+	Standard VCA Logic for Group Attributes	Grup Öznitelikleri için Standart VCA Mantığı
+	Start	Başlangıç
+	Start (ticks)	Başlangıç (tik)
+	start bpm 	başlangıç bpm 
+	Start Collaboration...	İş Birliği Başlat...
+	Start from the demo session	Demo oturumundan başla
+	Start tempo (BPM)	Başlangıç temposu (BPM)
+	Start to Fill Selection	Başlangıcı Seçimi Dolduracak Şekilde
+	Start to Insertion	Başlangıçtan Ekleme Noktasına
+	Starting Number	Başlangıç Numarası
+	Static clip gain and transition lengths are transferred. See the import warnings for effects and approximations.	Sabit klip kazancı ve geçiş uzunlukları aktarılır. Efektler ve yaklaşımlar için içe aktarma uyarılarına bakın.
+	Steep Breakpoint Smoothing Time	Dik Kırılma Noktası Yumuşatma Süresi
+	Step Input...	Adımlı Giriş...
+	Stereo	Stereo
+	Stop (Space)	Durdur (Space)
+	Stop at Shuttle Speed Zero	Mekik Hızı Sıfırda Durdur
+	stop recording before changing the audio device	ses aygıtını değiştirmeden önce kaydı durdurun
+	Stop recording before recovering other work.	Diğer çalışmaları kurtarmadan önce kaydı durdurun.
+	Stop recording first	Önce kaydı durdurun
+@msg	stop recording first	önce kaydı durdurun
+	stopped asking for audio	ses istemeyi durdurdu
+	stopped providing audio at its configured rate	yapılandırılan hızda ses sağlamayı durdurdu
+	Store Plugin State	Eklenti Durumunu Sakla
+	Strength %	Güç %
+	stretch	uzat
+@msg	stretch ratio {ratio} is outside 0.1..10	esnetme oranı {ratio}, 0.1..10 aralığının dışında
+	Stretch...	Esnet...
+	Strip	Şerit
+	Strip Silence	Sessizliği Temizle
+	Strip Silence Rectangles	Sessizlik Kırpma Dikdörtgenleri
+	Sub	Alt
+	Sub Counter	Alt Sayaç
+	SubHarm	AltHarm
+	Subharmonic	Alt Harmonik
+	SubSynth	ÇıkSnt
+	Subtractive Synth	Çıkarımlı Sentezleyici
+	Suffix	Son Ek
+	Suppress Automation Write-To Warnings	Otomasyon Yazma Uyarılarını Gizle
+	Suppress Name Dialog when Creating New Playlists	Yeni Çalma Listeleri Oluştururken Ad İletişim Kutusunu Gizle
+	Surround pan: drag the puck · double-click: front centre · Alt-drag: divergence	Çevresel pan: diski sürükleyin · çift tıklama: ön merkez · Alt+sürükleme: yayılım
+	Suspend All Groups	Tüm Grupları Askıya Al
+	Sustain	Sürdürme
+	Swing %	Swing %
+	Sync Point	Senkron Noktası
+	Synchronization	Senkronizasyon
+	SysEx messages were dropped during the take (too large, broken, or not finished when recording stopped): it is incomplete	Kayıt sırasında SysEx iletileri atıldı (çok büyük, bozuk veya kayıt durduğunda tamamlanmamıştı): kayıt eksik
+	System Usage	Sistem Kullanımı
+	Tab Respects Breakpoints in Automation Lanes	Tab Otomasyon Şeritlerindeki Kırılma Noktalarını Dikkate Alır
+	Tab to Transient	Tab ile Geçici Tepeye Atla
+	Tagged Loop Files Only	Yalnızca Etiketli Döngü Dosyaları
+	Tap	Vur
+	Tap Tempo	Tempo Vur
+	Target Playlist	Hedef Çalma Listesi
+	Task Manager	Görev Yöneticisi
+	TCE Edit to Timeline Selection	Zaman Çizelgesi Seçimine TCE Düzenlemesi
+	Teal	Deniz Mavisi
+	Tempo	Tempo
+	Tempo (BPM)	Tempo (BPM)
+	Tempo Change	Tempo Değişikliği
+	Tempo Change (BPM)	Tempo Değişikliği (BPM)
+	Tempo Editor	Tempo Düzenleyici
+	Tempo Operations	Tempo İşlemleri
+	Tempo Operations Window	Tempo İşlemleri Penceresi
+	Tempo Sync	Tempo Eşitleme
+	Text for naming the clips that editing makes from the selected clips:	Düzenlemenin seçili kliplerden oluşturduğu klipleri adlandırma metni:
+@msg	that playlist is already active	bu çalma listesi zaten etkin
+	The audio engine did not answer when the pass ended: the last MIDI notes played may be missing from the take	Geçiş sona erdiğinde ses motoru yanıt vermedi: çalınan son MIDI notaları çekimde eksik olabilir
+	the audio engine hit an internal error (see the log)	ses motoru dahili bir hatayla karşılaştı (günlüğe bakın)
+	The audio settings were changed outside this window; your unapplied changes were replaced.	Ses ayarları bu pencere dışında değiştirildi; uygulanmamış değişikliklerinizin yerini bu ayarlar aldı.
+	the clip "{name}"	"{name}" klibi
+@msg	the clip has no clip effects	klipte klip efekti yok
+@msg	the clip is locked	klip kilitli
+@msg	the clip is too long to stretch: one render holds at most {secs} s of {channels}-channel audio	klip esnetmek için çok uzun: bir işleme en fazla {secs} sn {channels} kanallı ses alabilir
+@msg	the clip's audio is not loaded	klibin sesi yüklenmemiş
+	the clipboard is empty	pano boş
+@msg	the clips can't land there: past the last track, or on a track that can't hold them	klipler oraya yerleştirilemiyor: son parçanın ötesinde veya onları barındıramayan bir parçada
+	The device allows {}–{} samples; it runs at its default buffer, {} samples.	Aygıt {}–{} örnek destekliyor; varsayılan tamponu olan {} örnekle çalışıyor.
+	The device allows {}–{} samples; it runs at its default buffer.	Aygıt {}–{} örnek destekliyor; varsayılan tamponuyla çalışıyor.
+	The device did not take {} samples; it runs at its default buffer, {} samples.	Aygıt {} örneği kabul etmedi; varsayılan tamponu olan {} örnekle çalışıyor.
+	The device did not take {} samples; it runs at its default buffer.	Aygıt {} örneği kabul etmedi; varsayılan tamponuyla çalışıyor.
+	The device runs at {} samples, not {}.	Aygıt {} örnekle çalışıyor, {} ile değil.
+	The device runs only at {} samples.	Aygıt yalnızca {} örnekle çalışıyor.
+	The disk is too slow: this take has lost {lost} ms of input so far.	Disk çok yavaş: bu kayıt şu ana kadar {lost} ms giriş kaybetti.
+	The end cannot be beyond {max} samples.	Bitiş {max} örneğin ötesinde olamaz.
+	The end is before the start.	Bitiş, başlangıçtan önce.
+	The end is not a position.	Bitiş geçerli bir konum değil.
+	the file "{name}"	"{name}" dosyası
+	The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	Miks 512 örneklik bloklar hâlinde çalışır; tampon boyutu aygıtın kendi gecikmesini belirler.
+@msg	the range contains more than 10,000 grid boundaries	aralık 10.000'den fazla ızgara sınırı içeriyor
+@msg	the sampler has no parameter `{k}`	örnekleyicide `{k}` parametresi yok
+@msg	the sampler is not available	örnekleyici kullanılabilir değil
+@msg	the scan was stopped	tarama durduruldu
+@msg	the selection is empty	seçim boş
+@msg	the selection is not a looped clip	seçim döngülü bir klip değil
+@msg	the selection is too short	seçim çok kısa
+@msg	the selection must cover a clip start, end or the boundary between two clips	seçim bir klip başlangıcını, bitişini veya iki klip arasındaki sınırı kapsamalıdır
+	the session has no tracks	oturumda hiç parça yok
+@msg	the session has no Video track	oturumda Video parçası yok
+	the session has not been saved	oturum kaydedilmedi
+	The start cannot be negative.	Başlangıç negatif olamaz.
+	The start is not a position.	Başlangıç geçerli bir konum değil.
+@msg	the target length must be between 1 sample and {secs} s	hedef uzunluk 1 örnek ile {secs} s arasında olmalıdır
+@msg	the target playlist is the main playlist	hedef çalma listesi ana çalma listesidir
+@msg	the track has no instrument	parçada enstrüman yok
+@msg	the track has no playlist	parçada çalma listesi yok
+@msg	the track's instrument is not the sampler	parçanın enstrümanı örnekleyici değil
+@msg	the Video track has no clips	Video parçasında klip yok
+@msg	there is no audio to prepare	hazırlanacak ses yok
+	These settings are saved as you change them; Cancel doesn't undo them.	Bu ayarlar siz değiştirdikçe kaydedilir; İptal bunları geri almaz.
+	Thin	Seyrelt
+	Thin All	Tümünü Seyrelt
+	This plugin has no editor of its own, or it is not loaded	Bu eklentinin kendi düzenleyicisi yok veya eklenti yüklü değil
+	This preference is not available yet.	Bu tercih henüz kullanılamıyor.
+	Threshold dB	Eşik dB
+	Ticks	Tikler
+	Tile	Döşe
+	Tile Horizontal	Yatay Döşe
+	Tile Vertical	Dikey Döşe
+	Time (seconds)	Süre (saniye)
+	Time Compression / Expansion	Zaman Sıkıştırma / Genişletme
+	Time Compression Expansion	Zaman Sıkıştırma ve Genişletme
+	Time Lock/Unlock	Zamanı Kilitle/Kilidi Aç
+	Time Mode	Zaman Modu
+	Time Operations	Zaman İşlemleri
+	Time Operations Window	Zaman İşlemleri Penceresi
+	Time Scale	Zaman Ölçeği
+	Time Shift	Zaman Kaydırma
+	Time Stretch	Zaman Esnetme
+	Timebase	Zaman tabanı
+	Timebase: samples	Zaman tabanı: örnekler
+	Timebase: ticks	Zaman tabanı: tikler
+	Timecode 2	Zaman Kodu 2
+	Timecode burn-in	Zaman kodu gömme
+	Timecode Rate	Zaman Kodu Hızı
+	Timecode rate	Zaman kodu hızı
+	Timeline Insertion and Play Start Follow Playback	Zaman Çizelgesi Ekleme ve Çalma Başlangıcı Çalmayı İzler
+	times	kez
+	Timing	Zamanlama
+	To Current Automation Type	Geçerli Otomasyon Türüne
+	To File Boundaries	Dosya Sınırlarına
+	To File End	Dosya Sonuna
+	To File Start	Dosya Başına
+	To Fill Selection	Seçimi Dolduracak Şekilde
+	To Selection	Seçime
+	Toggle Group Active	Grup Etkinliğini Değiştir
+	Toggle Mix/Edit	Karıştırma/Düzenleme Geçişi
+	Toggle Recent Playlist	Son Çalma Listesine Geç
+	Tom Decay	Tom Sönümü
+	Tom Tune	Tom Akordu
+	Tone	Ton
+@msg	too many tempo events: use a coarser resolution	çok fazla tempo olayı var: daha kaba bir çözünürlük kullanın
+@msg	too much audio to generate in one command	tek komutta oluşturulacak ses miktarı çok fazla
+	Touch	Dokun
+	touch	dokun
+	Touch Timeout	Dokunma Zaman Aşımı
+	Touch/Latch	Dokun/Kilitle
+	touch/latch	dokun/kilitle
+	Track	Parça
+	Track and Master Meter Types	Parça ve Ana Ölçer Türleri
+	Track and Master Meter Types Linked	Parça ve Ana Ölçer Türleri Bağlı
+	Track Collaboration	Parça İş Birliği
+	Track Color	Parça Rengi
+	Track Comments	Parça Yorumları
+	Track Height	Parça Yüksekliği
+	Track height	Parça yüksekliği
+	Track height for {name}	{name} için parça yüksekliği
+	Track Input	Parça Girişi
+	Track kind	Parça türü
+	Track Lane	Parça Şeridi
+	Track Lane Color	Parça Şeridi Rengi
+	Track List	Parça Listesi
+	Track Meters	Parça Ölçerleri
+	Track Number	Parça Numarası
+	Track options	Parça seçenekleri
+	Track Output	Parça Çıkışı
+	Track Position Numbers Stay with Hidden Tracks	Parça Konum Numaraları Gizli Parçalarla Kalır
+	Track Presets	Parça Ön Ayarları
+	Track Timebase	Parça Zaman Tabanı
+	Track tint in the Edit window	Düzenleme penceresinde parça tonu
+	Track Transcription Lane	Parça Metin Dökümü Şeridi
+	Track Type	Parça Türü
+	Track View	Parça Görünümü
+	Track view for {}	{} için parça görünümü
+	Track — Save Track Preset	Parça — Parça Ön Ayarını Kaydet
+	TrackPunch	TrackPunch
+	TRACKS	PARÇALAR
+	Tracks	Parçalar
+	Tracks and Groups	Parçalar ve Gruplar
+	Tracks: {}	Parçalar: {}
+	Transcript	Metin Dökümü
+	Transcription Settings...	Metin Dökümü Ayarları...
+	Transmit Play Selections	Çalma Seçimlerini İlet
+	Transmit Solos	Soloları İlet
+	Transport	Aktarım
+	Transport Online	Aktarım Çevrimiçi
+	Transport Record Lock	Aktarım Kayıt Kilidi
+	Transport Status	Aktarım Durumu
+	Transpose	Transpoze
+	transpose	transpoze et
+	Transpose...	Transpoze...
+	Trim	Kırp
+	trim	kırp
+	Trim and Downmix	Kırp ve Kanalları İndirge
+	Trim Clip	Klibi Kırp
+	Trim Playlist	Çalma Listesini Kırp
+	Trim to All Enabled	Tüm Etkin Olanlara Kırp
+	Trim to Current	Geçerli Olana Kırp
+	Triplet	Üçleme
+	Try another random pattern with the same amounts	Aynı miktarlarla başka bir rastgele desen dene
+	TShift	TShift
+	Turkish	Türkçe
+	Type to search preferences	Tercihlerde aramak için yazın
+	Type: AAF • external PCM WAV	Tür: AAF • harici PCM WAV
+	UI Customization	Arayüz Özelleştirme
+	UI frame time: {:.1} ms	Arayüz kare süresi: {:.1} ms
+	UI Theme	Arayüz Teması
+	UNDO HISTORY	GERİ ALMA GEÇMİŞİ
+	Undo History	Geri Alma Geçmişi
+	Undo steps: {}	Geri alma adımları: {}
+	Undo {l}	Geri Al: {l}
+	Unfreeze	Dondurmayı Kaldır
+	Ungroup All	Tüm Grupları Çöz
+	Universe	Evren
+@msg	unknown `group`	bilinmeyen `group`
+@msg	unknown action `{name}`	bilinmeyen eylem `{name}`
+@msg	unknown automation param `{name}`	bilinmeyen otomasyon parametresi `{name}`
+@msg	unknown bus `{name}`	bilinmeyen veri yolu `{name}`
+@msg	unknown command `{c}`	bilinmeyen komut `{c}`
+@msg	unknown field `{k}`: an instrument's parameters go in `params` ({{id: value}}), or one at a time in mix.instrument_param	bilinmeyen alan `{k}`: bir enstrümanın parametreleri `params` ({{id: value}}) içine veya tek tek mix.instrument_param içine yazılır
+@msg	unknown focus `{name}`	bilinmeyen odak `{name}`
+@msg	unknown fold_down `{name}` (use "stereo")	bilinmeyen fold_down `{name}` ("stereo" kullanın)
+@msg	unknown format	bilinmeyen biçim
+@msg	unknown format `{name}`	bilinmeyen biçim `{name}`
+@msg	unknown grid value or format	bilinmeyen ızgara değeri veya biçimi
+@msg	unknown height	bilinmeyen yükseklik
+@msg	unknown kind `{name}`	bilinmeyen tür `{name}`
+	Unknown label	Bilinmeyen etiket
+@msg	unknown memory location (give `number`, `id` or `name`)	bilinmeyen bellek konumu (`number`, `id` veya `name` belirtin)
+@msg	unknown mode	bilinmeyen mod
+@msg	unknown mode `{name}`	bilinmeyen mod `{name}`
+@msg	unknown nudge value or format	bilinmeyen kaydırma değeri veya biçimi
+@msg	unknown plugin	bilinmeyen eklenti
+@msg	unknown plugin `{name}`	bilinmeyen eklenti `{name}`
+@msg	unknown process `{name}`	bilinmeyen işlem `{name}`
+@msg	unknown ruler	bilinmeyen cetvel
+@msg	unknown tool	bilinmeyen araç
+@msg	unknown track	bilinmeyen parça
+	Unknown vendor	Bilinmeyen üretici
+@msg	unknown view `{name}`	bilinmeyen görünüm `{name}`
+	Unloop	Döngüyü Kaldır
+	Unloop...	Döngüyü Kaldır...
+	Unplug the interface and plug it back in (or switch it off and on), then use Reconnect audio device in Setup › Playback Engine.	Arayüzü çıkarıp yeniden takın (veya kapatıp açın), ardından Kurulum › Çalma Motoru içinden Ses aygıtını yeniden bağla seçeneğini kullanın.
+	Unsaved Changes	Kaydedilmemiş Değişiklikler
+	unsaved changes	kaydedilmemiş değişiklikler
+	unsaved changes and an unfinished recording	kaydedilmemiş değişiklikler ve tamamlanmamış bir kayıt
+	Unspecified	Belirtilmemiş
+@msg	unsupported: {why}	desteklenmiyor: {why}
+	Update Active Configuration	Etkin Yapılandırmayı Güncelle
+	Update check is not supported in the web browser.	Web tarayıcısında güncelleme denetimi desteklenmiyor.
+	Updated by ArtCraft Launcher.	ArtCraft Launcher tarafından güncellenir.
+	Upper Gain	Üst Kazanç
+	Upper Solo	Üst Solo
+	Use	Kullan
+	Use Absolute Pan Linking	Mutlak Pan Bağlamayı Kullan
+@msg	use F+FF, e.g. 12+08	F+FF kullanın, örn. 12+08
+	Use F11 for Wait for Note	Nota Bekleme için F11 Kullan
+	Use MIDI to Tap Tempo	Tempo Vuruşu için MIDI Kullan
+	Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	Kurulum › Çalma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın veya SoundCraft'ı yeniden başlatın.
+	Use Reconnect audio device in Setup › Playback Engine.	Kurulum › Çalma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
+	Use Separate Play and Stop Keys	Ayrı Çal ve Durdur Tuşları Kullan
+	User Media and Settings Location	Kullanıcı Ortamı ve Ayarlar Konumu
+	User presets need the desktop app.	Kullanıcı ön ayarları için masaüstü uygulaması gerekir.
+	User Time Stamp	Kullanıcı Zaman Damgası
+	Uses the edit selection.	Düzenleme seçimini kullanır.
+	Value in {suffix}	{suffix} cinsinden değer
+	Vari-Fi	Vari-Fi
+	vca	vca
+	VCA Master	Ana VCA
+	Vel +10	Hız +10
+	Vel −10	Hız −10
+	Velocity	Tuş Hızı
+	Velocity +	Tuş Hızı +
+	Velocity Sens	Tuş Hızı Duyarlılığı
+	VENUE Channel Names as Track Names	VENUE Kanal Adlarını Parça Adı Olarak Kullan
+	Version {}	Sürüm {}
+	Vertical MIDI Zoom	Dikey MIDI Yakınlaştırma
+	Video	Video
+	video	video
+	Video Sync Offset...	Video Eşitleme Kayması...
+	Video Track	Video Parçası
+	Video Track Offline	Video Parçası Çevrimdışı
+	Video Track Online	Video Parçası Çevrimiçi
+	Video Universe	Video Evreni
+	Video...	Video...
+	View Flags	Görünüm İşaretleri
+	Views	Görünümler
+	Voice for {}	{} için ses
+	Voice: dyn plays the track, off makes it inactive	Ses: dyn parçayı çalar, off devre dışı bırakır
+	volume	ses düzeyi
+	VST3	VST3
+	VU	VU
+	waiting for the first device callback	ilk aygıt geri çağrısı bekleniyor
+	Warnings & Dialogs	Uyarılar ve İletişim Kutuları
+	Waveform	Dalga Biçimi
+	waveform	dalga biçimi
+	Waveform Zoom	Dalga Biçimi Yakınlaştırma
+	Waveform zoom in (Cmd+Alt+])	Dalga biçimini yakınlaştır (Cmd+Alt+])
+	Waveforms	Dalga Biçimleri
+	Wet Solo	Islak Solo
+	Whole File	Tüm Dosya
+	Whole note	Birlik nota
+	Window configuration could not be restored: {error}	Pencere yapılandırması geri yüklenemedi: {error}
+	Window Configuration List	Pencere Yapılandırma Listesi
+	Window Configurations	Pencere Yapılandırmaları
+	Without a name, the clips keep their names.	Ad girilmezse klipler kendi adlarını korur.
+	Workspaces to Front	Çalışma Alanlarını Öne Getir
+	Write	Yaz
+	write	yaz
+	Write Automation	Otomasyon Yaz
+	Write automation for the selected tracks:	Seçili parçalar için otomasyon yaz:
+	Write MIDI Real-Time Properties	MIDI Gerçek Zamanlı Özelliklerini Yaz
+	Write to All Enabled	Tüm Etkin Olanlara Yaz
+	Write to Current	Geçerli Konuma Yaz
+	Write to Notes	Notalara Yaz
+	Write Trim Automation	Kırpma Otomasyonu Yaz
+	X-OR (Cancels Previous Solo)	X-OR (Önceki Soloyu İptal Eder)
+	Zeros	Sıfırlar
+	Zoom By	Yakınlaştırma Oranı
+	Zoom in (Cmd+])	Yakınlaştır (Cmd+])
+	Zoom out (Cmd+[)	Uzaklaştır (Cmd+[)
+	Zoom Preset	Yakınlaştırma Ön Ayarı
+	Zoom preset (click to recall, Cmd-click to store)	Yakınlaştırma ön ayarı (çağırmak için tıklayın, kaydetmek için Cmd-tıklayın)
+	Zoom Presets	Yakınlaştırma Ön Ayarları
+	Zoom to Selection	Seçime Yakınlaştır
+	Zoom Toggle	Yakınlaştırmayı Değiştir
+	Zoom Toggle (E)	Yakınlaştırmayı Aç/Kapat (E)
+	Zoom Toggle Follows Edit Selection	Yakınlaştırma Geçişi Düzenleme Seçimini İzler
+	Zoomer	Yakınlaştırıcı
+	{:.0} MB	{:.0} MB
+	{bars} bars	{bars} ölçü
+	{b}-bit	{b}-bit
+	{clips} and {files}	{clips} ve {files}
+	{name} (not connected)	{name} (bağlı değil)
+@msg	{name} (video): {why}	{name} (video): {why}
+	{name} ({n})	{name} ({n})
+	{name} clip preview	{name} klip önizlemesi
+	{name} loaded into the sampler	{name} örnekleyiciye yüklendi
+	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{track} parçasındaki {name} geçersiz ses çıkışı verdiğinden çalma durdurulana veya yeniden başlatılana kadar baypas edildi.
+	{name} send level	{name} gönderim düzeyi
+	{name} · Send {letter}	{name} · Gönderim {letter}
+@msg	{name}: file is too large to import	{name}: dosya içe aktarılmak için çok büyük
+@msg	{name}: no audio	{name}: ses yok
+@msg	{name}: too long for a sample (ten minutes of 192 kHz stereo at most)	{name}: örnek için çok uzun (en fazla on dakikalık 192 kHz stereo)
+	{n} ch	{n} kanal
+	{n} clip(s) were not looped: {reason}	{n} klip döngüye alınmadı: {reason}
+	{n} clips	{n} klip
+	{n} clips on the timeline, which are removed too.	zaman çizelgesindeki {n} klip (bunlar da kaldırılır).
+	{n} day ago	{n} gün önce
+	{n} days ago	{n} gün önce
+	{n} hour ago	{n} saat önce
+	{n} hours ago	{n} saat önce
+	{n} minute ago	{n} dakika önce
+	{n} minutes ago	{n} dakika önce
+	{n} tracks	{n} parça
+	{n} {unit} ago	{n} {unit} önce
+	{n} {unit}s ago	{n} {unit} önce
+	{n} {what}s	{n} {what}
+	{path}\nnot found	{path}\nbulunamadı
+@msg	{path} already exists: pass `replace: true` to replace it	{path} zaten mevcut: değiştirmek için `replace: true` belirtin
+@msg	{path} is not valid Unicode	{path} geçerli Unicode değil
+@msg	{path}: not a regular file	{path}: normal bir dosya değil
+@msg	{path}: not a SoundCraft track preset	{path}: SoundCraft parça ön ayarı değil
+@msg	{path}: too large to import	{path}: içe aktarılmak için çok büyük
+	{question} Your changes will be lost.	{question} Değişiklikleriniz kaybolacak.
+	{seconds:.2} s	{seconds:.2} sn
+	{sr} Hz{note}	{sr} Hz{note}
+	{tracks} new tracks • {sources} audio sources	{tracks} yeni parça • {sources} ses kaynağı
+	{undo}   {ms:.1} ms/frame	{undo}   {ms:.1} ms/kare
+	{v} {unit}	{v} {unit}
+	{}  (missing)	{}  (eksik)
+	{} / {} / {}{}	{} / {} / {}{}
+	{} @ {} Hz	{} @ {} Hz
+	{} audio clips checked · {} issues	{} ses klibi denetlendi · {} sorun
+	{} ch	{} kanal
+	{} contributors · {} commits	{} katkıda bulunan · {} commit
+	{} folder	{} klasörü
+	{} folder: {}	{} klasörü: {}
+	{} for {}	{} — {}
+	{} object track(s)	{} nesne parçası
+	{} opened: name your MIDI devices in its MIDI Studio window (Window > Show MIDI Studio). SoundCraft lists MIDI ports by the names the system reports.	{} açıldı: MIDI aygıtlarınızı MIDI Studio penceresinde (Window > Show MIDI Studio) adlandırın. SoundCraft, MIDI bağlantı noktalarını sistemin bildirdiği adlarla listeler.
+	{} pan {}	{} pan {}
+	{} samples	{} örnek
+	{} track name	{} parça adı
+	{} volume	{} ses düzeyi
+	{} · {} Hz · {} ch	{} · {} Hz · {} kanal
+	{} · {} Hz · {} ch · {}	{} · {} Hz · {} kanal · {}
+	{} · {} Hz · {} · {} · {}	{} · {} Hz · {} · {} · {}
+	{} — {} from channel {}	{} — {} (kanal {})
+	{}: missing	{}: eksik
+	·	·
+	ΔLOC	ΔLOC
+	“{name}” has {what} from an earlier run, autosaved {age}.	“{name}”, önceki bir çalıştırmadan {age} otomatik kaydedilmiş {what} içeriyor.
+	“{name}” stopped asking for audio again after Reconnect.	“{name}” Yeniden Bağla işleminden sonra tekrar ses istemeyi durdurdu.
+	“{name}” stopped asking for audio.	“{name}” ses istemeyi durdurdu.
+@msg	“{name}” would need {reps} loops to fill that; a clip loops at most {max} times	“{name}” burayı doldurmak için {reps} döngü gerektirir; bir klip en fazla {max} kez döngüye girer
+	“{}” already exists. Do you want to replace it?	“{}” zaten var. Değiştirmek istiyor musunuz?
+	−	−
+	−LOC	−LOC
+	−∞	−∞
+	♩ = {bpm:.2}   {n}/{d}	♩ = {bpm:.2}   {n}/{d}
+	⬆	⬆
+	🔍 Find clips	🔍 Klip bul
