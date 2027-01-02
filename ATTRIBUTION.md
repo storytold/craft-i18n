@@ -1580,6 +1580,28 @@ catalogs. `Marks and Bleeds` in `nl` also said a plug instead of printer's marks
 native speaker has reviewed the rows. All 33 are listed as Drafts in
 `drafts/<locale>/`.
 
+## Print bleed in Danish, Korean and Tamil (2026-12-29)
+
+20 corrected rows by @dotCooCoo, AI-assisted: in `vectorcraft.tsv`, two in `da`, one
+in `ko` and 10 in `ta`; in `pdfcraft.tsv`, one in `ko` and five in `ta`; and one in
+`stencilcraft.tsv` of `ta`. `da` and `ko` each had more than one word for the bleed
+and now say `beskæring` and `도련` in every row about it. In `ta` the old words can also be read as the
+edge of the cut, so the rows now say `வெட்டுக்கு வெளிப் பகுதி`, the area outside the cut.
+No native speaker has reviewed the rows. All 20 are listed as Drafts in
+`drafts/<locale>/`.
+
+## VectorCraft: reworded labels of the Pencil options and of the vertical text alignment (2026-12-31)
+
+VectorCraft changed the English text of these labels, and the app looks a translation up by
+that text. In the `vectorcraft.tsv` catalogs of 33 languages, 102 rows now have the new English text,
+changed by @dotCooCoo. Their wording is that of the translators named above, with two
+exceptions. The labels of the two distances in the Pencil options no longer end in a colon, as in the
+English. `Center Text Vertically`, earlier `Align Center`, now says that the alignment is vertical in
+`ar`, `fa`, `he`, `pa` and `sk`. 66 rows are new, two in each language, by @dotCooCoo, AI-assisted:
+`Edit selected paths` and `Within:`, taken from the words of the translated `Edit selected paths within`.
+No native speaker has reviewed the 66 rows and the five reworded ones. They are listed as Drafts in
+`drafts/<locale>/vectorcraft.tsv`.
+
 ## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
 
 511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.
@@ -2424,6 +2446,14 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## VectorCraft paste note summary
+
+Eight rows by @dotCooCoo, AI-assisted: the singular and plural paste note messages for
+German, Spanish, French and Japanese, drafted from the English source in
+`storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
+messages in these catalogs. No native speaker has reviewed the eight additions, which are
+listed as Drafts.
 
 ## PdfCraft: Polish interface catalog updates (2026-12-30)
 
