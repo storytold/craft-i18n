@@ -15,6 +15,7 @@
 	  OK  	  確定  
 	 or [	 或 [
 	% of all commits	% 的所有提交
+	(select)	（選取）
 	* Wildcard Match	* 萬用字元比對
 	*VARIES*	*多值*
 	+  |  Top  |  2D Wireframe	+  |  上視  |  2D 線架構
@@ -34,12 +35,16 @@
 	<> Not Equal	<> 不等於
 	= Equals	= 等於
 	> Greater than	> 大於
+	A file path is required.	請輸入檔案路徑。
+	A sheet of the width and height you type	依輸入的寬度與高度設定圖紙大小
 	About CADCraft	關於 CADCraft
 	Add Leader	加入引線
+	AI Agents	AI 代理程式
 	Aligned	對齊式
 	All Used Layers	所有已使用的圖層
 	Annotation Visibility	註解可見性
 	Annotation scale	註解比例
+	Another program or person saved this file after you opened it. Overwrite replaces their changes with this drawing.	您開啟檔案後，其他程式或使用者已儲存這個檔案。選擇「覆寫」會以目前圖面取代對方的變更。
 	Apparent Intersection	外觀交點
 	Append to current selection set	附加至目前選集
 	Apply true color	套用全彩
@@ -48,9 +53,11 @@
 	Arrange Panel	排列面板
 	Array	陣列
 	Attach	貼附
+	ATTEDIT: another command is still active.	ATTEDIT：另一個指令仍在執行中。
 	Attribute	屬性
 	Attribute Definition	屬性定義
 	Attribute Display	屬性顯示
+	Attribute Editor	屬性編輯器
 	Audit	檢核
 	Auto (system language)	自動（系統語言）
 	Auto Constrain	自動約束
@@ -68,6 +75,7 @@
 	Block Editor	圖塊編輯器
 	Block Reference	圖塊參考
 	Block...	圖塊...
+	Block:	圖塊：
 	Blocks	圖塊
 	Boolean	布林運算
 	Boundary	邊界
@@ -80,6 +88,7 @@
 	ByColor	ByColor
 	ByLayer	ByLayer
 	CADCraft Help	CADCraft 說明
+	Can't open the plot styles folder: {why}	無法開啟出圖型式資料夾：{why}
 	Cartesian (x, y)	笛卡兒座標 (x, y)
 	Center	中心點
 	Center Line	中心線
@@ -105,7 +114,9 @@
 	Color 8	顏色 8
 	Color 9	顏色 9
 	Color Index	顏色索引
+	Color-dependent (.ctb): a style for each color	顏色相關 (.ctb)：每種顏色各有一種出圖型式
 	Color...	顏色...
+	Combined arc segments form a circle.  Convert to circle?	合併後的弧段構成完整的圓。要轉換為圓嗎？
 	Command History	指令歷程
 	Command Line	指令行
 	Command Line History Lines	指令行歷程行數
@@ -120,19 +131,30 @@
 	Contents	目錄
 	Continue	連續式
 	Control Vertices	控制頂點
+	Converting the DWG	正在轉換 DWG
 	Copy Layout	複製配置
 	Copy Nested Objects	複製巢狀物件
 	Copy Selection	複製選取物件
 	Copy with Base Point	帶基準點複製
 	Count	計數
+	Create a plot style table and use it here	建立出圖型式表並套用於此處
+	Create annotative dimension style	建立註解性標註型式
+	Create annotative text style?	要建立註解性文字型式嗎？
 	Create Block	建立圖塊
 	Creates a user parameter	建立使用者參數
 	Ctrl+Enter to finish	按 Ctrl+Enter 鍵完成
 	Current layer	目前圖層
 	Current selection	目前選取
 	Current: {color}	目前：{color}
+	Custom size	自訂大小
 	Cut with Base Point	帶基準點剪下
 	Cylinder	圓柱體
+	Delete {name}?	要刪除 {name} 嗎？
+	Delete...	刪除...
+	Display text backwards?	要左右反轉文字嗎？
+	Display text upside-down?	要上下顛倒文字嗎？
+	Double hatch area?	要加上垂直交錯的第二組填充線嗎？
+	drawing	圖面
 	DView	動態檢視
 	DWG	DWG
 	DXF	DXF
@@ -180,6 +202,8 @@
 	Drawing Limits	圖面界限
 	Drawing Utilities	圖面公用程式
 	Drawings (DWG, DXF)	圖檔 (DWG, DXF)
+	DXF 2007 and later keep them. Use Save As to keep them in the drawing.	DXF 2007 及更新版本會保留這些內容。請使用「另存新檔」將其保留在圖面中。
+	DXF 2013 and later keep them. Use Save As to keep them in the drawing.	DXF 2013 及更新版本會保留這些內容。請使用「另存新檔」將其保留在圖面中。
 	Dynamic Dimensions	動態標註
 	Dynamic Input	動態輸入
 	Dynamic Input (F12)	動態輸入 (F12)
@@ -193,6 +217,36 @@
 	End X	終點 X
 	End Y	終點 Y
 	End angle	終點角度
+	Enter a base point option for scaling	輸入縮放用的基準點選項
+	Enter a copy mode option	輸入複製模式選項
+	Enter a dimension style name, [?] or <select dimension>	輸入標註型式名稱、[?] 或 <選取標註>
+	Enter a dimension style name, [?] or <select dimensions>	輸入標註型式名稱、[?] 或 <選取標註>
+	Enter a dimension style option	輸入標註型式選項
+	Enter a justification option	輸入對正選項
+	Enter dimension style(s) to list	輸入要列出的標註型式
+	Enter file name to import	輸入要匯入的檔案名稱
+	Enter first line of annotation text	輸入註解文字的第一行
+	Enter image frame setting	輸入影像邊框設定
+	Enter name for new dimension style or [?]	輸入新標註型式名稱或 [?]
+	Enter name of new dimension style	輸入新標註型式名稱
+	Enter name of text style	輸入文字型式名稱
+	Enter name of UCS to restore	輸入要還原的 UCS 名稱
+	Enter name to save current UCS	輸入儲存目前 UCS 時使用的名稱
+	Enter new layer state name	輸入新的圖層狀態名稱
+	Enter new text height	輸入新的文字高度
+	Enter new text insertion point	輸入新的文字插入點
+	Enter new text rotation angle	輸入新的文字旋轉角度
+	Enter new value for MENUBAR	輸入 MENUBAR 的新值
+	Enter number of items to array	輸入陣列的項目數
+	Enter output device or [?]	輸入要使用的輸出裝置或 [?]
+	Enter output file name	輸入要輸出的檔案名稱
+	Enter page setup to plot with	輸入出圖時使用的頁面設定
+	Enter paper size or [?]	輸入圖紙大小或 [?]
+	Enter pick mode	輸入點選模式
+	Enter plot style table or [?] (. for none)	輸入出圖型式表或 [?]（. 表示不使用）
+	Enter states to change	輸入要變更的狀態
+	Enter text style(s) to list	輸入要列出的文字型式
+	Enter tool bar option	輸入工具列選項
 	Enter Top, Zero or Bottom.	輸入 Top、Zero 或 Bottom。
 	Enter a fit data option	輸入擬合資料選項
 	Enter a pattern name	輸入圖案名稱
@@ -236,6 +290,9 @@
 	Enter text (use \\P for new paragraphs)	輸入文字（使用 \\P 建立新段落）
 	Enter the number of segments	輸入分段數
 	Enter twist direction of helix	輸入螺旋的扭轉方向
+	Enter UCS name(s) to delete	輸入要刪除的 UCS 名稱
+	Enter UCS name(s) to list	輸入要列出的 UCS 名稱
+	Enter view name	輸入視圖名稱
 	Entire drawing	整個圖面
 	Equal	相等
 	Erase	刪除
@@ -246,6 +303,7 @@
 	Extension	延伸線
 	Extents	實際範圍
 	Extrude	擠出
+	File name and path	檔案名稱與路徑
 	File Tab	檔案頁籤
 	Fillet	圓角
 	Filter	篩選器
@@ -256,6 +314,7 @@
 	Fit Points	擬合點
 	Fix	固定
 	Flatten Objects	展平物件
+	folder	資料夾
 	Freehand	徒手畫
 	Freeze	凍結
 	Freeze Layer	凍結圖層
@@ -287,6 +346,8 @@
 	Hatch	填充線
 	Hatch Edit	填充線編輯
 	Hatch...	填充線...
+	Height (in)	高度 (in)
+	Height (mm)	高度 (mm)
 	Height: {height}	高度：{height}
 	Helix	螺旋
 	Hide All Constraint Bars	隱藏所有約束列
@@ -297,6 +358,11 @@
 	HorizontalDistance	水平距離
 	How to apply:	套用方式：
 	ID Point	查詢點座標
+	Import failed: {error}	匯入失敗：{error}
+	Import filled shapes as solid hatches	將填滿的形狀匯入為實心填充線
+	Import Page	匯入頁面
+	Import PDF	匯入 PDF
+	Import text as TEXT	將文字匯入為單行文字 (TEXT)
 	In	放大
 	In-window Menu Bar	視窗內功能表列
 	Include in new selection set	包含在新選集中
@@ -314,10 +380,15 @@
 	Insertion Z	插入點 Z
 	Inspect Constraints	檢驗約束
 	Inspect Drawing	檢驗圖面
+	Invalid base X coordinate.	基準點的 X 座標無效。
+	Invalid base Y coordinate.	基準點的 Y 座標無效。
+	invisible	不可見
 	Isolate Layer	隔離圖層
 	Isometric Drafting	等角製圖
 	Join	接合
 	Join us on Discord	在 Discord 上加入我們
+	Kept in this drawing only.	僅儲存於此圖面。
+	Kept in this drawing, which plots with it. The plot styles folder has a file of the same name, listed apart.	此型式表儲存於圖面內，供此圖面出圖時使用。出圖型式資料夾中另有同名檔案，已分開列出。
 	Keyboard Shortcuts...	鍵盤快速鍵...
 	Last	最後
 	Last commit	最後提交
@@ -347,6 +418,8 @@
 	Linetype	線型
 	Linetype Scale	線型比例
 	Linetype scale	線型比例
+	Looking for the printer {device}...	正在尋找印表機 {device}...
+	Looking for the system printers	正在尋找系統印表機
 	Ltscale	線型比例
 	Linetype...	線型...
 	Lineweight	線粗
@@ -364,8 +437,10 @@
 	Lock Layer	鎖定圖層
 	Lock/Unlock	鎖定/解鎖
 	Loft	斷面混成
+	Match text orientation to layout?	要讓文字方向配合配置嗎？
 	MIT OR Apache-2.0. Not affiliated with Autodesk, Inc.	MIT 或 Apache-2.0。與 Autodesk, Inc. 無關。
 	MODEL	模型
+	Model: {table}	模型：{table}
 	MText	多行文字
 	Magenta	洋紅
 	Major line every	主格線間隔
@@ -393,6 +468,7 @@
 	My properties: not available yet	我的性質：尚未提供
 	N	北
 	Name (A–Z)	名稱 (A–Z)
+	Named (.stb): styles that layers and objects name	具名 (.stb)：依圖層和物件指定的名稱套用出圖型式
 	Nearest	最近點
 	New	新建
 	New (metric)	新建（公制）
@@ -401,6 +477,8 @@
 	New Drawing...	新圖面...
 	New Layer	新建圖層
 	New Layout	新建配置
+	New name	新名稱
+	New plot style table	新建出圖型式表
 	New VP Freeze	新視埠凍結
 	New Viewports...	新建視埠...
 	New layout	新建配置
@@ -408,10 +486,13 @@
 	No blocks defined in this drawing.	此圖面中未定義圖塊。
 	No contributor data was built into this copy.	此版本未內建貢獻者資料。
 	No model credits were built into this copy.	此版本未內建模型鳴謝資料。
+	No objects selected	未選取物件
 	No saved layer states	沒有已儲存的圖層狀態
+	No table: object properties	不使用型式表：依物件性質出圖
 	Node	單點
 	Not available	無法使用
 	Not available yet	尚未提供
+	Number of copies	份數
 	Object Snap	物件鎖點
 	Object Snap (F3)	物件鎖點 (F3)
 	Object Snap On (F3)	開啟物件鎖點 (F3)
@@ -423,8 +504,12 @@
 	On	開啟
 	On/Off	開啟/關閉
 	One of the Crafting Apps by the ArtCraft team and community.	由 ArtCraft 團隊與社群打造的 Crafting 系列應用程式之一。
+	Only the file is renamed: drawings that keep a copy of the table keep its old name.	僅重新命名檔案，圖面內的型式表複本仍保留原名。
 	Oops	恢復刪除物件
 	Open (⌘O)	開啟 (⌘O)
+	Open cancelled: {file}	已取消開啟 {file}
+	Open cancelled: {file} and {count} more	已取消開啟 {file} 和其他 {count} 個檔案
+	Open folder	開啟資料夾
 	Open Sample Drawing	開啟範例圖檔
 	Open sample drawing	開啟範例圖檔
 	Open...	開啟...
@@ -437,7 +522,15 @@
 	Osnap Settings...	物件鎖點設定...
 	Out	縮小
 	Override	取代
+	Overwrite	覆寫
+	Page number	頁碼
+	Page Setup	頁面設定
 	PAPER	圖紙
+	Paper units	圖紙單位
+	Pick point	點選點
+	Plot Style	出圖型式
+	Plot styles folder:	出圖型式資料夾：
+	Plot styles folder: every drawing can use it	出圖型式資料夾：所有圖面都可使用
 	Polar (distance < angle)	極座標 (距離 < 角度)
 	Page Setup Manager	頁面設定管理員
 	Page Setup Manager...	頁面設定管理員...
@@ -468,7 +561,64 @@
 	New CTB	新建 CTB
 	New STB	新建 STB
 	New style	新建型式
+	Prompt	提示
+	Publish to single multi-page PDF	發佈為單一多頁 PDF
+	Publish...	發佈...
+	Putting the drawing together	正在組合圖面
+	Reading objects	正在讀取物件
+	Reading the DXF	正在讀取 DXF
+	Reading the file	正在讀取檔案
+	Rename {name}	重新命名 {name}
 	Reset Panel Layout	重設面板配置
+	Reverse direction	反轉方向
+	Save As and Export will write DXF and DWG files as version {version}	「另存新檔」和「匯出」會以 {version} 版本寫入 DXF 和 DWG 檔案
+	Save As keeps both: this drawing goes to a new file and the file on disk stays as it is.	選擇「另存新檔」可保留兩個版本：此圖面會存入新檔案，磁碟上的檔案則維持不變。
+	Save cancelled: the drawing is no longer saved to {path}. Save again to check the file it uses now.	已取消儲存：此圖面已不再儲存至 {path}。請再次儲存，以檢查目前使用的檔案。
+	Save in	儲存位置
+	Saved in the plot styles folder. A layout that chooses it takes a copy into the drawing; later changes to the file don't reach that copy.	儲存於出圖型式資料夾。配置選用此型式表時，會將複本存入圖面；日後修改檔案不會影響該複本。
+	Select a block.	選取一個圖塊。
+	Select a dimension	選取一個標註
+	Select a text object with the height to match	選取具有所需高度的文字物件
+	Select nesting level	選取巢狀層級
+	Select object to align UCS	選取 UCS 要對齊的物件
+	Select reference	選取參考
+	Select the cutting edge (line, arc, circle, ellipse, polyline or spline)	選取修剪邊（線、弧、圓、橢圓、聚合線或雲形線）
+	Sent {target} to {device} (job {job})	已將 {target} 傳送至 {device}（工作編號 {job}）
+	Skipped: {why}	已略過：{why}
+	Specify a spacing between the lines	指定線條間距
+	Specify break point	指定切斷點
+	Specify first leader point,	指定引線第一點
+	Specify full font name or font filename (TTF or SHX)	指定完整字型名稱或字型檔名 (TTF 或 SHX)
+	Specify height of text	指定文字高度
+	Specify key point on replacement objects to use as base point	指定取代物件上用作基準點的關鍵點
+	Specify lower left corner of window	指定視窗左下角
+	Specify maximum length of arc	指定弧的最大長度
+	Specify new origin point	指定新原點
+	Specify obliquing angle	指定傾斜角度
+	Specify origin of UCS	指定 UCS 原點
+	Specify paper text height	指定圖紙文字高度
+	Specify point on the XY plane	指定 XY 平面上的點
+	Specify point on X-axis	指定 X 軸上的點
+	Specify rotation angle about Z axis	指定繞 Z 軸的旋轉角度
+	Specify text width	指定文字寬度
+	Specify the side to trim on	指定要修剪的一側
+	Specify upper right corner of window	指定視窗右上角
+	Specify width factor	指定寬度係數
+	Start from	起始來源
+	Tag	標籤
+	That name is already in use, redefine it?	此名稱已在使用中，要重新定義嗎？
+	The attributes changed while this dialog was open. Review them and apply again.	開啟此對話方塊後，屬性已有變更。請確認後重新套用。
+	The drawing this window was opened for is closed; nothing was imported.	此視窗對應的圖面已關閉，未匯入任何內容。
+	The file could not be read to check whether someone else saved it ({reason}). Overwrite may replace their changes.	無法讀取檔案以確認是否有其他人儲存過（{reason}）。選擇「覆寫」可能會取代他人的變更。
+	The file is removed from the plot styles folder. Undo doesn't bring it back. Drawings that keep a copy of the table still plot with it.	檔案將從出圖型式資料夾刪除，且無法復原。圖面若保有此型式表的複本，仍可用它出圖。
+	The table is removed from this drawing. Undo brings it back.	將從此圖面移除型式表，可使用「復原」取回。
+	There is no plot styles folder here: tables are kept in the drawing.	此處沒有出圖型式資料夾，出圖型式表會儲存於圖面中。
+	This drawing only	僅此圖面
+	This drawing's layouts that use the table follow the new name.	此圖面中使用此型式表的配置會一併改用新名稱。
+	Type a paper size first	請先輸入圖紙大小
+	Type a size from {min} to {max} in	請輸入介於 {min} 至 {max} in 的尺寸
+	Type a size from {min} to {max} mm	請輸入介於 {min} 至 {max} mm 的尺寸
+	Use for Model	用於模型
 	Use for this layout	用於此配置
 	Display plot styles	顯示出圖型式
 	No plot style tables.	沒有出圖型式表。
@@ -589,7 +739,17 @@
 	Add to Working Set	加入工作集
 	Edit Reference In-Place	就地編輯參考
 	Save Reference Edits	儲存參考編輯
+	Use the PDF's line widths	使用 PDF 的線寬
+	Vertical?	要直排嗎？
+	What one paper-space unit is on this layout	此配置中一個圖紙空間單位所代表的長度
+	Which drawing orientation?	圖面方向為何？
+	Which paper units?	使用哪一種圖紙單位？
+	Which plot area?	使用哪個出圖區域？
+	Which shade plot setting?	使用哪一種著色出圖設定？
+	Width (in)	寬度 (in)
+	Width (mm)	寬度 (mm)
 	Working Set	工作集
+	Write Block was opened on another drawing; open it again.	「寫出圖塊」是從另一份圖面開啟的，請重新開啟。
 	Xref and Block In-place Editing	外部參考與圖塊的就地編輯
 	Select an object.	選取一個物件。
 	Select an open curve.	選取一條開放曲線。
@@ -877,7 +1037,13 @@
 	{contributors} · {commits}	{contributors} · {commits}
 	{kind} (constraint {id})	{kind}（約束 {id}）
 	{kind} constraint {name} = {expression}  (double-click to edit)	{kind} 約束 {name} = {expression}（按兩下以編輯）
+	{name} changed on disk	磁碟上的 {name} 已變更
+	{name} could not be checked	無法檢查 {name}
+	{name} options	{name}選項
 	{name}: {distance} < {angle}°	{name}：{distance} < {angle}°
+	{objects} written to "{path}".	已將 {objects}寫入「{path}」。
+@plural	{n} object|{n} objects	{n} 個物件
+	{selected}/{total} selected	已選取 {selected}/{total}
 	ƒx  New User Parameter	ƒx  新建使用者參數
 	ΔLOC	ΔLOC
 	−Bin	−Bin
