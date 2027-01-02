@@ -129,6 +129,18 @@ speaker; no native-speaker review is recorded for the other 25.
 meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. They are
 `@id` rows or strings other locales hold in `common.tsv`, which a draft list cannot name.
 
+## FigCraft Korean interface (2027-01-02)
+
+The Korean contributors to `crates/ui-egui/locales/ko.toml` in
+[FigCraft](https://github.com/storytold/figcraft/commits/c46789e1ecedc8d338e71a87203df6a24cfab404/crates/ui-egui/locales/ko.toml),
+including @arksky1 in storytold/figcraft#966, supplied the existing
+wording. The source marks the translations as drafts. MIT OR Apache-2.0.
+
+@arksky1 translated the remaining English interface, command and
+engine strings and converted the catalog to TSV. AI-assisted, no
+independent native-speaker review. See `drafts/ko/figcraft.tsv`.
+Command IDs and shared overrides still need review too.
+
 ## WordCraft: Czech rows for strings added since the cutover
 
 @Losminek added 70 `cs` rows to `locales/cs/wordcraft.tsv` for WordCraft strings the code looks up
