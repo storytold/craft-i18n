@@ -666,6 +666,14 @@ were translated with Claude Code for Lucas Batista (@batistalucasv) from the pla
 (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 99 are listed in
 `drafts/pt-br/filmcraft.tsv`.
 
+## TextureCraft Korean painting, baking and export controls (2027-01-02)
+
+@arksky1 translated the English UI keys and parameter labels from
+[TextureCraft](https://github.com/storytold/texturecraft/tree/081b8f7733cba0f06490b54cb600d5b5ed6c3a8d/crates/ui-egui/src)
+and the shared catalogs, MIT OR Apache-2.0. AI-assisted, no independent
+native-speaker review. See `drafts/ko/texturecraft.tsv`. The app-specific
+overrides also need review.
+
 ## TextureCraft initial migration
 
 The `texturecraft.tsv` catalogs for ar, de, es, fr, it, ja, ko, pt-br and zh-hans were migrated from [TextureCraft `21856d778347e13857f65c8f1107170797bd070f`](https://github.com/storytold/texturecraft/tree/21856d778347e13857f65c8f1107170797bd070f/crates/ui-egui/src/i18n), MIT OR Apache-2.0. Original wording and contributor credits remain in the upstream history. Migration tooling was AI-assisted; no new translations were authored and no additional native-speaker review was performed. Every original row was checked against the resolved app and shared catalogs. Tracked in storytold/texturecraft#419.
