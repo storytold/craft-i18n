@@ -349,6 +349,14 @@ The other 88 were translated with Claude Code for Lucas Batista (@batistalucasv)
 English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 118 are listed in
 `drafts/pt-br/effectcraft.tsv`.
 
+## PdfCraft Simplified Chinese folder search, large files and preferences
+
+PdfCraft contributors translated 26 existing English-only rows in
+`locales/zh-hans/pdfcraft.tsv` with AI assistance from OpenAI Codex. The translations were
+written from the English source and have not been reviewed by a native speaker. All 26 are
+listed in `drafts/zh-hans/pdfcraft.tsv`. Removing eight English overrides also restores the
+existing shared Simplified Chinese translations for those labels.
+
 ## PdfCraft: rows from open pull requests (moved after the cutover)
 
 After PdfCraft read its catalogs from here (storytold/pdfcraft#6055, `pdfcraft@9ce6d89`), the
