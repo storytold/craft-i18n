@@ -160,6 +160,15 @@ agent messages, storytold/wordcraft#2600) in `bg`, `cs`, `da`, `de`, `es`, `et`,
 `nl`, `ro` and `sl` were added in a later commit, using each locale's existing WordCraft terms). No
 native-speaker review is recorded.
 
+## GridCraft VBA workbench migration
+
+The additional `pt-br/gridcraft.tsv` and `ja/gridcraft.tsv` rows were migrated
+from the original English-keyed community workbench translations in
+[Matheus-TestUser1/gridcraft at dcc44dc3](https://github.com/Matheus-TestUser1/gridcraft/tree/dcc44dc304b517beedc2dd117cd0005ea6859b52/crates/ui-egui/src/i18n).
+GridCraft community contributors, AI-assisted; no native-speaker review is claimed.
+MIT OR Apache-2.0. Existing shared/application translations were retained when
+a key was already present. No proprietary localization files were consulted.
+
 ## WordCraft: the Normal template
 
 Martin Ball (@benandez) contributed the 22 rows for WordCraft's Normal template (Set As Default's
