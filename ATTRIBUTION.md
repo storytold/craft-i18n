@@ -2440,6 +2440,13 @@ The eight German rows use the wording suggested by the reporter in
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
 
+## PhotoCraft: Georgian rows the catalog lacked (2027-01-02)
+
+1,768 new `ka` rows for strings in `photocraft@6b06462a`, and 231 reworded ones: Davit Matchakhelidze
+(@devius), native speaker, with Claude Code. Written from the meaning of each English string;
+terminology and doubtful strings decided by the translator, individual rows not reviewed line by
+line. The new rows not read one by one are listed in `drafts/ka/photocraft.tsv`.
+
 ## PhotoCraft: Japanese type layer prompt
 
 The rasterize prompt for type layers (storytold/photocraft#15695) called the layer タイプレイヤー. It now
