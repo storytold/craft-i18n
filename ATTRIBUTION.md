@@ -2487,7 +2487,8 @@ No independent native-speaker review of these additions. MIT OR Apache-2.0.
   (c0352d89), checked against the app at 1ce3dd9 and extended for the shared
   catalog. Includes the typography meaning of Type and the column count context.
 - ArtCraft Launcher, from the contributor's work in storytold/craft-launcher#714
-  (6ee76765), extended for the interface at 69f6f0a and earlier shared keys.
+  (6ee76765), extended for the interface at 3592c14, the bundled descriptions,
+  feature names and gallery captions for 23 apps, and earlier shared keys.
 
 New AI-assisted translations eligible for Weblate are listed in drafts/ko.
 The language names, product names and units that use their original spelling
