@@ -2454,3 +2454,11 @@ German, Spanish, French and Japanese, drafted from the English source in
 `storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
 messages in these catalogs. No native speaker has reviewed the eight additions, which are
 listed as Drafts.
+
+## CADCraft, WordCraft and the shared catalog: Arabic wording review (2026-12-27)
+
+Claude Code (Opus 5.6) compared the 73 Arabic (`ar`) Drafts of CADCraft and WordCraft with the wording already in the
+catalogs and proposed changes to 15 of them, to CADCraft's `Specify base radius`, and to the shared `Hyphenation` row,
+whose text was damaged. Saleh Hassan Alnemari (@salehnemari-max), a native speaker, approved these changes, so the 15
+rows leave the Draft lists. The other 58 stay listed. Clean-room: no other product's localisation was consulted. The
+rows were not checked in the running apps.
