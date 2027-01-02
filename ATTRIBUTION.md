@@ -485,6 +485,14 @@ The 85 translated values are in the locale catalogs, for example
 [`locales/de/lightcraft.tsv`](locales/de/lightcraft.tsv). The [draft lists](docs/catalog-format.md#draft-lists)
 identify those rows by context and English source for review in Weblate.
 
+## FilmCraft: Korean script editing, search and export (2027-01-02)
+
+@arksky1 translated the English keys from the shared catalogs and the
+FilmCraft UI at `35d922e`, including the two macOS menu labels from
+storytold/filmcraft#2651. Transcript terminology follows @teabacksan's
+proposal in #736. AI-assisted, no independent native-speaker review.
+Reviewable rows are in `drafts/ko/filmcraft.tsv`. MIT OR Apache-2.0.
+
 ## FilmCraft Script window
 
 The Spanish, Japanese, Brazilian Portuguese and Simplified Chinese Script window
