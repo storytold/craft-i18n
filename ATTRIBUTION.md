@@ -2466,3 +2466,7 @@ listed as Drafts.
 ## PhotoCraft: Polish filter, color correction, text search and PDF dialog additions (2026-12-30)
 
 142 new neutral UI rows prepared for @wojko6 with OpenAI ChatGPT assistance, clean-room from the plain meaning of English call sites in photocraft@dd26bb63904d449da986489be00fd805a901b842. Existing values are unchanged. Reviewed by the contributor, a native Polish speaker, and all new entries are listed as Drafts.
+
+## PhotoCraft: Polish terminology and export wording corrections (2027-01-02)
+
+Four Draft rows from the preferences and PDF-dialog batches revised for @wojko6 with OpenAI ChatGPT assistance, from the English meaning and source call sites at `photocraft@95f59c18cec34a25fd622da6766998990411a833`: the typographic unit pica, on-screen path display and flattened PDF export. The contributor personally reviewed the initial wording; the four revised translations await native-speaker review. No application runtime test was performed.
