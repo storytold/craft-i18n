@@ -2477,3 +2477,11 @@ All rows remain listed as Drafts. Existing translations are unchanged.
 lookups, checked against `materialcraft@29729439b0f7a36e7d367449c1f80b66ed5268db`.
 Original wording from English source, AI-assisted with OpenAI ChatGPT; native-speaker
 review completed by the contributor, a native Polish speaker. All new rows are listed as Drafts and previous rows are unchanged.
+
+## MaterialCraft: Polish wording corrections (2027-01-02)
+
+Three Polish MaterialCraft wording corrections by @wojko6 with AI assistance (OpenAI ChatGPT),
+checked against `materialcraft@29729439b0f7a36e7d367449c1f80b66ed5268db`: the bit-depth unit,
+recent-package list command and AI-agent setting label. The contributor's earlier native-speaker
+review covers the earlier wording; a new native-speaker review of these three revised values
+is pending. All 736 rows remain listed as Drafts. No in-app test was run.
