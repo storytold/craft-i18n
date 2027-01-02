@@ -455,6 +455,21 @@ Sonnet 5.5), AI-assisted: written by the model from the plain meaning of the Eng
 catalog's own words for watermark, picture and transparency, with no other product's localisation
 consulted. **No native speaker has reviewed these rows.**
 
+## LightCraft Korean photo library and editing tools (2027-01-02)
+
+The starting catalogs came from @sksdl in [storytold/lightcraft#1728](https://github.com/storytold/lightcraft/pull/1728)
+(`7f2624dc`). The Korean translations in
+[storytold/lightcraft#3222](https://github.com/storytold/lightcraft/pull/3222)
+by @FriOct (`8b5e80357d6c74691122725a16bb70381e8e9189`) and the
+earlier proposal by @arksky1 in storytold/lightcraft#2435 informed
+this catalog. Source files are `crates/ui-egui/locales/ko.json` and
+`ko-formats.json` under MIT OR Apache-2.0.
+
+@arksky1 ported the compatible messages and translated the additional
+English keys against `lightcraft@7a4c8eb9444fc810909441f4b95c7f752b6f7e72`.
+AI-assisted, no independent native-speaker review of this TSV.
+See `drafts/ko/lightcraft.tsv`. The app-specific overrides also need review.
+
 ## LightCraft Crop Mask
 
 - cs, de, es, fi, fr, id, it, ja, ka, pl, pt-br, ru, sv, uk, vi, zh-hans, zh-hant: carried from storytold/lightcraft#2287 (branch snapshot e4e68088). Submitted by @tylerphotos with OpenAI Codex. Early crop translations for fi, id, sv and vi also carried from @Bruno-Alumn. AI-assisted, with native-speaker review pending.
