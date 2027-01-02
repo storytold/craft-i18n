@@ -1403,6 +1403,15 @@ listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 
 @wojko6 contributed four Polish translations of Linux app chooser errors, written from the
 English source with OpenAI ChatGPT assistance. Independent native-speaker review is pending.
+
+## WordCraft: Polish unsaved document quit prompt
+
+@wojko6 supplied and approved the Polish wording for the shared unsaved-document quit prompt
+with OpenAI ChatGPT assistance in locating the missing catalog row and preserving the name
+placeholder. @wojko6 personally reviewed the Polish wording as a native Polish speaker.
+The English template is from `craft-libs@c09cc994`; the row remains a Draft
+pending upstream review.
+
 ## VectorCraft: Brazilian Portuguese rows, part 20 of 48 (2026-12-24)
 
 139 rows of `locales/pt-br/vectorcraft.tsv`, from `Hide Corner Widget for Angles Greater Than` to
