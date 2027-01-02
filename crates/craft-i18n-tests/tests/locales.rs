@@ -1,8 +1,9 @@
 //! The checker run over this repository's `locales/`, and over small fixture trees.
 
+use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 
-use craft_i18n_tests::tree::{check_tree, coverage};
+use craft_i18n_tests::tree::{check_tree, coverage, shown_texts};
 
 const H: &str = "# Clean room: written from the plain meaning.\n";
 /// The row every locale needs for its language picker.
@@ -16,6 +17,88 @@ fn repository_catalogs_pass() {
         check_tree(&craft_i18n_tests::repo_root()),
         Vec::<String>::new()
     );
+}
+
+/// VectorCraft's graph tools sit side by side in one toolbar group, so each needs a name of its own
+/// in every language. The names compared are the ones the app shows, so a shared row, a row of the
+/// base language and the English fallback count too.
+#[test]
+fn vectorcraft_graph_tools_have_different_names() {
+    const TOOLS: [&str; 9] = [
+        "Column Graph Tool",
+        "Stacked Column Graph Tool",
+        "Bar Graph Tool",
+        "Stacked Bar Graph Tool",
+        "Line Graph Tool",
+        "Area Graph Tool",
+        "Scatter Graph Tool",
+        "Pie Graph Tool",
+        "Radar Graph Tool",
+    ];
+    let mut translated = 0;
+    let shown = shown_texts(&craft_i18n_tests::repo_root(), "vectorcraft", &TOOLS).unwrap();
+    for (locale, texts) in &shown {
+        let mut names = BTreeMap::new();
+        for (tool, name) in TOOLS.into_iter().zip(texts) {
+            // Space at either end doesn't show in the toolbar.
+            let name = name.trim();
+            translated += usize::from(name != tool);
+            if let Some(other) = names.insert(name, tool) {
+                panic!("{locale}: {other} and {tool} are both {name}");
+            }
+        }
+    }
+    assert!(translated > 0, "no catalog translates a graph tool");
+}
+
+/// Each source text is found at a different step of the lookup, and a row of an earlier step wins
+/// over the later ones. Another app's row, a row with a context and, for a script, the plain
+/// language's row are never shown.
+#[test]
+fn shown_texts_follow_the_lookup_order() {
+    let pt_common = format!("{H}{NAME}\tOne\tpt 1\n\tTwo\tpt 2\n\tThree\tpt 3\n\tFour\tpt 4\n");
+    let pt_app = format!("{H}\tOne\tpt app 1\n\tTwo\tpt app 2\n\tThree\tpt app 3\n");
+    let br_common = format!("{H}{NAME_REGION}\tOne\tbr 1\n\tTwo\tbr 2\nlabel\tFive\tbr 5\n");
+    let br_app = format!("{H}\tOne\tbr app 1\n");
+    let other_app = format!("{H}\tFive\tother 5\n");
+    let sr = format!("{H}{NAME}\tOne\tsr 1\n");
+    let root = fixture(
+        "shown-texts",
+        &[
+            ("locales/pt/common.tsv", &pt_common),
+            ("locales/pt/vectorcraft.tsv", &pt_app),
+            ("locales/pt-br/common.tsv", &br_common),
+            ("locales/pt-br/vectorcraft.tsv", &br_app),
+            ("locales/pt-br/wordcraft.tsv", &other_app),
+            ("locales/sr/common.tsv", &sr),
+            ("locales/sr-latn/common.tsv", &format!("{H}{NAME}")),
+        ],
+    );
+    let sources = ["One", "Two", "Three", "Four", "Five"];
+    let expected = [
+        ("pt", ["pt app 1", "pt app 2", "pt app 3", "pt 4", "Five"]),
+        ("pt-br", ["br app 1", "br 2", "pt app 3", "pt 4", "Five"]),
+        ("sr", ["sr 1", "Two", "Three", "Four", "Five"]),
+        ("sr-latn", sources),
+    ]
+    .map(|(locale, texts)| (locale.to_owned(), texts.map(str::to_owned).to_vec()));
+    assert_eq!(
+        shown_texts(&root, "vectorcraft", &sources),
+        Ok(BTreeMap::from(expected))
+    );
+}
+
+/// A tree without `locales/` has no locales; a `locales` that can't be listed is an error.
+#[test]
+fn shown_texts_need_a_readable_locales_dir() {
+    let none = fixture("shown-texts-none", &[("README.md", "")]);
+    assert_eq!(
+        shown_texts(&none, "vectorcraft", &["One"]),
+        Ok(BTreeMap::new())
+    );
+    let file = fixture("shown-texts-file", &[("locales", "")]);
+    let error = shown_texts(&file, "vectorcraft", &["One"]).unwrap_err();
+    assert!(error.starts_with("locales: "), "{error}");
 }
 
 /// Prints the coverage report (`cargo test coverage_report -- --nocapture`); never fails.
@@ -244,6 +327,91 @@ fn script_and_baseless_locales_have_no_regional_check() {
             ("locales/pt-br/common.tsv", &row),
         ],
         &[],
+    );
+}
+
+/// The names are compared as the app shows them: a shared row against an app row (`fr`), a row
+/// against the English text of an untranslated tool (`de`), and a regional row against a row of the
+/// base language (`es-mx`). A third tool can't take the name that two names of one tool share.
+#[test]
+fn two_tools_with_one_name() {
+    let fr_common = format!(
+        "{H}{NAME}\tZoom Tool\tOutil Échelle\n\tCrop Tool\tOutil Cadre\n\tFrame Tool\tOutil Cadre\n"
+    );
+    // The space at the end doesn't tell the tools apart.
+    let fr_app = format!("{H}\tScale Tool\tOutil Échelle \n");
+    let de_app = format!("{H}{NAME}\tScale Tool\tZoom Tool\n");
+    let es_common = format!(
+        "{H}{NAME}\tZoom Tool\tLupa\n\tSelect Tool\tSelección\n\tSelection Tool\tSelección\n"
+    );
+    let mx_app = format!("{H}{NAME_REGION}\tScale Tool\tLupa\n\tLasso Tool\tSelección\n");
+    assert_problems(
+        "tool-names",
+        &[
+            ("locales/fr/common.tsv", &fr_common),
+            ("locales/fr/vectorcraft.tsv", &fr_app),
+            ("locales/de/vectorcraft.tsv", &de_app),
+            ("locales/es/common.tsv", &es_common),
+            ("locales/es-mx/vectorcraft.tsv", &mx_app),
+        ],
+        &[
+            "locales/de: \"Scale Tool\", \"Zoom Tool\" have the same name \"Zoom Tool\" in vectorcraft;",
+            "locales/es-mx: \"Lasso Tool\", \"Select Tool\", \"Selection Tool\" have the same name \"Selección\" in vectorcraft;",
+            "locales/es-mx: \"Scale Tool\", \"Zoom Tool\" have the same name \"Lupa\" in vectorcraft;",
+            "locales/fr: \"Crop Tool\", \"Frame Tool\" have the same name \"Outil Cadre\" in common.tsv, vectorcraft;",
+            "locales/fr: \"Scale Tool\", \"Zoom Tool\" have the same name \"Outil Échelle\" in vectorcraft;",
+        ],
+    );
+}
+
+/// One tool under two English names, tools of different apps, a row with a context and texts that
+/// name no tool may have equal translations.
+#[test]
+fn equal_translations_that_are_not_two_tools() {
+    let common = format!(
+        "{H}{NAME}\tSelect Tool\tOutil Sélection\n\tSelection Tool\tOutil Sélection\n\tMove Tool\tOutil Main\nmenu\tHand Tool\tOutil Main\n\tScale\tÉchelle\n\tZoom\tÉchelle\n"
+    );
+    let vector = format!("{H}\tScale Tool\tOutil Échelle\n");
+    let pdf = format!("{H}\tZoom Tool\tOutil Échelle\n");
+    assert_problems(
+        "tool-names-allowed",
+        &[
+            ("locales/fr/common.tsv", &common),
+            ("locales/fr/vectorcraft.tsv", &vector),
+            ("locales/fr/pdfcraft.tsv", &pdf),
+        ],
+        &[],
+    );
+}
+
+/// DesignCraft has no Eraser Tool, so its Erase Tool may take the name of the shared one. An app
+/// that has both tools needs two names, and so does DesignCraft once its own catalog names both.
+#[test]
+fn a_shared_tool_that_an_app_does_not_have() {
+    let common = format!("{H}{NAME}\tEraser Tool\tOutil Gomme\n");
+    let erase = format!("{H}\tErase Tool\tOutil Gomme\n");
+    assert_problems(
+        "tool-not-in-app",
+        &[
+            ("locales/fr/common.tsv", &common),
+            ("locales/fr/designcraft.tsv", &erase),
+            ("locales/fr/photocraft.tsv", &erase),
+        ],
+        &[
+            "locales/fr: \"Erase Tool\", \"Eraser Tool\" have the same name \"Outil Gomme\" in photocraft;",
+        ],
+    );
+
+    let both = format!("{H}{NAME}\tErase Tool\tGumka\n\tEraser Tool\tGumka\n");
+    assert_problems(
+        "tool-in-app-after-all",
+        &[
+            ("locales/fr/common.tsv", &common),
+            ("locales/pl/designcraft.tsv", &both),
+        ],
+        &[
+            "locales/pl: \"Erase Tool\", \"Eraser Tool\" have the same name \"Gumka\" in designcraft;",
+        ],
     );
 }
 

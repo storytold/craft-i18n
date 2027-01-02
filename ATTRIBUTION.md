@@ -2455,6 +2455,52 @@ German, Spanish, French and Japanese, drafted from the English source in
 messages in these catalogs. No native speaker has reviewed the eight additions, which are
 listed as Drafts.
 
+## VectorCraft: Russian messages and tool names (2027-01-01)
+
+35 rows of `locales/ru/vectorcraft.tsv`, 21 of them new. 32 come from MarkKito (@MarkKitowindows):
+storytold/vectorcraft#16681 (`aa86c21fd8`), #16682 (`c950d651cc`), #16683 (`32e7837616`), #16684 (`0d17efb946`)
+and #16735 (`5dad219b12`). Those pull requests do not say whether AI was used or whether the author is a native
+speaker. @dotCooCoo ported them, AI-assisted, with these changes: a script is `сценарий` and a download is
+`скачивание`, the words this catalog already uses; the rows about opened and written file data and about
+file access on the web follow the English more closely; six rows about a file that a script opens or writes no longer
+read as if they meant the script's own file; and the two rows for aligning text to the top and the
+bottom have the app's current English text. Three rows are by @dotCooCoo with the wording of VectorCraft's own
+catalog: `Bar Graph Tool`, `Stacked Bar Graph Tool` and `Line Graph Tool`, because two graph tools had the
+same name. No native-speaker review is recorded. 32 rows are listed as Drafts. The other three are overrides of
+shared strings, which a draft list cannot name.
+
+## VectorCraft: Ukrainian names of the graph tools (2027-01-01)
+
+Five corrected rows of `locales/uk/vectorcraft.tsv` by @dotCooCoo, AI-assisted. The column and the bar graph tools
+had the same name, also in their stacked forms. All graph tools now have the names that VectorCraft's own
+Ukrainian catalog gives to these graphs. No native speaker has reviewed the rows, and all five are listed as Drafts.
+
+## VectorCraft: Tamil menu labels and the word for a script (2027-01-01)
+
+335 rows of `locales/ta/vectorcraft.tsv`, 307 of them new. 334 are by @newsbaba24x7 (NewsBaba), from
+storytold/vectorcraft#17408 (`aa1a43e18f`): menu labels, the names of workspaces and perspective presets, short
+help texts, and one word each for a script, a label and snapping. The translations are AI-assisted. Radhika and
+Mohan Raj, native speakers, reviewed the rows that were new in that pull request in a list and chose the words of the
+older ones. They had not seen them in the running app. @dotCooCoo ported the rows without a change of wording. One
+plural message of the app is two `@msg` rows here, since the catalog format has no `@msgplural` context. The 105 rows
+that are new here and come from the older rows of that pull request are listed as Drafts. So is the row `Revoke`, which
+@dotCooCoo added, AI-assisted, with the word that the help text beside that button uses.
+
+## VectorCraft, PhotoCraft and StencilCraft: tools that shared a name (2027-01-02)
+
+14 corrected rows by @dotCooCoo, AI-assisted, written from the plain meaning of the English:
+
+- `bs`, VectorCraft: `Wrinkle Tool` had the name of the Pucker tool.
+- `fr`, VectorCraft: `Shear Tool` had the name of the Warp tool. `Shear`, `Shear:` and `Shear…` get the same new
+  word, and so do `Shear` and `Shear…` in StencilCraft. PhotoCraft's French catalog already uses it.
+- `pa`, VectorCraft: `Measure Tool` had the name of the Dimension tool.
+- `ru` and `uk`, VectorCraft: `Scale Tool` had the name of the Zoom tool.
+- `ru`, PhotoCraft: `Crop Tool` had the name of the Frame tool. `Crop`, `Perspective Crop` and the help text that
+  names the Crop tool change with it.
+
+No native speaker has reviewed the rows. All are listed as Drafts except `Crop`, an override of a shared string,
+which a draft list cannot name.
+
 ## PdfCraft: Polish interface catalog updates (2026-12-30)
 
 @wojko6 submitted 7 additions with OpenAI ChatGPT assistance, written from the plain meaning of the English source and call-site context in pdfcraft@82389a341c6164acfed891f352a98ed409a790fc. No other product localisation was consulted or copied. All 7 new or corrected translations are listed as Drafts; @wojko6 personally reviewed the Polish wording as a native Polish speaker; upstream review and in-app validation remain pending.
