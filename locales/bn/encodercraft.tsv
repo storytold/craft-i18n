@@ -1,0 +1,664 @@
+# Bengali (bn) interface catalog for encoderCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	% width	% প্রস্থ
+	(multiple presets)	(একাধিক প্রিসেট)
+	(No user presets created yet. Click 'New' above to create one.)	(এখনো কোনো ইউজার প্রিসেট তৈরি করা হয়নি। একটি তৈরি করতে উপরে 'নতুন'-এ ক্লিক করুন।)
+	({count} destination files)	({count}টি গন্তব্য ফাইল)
+	({count} outputs)	({count}টি আউটপুট)
+	+ Add Output Preset Target…	+ আউটপুট প্রিসেট টার্গেট যোগ করুন…
+	+ New Folder	+ নতুন ফোল্ডার
+	-1.0 dBFS (4x Oversampled Brickwall)	-১.০ dBFS (৪x ওভারস্যাম্পলড ব্রিকওয়াল)
+	1080p FHD (1920x1080)	১০৮০p FHD (১৯২০x১০৮০)
+	16-bit Integer	১৬-বিট ইন্টিজার
+	16-bit Integer (CD Standard)	১৬-বিট ইন্টিজার (CD স্ট্যান্ডার্ড)
+	16-bit RGBA	১৬-বিট RGBA
+	16:9 Widescreen	১৬:৯ ওয়াইডস্ক্রিন
+	192,000 Hz (Studio Master)	১৯২,০০০ Hz (স্টুডিও মাস্টার)
+	1:1 Passthrough	১:১ পাসথ্রু
+	1:1 Square	১:১ বর্গাকার
+	2.39:1 Cinemascope	২.৩৯:১ সিনেমাস্কোপ
+	23.976 fps (Film)	২৩.৯৭৬ fps (ফিল্ম)
+	24-bit Integer (Broadcast/Studio)	২৪-বিট ইন্টিজার (ব্রডকাস্ট/স্টুডিও)
+	24-bit Integer (Studio Master)	২৪-বিট ইন্টিজার (স্টুডিও মাস্টার)
+	24.0 fps (Cinema)	২৪.০ fps (সিনেমা)
+	25.0 fps (PAL/Broadcast)	২৫.০ fps (PAL/ব্রডকাস্ট)
+	270° clockwise	ঘড়ির কাঁটার দিকে ২৭০°
+	29.97 fps (NTSC)	২৯.৯৭ fps (NTSC)
+	32-bit Float	৩২-বিট ফ্লোট
+	32-bit Float RGBA (HDR)	৩২-বিট ফ্লোট RGBA (HDR)
+	32-bit Floating Point	৩২-বিট ফ্লোটিং পয়েন্ট
+	3D & Spatial Media	3D ও স্পেশিয়াল মিডিয়া
+	3D LUT / Look	3D LUT / লুক
+	3D Model	3D মডেল
+	44,100 Hz (CD Standard)	৪৪,১০০ Hz (CD স্ট্যান্ডার্ড)
+	48,000 Hz	৪৮,০০০ Hz
+	48,000 Hz (Video Broadcast Standard)	৪৮,০০০ Hz (ভিডিও ব্রডকাস্ট স্ট্যান্ডার্ড)
+	4:3 Standard	৪:৩ স্ট্যান্ডার্ড
+	4K UHD (3840x2160)	4K UHD (৩৮৪০x২১৬০)
+	5.1 Surround	৫.১ সারাউন্ড
+	5.1 Surround (6 Channels)	৫.১ সারাউন্ড (৬ চ্যানেল)
+	60 s est.	আনুমানিক ৬০ সেকেন্ড
+	7.1 / 8-Ch Broadcast	৭.১ / ৮-চ্যানেল ব্রডকাস্ট
+	720p HD (1280x720)	৭২০p HD (১২৮০x৭২০)
+	8 (Maximum Compression)	৮ (সর্বোচ্চ কমপ্রেশন)
+	8 Channels (7.1 / Broadcast)	৮ চ্যানেল (৭.১ / ব্রডকাস্ট)
+	8 Channels (7.1 Surround / Broadcast 8-Track)	৮ চ্যানেল (৭.১ সারাউন্ড / ব্রডকাস্ট ৮-ট্র্যাক)
+	8-bit RGB	৮-বিট RGB
+	8-bit RGBA	৮-বিট RGBA
+	88,200 Hz	৮৮,২০০ Hz
+	90° clockwise	ঘড়ির কাঁটার দিকে ৯০°
+	96,000 Hz (Hi-Res Audio)	৯৬,০০০ Hz (হাই-রেস অডিও)
+	9:16 Vertical (Reels/TikTok)	৯:১৬ ভার্টিক্যাল (Reels/TikTok)
+	[NAME OVERLAY]	[নামের ওভারলে]
+	[SDR CONFORM]	[SDR কনফর্ম]
+	[TIME-CODE OVERLAY]	[টাইমকোড ওভারলে]
+	[VIDEO LIMITER]	[ভিডিও লিমিটার]
+	[WATERMARK]	[ওয়াটারমার্ক]
+	A pure-Rust, universal media transcoding & batch queue system.	পুরোপুরি Rust-এ লেখা, সব ধরনের মিডিয়া ট্রান্সকোড আর ব্যাচ কিউ সিস্টেম।
+	About encoderCraft	encoderCraft সম্পর্কে
+	Activate Workspace	ওয়ার্কস্পেস চালু করুন
+	Add Entire Folder to Queue… (Cmd+Shift+I)	পুরো ফোল্ডার কিউতে যোগ করুন… (Cmd+Shift+I)
+	Add Folder to Queue…	ফোল্ডার কিউতে যোগ করুন…
+	Add Media Files…	মিডিয়া ফাইল যোগ করুন…
+	Add Media Files… (Cmd+I)	মিডিয়া ফাইল যোগ করুন… (Cmd+I)
+	Add Media to Queue	কিউতে মিডিয়া যোগ করুন
+	Add Output Target	আউটপুট টার্গেট যোগ করুন
+	Add output target to selected job(s)	নির্বাচিত জবে আউটপুট টার্গেট যোগ করুন
+	Add Preset as Output	প্রিসেটকে আউটপুট হিসেবে যোগ করুন
+	Add Stitched Sequence…	জোড়া লাগানো সিকোয়েন্স যোগ করুন…
+	Add this preset as an additional output target on selected job(s)	নির্বাচিত জবে এই প্রিসেটকে বাড়তি আউটপুট টার্গেট হিসেবে যোগ করুন
+	Add Watch Folder…	ওয়াচ ফোল্ডার যোগ করুন…
+	Add Your First Watch Folder…	আপনার প্রথম ওয়াচ ফোল্ডার যোগ করুন…
+	Advanced Video Settings	অ্যাডভান্সড ভিডিও সেটিংস
+	Album (xmpDM:album):	অ্যালবাম (xmpDM:album):
+	All batch transcode queue jobs completed successfully!	ব্যাচ ট্রান্সকোড কিউয়ের সব জব সফলভাবে শেষ হয়েছে!
+	All layers	সব স্তর
+	All releases are listed at	সব রিলিজের তালিকা আছে এখানে:
+	All sequences ({count})	সব সিকোয়েন্স ({count})
+	All types	সব ধরন
+	Allow	অনুমতি দিন
+	Appearance & Theme	দৃশ্যরূপ ও থিম
+	Application command {command} is not registered.	অ্যাপ্লিকেশন কমান্ড {command} রেজিস্টার করা নেই।
+	Apply 3D LUT (.cube, .3dl, .look):	3D LUT প্রয়োগ করুন (.cube, .3dl, .look):
+	Apply Preset	প্রিসেট প্রয়োগ করুন
+	Apply Preset to Selected Jobs	নির্বাচিত জবে প্রিসেট প্রয়োগ করুন
+	Apply selected preset to queue (double-click)	নির্বাচিত প্রিসেট কিউতে প্রয়োগ করুন (ডাবল ক্লিক)
+	Approve Lossy Conversion	মান কমে যাওয়া রূপান্তর অনুমোদন করুন
+	Archive (Timestamped)	আর্কাইভ (টাইমস্ট্যাম্পসহ)
+	Archive (timestamped)	আর্কাইভ (টাইমস্ট্যাম্পসহ)
+	Artist / Creator (dc:creator):	শিল্পী / নির্মাতা (dc:creator):
+	Assigned Preset	নির্ধারিত প্রিসেট
+	Audio (Full Fidelity Broadcast)	অডিও (পূর্ণ মানের ব্রডকাস্ট)
+	Audio Channels	অডিও চ্যানেল
+	Audio Codec:	অডিও কোডেক:
+	Audio Format & Channels	অডিও ফরম্যাট ও চ্যানেল
+	Audio Formats	অডিও ফরম্যাট
+	Audio Master Clock & Channels	অডিও মাস্টার ক্লক ও চ্যানেল
+	Audio:	অডিও:
+	Auto (Default)	অটো (ডিফল্ট)
+	Auto Computer Shutdown	কম্পিউটার নিজে থেকে বন্ধ
+	Auto-Encode: Active	অটো-এনকোড: চালু
+	Auto-Encode: Paused	অটো-এনকোড: থামানো
+	Auto-Rename Collisions	একই নামের সংঘাতে নিজে থেকে নাম বদল
+	Auto-start queue when media is added	মিডিয়া যোগ হলে কিউ নিজে থেকে শুরু হবে
+	Automatically append unique increment counters (_1, _2) to colliding destinations	একই নামের গন্তব্যের শেষে নিজে থেকে আলাদা ক্রমিক সংখ্যা (_1, _2) যোগ করুন
+	Automatically encode watch folders	ওয়াচ ফোল্ডার নিজে থেকে এনকোড করুন
+#	B:	
+	Back	পেছনে
+	Background:	পটভূমি:
+	Basic Video Settings	সাধারণ ভিডিও সেটিংস
+	Bicubic (Catmull-Rom)	বাইকিউবিক (Catmull-Rom)
+	Bilinear	বাইলিনিয়ার
+	Bitrate [kbps]:	বিটরেট [kbps]:
+	Bitrate Encoding:	বিটরেট এনকোডিং:
+	Bitrate Settings	বিটরেট সেটিংস
+	Blend frames	ফ্রেম মিশিয়ে দিন
+	Bob (duplicate)	Bob (ডুপ্লিকেট)
+	Both (H + V)	দুটোই (H + V)
+	Broadcast & Production	ব্রডকাস্ট ও প্রোডাকশন
+	Broadcast Video Limiter	ব্রডকাস্ট ভিডিও লিমিটার
+	Broadcast Wave Format (BEXT chunk)	ব্রডকাস্ট ওয়েভ ফরম্যাট (BEXT চাঙ্ক)
+	Burn Captions into Video (Open Captions)	ক্যাপশন ভিডিওতে বসিয়ে দিন (ওপেন ক্যাপশন)
+	by {developer}	{developer}-এর তৈরি
+#	CAD	
+	CAD Layers	CAD স্তর
+	Cancel Shutdown	শাটডাউন বাতিল করুন
+	Canceled	বাতিল হয়েছে
+	Cancelled	বাতিল হয়েছে
+	Cannot apply video presets to audio-only files (MP3/WAV/FLAC)	শুধু অডিও ফাইলে (MP3/WAV/FLAC) ভিডিও প্রিসেট প্রয়োগ করা যায় না
+	Cannot apply video presets to Document / Vector files without rasterization	র‍্যাস্টারাইজ না করে ডকুমেন্ট / ভেক্টর ফাইলে ভিডিও প্রিসেট প্রয়োগ করা যায় না
+	Cannot auto-update this installation type. Please download manually.	এই ধরনের ইনস্টলেশন নিজে থেকে আপডেট করা যায় না। দয়া করে নিজে ডাউনলোড করুন।
+	Caption File:	ক্যাপশন ফাইল:
+	Captions	ক্যাপশন
+	CBR (Constant Bitrate)	CBR (স্থির বিটরেট)
+	Center (1:1)	মাঝে (১:১)
+	Change Output…	আউটপুট বদলান…
+	Channels:	চ্যানেল:
+	Check Again	আবার চেক করুন
+	Check for Updates…	আপডেট চেক করুন…
+	Check Now	এখনই চেক করুন
+	Checking for updates…	আপডেট চেক করা হচ্ছে…
+	Choose Destination Directory	গন্তব্য ফোল্ডার বেছে নিন
+	Choose Stitched Output File	জোড়া লাগানো আউটপুট ফাইল বেছে নিন
+#	Clean-Room Adobe Media Encoder Parity	
+	Clear filter	ফিল্টার মুছুন
+	Clear Finished	শেষ হওয়াগুলো মুছুন
+	Clear Finished Jobs	শেষ হওয়া জব মুছুন
+	Clear In/Out mark points (Alt+X)	ইন/আউট মার্ক পয়েন্ট মুছুন (Alt+X)
+	Clear Log	লগ মুছুন
+	Click to choose preset; double-click for settings	প্রিসেট বেছে নিতে ক্লিক করুন; সেটিংসের জন্য ডাবল ক্লিক করুন
+	Clip	ক্লিপ
+	Clip Level:	ক্লিপ লেভেল:
+	Clips in Sequence Order ({count})	সিকোয়েন্সের ক্রমে ক্লিপ ({count})
+	Closed Captions & Subtitles	ক্লোজড ক্যাপশন ও সাবটাইটেল
+	Codec Providers	কোডেক প্রোভাইডার
+	Command '{command}' failed: {error}	'{command}' কমান্ড ব্যর্থ হয়েছে: {error}
+	Command '{command}' has no engine binding.	'{command}' কমান্ডের সাথে কোনো ইঞ্জিন যুক্ত নেই।
+	Command '{command}' returned an invalid job specification: {error}	'{command}' কমান্ড একটি ভুল জব স্পেসিফিকেশন ফেরত দিয়েছে: {error}
+	Completed	শেষ হয়েছে
+	Completed and failed batch jobs will appear here.	শেষ হওয়া আর ব্যর্থ ব্যাচ জব এখানে দেখাবে।
+	Composer / Songwriter (xmpDM:composer):	সুরকার / গীতিকার (xmpDM:composer):
+	Composition	কম্পোজিশন
+	Configure destination and order for stitched sequence transcode:	জোড়া লাগানো সিকোয়েন্স ট্রান্সকোডের গন্তব্য আর ক্রম ঠিক করুন:
+	Confirm starting with duplicate destinations?	একই গন্তব্য একাধিকবার রেখেই শুরু করবেন?
+	Consecutive B-Frames:	পরপর B-ফ্রেম:
+	Constant Quality	স্থির মান
+	Container:	কনটেইনার:
+	Conversion refused; choice saved for these format pairs.	রূপান্তর বাতিল; এই ফরম্যাট জোড়াগুলোর জন্য পছন্দটি সেভ হয়েছে।
+	Conversion refused; job was not queued.	রূপান্তর বাতিল; জবটি কিউতে যোগ হয়নি।
+	Copy formatted log text to clipboard	ফরম্যাট করা লগ টেক্সট ক্লিপবোর্ডে কপি করুন
+	Copy Output Path	আউটপুটের পাথ কপি করুন
+	Copy Report	রিপোর্ট কপি করুন
+	Copy Source Path	সোর্সের পাথ কপি করুন
+	Copy to Clipboard	ক্লিপবোর্ডে কপি করুন
+	Copy width, height, and frame rate directly from the source media	সোর্স মিডিয়া থেকে সরাসরি প্রস্থ, উচ্চতা আর ফ্রেম রেট কপি করুন
+	Copyright Notice (dc:rights):	কপিরাইট নোটিশ (dc:rights):
+	Could not add watch folder: {error}	ওয়াচ ফোল্ডার যোগ করা যায়নি: {error}
+	Could not clear log: {error}	লগ মোছা যায়নি: {error}
+	Could not export job settings: {error}	জব সেটিংস এক্সপোর্ট করা যায়নি: {error}
+	Could not list presets: {error}	প্রিসেটের তালিকা দেখানো যায়নি: {error}
+	Could not load favorites: {error}	প্রিয় ফোল্ডার লোড করা যায়নি: {error}
+	Could not load preferences: {error}	পছন্দ লোড করা যায়নি: {error}
+	Could not load the encoding log: {error}	এনকোডিং লগ লোড করা যায়নি: {error}
+	Could not load watch folders: {error}	ওয়াচ ফোল্ডার লোড করা যায়নি: {error}
+	Could not open {url}: {error}	{url} খোলা যায়নি: {error}
+	Could not prepare stitched job: {error}	জোড়া লাগানো জব তৈরি করা যায়নি: {error}
+	Could not queue job: {error}	জব কিউতে যোগ করা যায়নি: {error}
+	Could not save conversion choice: {error}	রূপান্তরের পছন্দ সেভ করা যায়নি: {error}
+	Could not save favorite folders: {error}	প্রিয় ফোল্ডার সেভ করা যায়নি: {error}
+	Could not save keyboard shortcuts: {error}	কীবোর্ড শর্টকাট সেভ করা যায়নি: {error}
+	Could not save preferences: {error}	পছন্দ সেভ করা যায়নি: {error}
+	Could not save watch folders: {error}	ওয়াচ ফোল্ডার সেভ করা যায়নি: {error}
+	Could not save workspaces: {error}	ওয়ার্কস্পেস সেভ করা যায়নি: {error}
+	Could not show the log files: {error}	লগ ফাইল দেখানো যায়নি: {error}
+	Could not update job: {error}	জব আপডেট করা যায়নি: {error}
+	Couldn't start the update ({error})	আপডেট শুরু করা যায়নি ({error})
+	CPU threads	CPU থ্রেড
+	Create a new folder in this directory	এই ফোল্ডারে একটি নতুন ফোল্ডার তৈরি করুন
+	Create custom encoding preset	কাস্টম এনকোডিং প্রিসেট তৈরি করুন
+	Create Encoding Preset…	এনকোডিং প্রিসেট তৈরি করুন…
+	Create New Folder	নতুন ফোল্ডার তৈরি করুন
+	Created	তৈরি হয়েছে
+	Custom Audio	কাস্টম অডিও
+	Custom Codec	কাস্টম কোডেক
+	Custom Export Settings…	কাস্টম এক্সপোর্ট সেটিংস…
+	Custom Export Settings… (Cmd+E)	কাস্টম এক্সপোর্ট সেটিংস… (Cmd+E)
+	Custom target directory	কাস্টম টার্গেট ফোল্ডার
+	Date Modified	পরিবর্তনের তারিখ
+	Default Channels:	ডিফল্ট চ্যানেল:
+	Default Output Directory:	ডিফল্ট আউটপুট ফোল্ডার:
+	Default Sample Rate:	ডিফল্ট স্যাম্পল রেট:
+	Deinterlace:	ডি-ইন্টারলেস:
+	Delete Preset	প্রিসেট মুছুন
+	Delete Source	সোর্স মুছুন
+	Delete source	সোর্স মুছুন
+	Delete the selected user preset	নির্বাচিত ইউজার প্রিসেট মুছুন
+	Delete watch folder	ওয়াচ ফোল্ডার মুছুন
+	Deleted '{name}'	'{name}' মুছে ফেলা হয়েছে
+#	Description (dc:description):	
+#	Designed for seamless ArtCraft upstream integration.	
+#	Desktop	
+#	Destination Collision: {count} output path(s) will overwrite each other!	
+#	Destination Folder:	
+#	Destination Output File:	
+#	Detected Device: {device}	
+#	Disable	
+#	Disabled: Preset is incompatible with source media stream type	
+#	Discrete 8-Ch	
+#	Discrete Mono Channels (_Stem_L, _Stem_R.wav)	
+#	Discrete Mono Tracks	
+#	Do Nothing	
+#	Document & Publishing	
+#	Don't ask again for these exact format pairs	
+#	Downloads	
+#	Drag and drop media files, use File > Add Media Files…, or pick from Presets to begin.	
+#	Drive {name}	
+#	Drives & Volumes	
+#	Drop compatible provider bundles into ~/.config/encodercraft/providers/ to install.	
+#	Drop media onto the workspace to add it to the queue.	
+#	Duplicate output target	
+#	Duplicate Selected	
+#	Duplicate selected job(s) (Cmd+D)	
+#	EBU R128 / ITU-R BS.1770 Loudness Normalization	
+#	Effects, Overlays & 3D LUTs	
+#	Elapsed {time}	
+#	Enabled Providers ({count}):	
+#	encoderCraft has no settings folder here, so it keeps no log files.	
+#	encoderCraft on GitHub	
+#	encoderCraft Preferences	
+#	Encoding	
+#	Encoding Activity Log	
+#	Erase all transcode log entries	
+#	Error: {error}	
+#	Est. File Size: {size} MB ({duration} at {bitrate} kbps)	
+#	ETA	
+#	Export Audio	
+#	Export External Sidecar .xmp File	
+#	Export Job Settings	
+#	Export Preset:	
+#	Export Presets	
+#	Export Settings	
+#	Export Settings…	
+#	Export Settings… (Cmd+E)	
+#	Export user presets as an encoderCraft preset bundle	
+#	Export Video	
+#	Exported job settings to {path}	
+#	Exported {count} preset(s)	
+#	External out-of-process codec engines. Providers run in isolated processes with explicit user enablement (ADR 0002).	
+#	Failed	
+#	Failed to create folder: {error}	
+#	Failure detail: {error}	
+#	Favorite Folder failed: {error}	
+#	Favorite Folder returned invalid data: {error}	
+#	Fill (crop)	
+#	Filter:	
+#	Fit (letterbox)	
+#	FLAC Compression Level:	
+#	Flip:	
+#	Focus Next Panel	
+#	Focus Previous Panel	
+#	Folder Name:	
+#	Format Guard: {warning}	
+#	Forward	
+#	Found & queued {count} settled media files.	
+#	Frame Rate	
+#	Frame Rate (fps):	
+#	Frame Size	
+#	Frame Width:	
+#	Frame-rate conversion:	
+#	frames	
+#	From F{frame}	
+#	Full source	
+#	General Options	
+#	Generate Sidecar File	
+#	Genre (xmpDM:genre):	
+#	GitHub's request limit was reached. Try again later.	
+#	GPU Memory / VRAM Budget:	
+#	Hardware Acceleration (VideoToolbox / NVENC / VA-API)	
+#	Hardware codecs	
+#	Hardware encoder	
+#	High Contrast	
+#	Horizontal (mirror)	
+#	ICC Profile	
+#	ICC Profile (.icc, .icm):	
+#	Image File (.png, .jpg, .webp):	
+#	Image Layers	
+#	Image Quality (1-100):	
+#	Image Watermark Overlay	
+#	Immediately scan watch folders for settled media files	
+#	Import an encoderCraft preset bundle (.json)	
+#	Import Presets	
+#	Imported {count} preset(s)	
+#	In {number}	
+#	In {time}	
+#	In/Out Range	
+#	In/Out Range: {range}\nTrimmed Duration: {duration}	
+#	Include Source File Name	
+#	Includes standard SMPTE timecode & originator metadata	
+#	Increment output file names if file exists	
+#	Inspect Export Settings	
+#	Inspect Settings…	
+#	Installing…	
+#	Integrated Target (LUFS):	
+#	Interface Theme:	
+#	Invalid range	
+#	IRE 100 (Broadcast Legal)	
+#	IRE 103 (Permissive Studio)	
+#	ISO 21496-1 HDR Gain Map Tone Mapping	
+#	ISRC Code (xmpDM:ISRC):	
+#	Job & Dublin Core / Adobe XMP Metadata	
+#	Joint Stereo (Standard)	
+#	Keyboard shortcuts restored to defaults.	
+#	Keyframe Distance (GOP):	
+#	L:	
+#	Lanczos 3	
+#	Largest frame	
+#	Leave in place	
+#	Lip-Sync / Audio Delay:	
+#	Local Storage	
+#	Lock Aspect Ratio (16:9)	
+#	Log folder	
+#	Lossy conversion approved and queued.	
+#	Lossy conversion approved; job settings updated.	
+#	Loudness	
+#	Lower Field First	
+#	Margins:	
+#	Mark in-point for transcode range (I)	
+#	Mark out-point for transcode range (O)	
+#	Match Source	
+#	Match System	
+#	Match System ({language})	
+#	Matrix Cross-Routing (Output Channels x Input Channels):	
+#	Media & Storage	
+#	Media Browser	
+#	Media Browser Columns	
+#	Memory & Performance	
+#	minutes	
+#	Mono (1 Channel)	
+#	Mono (1.0)	
+#	Move earlier in sequence	
+#	Move failed: {error}	
+#	Move later in sequence	
+#	Move Selected Down	
+#	Move Selected Up	
+#	Move to /Source/	
+#	Move to _errors	
+#	Move to _processed	
+#	Move to Parent Folder	
+#	Movies	
+#	Multichannel Audio Stems:	
+#	Multichannel Matrix Routing Grid	
+#	Music	
+#	Name Overlay (Dailies Burn-In)	
+#	Nearest frame	
+#	New Folder…	
+#	New Name:	
+#	nits (SDR standard: 100)	
+#	No control channel: {error}	
+#	No default layout is available for workspace '{name}'.	
+#	No external codec providers currently enabled.	
+#	No job selected for inspection.	
+#	No layers were found in this source.	
+#	No matching log entries found for current filter.	
+#	No matching presets found.	
+#	No media item is available to add.	
+#	No pages were found in this source.	
+#	No sequences were found in this source.	
+#	No transcode events logged yet.	
+#	No Watch Folders Configured	
+#	No workspace is available.	
+#	None (Master Mix Only)	
+#	None yet	
+#	Not assigned	
+#	Not currently encoding.	
+#	of {total}	
+#	Off (progressive)	
+#	Open Encoding Activity Log (Cmd+L)	
+#	Open Folder	
+#	Open Folder failed: {error}	
+#	Open Folder returned no folder path.	
+#	Operating system	
+#	Opus Application:	
+#	Out {number}	
+#	OUTPUT	
+#	Output Destination	
+#	Output File	
+#	Output Name:	
+#	Output Path	
+#	Output Preview with Target Scaling	
+#	Output Target Presets (1-to-N Routing):	
+#	Page Range	
+#	Pages {first}–{last}	
+#	Parallel render concurrency:	
+#	Parent folder	
+#	Pause active encode	
+#	Pause Queue	
+#	Paused	
+#	Pictures	
+#	Pixel Format & Depth:	
+#	Planar YUV 4:2:0 (8-bit Standard)	
+#	Planar YUV 4:2:0 10-bit (HDR10/HEVC Main 10)	
+#	Planar YUV 4:2:2 (8-bit Broadcast)	
+#	Planar YUV 4:2:2 10-bit (ProRes 422/Broadcast)	
+#	Planar YUV 4:4:4 12-bit (ProRes 4444 Master)	
+#	Play chime when finished encoding	
+#	Play in Default Media Player	
+#	Post-Action	
+#	Post-Encode Action:	
+#	Prefix:	
+#	Preset Browser	
+#	Preset bundle	
+#	Preset is incompatible with the selected source media.	
+#	Preset list returned invalid data: {error}	
+#	Preset Name	
+#	Press a key…	
+#	Prevent overwriting by appending incremental suffix	
+#	Preview Monitor	
+#	Proceed Anyway	
+#	Profile:	
+#	Provider Directories	
+#	Publish	
+#	Publish & Post-Encode Actions	
+#	Pure Rust · Memory Safe · Parity Ready	
+#	Queue	
+#	Queue Columns	
+#	Queue item '{job}' is no longer available.	
+#	Queue: {jobs} jobs ({finished} finished) · Watch Folders: {watching} active	
+#	Queued	
+#	Queued {queued} of {count} settled files; {failed} could not be queued. First error: {error}	
+#	Quit encoderCraft	
+#	R:	
+#	Range: 0 – frame {last}	
+#	Range: Entire Sequence	
+#	Range: Frame {first} – Frame {last}	
+#	Range: In @ frame {frame}	
+#	Refuse	
+#	Release Notes	
+#	Remaining {time}	
+#	Remove completed items from queue on exit	
+#	Remove finished jobs from queue	
+#	Remove from Favorites	
+#	Remove output target	
+#	Remove Selected	
+#	Remove selected job(s) (Delete)	
+#	Remove selected watch folder	
+#	Remove target	
+#	Rename failed: {error}	
+#	Rename Item	
+#	Rename Workspace	
+#	Rename Workspace…	
+#	Rename… (F2)	
+#	Renderer Backend:	
+#	Renderer:	
+#	Rendering & Hardware Acceleration	
+#	Replace target preset on selected job(s)	
+#	Reset Keyboard Shortcuts	
+#	Reset Range (Alt+X)	
+#	Reset Selected	
+#	Reset selected job(s) back to Ready	
+#	Reset to Default	
+#	Reset to Default Columns	
+#	Reset to Defaults	
+#	Reset Workspace	
+#	Restart to Update	
+#	Reveal in File Manager	
+#	Reveal in Finder / Explorer	
+#	Reveal Log Files…	
+#	Reveal Output in File Manager	
+#	Reveal Source in File Manager	
+#	RF64 Large File Support (>4GB)	
+#	Same as source directory	
+#	Sample Rate:	
+#	Sample Size / Bit Depth:	
+#	Save & Apply	
+#	Save and Update	
+#	Save or close your open work first; the update restarts the app.	
+#	Save Workspace As	
+#	Save Workspace As…	
+#	Saving your work…	
+#	Scale filter:	
+#	Scale mode:	
+#	Scan error: {error}	
+#	Scan Now	
+#	SDR Conform (Tone-map HDR10 / HLG to Rec.709)	
+#	Search by clip, preset, or status…	
+#	Search presets…	
+#	Segment	
+#	Select All Jobs	
+#	Select an incoming directory to monitor	
+#	Select Change, then press the shortcut you want.	
+#	Select Clips to Stitch Together	
+#	Select Default Output Directory	
+#	Select Directory to Watch	
+#	Select Folder to Add to Queue	
+#	Select Media Files	
+#	Select Output Directory	
+#	Select Target Output Subdirectory	
+#	Select Watch Folder to Monitor	
+#	Sequence / Composition	
+#	Set Destination Directory…	
+#	Set In (I)	
+#	Set Out (O)	
+#	Set Panel Visibility	
+#	Shortcut recording cancelled.	
+#	Show Encoding Log…	
+#	Showing the first 20000 items of this folder	
+#	Shut down the computer when the queue finishes	
+#	Shut the computer down 60 seconds after the queue finishes; you can cancel the countdown	
+#	Shutdown failed	
+#	Social Media	
+#	Soft Knee:	
+#	SOURCE	
+#	Source Archiving / Post-Action:	
+#	Source Clip	
+#	Source Cropping	
+#	Source Name	
+#	Source Preview (Loading / Standby)	
+#	Source Properties…	
+#	Source Timecode (e.g. 01:00:00:00)	
+#	Split Compare	
+#	Split Screen Compare (Source vs Output)	
+#	Split:	
+#	Start Queue	
+#	Start Queue (Enter)	
+#	Start queue automatically when idle for	
+#	Start the queue knowing these outputs will overwrite each other	
+#	Start Timecode:	
+#	Stereo (2 Channels)	
+#	Stereo (2.0)	
+#	Stereo Channel Pairs (_Stems_Ch1-2.wav)	
+#	Stereo Mode:	
+#	Stereo Pairs	
+#	Still Image & Sequences	
+#	Still Image Settings	
+#	Stitch into Queue	
+#	Stitch Selected Clips into Sequence	
+#	Stitch Selected Clips…	
+#	Stitched Sequence	
+#	Stop batch queue (Esc)	
+#	Stop Queue	
+#	stops	
+#	Subfolder…	
+#	Submitting Application:	
+#	Suffix:	
+#	System Compatibility Report	
+#	System Compatibility Report…	
+#	System Presets	
+#	T:	
+#	Target Bitrate	
+#	Target Bitrate [Mbps]:	
+#	Target Display Headroom:	
+#	Target Peak Luminance:	
+#	Target Rate	
+#	Text Opacity:	
+#	That key cannot be used as a shortcut.	
+#	The file dialog couldn't be shown: {error}	
+#	The queue has finished. This computer shuts down in {seconds} s.	
+#	The transcode queue is empty.	
+#	The update check failed.	
+#	The update could not be installed: {reason}	
+#	The update failed unexpectedly.	
+#	The update is installed. Close {app} to finish; it restarts by itself.	
+#	The update stopped unexpectedly.	
+#	Theme: Dark	
+#	Theme: High Contrast	
+#	Theme: Light	
+#	Theme: Match System	
+#	There is no log folder at {path} yet.	
+#	This action requires a media-item context menu.	
+#	This action requires a queue-row context menu.	
+#	This build includes English only.	
+#	This output requires irreversible video changes:	
+#	This project has several sequences; pick one or all are exported.	
+#	Thumbnail View	
+#	Time Offset:	
+#	Timecode Overlay (SMPTE Burn-In)	
+#	Title (dc:title):	
+#	to	
+#	Toggle background auto-encode	
+#	Toggle category	
+#	Toggle Favorite	
+#	Toggle Focused Panel	
+#	Toggle output targets	
+#	Toggle System Presets	
+#	Toggle User Presets	
+#	Track Layout:	
+#	Track Number (xmpDM:trackNumber):	
+#	Trimmed Length	
+#	True Peak Ceiling:	
+#	Update and Restart	
+#	Update available	
+#	Update ready. Close {app} to install it.	
+#	Updates have not been checked yet.	
+#	Upper Field First	
+#	Use the system title bar (applies after restart)	
+#	User Presets & Groups	
+#	User-Installable Codec Providers	
+#	VBR, 1 Pass	
+#	VBR, 2 Pass	
+#	Vector	
+#	Vector & Drafting	
+#	Video Codec	
+#	Video:	
+#	Videos	
+#	Warning: this output path is shared by another job and will be overwritten!	
+#	Watch folder added. Files dropped here will be automatically encoded.	
+#	Watch Folder Details:	
+#	Watch folder removed.	
+#	Watch Folders	
+#	Watch folders automatically detect, settle, and encode files dropped into monitored directories.	
+#	Watch scan complete: no new settled files.	
+#	Watched Folder	
+#	WAV/BWF Format Options:	
+#	Web Video & Streaming	
+#	What's New	
+#	workers	
+#	Workspace name	
+#	Year (xmpDM:releaseDate):	
+#	{app} updated to {version}.	
+#	{app} {running} follows the version chosen in the launcher, so it does not update itself.	
+#	{app} {running} is the newest version.	
+#	{app} {version} is available. You have {running}.	
+#	{count} entries recorded	
+#	{done} of {total} items processed	
+#	{items} ({selected} selected)	
+#	{label} set to {shortcut}.	
+#@plural	{n} frame|{n} frames	
+#@plural	{n} page|{n} pages	
+#	{percent}% Out	
+#	↳ Clip #{number}: {name}	
+#	↳ Target #{number}	
+#	⚙ Columns ▾	
+#	⚠ Duplicate	
+#	✂ Crop Tool	
