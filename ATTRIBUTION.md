@@ -250,6 +250,13 @@ native-speaker review is recorded. The original translator credits above are unc
 The same contributor also corrected the Romanian `Choose List Item` label in a follow-up,
 with OpenAI Codex assistance; that revised entry was explicitly approved by the contributor.
 
+## Russian translations (craft-i18n#382)
+
+Viacheslav Revin (@supersfera-online) contributed Russian (`ru`) catalogs and additions in
+`locales/ru/cadcraft.tsv`, `locales/ru/common.tsv`, `locales/ru/pdfcraft.tsv`,
+`locales/ru/photocraft.tsv`, and `locales/ru/wordcraft.tsv`. The translations were drafted with AI assistance from the plain
+meaning of the English source strings and reviewed by a native Russian speaker (@supersfera-online).
+
 ## WordCraft: Arabic rows for picture, cross-reference and recovery strings
 
 37 Arabic (`ar`) rows for current WordCraft strings that had no Arabic row yet (Picture Format
