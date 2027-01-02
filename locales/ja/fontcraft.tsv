@@ -436,7 +436,7 @@
 	Tables, prices, timers and any numbers that change in place or must align.	表、価格、タイマーなど、その場で変わる数字や桁を揃えたい数字。
 	Draws zero with a slash or a dot, so it can't be taken for the capital O.	ゼロにスラッシュまたは点を付け、大文字の O と区別できるようにします。
 	Codes, serial numbers and data where 0 and O must be told apart.	コード、シリアル番号、データなど、0 と O を区別したい場面。
-	Turns figures around a slash, such as 1/2, into one fraction with a small numerator and denominator.	3/4 のようにスラッシュで区切られた数字を、小さな分子と分母による 1 つの分数にします。
+	Turns figures around a slash, such as 1/2, into one fraction with a small numerator and denominator.	1/2 のようにスラッシュで区切られた数字を、小さな分子と分母による 1 つの分数にします。
 	Recipes, measurements and any text that writes fractions with a slash.	レシピ、寸法など、スラッシュで分数を書くテキスト。
 	Sets figures as the small figures that stand above a fraction bar.	分数線の上に置く小さな数字にします。
 	Building fractions by hand, together with denominators.	分母と組み合わせて分数を手作業で組むとき。
@@ -746,7 +746,7 @@
 	Import the font as a duplicate	フォントを重複として読み込む
 	Replace the font in the import folder with the new one	読み込み先フォルダーのフォントを新しいもので置き換える
 	Skip the font	フォントをスキップする
-	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen FontCraft asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.	「同じ場所から」とは、読み込むファイルが、ライブラリのフォルダーや読み込み先フォルダー内のフォントなど、ライブラリが既に読み込んでいるファイルそのものであることを指します。「既にライブラリにある」とは、ライブラリに同じフォントが別のファイルとしてあることを指します。内容が同じか、PostScript 名とバージョンが同じ場合です。\n FontCraft が確認するとき、上の選択が質問に既定として表示されます。置き換えで上書きされるのは読み込み先フォルダー内のファイルだけで、ほかの場所にあるフォントファイルは変更されません。
+	“From the same place” means the file you import is the very file the library already reads, such as a font in one of your library folders or in the import folder. “Already in the library” means the library has the same font in another file: the same content, or the same PostScript name and version.\nWhen FontCraft asks, the choice above is ready in the question. Replace only writes over files in the import folder; your own font files elsewhere are never changed.	「同じ場所から」とは、読み込むファイルが、ライブラリのフォルダーや読み込み先フォルダー内のフォントなど、ライブラリが既に読み込んでいるファイルそのものであることを指します。「既にライブラリにある」とは、ライブラリに同じフォントが別のファイルとしてあることを指します。内容が同じか、PostScript 名とバージョンが同じ場合です。\nFontCraft が確認するとき、上の選択が質問に既定として表示されます。置き換えで上書きされるのは読み込み先フォルダー内のファイルだけで、ほかの場所にあるフォントファイルは変更されません。
 	Imported {date}	{date} に読み込み
 @plural	{n} font you are importing is already in the library from the same place.|{n} fonts you are importing are already in the library from the same place.	読み込もうとしている {n} 個のフォントは、同じ場所から既にライブラリにあります。
 	What to do with the fonts from the same place	同じ場所のフォントの扱い
@@ -909,9 +909,9 @@
 	Remove all	すべて削除
 	Upstream: {url}	配布元: {url}
 	Show licence text	ライセンス文を表示
-	Show notice	通知を表示
+	Show notice	帰属情報を表示
 	Licence text	ライセンス文
-	Notice	通知
+	Notice	帰属情報
 	Loading…	読み込み中…
 	Install {style}	{style} をインストール
 	Remove {style}	{style} を削除
@@ -979,3 +979,127 @@
 @id	fontDetails.scripts	文字体系
 @id	common.cancel	キャンセル
 @id	common.close	閉じる
+
+# Japanese rows added for fontcraft (native review; see ATTRIBUTION.md).
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	追加するソースは審査されていません。信頼できるインデックスだけを追加してください。その場合も、すべてのフォントは使用前にインデックスと照合されます。
+	Add a source	ソースを追加
+	Added. It downloads once downloads are allowed.	追加しました。このソースは、ダウンロードを許可すると取得されます。
+	Allow downloads to update	更新するにはダウンロードを許可してください
+	Changed since added	追加後に変更あり
+	Clear Search	検索をクリア
+	Currency	通貨記号
+	Downloading the sources…	ソースをダウンロード中…
+	Font sources	フォントソース
+	Index address	インデックスのアドレス
+	Installed from {source}	{source} からインストール済み
+	Loading fonts…	フォントを読み込み中…
+	Math Symbols	数学記号
+	Numbers	数字
+	Recently Used	最近使用したもの
+	Remove {source}	{source} を削除
+	Show Details	詳細を表示
+	Slant	傾斜
+	Smaller	小さく
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	このアドレスのインデックスは、最初にダウンロードしたものと異なります。ここからインストールする前にソースを確認してください。
+	The source couldn't be added: {error}	ソースを追加できませんでした: {error}
+	The source couldn't be removed: {error}	ソースを削除できませんでした: {error}
+	Update sources	ソースを更新
+@plural	{n} glyph|{n} glyphs	{n} 個の字形
+	About FontCraft	FontCraft について
+	Activate Many Fonts	多数のフォントを有効化
+@plural	Activate {n} font at once?|Activate {n} fonts at once?	{n} 件のフォントを一度に有効化しますか?
+@plural	Activate {n} Font|Activate {n} Fonts	{n} 件のフォントを有効化
+	Alternates for Selection	選択範囲の代替字形
+	Bigger	大きく
+	Browse Free Fonts	無料フォントを探す
+	changed {date}	{date} に変更
+	Clean Font Caches…	フォントキャッシュを削除…
+	Clear Comparison	比較をクリア
+	Close Comparison	比較を閉じる
+	Close Details	詳細を閉じる
+	Copy Family Name	ファミリー名をコピー
+	Couldn't replace	置き換えられませんでした
+	Delete Fonts	フォントを削除
+	Delete Ticked Copies…	チェックしたコピーを削除…
+@plural	Delete {n} duplicate font file?|Delete {n} duplicate font files?	重複したフォントファイル {n} 件を削除しますか?
+@plural	Delete {n} Ticked File…|Delete {n} Ticked Files…	チェックしたファイル {n} 件を削除…
+@plural	Deleted {n} file.|Deleted {n} files.	{n} 件のファイルを削除しました。
+	Duplicate Files…	重複ファイル…
+	Duplicates	重複
+	Edit Rules…	ルールを編集…
+	Edit text to insert glyphs	グリフを挿入するテキストを編集
+	Every app that lists fonts will load them all, which can make those apps slower to start. You can deactivate them again at any time.	フォントを一覧表示するすべてのアプリがそれらをすべて読み込むため、起動が遅くなる場合があります。いつでも無効化できます。
+	Export Collection…	コレクションを書き出す…
+	Folders rescanned	フォルダーを再スキャンしました
+@id	fontDetails.couldntUpdateSystemFonts	システムフォントを更新できませんでした
+@id	fontDetails.defaultStyle	標準
+@id	fontDetails.installAllApps	すべてのアプリ用にインストール
+@id	fontDetails.installCraftApps	Craft アプリ用のみにインストール
+@id	fontDetails.progressUnknown	{what}…
+@id	fontDetails.updatingSystemFonts	システムフォントを更新中
+@id	fontLibrary.tagScript	スクリプト体
+	Fonts that are in your library's folders more than once: the same font in several files, for example in two project folders. Tick the copies you want to delete. Fonts installed on this computer are not listed.	ライブラリのフォルダー内に複数あるフォントです。同じフォントが複数のファイルにある場合（例: 2 つのプロジェクトフォルダー内）が該当します。削除するコピーにチェックを入れてください。このコンピューターにインストール済みのフォントは表示されません。
+	Fonts you import are copied into this folder. A folder outside the library is added to it.	取り込んだフォントはこのフォルダーにコピーされます。ライブラリ外のフォルダーはライブラリに追加されます。
+@id	fontsBrowse.cards	ファミリー
+@id	fontsBrowse.filters	絞り込み
+@id	fontsBrowse.systemFonts	システムフォント
+@id	fontsBrowse.tabs	タブ
+@id	fontsPanel.panel	フォント
+	Forget Missing Fonts	見つからないフォントを忘れる
+@plural	From your folders: {n} file|From your folders: {n} files	フォルダー内: {n} 件のファイル
+	glyph {gid}  ·  {count}	グリフ {gid}  ·  {count}
+	Import Fonts…	フォントを取り込む…
+	Letterlike Symbols	文字様記号
+	Move Earlier in Comparison	比較で前へ移動
+	Move Later in Comparison	比較で後へ移動
+	Move to Trash…	ごみ箱へ移動…
+	Next Family	次のファミリー
+	Next Tab	次のタブ
+	No font is in your library's folders more than once.	ライブラリのフォルダー内に重複しているフォントはありません。
+	Nothing was deleted: active fonts in these files can't be deactivated now. {reason}	何も削除されませんでした: これらのファイル内の有効なフォントを現在無効化できません。{reason}
+	Nothing was deleted: the last deletion is still under way.	何も削除されませんでした: 前回の削除がまだ進行中です。
+	Nothing was deleted: the ticked files hold the last copy of {fonts}.	何も削除されませんでした: チェックしたファイルに {fonts} の最後のコピーが含まれています。
+	Nothing was deleted: these files are not fonts in your library's folders: {files}	何も削除されませんでした: これらのファイルはライブラリのフォルダー内のフォントではありません: {files}
+	Optical size	オプティカルサイズ
+	Previous Family	前のファミリー
+	Previous Tab	前のタブ
+	Print Glyphs…	グリフを印刷…
+	Print Specimen…	見本を印刷…
+	Remove from Comparison	比較から外す
+	Replace the file in the standard folder	標準フォルダー内のファイルを置き換える
+	Replacing	置き換え中
+	Rescan Folders	フォルダーを再スキャン
+	Rescanning folders…	フォルダーを再スキャン中…
+	Reset Preview	プレビューをリセット
+	Resolve Duplicates…	重複を解決…
+	Retry Failed Fonts	失敗したフォントを再試行
+	Save Glyphs as PDF…	グリフを PDF として保存…
+	Show Alternates	代替字形を表示
+	Show Comparison	比較を表示
+	Show Filters	絞り込みを表示
+	Show Sidebar	サイドバーを表示
+	Show Them	表示する
+	Show {file} in its folder	{file} をフォルダーで表示
+	Standard font folder	標準フォントフォルダー
+	Superscripts and Subscripts	上付き文字と下付き文字
+	The language of the menus, buttons and messages. Automatic follows the system's language.	メニュー、ボタン、メッセージの言語です。「自動」はシステムの言語に従います。
+	The ticked files hold the last copy of {fonts}. Untick one copy of each to keep it.	チェックしたファイルに {fonts} の最後のコピーが含まれています。各フォントのコピーを 1 つ残すには、そのチェックを外してください。
+	These files are deleted from your disk permanently. They don't go to the Recycle Bin, and this can't be undone.	これらのファイルはディスクから完全に削除されます。ごみ箱には入らず、元に戻せません。
+	These files are deleted from your disk permanently. They don't go to the Trash, and this can't be undone.	これらのファイルはディスクから完全に削除されます。ごみ箱には入らず、元に戻せません。
+	Tick All but the Oldest Copy	最も古いコピー以外すべてにチェック
+	Toggle Active	有効・無効を切り替え
+	Toggle Favourite	お気に入りを切り替え
+	U+{code}  glyph {gid}  ·  {count}	U+{code}  グリフ {gid}  ·  {count}
+	U+{code}  ·  {count}	U+{code}  ·  {count}
+	Untick All	すべてのチェックを外す
+	Untick All Copies	すべてのコピーのチェックを外す
+	When your sample text has letters a font lacks, they show as boxes in the theme's highlight colour, and the font's row says how many are missing. Off draws them in the interface font in the highlight colour, with no count.	見本テキストにフォントにない文字が含まれる場合、その文字はテーマの強調色の四角で表示され、フォントの行に不足数が表示されます。オフにすると、強調色のインターフェースフォントで表示され、数は表示されません。
+	Widen Details	詳細を広げる
+@plural	Yes, Delete {n} File|Yes, Delete {n} Files	はい、{n} 件のファイルを削除
+	{char}, U+{code}	{char}、U+{code}
+	{file} wasn't deleted: {error}	{file} を削除できませんでした: {error}
+	{fonts} with {copies}	{fonts}（{copies}）
+	{name}, glyph {gid}	{name}、グリフ {gid}
+@plural	{n} extra copy|{n} extra copies	余分なコピー {n} 件
+@plural	{n} file will be deleted permanently. Are you sure?|{n} files will be deleted permanently. Are you sure?	{n} 件のファイルが完全に削除されます。よろしいですか?
+@plural	{n} font|{n} fonts	{n} 件のフォント
