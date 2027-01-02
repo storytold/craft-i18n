@@ -190,6 +190,17 @@ The other 39 were translated with Claude Code for Lucas Batista (@batistalucasv)
 English (clean-room), AI-assisted. No native-speaker review of these rows is recorded. 115 are listed in
 `drafts/pt-br/craft-anything.tsv`.
 
+## WordCraft: Japanese interface and checker follow-up
+
+@haranishi contributed the remaining Japanese interface rows and the proofing/accessibility
+message templates in `bg`, `cs`, `hr`, `hu`, `it`, `ja`, `pl`, `ro`, `ru`, `sl`, `sv`, `tr`
+and `vi`, moved from storytold/wordcraft#1588 at `ed384d7275e4ee08eceeec0e182115e4234c897c`
+after the app adopted shared catalogs. Prepared and checked with OpenAI Codex, and revised after
+review with Claude Code, from the plain meaning of the English; no native-speaker review is recorded for these additions.
+They are listed in `drafts/`, except `Geometry` and `Union` in `ja`: other locales have these two as shared strings, which
+an app's list can't name. Existing upstream wording is retained when it changed independently. The earlier translator credits
+above are unchanged.
+
 ## WordCraft: Swedish rows kept up to date
 
 Patrik Lermon (@kler) adds and updates WordCraft's `sv` rows as WordCraft gains strings, AI-assisted
