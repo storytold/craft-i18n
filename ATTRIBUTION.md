@@ -1399,6 +1399,16 @@ Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
 
+## Korean document workflows in WordCraft and PdfCraft (2027-01-02)
+
+@arksky1 with OpenAI Codex, MIT OR Apache-2.0. WordCraft includes additional
+labels from @arksky1's storytold/wordcraft#3392 (`b4e8ce2`). New Korean
+translations cover the WordCraft interface and PdfCraft's OCR, printing,
+accessibility, document standards and other tools. These additions are
+AI-assisted and have not had an independent native-speaker review. See
+`drafts/ko/wordcraft.tsv` and `drafts/ko/pdfcraft.tsv` for reviewable rows.
+The credits above for the existing Korean catalogs still apply.
+
 ## WordCraft: Polish Linux app chooser diagnostics
 
 @wojko6 contributed four Polish translations of Linux app chooser errors, written from the
