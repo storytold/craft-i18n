@@ -1452,6 +1452,14 @@ in review, AI-assisted. The other 39 were translated with Claude Code for Lucas 
 the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of these rows is recorded.
 139 are listed in `drafts/pt-br/vectorcraft.tsv`.
 
+## FontCraft: Korean library and font browser (2027-01-02)
+
+New Korean translations by @arksky1 with OpenAI Codex. The keys cover the
+shared catalog and the library and browser strings in FontCraft at `3f79b1c`,
+including activation, font features, installation and duplicate-file prompts.
+AI-assisted, no independent native-speaker review yet. Reviewable additions
+are listed in `drafts/ko/fontcraft.tsv`. MIT OR Apache-2.0.
+
 ## German FontCraft catalog
 
 974 clean-room German (`de`) rows in `locales/de/fontcraft.tsv` were drafted by @DomiLuebben with
