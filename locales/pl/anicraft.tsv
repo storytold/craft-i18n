@@ -260,7 +260,7 @@ button state	Up	Spoczynkowy
 @plural	Autosaved {when} · {n} frame · {scenes} scenes|Autosaved {when} · {n} frames · {scenes} scenes	Autozapis {when} · {n} klatka · liczba scen: {scenes}|Autozapis {when} · {n} klatki · liczba scen: {scenes}|Autozapis {when} · {n} klatek · liczba scen: {scenes}
 @plural	Autosaved {when} · {n} frame|Autosaved {when} · {n} frames	Autozapis {when} · {n} klatka|Autozapis {when} · {n} klatki|Autozapis {when} · {n} klatek
 	Never saved	Nigdy nie zapisano
-	The file was saved after this copy, so it opens as a new document and Save asks for a name.	Plik zapisano po utworzeniu tej kopii, dlatego otworzy się jako nowy dokument, a polecenie Zapisz poprosi o nazwę.
+	The file was saved after this copy, so it opens as a new document and Save asks for a name.	Oryginalny plik zapisano później niż tę kopię. Kopia otworzy się jako nowy dokument. Przy zapisie podaj nową nazwę.
 	Keep	Zachowaj
 	Restore {name}	Odzyskaj {name}
 	Open it as unsaved work	Otwórz jako niezapisaną pracę
@@ -391,7 +391,7 @@ button state	Up	Spoczynkowy
 @plural	Up to {n} picture of {size} from frame {from}, at most {memory} in memory while you edit.|Up to {n} pictures of {size} from frame {from}, at most {memory} in memory while you edit.	Maksymalnie {n} obraz o rozmiarze {size} od klatki {from}, do {memory} w pamięci podczas edycji.|Maksymalnie {n} obrazy o rozmiarze {size} od klatki {from}, do {memory} w pamięci podczas edycji.|Maksymalnie {n} obrazów o rozmiarze {size} od klatki {from}, do {memory} w pamięci podczas edycji.
 @plural	The video is longer than one import takes: only the first {n} picture ({secs} s) comes in. Raise the frame step, lower the size, shorten the length, or use a reference layer.|The video is longer than one import takes: only the first {n} pictures ({secs} s) come in. Raise the frame step, lower the size, shorten the length, or use a reference layer.	Wideo jest dłuższe niż pozwala pojedynczy import: import obejmie tylko początek: {n} obraz ({secs} s). Zwiększ odstęp między klatkami, zmniejsz rozmiar, skróć długość lub użyj warstwy referencyjnej.|Wideo jest dłuższe niż pozwala pojedynczy import: import obejmie tylko początek: {n} obrazy ({secs} s). Zwiększ odstęp między klatkami, zmniejsz rozmiar, skróć długość lub użyj warstwy referencyjnej.|Wideo jest dłuższe niż pozwala pojedynczy import: import obejmie tylko początek: {n} obrazów ({secs} s). Zwiększ odstęp między klatkami, zmniejsz rozmiar, skróć długość lub użyj warstwy referencyjnej.
 	That is a large document. A reference layer shows the same video without keeping its frames.	Dokument będzie duży. Warstwa referencyjna pokazuje to samo wideo bez przechowywania jego klatek.
-	A locked guide layer under the layer you are on shows the video for {frames} frames from frame {from}. Nothing is added to the document but the file's name; frames are read as you go and kept within {memory}.	Zablokowana warstwa pomocnicza pod bieżącą warstwą pokazuje wideo przez {frames} klatek od klatki {from}. Do dokumentu dodawana jest jedynie nazwa pliku; klatki są odczytywane na bieżąco i zajmują do {memory} pamięci.
+	A locked guide layer under the layer you are on shows the video for {frames} frames from frame {from}. Nothing is added to the document but the file's name; frames are read as you go and kept within {memory}.	Zablokowana warstwa pomocnicza pod bieżącą warstwą pokazuje wideo od klatki {from} (liczba klatek: {frames}). Do dokumentu dodawana jest jedynie nazwa pliku; klatki są odczytywane na bieżąco i zajmują do {memory} pamięci.
 	The reference video can't be shown: {why}	Nie można wyświetlić wideo referencyjnego: {why}
 	HTML canvas	Płótno HTML
 	Animated GIF	Animowany GIF
@@ -435,7 +435,7 @@ button state	Up	Spoczynkowy
 	About the most the video may take each second, sound not counted: an MP4 can go above it for a moment, a WebM aims to stay under it, and hard content can go above it	Przybliżony limit ilości danych wideo na sekundę, bez dźwięku: MP4 może go chwilowo przekraczać, WebM stara się go nie przekraczać, a złożony materiał może wymagać wyższej przepływności
 	The most frames from one keyframe to the next. Video sites often ask for one every 2 to 5 seconds.	Maksymalna liczba klatek między klatkami kluczowymi. Serwisy wideo często wymagają jednej klatki kluczowej co 2–5 sekund.
 	Keyframe every	Klatka kluczowa co
-	frames	klatek
+	frames	kl.
 	At least one keyframe every {seconds} s	Co najmniej jedna klatka kluczowa co {seconds} s
 	Which players can decode an MP4	Które odtwarzacze mogą dekodować MP4
 	Colour detail	Szczegółowość koloru
@@ -583,8 +583,8 @@ button state	Up	Spoczynkowy
 	The Library folder the new symbol goes into (the next conversion offers it again)	Folder biblioteki, w którym zostanie umieszczony nowy symbol (będzie proponowany przy kolejnej konwersji)
 	Library folder	Folder biblioteki
 	{folder} already has “{name}”; the new symbol will be “{becomes}”.	W folderze {folder} istnieje już „{name}”; nowy symbol otrzyma nazwę „{becomes}”.
-	Create Motion Tween	Utwórz animację ruchu
-	Motion tweens animate a symbol. Convert this artwork to a symbol and create the tween?	Animacje ruchu działają na symbolach. Przekonwertować tę grafikę na symbol i utworzyć animację?
+	Create Motion Tween	Utwórz interpolację ruchu
+	Motion tweens animate a symbol. Convert this artwork to a symbol and create the tween?	Interpolacja ruchu animuje symbol. Czy przekształcić tę grafikę w symbol i utworzyć interpolację ruchu?
 	{enter} converts · {esc} cancels	{enter} konwertuje · {esc} anuluje
 	Click a brush to draw with it in the Paint Brush.	Kliknij pędzel, aby rysować nim za pomocą pędzla malarskiego.
 	Click a brush to paint with it in the Brush.	Kliknij pędzel, aby malować nim za pomocą narzędzia Pędzel.
