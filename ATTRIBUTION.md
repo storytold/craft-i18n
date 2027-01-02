@@ -179,6 +179,21 @@ checked against `anicraft@a34e95a8` and craft-libs. They were translated with Cl
 (@batistalucasv) from the plain meaning of the English (clean-room), AI-assisted. No native-speaker review of
 these rows is recorded. 515 are listed in `drafts/pt-br/`.
 
+## Craft Anything: Korean interface and new messages (2027-01-02)
+
+The app's Korean contributors, starting with @bflatastic in
+storytold/craft-anything#662, supplied the existing wording from
+`crates/ui-egui/src/i18n/ko/core.tsv` at
+`craft-anything@e407db264b3afe16f356e071322e43ce94f46a63`. See that file
+and its predecessor `crates/ui-egui/src/i18n/ko.tsv` for the full credits.
+MIT OR Apache-2.0. The file does not document AI or native-speaker
+review for each original entry.
+
+@arksky1 ported those translations and translated the outstanding
+messages, including the waiting list in `i18n/awaiting.txt`, from the
+English source. AI-assisted, no independent native-speaker review of
+the additions. Reviewable rows are in `drafts/ko/craft-anything.tsv`.
+
 ## Craft Anything: Brazilian Portuguese rows, part 2 of 3 (2026-12-24)
 
 115 rows of `locales/pt-br/craft-anything.tsv`, from `Disconnect agent apps` to `Runs its tools without asking`.
