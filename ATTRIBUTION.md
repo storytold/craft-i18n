@@ -2381,6 +2381,17 @@ English source in `storytold/photocraft` (`crates/ui-egui/src/canvas/canvas_tool
 already uses for selections, inverting and work paths. No native-speaker review is recorded; the rows are listed in
 `drafts/zh-hans/photocraft.tsv`.
 
+## EffectCraft Korean interface (2027-01-02)
+
+@arksky1 updated the Korean menus, panels, effect names and categories from
+[the earlier Korean contribution](https://github.com/storytold/effectcraft/pull/2000)
+against the [English interface](https://github.com/storytold/effectcraft/tree/67169ea/crates/ui-egui/src/i18n)
+and converted them for the shared catalog. The earlier contribution credits
+the Korean PdfCraft translations for four history labels. MIT OR Apache-2.0.
+
+AI-assisted, no independent native-speaker review. See `drafts/ko/effectcraft.tsv`.
+Shared overrides and context-specific labels also need review.
+
 ## Hebrew EffectCraft: shared catalog migration
 
 Migrates 30 existing original Hebrew translations from storytold/effectcraft#3438
