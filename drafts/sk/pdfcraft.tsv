@@ -18,6 +18,7 @@
 	+LOC
 	, Expires:
 	, Expires: 
+	-45°
 	1 difference found
 	1 file done
 	1 file needs attention
@@ -35,6 +36,7 @@
 	3D model canvas
 	3D models on this page
 	4 x 6 in label (101.6 x 152.4 mm)
+	45°
 	9 digit, A letter, O letter or digit, X any character
 	; 1 image downsampled
 	; 1 page already had text
@@ -65,6 +67,7 @@
 	A button
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.
 	A CMap maps a character code to a CID above 65535
+	a colour couldn't be computed, so part of the page is painted in a fallback colour
 	A colour image is drawn at {} ppi
 	A colour on this page couldn't be computed and is shown in a fallback colour.
 	A colour operator's operands don't match its colour space
@@ -78,11 +81,13 @@
 	A diagonal CONFIDENTIAL watermark on every page.
 	a document must keep at least one page
 	A document needs at least one page: copy instead
+	A document script couldn't run: {detail}
 	A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own.
 	a field named {name} already exists
 	A folder is asked for when a multiple-file run starts
 	A font isn't embedded
 	A form field has additional actions
+	A form field has text that can't be kept yet.
 	A form XObject is a transparency group
 	A form XObject refers to a page of another file (reference XObject)
 	A form XObject with marked content (MCIDs) is drawn {n} times
@@ -122,6 +127,7 @@
 	A PNG or SVG file. It is read from this place each time PdfCraft starts.
 	A PrinterMark annotation overlaps the TrimBox or ArtBox
 	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸
+	A run numbers at most {n} files.
 	A script
 	A script edited here can be at most 256 KiB long; that change wasn't made.
 	a second {} in its table
@@ -142,6 +148,7 @@
 	a table has 1 to {max} columns
 	a table has 1 to {max} rows
 	A table that runs across pages stays together; the pages follow one another down the sheet.
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures
 	A {} action isn't allowed
 	A {} annotation has additional actions
 	A {} annotation has no appearance stream
@@ -166,11 +173,14 @@
 	Accessibility permission flag
 	Accessibility permission flag is set
 	Accessibility Report
+	Accessibility results
 	Acres
 	Acrobat 3.0 and later (40-bit RC4)
 	Acrobat 5.0 and later (128-bit RC4)
 	Acrobat 7.0 and later (128-bit AES)
 	Acrobat X and later (256-bit AES)
+	Action
+	Action name
 	Action name:
 	Action Wizard
 	Action Wizard…
@@ -207,6 +217,8 @@
 	Add at least two files
 	Add background
 	Add background…
+	Add Bates Numbering to Files
+	Add Bates numbering to files…
 	Add Bates numbering…
 	Add bookmark
 	Add boundary point
@@ -244,6 +256,7 @@
 	Add inserted text
 	Add line
 	Add link
+	Add measurement group
 	Add open documents
 	Add or edit links
 	Add oval
@@ -262,11 +275,14 @@
 	Add Step
 	Add sticky note
 	Add strikethrough
+	Add tab to group
+	Add tab to new group
 	Add text
 	Add text box
 	Add text field table
 	Add the choices people pick from.
 	Add the files to combine
+	Add the files to number.
 	Add the PDFs to combine
 	Add the steps this action runs, in order.
 	Add to dictionary
@@ -282,6 +298,7 @@
 	Added 1 comment
 	Added more than once
 	Added text
+	Added text frame
 	Added the first {n} files in {folder}
 	Added the first {n} PDFs in {folder}
 	Added {n} comments
@@ -298,6 +315,7 @@
 	Advanced unit formats
 	Advanced…
 	After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes.
+	Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port).
 	AI Assistant
 	AI assistant
 	AI chat isn't available in the web build; use the desktop app or CLI.
@@ -351,10 +369,12 @@
 	An image has alternates or OPI information
 	An image or form has OPI information
 	An image uses {} colour
+	an image's colour table is malformed, so it may be drawn wrongly or not at all
 	An indexed colour space's table is too short to convert
 	An inline image uses {} colour
 	An integer is outside the 32-bit range
 	An object has additional actions (/AA)
+	an older header and footer (replaced with all others on those pages)
 	An open-source PDF workbench — local, private, and scriptable.
 	An optional content configuration has an AS entry
 	and {n} more
@@ -365,6 +385,7 @@
 	Annotations, form fill-in, and digital signatures
 	Another file dialog is still open. Finish with it first.
 	Another link request is awaiting your permission. Respond to it, then try opening the document again.
+	Answer
 	Any except extracting pages
 	Anyone opening the document will need this password. It's applied when you save.
 	API key:
@@ -389,6 +410,213 @@
 	Appropriate nesting
 	Approve the signature on the device (for mSzafir: in CloudSigner's window and the mSzafir app)…
 	April
+	Are you Sure you want to delete these {n} pages?
+	Are you Sure you want to delete this page?
+	At most (MB)
+	Beside each original
+	Bold is determined by the selected document font
+	Bookmark
+	Bottom margin
+	Box edge marks: bleed has one tick, trim has two, and art has three.
+	By name at time, date
+	Calculation
+	Calculation order links
+	Camera image
+	Card size
+	Certificate chain
+	Certificate details
+	Change marked text
+	Checking Options ({on} of {all} in all categories)
+	Choices
+	Choose a folder for the numbered copies
+	Choose a photo
+	Choose where the number goes.
+	Cleaning up scans
+	Close group
+	Code set
+	Comb characters:
+	Comment under the pointer
+	Comments of this kind have no tool to set defaults for
+	Copies beside the originals need a name ending, so they don't replace them.
+	Copy into Grid
+	Copy into Grid…
+	Copy name ending
+	Copy version info
+	Corrected text
+	couldn't number {name}: {e}
+	couldn't open {name}: {e}
+	couldn't read {name}: {e}
+	Create PDF from Images
+	Custom properties
+	Custom stamp
+	Custom stamps
+	Custom text
+	Custom zoom (%)
+	Delete measurement group
+	Delete page?
+	Differences
+	Digital IDs
+	Document view
+	Downloaded measurements.
+	DPI
+	Drop to add the files
+	Drop to open the files
+	Duplicate tab
+	Edit toolbar
+	Enter valid page numbers
+	Exporting
+	Figure
+	Files, numbered in this order
+	Form mode
+	From page
+	Full screen mode with menu bar
+	Group name
+	Header and footer text
+	Held for a capture
+	Highlight Style
+	Horizontal offset from centre
+	Image optimization
+	In a bar at the top
+	In a folder I choose
+	In the rail
+	Italic is determined by the selected document font
+	Its certificate chains to {} in the trust list “{}”.
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.
+	Its {standard} identification was written back on its own.
+	Left margin
+	Let AI agents use this window
+	Limit characters:
+	Line ending {n}
+	Line Style
+	Line Thickness
+	Link Type
+	Mark the selected text instead
+	Marked content
+	Measure diameter
+	Measure radius
+	Measuring…
+	Modes
+	Move to another group
+	Move to measurement group
+	My stamps
+	New group
+	New tab in group
+	No free file name for {name}
+	Nothing was numbered: {reason}
+	Numbered copies are written; the original files are not changed.
+	OCR options
+	Only text fields and check boxes with one export value can be copied into a grid
+	Operation:
+	Optimizing
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.
+	Overlay text source
+	Page actions
+	Page content
+	Page length
+	Page navigation controls
+	Page navigation controls moved to the rail
+	Page navigation controls moved to the top bar
+	Page number format
+	Page {pages}
+	Page {page}: {reading} {label}
+	Page {page}: {reason}
+	Page {page}: {what}.
+	Pages to read
+	Pages {pages}
+	part of the content isn't drawn
+	PDF/A and PDF/UA
+	PDF/A problems
+	Picture
+	Pictures
+	Pin tab
+	Print colours as black
+	Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen.
+	pt
+	Real distance
+	Recognizing text
+	Redacted area
+	Remove from group
+	Rename ink
+	Rename measurement group
+	Replace it
+	Replaces this header and footer, and no other.
+	Right margin
+	Rotation presets
+	Rules
+	Save changes to “{name}” before quitting?
+	Save copies
+	Saved measurements: {n}
+	Saved signatures
+	Search for
+	Select one field to copy it into a grid
+	Select the text it should mark first
+	Selected link
+	Selected object
+	Selected objects
+	Signature photo
+	Signature preview
+	Snapshot area
+	Special:
+	Split by
+	Split view documents
+	Start number
+	Step to add
+	Strategy
+	Suffix
+	Supported files
+	Switch to List view to change the pages it takes
+	Tab group
+	Table cells
+	Tag properties
+	Text box actions
+	The browser's print dialog decides copies, two-sided printing and colour.
+	the copy {name} would replace an original
+	The date language can't be used.
+	The date pattern can't be used.
+	The dock does not allow that change to this panel
+	The document refused these properties. Correct them and try again.
+	The document's XMP metadata held the redacted text and was removed.
+	The field table could not be added.
+	the file has no content
+	the file says {size}
+	the files come to more than {n} MB at {name}
+	The first page is numbered {label}.
+	The name ending can't contain / \\ : * ? " < > |
+	the new document could not be opened
+	The number of digits must be from 1 to 12.
+	the numbers run out at {name}
+	The page can't be previewed
+	The photo could not be read.
+	The prefix and suffix can have at most 128 characters, and no # or >>.
+	The printer's paper sizes are still being read
+	The signature signs the document's SHA-1 digest (the legacy adbe.pkcs7.sha1 format), so only SHA-1 binds it to the document.
+	The signature's /SubFilter says it is detached, but it carries signed content of its own, which a detached signature must not.
+	The start number must be at least 1.
+	There is no document to print.
+	This document lists no layers to show.
+	This field is read-only, so it can't be signed.
+	to (of {n})
+	To page
+	Toolbar
+	Top margin
+	two copies would be named {name}
+	Unpin tab
+	Unsupported measurements: {n}
+	Validation
+	Vertical offset from centre
+	Which header and footer:
+	Working
+	{action} (signature action)
+	{list} and {last}
+	{name} (pinned)
+	{name} already exists
+	{name} can't be copied into a grid: only text fields and check boxes with one export value can
+	{name} has no pages
+	{name} is password-protected
+	{name} is signed, and numbering it would break the signature
+	{name}: Click to collapse, right-click to edit
+	{name}: Click to expand
+	{n} pages have render warnings, page {page} first: {what}.
 calendar date	April
 	Arbitrary Mask
 	Archive documents
